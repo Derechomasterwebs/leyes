@@ -1,0 +1,30 @@
+name: Limpiar Carpetas BOE de la Raíz
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  limpiar-raiz:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Clonar repositorio (soporte nativo SHA-256)
+        run: |
+          git clone "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" .
+          git checkout "${{ github.ref_name }}"
+
+      - name: Eliminar carpetas BOE-* de la raíz y confirmar cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git rm -rf --ignore-unmatch BOE-*/
+
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: purgar directorios BOE-* residuales de la raíz"
+            git push
+          else
+            echo "La raíz ya está limpia, no hay carpetas BOE-* que borrar."
+          fi
