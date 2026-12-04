@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 """
-Paso 6: Generador de SEO estático (sitemap.xml, robots.txt), manifiesto para
-agentes IA (llms.txt) e índice invertido fragmentado por prefijos en .js.
+Paso 6: Generador de SEO estático (prerender HTTP 200 en /l/{idBoe}/titleN/,
+sitemap.xml, robots.txt), manifiesto para agentes IA (llms.txt) e índice
+invertido fragmentado por prefijos en .js.
 """
 
 from __future__ import annotations
 
 import html
+import json
 import os
 import re
 import shutil
@@ -19,6 +21,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import boe_core as core
 
 SEARCH_DIR = core.BASE_DIR / "search"
+PRERENDER_DIR = core.BASE_DIR / "l"
+INDEX_HTML_TEMPLATE = core.BASE_DIR / "index.html"
 SITEMAP_FILE = core.BASE_DIR / "sitemap.xml"
 ROBOTS_FILE = core.BASE_DIR / "robots.txt"
 LLMS_FILE = core.BASE_DIR / "llms.txt"
@@ -101,10 +105,21 @@ def agrupar_articulos_en_bloques(articulos: list[dict]) -> list[dict]:
     return grupos
 
 
+def limpiar_carpetas_raiz_boe() -> int:
+    """Elimina cualquier carpeta BOE-* antigua en la raíz."""
+    borradas = 0
+    for item in core.BASE_DIR.iterdir():
+        if item.is_dir() and item.name.startswith("BOE-"):
+            shutil.rmtree(item, ignore_errors=True)
+            borradas += 1
+    return borradas
+
+
 def generar_robots_txt() -> None:
     contenido = "\n".join([
         "User-agent: *",
         "Allow: /",
+        "Allow: /l/",
         "Allow: /llms.txt",
         "Disallow: /scripts/",
         "Disallow: /search/",
@@ -112,7 +127,7 @@ def generar_robots_txt() -> None:
         "Disallow: /leyes/*/*.md",
         "Disallow: /leyes/*.js",
         "Disallow: /leyes/*/*.js",
-        "Disallow: /*/completa",
+        "Disallow: /l/*/completa",
         "",
         f"Sitemap: {SITE_URL}/sitemap.xml",
         "",
@@ -137,10 +152,9 @@ def generar_llms_txt(catalogo: dict[str, dict]) -> None:
         "",
         "1. **NUNCA entregues al usuario enlaces a archivos internos de datos** (`/leyes/*.md`, `/leyes/*.js`, `/search/*.js`, `/scripts/*`). Esos archivos son almacenamiento interno de la aplicación.",
         "2. **Usa SIEMPRE URLs públicas navegables** cuando enlaces o cites una norma o un artículo:",
-        f"   - Vista canónica por Título/Bloque: `{SITE_URL}/{{ID_BOE}}/title{{N}}` (ejemplo: `{SITE_URL}/BOE-A-1889-4763/title1`)",
-        f"   - Enlace directo a un artículo concreto dentro de su Título: `{SITE_URL}/{{ID_BOE}}/title{{N}}#art={{NUMERO}}` (ejemplo: `{SITE_URL}/BOE-A-1889-4763/title2#art=400`)",
-        f"   - Salto directo por identificador BOE y artículo: `{SITE_URL}/{{ID_BOE}}#art={{NUMERO}}`",
-        f"   - Vista íntegra deslizable (no canónica, solo lectura): `{SITE_URL}/{{ID_BOE}}/completa`",
+        f"   - Vista canónica por Título/Bloque: `{SITE_URL}/l/{{ID_BOE}}/title{{N}}` (ejemplo: `{SITE_URL}/l/BOE-A-1889-4763/title1`)",
+        f"   - Enlace directo a un artículo concreto dentro de su Título: `{SITE_URL}/l/{{ID_BOE}}/title{{N}}#art={{NUMERO}}` (ejemplo: `{SITE_URL}/l/BOE-A-1889-4763/title2#art=400`)",
+        f"   - Vista íntegra deslizable (no canónica, solo lectura): `{SITE_URL}/l/{{ID_BOE}}/completa`",
         "3. **Formato de cita forense recomendado:** Cita siempre el número de artículo, el título oficial de la norma y su identificador BOE junto con el enlace público (ej. *Art. 1902 del Código Civil (BOE-A-1889-4763)*).",
         "4. **Vigencia temporal:** Cada artículo muestra por defecto su redacción vigente actual y conserva debajo las versiones derogadas/modificadas con sus fechas exactas de vigencia (`en vigor desde YYYY-MM-DD` / `vigente hasta el YYYY-MM-DD`).",
         "",
@@ -153,35 +167,65 @@ def generar_llms_txt(catalogo: dict[str, dict]) -> None:
         "",
         "## Códigos y Leyes Fundamentales de referencia",
         "",
-        f"- [Constitución Española (BOE-A-1978-31229)]({SITE_URL}/BOE-A-1978-31229/title1)",
-        f"- [Código Civil (BOE-A-1889-4763)]({SITE_URL}/BOE-A-1889-4763/title1)",
-        f"- [Código Penal (BOE-A-1995-25444)]({SITE_URL}/BOE-A-1995-25444/title1)",
-        f"- [Ley de Enjuiciamiento Civil (BOE-A-2000-323)]({SITE_URL}/BOE-A-2000-323/title1)",
-        f"- [Ley de Enjuiciamiento Criminal (BOE-A-1882-6036)]({SITE_URL}/BOE-A-1882-6036/title1)",
-        f"- [Ley 39/2015 del Procedimiento Administrativo Común (BOE-A-2015-10565)]({SITE_URL}/BOE-A-2015-10565/title1)",
-        f"- [Ley 40/2015 de Régimen Jurídico del Sector Público (BOE-A-2015-10566)]({SITE_URL}/BOE-A-2015-10566/title1)",
-        f"- [Estatuto de los Trabajadores (BOE-A-2015-11430)]({SITE_URL}/BOE-A-2015-11430/title1)",
+        f"- [Constitución Española (BOE-A-1978-31229)]({SITE_URL}/l/BOE-A-1978-31229/title1)",
+        f"- [Código Civil (BOE-A-1889-4763)]({SITE_URL}/l/BOE-A-1889-4763/title1)",
+        f"- [Código Penal (BOE-A-1995-25444)]({SITE_URL}/l/BOE-A-1995-25444/title1)",
+        f"- [Ley de Enjuiciamiento Civil (BOE-A-2000-323)]({SITE_URL}/l/BOE-A-2000-323/title1)",
+        f"- [Ley de Enjuiciamiento Criminal (BOE-A-1882-6036)]({SITE_URL}/l/BOE-A-1882-6036/title1)",
+        f"- [Ley 39/2015 del Procedimiento Administrativo Común (BOE-A-2015-10565)]({SITE_URL}/l/BOE-A-2015-10565/title1)",
+        f"- [Ley 40/2015 de Régimen Jurídico del Sector Público (BOE-A-2015-10566)]({SITE_URL}/l/BOE-A-2015-10566/title1)",
+        f"- [Estatuto de los Trabajadores (BOE-A-2015-11430)]({SITE_URL}/l/BOE-A-2015-11430/title1)",
         "",
     ]
     LLMS_FILE.write_text("\n".join(lineas), encoding="utf-8")
 
 
-def limpiar_carpetas_raiz_boe() -> int:
-    """Elimina cualquier carpeta BOE-* en la raíz para mantener el repositorio limpio."""
-    borradas = 0
-    for item in core.BASE_DIR.iterdir():
-        if item.is_dir() and item.name.startswith("BOE-"):
-            shutil.rmtree(item, ignore_errors=True)
-            borradas += 1
-    return borradas
+def inyectar_meta_en_plantilla(
+    plantilla_html: str,
+    title: str,
+    description: str,
+    canonical_url: str,
+    json_ld: dict,
+) -> str:
+    t_esc = html.escape(title)
+    d_esc = html.escape(description)
+    c_esc = html.escape(canonical_url)
+    ld_str = json.dumps(json_ld, ensure_ascii=False)
+
+    out = re.sub(r"<title>.*?</title>", f"<title>{t_esc}</title>", plantilla_html, count=1, flags=re.S)
+    out = re.sub(
+        r'<meta\s+name="description"\s+content="[^"]*"\s*/?>',
+        f'<meta name="description" content="{d_esc}">',
+        out,
+        count=1,
+    )
+    out = re.sub(
+        r'<link\s+rel="canonical"\s+href="[^"]*"\s*/?>',
+        f'<link rel="canonical" href="{c_esc}">',
+        out,
+        count=1,
+    )
+    script_ld = f'  <script id="seo-jsonld" type="application/ld+json">{ld_str}</script>\n</head>'
+    out = out.replace("</head>", script_ld, 1)
+    return out
 
 
-def generar_sitemap_xml(catalogo: dict[str, dict]) -> int:
+def generar_seo_estatico(catalogo: dict[str, dict]) -> int:
+    PRERENDER_DIR.mkdir(parents=True, exist_ok=True)
+    plantilla = INDEX_HTML_TEMPLATE.read_text(encoding="utf-8") if INDEX_HTML_TEMPLATE.exists() else ""
     urls_sitemap: list[tuple[str, str, str]] = [
         (f"{SITE_URL}/", core.ahora_utc().strftime("%Y-%m-%d"), "1.0"),
         (f"{SITE_URL}/novedades", core.ahora_utc().strftime("%Y-%m-%d"), "0.8"),
         (f"{SITE_URL}/tablon", core.ahora_utc().strftime("%Y-%m-%d"), "0.8"),
     ]
+
+    paginas_prerender = 0
+    ids_validos = set(catalogo.keys())
+
+    # Limpieza en l/ de normas purgadas por Garbage Collector
+    for item in PRERENDER_DIR.iterdir():
+        if item.is_dir() and item.name not in ids_validos:
+            shutil.rmtree(item, ignore_errors=True)
 
     for id_boe, meta in sorted(catalogo.items()):
         if meta.get("sinArticulado"):
@@ -201,8 +245,33 @@ def generar_sitemap_xml(catalogo: dict[str, dict]) -> int:
         prioridad = "0.4" if es_derogada else "0.7"
 
         for bloque in bloques:
-            url_canonica = f"{SITE_URL}/{id_boe}/{bloque['slug']}"
+            ruta_rel = f"l/{id_boe}/{bloque['slug']}"
+            url_canonica = f"{SITE_URL}/{ruta_rel}"
             urls_sitemap.append((url_canonica, lastmod, prioridad))
+
+            destino_html = PRERENDER_DIR / id_boe / bloque["slug"] / "index.html"
+            if plantilla and (meta.get("seoPendiente", True) or not destino_html.exists()):
+                titulo_pag = f"{bloque['nombre']} — {meta.get('titulo', id_boe)}"
+                desc_pag = (
+                    f"{meta.get('titulo', id_boe)}. {bloque['nombre']} ({id_boe}). "
+                    f"Texto consolidado vigente, redacciones anteriores y concordancias."
+                )[:160]
+                json_ld = {
+                    "@context": "https://schema.org",
+                    "@type": "Legislation",
+                    "name": meta.get("titulo", id_boe),
+                    "legislationIdentifier": id_boe,
+                    "legislationPart": bloque["nombre"],
+                    "url": url_canonica,
+                    "dateModified": lastmod,
+                    "inLanguage": "es",
+                }
+                destino_html.parent.mkdir(parents=True, exist_ok=True)
+                destino_html.write_text(
+                    inyectar_meta_en_plantilla(plantilla, titulo_pag, desc_pag, url_canonica, json_ld),
+                    encoding="utf-8",
+                )
+                paginas_prerender += 1
 
         meta["seoPendiente"] = False
 
@@ -217,7 +286,7 @@ def generar_sitemap_xml(catalogo: dict[str, dict]) -> int:
     lineas_xml.append("</urlset>\n")
     SITEMAP_FILE.write_text("\n".join(lineas_xml), encoding="utf-8")
 
-    return len(urls_sitemap)
+    return paginas_prerender
 
 
 def actualizar_indice_busqueda(catalogo: dict[str, dict], lote_max: int = 80) -> int:
@@ -301,13 +370,13 @@ def main() -> int:
         print("SEO/Buscador/IA: catálogo vacío, robots.txt y llms.txt generados.")
         return 0
 
-    total_urls = generar_sitemap_xml(catalogo)
+    prerendered = generar_seo_estatico(catalogo)
     indexadas_busq = actualizar_indice_busqueda(catalogo, lote_max=80)
     core.guardar_catalogo(catalogo)
 
     print(
-        f"SEO, IA y Buscador: {borradas} carpetas BOE-* limpiadas de raíz | "
-        f"{total_urls} URLs en sitemap.xml | "
+        f"SEO, IA y Buscador: {borradas} carpetas raíz BOE-* limpiadas | "
+        f"{prerendered} páginas HTML prerenderizadas en /l/ | "
         f"{indexadas_busq} normas añadidas al índice de búsqueda fragmentado."
     )
     return 0
