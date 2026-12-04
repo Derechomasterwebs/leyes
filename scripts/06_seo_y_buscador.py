@@ -26,8 +26,24 @@ INDEX_HTML_TEMPLATE = core.BASE_DIR / "index.html"
 SITEMAP_FILE = core.BASE_DIR / "sitemap.xml"
 ROBOTS_FILE = core.BASE_DIR / "robots.txt"
 LLMS_FILE = core.BASE_DIR / "llms.txt"
+CNAME_FILE = core.BASE_DIR / "CNAME"
 
-SITE_URL = os.environ.get("SITE_URL", "https://bcloud.es.eu.org").rstrip("/")
+
+def obtener_site_url() -> str:
+    if CNAME_FILE.exists():
+        lineas = [ln.strip() for ln in CNAME_FILE.read_text(encoding="utf-8").splitlines() if ln.strip()]
+        if lineas:
+            dom = lineas[0].rstrip("/")
+            return dom if dom.startswith(("http://", "https://")) else f"https://{dom}"
+
+    env_url = os.environ.get("SITE_URL", "").strip().rstrip("/")
+    if env_url:
+        return env_url if env_url.startswith(("http://", "https://")) else f"https://{env_url}"
+
+    return "https://bcloud.es.eu.org"
+
+
+SITE_URL = obtener_site_url()
 
 STOPWORDS_ES = {
     "los", "las", "del", "por", "para", "con", "sin", "sobre", "entre", "hasta",
