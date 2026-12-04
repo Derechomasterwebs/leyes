@@ -25,12 +25,17 @@
 
       <div class="topbar-center">
         <div class="search-box">
-          <input type="search" id="global-search" placeholder="Buscar ley, BOE-A-..., o ir a art. 1902..." autocomplete="off">
+          <input type="search" id="global-search" placeholder="Buscar ley, BOE-A-..., o término jurídico..." autocomplete="off">
           <kbd class="kbd-hint">/</kbd>
         </div>
       </div>
 
       <div class="topbar-right">
+        <div class="case-date-box" title="Ver redacción vigente en la fecha de los hechos">
+          <label for="case-date-input" style="font-size:0.75rem;color:var(--text-muted);font-weight:600;">Fecha caso:</label>
+          <input type="date" id="case-date-input" class="filter-input" style="padding:4px 7px;font-size:0.8rem;">
+          <button id="btn-clear-date" class="icon-btn" title="Volver a redacción vigente hoy" hidden>✕</button>
+        </div>
         <button id="btn-tablon" class="nav-pill" title="Tablón de cambios normativos">Tablón</button>
         <button id="btn-novedades" class="nav-pill" title="Novedades últimos 30 días">
           Novedades <span id="badge-novedades" class="badge" hidden>0</span>
@@ -38,6 +43,9 @@
         <button id="btn-theme" class="icon-btn" title="Cambiar tema claro/oscuro">◐</button>
       </div>
     </header>
+
+    <!-- Banner de aviso cuando estás viajando en el tiempo a una fecha pasada -->
+    <div id="time-machine-banner" hidden style="background:#fef3c7;color:#92400e;padding:8px 16px;text-align:center;font-size:0.86rem;font-weight:600;border-bottom:1px solid #fcd34d;"></div>
 
     <!-- Contenedor principal -->
     <div id="workspace">
