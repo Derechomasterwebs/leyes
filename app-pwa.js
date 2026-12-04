@@ -108,7 +108,8 @@
       map[idBoe] = {
         idBoe,
         titulo: metaNorma.titulo || idBoe,
-        fechaAct: metaNorma.fechaActualizacionBoe || ''
+        fechaAct: metaNorma.fechaActualizacionBoe || '',
+        totalBloques: metaNorma.totalBloques || 1
       };
       added = true;
     }
@@ -126,7 +127,6 @@
     return added;
   }
 
-  // Exponemos API pública para que app.js consulte/marque favoritas
   window.LEX_PWA = {
     isStandalone,
     isFavorite: isFavoriteLaw,
@@ -180,7 +180,8 @@
     const enrichedFavs = favs.map((f) => ({
       idBoe: f.idBoe,
       titulo: (catNormas[f.idBoe] && catNormas[f.idBoe].titulo) || f.titulo,
-      fechaAct: (catNormas[f.idBoe] && catNormas[f.idBoe].fechaActualizacionBoe) || f.fechaAct
+      fechaAct: (catNormas[f.idBoe] && catNormas[f.idBoe].fechaActualizacionBoe) || f.fechaAct,
+      totalBloques: (catNormas[f.idBoe] && catNormas[f.idBoe].totalBloques) || f.totalBloques || 1
     }));
 
     const includeShards = force || !localStorage.getItem('lex_shards_cached_v1');
@@ -268,9 +269,10 @@
     const btn = document.createElement('button');
     btn.type = 'button';
     btn.textContent = '⬇ Instalar App';
+    btn.setAttribute('aria-label', 'Instalar aplicación para lectura offline');
     Object.assign(btn.style, {
       position: 'fixed',
-      bottom: '14px',
+      bottom: '54px',
       left: '14px',
       zIndex: '9995',
       background: '#0f172a',
