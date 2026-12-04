@@ -9,10 +9,11 @@
     tablon: null,
     loadedScripts: new Set(),
     activeObserver: null,
-    fileCache: new Map(),      // rutaArchivo -> texto crudo del titleN.md
+    fileCache: new Map(),        // rutaArchivo -> texto crudo del titleN.md
+    inFlightFiles: new Map(),    // rutaArchivo -> Promise (evita fetch duplicados en paralelo)
     parsedBlockCache: new Map(), // rutaArchivo -> Map<artSlug, rawArtMd>
-    caseDate: "",              // "YYYY-MM-DD" o "" (vigente hoy)
-    ambitoFilter: "all",       // "all" | "estatal" | "autonomico" | "europeo"
+    caseDate: "",                // "YYYY-MM-DD" o "" (vigente hoy)
+    ambitoFilter: "all",         // "all" | "estatal" | "autonomico" | "europeo"
   };
 
   const CODIGOS_DESTACADOS = [
@@ -60,8 +61,11 @@
     return map;
   }
 
-  async function fetchArticuloFromBloque(rutaArchivo, artSlug) {
-    if (!STATE.fileCache.has(rutaArchivo)) {
+  async function ensureBloqueFileLoaded(rutaArchivo) {
+    if (STATE.fileCache.has(rutaArchivo)) return STATE.fileCache.get(rutaArchivo);
+    if (STATE.inFlightFiles.has(rutaArchivo)) return STATE.inFlightFiles.get(rutaArchivo);
+
+    const reqPromise = (async () => {
       try {
         const r = await fetch(rutaArchivo);
         const txt = await r.text();
@@ -76,10 +80,18 @@
         }
       } catch {
         STATE.fileCache.set(rutaArchivo, "__OFFLINE_NOT_CACHED__");
+      } finally {
+        STATE.inFlightFiles.delete(rutaArchivo);
       }
-    }
+      return STATE.fileCache.get(rutaArchivo);
+    })();
 
-    const cachedRaw = STATE.fileCache.get(rutaArchivo);
+    STATE.inFlightFiles.set(rutaArchivo, reqPromise);
+    return reqPromise;
+  }
+
+  async function fetchArticuloFromBloque(rutaArchivo, artSlug) {
+    const cachedRaw = await ensureBloqueFileLoaded(rutaArchivo);
     if (!cachedRaw || cachedRaw === "__OFFLINE_NOT_CACHED__") {
       return "__OFFLINE_NOT_CACHED__";
     }
@@ -88,7 +100,6 @@
     if (blockMap) {
       return blockMap.get(artSlug) || "";
     }
-    // Fallback por compatibilidad si fuera un archivo individual art-*.md
     return cachedRaw;
   }
 
@@ -529,6 +540,7 @@
     } else {
       window.history.pushState({}, "", url);
     }
+    window.scrollTo({ top: 0, behavior: "instant" });
     renderCurrentRoute();
   }
 
@@ -746,10 +758,6 @@
       return;
     }
 
-    if (window.LEX_PERSONALIZER) {
-      window.LEX_PERSONALIZER.recordInteraction(idBoe, indice, targetArt ? 1.5 : 1.0);
-    }
-
     const fechaPubIso = normalizarFechaIso(indice.fechaPublicacion);
     const fechaDerogIso = obtenerFechaDerogacionNorma(indice);
     const bloques = agruparEnBloques(indice.articulos);
@@ -766,9 +774,23 @@
       }
     }
 
+    const bloqueIdx = bloques.findIndex((b) => b.slug === bloqueActivo.slug);
+    const bloqueAnterior = !esCompleta && bloqueIdx > 0 ? bloques[bloqueIdx - 1] : null;
+    const bloqueSiguiente = !esCompleta && bloqueIdx >= 0 && bloqueIdx < bloques.length - 1 ? bloques[bloqueIdx + 1] : null;
+
     const bloqueCanonico = esCompleta
       ? (targetArt ? bloques.find((b) => b.articulos.some((a) => a.id === targetArt)) || bloques[0] : bloques[0])
       : bloqueActivo;
+
+    // Registro semántico en el personalizador (ley + Título concreto visitado)
+    if (window.LEX_PERSONALIZER) {
+      window.LEX_PERSONALIZER.recordInteraction(
+        idBoe,
+        indice,
+        targetArt ? 1.5 : 1.0,
+        esCompleta ? "" : bloqueActivo.nombre
+      );
+    }
 
     const canonicalUrl = `/l/${idBoe}/${bloqueCanonico.slug}`;
     const tituloPagina = esCompleta
@@ -867,11 +889,23 @@
           ${!esCompleta
             ? `<a href="/l/${idBoe}/completa" class="nav-pill" data-link>Ver toda la ley deslizable</a>`
             : `<a href="/l/${idBoe}/title1" class="nav-pill" data-link>Volver a vista por Títulos</a>`}
+          <a href="https://www.boe.es/buscar/act.php?id=${encodeURIComponent(idBoe)}" target="_blank" rel="noopener noreferrer" class="nav-pill" title="Abrir texto consolidado oficial en BOE.es">BOE.es ↗</a>
         </div>
       </header>
 
       <div id="articles-container"></div>
-      <div id="scroll-sentinel" style="height:40px;"></div>
+      <div id="scroll-sentinel" style="height:24px;"></div>
+
+      ${(bloqueAnterior || bloqueSiguiente) ? `
+        <nav aria-label="Navegación entre títulos" style="display:flex;justify-content:space-between;gap:12px;margin:24px 0 12px;flex-wrap:wrap;">
+          ${bloqueAnterior
+            ? `<a href="/l/${idBoe}/${bloqueAnterior.slug}" class="nav-pill" data-link>← ${escapeHtml(bloqueAnterior.nombre.slice(0, 48))}${bloqueAnterior.nombre.length > 48 ? "…" : ""}</a>`
+            : `<span></span>`}
+          ${bloqueSiguiente
+            ? `<a href="/l/${idBoe}/${bloqueSiguiente.slug}" class="nav-pill active" data-link>${escapeHtml(bloqueSiguiente.nombre.slice(0, 48))}${bloqueSiguiente.nombre.length > 48 ? "…" : ""} →</a>`
+            : `<span></span>`}
+        </nav>
+      ` : ""}
     `;
 
     const btnFav = document.getElementById("btn-toggle-fav");
@@ -881,7 +915,7 @@
         btnFav.textContent = added ? "★ Guardada offline" : "☆ Guardar offline";
         btnFav.classList.toggle("active", added);
         if (added && window.LEX_PERSONALIZER) {
-          window.LEX_PERSONALIZER.recordInteraction(idBoe, indice, 3.0);
+          window.LEX_PERSONALIZER.recordInteraction(idBoe, indice, 3.0, bloqueActivo.nombre);
         }
       };
     }
@@ -1043,7 +1077,7 @@
         const textoCita = `${card.dataset.titulo} — ${indice.titulo} (${idBoe})${notaFecha}:\n\n«${cuerpoLimpio}»`;
         navigator.clipboard.writeText(textoCita);
         if (window.LEX_PERSONALIZER) {
-          window.LEX_PERSONALIZER.recordInteraction(idBoe, indice, 2.0);
+          window.LEX_PERSONALIZER.recordInteraction(idBoe, indice, 2.0, bloqueActivo.nombre);
         }
         btnCopy.textContent = "Copiado ✓";
         setTimeout(() => { btnCopy.textContent = "Citar"; }, 1600);
@@ -1089,7 +1123,7 @@
     drawer.innerHTML = `
       <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
         <strong>Concordancias (${escapeHtml(artSlug)})</strong>
-        <button id="btn-close-drawer" class="icon-btn">✕</button>
+        <button id="btn-close-drawer" class="icon-btn" aria-label="Cerrar concordancias">✕</button>
       </div>
 
       <div class="sidebar-section-title">Preceptos citados en este artículo (${citas.length})</div>
@@ -1517,6 +1551,42 @@
     }
   }
 
+  function mountScrollTopButton() {
+    if (document.getElementById("btn-scroll-top")) return;
+    const btn = document.createElement("button");
+    btn.id = "btn-scroll-top";
+    btn.type = "button";
+    btn.title = "Volver arriba";
+    btn.setAttribute("aria-label", "Volver arriba");
+    btn.textContent = "↑";
+    Object.assign(btn.style, {
+      position: "fixed",
+      bottom: "52px",
+      right: "16px",
+      zIndex: "9980",
+      width: "36px",
+      height: "36px",
+      borderRadius: "999px",
+      border: "1px solid var(--border, #cbd5e1)",
+      background: "var(--surface, #ffffff)",
+      color: "var(--text, #0f172a)",
+      boxShadow: "0 4px 12px rgba(0,0,0,0.16)",
+      cursor: "pointer",
+      fontSize: "1rem",
+      fontWeight: "700",
+      display: "none",
+      alignItems: "center",
+      justifyContent: "center",
+    });
+
+    btn.onclick = () => window.scrollTo({ top: 0, behavior: "smooth" });
+    document.body.appendChild(btn);
+
+    window.addEventListener("scroll", () => {
+      btn.style.display = window.scrollY > 450 ? "inline-flex" : "none";
+    }, { passive: true });
+  }
+
   async function renderCurrentRoute() {
     const route = parseRoute();
     document.getElementById("drawer").hidden = true;
@@ -1600,8 +1670,17 @@
       if (ev.key === "/" && document.activeElement.tagName !== "INPUT") {
         ev.preventDefault();
         searchInput.focus();
+      } else if (ev.key === "Escape") {
+        const drawer = document.getElementById("drawer");
+        if (drawer && !drawer.hidden) {
+          drawer.hidden = true;
+        } else if (document.activeElement === searchInput) {
+          searchInput.blur();
+        }
       }
     });
+
+    mountScrollTopButton();
 
     ensureNovedades().then((nov) => {
       const badge = document.getElementById("badge-novedades");
