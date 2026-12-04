@@ -2,7 +2,7 @@
 """
 Paso 1: Sincronizador por lotes (máx. 50 normas por ejecución) de legislación
 consolidada del BOE agrupada por Título (titleN.md), excluyendo Órdenes/Circulares
-y normas derogadas hace más de 5 años (verificando /analisis si falta fecha).
+y normas derogadas o anuladas hace más de 5 años (consultando /id/{id}/metadatos).
 """
 
 from __future__ import annotations
@@ -85,31 +85,36 @@ def normalizar_item_catalogo_boe(item: dict) -> dict | None:
         "fechaActualizacionBoe": str(item.get("fecha_actualizacion") or ""),
         "estatusDerogacion": str(item.get("estatus_derogacion") or ""),
         "fechaDerogacion": str(item.get("fecha_derogacion") or ""),
+        "estatusAnulacion": str(item.get("estatus_anulacion") or ""),
+        "fechaAnulacion": str(item.get("fecha_anulacion") or ""),
         "fechaVigencia": str(item.get("fecha_vigencia") or ""),
         "vigenciaAgotada": str(item.get("vigencia_agotada") or ""),
         "urlEli": str(item.get("url_eli") or ""),
     }
 
 
-def completar_fechas_desde_analisis(meta: dict) -> None:
-    """Si la API de lista omitió fechaDerogacion o fechaVigencia, las consulta en /analisis."""
-    analisis = core.descargar_analisis_json(meta["idBoe"])
-    if not analisis:
+def completar_fechas_desde_metadatos(meta: dict) -> None:
+    """Consulta /id/{id}/metadatos para obtener estatus_derogacion, fecha_derogacion y fecha_vigencia."""
+    md = core.descargar_metadatos_json(meta["idBoe"])
+    if not md:
         return
-    if not meta.get("fechaDerogacion"):
-        f_der = str(analisis.get("fecha_derogacion") or analisis.get("fecha_vigencia_agotada") or "").strip()
-        if f_der:
-            meta["fechaDerogacion"] = f_der
-    if not meta.get("fechaVigencia"):
-        f_vig = str(analisis.get("fecha_vigencia") or "").strip()
-        if f_vig:
-            meta["fechaVigencia"] = f_vig
+    if md.get("estatus_derogacion"):
+        meta["estatusDerogacion"] = str(md["estatus_derogacion"]).strip()
+    if md.get("fecha_derogacion"):
+        meta["fechaDerogacion"] = str(md["fecha_derogacion"]).strip()
+    if md.get("estatus_anulacion"):
+        meta["estatusAnulacion"] = str(md["estatus_anulacion"]).strip()
+    if md.get("fecha_anulacion"):
+        meta["fechaAnulacion"] = str(md["fecha_anulacion"]).strip()
+    if md.get("fecha_vigencia") and not meta.get("fechaVigencia"):
+        meta["fechaVigencia"] = str(md["fecha_vigencia"]).strip()
 
 
 def es_excluida_por_derogacion_antigua(meta: dict, ref_dt: datetime) -> bool:
-    f_der = meta.get("fechaDerogacion", "")
-    if f_der and hace_mas_de_n_anos(f_der, ref_dt, ANOS_RETENCION_DEROGADAS):
-        return True
+    for campo in ("fechaDerogacion", "fechaAnulacion"):
+        f_fin = meta.get(campo, "")
+        if f_fin and hace_mas_de_n_anos(f_fin, ref_dt, ANOS_RETENCION_DEROGADAS):
+            return True
     return False
 
 
@@ -236,6 +241,8 @@ def procesar_norma(meta_remota: dict, prev_local: dict | None, fecha_hoy: str, h
         "fechaActualizacionBoe": meta_remota["fechaActualizacionBoe"],
         "estatusDerogacion": meta_remota["estatusDerogacion"],
         "fechaDerogacion": meta_remota["fechaDerogacion"],
+        "estatusAnulacion": meta_remota.get("estatusAnulacion", ""),
+        "fechaAnulacion": meta_remota.get("fechaAnulacion", ""),
         "vigenciaAgotada": meta_remota["vigenciaAgotada"],
         "urlEli": meta_remota["urlEli"],
         "actualizadoLocal": fecha_hoy,
@@ -308,10 +315,9 @@ def main() -> int:
             pendientes.append(meta)
             continue
 
-        if prev.get("fechaDerogacion") and not meta.get("fechaDerogacion"):
-            meta["fechaDerogacion"] = prev["fechaDerogacion"]
-        if prev.get("fechaVigencia") and not meta.get("fechaVigencia"):
-            meta["fechaVigencia"] = prev["fechaVigencia"]
+        for campo_fecha in ("fechaDerogacion", "fechaAnulacion", "fechaVigencia", "estatusDerogacion", "estatusAnulacion"):
+            if prev.get(campo_fecha) and not meta.get(campo_fecha):
+                meta[campo_fecha] = prev[campo_fecha]
 
         if es_excluida_por_derogacion_antigua(meta, ahora):
             excluidas_derog += 1
@@ -319,6 +325,8 @@ def main() -> int:
 
         prev["estatusDerogacion"] = meta["estatusDerogacion"]
         prev["fechaDerogacion"] = meta["fechaDerogacion"]
+        prev["estatusAnulacion"] = meta["estatusAnulacion"]
+        prev["fechaAnulacion"] = meta["fechaAnulacion"]
         prev["fechaVigencia"] = meta["fechaVigencia"]
         prev["vigenciaAgotada"] = meta["vigenciaAgotada"]
 
@@ -361,7 +369,7 @@ def main() -> int:
         return 0
 
     procesadas = 0
-    descartadas_analisis = 0
+    descartadas_metadatos = 0
     idx_cola = 0
 
     while procesadas < args.limite and idx_cola < len(pendientes):
@@ -369,15 +377,20 @@ def main() -> int:
         idx_cola += 1
         id_boe = meta["idBoe"]
 
-        # Si está marcada como derogada pero la lista API no traía fecha_derogacion, la consultamos en /analisis
-        es_derog_flag = meta.get("estatusDerogacion") == "S" or meta.get("vigenciaAgotada") == "S"
-        if (es_derog_flag and not meta.get("fechaDerogacion")) or not meta.get("fechaVigencia"):
-            completar_fechas_desde_analisis(meta)
+        # Si la lista API indica vigencia_agotada == "S" (o falta fechaVigencia), consultamos /metadatos
+        agotada_flag = (
+            meta.get("vigenciaAgotada") == "S"
+            or meta.get("estatusDerogacion") == "S"
+            or meta.get("estatusAnulacion") == "S"
+        )
+        if (agotada_flag and not meta.get("fechaDerogacion") and not meta.get("fechaAnulacion")) or not meta.get("fechaVigencia"):
+            completar_fechas_desde_metadatos(meta)
 
         if es_excluida_por_derogacion_antigua(meta, ahora):
-            descartadas_analisis += 1
+            descartadas_metadatos += 1
             excluidas_derog += 1
-            print(f"[DESCARTADA] {id_boe} — Derogada el {core.fmt_fecha(meta['fechaDerogacion'])} (> {ANOS_RETENCION_DEROGADAS} años).")
+            f_baja = meta.get("fechaDerogacion") or meta.get("fechaAnulacion") or ""
+            print(f"[DESCARTADA] {id_boe} — Derogada/anulada el {core.fmt_fecha(f_baja)} (> {ANOS_RETENCION_DEROGADAS} años).")
             continue
 
         print(f"[{procesadas + 1}/{args.limite}] ({meta.get('ambito') or 'N/D'} · {meta.get('rango') or 'Norma'}) {id_boe} — {meta['titulo'][:70]}...")
@@ -407,7 +420,7 @@ def main() -> int:
     )
     print(
         f"Lote completado: {procesadas} normas descargadas | "
-        f"{descartadas_analisis} descartadas tras verificar fecha de derogación | "
+        f"{descartadas_metadatos} descartadas tras verificar fecha de derogación | "
         f"Pendientes restantes: {restantes}."
     )
     return 0
