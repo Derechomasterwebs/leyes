@@ -1,0 +1,60 @@
+// Fragmento de índice invertido (pc).
+window.BOE_SEARCH_SHARDS = window.BOE_SEARCH_SHARDS || {};
+window.BOE_SEARCH_SHARDS["pc"] = {
+  "pcg": [
+    [
+      "BOE-A-2026-24928",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ]
+  ],
+  "pci": [
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-32",
+      "Artículo 32. Retribución por costes variables de funcio"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-33",
+      "Artículo 33. Retribución por costes de arranque asociad"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-40",
+      "Artículo 40. Cálculo de los precios de combustible."
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title6",
+      "art-62",
+      "Artículo 62. Costes variables de combustible de despach"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title6",
+      "art-63",
+      "Artículo 63. Costes de arranque de despacho."
+    ]
+  ],
+  "pco2l": [
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-37",
+      "Artículo 37. Retribución por costes de los derechos de "
+    ]
+  ],
+  "pco2d": [
+    [
+      "BOE-A-2015-8646",
+      "title6",
+      "art-66",
+      "Artículo 66. Coste de los derechos de emisión de despac"
+    ]
+  ]
+};

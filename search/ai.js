@@ -13,6 +13,24 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title3",
       "art-57",
       "Artículo 57. Importaciones de carburantes y lubricantes"
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-47",
+      "Artículo 47. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2026-24928",
+      "title5",
+      "art-17",
+      "Artículo 17. Recuperación de gases contenidos en espuma"
+    ],
+    [
+      "BOE-A-2010-884",
+      "title1",
+      "art-4",
+      "Artículo 4. Complementos específicos."
     ]
   ],
   "aire": [
@@ -57,6 +75,216 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-11",
       "Artículo 11. Dirección General de Estrategias de Movili"
+    ],
+    [
+      "BOE-A-2001-8436",
+      "title2",
+      "art-3",
+      "Artículo 3. Evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2007-19744",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-19744",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2007-19744",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias de las Administraciones públic"
+    ],
+    [
+      "BOE-A-2007-19744",
+      "title1",
+      "art-6",
+      "Artículo 6. Cooperación y colaboración interadministrat"
+    ],
+    [
+      "BOE-A-2007-19744",
+      "title1",
+      "art-7",
+      "Artículo 7. Obligaciones de los titulares de instalacio"
+    ],
+    [
+      "BOE-A-2007-19744",
+      "title1",
+      "art-8",
+      "Artículo 8. Información al público."
+    ],
+    [
+      "BOE-A-2007-19744",
+      "title2",
+      "art-9",
+      "Artículo 9. Contaminantes atmosféricos y objetivos de c"
+    ],
+    [
+      "BOE-A-2007-19744",
+      "title2",
+      "art-10",
+      "Artículo 10. Evaluación de la calidad del aire."
+    ],
+    [
+      "BOE-A-2007-19744",
+      "title2",
+      "art-11",
+      "Artículo 11. Zonificación del territorio."
+    ],
+    [
+      "BOE-A-2007-19744",
+      "title3",
+      "art-13",
+      "Artículo 13. Actividades potencialmente contaminadoras "
+    ],
+    [
+      "BOE-A-2007-19744",
+      "title3",
+      "art-14",
+      "Artículo 14. Modificación sustancial de la instalación."
+    ],
+    [
+      "BOE-A-2007-19744",
+      "title3",
+      "art-15",
+      "Artículo 15. Contaminación intercomunitaria y transfron"
+    ],
+    [
+      "BOE-A-2007-19744",
+      "title4",
+      "art-16",
+      "Artículo 16. Planes y programas para la protección de l"
+    ],
+    [
+      "BOE-A-2007-19744",
+      "title4",
+      "art-18",
+      "Artículo 18. Integración de la protección de la atmósfe"
+    ],
+    [
+      "BOE-A-2007-19744",
+      "title5",
+      "art-22",
+      "Artículo 22. Investigación, desarrollo e innovación."
+    ],
+    [
+      "BOE-A-2007-19744",
+      "title5",
+      "art-24",
+      "Artículo 24. Formación y sensibilización pública."
+    ],
+    [
+      "BOE-A-2007-19744",
+      "title6",
+      "art-27",
+      "Artículo 27. Sistema español de información, vigilancia"
+    ],
+    [
+      "BOE-A-2007-19744",
+      "title6",
+      "art-28",
+      "Artículo 28. Estaciones, redes y otros sistemas de eval"
+    ],
+    [
+      "BOE-A-2007-19744",
+      "title7",
+      "art-30",
+      "Artículo 30. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2017-1679",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-1679",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones específicas relativas a la dis"
+    ],
+    [
+      "BOE-A-2017-1679",
+      "title4",
+      "art-13",
+      "Artículo 13. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title4",
+      "art-58",
+      "Artículo 58. Obligaciones de las empresas ferroviarias."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title6",
+      "art-98",
+      "Artículo 98. Cánones por la utilización de instalacione"
+    ],
+    [
+      "BOE-A-2026-24928",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-24928",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-24928",
+      "title2",
+      "art-4",
+      "Artículo 4. Certificados y acreditaciones personales."
+    ],
+    [
+      "BOE-A-2026-24928",
+      "title2",
+      "art-5",
+      "Artículo 5. Actividades habilitadas por los certificado"
+    ],
+    [
+      "BOE-A-2026-24928",
+      "title3",
+      "art-11",
+      "Artículo 11. Restricciones a la venta e instalación de "
+    ],
+    [
+      "BOE-A-2026-24928",
+      "title4",
+      "art-13",
+      "Artículo 13. Registros electrónicos."
+    ],
+    [
+      "BOE-A-2026-24928",
+      "title7",
+      "art-20",
+      "Artículo 20. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title1",
+      "art-7",
+      "Artículo 7. Protección de la salud humana y el medio am"
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title2",
+      "art-15",
+      "Artículo 15. Planes y programas de gestión de residuos."
     ]
   ],
   "aislado": [
@@ -71,6 +299,156 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-35",
       "Artículo 35. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-99",
+      "Artículo 99"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-100",
+      "Artículo 100."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-107-quater",
+      "Artículo 107 quáter."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-107-quinquies",
+      "Artículo 107 quinquies. Infracciones del Reglamento (UE"
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title2",
+      "art-10",
+      "Artículo 10. Actividades en los sistemas eléctricos de "
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title3",
+      "art-14",
+      "Artículo 14. Retribución de las actividades."
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title1",
+      "art-4",
+      "Artículo 4. Planificación."
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen económico de las instalaciones cate"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen económico de las instalaciones sin "
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title3",
+      "art-17",
+      "Artículo 17. Cancelación de la inscripción definitiva e"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-18",
+      "Artículo 18. Definición del régimen retributivo adicion"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-26",
+      "Artículo 26. Cálculo del valor de la inversión reconoci"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-31",
+      "Artículo 31. Retribución por costes variables de genera"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-32",
+      "Artículo 32. Retribución por costes variables de funcio"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-33",
+      "Artículo 33. Retribución por costes de arranque asociad"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-37",
+      "Artículo 37. Retribución por costes de los derechos de "
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-55",
+      "Artículo 55. Concursos para la reducción de costes."
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title6",
+      "art-60",
+      "Artículo 60. Despacho de producción."
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title6",
+      "art-62",
+      "Artículo 62. Costes variables de combustible de despach"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title6",
+      "art-63",
+      "Artículo 63. Costes de arranque de despacho."
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title6",
+      "art-66",
+      "Artículo 66. Coste de los derechos de emisión de despac"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title6",
+      "art-67",
+      "Artículo 67. Funciones del operador del sistema."
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title6",
+      "art-68",
+      "Artículo 68. Información a facilitar al operador del si"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title6",
+      "art-71",
+      "Artículo 71. Cálculo del precio final horario de genera"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title7",
+      "art-74",
+      "Artículo 74. Procedimiento de asignación de la titulari"
     ]
   ],
   "aisladamente": [
@@ -97,6 +475,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-19",
       "Artículo 19. Financiación de las actividades subvencion"
+    ],
+    [
+      "BOE-A-2007-19744",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "aislada": [
@@ -171,6 +555,48 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title10",
       "art-123",
       "Artículo 123. Centros de alto rendimiento y centros de "
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-85",
+      "Artículo 85. Facultades de la Comisión Nacional del Mer"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-99",
+      "Artículo 99"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-100",
+      "Artículo 100."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-107-quater",
+      "Artículo 107 quáter."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-81",
+      "Artículo 81. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2019-5089",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "aisladas": [
@@ -179,6 +605,200 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title13",
       "art-196",
       "Artículo 196. Concepto de persona extranjera a cargo y "
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-89",
+      "Artículo 89. Período impositivo y devengo."
+    ],
+    [
+      "BOE-A-2019-5089",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-5089",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title7",
+      "art-39",
+      "Artículo 39. Autorización de instalaciones de distribuc"
+    ]
+  ],
+  "aislando": [
+    [
+      "BOE-A-2001-8436",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas específicas de prevención y protecc"
+    ]
+  ],
+  "aiaf": [
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-31",
+      "Artículo 31"
+    ]
+  ],
+  "aislados": [
+    [
+      "BOE-A-2003-23186",
+      "title2",
+      "art-42",
+      "Artículo 42. Responsables solidarios."
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title1",
+      "art-3",
+      "Artículo 3. Actividades en territorios insulares y extr"
+    ],
+    [
+      "BOE-A-2013-11332",
+      "title1",
+      "art-2",
+      "Artículo 2. Resolución de compatibilidad de las instala"
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title2",
+      "art-7",
+      "Artículo 7. Garantía del suministro."
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title5",
+      "art-30",
+      "Artículo 30. Operador del sistema."
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title10",
+      "art-65",
+      "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de los sistemas eléctricos aisla"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title2",
+      "art-5",
+      "Artículo 5. Participantes y funcionamiento del despacho"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen económico de las instalaciones sin "
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title3",
+      "art-9",
+      "Artículo 9. Competencias administrativas."
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-46",
+      "Artículo 46. Convocatoria del procedimiento para el oto"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title6",
+      "art-60",
+      "Artículo 60. Despacho de producción."
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title6",
+      "art-61",
+      "Artículo 61. Costes variables de generación a efectos d"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title6",
+      "art-69",
+      "Artículo 69. Procedimiento de despacho de la generación"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title6",
+      "art-71",
+      "Artículo 71. Cálculo del precio final horario de genera"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title6",
+      "art-72",
+      "Artículo 72. Procedimiento de liquidaciones."
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title7",
+      "art-74",
+      "Artículo 74. Procedimiento de asignación de la titulari"
+    ]
+  ],
+  "aires": [
+    [
+      "BOE-A-2017-1679",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-24928",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "aislantes": [
+    [
+      "BOE-A-2026-24928",
+      "title5",
+      "art-16",
+      "Artículo 16. Requisitos técnicos de las instalaciones q"
+    ]
+  ],
+  "ain": [
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-24",
+      "Artículo 24. Anualidad de la retribución fija."
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-25",
+      "Artículo 25. Retribución por amortización de la inversi"
+    ]
+  ],
+  "aix": [
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-27",
+      "Artículo 27. Retribución financiera de la inversión."
     ]
   ]
 };

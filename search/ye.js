@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["ye"] = {
       "art-16",
       "Artículo 16. Dirección General del Instituto Geográfico"
     ]
+  ],
+  "yeso": [
+    [
+      "BOE-A-2022-5809",
+      "title4",
+      "art-30",
+      "Artículo 30. Residuos de construcción y demolición."
+    ]
   ]
 };

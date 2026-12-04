@@ -721,6 +721,186 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-9",
       "Artículo 9. Operaciones asimiladas a las entregas de bi"
+    ],
+    [
+      "BOE-A-2015-3178",
+      "title4",
+      "art-12",
+      "Artículo 12. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2015-3178",
+      "title5",
+      "art-14",
+      "Artículo 14. Recursos económicos."
+    ],
+    [
+      "BOE-A-2015-3178",
+      "title5",
+      "art-18",
+      "Artículo 18. Contabilidad."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title2",
+      "art-18",
+      "Artículo 18"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title2",
+      "art-24",
+      "Artículo 24"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-44-bis",
+      "Artículo 44 bis. Los depositarios centrales de valores."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title9",
+      "art-108",
+      "Artículo 108"
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title3",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title3",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title3",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title3",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title3",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title3",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title3",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title4",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title4",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title4",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title4",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title5",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title5",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title6",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title6",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title6",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title6",
+      "art-53",
+      "Artículo 53."
     ]
   ],
   "bis": [
@@ -1443,6 +1623,186 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title10",
       "art-216-bis",
       "Artículo 216 bis."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title1",
+      "art-7-bis",
+      "Artículo 7 bis. Sistema de registro y tenencia de valor"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title1",
+      "art-12-bis",
+      "Artículo 12 bis. Traslado de valores y regla de la pror"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title3",
+      "art-30-bis",
+      "Artículo 30 bis. Oferta pública de venta o suscripción "
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-31-bis",
+      "Artículo 31 bis. Autorización y revocación."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-32-bis",
+      "Artículo 32 bis. Normas adicionales establecidas por lo"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-35-2",
+      "Artículo 35.bis. Otras obligaciones de información."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-36-bis",
+      "Artículo 36 bis. Liquidación de operaciones."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-37",
+      "Artículo 37. Miembros de los mercados secundarios ofici"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-44-bis",
+      "Artículo 44 bis. Los depositarios centrales de valores."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-45",
+      "Artículo 45"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-46",
+      "Artículo 46"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-48",
+      "Artículo 48"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-53",
+      "Artículo 53. Obligaciones del accionista y de los titul"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-53-2",
+      "Artículo 53.bis. Obligaciones del emisor en relación a "
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-53-3",
+      "Artículo 53.ter. Medidas preventivas."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-55",
+      "Artículo 55"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-59",
+      "Artículo 59. Mercados Secundarios Oficiales de Futuros "
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-59-bis",
+      "Artículo 59 bis. Comunicación de operaciones a la Comis"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-60-2",
+      "Artículo 60.bis. Obligaciones de los órganos de adminis"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-60-ter",
+      "Artículo 60 ter. Medidas de neutralización."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title5",
+      "art-64",
+      "Artículo 64. Clases de empresas de servicios de inversi"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title5",
+      "art-65",
+      "Artículo 65. Otras entidades."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title5",
+      "art-65-bis",
+      "Artículo 65 bis. Agentes de empresas de servicios de in"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title5",
+      "art-67-bis",
+      "Artículo 67 bis. Régimen de incompatibilidades y limita"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title5",
+      "art-69",
+      "Artículo 69"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title5",
+      "art-69-bis",
+      "Artículo 69 bis. Comunicación de estructura accionarial"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title5",
+      "art-70-bis",
+      "Artículo 70 bis. Información sobre solvencia."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title5",
+      "art-70-bis-2",
+      "Artículo 70 bis.Uno. Informe anual de empresas de servi"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title5",
+      "art-70-ter",
+      "Artículo 70 ter. Normas de gobierno corporativo y requi"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title5",
+      "art-71-bis",
+      "Artículo 71 bis. Empresas de servicios de inversión aut"
     ]
   ],
   "biologicos": [
@@ -1475,6 +1835,54 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title10",
       "art-160",
       "Artículo 160. Residencia de la persona acompañada menor"
+    ],
+    [
+      "BOE-A-2001-8436",
+      "title2",
+      "art-3",
+      "Artículo 3. Evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2007-19744",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-6586",
+      "title3",
+      "art-59",
+      "Artículo 59. Formación básica en Farmacia."
+    ],
+    [
+      "BOE-A-2011-15044",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias de la Agencia Española de Medi"
+    ],
+    [
+      "BOE-A-2011-15044",
+      "title4",
+      "art-18",
+      "Artículo 18. El Comité de Medicamentos de Uso Humano."
+    ],
+    [
+      "BOE-A-2011-15044",
+      "title4",
+      "art-32",
+      "Articulo 32. El Departamento de Medicamentos de Uso Hum"
+    ],
+    [
+      "BOE-A-2011-15044",
+      "title4",
+      "art-33",
+      "Artículo 33. El Departamento de Medicamentos Veterinari"
     ]
   ],
   "bilateral": [
@@ -1573,6 +1981,66 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title9",
       "art-109",
       "Artículo 109. Comisión Mixta de Asuntos Económico-Finan"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-91",
+      "Artículo 91. Cooperación de la Comisión Nacional del Me"
+    ],
+    [
+      "BOE-A-2015-11346",
+      "title2",
+      "art-6",
+      "Artículo 6. Excepción al principio de territorialidad."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title11",
+      "art-415",
+      "Artículo 415. Intento de solución extrajudicial de la c"
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title7",
+      "art-111",
+      "Artículo 111. Objeto."
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title3",
+      "art-6",
+      "Artículo 6. Derechos del consumidor de energía eléctric"
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-18",
+      "Artículo 18. Procedimiento de declaración de equivalenc"
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title3",
+      "art-14",
+      "Artículo 14. Retribución de las actividades."
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title4",
+      "art-23",
+      "Artículo 23. Sistema de ofertas en el mercado diario de"
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title5",
+      "art-30",
+      "Artículo 30. Operador del sistema."
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title8",
+      "art-44",
+      "Artículo 44. Derechos y obligaciones de los consumidore"
     ]
   ],
   "biodiversidad": [
@@ -1625,6 +2093,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-89",
       "Artículo 89. Capacidad de absorción de los sumideros es"
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-50",
+      "Artículo 50. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-40",
+      "Artículo 40. Cálculo de los precios de combustible."
     ]
   ],
   "biologica": [
@@ -1651,6 +2149,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-49",
       "Artículo 49. Permisos por motivos de conciliación de la"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-767",
+      "Artículo 767. Especialidades en materia de procedimient"
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "bilaterales": [
@@ -1695,6 +2205,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title10",
       "art-167",
       "Artículo 167. Competencia sobre el procedimiento de rep"
+    ],
+    [
+      "BOE-A-2015-11346",
+      "title2",
+      "art-6",
+      "Artículo 6. Excepción al principio de territorialidad."
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title8",
+      "art-168",
+      "Artículo 168. Registro Administrativo de Instalaciones "
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title4",
+      "art-24",
+      "Artículo 24. Demanda y contratación de la energía produ"
     ]
   ],
   "biologicas": [
@@ -1715,6 +2243,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title10",
       "art-159",
       "Artículo 159. Residencia temporal del menor extranjero "
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-767",
+      "Artículo 767. Especialidades en materia de procedimient"
+    ],
+    [
+      "BOE-A-2017-6586",
+      "title3",
+      "art-35",
+      "Artículo 35. Formación básica en Medicina."
+    ],
+    [
+      "BOE-A-2017-6586",
+      "title3",
+      "art-46",
+      "Artículo 46. Formación en Odontología."
+    ],
+    [
+      "BOE-A-2017-6586",
+      "title3",
+      "art-52",
+      "Artículo 52. Formación de matrona."
+    ],
+    [
+      "BOE-A-2011-15044",
+      "title4",
+      "art-20",
+      "Artículo 20. El Comité de Medicamentos Veterinarios."
     ]
   ],
   "billete": [
@@ -1735,6 +2293,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-49",
       "Artículo 49. Prórroga de estancia de corta duración sin"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title7",
+      "art-108",
+      "Artículo 108. Infracciones leves."
     ]
   ],
   "billetes": [
@@ -1785,6 +2349,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-17",
       "Artículo 17. Obligaciones de los transportistas de remi"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title3",
+      "art-42",
+      "Artículo 42. Instalaciones de servicio."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title4",
+      "art-58",
+      "Artículo 58. Obligaciones de las empresas ferroviarias."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title7",
+      "art-106",
+      "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title7",
+      "art-108",
+      "Artículo 108. Infracciones leves."
     ]
   ],
   "bienal": [
@@ -1793,6 +2381,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-28-2005-de-26-de-dicie",
       "Artículo único. Modificación de la Ley 28/2005, de 26 d"
+    ],
+    [
+      "BOE-A-2026-2553",
+      "title4",
+      "art-23",
+      "Artículo 23. Funciones de la Dirección de la Agencia."
+    ],
+    [
+      "BOE-A-2009-17432",
+      "title2",
+      "art-5",
+      "Artículo 5. Convocatoria y solicitudes."
     ]
   ],
   "biblioteca": [
@@ -1813,6 +2413,144 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-15",
       "Artículo 15. Dirección General de Organización e Inspec"
+    ],
+    [
+      "BOE-A-2015-3178",
+      "title1",
+      "art-1",
+      "Artículo 1. Denominación y naturaleza."
+    ],
+    [
+      "BOE-A-2015-3178",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico y autonomía."
+    ],
+    [
+      "BOE-A-2015-3178",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y funciones."
+    ],
+    [
+      "BOE-A-2015-3178",
+      "title2",
+      "art-4",
+      "Artículo 4. Órganos rectores y consultivos de la Biblio"
+    ],
+    [
+      "BOE-A-2015-3178",
+      "title2",
+      "art-5",
+      "Artículo 5. La Presidencia de la Biblioteca Nacional de"
+    ],
+    [
+      "BOE-A-2015-3178",
+      "title2",
+      "art-6",
+      "Artículo 6. El Real Patronato de la Biblioteca Nacional"
+    ],
+    [
+      "BOE-A-2015-3178",
+      "title2",
+      "art-7",
+      "Artículo 7. Funcionamiento del Real Patronato de la Bib"
+    ],
+    [
+      "BOE-A-2015-3178",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones del Real Patronato."
+    ],
+    [
+      "BOE-A-2015-3178",
+      "title2",
+      "art-9",
+      "Artículo 9. La Dirección de la Biblioteca Nacional de E"
+    ],
+    [
+      "BOE-A-2015-3178",
+      "title2",
+      "art-10",
+      "Artículo 10. El Comité Científico."
+    ],
+    [
+      "BOE-A-2015-3178",
+      "title3",
+      "art-11",
+      "Artículo 11. Personal de la Biblioteca Nacional de Espa"
+    ],
+    [
+      "BOE-A-2015-3178",
+      "title4",
+      "art-12",
+      "Artículo 12. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2015-3178",
+      "title5",
+      "art-13",
+      "Artículo 13. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2015-3178",
+      "title5",
+      "art-14",
+      "Artículo 14. Recursos económicos."
+    ],
+    [
+      "BOE-A-2015-3178",
+      "title5",
+      "art-15",
+      "Artículo 15. Ingresos por actividades propias y cesión "
+    ],
+    [
+      "BOE-A-2015-3178",
+      "title5",
+      "art-16",
+      "Artículo 16. Participación en sociedades o fundaciones."
+    ],
+    [
+      "BOE-A-2015-3178",
+      "title5",
+      "art-17",
+      "Artículo 17. Régimen presupuestario."
+    ],
+    [
+      "BOE-A-2015-3178",
+      "title5",
+      "art-18",
+      "Artículo 18. Contabilidad."
+    ],
+    [
+      "BOE-A-2015-3178",
+      "title5",
+      "art-19",
+      "Artículo 19. Régimen económico-financiero."
+    ],
+    [
+      "BOE-A-2010-4132",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de instalaciones comunes a todos"
+    ],
+    [
+      "BOE-A-2010-4132",
+      "title4",
+      "art-20",
+      "Artículo 20. Flexibilización de los requisitos de insta"
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title2",
+      "art-16",
+      "Artículo 16. Advertencias sanitarias combinadas de los "
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title2",
+      "art-17",
+      "Artículo 17. Etiquetado de los productos del tabaco par"
     ]
   ],
   "bibliotecas": [
@@ -1905,6 +2643,54 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-77",
       "Artículo 77. Competencias ejecutivas."
+    ],
+    [
+      "BOE-A-2015-3178",
+      "title1",
+      "art-1",
+      "Artículo 1. Denominación y naturaleza."
+    ],
+    [
+      "BOE-A-2015-3178",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico y autonomía."
+    ],
+    [
+      "BOE-A-2015-3178",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y funciones."
+    ],
+    [
+      "BOE-A-2015-3178",
+      "title2",
+      "art-6",
+      "Artículo 6. El Real Patronato de la Biblioteca Nacional"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title5",
+      "art-12",
+      "Artículo 12. Fomento de la Ciencia Abierta y Ciencia Ci"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title7",
+      "art-21",
+      "Artículo 21. El patrimonio histórico, artístico y cultu"
+    ],
+    [
+      "BOE-A-2002-25039",
+      "title2",
+      "art-7",
+      "Artículo 7. Explotaciones económicas exentas."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title3",
+      "art-20",
+      "Artículo 20. Hecho imponible."
     ]
   ],
   "biotica": [
@@ -2043,6 +2829,48 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-10",
       "Artículo 10. Protección y bienestar de los animales y c"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones del sistema universitario."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title7",
+      "art-18",
+      "Artículo 18. Cohesión social y territorial."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-43",
+      "Artículo 43. Unidades básicas."
+    ],
+    [
+      "BOE-A-2015-11346",
+      "title2",
+      "art-35",
+      "Artículo 35. Servicios sociales y asistencia social."
+    ],
+    [
+      "BOE-A-2010-4132",
+      "title1",
+      "art-4-bis",
+      "Artículo 4 bis. Atención a la salud, protección y biene"
+    ],
+    [
+      "BOE-A-2017-6586",
+      "title3",
+      "art-46",
+      "Artículo 46. Formación en Odontología."
+    ],
+    [
+      "BOE-A-2017-6586",
+      "title3",
+      "art-50",
+      "Artículo 50. Formación básica en Veterinaria."
     ]
   ],
   "bibliotecario": [
@@ -2051,6 +2879,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-127",
       "Artículo 127. Cultura."
+    ],
+    [
+      "BOE-A-2015-3178",
+      "title2",
+      "art-9",
+      "Artículo 9. La Dirección de la Biblioteca Nacional de E"
     ]
   ],
   "bibliografico": [
@@ -2059,6 +2893,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-127",
       "Artículo 127. Cultura."
+    ],
+    [
+      "BOE-A-2015-3178",
+      "title1",
+      "art-1",
+      "Artículo 1. Denominación y naturaleza."
+    ],
+    [
+      "BOE-A-2015-3178",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y funciones."
+    ],
+    [
+      "BOE-A-2015-3178",
+      "title5",
+      "art-18",
+      "Artículo 18. Contabilidad."
     ]
   ],
   "bibliograficos": [
@@ -2073,6 +2925,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-16",
       "Artículo 16. Dirección General del Instituto Geográfico"
+    ],
+    [
+      "BOE-A-2015-3178",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y funciones."
     ]
   ],
   "biometricos": [
@@ -2115,6 +2973,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-19",
       "Artículo 19. Operaciones asimiladas a las importaciones"
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-49",
+      "Artículo 49. Conceptos y definiciones."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-50-bis",
+      "Artículo 50 bis. Tipos impositivos para biocarburantes "
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-51",
+      "Artículo 51. Exenciones."
     ]
   ],
   "bingo": [
@@ -2173,6 +3049,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title11",
       "art-229",
       "Artículo 229."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title3",
+      "art-99",
+      "Artículo 99. Desarrollo de las actuaciones y procedimie"
+    ],
+    [
+      "BOE-A-2019-5089",
+      "title4",
+      "art-10",
+      "Artículo 10. Equipos de medida de las instalaciones aco"
     ]
   ],
   "biotecnologia": [
@@ -2181,6 +3069,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-71",
       "Artículo 71. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2011-15044",
+      "title4",
+      "art-18",
+      "Artículo 18. El Comité de Medicamentos de Uso Humano."
     ]
   ],
   "bim": [
@@ -2209,6 +3103,482 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-34",
       "Artículo 34. Currículos formativos."
+    ]
+  ],
+  "biologico": [
+    [
+      "BOE-A-2001-8436",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-8436",
+      "title2",
+      "art-6",
+      "Artículo 6. Vigilancia de la salud."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-97",
+      "Artículo 97. Actuaciones contaminantes prohibidas."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title4",
+      "art-27",
+      "Artículo 27. Eliminación de residuos."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title4",
+      "art-28",
+      "Artículo 28. Biorresiduos."
+    ]
+  ],
+  "bibliografia": [
+    [
+      "BOE-A-2015-3178",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y funciones."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title2",
+      "art-9",
+      "Artículo 9. Informe de los estudios sobre aditivos."
+    ]
+  ],
+  "bibliotecaria": [
+    [
+      "BOE-A-2015-3178",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y funciones."
+    ]
+  ],
+  "bibliotecarias": [
+    [
+      "BOE-A-2015-3178",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y funciones."
+    ]
+  ],
+  "bibliograficas": [
+    [
+      "BOE-A-2015-3178",
+      "title5",
+      "art-14",
+      "Artículo 14. Recursos económicos."
+    ]
+  ],
+  "bibliotecarios": [
+    [
+      "BOE-A-2023-7500",
+      "title7",
+      "art-21",
+      "Artículo 21. El patrimonio histórico, artístico y cultu"
+    ]
+  ],
+  "bicentenario": [
+    [
+      "BOE-A-2026-11397",
+      "title1",
+      "art-1",
+      "Artículo 1. Acontecimientos de excepcional interés públ"
+    ],
+    [
+      "BOE-A-2026-11397",
+      "title1",
+      "art-2",
+      "Artículo 2. Duración de los programas de apoyo."
+    ]
+  ],
+  "bidones": [
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-15",
+      "Artículo 15. Fabricación, transformación y tenencia."
+    ]
+  ],
+  "biometanol": [
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-49",
+      "Artículo 49. Conceptos y definiciones."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-50",
+      "Artículo 50. Tipos impositivos."
+    ]
+  ],
+  "biodiesel": [
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-49",
+      "Artículo 49. Conceptos y definiciones."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-50",
+      "Artículo 50. Tipos impositivos."
+    ]
+  ],
+  "biocombustibles": [
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-49",
+      "Artículo 49. Conceptos y definiciones."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-50-bis",
+      "Artículo 50 bis. Tipos impositivos para biocarburantes "
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-51",
+      "Artículo 51. Exenciones."
+    ]
+  ],
+  "bioetanol": [
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-49",
+      "Artículo 49. Conceptos y definiciones."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-50",
+      "Artículo 50. Tipos impositivos."
+    ]
+  ],
+  "biogas": [
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-50",
+      "Artículo 50. Tipos impositivos."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-51",
+      "Artículo 51. Exenciones."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title4",
+      "art-28",
+      "Artículo 28. Biorresiduos."
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-40",
+      "Artículo 40. Cálculo de los precios de combustible."
+    ]
+  ],
+  "biodegradable": [
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-50",
+      "Artículo 50. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "biocarburante": [
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-50",
+      "Artículo 50. Tipos impositivos."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-50-bis",
+      "Artículo 50 bis. Tipos impositivos para biocarburantes "
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-51",
+      "Artículo 51. Exenciones."
+    ]
+  ],
+  "bituminosas": [
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-50",
+      "Artículo 50. Tipos impositivos."
+    ]
+  ],
+  "biocombustible": [
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-50-bis",
+      "Artículo 50 bis. Tipos impositivos para biocarburantes "
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-51",
+      "Artículo 51. Exenciones."
+    ]
+  ],
+  "bisexuales": [
+    [
+      "BOE-A-2000-323",
+      "title2",
+      "art-11-ter",
+      "Artículo 11 ter. Legitimación para la defensa del derec"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title2",
+      "art-15-quater",
+      "Artículo 15 quater. Publicidad e intervención en proces"
+    ]
+  ],
+  "bilateralmente": [
+    [
+      "BOE-A-2000-323",
+      "title2",
+      "art-22",
+      "Artículo 22. Terminación del proceso por satisfacción e"
+    ]
+  ],
+  "bimestral": [
+    [
+      "BOE-A-2026-3212",
+      "title4",
+      "art-43",
+      "Artículo 43. Condiciones de lectura."
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title4",
+      "art-44",
+      "Artículo 44. Condiciones de facturación de peajes y car"
+    ]
+  ],
+  "bimestre": [
+    [
+      "BOE-A-2026-3212",
+      "title4",
+      "art-43",
+      "Artículo 43. Condiciones de lectura."
+    ]
+  ],
+  "biotecnologias": [
+    [
+      "BOE-A-2026-24437",
+      "title1",
+      "art-2",
+      "Artículo 2. Líneas de investigación vinculadas a la sob"
+    ]
+  ],
+  "biodegradabilidad": [
+    [
+      "BOE-A-2017-6585",
+      "title2",
+      "art-19",
+      "Artículo 19. Presentación de los productos del tabaco."
+    ]
+  ],
+  "bifurcaciones": [
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-20",
+      "Artículo 20. Paquete de acceso mínimo a la infraestruct"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title6",
+      "art-97",
+      "Artículo 97. Cánones de acceso mínimo a las líneas ferr"
+    ]
+  ],
+  "bioestabilizado": [
+    [
+      "BOE-A-2022-5809",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title4",
+      "art-28",
+      "Artículo 28. Biorresiduos."
+    ]
+  ],
+  "biorresiduo": [
+    [
+      "BOE-A-2022-5809",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "biodegradables": [
+    [
+      "BOE-A-2022-5809",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "biorresiduos": [
+    [
+      "BOE-A-2022-5809",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title4",
+      "art-25",
+      "Artículo 25. Recogida separada de residuos para su valo"
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title4",
+      "art-26",
+      "Artículo 26. Objetivos de preparación para la reutiliza"
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title4",
+      "art-28",
+      "Artículo 28. Biorresiduos."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title7",
+      "art-65",
+      "Artículo 65. Obligaciones de información."
+    ]
+  ],
+  "bisfenol": [
+    [
+      "BOE-A-2022-5809",
+      "title3",
+      "art-18",
+      "Artículo 18. Medidas de prevención."
+    ]
+  ],
+  "biometano": [
+    [
+      "BOE-A-2022-5809",
+      "title4",
+      "art-28",
+      "Artículo 28. Biorresiduos."
+    ]
+  ],
+  "biodegradacion": [
+    [
+      "BOE-A-2022-5809",
+      "title4",
+      "art-28",
+      "Artículo 28. Biorresiduos."
+    ]
+  ],
+  "bioproteccion": [
+    [
+      "BOE-A-2017-6586",
+      "title3",
+      "art-50",
+      "Artículo 50. Formación básica en Veterinaria."
+    ]
+  ],
+  "bisiesto": [
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-22",
+      "Artículo 22. Retribución por costes fijos."
+    ]
+  ],
+  "biocidas": [
+    [
+      "BOE-A-2011-15044",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias de la Agencia Española de Medi"
+    ],
+    [
+      "BOE-A-2011-15044",
+      "title4",
+      "art-35",
+      "Artículo 35. El Departamento de Productos Sanitarios."
+    ]
+  ],
+  "biomedica": [
+    [
+      "BOE-A-2011-15044",
+      "title4",
+      "art-35-bis",
+      "Artículo 35 bis. El Centro Nacional de Certificación de"
+    ]
+  ],
+  "bilingue": [
+    [
+      "BOE-A-2023-16889",
+      "title4",
+      "art-137",
+      "Artículo 137. Acreditaciones, certificados y titulacion"
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title9",
+      "art-215",
+      "Artículo 215. Ofertas bilingües."
+    ]
+  ],
+  "bilingues": [
+    [
+      "BOE-A-2023-16889",
+      "title9",
+      "art-215",
+      "Artículo 215. Ofertas bilingües."
     ]
   ]
 };

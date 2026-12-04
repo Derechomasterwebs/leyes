@@ -79,6 +79,42 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title21",
       "art-459",
       "Artículo 459."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title4",
+      "art-98",
+      "Artículo 98. Base liquidable."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-283-bis",
+      "Artículo 283 bis a). Exhibición de las pruebas en proce"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-296",
+      "Artículo 296. Custodia de los materiales de las actuaci"
+    ],
+    [
+      "BOE-A-2017-1679",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-24928",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title3",
+      "art-18",
+      "Artículo 18. Medidas de prevención."
     ]
   ],
   "pieza": [
@@ -111,6 +147,30 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title21",
       "art-446",
       "Artículo 446."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title5",
+      "art-115",
+      "Artículo 115. Recusación. Competencia para instruir y r"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title9",
+      "art-247",
+      "Artículo 247. Respeto a las reglas de la buena fe proce"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title13",
+      "art-489",
+      "Artículo 489. Sustanciación y decisión de los recursos "
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-591",
+      "Artículo 591. Deber de colaboración."
     ]
   ],
   "piensos": [
@@ -119,6 +179,30 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-3",
       "Artículo 3. Denominación de venta."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-78",
+      "Artículo 78. Naturaleza y hecho imponible."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title3",
+      "art-19",
+      "Artículo 19. Reducción de residuos alimentarios."
+    ],
+    [
+      "BOE-A-2011-2705",
+      "title3",
+      "art-8",
+      "Artículo 8. Condiciones para la aceptación."
     ]
   ],
   "pienso": [
@@ -127,6 +211,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-3",
       "Artículo 3. Denominación de venta."
+    ],
+    [
+      "BOE-A-2011-2705",
+      "title3",
+      "art-8",
+      "Artículo 8. Condiciones para la aceptación."
     ]
   ],
   "pierda": [
@@ -147,6 +237,42 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title13",
       "art-200",
       "Artículo 200. Causas comunes de la extinción de la auto"
+    ],
+    [
+      "BOE-A-2000-12139",
+      "title4",
+      "art-9",
+      "Artículo 9. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2000-11121",
+      "title2",
+      "art-3",
+      "Artículo 3. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-267",
+      "Artículo 267. Situación legal de desempleo."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-270",
+      "Artículo 270. Cuantía de la prestación por desempleo."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-282",
+      "Artículo 282. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-18",
+      "Artículo 18. Definición del régimen retributivo adicion"
     ]
   ],
   "pierdan": [
@@ -167,6 +293,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-87",
       "Artículo 87. Servicios especiales."
+    ],
+    [
+      "BOE-A-2000-12140",
+      "title4",
+      "art-8",
+      "Artículo 8. Baja, mantenimiento facultativo y suspensió"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-262",
+      "Artículo 262. Objeto de la protección."
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title2",
+      "art-12-ter",
+      "Artículo 12 ter. Comunidades ciudadanas de energía."
     ]
   ],
   "piden": [
@@ -175,6 +319,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-50",
       "Artículo 50. Fomento y difusión del catalán."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-252",
+      "Artículo 252. Reglas especiales en casos de procesos co"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-266",
+      "Artículo 266. Documentos exigidos en casos especiales."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title18",
+      "art-538",
+      "Artículo 538. Partes y sujetos de la ejecución forzosa."
     ]
   ],
   "piscicolas": [
@@ -197,6 +359,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-7",
       "Artículo 7. Titularidad de los bienes."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title3",
+      "art-20",
+      "Artículo 20. Hecho imponible."
     ]
   ],
   "pignoraticios": [
@@ -257,6 +425,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title24",
       "art-491",
       "Artículo 491."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de los ingredientes y aditivos."
+    ],
+    [
+      "BOE-A-2010-44",
+      "title1",
+      "art-8",
+      "Artículo 8. Pérdida de la condición de miembro."
     ]
   ],
   "pignoracion": [
@@ -325,6 +505,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title10",
       "art-136",
       "Artículo 136. Concepto de bienes usados, objetos de art"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-334",
+      "Artículo 334. Valor probatorio de las copias reprográfi"
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title8",
+      "art-73",
+      "Artículo 73. Supuestos de no sujeción."
     ]
   ],
   "pintados": [
@@ -347,6 +545,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title9",
       "art-95",
       "Artículo 95. Limitaciones del derecho a deducir."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title3",
+      "art-66",
+      "Artículo 66. Exenciones, devoluciones y reducciones."
     ]
   ],
   "piedras": [
@@ -361,6 +565,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title10",
       "art-136",
       "Artículo 136. Concepto de bienes usados, objetos de art"
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title3",
+      "art-169",
+      "Artículo 169. Práctica del embargo de bienes y derechos"
     ]
   ],
   "pinos": [
@@ -397,6 +607,102 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-73",
       "Artículo 73."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title3",
+      "art-52",
+      "Artículo 52. Competencia territorial en casos especiale"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title4",
+      "art-88",
+      "Artículo 88. Efecto no suspensivo de la solicitud o del"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title4",
+      "art-96",
+      "Artículo 96. Acumulación de más de dos procesos. Requer"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-228",
+      "Artículo 228. Incidente excepcional de nulidad de actua"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title8",
+      "art-242",
+      "Artículo 242. Solicitud de tasación de costas."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-252",
+      "Artículo 252. Reglas especiales en casos de procesos co"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title11",
+      "art-399",
+      "Artículo 399. La demanda y su contenido."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title11",
+      "art-400",
+      "Artículo 400. Preclusión de la alegación de hechos y fu"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title12",
+      "art-437",
+      "Artículo 437. Forma de la demanda. Acumulación objetiva"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title12",
+      "art-447",
+      "Artículo 447. Sentencia. Ausencia de cosa juzgada en ca"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title18",
+      "art-566",
+      "Artículo 566. Suspensión, sobreseimiento y reanudación "
+    ],
+    [
+      "BOE-A-2000-323",
+      "title21",
+      "art-733",
+      "Artículo 733. Audiencia al demandado. Excepciones."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-750",
+      "Artículo 750. Representación y defensa de las partes."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-766",
+      "Artículo 766. Legitimación pasiva."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-778-ter",
+      "Artículo 778 ter. Entrada en domicilios y restantes lug"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title23",
+      "art-796",
+      "Artículo 796. Cesación de la intervención judicial de l"
     ]
   ],
   "pidieren": [
@@ -405,6 +711,628 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title11",
       "art-252",
       "Artículo 252."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-195",
+      "Artículo 195. Información de los Magistrados sobre el c"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title23",
+      "art-788",
+      "Artículo 788. Entrega de los bienes adjudicados a cada "
+    ]
+  ],
+  "pignoraticia": [
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-36-quater",
+      "Artículo 36 quáter. Garantías orientadas a mitigar el r"
+    ]
+  ],
+  "piensa": [
+    [
+      "BOE-A-1988-18764",
+      "title5",
+      "art-71",
+      "Artículo 71. Actuación transfronteriza de las empresas "
+    ]
+  ],
+  "pia": [
+    [
+      "BOE-A-1993-25359",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ]
+  ],
+  "pirineos": [
+    [
+      "BOE-A-2023-7500",
+      "title8",
+      "art-24",
+      "Artículo 24. Estrategia de Internacionalización del Sis"
+    ]
+  ],
+  "piscicola": [
+    [
+      "BOE-A-2001-14276",
+      "title5",
+      "art-42",
+      "Artículo 42. Contenido de los planes hidrológicos de cu"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-50",
+      "Artículo 50. Usos comunes."
+    ]
+  ],
+  "piedra": [
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-47",
+      "Artículo 47. Obligaciones de los predios inferiores."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title4",
+      "art-30",
+      "Artículo 30. Residuos de construcción y demolición."
+    ]
+  ],
+  "piezometros": [
+    [
+      "BOE-A-2001-14276",
+      "title10",
+      "art-122",
+      "Artículo 122. Concepto de obra hidráulica."
+    ]
+  ],
+  "pib": [
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-121",
+      "Artículo 121. Disposición de activos del Fondo."
+    ],
+    [
+      "BOE-A-2014-3520",
+      "title2",
+      "art-10",
+      "Artículo 10. Pleno."
+    ]
+  ],
+  "piscinas": [
+    [
+      "BOE-A-2004-4214",
+      "title3",
+      "art-20",
+      "Artículo 20. Hecho imponible."
+    ]
+  ],
+  "pivat": [
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-116",
+      "Artículo 116. Alcance de la cesión y punto de conexión "
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title5",
+      "art-138",
+      "Artículo 138. Alcance de la cesión y punto de conexión "
+    ]
+  ],
+  "piiee": [
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-117",
+      "Artículo 117. Alcance de la cesión y punto de conexión "
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-120",
+      "Artículo 120. Regla para determinar la participación en"
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title5",
+      "art-139",
+      "Artículo 139. Alcance de la cesión y punto de conexión "
+    ]
+  ],
+  "piva2004m": [
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-120",
+      "Artículo 120. Regla para determinar la participación en"
+    ]
+  ],
+  "pie2003m": [
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-120",
+      "Artículo 120. Regla para determinar la participación en"
+    ]
+  ],
+  "pie2004m": [
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-120",
+      "Artículo 120. Regla para determinar la participación en"
+    ]
+  ],
+  "pirpf2004m": [
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-120",
+      "Artículo 120. Regla para determinar la participación en"
+    ]
+  ],
+  "pie2003": [
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-123",
+      "Artículo 123. Determinación del importe total de la par"
+    ]
+  ],
+  "pie2004": [
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-123",
+      "Artículo 123. Determinación del importe total de la par"
+    ]
+  ],
+  "piet": [
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-123",
+      "Artículo 123. Determinación del importe total de la par"
+    ]
+  ],
+  "picadura": [
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-19",
+      "Artículo 19. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-56",
+      "Artículo 56. Ambito objetivo."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-59",
+      "Artículo 59. Conceptos y definiciones."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-60",
+      "Artículo 60. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de los ingredientes y aditivos."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de comunicación en relación co"
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title2",
+      "art-8",
+      "Artículo 8. Estudios adicionales sobre aditivos."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title2",
+      "art-9",
+      "Artículo 9. Informe de los estudios sobre aditivos."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title2",
+      "art-14",
+      "Artículo 14. Características de la impresión de las adv"
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title2",
+      "art-15",
+      "Artículo 15. Advertencia general y mensaje informativo "
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title2",
+      "art-17",
+      "Artículo 17. Etiquetado de los productos del tabaco par"
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title2",
+      "art-20",
+      "Artículo 20. Aspecto y contenido de las unidades de env"
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title2",
+      "art-21",
+      "Artículo 21. Trazabilidad de los productos del tabaco."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title2",
+      "art-22",
+      "Artículo 22. Medida de seguridad de los productos del t"
+    ]
+  ],
+  "piloto": [
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-51",
+      "Artículo 51. Exenciones."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-52",
+      "Artículo 52. Devoluciones."
+    ],
+    [
+      "BOE-A-2026-2553",
+      "title4",
+      "art-24",
+      "Artículo 24. Estructura básica."
+    ]
+  ],
+  "pie": [
+    [
+      "BOE-A-1992-28741",
+      "title3",
+      "art-70",
+      "Artículo 70. Tipo impositivo."
+    ],
+    [
+      "BOE-A-2011-2705",
+      "title6",
+      "art-55",
+      "Artículo 55. Aprobación."
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title2",
+      "art-12-bis",
+      "Artículo 12 bis. Comunidades de energías renovables."
+    ]
+  ],
+  "pilas": [
+    [
+      "BOE-A-1992-28741",
+      "title4",
+      "art-94",
+      "Artículo 94. Exenciones."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title3",
+      "art-18",
+      "Artículo 18. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title5",
+      "art-43",
+      "Artículo 43. Alcance de la contribución financiera de l"
+    ]
+  ],
+  "pidan": [
+    [
+      "BOE-A-2000-323",
+      "title3",
+      "art-42",
+      "Artículo 42. Cuestiones prejudiciales no penales."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-249",
+      "Artículo 249. Ámbito del juicio ordinario."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-364",
+      "Artículo 364. Declaración domiciliaria del testigo."
+    ]
+  ],
+  "pide": [
+    [
+      "BOE-A-2000-323",
+      "title4",
+      "art-81",
+      "Artículo 81. Solicitud de la acumulación de procesos."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-283-bis",
+      "Artículo 283 bis a). Exhibición de las pruebas en proce"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-573",
+      "Artículo 573. Documentos que han de acompañarse a la de"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-574",
+      "Artículo 574. Ejecución en casos de intereses variables"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title21",
+      "art-730",
+      "Artículo 730. Momentos para solicitar las medidas caute"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title24",
+      "art-815",
+      "Artículo 815. Admisión de la petición y requerimiento d"
+    ]
+  ],
+  "pidiera": [
+    [
+      "BOE-A-2000-323",
+      "title4",
+      "art-97",
+      "Artículo 97. Prohibición de un segundo incidente de acu"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-778",
+      "Artículo 778. Eficacia civil de resoluciones de los tri"
+    ]
+  ],
+  "pignorados": [
+    [
+      "BOE-A-2000-323",
+      "title4",
+      "art-98",
+      "Artículo 98. Casos en que corresponde la acumulación de"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title18",
+      "art-545",
+      "Artículo 545. Tribunal competente. Forma de las resoluc"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title18",
+      "art-568",
+      "Artículo 568. Suspensión en caso de situaciones concurs"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-579",
+      "Artículo 579. Ejecución dineraria en casos de bienes es"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-640",
+      "Artículo 640. Convenio de realización aprobado por el l"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-681",
+      "Artículo 681. Procedimiento para exigir el pago de deud"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-682",
+      "Artículo 682. Ámbito del presente capítulo."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-684",
+      "Artículo 684. Competencia."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-687",
+      "Artículo 687. Depósito de los vehículos de motor hipote"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-694",
+      "Artículo 694. Realización de los bienes pignorados."
+    ]
+  ],
+  "pidiere": [
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-179",
+      "Artículo 179. Impulso procesal y suspensión del proceso"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-188",
+      "Artículo 188. Suspensión de las vistas u otros actos pr"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title14",
+      "art-507",
+      "Artículo 507. Sustanciación del procedimiento tras la s"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title18",
+      "art-550",
+      "Artículo 550. Documentos que han de acompañar a la dema"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-578",
+      "Artículo 578. Vencimiento de nuevos plazos o de la tota"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title23",
+      "art-799",
+      "Artículo 799. Rendición periódica de cuentas."
+    ]
+  ],
+  "pidiendose": [
+    [
+      "BOE-A-2000-323",
+      "title8",
+      "art-246",
+      "Artículo 246. Tramitación y decisión de la impugnación."
+    ]
+  ],
+  "pidieran": [
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-690",
+      "Artículo 690. Administración de la finca o bien hipotec"
+    ]
+  ],
+  "piso": [
+    [
+      "BOE-A-2000-323",
+      "title24",
+      "art-815",
+      "Artículo 815. Admisión de la petición y requerimiento d"
+    ]
+  ],
+  "pii": [
+    [
+      "BOE-A-2000-24019",
+      "title6",
+      "art-100",
+      "Artículo 100. Definiciones."
+    ]
+  ],
+  "pilotajes": [
+    [
+      "BOE-A-2000-24019",
+      "title7",
+      "art-131",
+      "Artículo 131. Condicionados y aprobación de proyecto."
+    ]
+  ],
+  "pid": [
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido preceptivo de la solicitud."
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-17",
+      "Artículo 17. Documentación e información que debe acomp"
+    ]
+  ],
+  "pista": [
+    [
+      "BOE-A-2010-4132",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de instalaciones comunes a todos"
+    ]
+  ],
+  "pipa": [
+    [
+      "BOE-A-2017-6585",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title2",
+      "art-17",
+      "Artículo 17. Etiquetado de los productos del tabaco par"
+    ]
+  ],
+  "piquera": [
+    [
+      "BOE-A-2015-10440",
+      "title6",
+      "art-98",
+      "Artículo 98. Cánones por la utilización de instalacione"
+    ]
+  ],
+  "pictogramas": [
+    [
+      "BOE-A-2022-5809",
+      "title4",
+      "art-21",
+      "Artículo 21. Obligaciones del productor inicial u otro "
+    ]
+  ],
+  "pictograma": [
+    [
+      "BOE-A-2022-5809",
+      "title4",
+      "art-21",
+      "Artículo 21. Obligaciones del productor inicial u otro "
     ]
   ]
 };

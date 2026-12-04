@@ -55,6 +55,54 @@ window.BOE_SEARCH_SHARDS["um"] = {
       "title10",
       "art-328",
       "Artículo 328. Junta Consultiva de Contratación Pública "
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title8",
+      "art-112-bis",
+      "Artículo 112 bis. Canon por utilización de las aguas co"
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title6",
+      "art-104",
+      "Artículo 104. Cumplimiento de la calidad de suministro "
+    ],
+    [
+      "BOE-A-2007-19744",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias de las Administraciones públic"
+    ],
+    [
+      "BOE-A-2007-19744",
+      "title1",
+      "art-8",
+      "Artículo 8. Información al público."
+    ],
+    [
+      "BOE-A-2007-19744",
+      "title4",
+      "art-16",
+      "Artículo 16. Planes y programas para la protección de l"
+    ],
+    [
+      "BOE-A-2026-24437",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas en materia de contratación."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title6",
+      "art-97",
+      "Artículo 97. Cánones de acceso mínimo a las líneas ferr"
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title8",
+      "art-87",
+      "Artículo 87. Conceptos y definiciones."
     ]
   ],
   "umbral": [
@@ -123,6 +171,24 @@ window.BOE_SEARCH_SHARDS["um"] = {
       "title3",
       "art-60",
       "Artículo 60. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-72",
+      "Artículo 72. Tipo de gravamen. Recargo por inmuebles ur"
+    ],
+    [
+      "BOE-A-2007-19744",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title8",
+      "art-45",
+      "Artículo 45. Consumidores vulnerables."
     ]
   ],
   "umts": [

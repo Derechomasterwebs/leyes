@@ -307,6 +307,78 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title9",
+      "art-32",
+      "Artículo 32. Becas y ayudas al estudio."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title7",
+      "art-158",
+      "Artículo 158. Financiación."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-3",
+      "Artículo 3. Ambito territorial interno."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-4",
+      "Artículo 4. Conceptos y definiciones."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-21",
+      "Artículo 21. Exenciones."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-23",
+      "Artículo 23. Disposiciones particulares en relación con"
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-58",
+      "Artículo 58. Base imponible."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-60",
+      "Artículo 60. Tipos impositivos."
+    ],
+    [
+      "BOE-A-1998-10407",
+      "title1",
+      "art-1",
+      "Artículo 1. Liberalización del mercado de tabacos."
+    ],
+    [
+      "BOE-A-1998-10407",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de la importación y distri"
+    ],
+    [
+      "BOE-A-1998-10407",
+      "title1",
+      "art-4",
+      "Artículo 4. Del comercio al por menor de labores de tab"
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title6",
+      "art-34",
+      "Artículo 34. Red de transporte de energía eléctrica."
     ]
   ],
   "isquiopubiana": [
@@ -329,6 +401,18 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title11",
       "art-166-ter",
       "Artículo 166 ter. Definiciones."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-48",
+      "Artículo 48. Base imponible."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title2",
+      "art-4",
+      "Artículo 4. Régimen de emisiones."
     ]
   ],
   "isla": [
@@ -385,6 +469,18 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title3",
       "art-41",
       "Artículo 41."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-4",
+      "Artículo 4. Conceptos y definiciones."
     ]
   ],
   "islenos": [
@@ -407,6 +503,44 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title2",
       "art-11",
       "Artículo 11. Comunidades isleñas fuera del territorio."
+    ]
+  ],
+  "isin": [
+    [
+      "BOE-A-1988-18764",
+      "title1",
+      "art-12-bis",
+      "Artículo 12 bis. Traslado de valores y regla de la pror"
+    ]
+  ],
+  "israelitas": [
+    [
+      "BOE-A-1993-25359",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ]
+  ],
+  "islamica": [
+    [
+      "BOE-A-1993-25359",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ]
+  ],
+  "isfas": [
+    [
+      "BOE-A-2000-11121",
+      "title3",
+      "art-4",
+      "Artículo 4. Funciones y adscripción."
+    ],
+    [
+      "BOE-A-2000-11121",
+      "title6",
+      "art-23",
+      "Artículo 23. Régimen de las prestaciones."
     ]
   ]
 };

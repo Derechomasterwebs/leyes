@@ -39,6 +39,32 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title8",
       "art-127",
       "Artículo 127. Requisitos específicos."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-182",
+      "Artículo 182. Prestación económica"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-282",
+      "Artículo 282. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title12",
+      "art-441",
+      "Artículo 441. Casos especiales en la tramitación inicia"
+    ]
+  ],
+  "ipeem": [
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-5",
+      "Artículo 5. Planificación de infraestructuras ferroviar"
     ]
   ]
 };

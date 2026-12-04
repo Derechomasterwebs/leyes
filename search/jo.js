@@ -319,6 +319,258 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title7",
       "art-94",
       "Artículo 94."
+    ],
+    [
+      "BOE-A-2001-8436",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-85",
+      "Artículo 85. Facultades de la Comisión Nacional del Mer"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-75",
+      "Artículo 75. Régimen de dedicación."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-78",
+      "Artículo 78. Profesoras y Profesores Ayudantes Doctoras"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-7",
+      "Artículo 7. Extensión del campo de aplicación."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-147",
+      "Artículo 147. Base de cotización."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-153-bis",
+      "Artículo 153 bis. Cotización en los supuestos de reducc"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-182",
+      "Artículo 182. Prestación económica"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-183",
+      "Artículo 183. Situación protegida."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-185",
+      "Artículo 185. Prestación económica."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-190",
+      "Artículo 190. Situación protegida."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-191",
+      "Artículo 191. Beneficiarios."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-192",
+      "Artículo 192. Prestación económica."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-214",
+      "Artículo 214. Pensión de jubilación activa."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-215",
+      "Artículo 215. Jubilación parcial."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-237",
+      "Artículo 237. Prestación familiar en su modalidad contr"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-247",
+      "Artículo 247. Cómputo de los periodos de cotización."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-254",
+      "Artículo 254. Afiliación, altas, bajas y variaciones de"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-255",
+      "Artículo 255. Cotización."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-262",
+      "Artículo 262. Objeto de la protección."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-263",
+      "Artículo 263. Niveles de protección."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-266",
+      "Artículo 266. Requisitos para el nacimiento del derecho"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-267",
+      "Artículo 267. Situación legal de desempleo."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-269",
+      "Artículo 269. Duración de la prestación por desempleo."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-270",
+      "Artículo 270. Cuantía de la prestación por desempleo."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-271",
+      "Artículo 271. Suspensión del derecho."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-273",
+      "Artículo 273. Cotización durante la situación de desemp"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-274",
+      "Artículo 274. Beneficiarios del subsidio por desempleo."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-278",
+      "Artículo 278. Cuantía del subsidio."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-280",
+      "Artículo 280. Beneficiarios del subsidio por desempleo "
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-282",
+      "Artículo 282. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-289",
+      "Artículo 289. Cotización durante la percepción de las p"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-298",
+      "Artículo 298. Obligaciones de los empresarios."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title5",
+      "art-318",
+      "Artículo 318. Normas aplicables."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title6",
+      "art-331",
+      "Artículo 331. Situación legal de cese de actividad."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title6",
+      "art-337",
+      "Artículo 337. Solicitud y nacimiento del derecho a la p"
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title3",
+      "art-152",
+      "Artículo 152. Horario de las actuaciones inspectoras."
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title10",
+      "art-61",
+      "Artículo 61. Facultades de inspección."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title5",
+      "art-156",
+      "Artículo 156. Formalización de los periodos de formació"
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title6",
+      "art-165",
+      "Artículo 165. Requisitos."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title6",
+      "art-167",
+      "Artículo 167. Condiciones específicas del profesorado."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title6",
+      "art-171",
+      "Artículo 171. Experto o experta senior de empresa."
     ]
   ],
   "jovenes": [
@@ -393,6 +645,162 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title3",
       "art-72",
       "Artículo 72. Objetivos en materia de formación profesio"
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title5",
+      "art-13",
+      "Artículo 13. Desarrollo de proyectos para la investigac"
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones de presentación de estudios d"
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title2",
+      "art-23",
+      "Artículo 23. Obligaciones de comunicación en relación c"
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title3",
+      "art-27",
+      "Artículo 27. Otras obligaciones de comunicación."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title3",
+      "art-30",
+      "Artículo 30. Etiquetado, envasado y diseño del producto"
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title6",
+      "art-53",
+      "Artículo 53. Requisitos de etiquetado y envasado."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title6",
+      "art-56",
+      "Artículo 56. Requisitos de etiquetado y envasado."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title6",
+      "art-61",
+      "Artículo 61. Medidas de concienciación."
+    ],
+    [
+      "BOE-A-2008-2825",
+      "title5",
+      "art-11",
+      "Artículo 11. Elección y nombramiento de los consejeros."
+    ],
+    [
+      "BOE-A-2008-2825",
+      "title6",
+      "art-16",
+      "Artículo 16. Funcionamiento básico del Consejo."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades del Sistema de Formación Profes"
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title1",
+      "art-3",
+      "Artículo 3. Función y objetivos generales del Sistema d"
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title2",
+      "art-21",
+      "Artículo 21. Competencias de planificación y programaci"
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title2",
+      "art-22",
+      "Artículo 22. Programación de la oferta."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title2",
+      "art-23",
+      "Artículo 23. Coordinación de la oferta."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title2",
+      "art-33",
+      "Artículo 33. Destinatarios."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title2",
+      "art-38",
+      "Artículo 38. Participación de la administración local y"
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title3",
+      "art-67",
+      "Artículo 67. Ordenación."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title3",
+      "art-86",
+      "Artículo 86. Duración."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title3",
+      "art-89",
+      "Artículo 89. Perfil de destinatarios."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title3",
+      "art-90",
+      "Artículo 90. Acceso."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title8",
+      "art-190",
+      "Artículo 190. Contenido y momentos de la orientación pr"
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title8",
+      "art-194",
+      "Artículo 194. Estrategia de orientación."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title9",
+      "art-196",
+      "Artículo 196. Modelo de centro del Sistema de Formación"
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title9",
+      "art-206",
+      "Artículo 206. Centros de segunda oportunidad en el Sist"
     ]
   ],
   "jornadas": [
@@ -455,6 +863,66 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title4",
       "art-49",
       "Artículo 49. Permisos por motivos de conciliación de la"
+    ],
+    [
+      "BOE-A-2015-3178",
+      "title5",
+      "art-14",
+      "Artículo 14. Recursos económicos."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-253",
+      "Artículo 253. Reglas de inclusión."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-255",
+      "Artículo 255. Cotización."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-262",
+      "Artículo 262. Objeto de la protección."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-274",
+      "Artículo 274. Beneficiarios del subsidio por desempleo."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-287",
+      "Artículo 287. Protección por desempleo de los trabajado"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-288",
+      "Artículo 288. Protección por desempleo de los trabajado"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title5",
+      "art-324",
+      "Artículo 324. Reglas de inclusión."
+    ],
+    [
+      "BOE-A-2011-15044",
+      "title4",
+      "art-27",
+      "Artículo 27. El Comité Técnico de Inspección."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title2",
+      "art-31",
+      "Artículo 31. Formato de las ofertas en modalidad modula"
     ]
   ],
   "joven": [
@@ -477,6 +945,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title9",
       "art-96",
       "Artículo 96. Exclusiones y restricciones del derecho a "
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-592",
+      "Artículo 592. Orden en los embargos. Embargo de empresa"
     ]
   ],
   "joyeria": [
@@ -485,6 +959,54 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title10",
       "art-136",
       "Artículo 136. Concepto de bienes usados, objetos de art"
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title3",
+      "art-169",
+      "Artículo 169. Práctica del embargo de bienes y derechos"
+    ]
+  ],
+  "josep": [
+    [
+      "BOE-A-2026-11397",
+      "title1",
+      "art-1",
+      "Artículo 1. Acontecimientos de excepcional interés públ"
+    ],
+    [
+      "BOE-A-2026-11397",
+      "title1",
+      "art-2",
+      "Artículo 2. Duración de los programas de apoyo."
+    ]
+  ],
+  "jose": [
+    [
+      "BOE-A-2026-11397",
+      "title1",
+      "art-1",
+      "Artículo 1. Acontecimientos de excepcional interés públ"
+    ],
+    [
+      "BOE-A-2026-11397",
+      "title1",
+      "art-2",
+      "Artículo 2. Duración de los programas de apoyo."
+    ]
+  ],
+  "jornales": [
+    [
+      "BOE-A-2015-11724",
+      "title5",
+      "art-324",
+      "Artículo 324. Reglas de inclusión."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-607",
+      "Artículo 607. Embargo de sueldos y pensiones."
     ]
   ]
 };

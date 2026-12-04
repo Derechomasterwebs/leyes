@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["wa"] = {
       "articulo-primero-modificacion-de-la-ley-organica-12-1995-de-",
       "Artículo primero. Modificación de la Ley Orgánica 12/19"
     ]
+  ],
+  "warrants": [
+    [
+      "BOE-A-1988-18764",
+      "title1",
+      "art-2",
+      "Artículo 2"
+    ]
   ]
 };

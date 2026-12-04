@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-21",
       "Artículo 21. Ampliación o modificación de puertos."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-51",
+      "Artículo 51. Exenciones."
     ]
   ],
   "drogas": [
@@ -51,6 +57,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title5",
       "art-88",
       "Artículo 88."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title5",
+      "art-69",
+      "Artículo 69. Régimen aplicable al personal ferroviario."
     ]
   ],
   "dramaticos": [
@@ -93,6 +105,22 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title7",
       "art-243",
       "Artículo 243. Recepción y plazo de garantía."
+    ]
+  ],
+  "dramaticas": [
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-249-quater",
+      "Artículo 249 quater. Compatibilidad de la pensión de ju"
+    ]
+  ],
+  "dramatico": [
+    [
+      "BOE-A-2009-17005",
+      "title2",
+      "art-8",
+      "Artículo 8. Enseñanzas artísticas conducentes al título"
     ]
   ]
 };

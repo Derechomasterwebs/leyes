@@ -19,6 +19,18 @@ window.BOE_SEARCH_SHARDS["kw"] = {
       "title4",
       "art-15",
       "Artículo 15. Transmisión de Certificados de Ahorro Ener"
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title6",
+      "art-105",
+      "Artículo 105. Consecuencias del incumplimiento de la ca"
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title4",
+      "art-30",
+      "Artículo 30. Contenido mínimo del contrato de suministr"
     ]
   ]
 };

@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["dh"] = {
       "art-3",
       "Artículo 3. Territorialidad."
     ]
+  ],
+  "dhe": [
+    [
+      "BOE-A-2011-2705",
+      "title5",
+      "art-31",
+      "Artículo 31. Examen técnico."
+    ]
   ]
 };

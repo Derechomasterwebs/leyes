@@ -40,5 +40,27 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "art-87",
       "Artículo 87. Ley de capitalidad."
     ]
+  ],
+  "zanjas": [
+    [
+      "BOE-A-2004-4214",
+      "title3",
+      "art-20",
+      "Artículo 20. Hecho imponible."
+    ]
+  ],
+  "zanja": [
+    [
+      "BOE-A-2000-24019",
+      "title7",
+      "art-156",
+      "Artículo 156. Determinación del justo precio y pago."
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title7",
+      "art-162",
+      "Artículo 162. Relaciones civiles."
+    ]
   ]
 };

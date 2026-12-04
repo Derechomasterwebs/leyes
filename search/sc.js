@@ -74,5 +74,13 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "art-246",
       "Artículo 246. Reconocimiento de resoluciones de expulsi"
     ]
+  ],
+  "scheme": [
+    [
+      "BOE-A-2022-5809",
+      "title3",
+      "art-18",
+      "Artículo 18. Medidas de prevención."
+    ]
   ]
 };

@@ -14,5 +14,13 @@ window.BOE_SEARCH_SHARDS["ht"] = {
       "art-11",
       "Artículo 11. Presentación de solicitudes."
     ]
+  ],
+  "http": [
+    [
+      "BOE-A-2011-2705",
+      "title5",
+      "art-23",
+      "Artículo 23. Solicitud de persona interesada."
+    ]
   ]
 };

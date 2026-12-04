@@ -1,0 +1,34 @@
+// Fragmento de índice invertido (cb).
+window.BOE_SEARCH_SHARDS = window.BOE_SEARCH_SHARDS || {};
+window.BOE_SEARCH_SHARDS["cb"] = {
+  "cbd": [
+    [
+      "BOE-A-2017-6585",
+      "title6",
+      "art-52",
+      "Artículo 52. Requisitos de calidad y seguridad."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title6",
+      "art-55",
+      "Artículo 55. Requisitos de calidad y seguridad."
+    ]
+  ],
+  "cbrl": [
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-34",
+      "Artículo 34. Retribución por costes de banda de regulac"
+    ]
+  ],
+  "cbrd": [
+    [
+      "BOE-A-2015-8646",
+      "title6",
+      "art-65",
+      "Artículo 65. Costes de banda de regulación de despacho."
+    ]
+  ]
+};

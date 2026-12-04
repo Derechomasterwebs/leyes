@@ -37,6 +37,12 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title10",
       "art-124",
       "Artículo 124. Instalaciones deportivas."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title2",
+      "art-11-ter",
+      "Artículo 11 ter. Legitimación para la defensa del derec"
     ]
   ],
   "lgtbifobia": [

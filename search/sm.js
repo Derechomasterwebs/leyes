@@ -8,5 +8,21 @@ window.BOE_SEARCH_SHARDS["sm"] = {
       "art-76",
       "Artículo 76. Medios económicos, materiales y personales"
     ]
+  ],
+  "sms": [
+    [
+      "BOE-A-2026-3212",
+      "title3",
+      "art-6",
+      "Artículo 6. Derechos del consumidor de energía eléctric"
+    ]
+  ],
+  "smjera": [
+    [
+      "BOE-A-2017-6586",
+      "title3",
+      "art-58",
+      "Artículo 58. Derechos adquiridos específicos de las mat"
+    ]
   ]
 };

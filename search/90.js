@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["90"] = {
       "art-47",
       "Artículo 47. Utilización de las nuevas tecnologías en l"
     ]
+  ],
+  "90por": [
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-60-quater",
+      "Artículo 60 quáter. Compraventas forzosas."
+    ]
   ]
 };

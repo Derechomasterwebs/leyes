@@ -70,5 +70,21 @@ window.BOE_SEARCH_SHARDS["cp"] = {
       "art-90",
       "Artículo 90. Solvencia técnica o profesional en los con"
     ]
+  ],
+  "cpasillo": [
+    [
+      "BOE-A-2015-10440",
+      "title6",
+      "art-98",
+      "Artículo 98. Cánones por la utilización de instalacione"
+    ]
+  ],
+  "cpvo": [
+    [
+      "BOE-A-2011-2705",
+      "title4",
+      "art-16",
+      "Artículo 16. Funciones de las Comisiones."
+    ]
   ]
 };
