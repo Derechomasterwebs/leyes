@@ -309,6 +309,7 @@ def actualizar_indice_busqueda(catalogo: dict[str, dict], lote_max: int = 80) ->
             meta["busquedaIndexada"] = True
             continue
 
+        articulos_md = core.leer_articulos_norma_md(carpeta)
         bloques = agrupar_articulos_en_bloques(indice["articulos"])
         art_a_bloque: dict[str, str] = {}
         for b in bloques:
@@ -318,11 +319,11 @@ def actualizar_indice_busqueda(catalogo: dict[str, dict], lote_max: int = 80) ->
         for art in indice["articulos"]:
             if art.get("derogado"):
                 continue
-            ruta_md = carpeta / f"{art['id']}.md"
-            if not ruta_md.exists():
+            texto_articulo = articulos_md.get(art["id"], "")
+            if not texto_articulo:
                 continue
 
-            texto_vigente = ruta_md.read_text(encoding="utf-8").split(core.MARCADOR_HISTORIAL, 1)[0]
+            texto_vigente = texto_articulo.split(core.MARCADOR_HISTORIAL, 1)[0]
             tokens = tokenizar_texto(texto_vigente)
             bloque_slug = art_a_bloque.get(art["id"], "title1")
             ref_doc = [id_boe, bloque_slug, art["id"], art.get("titulo", "")[:55]]
