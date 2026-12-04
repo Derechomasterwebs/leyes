@@ -121,11 +121,6 @@
     return "";
   }
 
-  /**
-   * Parsea un archivo .md completo (vigente + <!-- HISTORIAL_BOE -->) y devuelve
-   * la redacción exacta aplicable a `caseDate` ("YYYY-MM-DD") junto con su historial
-   * estrictamente anterior (ocultando cualquier reforma posterior a `caseDate`).
-   */
   function resolverVersionPorFecha(rawMd, caseDate, fechaPubNormaIso = "") {
     const [vigenteHoyRaw, historialRaw] = rawMd.split("<!-- HISTORIAL_BOE -->");
     const vigenteHoy = (vigenteHoyRaw || "").trim();
@@ -423,6 +418,16 @@
     return highlightTerms(out.join("\n"), searchTerms);
   }
 
+  function limpiarTextoPlanoParaCita(rawMd) {
+    return (rawMd || "")
+      .replace(/^#[^\n]*\n+/, "")
+      .replace(/^\|\s*[-:|\s]+\|\s*$/gm, "")
+      .replace(/\|/g, " · ")
+      .replace(/^[-*]\s+/gm, "• ")
+      .replace(/\n{3,}/g, "\n\n")
+      .trim();
+  }
+
   // -------------------------------------------------------------------------
   // Enrutador
   // -------------------------------------------------------------------------
@@ -484,7 +489,7 @@
   }
 
   // -------------------------------------------------------------------------
-  // Vista 1: Portada (Buscador con filtro de Ámbito + Favoritas Offline + Códigos Clave)
+  // Vista 1: Portada (Buscador + Favoritas Offline + Destacadas Personalizadas)
   // -------------------------------------------------------------------------
 
   async function renderHome() {
@@ -521,9 +526,19 @@
       })
       .filter((n) => cumpleFiltroFechaNorma(n));
 
-    const destacadas = CODIGOS_DESTACADOS
-      .map((id) => normas[id])
-      .filter((n) => n && cumpleFiltroFechaNorma(n));
+    let destacadas = [];
+    let tituloDestacadas = "Códigos y Leyes Fundamentales";
+    if (window.LEX_PERSONALIZER) {
+      const res = window.LEX_PERSONALIZER.getPersonalizedLaws(normas, CODIGOS_DESTACADOS, 8);
+      destacadas = res.items.filter((n) => cumpleFiltroFechaNorma(n));
+      if (res.isPersonalized) {
+        tituloDestacadas = "★ Relevantes para tu práctica y estudio";
+      }
+    } else {
+      destacadas = CODIGOS_DESTACADOS
+        .map((id) => normas[id])
+        .filter((n) => n && cumpleFiltroFechaNorma(n));
+    }
 
     const recientes = Object.values(normas)
       .filter((n) => !n.sinArticulado && cumpleFiltroAmbito(n) && cumpleFiltroFechaNorma(n))
@@ -565,7 +580,7 @@
       ` : ""}
 
       ${destacadas.length ? `
-        <h2>Códigos y Leyes Fundamentales</h2>
+        <h2>${escapeHtml(tituloDestacadas)}</h2>
         <div class="grid-cards" style="margin-bottom:32px;">
           ${destacadas.map((n) => renderLawCard(n)).join("")}
         </div>
@@ -623,7 +638,7 @@
   }
 
   // -------------------------------------------------------------------------
-  // Vista 2: Visor de Norma (con Máquina del Tiempo y Favorita Offline)
+  // Vista 2: Visor de Norma (Máquina del Tiempo + Favorita + Cita Limpia)
   // -------------------------------------------------------------------------
 
   async function renderNorma(route) {
@@ -642,6 +657,11 @@
     if (!indice || !indice.articulos) {
       reader.innerHTML = `<p>Índice vacío para ${escapeHtml(idBoe)}.</p>`;
       return;
+    }
+
+    // Registrar interacción en el motor de personalización local
+    if (window.LEX_PERSONALIZER) {
+      window.LEX_PERSONALIZER.recordInteraction(idBoe, indice, targetArt ? 1.5 : 1.0);
     }
 
     const fechaPubIso = normalizarFechaIso(indice.fechaPublicacion);
@@ -756,6 +776,9 @@
         const added = await window.LEX_PWA.toggleFavorite(indice);
         btnFav.textContent = added ? "★ Guardada offline" : "☆ Guardar offline";
         btnFav.classList.toggle("active", added);
+        if (added && window.LEX_PERSONALIZER) {
+          window.LEX_PERSONALIZER.recordInteraction(idBoe, indice, 3.0);
+        }
       };
     }
 
@@ -839,7 +862,8 @@
             </div>
             <div class="articulo-actions">
               ${citasArt.length ? `<button class="art-btn has-data btn-concordancias" data-art="${art.id}">Concordancias (${citasArt.length})</button>` : ""}
-              <button class="art-btn btn-copy-cita" data-art="${art.id}" title="Copiar cita y enlace">Citar</button>
+              <button class="art-btn btn-copy-cita" data-art="${art.id}" title="Copiar texto limpio con cita forense para escrito">Citar</button>
+              <button class="art-btn btn-copy-link" data-art="${art.id}" title="Copiar enlace directo a este artículo">Enlace</button>
             </div>
           </div>
           <div class="articulo-body">${cuerpoHtml}</div>
@@ -905,17 +929,34 @@
     chkDerogados.addEventListener("change", applyInLawFilter);
 
     container.addEventListener("click", (ev) => {
+      // Botón 1: Copiar texto limpio + cita forense listo para pegar en escrito
       const btnCopy = ev.target.closest(".btn-copy-cita");
       if (btnCopy) {
         const artId = btnCopy.dataset.art;
         const card = document.getElementById(artId);
-        const numLimpio = artId.replace(/^art-/, "");
-        const urlCompartir = `${window.location.origin}/${idBoe}/${bloqueActivo.slug}#art=${numLimpio}`;
+        const cuerpoLimpio = limpiarTextoPlanoParaCita(card.dataset.rawVigente);
         const notaFecha = STATE.caseDate ? ` [Redacción vigente a ${STATE.caseDate}]` : "";
-        const textoCita = `${card.dataset.titulo} (${indice.titulo} - ${idBoe})${notaFecha}\n${urlCompartir}\n\n${(card.dataset.rawVigente || "").replace(/^#.*\n+/, "")}`;
+        const textoCita = `${card.dataset.titulo} — ${indice.titulo} (${idBoe})${notaFecha}:\n\n«${cuerpoLimpio}»`;
         navigator.clipboard.writeText(textoCita);
+        if (window.LEX_PERSONALIZER) {
+          window.LEX_PERSONALIZER.recordInteraction(idBoe, indice, 2.0);
+        }
         btnCopy.textContent = "Copiado ✓";
         setTimeout(() => { btnCopy.textContent = "Citar"; }, 1600);
+        return;
+      }
+
+      // Botón 2: Copiar enlace directo al precepto
+      const btnLink = ev.target.closest(".btn-copy-link");
+      if (btnLink) {
+        const artId = btnLink.dataset.art;
+        const numLimpio = artId.replace(/^art-/, "");
+        const bloqueDelArt = bloques.find((b) => b.articulos.some((a) => a.id === artId)) || bloqueActivo;
+        const urlCompartir = `${window.location.origin}/${idBoe}/${bloqueDelArt.slug}#art=${numLimpio}`;
+        navigator.clipboard.writeText(urlCompartir);
+        btnLink.textContent = "URL copiada ✓";
+        setTimeout(() => { btnLink.textContent = "Enlace"; }, 1600);
+        return;
       }
 
       const btnConc = ev.target.closest(".btn-concordancias");
