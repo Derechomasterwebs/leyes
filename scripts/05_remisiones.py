@@ -2,7 +2,7 @@
 """
 Paso 5: Motor incremental de remisiones y concordancias jurídicas.
 Combina los metadatos oficiales (/analisis de la API BOE) con el análisis
-léxico de los artículos vigentes para generar leyes/remisiones.js.
+léxico de los artículos vigentes agrupados en titleN.md.
 """
 
 from __future__ import annotations
@@ -11,6 +11,7 @@ import argparse
 import re
 import sys
 import time
+import unicodedata
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -18,7 +19,6 @@ import boe_core as core
 
 LOTE_MAXIMO = 50
 
-# Alias habituales en la práctica forense española -> ID BOE oficial
 ALIAS_CODIGOS_CLASICOS = {
     "constitucion espanola": "BOE-A-1978-31229",
     "codigo civil": "BOE-A-1889-4763",
@@ -46,25 +46,18 @@ RX_ARTICULO_CITA = re.compile(
 
 
 def quitar_tildes(txt: str) -> str:
-    import unicodedata
     return "".join(
         c for c in unicodedata.normalize("NFKD", txt) if not unicodedata.combining(c)
     ).lower()
 
 
 def construir_indice_busqueda_normas(catalogo: dict[str, dict]) -> tuple[dict[str, str], dict[str, str]]:
-    """
-    Construye mapas para resolver citas textuales a idBoe:
-    1) por número/año ('39/2015' -> 'BOE-A-2015-10565')
-    2) por alias clásicos ('codigo civil' -> 'BOE-A-1889-4763')
-    """
     por_num_ano: dict[str, str] = {}
     for id_boe, meta in catalogo.items():
         titulo = meta.get("titulo", "")
         m = RX_NORMA_NUM_ANO.search(titulo)
         if m:
             clave = m.group(1)
-            # Priorizamos normas estatales o más recientes si hay colisión de número
             if clave not in por_num_ano or "estatal" in meta.get("ambito", "").lower():
                 por_num_ano[clave] = id_boe
     return por_num_ano, dict(ALIAS_CODIGOS_CLASICOS)
@@ -87,7 +80,6 @@ def resolver_destino_norma(
 
 
 def extraer_relaciones_analisis_boe(analisis: dict, catalogo_ids: set[str]) -> tuple[list[dict], list[dict]]:
-    """Extrae relaciones salientes (modifica/deroga/cita) y entrantes desde /analisis."""
     salientes: list[dict] = []
     entrantes: list[dict] = []
 
@@ -116,7 +108,6 @@ def extraer_relaciones_analisis_boe(analisis: dict, catalogo_ids: set[str]) -> t
     if posteriores:
         recolectar(posteriores, entrantes)
 
-    # Deduplicar manteniendo orden
     def dedup(lista: list[dict]) -> list[dict]:
         vistos = set()
         out = []
@@ -135,18 +126,15 @@ def extraer_citas_articulos_norma(
     por_num_ano: dict[str, str],
     alias_clasicos: dict[str, str],
 ) -> dict[str, list[dict]]:
-    """Escanea los .md vigentes de una norma y extrae las citas a otros artículos."""
     carpeta = core.LEYES_DIR / id_boe
-    if not carpeta.exists():
+    articulos_md = core.leer_articulos_norma_md(carpeta)
+    if not articulos_md:
         return {}
 
     citas_por_art: dict[str, list[dict]] = {}
 
-    for ruta_md in sorted(carpeta.glob("*.md")):
-        slug_origen = ruta_md.stem
-        contenido = ruta_md.read_text(encoding="utf-8")
+    for slug_origen, contenido in sorted(articulos_md.items()):
         texto_vigente = contenido.split(core.MARCADOR_HISTORIAL, 1)[0]
-        # Ignoramos la línea del propio título (# Artículo X)
         lineas = texto_vigente.splitlines()
         cuerpo = "\n".join(lineas[1:]) if len(lineas) > 1 else ""
         if not cuerpo:
@@ -162,7 +150,6 @@ def extraer_citas_articulos_norma(
 
             id_boe_dest = resolver_destino_norma(norma_raw, por_num_ano, alias_clasicos)
             if not id_boe_dest:
-                # Si no menciona otra norma externa, asumimos remisión interna en la misma ley
                 if norma_raw and len(norma_raw) > 12:
                     continue
                 id_boe_dest = id_boe
