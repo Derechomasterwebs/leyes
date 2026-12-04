@@ -9,6 +9,7 @@
     tablon: null,
     loadedScripts: new Set(),
     activeObserver: null,
+    mdCache: new Map(), // Caché en memoria de .md ya descargados para snippets instantáneos
   };
 
   const CODIGOS_DESTACADOS = [
@@ -39,6 +40,19 @@
       s.onerror = () => reject(new Error(`No se pudo cargar ${src}`));
       document.head.appendChild(s);
     });
+  }
+
+  async function fetchArticuloMd(rutaRelativa) {
+    if (STATE.mdCache.has(rutaRelativa)) return STATE.mdCache.get(rutaRelativa);
+    try {
+      const r = await fetch(rutaRelativa);
+      if (!r.ok) return "";
+      const txt = await r.text();
+      STATE.mdCache.set(rutaRelativa, txt);
+      return txt;
+    } catch {
+      return "";
+    }
   }
 
   async function ensureCatalogo() {
@@ -165,7 +179,7 @@
   }
 
   // -------------------------------------------------------------------------
-  // Parser ligero de Markdown + subrayado de búsqueda
+  // Parser ligero de Markdown + subrayado de búsqueda (insensible a tildes)
   // -------------------------------------------------------------------------
 
   function escapeHtml(str) {
@@ -176,14 +190,36 @@
       .replace(/"/g, "&quot;");
   }
 
-  function highlightTerm(html, term) {
-    if (!term || term.length < 2) return html;
-    const escaped = term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-    const rx = new RegExp(`(${escaped})(?![^<]*>)`, "gi");
+  function accentInsensitivePattern(term) {
+    const map = {
+      a: "[aáàäâ]",
+      e: "[eéèëê]",
+      i: "[iíìïî]",
+      o: "[oóòöô]",
+      u: "[uúùüû]",
+      n: "[nñ]",
+    };
+    const norm = term
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .toLowerCase();
+    return norm
+      .split("")
+      .map((ch) => map[ch] || ch.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"))
+      .join("");
+  }
+
+  function highlightTerms(html, terms) {
+    const list = Array.isArray(terms) ? terms : terms ? [terms] : [];
+    const valid = list.map((t) => t.trim()).filter((t) => t.length >= 2);
+    if (!valid.length) return html;
+
+    const pattern = valid.map(accentInsensitivePattern).join("|");
+    const rx = new RegExp(`(${pattern})(?![^<]*>)`, "gi");
     return html.replace(rx, "<mark>$1</mark>");
   }
 
-  function renderMarkdown(md, searchTerm = "") {
+  function renderMarkdown(md, searchTerms = []) {
     const lines = md.split(/\r?\n/);
     const out = [];
     let inList = false;
@@ -257,18 +293,20 @@
 
     flushList();
     flushTable();
-    return highlightTerm(out.join("\n"), searchTerm);
+    return highlightTerms(out.join("\n"), searchTerms);
   }
 
   // -------------------------------------------------------------------------
-  // Enrutador (History API + Anclas #art=400)
+  // Enrutador (History API + Anclas #art=400 y ?q=termino)
   // -------------------------------------------------------------------------
 
   function parseRoute() {
     const path = window.location.pathname.replace(/^\/+|\/+$/g, "");
     const hash = window.location.hash.replace(/^#/, "");
-    const params = new URLSearchParams(hash);
-    const artParam = params.get("art");
+    const hashParams = new URLSearchParams(hash);
+    const searchParams = new URLSearchParams(window.location.search);
+    const artParam = hashParams.get("art");
+    const qParam = hashParams.get("q") || searchParams.get("q") || "";
 
     if (!path) return { view: "home" };
     if (path === "tablon") return { view: "tablon" };
@@ -281,6 +319,7 @@
         idBoe: parts[0].toUpperCase(),
         subVista: (parts[1] || "").toLowerCase(),
         targetArt: artParam ? normalizeArtSlug(artParam) : null,
+        highlightQuery: qParam,
       };
     }
 
@@ -374,6 +413,11 @@
     `;
 
     bindRecentSearchButtons(reader);
+
+    const searchInput = document.getElementById("global-search");
+    if (searchInput && searchInput.value.trim()) {
+      handleGlobalSearch(searchInput.value);
+    }
   }
 
   function renderLawCard(n) {
@@ -400,7 +444,7 @@
   // -------------------------------------------------------------------------
 
   async function renderNorma(route) {
-    const { idBoe, subVista, targetArt } = route;
+    const { idBoe, subVista, targetArt, highlightQuery } = route;
     const reader = document.getElementById("reader");
     reader.innerHTML = `<p style="color:var(--text-muted);">Cargando ${escapeHtml(idBoe)}...</p>`;
 
@@ -512,6 +556,7 @@
     const container = document.getElementById("articles-container");
     const remisionesData = await ensureRemisiones();
     const remNorma = (remisionesData.normas && remisionesData.normas[idBoe]) || {};
+    const initialTerms = highlightQuery ? highlightQuery.split(/\s+/).filter((w) => w.length >= 3) : [];
 
     let renderedCount = 0;
     const BATCH_SIZE = esCompleta ? 45 : articulosVista.length;
@@ -527,9 +572,7 @@
       const slice = articulosVista.slice(renderedCount, targetEnd);
       const texts = await Promise.all(
         slice.map((art) =>
-          fetch(art.archivo)
-            .then((r) => (r.ok ? r.text() : `# ${art.titulo}\n\n(Error cargando artículo)`))
-            .catch(() => `# ${art.titulo}\n\n(Error de red)`)
+          fetchArticuloMd(art.archivo).then((t) => t || `# ${art.titulo}\n\n(Error cargando artículo)`)
         )
       );
 
@@ -564,7 +607,7 @@
               <button class="art-btn btn-copy-cita" data-art="${art.id}" title="Copiar cita y enlace">Citar</button>
             </div>
           </div>
-          <div class="articulo-body">${renderMarkdown(vigenteMd.trim())}</div>
+          <div class="articulo-body">${renderMarkdown(vigenteMd.trim(), initialTerms)}</div>
           ${historialMd ? `
             <details class="historial-details">
               <summary>📜 Ver redacciones anteriores (Historial BOE)</summary>
@@ -617,7 +660,7 @@
         const visible = (!hideDer || !isDer) && (!q || text.includes(q));
         card.style.display = visible ? "" : "none";
         if (visible) {
-          card.querySelector(".articulo-body").innerHTML = renderMarkdown(card.dataset.rawVigente, q);
+          card.querySelector(".articulo-body").innerHTML = renderMarkdown(card.dataset.rawVigente, q ? [q] : initialTerms);
         }
       });
     };
@@ -763,7 +806,7 @@
   }
 
   // -------------------------------------------------------------------------
-  // Buscador global híbrido (Normas + Índice invertido por shards + Historial)
+  // Buscador híbrido: Fuzzy Levenshtein + Shards + Extractos en vivo desde .md
   // -------------------------------------------------------------------------
 
   const SEARCH_HISTORY_KEY = "lex_search_history_v1";
@@ -804,33 +847,84 @@
       .replace(/[^a-z0-9]/g, "");
   }
 
+  function levenshtein(a, b) {
+    if (Math.abs(a.length - b.length) > 2) return 99;
+    const dp = Array.from({ length: a.length + 1 }, (_, i) => i);
+    for (let j = 1; j <= b.length; j++) {
+      let prev = dp[0];
+      dp[0] = j;
+      for (let i = 1; i <= a.length; i++) {
+        const temp = dp[i];
+        dp[i] = a[i - 1] === b[j - 1]
+          ? prev
+          : 1 + Math.min(prev, dp[i], dp[i - 1]);
+        prev = temp;
+      }
+    }
+    return dp[a.length];
+  }
+
   async function queryShardIndex(query) {
     const rawWords = query.split(/\s+/).map(normalizeSearchToken).filter((w) => w.length >= 3);
-    if (!rawWords.length) return [];
+    if (!rawWords.length) return { refs: [], effectiveTerms: [], corrections: [] };
 
     window.BOE_SEARCH_SHARDS = window.BOE_SEARCH_SHARDS || {};
     const shardsNeeded = [...new Set(rawWords.map((w) => w.slice(0, 2)))];
 
     await Promise.all(
-      shardsNeeded.map((sh) =>
-        loadScriptOnce(`search/${sh}.js`).catch(() => null)
-      )
+      shardsNeeded.map((sh) => loadScriptOnce(`search/${sh}.js`).catch(() => null))
     );
 
     const candidateSets = [];
+    const effectiveTerms = [];
+    const corrections = [];
+
     for (const w of rawWords) {
       const sh = w.slice(0, 2);
       const bucket = window.BOE_SEARCH_SHARDS[sh] || {};
       const matches = [];
+
+      // 1. Búsqueda exacta o por prefijo
       for (const [tok, refs] of Object.entries(bucket)) {
         if (tok === w || tok.startsWith(w)) {
           matches.push(...refs);
         }
       }
-      candidateSets.push(matches);
+
+      if (matches.length) {
+        effectiveTerms.push(w);
+        candidateSets.push(matches);
+        continue;
+      }
+
+      // 2. Fallback Fuzzy (corrección de erratas tipo "hipotca" -> "hipoteca")
+      const maxDist = w.length >= 8 ? 2 : 1;
+      let bestTok = "";
+      let bestDist = maxDist + 1;
+      let bestCount = -1;
+
+      for (const [tok, refs] of Object.entries(bucket)) {
+        const d = levenshtein(w, tok);
+        if (d <= maxDist && (d < bestDist || (d === bestDist && refs.length > bestCount))) {
+          bestDist = d;
+          bestTok = tok;
+          bestCount = refs.length;
+        }
+      }
+
+      if (bestTok) {
+        corrections.push({ original: w, corrected: bestTok });
+        effectiveTerms.push(bestTok);
+        candidateSets.push(bucket[bestTok]);
+      } else {
+        effectiveTerms.push(w);
+        candidateSets.push([]);
+      }
     }
 
-    if (!candidateSets.length || !candidateSets[0].length) return [];
+    if (!candidateSets.length || candidateSets.some((s) => !s.length)) {
+      return { refs: [], effectiveTerms, corrections };
+    }
 
     const scored = new Map();
     candidateSets.forEach((list, termIdx) => {
@@ -845,11 +939,64 @@
       }
     });
 
-    return [...scored.values()]
+    const refs = [...scored.values()]
       .filter((item) => item.score >= candidateSets.length)
       .sort((a, b) => b.score - a.score)
       .slice(0, 40)
       .map((item) => item.ref);
+
+    return { refs, effectiveTerms, corrections };
+  }
+
+  function extraerExtractoMd(rawMd, terms) {
+    const vigente = rawMd.split("<!-- HISTORIAL_BOE -->")[0] || "";
+    // Quitamos encabezado H1 y limpiamos marcas de tabla/lista para lectura corrida
+    const cuerpo = vigente
+      .replace(/^#[^\n]*\n+/, "")
+      .replace(/\|/g, " ")
+      .replace(/\s+/g, " ")
+      .trim();
+
+    if (!cuerpo) return "";
+
+    const cuerpoNorm = cuerpo
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .toLowerCase();
+
+    let pos = -1;
+    for (const t of terms) {
+      const idx = cuerpoNorm.indexOf(t);
+      if (idx !== -1 && (pos === -1 || idx < pos)) {
+        pos = idx;
+      }
+    }
+
+    const ventana = 240;
+    const inicio = pos > 60 ? Math.max(0, pos - 60) : 0;
+    const fin = Math.min(cuerpo.length, inicio + ventana);
+    let recorte = cuerpo.slice(inicio, fin).trim();
+    if (inicio > 0) recorte = "…" + recorte;
+    if (fin < cuerpo.length) recorte = recorte + "…";
+
+    return highlightTerms(escapeHtml(recorte), terms);
+  }
+
+  async function enriquecerConSnippets(refs, effectiveTerms, containerEl) {
+    const loteInicial = refs.slice(0, 12);
+    await Promise.all(
+      loteInicial.map(async ([idBoe, , artSlug]) => {
+        const md = await fetchArticuloMd(`leyes/${idBoe}/${artSlug}.md`);
+        const slot = containerEl.querySelector(`[data-snippet="${idBoe}::${artSlug}"]`);
+        if (!slot) return;
+        const extracto = extraerExtractoMd(md, effectiveTerms);
+        if (extracto) {
+          slot.innerHTML = extracto;
+        } else {
+          slot.remove();
+        }
+      })
+    );
   }
 
   async function handleGlobalSearch(query) {
@@ -869,14 +1016,18 @@
     const normas = Object.values(normasMap);
     const qLower = q.toLowerCase();
 
-    const lawMatches = normas
-      .filter((n) =>
-        (n.titulo || "").toLowerCase().includes(qLower) ||
-        (n.idBoe || "").toLowerCase().includes(qLower)
-      )
-      .slice(0, 18);
+    // 1. Coincidencias por título o ID de norma (soporta también errata leve si hay corrección)
+    const { refs: articleRefs, effectiveTerms, corrections } = await queryShardIndex(q);
 
-    const articleRefs = await queryShardIndex(q);
+    const terminosNorma = [qLower, ...effectiveTerms];
+    const lawMatches = normas
+      .filter((n) => {
+        const tit = (n.titulo || "").toLowerCase();
+        const id = (n.idBoe || "").toLowerCase();
+        return terminosNorma.some((t) => t.length >= 3 && (tit.includes(t) || id.includes(t)));
+      })
+      .slice(0, 12);
+
     if (lawMatches.length || articleRefs.length) {
       saveSearchHistory(q);
     }
@@ -885,12 +1036,20 @@
     if (!area) return;
 
     const history = getSearchHistory();
+    const qHighlight = encodeURIComponent(effectiveTerms.join(" ") || q);
 
     area.innerHTML = `
       ${history.length ? `
-        <div style="margin-bottom:16px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;">
+        <div style="margin-bottom:14px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;">
           <span style="font-size:0.78rem;color:var(--text-muted);">Búsquedas recientes:</span>
           ${history.map((h) => `<button type="button" class="art-btn btn-recent-search" data-q="${escapeHtml(h)}">${escapeHtml(h)}</button>`).join("")}
+        </div>
+      ` : ""}
+
+      ${corrections.length ? `
+        <div style="margin-bottom:16px;padding:10px 14px;border-radius:8px;background:var(--primary-soft);font-size:0.88rem;">
+          Mostrando resultados para <strong>${escapeHtml(corrections.map((c) => c.corrected).join(", "))}</strong>
+          (corrección automática de <em>${escapeHtml(corrections.map((c) => c.original).join(", "))}</em>).
         </div>
       ` : ""}
 
@@ -901,21 +1060,25 @@
         </div>
       ` : ""}
 
-      <h2>Artículos que contienen "${escapeHtml(q)}" (${articleRefs.length}${articleRefs.length === 40 ? "+" : ""})</h2>
+      <h2>Artículos coincidentes (${articleRefs.length}${articleRefs.length === 40 ? "+" : ""})</h2>
       ${articleRefs.length ? `
-        <div style="display:flex;flex-direction:column;gap:10px;margin-bottom:32px;">
+        <div id="article-hits-list" style="display:flex;flex-direction:column;gap:10px;margin-bottom:32px;">
           ${articleRefs.map(([idBoe, bloqueSlug, artSlug, artTitulo]) => {
             const metaNorma = normasMap[idBoe];
             const numArt = artSlug.replace(/^art-/, "");
             return `
-              <a href="/${idBoe}/${bloqueSlug}#art=${encodeURIComponent(numArt)}" class="law-card" data-link>
+              <a href="/${idBoe}/${bloqueSlug}#art=${encodeURIComponent(numArt)}&q=${qHighlight}" class="law-card" data-link>
                 <div style="display:flex;justify-content:space-between;gap:8px;align-items:center;">
                   <strong style="color:var(--primary);">${escapeHtml(artTitulo || artSlug)}</strong>
                   <span class="tag">${escapeHtml(idBoe)}</span>
                 </div>
-                <div style="font-size:0.84rem;color:var(--text-muted);">
+                <div style="font-size:0.82rem;font-weight:600;color:var(--text-muted);">
                   ${escapeHtml(metaNorma ? metaNorma.titulo : idBoe)}
                 </div>
+                <p data-snippet="${escapeHtml(idBoe)}::${escapeHtml(artSlug)}"
+                   style="margin:4px 0 0;font-family:var(--font-legal);font-size:0.9rem;color:var(--text);line-height:1.5;">
+                  Cargando extracto…
+                </p>
               </a>
             `;
           }).join("")}
@@ -924,6 +1087,11 @@
     `;
 
     bindRecentSearchButtons(area);
+
+    const hitsList = document.getElementById("article-hits-list");
+    if (hitsList && articleRefs.length) {
+      enriquecerConSnippets(articleRefs, effectiveTerms, hitsList);
+    }
   }
 
   // -------------------------------------------------------------------------
@@ -982,7 +1150,7 @@
     let debounceTimer;
     searchInput.addEventListener("input", () => {
       clearTimeout(debounceTimer);
-      debounceTimer = setTimeout(() => handleGlobalSearch(searchInput.value), 180);
+      debounceTimer = setTimeout(() => handleGlobalSearch(searchInput.value), 200);
     });
 
     document.addEventListener("keydown", (ev) => {
