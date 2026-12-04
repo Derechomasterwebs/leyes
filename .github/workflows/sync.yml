@@ -12,13 +12,10 @@ jobs:
     timeout-minutes: 25
 
     steps:
-      - name: Inicializar Git con soporte SHA-256
-        run: git init --object-format=sha256
-
-      - name: Checkout repositorio
-        uses: actions/checkout@v4
-        with:
-          clean: false
+      - name: Clonar repositorio (soporte nativo SHA-256)
+        run: |
+          git clone "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" .
+          git checkout "${{ github.ref_name }}"
 
       - name: Configurar Python
         uses: actions/setup-python@v5
