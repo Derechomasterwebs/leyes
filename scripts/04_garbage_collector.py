@@ -2,14 +2,15 @@
 """
 Paso 4: Garbage Collector.
 Purga del repositorio aquellas normas descargadas que lleven más de 5 años
-derogadas (verificando /analisis si falta fechaDerogacion) o pertenezcan a
-rangos excluidos, borrando su carpeta leyes/{idBoe}/ y limpiando referencias.
+derogadas o anuladas (consultando /id/{id}/metadatos cuando falta la fecha)
+o pertenezcan a rangos excluidos.
 """
 
 from __future__ import annotations
 
 import shutil
 import sys
+import time
 import unicodedata
 from datetime import datetime
 from pathlib import Path
@@ -71,18 +72,30 @@ def main() -> int:
             a_purgar.append((id_boe, f"rango excluido: {meta.get('rango')}"))
             continue
 
-        es_derogada = meta.get("estatusDerogacion") == "S" or meta.get("vigenciaAgotada") == "S"
-        f_der = meta.get("fechaDerogacion", "")
+        es_baja = (
+            meta.get("estatusDerogacion") == "S"
+            or meta.get("estatusAnulacion") == "S"
+            or meta.get("vigenciaAgotada") == "S"
+        )
+        f_baja = meta.get("fechaDerogacion") or meta.get("fechaAnulacion") or ""
 
-        if es_derogada and not f_der:
-            analisis = core.descargar_analisis_json(id_boe)
-            f_der = str(analisis.get("fecha_derogacion") or analisis.get("fecha_vigencia_agotada") or "").strip()
-            if f_der:
-                meta["fechaDerogacion"] = f_der
+        if es_baja and not f_baja:
+            md = core.descargar_metadatos_json(id_boe)
+            if md:
+                if md.get("estatus_derogacion"):
+                    meta["estatusDerogacion"] = str(md["estatus_derogacion"]).strip()
+                if md.get("fecha_derogacion"):
+                    meta["fechaDerogacion"] = str(md["fecha_derogacion"]).strip()
+                if md.get("estatus_anulacion"):
+                    meta["estatusAnulacion"] = str(md["estatus_anulacion"]).strip()
+                if md.get("fecha_anulacion"):
+                    meta["fechaAnulacion"] = str(md["fecha_anulacion"]).strip()
                 actualizado_catalogo = True
+                f_baja = meta.get("fechaDerogacion") or meta.get("fechaAnulacion") or ""
+            time.sleep(0.15)
 
-        if f_der and hace_mas_de_n_anos(f_der, ahora, ANOS_RETENCION_DEROGADAS):
-            a_purgar.append((id_boe, f"derogada el {core.fmt_fecha(f_der)} (>{ANOS_RETENCION_DEROGADAS} años)"))
+        if f_baja and hace_mas_de_n_anos(f_baja, ahora, ANOS_RETENCION_DEROGADAS):
+            a_purgar.append((id_boe, f"derogada/anulada el {core.fmt_fecha(f_baja)} (>{ANOS_RETENCION_DEROGADAS} años)"))
 
     if not a_purgar:
         if actualizado_catalogo:
