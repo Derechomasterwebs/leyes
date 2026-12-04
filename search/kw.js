@@ -31,6 +31,90 @@ window.BOE_SEARCH_SHARDS["kw"] = {
       "title4",
       "art-30",
       "Artículo 30. Contenido mínimo del contrato de suministr"
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-21",
+      "Artículo 21. Correcciones de los ingresos anuales proce"
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title4",
+      "art-81",
+      "Artículo 81. Derechos y Obligaciones de los comercializ"
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title4",
+      "art-93",
+      "Artículo 93. Tarifa de último recurso."
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title3",
+      "art-27",
+      "Artículo 27. Criterios generales aplicables a las acome"
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title3",
+      "art-37",
+      "Artículo 37. Condiciones del contrato de suministro a t"
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title3",
+      "art-43",
+      "Artículo 43. Sistema de intercambio de información para"
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title3",
+      "art-45",
+      "Artículo 45. Cambio de un consumidor del mercado regula"
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title3",
+      "art-46",
+      "Artículo 46. Cambio de comercializador en el mercado li"
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title3",
+      "art-47",
+      "Artículo 47. Cambio de un consumidor del mercado libera"
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title3",
+      "art-48",
+      "Artículo 48. Nuevos puntos de suministro."
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title3",
+      "art-49",
+      "Artículo 49. Equipos de medida."
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title3",
+      "art-51",
+      "Artículo 51. Lectura de los suministros."
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title3",
+      "art-52",
+      "Artículo 52. Facturación del suministro a tarifas."
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title3",
+      "art-53",
+      "Artículo 53. Contenido de las facturas."
     ]
   ]
 };

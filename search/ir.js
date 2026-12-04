@@ -111,6 +111,30 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-149",
       "Artículo 149. Registro."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title2",
+      "art-30",
+      "Artículo 30. Ciclos formativos de grado básico."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title3",
+      "art-87",
+      "Artículo 87. Equilibrio en la admisión de alumnos."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title5",
+      "art-111-bis",
+      "Artículo 111 bis. Tecnologías de la Información y la Co"
+    ],
+    [
+      "BOE-A-1985-12534",
+      "title5",
+      "articulo-treinta-y-nueve",
+      "Artículo treinta y nueve"
     ]
   ],
   "ira": [
@@ -293,6 +317,48 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-182",
       "Artículo 182. Inscripción."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title1",
+      "art-6",
+      "Artículo 6. Currículo."
+    ],
+    [
+      "BOE-A-2008-978",
+      "title4",
+      "art-35",
+      "Artículo 35. Inscripción del nombramiento, sustitución "
+    ],
+    [
+      "BOE-A-2008-978",
+      "title4",
+      "art-37",
+      "Artículo 37. Inscripción de los apoderamientos generale"
+    ],
+    [
+      "BOE-A-2008-978",
+      "title4",
+      "art-38",
+      "Artículo 38. Inscripción de la fusión de fundaciones."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title7",
+      "art-192",
+      "Artículo 192. Colaboración de la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2011-9617",
+      "title3",
+      "art-25",
+      "Artículo 25. Carrera profesional del personal investiga"
+    ],
+    [
+      "BOE-A-2020-17278",
+      "title5",
+      "art-20",
+      "Artículo 20. Procedimiento para la celebración de concu"
     ]
   ],
   "irregular": [
@@ -481,6 +547,30 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title10",
       "art-66",
       "Artículo 66. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-3248",
+      "title2",
+      "art-23",
+      "Artículo 23. Acción Exterior en materia de emigración e"
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title6",
+      "art-109",
+      "Artículo 109. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title6",
+      "art-110",
+      "Artículo 110. Infracciones graves."
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title6",
+      "art-111",
+      "Artículo 111. Infracciones leves."
     ]
   ],
   "irrecurrible": [
@@ -573,6 +663,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-18",
       "Artículo 18. Normas generales de gestión."
+    ],
+    [
+      "BOE-A-2025-8159",
+      "title1",
+      "art-4",
+      "Artículo 4. Objeto de los encargos."
     ]
   ],
   "irregularidades": [
@@ -737,6 +833,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title9",
       "art-198",
       "Artículo 198. Autorización de centros."
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title6",
+      "art-109",
+      "Artículo 109. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title6",
+      "art-154",
+      "Artículo 154. Reparos."
     ]
   ],
   "irrevocables": [
@@ -857,6 +965,36 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title10",
       "art-77",
       "Artículo 77. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2005-19154",
+      "title2",
+      "art-35",
+      "Artículo 35. Intervención temporal."
+    ],
+    [
+      "BOE-A-2002-25180",
+      "title10",
+      "art-42",
+      "Artículo 42. Intervención temporal."
+    ],
+    [
+      "BOE-A-2026-24931",
+      "title3",
+      "art-8",
+      "Artículo 8. Funciones del liquidador judicial."
+    ],
+    [
+      "BOE-A-2007-16478",
+      "title3",
+      "art-12",
+      "Artículo 12. Responsables de los puntos de medida."
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title4",
+      "art-115",
+      "Artículo 115. Inspecciones."
     ]
   ],
   "irrevocable": [
@@ -889,6 +1027,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title9",
       "art-24",
       "Artículo 24. Operaciones financieras del Instituto."
+    ],
+    [
+      "BOE-A-1985-12534",
+      "title4",
+      "articulo-treinta-y-tres",
+      "Artículo treinta y tres"
+    ],
+    [
+      "BOE-A-2026-24912",
+      "title8",
+      "art-33",
+      "Artículo 33. Operaciones financieras del Instituto de C"
     ]
   ],
   "irse": [
@@ -971,6 +1121,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-295",
       "Artículo 295. Efectos de la resolución."
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title7",
+      "art-181",
+      "Artículo 181. Régimen jurídico del importe de los perju"
     ]
   ],
   "irregularmente": [
@@ -1175,6 +1331,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-2",
       "Artículo 2. Carácter imperativo."
+    ],
+    [
+      "BOE-A-2026-24919",
+      "title6",
+      "art-39",
+      "Artículo 39. Modalidades de enseñanza y aprendizaje pre"
+    ],
+    [
+      "BOE-A-2006-839",
+      "title6",
+      "art-118",
+      "Artículo 118. Destinos."
     ]
   ],
   "irrelevantes": [
@@ -1183,6 +1351,44 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligaciones de transparencia en relación c"
+    ],
+    [
+      "BOE-A-2006-839",
+      "title8",
+      "art-177",
+      "Artículo 177. Resolución sobre admisión de pruebas."
+    ]
+  ],
+  "irrepetible": [
+    [
+      "BOE-A-2026-24932",
+      "title3",
+      "art-37",
+      "Artículo 37. Estructura de la información de los regist"
+    ]
+  ],
+  "irrepetibilidad": [
+    [
+      "BOE-A-2007-16478",
+      "title3",
+      "art-12",
+      "Artículo 12. Responsables de los puntos de medida."
+    ]
+  ],
+  "irradiacion": [
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-33",
+      "Artículo 33. Incumplimiento de los límites en el consum"
+    ]
+  ],
+  "irrogados": [
+    [
+      "BOE-A-2003-21614",
+      "title7",
+      "art-181",
+      "Artículo 181. Régimen jurídico del importe de los perju"
     ]
   ]
 };

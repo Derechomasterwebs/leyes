@@ -61,6 +61,18 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title7",
       "art-162",
       "Artículo 162. Relaciones civiles."
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title4",
+      "art-108",
+      "Artículo 108. Determinación del justo precio y pago."
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title4",
+      "art-112",
+      "Artículo 112. Relaciones civiles."
     ]
   ]
 };

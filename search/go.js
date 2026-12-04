@@ -1215,6 +1215,102 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title9",
       "art-24",
       "Artículo 24. Operaciones financieras del Instituto."
+    ],
+    [
+      "BOE-A-2026-24916",
+      "title2",
+      "art-2",
+      "Artículo 2. Autorización administrativa."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title8",
+      "art-150",
+      "Artículo 150. Competencias."
+    ],
+    [
+      "BOE-A-1985-12534",
+      "title2",
+      "articulo-noveno",
+      "Artículo noveno"
+    ],
+    [
+      "BOE-A-1985-12534",
+      "title7",
+      "articulo-cuarenta-y-siete",
+      "Artículo cuarenta y siete"
+    ],
+    [
+      "BOE-A-2006-839",
+      "title6",
+      "art-124",
+      "Artículo 124. Cese."
+    ],
+    [
+      "BOE-A-2007-6115",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-6115",
+      "title6",
+      "art-59",
+      "Artículo 59. Vacaciones."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title1",
+      "art-5",
+      "Artículo 5. Condición de andaluz o andaluza."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title2",
+      "art-17",
+      "Artículo 17. Protección de la familia."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title5",
+      "art-101",
+      "Artículo 101. Composición, elección y mandato."
+    ],
+    [
+      "BOE-A-2026-24912",
+      "title8",
+      "art-33",
+      "Artículo 33. Operaciones financieras del Instituto de C"
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title5",
+      "art-103",
+      "Artículo 103. Declaración de utilidad pública."
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title4",
+      "art-92",
+      "Artículo 92. Reconocimiento de utilidad pública."
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title1",
+      "art-9",
+      "Artículo 9. Normas generales."
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title6",
+      "art-144",
+      "Artículo 144. Principios de actuación y prerrogativas."
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title7",
+      "art-181",
+      "Artículo 181. Régimen jurídico del importe de los perju"
     ]
   ],
   "gobernanza": [
@@ -1259,6 +1355,72 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title11",
       "art-230",
       "Artículo 230. Funciones."
+    ],
+    [
+      "BOE-A-2026-24916",
+      "title5",
+      "art-44",
+      "Artículo 44. Plan de excelencia de los centros que inte"
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivos."
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title12",
+      "art-117",
+      "Artículo 117. Organizaciones empresariales y sindicales"
+    ],
+    [
+      "BOE-A-2026-24927",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos aplicables a las comunidades de "
+    ],
+    [
+      "BOE-A-2026-24927",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos aplicables a las comunidades ci"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-28",
+      "Artículo 28. El Comité de Partes Interesadas."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-37",
+      "Artículo 37. El Departamento de Tecnologías de la Infor"
+    ],
+    [
+      "BOE-A-2022-21677",
+      "title2",
+      "art-6",
+      "Artículo 6. Aspectos técnicos comunes del diseño de las"
+    ],
+    [
+      "BOE-A-2022-21677",
+      "title3",
+      "art-11",
+      "Artículo 11. Análisis previo de evaluabilidad. Informe "
+    ],
+    [
+      "BOE-A-2022-21677",
+      "title3",
+      "art-19",
+      "Artículo 19. Inicio del proceso. El encargo de la evalu"
+    ],
+    [
+      "BOE-A-2024-10239",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General de Biodiversidad, Bosque"
     ]
   ],
   "gozando": [
@@ -1499,6 +1661,36 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-132",
       "Artículo 132. Marco de equivalencias."
+    ],
+    [
+      "BOE-A-2006-839",
+      "title4",
+      "art-63",
+      "Artículo 63. Servicios especiales."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title7",
+      "art-191",
+      "Artículo 191. Autonomía y competencias financieras."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title10",
+      "art-220",
+      "Artículo 220. Comisión Bilateral de Cooperación Junta d"
+    ],
+    [
+      "BOE-A-2011-9617",
+      "title2",
+      "art-9",
+      "Artículo 9. Consejo Asesor de Ciencia, Tecnología e Inn"
+    ],
+    [
+      "BOE-A-2011-9617",
+      "title4",
+      "art-36-septies",
+      "Artículo 36 septies. Colaboración con otras entidades o"
     ]
   ],
   "goce": [
@@ -1597,6 +1789,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-65",
       "Artículo 65. Hecho imponible."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title5",
+      "art-104",
+      "Artículo 104. Régimen electoral."
     ]
   ],
   "gozara": [
@@ -1719,6 +1917,36 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-5",
       "Artículo 5. Expedición de la tarjeta profesional europe"
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title4",
+      "art-74",
+      "Artículo 74. Características de los programas formativo"
+    ],
+    [
+      "BOE-A-2002-25180",
+      "title6",
+      "art-33",
+      "Artículo 33. Liquidación."
+    ],
+    [
+      "BOE-A-2026-24931",
+      "title3",
+      "art-8",
+      "Artículo 8. Funciones del liquidador judicial."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title7",
+      "art-186",
+      "Artículo 186. Tratamiento fiscal."
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title1",
+      "art-10",
+      "Artículo 10. Prerrogativas correspondientes a los derec"
     ]
   ],
   "gozan": [
@@ -1865,6 +2093,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-13",
       "Artículo 13. Declaración previa en los casos de desplaz"
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title1",
+      "art-5",
+      "Artículo 5. Condición de andaluz o andaluza."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title1",
+      "art-9",
+      "Artículo 9. Derechos."
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title1",
+      "art-2",
+      "Artículo 2. Sector público estatal."
     ]
   ],
   "goza": [
@@ -1909,6 +2155,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title7",
       "art-79-bis",
       "Artículo 79 bis. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title4",
+      "art-91",
+      "Artículo 91. El municipio."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title5",
+      "art-102",
+      "Artículo 102. Autonomía parlamentaria."
     ]
   ],
   "gocen": [
@@ -2037,6 +2295,30 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-11",
       "Artículo 11. Normas relativas al acceso parcial a una d"
+    ],
+    [
+      "BOE-A-2011-17630",
+      "title1",
+      "art-2",
+      "Artículo 2. Especialidades docentes del Cuerpo de Maest"
+    ],
+    [
+      "BOE-A-2011-17630",
+      "title1",
+      "art-3",
+      "Artículo 3. Asignación de las áreas de Educación Infant"
+    ],
+    [
+      "BOE-A-2011-9617",
+      "title3",
+      "art-23",
+      "Artículo 23. Contrato de investigador/a distinguido/a."
+    ],
+    [
+      "BOE-A-2008-19174",
+      "title1",
+      "art-2",
+      "Artículo 2. Especialidades docentes."
     ]
   ],
   "gob": [
@@ -2089,6 +2371,14 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición de los sistemas eléctricos aisla"
+    ]
+  ],
+  "gondola": [
+    [
+      "BOE-A-2020-7439",
+      "title2",
+      "art-5",
+      "Artículo 5. Instalaciones existentes."
     ]
   ]
 };

@@ -811,6 +811,96 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title9",
       "art-210",
       "Artículo 210. Centros asociados de formación profesiona"
+    ],
+    [
+      "BOE-A-2026-24916",
+      "title3",
+      "art-17",
+      "Artículo 17. Creación de las redes de centros asociados"
+    ],
+    [
+      "BOE-A-2026-24916",
+      "title3",
+      "art-18",
+      "Artículo 18. Calificación de centros asociados. Convoca"
+    ],
+    [
+      "BOE-A-2026-24932",
+      "title3",
+      "art-42",
+      "Artículo 42. Oferta de servicios del museo."
+    ],
+    [
+      "BOE-A-2026-24919",
+      "title3",
+      "art-17",
+      "Artículo 17. Principios generales del acceso y la admis"
+    ],
+    [
+      "BOE-A-2026-24919",
+      "title7",
+      "art-43",
+      "Artículo 43. Estrategia de internacionalización de las "
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title1",
+      "art-9",
+      "Artículo 9. Programas de cooperación territorial."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title1",
+      "art-11",
+      "Artículo 11. Oferta y recursos educativos."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title3",
+      "art-81",
+      "Artículo 81. Escolarización."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title3",
+      "art-82",
+      "Artículo 82. Igualdad de oportunidades en el ámbito rur"
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title5",
+      "art-109",
+      "Artículo 109. Programación de la red de centros."
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivos."
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title4",
+      "art-56",
+      "Artículo 56. Finalidades de la fase de formación en la "
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title4",
+      "art-57",
+      "Artículo 57. Organización de la formación."
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title4",
+      "art-69",
+      "Artículo 69. Oferta de formación de Grado C, D y E."
     ]
   ],
   "zona": [
@@ -1503,6 +1593,216 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title10",
       "art-65",
       "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-1643",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligaciones de los titulares en relación a"
+    ],
+    [
+      "BOE-A-2011-19242",
+      "title2",
+      "art-6",
+      "Artículo 6. Determinación de las condiciones económicas"
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title3",
+      "art-82",
+      "Artículo 82. Igualdad de oportunidades en el ámbito rur"
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title3",
+      "art-84",
+      "Artículo 84. Admisión de alumnos."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title5",
+      "art-112",
+      "Artículo 112. Medios materiales y humanos."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title5",
+      "art-117",
+      "Artículo 117. Módulos de concierto."
+    ],
+    [
+      "BOE-A-1985-12534",
+      "title3",
+      "articulo-quince",
+      "Artículo quince"
+    ],
+    [
+      "BOE-A-1985-12534",
+      "title3",
+      "articulo-veinte",
+      "Artículo veinte"
+    ],
+    [
+      "BOE-A-1985-12534",
+      "title3",
+      "articulo-veintidos",
+      "Artículo veintidós"
+    ],
+    [
+      "BOE-A-2020-6621",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 24/2013, de 26 de di"
+    ],
+    [
+      "BOE-A-2021-8447",
+      "title4",
+      "art-9",
+      "Artículo 9. Exploración, investigación y explotación de"
+    ],
+    [
+      "BOE-A-2021-8447",
+      "title5",
+      "art-14",
+      "Artículo 14. Promoción de movilidad sin emisiones."
+    ],
+    [
+      "BOE-A-2021-8447",
+      "title5",
+      "art-15",
+      "Artículo 15. Instalación de puntos de recarga eléctrica"
+    ],
+    [
+      "BOE-A-2020-17278",
+      "title5",
+      "art-19",
+      "Artículo 19. Criterios aplicables a los concursos."
+    ],
+    [
+      "BOE-A-2020-17278",
+      "title5",
+      "art-20-ter",
+      "Artículo 20 ter. Criterios aplicables a los concursos d"
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-21",
+      "Artículo 21. Correcciones de los ingresos anuales proce"
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-32",
+      "Artículo 32. Incumplimiento de las condiciones de efici"
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-33",
+      "Artículo 33. Incumplimiento de los límites en el consum"
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title6",
+      "art-53",
+      "Artículo 53. Representantes."
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title2",
+      "art-32",
+      "Artículo 32. Actividades en el subsuelo marino."
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title3",
+      "art-46-bis",
+      "Artículo 46 bis. Instalaciones de GLP a granel."
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title4",
+      "art-73",
+      "Artículo 73. Autorización de instalaciones de distribuc"
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title4",
+      "art-78",
+      "Artículo 78. Líneas directas."
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title4",
+      "art-86",
+      "Artículo 86. Calidad del suministro de combustibles gas"
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title4",
+      "art-89",
+      "Artículo 89. Normas técnicas y de seguridad de las inst"
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title5",
+      "art-107",
+      "Artículo 107. Servidumbres y autorizaciones de paso."
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title6",
+      "art-110",
+      "Artículo 110. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones y derechos de las empresas di"
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title2",
+      "art-11",
+      "Artículo 11. Requisitos de las instalaciones de distrib"
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title3",
+      "art-29",
+      "Artículo 29. Derechos de alta."
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title3",
+      "art-37",
+      "Artículo 37. Condiciones del contrato de suministro a t"
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title3",
+      "art-43",
+      "Artículo 43. Sistema de intercambio de información para"
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title4",
+      "art-69",
+      "Artículo 69. Autorización de las instalaciones competen"
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title4",
+      "art-81",
+      "Artículo 81. Resolución de la autorización."
+    ],
+    [
+      "BOE-A-1995-27964",
+      "title5",
+      "art-26",
+      "Artículo 26. Impuesto sobre Actividades Económicas."
     ]
   ],
   "zoologicos": [
@@ -1571,6 +1871,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title2",
       "art-15",
       "Artículo 15. Límite de edificación."
+    ],
+    [
+      "BOE-A-2021-8447",
+      "title6",
+      "art-21",
+      "Artículo 21. Consideración del cambio climático en la p"
+    ],
+    [
+      "BOE-A-2020-17278",
+      "title5",
+      "art-19",
+      "Artículo 19. Criterios aplicables a los concursos."
     ]
   ],
   "zonificaran": [

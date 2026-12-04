@@ -2919,6 +2919,114 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title6",
       "art-174",
       "Artículo 174. Formación permanente."
+    ],
+    [
+      "BOE-A-2026-24916",
+      "title5",
+      "art-45",
+      "Artículo 45. Financiación."
+    ],
+    [
+      "BOE-A-2026-24919",
+      "title7",
+      "art-44",
+      "Artículo 44. Estrategias para la calidad, el reconocimi"
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title7",
+      "art-140",
+      "Artículo 140. Finalidad de la evaluación."
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title6",
+      "art-87",
+      "Artículo 87. Formación permanente."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title1",
+      "art-1",
+      "Artículo 1. Andalucía."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title1",
+      "art-9",
+      "Artículo 9. Derechos."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title7",
+      "art-184",
+      "Artículo 184. Comisión Mixta de Asuntos Económicos y Fi"
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title7",
+      "art-185",
+      "Artículo 185. Gestión de los fondos europeos."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title10",
+      "art-233",
+      "Artículo 233. Información del Estado."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias de la Agencia estatal «Agencia"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-31",
+      "Artículo 31. La Dirección Adjunta."
+    ],
+    [
+      "BOE-A-2020-7439",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-8159",
+      "title1",
+      "art-7",
+      "Artículo 7. Preparación y formalización del encargo."
+    ],
+    [
+      "BOE-A-2011-9617",
+      "title5",
+      "art-42",
+      "Artículo 42. Plan Estatal de Investigación Científica y"
+    ],
+    [
+      "BOE-A-2024-10239",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General del Agua."
+    ],
+    [
+      "BOE-A-2024-10239",
+      "title1",
+      "art-7",
+      "Artículo 7. Oficina Española del Cambio Climático."
+    ],
+    [
+      "BOE-A-2024-10239",
+      "title1",
+      "art-9",
+      "Artículo 9. Dirección General de la Costa y el Mar."
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title3",
+      "art-82",
+      "Artículo 82. Operaciones de tesorería con la Unión Euro"
     ]
   ],
   "europeas": [
@@ -3203,6 +3311,168 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title4",
       "art-35",
       "Artículo 35. El Departamento de Productos Sanitarios."
+    ],
+    [
+      "BOE-A-2019-6484",
+      "title1",
+      "art-10",
+      "Artículo 10. Consejeros de la Representación Permanente"
+    ],
+    [
+      "BOE-A-2026-24919",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios rectores de los planes de estudi"
+    ],
+    [
+      "BOE-A-2026-24919",
+      "title3",
+      "art-15",
+      "Artículo 15. Directrices generales de los planes de est"
+    ],
+    [
+      "BOE-A-2026-24919",
+      "title7",
+      "art-44",
+      "Artículo 44. Estrategias para la calidad, el reconocimi"
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title5",
+      "art-111-bis",
+      "Artículo 111 bis. Tecnologías de la Información y la Co"
+    ],
+    [
+      "BOE-A-2006-839",
+      "title4",
+      "art-63",
+      "Artículo 63. Servicios especiales."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title7",
+      "art-185",
+      "Artículo 185. Gestión de los fondos europeos."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title10",
+      "art-231",
+      "Artículo 231. Participación en la voluntad del Estado."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title10",
+      "art-234",
+      "Artículo 234. Participación y representación en las ins"
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title10",
+      "art-235",
+      "Artículo 235. Desarrollo y aplicación del derecho de la"
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title10",
+      "art-237",
+      "Artículo 237. Consulta al Parlamento de Andalucía."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title10",
+      "art-239",
+      "Artículo 239. Relaciones con las regiones europeas."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios de actuación y confidencialidad."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias de la Agencia estatal «Agencia"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-14",
+      "Artículo 14. La Dirección."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-33",
+      "Artículo 33. El Departamento de Medicamentos de Uso Hum"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-34",
+      "Artículo 34. El Departamento de Medicamentos Veterinari"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-36",
+      "Artículo 36. El Departamento de Productos Sanitarios."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-37",
+      "Artículo 37. El Departamento de Tecnologías de la Infor"
+    ],
+    [
+      "BOE-A-2014-3248",
+      "title2",
+      "art-25",
+      "Artículo 25. Acción Exterior en materia cultural."
+    ],
+    [
+      "BOE-A-2014-3248",
+      "title2",
+      "art-26",
+      "Artículo 26. Acción Exterior en materia educativa."
+    ],
+    [
+      "BOE-A-2011-9617",
+      "title4",
+      "art-34",
+      "Artículo 34. Convenios."
+    ],
+    [
+      "BOE-A-2011-9617",
+      "title4",
+      "art-37",
+      "Artículo 37. Ciencia abierta."
+    ],
+    [
+      "BOE-A-2024-10239",
+      "title1",
+      "art-7",
+      "Artículo 7. Oficina Española del Cambio Climático."
+    ],
+    [
+      "BOE-A-2024-10239",
+      "title1",
+      "art-13",
+      "Artículo 13. Subsecretaría para la Transición Ecológica"
+    ],
+    [
+      "BOE-A-2024-10239",
+      "title1",
+      "art-18",
+      "Artículo 18. Comisionado para la Economía Circular."
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title3",
+      "art-83",
+      "Artículo 83. Actuaciones cofinanciadas."
     ]
   ],
   "european": [
@@ -3229,6 +3499,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-9617",
+      "title3",
+      "art-21",
+      "Artículo 21. Contrato predoctoral."
     ]
   ],
   "eutanasia": [
@@ -3367,6 +3643,36 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "art-7",
       "Artículo 7. Competencias de la Agencia Española de Medi"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias de la Agencia estatal «Agencia"
+    ],
+    [
+      "BOE-A-2020-7439",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-3248",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios y objetivos de la Política Exter"
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title4",
+      "art-71",
+      "Artículo 71. Exención de obligación de acceso de tercer"
+    ],
+    [
+      "BOE-A-2024-10239",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General de Biodiversidad, Bosque"
     ]
   ],
   "euromediterranea": [
@@ -3399,6 +3705,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title8",
       "art-25",
       "Artículo 25. Alianzas interuniversitarias."
+    ],
+    [
+      "BOE-A-2026-24919",
+      "title7",
+      "art-44",
+      "Artículo 44. Estrategias para la calidad, el reconocimi"
     ]
   ],
   "eurorregiones": [
@@ -3407,6 +3719,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title9",
       "art-31",
       "Artículo 31. Derecho de acceso."
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title9",
+      "art-102",
+      "Artículo 102. Deberes de promoción y organización."
     ]
   ],
   "euribor": [
@@ -3415,6 +3733,44 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title5",
       "art-59",
       "Artículo 59. Retribución por adopción de medidas tempor"
+    ]
+  ],
+  "euromediterraneo": [
+    [
+      "BOE-A-2026-24919",
+      "title7",
+      "art-42",
+      "Artículo 42. Fomento de la internacionalización en las "
+    ],
+    [
+      "BOE-A-2026-24919",
+      "title7",
+      "art-43",
+      "Artículo 43. Estrategia de internacionalización de las "
+    ]
+  ],
+  "eurorregional": [
+    [
+      "BOE-A-2026-24919",
+      "title7",
+      "art-42",
+      "Artículo 42. Fomento de la internacionalización en las "
+    ]
+  ],
+  "eutr": [
+    [
+      "BOE-A-2024-10239",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General de Biodiversidad, Bosque"
+    ]
+  ],
+  "eudr": [
+    [
+      "BOE-A-2024-10239",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General de Biodiversidad, Bosque"
     ]
   ]
 };

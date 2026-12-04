@@ -13,6 +13,12 @@ window.BOE_SEARCH_SHARDS["tf"] = {
       "title4",
       "art-18",
       "Artículo 18. Acceso y admisión a las enseñanzas oficial"
+    ],
+    [
+      "BOE-A-2026-24919",
+      "title3",
+      "art-15",
+      "Artículo 15. Directrices generales de los planes de est"
     ]
   ]
 };

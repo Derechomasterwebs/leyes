@@ -39,6 +39,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title21",
       "art-732",
       "Artículo 732. Solicitud de las medidas cautelares."
+    ],
+    [
+      "BOE-A-1985-12534",
+      "title6",
+      "articulo-cuarenta-y-dos",
+      "Artículo cuarenta y dos"
+    ],
+    [
+      "BOE-A-1985-12534",
+      "title10",
+      "articulo-setenta-y-seis",
+      "Artículo setenta y seis"
     ]
   ],
   "ilegal": [
@@ -101,6 +113,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-7",
       "Artículo 7. De las infracciones y sanciones."
+    ],
+    [
+      "BOE-A-1985-12534",
+      "title10",
+      "articulo-setenta-y-seis",
+      "Artículo setenta y seis"
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title7",
+      "art-178",
+      "Artículo 178. Tipos de responsabilidad."
     ]
   ],
   "ilegibilidad": [
@@ -171,6 +195,42 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-18",
       "Artículo 18. Revocación."
+    ],
+    [
+      "BOE-A-1985-12534",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo"
+    ],
+    [
+      "BOE-A-1985-12534",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto"
+    ],
+    [
+      "BOE-A-1985-12534",
+      "title4",
+      "articulo-treinta-y-uno",
+      "Artículo treinta y uno"
+    ],
+    [
+      "BOE-A-1985-12534",
+      "title10",
+      "articulo-setenta-y-seis",
+      "Artículo setenta y seis"
+    ],
+    [
+      "BOE-A-2007-6115",
+      "title4",
+      "art-41",
+      "Artículo 41. Igualdad y publicidad."
+    ],
+    [
+      "BOE-A-2026-24914",
+      "title3",
+      "art-13",
+      "Artículo 13. Revocación."
     ]
   ],
   "ilicito": [
@@ -257,6 +317,30 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-34",
       "Artículo 34. El Departamento de Inspección y Control de"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias de la Agencia estatal «Agencia"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-25",
+      "Artículo 25. El Comité de Coordinación de Servicios Far"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-35",
+      "Artículo 35. El Departamento de Inspección y Control de"
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title4",
+      "art-35",
+      "Artículo 35. Coordinador o Coordinadora de bienestar y "
     ]
   ],
   "ilegalidad": [
@@ -271,6 +355,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-61",
       "Artículo 61."
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title4",
+      "art-32",
+      "Artículo 32. Prevención de la gestación por subrogación"
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title7",
+      "art-179",
+      "Artículo 179. Responsabilidad de los interventores y or"
     ]
   ],
   "ilimitada": [
@@ -313,6 +409,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-23",
       "Artículo 23. Obligaciones de los gestores de residuos."
+    ],
+    [
+      "BOE-A-1985-12534",
+      "title4",
+      "articulo-veintinueve",
+      "Artículo veintinueve"
+    ],
+    [
+      "BOE-A-1985-12534",
+      "title10",
+      "articulo-setenta-y-cinco",
+      "Artículo setenta y cinco"
     ]
   ],
   "ilicitos": [
@@ -351,6 +459,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title22",
       "art-778-sexies",
       "Artículo 778 sexies. Declaración de ilicitud de un tras"
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title6",
+      "art-110",
+      "Artículo 110. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title3",
+      "art-19",
+      "Artículo 19. Deber de comunicación de contenidos ilícit"
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title4",
+      "art-52",
+      "Artículo 52. De la Agencia Española de Protección de Da"
     ]
   ],
   "ilustrisima": [
@@ -365,6 +491,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title9",
       "art-125",
       "Artículo 125. Los Tenientes de Alcalde."
+    ],
+    [
+      "BOE-A-2006-839",
+      "title4",
+      "art-97",
+      "Artículo 97. Prerrogativas, tratamiento y distinciones."
     ]
   ],
   "illes": [
@@ -1069,6 +1201,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-67",
       "Artículo 67. Funciones del operador del sistema."
+    ],
+    [
+      "BOE-A-2006-839",
+      "title3",
+      "art-17",
+      "Artículo 17. Secretarios Coordinadores Provinciales. No"
+    ],
+    [
+      "BOE-A-2006-839",
+      "title6",
+      "art-117",
+      "Artículo 117. Toma de posesión."
     ]
   ],
   "ilegales": [
@@ -1125,6 +1269,60 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-35",
       "Artículo 35. El Departamento de Productos Sanitarios."
+    ],
+    [
+      "BOE-A-1985-12534",
+      "title3",
+      "articulo-veinte",
+      "Artículo veinte"
+    ],
+    [
+      "BOE-A-1985-12534",
+      "title3",
+      "articulo-veintitres",
+      "Artículo veintitrés"
+    ],
+    [
+      "BOE-A-1985-12534",
+      "title10",
+      "articulo-setenta-y-seis",
+      "Artículo setenta y seis"
+    ],
+    [
+      "BOE-A-2026-24931",
+      "title3",
+      "art-11",
+      "Artículo 11. Entidades beneficiarias de la liquidación."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias de la Agencia estatal «Agencia"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-24",
+      "Artículo 24. El Comité Técnico de Inspección."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-35",
+      "Artículo 35. El Departamento de Inspección y Control de"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-36",
+      "Artículo 36. El Departamento de Productos Sanitarios."
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title1",
+      "art-8",
+      "Artículo 8. Colaboración público-privada."
     ]
   ],
   "ilegitimamente": [
@@ -1133,6 +1331,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title25",
       "art-497",
       "Artículo 497."
+    ],
+    [
+      "BOE-A-2006-839",
+      "title4",
+      "art-83",
+      "Artículo 83. Deberes."
     ]
   ],
   "ilicitud": [
@@ -1171,6 +1375,36 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title22",
       "art-778-sexies",
       "Artículo 778 sexies. Declaración de ilicitud de un tras"
+    ],
+    [
+      "BOE-A-2005-19154",
+      "title2",
+      "art-48",
+      "Artículo 48. Funciones en relación con el ejercicio de "
+    ],
+    [
+      "BOE-A-2002-25180",
+      "title7",
+      "art-35",
+      "Artículo 35. Funciones del Protectorado."
+    ],
+    [
+      "BOE-A-2002-25180",
+      "title8",
+      "art-37",
+      "Artículo 37. Efectos."
+    ],
+    [
+      "BOE-A-2008-978",
+      "title4",
+      "art-31",
+      "Artículo 31. Primera inscripción de fundaciones."
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title4",
+      "art-33",
+      "Artículo 33. Prohibición de la promoción comercial de l"
     ]
   ],
   "ilegitimos": [
@@ -1209,6 +1443,14 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title7",
       "art-106",
       "Artículo 106. Infracciones muy graves."
+    ]
+  ],
+  "ilicitamente": [
+    [
+      "BOE-A-1985-12534",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo"
     ]
   ]
 };

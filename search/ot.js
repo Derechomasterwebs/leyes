@@ -115,6 +115,36 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-12-ter",
       "Artículo 12 ter. Comunidades ciudadanas de energía."
+    ],
+    [
+      "BOE-A-2008-3526",
+      "title1",
+      "art-8",
+      "Artículo 8. Financiación."
+    ],
+    [
+      "BOE-A-2008-978",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios registrales."
+    ],
+    [
+      "BOE-A-2021-8447",
+      "title3",
+      "art-7",
+      "Artículo 7. Generación eléctrica en dominio público hid"
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title2",
+      "art-33",
+      "Artículo 33. Anulabilidad de autorizaciones, permisos y"
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title4",
+      "art-113",
+      "Artículo 113. Objeto de los avales."
     ]
   ],
   "otorgado": [
@@ -387,6 +417,120 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title6",
       "art-61",
       "Artículo 61. Costes variables de generación a efectos d"
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title2",
+      "art-63",
+      "Artículo 63. Principios generales."
+    ],
+    [
+      "BOE-A-1985-12534",
+      "title3",
+      "articulo-veinte",
+      "Artículo veinte"
+    ],
+    [
+      "BOE-A-2005-19154",
+      "title2",
+      "art-13",
+      "Artículo 13. Funciones del presidente y vicepresidentes"
+    ],
+    [
+      "BOE-A-2006-839",
+      "title3",
+      "art-17",
+      "Artículo 17. Secretarios Coordinadores Provinciales. No"
+    ],
+    [
+      "BOE-A-2026-24914",
+      "title4",
+      "art-17",
+      "Artículo 17. Mantenimiento del distintivo."
+    ],
+    [
+      "BOE-A-2020-6621",
+      "title1",
+      "art-1",
+      "Artículo 1. Criterios para ordenar el acceso y la conex"
+    ],
+    [
+      "BOE-A-2020-6621",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto 1955/2000, de"
+    ],
+    [
+      "BOE-A-2020-6621",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 21/2013, de 9 de dic"
+    ],
+    [
+      "BOE-A-2011-9617",
+      "title4",
+      "art-33",
+      "Artículo 33. Medidas."
+    ],
+    [
+      "BOE-A-2011-9617",
+      "title4",
+      "art-34",
+      "Artículo 34. Convenios."
+    ],
+    [
+      "BOE-A-2020-17278",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-17278",
+      "title7",
+      "art-23",
+      "Artículo 23. Garantías económicas necesarias para la tr"
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-27",
+      "Artículo 27. Condiciones de eficiencia energética de la"
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-31",
+      "Artículo 31. Renuncia definitiva al régimen retributivo"
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title5",
+      "art-49",
+      "Artículo 49. Cancelación de la inscripción en el regist"
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligación de información."
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title2",
+      "art-25",
+      "Artículo 25. Solicitud de una concesión de explotación."
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title4",
+      "art-74",
+      "Artículo 74. Obligaciones de los distribuidores de gas "
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title4",
+      "art-84",
+      "Artículo 84. Condicionados y aprobación del proyecto."
     ]
   ],
   "otorgar": [
@@ -797,6 +941,204 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title9",
       "art-203",
       "Artículo 203. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2026-24916",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación de la autorización administra"
+    ],
+    [
+      "BOE-A-2026-24919",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2026-24919",
+      "title6",
+      "art-40",
+      "Artículo 40. Modalidad de enseñanza aprendizaje dual."
+    ],
+    [
+      "BOE-A-2026-24919",
+      "title8",
+      "art-48",
+      "Artículo 48. Garantía de la calidad de las enseñanzas a"
+    ],
+    [
+      "BOE-A-1985-12534",
+      "title3",
+      "articulo-veintidos",
+      "Artículo veintidós"
+    ],
+    [
+      "BOE-A-2005-19154",
+      "title2",
+      "art-43",
+      "Artículo 43. Funciones en relación con el proceso de co"
+    ],
+    [
+      "BOE-A-2002-25180",
+      "title3",
+      "art-16",
+      "Artículo 16. Delegación y apoderamientos."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title3",
+      "art-45",
+      "Artículo 45. Fomento."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title9",
+      "art-210",
+      "Artículo 210. Servicio público de radiotelevisión."
+    ],
+    [
+      "BOE-A-2020-6621",
+      "title1",
+      "art-1",
+      "Artículo 1. Criterios para ordenar el acceso y la conex"
+    ],
+    [
+      "BOE-A-2020-6621",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 24/2013, de 26 de di"
+    ],
+    [
+      "BOE-A-2007-16478",
+      "title3",
+      "art-8",
+      "Artículo 8. Modelo."
+    ],
+    [
+      "BOE-A-2026-24912",
+      "title4",
+      "art-15",
+      "Artículo 15. Competencias de la Presidencia."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias de la Agencia estatal «Agencia"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-35",
+      "Artículo 35. El Departamento de Inspección y Control de"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-36",
+      "Artículo 36. El Departamento de Productos Sanitarios."
+    ],
+    [
+      "BOE-A-2020-17278",
+      "title2",
+      "art-6",
+      "Artículo 6. Criterios generales del procedimiento de ob"
+    ],
+    [
+      "BOE-A-2020-17278",
+      "title2",
+      "art-8",
+      "Artículo 8. Inadmisión de solicitudes."
+    ],
+    [
+      "BOE-A-2020-17278",
+      "title2",
+      "art-9",
+      "Artículo 9. Denegación de los permisos de acceso y de c"
+    ],
+    [
+      "BOE-A-2020-17278",
+      "title5",
+      "art-19",
+      "Artículo 19. Criterios aplicables a los concursos."
+    ],
+    [
+      "BOE-A-2020-17278",
+      "title5",
+      "art-20",
+      "Artículo 20. Procedimiento para la celebración de concu"
+    ],
+    [
+      "BOE-A-2020-17278",
+      "title5",
+      "art-20-ter",
+      "Artículo 20 ter. Criterios aplicables a los concursos d"
+    ],
+    [
+      "BOE-A-2020-17278",
+      "title5",
+      "art-20-quater",
+      "Artículo 20 quater. Procedimiento para la activación de"
+    ],
+    [
+      "BOE-A-2020-17278",
+      "title5",
+      "art-20-quinquies",
+      "Artículo 20 quinquies. Reserva de capacidad de almacena"
+    ],
+    [
+      "BOE-A-2020-17278",
+      "title7",
+      "art-23",
+      "Artículo 23. Garantías económicas necesarias para la tr"
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title1",
+      "art-4",
+      "Artículo 4. Instalaciones híbridas."
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-11",
+      "Artículo 11. Aspectos generales del régimen retributivo"
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title5",
+      "art-40",
+      "Artículo 40. Inscripción definitiva."
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title5",
+      "art-47",
+      "Artículo 47. Procedimiento de inscripción en el registr"
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title5",
+      "art-49",
+      "Artículo 49. Cancelación de la inscripción en el regist"
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias de las autoridades reguladoras"
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title4",
+      "art-62",
+      "Artículo 62. Contabilidad e información."
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title4",
+      "art-80",
+      "Artículo 80. Información a otras Administraciones públi"
     ]
   ],
   "otorgaria": [
@@ -1689,6 +2031,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title9",
       "art-210",
       "Artículo 210. Centros asociados de formación profesiona"
+    ],
+    [
+      "BOE-A-2026-24916",
+      "title3",
+      "art-21",
+      "Artículo 21. Financiación de los centros asociados."
+    ],
+    [
+      "BOE-A-2026-24919",
+      "title8",
+      "art-48",
+      "Artículo 48. Garantía de la calidad de las enseñanzas a"
+    ],
+    [
+      "BOE-A-2026-24926",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "otorgadas": [
@@ -1919,6 +2279,126 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title9",
       "art-201",
       "Artículo 201. Régimen de centros extranjeros de Formaci"
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title3",
+      "art-31",
+      "Artículo 31. Acreditación."
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title5",
+      "art-80",
+      "Artículo 80. Centros extranjeros de formación profesion"
+    ],
+    [
+      "BOE-A-1985-12534",
+      "title3",
+      "articulo-dieciseis",
+      "Artículo dieciséis"
+    ],
+    [
+      "BOE-A-1985-12534",
+      "title3",
+      "articulo-veinte",
+      "Artículo veinte"
+    ],
+    [
+      "BOE-A-1991-7270",
+      "title3",
+      "art-12",
+      "Art. 12. Rentas o ingresos computables."
+    ],
+    [
+      "BOE-A-2006-839",
+      "title6",
+      "art-110",
+      "Artículo 110. Concursos específicos de méritos."
+    ],
+    [
+      "BOE-A-2008-978",
+      "title4",
+      "art-24",
+      "Artículo 24. Actos sujetos a inscripción."
+    ],
+    [
+      "BOE-A-2020-6621",
+      "title1",
+      "art-1",
+      "Artículo 1. Criterios para ordenar el acceso y la conex"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias de la Agencia estatal «Agencia"
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title5",
+      "art-41",
+      "Artículo 41. Caducidad y cancelación de la inscripción "
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title2",
+      "art-24",
+      "Artículo 24. Derechos de los titulares de las concesion"
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title2",
+      "art-26",
+      "Artículo 26. Superficie afecta y no afecta a una conces"
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title3",
+      "art-39",
+      "Artículo 39. Refino."
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title3",
+      "art-40",
+      "Artículo 40. Transporte y almacenamiento."
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title3",
+      "art-46-bis",
+      "Artículo 46 bis. Instalaciones de GLP a granel."
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title4",
+      "art-67",
+      "Artículo 67. Autorizaciones administrativas."
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title4",
+      "art-73",
+      "Artículo 73. Autorización de instalaciones de distribuc"
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title4",
+      "art-71",
+      "Artículo 71. Forma de autorización de las nuevas instal"
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title4",
+      "art-75",
+      "Artículo 75. Solicitud de autorización administrativa."
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title5",
+      "art-119",
+      "Artículo 119. Estructura del registro administrativo de"
     ]
   ],
   "otorgarle": [
@@ -1927,6 +2407,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-26",
       "Artículo 26. Sistema de formación profesional para el e"
+    ],
+    [
+      "BOE-A-2005-19154",
+      "title2",
+      "art-41",
+      "Artículo 41. Atribuciones del protectorado."
     ]
   ],
   "otorgados": [
@@ -2007,6 +2493,126 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-73",
       "Artículo 73. Uso de títulos académicos otorgados por el"
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title3",
+      "art-34",
+      "Artículo 34. Certificación y validez."
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title3",
+      "art-38",
+      "Artículo 38. Titulación y validez."
+    ],
+    [
+      "BOE-A-1991-7270",
+      "title3",
+      "art-12",
+      "Art. 12. Rentas o ingresos computables."
+    ],
+    [
+      "BOE-A-2008-978",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios registrales."
+    ],
+    [
+      "BOE-A-2020-6621",
+      "title1",
+      "art-1",
+      "Artículo 1. Criterios para ordenar el acceso y la conex"
+    ],
+    [
+      "BOE-A-2020-6621",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto 1955/2000, de"
+    ],
+    [
+      "BOE-A-2021-8447",
+      "title3",
+      "art-7",
+      "Artículo 7. Generación eléctrica en dominio público hid"
+    ],
+    [
+      "BOE-A-2020-17278",
+      "title5",
+      "art-20-ter",
+      "Artículo 20 ter. Criterios aplicables a los concursos d"
+    ],
+    [
+      "BOE-A-2020-17278",
+      "title7",
+      "art-26",
+      "Artículo 26. Caducidad de los permisos de acceso y de c"
+    ],
+    [
+      "BOE-A-2020-17278",
+      "title8",
+      "art-27",
+      "Artículo 27. Hibridación de instalaciones de generación"
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title2",
+      "art-8",
+      "Artículo 8. Titulares."
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title2",
+      "art-16",
+      "Artículo 16. Solicitud y registro."
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title2",
+      "art-21",
+      "Artículo 21. Garantía."
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title2",
+      "art-23",
+      "Artículo 23. Concurrencia de derechos mineros."
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title2",
+      "art-33",
+      "Artículo 33. Anulabilidad de autorizaciones, permisos y"
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title2",
+      "art-34",
+      "Artículo 34. Extinción."
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title4",
+      "art-115",
+      "Artículo 115. Avales otorgados por el Consejo de Minist"
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title4",
+      "art-116",
+      "Artículo 116. Formalización de los avales."
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title4",
+      "art-117",
+      "Artículo 117. Devengo de comisión."
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title4",
+      "art-118",
+      "Artículo 118. Limitación de riesgos."
     ]
   ],
   "otorgada": [
@@ -2351,6 +2957,198 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-5",
       "Artículo 5. Sistema de calificaciones."
+    ],
+    [
+      "BOE-A-2026-24916",
+      "title3",
+      "art-15",
+      "Artículo 15. Calificación de centros asociados y redes "
+    ],
+    [
+      "BOE-A-2026-24916",
+      "title3",
+      "art-17",
+      "Artículo 17. Creación de las redes de centros asociados"
+    ],
+    [
+      "BOE-A-2026-24916",
+      "title3",
+      "art-23",
+      "Artículo 23. Renovación."
+    ],
+    [
+      "BOE-A-2011-1643",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios generales referentes a la autoriz"
+    ],
+    [
+      "BOE-A-2002-25180",
+      "title2",
+      "art-13",
+      "Artículo 13. Fundación en proceso de formación."
+    ],
+    [
+      "BOE-A-2006-839",
+      "title4",
+      "art-87",
+      "Artículo 87. Licencia por razón de matrimonio."
+    ],
+    [
+      "BOE-A-2006-839",
+      "title6",
+      "art-109",
+      "Artículo 109. Concurso de traslado."
+    ],
+    [
+      "BOE-A-2008-978",
+      "title4",
+      "art-38",
+      "Artículo 38. Inscripción de la fusión de fundaciones."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title5",
+      "art-118",
+      "Artículo 118. Elección y responsabilidad ante los tribu"
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title5",
+      "art-125",
+      "Artículo 125. Cuestión de confianza."
+    ],
+    [
+      "BOE-A-2020-6621",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto 1955/2000, de"
+    ],
+    [
+      "BOE-A-2020-6621",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 24/2013, de 26 de di"
+    ],
+    [
+      "BOE-A-2007-16478",
+      "title2",
+      "art-6",
+      "Artículo 6. Determinación de los puntos de medida."
+    ],
+    [
+      "BOE-A-2007-16478",
+      "title3",
+      "art-12",
+      "Artículo 12. Responsables de los puntos de medida."
+    ],
+    [
+      "BOE-A-2014-3248",
+      "title2",
+      "art-6",
+      "Artículo 6. El Gobierno."
+    ],
+    [
+      "BOE-A-2014-3248",
+      "title4",
+      "art-48",
+      "Artículo 48. Clases de Oficinas Consulares y organizaci"
+    ],
+    [
+      "BOE-A-2020-17278",
+      "title5",
+      "art-20",
+      "Artículo 20. Procedimiento para la celebración de concu"
+    ],
+    [
+      "BOE-A-2020-17278",
+      "title7",
+      "art-23",
+      "Artículo 23. Garantías económicas necesarias para la tr"
+    ],
+    [
+      "BOE-A-2020-17278",
+      "title7",
+      "art-26",
+      "Artículo 26. Caducidad de los permisos de acceso y de c"
+    ],
+    [
+      "BOE-A-2020-17278",
+      "title8",
+      "art-27",
+      "Artículo 27. Hibridación de instalaciones de generación"
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-26",
+      "Artículo 26. Efectos retributivos de la modificación de"
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen jurídico de las actividades."
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title2",
+      "art-24-bis",
+      "Artículo 24 bis. Derechos de los titulares de las conce"
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title3",
+      "art-46-bis",
+      "Artículo 46 bis. Instalaciones de GLP a granel."
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title4",
+      "art-63-bis",
+      "Artículo 63 bis. Certificación de los gestores de red d"
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title4",
+      "art-67",
+      "Artículo 67. Autorizaciones administrativas."
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title4",
+      "art-73",
+      "Artículo 73. Autorización de instalaciones de distribuc"
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title2",
+      "art-14",
+      "Artículo 14. Requisitos necesarios para realizar la act"
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title4",
+      "art-71",
+      "Artículo 71. Forma de autorización de las nuevas instal"
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title4",
+      "art-82",
+      "Artículo 82. Constitución de fianza."
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title4",
+      "art-87",
+      "Artículo 87. Transmisión de las instalaciones."
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title4",
+      "art-89",
+      "Artículo 89. Trámites de la solicitud de cierre de inst"
     ]
   ],
   "otorgan": [
@@ -2613,6 +3411,84 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-7",
       "Artículo 7. Competencias del Consejo General."
+    ],
+    [
+      "BOE-A-2026-24916",
+      "title5",
+      "art-45",
+      "Artículo 45. Financiación."
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title2",
+      "art-16",
+      "Artículo 16. Naturaleza."
+    ],
+    [
+      "BOE-A-2005-19154",
+      "title2",
+      "art-23",
+      "Artículo 23. Actividades de la fundación."
+    ],
+    [
+      "BOE-A-2020-6621",
+      "title4",
+      "art-9",
+      "Artículo 9. Definición temporal de plaza kilómetro."
+    ],
+    [
+      "BOE-A-2026-24912",
+      "title3",
+      "art-6",
+      "Artículo 6. Actividades y facultades instrumentales."
+    ],
+    [
+      "BOE-A-2026-24912",
+      "title4",
+      "art-10",
+      "Artículo 10. Funciones del Consejo General."
+    ],
+    [
+      "BOE-A-2020-17278",
+      "title5",
+      "art-20-quinquies",
+      "Artículo 20 quinquies. Reserva de capacidad de almacena"
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-12",
+      "Artículo 12. Otorgamiento del régimen retributivo espec"
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-26",
+      "Artículo 26. Efectos retributivos de la modificación de"
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title5",
+      "art-51",
+      "Artículo 51. Procedimientos administrativos a efectos r"
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title2",
+      "art-31",
+      "Artículo 31. Inspección administrativa."
+    ],
+    [
+      "BOE-A-1995-27964",
+      "title4",
+      "art-10",
+      "Artículo 10. Avales públicos y otras garantías."
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title4",
+      "art-108",
+      "Artículo 108. Cuentas del Tesoro Público y operaciones "
     ]
   ],
   "otorgarse": [
@@ -2777,6 +3653,48 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-121",
       "Artículo 121. Acceso a cursos de especialización de gra"
+    ],
+    [
+      "BOE-A-2026-24919",
+      "title2",
+      "art-9",
+      "Artículo 9. Sistema de calificaciones."
+    ],
+    [
+      "BOE-A-2026-24926",
+      "title3",
+      "art-11",
+      "Artículo 11. Exenciones al cumplimiento de los requisit"
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title5",
+      "art-83",
+      "Artículo 83. Derechos y deberes de las empresas u organ"
+    ],
+    [
+      "BOE-A-1985-12534",
+      "title3",
+      "articulo-veintitres",
+      "Artículo veintitrés"
+    ],
+    [
+      "BOE-A-2020-17278",
+      "title2",
+      "art-6",
+      "Artículo 6. Criterios generales del procedimiento de ob"
+    ],
+    [
+      "BOE-A-2020-17278",
+      "title5",
+      "art-20-quinquies",
+      "Artículo 20 quinquies. Reserva de capacidad de almacena"
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title2",
+      "art-23",
+      "Artículo 23. Concurrencia de derechos mineros."
     ]
   ],
   "otorgase": [
@@ -2961,6 +3879,102 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-52",
       "Artículo 52. Efectos de la resolución favorable de comp"
+    ],
+    [
+      "BOE-A-2026-24919",
+      "title6",
+      "art-37",
+      "Artículo 37. Programas académicos de dobles titulacione"
+    ],
+    [
+      "BOE-A-2026-24919",
+      "title6",
+      "art-38",
+      "Artículo 38. Programas académicos de dobles titulacione"
+    ],
+    [
+      "BOE-A-2026-24926",
+      "title4",
+      "art-14",
+      "Artículo 14. Notificación operacional de módulos de gen"
+    ],
+    [
+      "BOE-A-2002-25180",
+      "title2",
+      "art-9",
+      "Artículo 9. Modalidades de constitución."
+    ],
+    [
+      "BOE-A-2007-6115",
+      "title6",
+      "art-60",
+      "Artículo 60. Acciones positivas en las actividades de f"
+    ],
+    [
+      "BOE-A-2007-6115",
+      "title7",
+      "art-72",
+      "Artículo 72. Consecuencias del incumplimiento de las pr"
+    ],
+    [
+      "BOE-A-2008-978",
+      "title4",
+      "art-25",
+      "Artículo 25. Títulos inscribibles."
+    ],
+    [
+      "BOE-A-2002-22188",
+      "title4",
+      "art-9",
+      "Artículo 9. Límites del consentimiento informado y cons"
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title5",
+      "art-109",
+      "Artículo 109. Decretos legislativos."
+    ],
+    [
+      "BOE-A-2020-6621",
+      "title1",
+      "art-2",
+      "Artículo 2. Desarrollo ordenado de instalaciones de pro"
+    ],
+    [
+      "BOE-A-2020-6621",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 24/2013, de 26 de di"
+    ],
+    [
+      "BOE-A-2020-7439",
+      "title3",
+      "art-10",
+      "Artículo 10. Notificación operacional de módulos de gen"
+    ],
+    [
+      "BOE-A-2020-17278",
+      "title5",
+      "art-19",
+      "Artículo 19. Criterios aplicables a los concursos."
+    ],
+    [
+      "BOE-A-2020-17278",
+      "title5",
+      "art-20-quinquies",
+      "Artículo 20 quinquies. Reserva de capacidad de almacena"
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title5",
+      "art-43",
+      "Artículo 43. Registro de régimen retributivo específico"
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title2",
+      "art-24-bis",
+      "Artículo 24 bis. Derechos de los titulares de las conce"
     ]
   ],
   "otorgo": [
@@ -2981,6 +3995,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-52",
       "Artículo 52. Incumplimiento de las obligaciones del rég"
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title3",
+      "art-19-bis",
+      "Artículo 19 bis. Objeción de conciencia."
     ]
   ],
   "otorgaron": [
@@ -2989,6 +4009,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-80",
       "Artículo 80. Acuerdos o decisiones de clasificación: co"
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title5",
+      "art-119",
+      "Artículo 119. Estructura del registro administrativo de"
     ]
   ],
   "otorgante": [
@@ -3027,6 +4053,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-40",
       "Artículo 40. Subvenciones."
+    ],
+    [
+      "BOE-A-2002-22188",
+      "title4",
+      "art-11",
+      "Artículo 11. Instrucciones previas."
     ]
   ],
   "otorgandole": [
@@ -3123,6 +4155,30 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-31",
       "Artículo 31. Muerte y supervivencia."
+    ],
+    [
+      "BOE-A-2021-8447",
+      "title4",
+      "art-9",
+      "Artículo 9. Exploración, investigación y explotación de"
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title2",
+      "art-15",
+      "Artículo 15. Permisos de investigación."
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title4",
+      "art-72",
+      "Artículo 72. Autorización de instalaciones de forma dir"
+    ],
+    [
+      "BOE-A-1995-27964",
+      "title4",
+      "art-10",
+      "Artículo 10. Avales públicos y otras garantías."
     ]
   ],
   "otorgarlos": [
@@ -3235,6 +4291,54 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-25",
       "Artículo 25. Condiciones y requisitos básicos para el d"
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title5",
+      "art-116",
+      "Artículo 116. Conciertos."
+    ],
+    [
+      "BOE-A-2006-839",
+      "title8",
+      "art-172",
+      "Artículo 172. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2008-978",
+      "title5",
+      "art-45",
+      "Artículo 45. Nombramiento de auditores de cuentas."
+    ],
+    [
+      "BOE-A-2020-17278",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-12",
+      "Artículo 12. Otorgamiento del régimen retributivo espec"
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title4",
+      "art-70",
+      "Artículo 70. Actos administrativos de la autorización."
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title1",
+      "art-10",
+      "Artículo 10. Prerrogativas correspondientes a los derec"
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title2",
+      "art-63",
+      "Artículo 63. Competencias de los ministros."
     ]
   ],
   "otorgable": [
@@ -3243,6 +4347,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-27",
       "Artículo 27. Reformulación de las solicitudes."
+    ],
+    [
+      "BOE-A-2020-17278",
+      "title2",
+      "art-8",
+      "Artículo 8. Inadmisión de solicitudes."
+    ],
+    [
+      "BOE-A-2020-17278",
+      "title5",
+      "art-20",
+      "Artículo 20. Procedimiento para la celebración de concu"
     ]
   ],
   "otan": [
@@ -3313,6 +4429,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-115",
       "Artículo 115. Admisión a ciclos formativos de grado sup"
+    ],
+    [
+      "BOE-A-2026-24931",
+      "title3",
+      "art-12",
+      "Artículo 12. Procedimiento de selección de las entidade"
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title4",
+      "art-71-bis",
+      "Artículo 71 bis. Exenciones relativas a los gasoductos "
     ]
   ],
   "otorgaren": [
@@ -3343,6 +4471,56 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-18",
       "Artículo 18. Procedimiento de declaración de equivalenc"
+    ],
+    [
+      "BOE-A-1995-27964",
+      "title4",
+      "art-10",
+      "Artículo 10. Avales públicos y otras garantías."
+    ]
+  ],
+  "otc": [
+    [
+      "BOE-A-2026-24927",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-24927",
+      "title4",
+      "art-16",
+      "Artículo 16. Oficinas de Transformación Comunitaria."
+    ],
+    [
+      "BOE-A-2026-24927",
+      "title4",
+      "art-17",
+      "Artículo 17. Relación de Oficinas de Transformación Com"
+    ]
+  ],
+  "otorgarlo": [
+    [
+      "BOE-A-2002-22188",
+      "title4",
+      "art-9",
+      "Artículo 9. Límites del consentimiento informado y cons"
+    ]
+  ],
+  "otorgarsele": [
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-31",
+      "Artículo 31. Renuncia definitiva al régimen retributivo"
+    ]
+  ],
+  "otorgarlas": [
+    [
+      "BOE-A-1998-23284",
+      "title6",
+      "art-113",
+      "Artículo 113. Sanciones."
     ]
   ]
 };

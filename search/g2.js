@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["g2"] = {
       "title1",
       "art-11",
       "Artículo 11. Comisión Interministerial de Ciencia, Tecn"
+    ],
+    [
+      "BOE-A-2020-6621",
+      "title3",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 18/2014, de 15 de oc"
     ]
   ]
 };

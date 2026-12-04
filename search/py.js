@@ -37,6 +37,12 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title1",
       "art-3-ter",
       "Artículo 3 ter. Requisitos de inscripción."
+    ],
+    [
+      "BOE-A-2026-24927",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pymes": [
@@ -45,6 +51,18 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title2",
       "art-6",
       "Artículo 6. Sujetos."
+    ],
+    [
+      "BOE-A-2026-24927",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-6621",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 24/2013, de 26 de di"
     ]
   ]
 };

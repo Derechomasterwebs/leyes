@@ -31,6 +31,24 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "title6",
       "art-86",
       "Artículo 86. Responsabilidad de los organizadores de la"
+    ],
+    [
+      "BOE-A-2015-6645",
+      "title3",
+      "art-7-bis",
+      "Artículo 7 bis. Funciones del Comité Ejecutivo del Depo"
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title2",
+      "art-37",
+      "Artículo 37. Principios rectores."
+    ],
+    [
+      "BOE-A-2014-3248",
+      "title2",
+      "art-27",
+      "Artículo 27. Acción Exterior en materia de deporte."
     ]
   ]
 };

@@ -43,6 +43,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title24",
       "art-824",
       "Artículo 824. Oposición cambiaria."
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title4",
+      "art-110",
+      "Artículo 110. Medios de pago."
     ]
   ],
   "cheques": [
@@ -159,6 +165,22 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title3",
       "art-48",
       "Artículo 48. Derechos adquiridos específicos de los odo"
+    ]
+  ],
+  "chancilleria": [
+    [
+      "BOE-A-2007-5825",
+      "title3",
+      "art-68",
+      "Artículo 68. Cultura y patrimonio."
+    ]
+  ],
+  "chapa": [
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-33-quater",
+      "Artículo 33 quater. Incumplimiento relativo a la biomas"
     ]
   ]
 };

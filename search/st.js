@@ -23,6 +23,12 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title8",
       "art-190",
       "Artículo 190. Contenido y momentos de la orientación pr"
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title8",
+      "art-95",
+      "Artículo 95. Cometido y fines."
     ]
   ]
 };

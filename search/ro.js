@@ -63,6 +63,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-4",
       "Artículo 4. Trabajadores por cuenta propia."
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title4",
+      "art-26",
+      "Artículo 26. Prevención en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title4",
+      "art-45",
+      "Artículo 45. Uso seguro y responsable de Internet."
     ]
   ],
   "rojo": [
@@ -97,6 +109,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-152",
       "Artículo 152. Identificación de empresas y organismos e"
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title4",
+      "art-59",
+      "Artículo 59. Participación de los agentes sociales."
     ]
   ],
   "roles": [
@@ -111,6 +129,42 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-46",
       "Artículo 46. Excedencias."
+    ],
+    [
+      "BOE-A-2007-6115",
+      "title3",
+      "art-20",
+      "Artículo 20. Adecuación de las estadísticas y estudios."
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title2",
+      "art-7-quater",
+      "Artículo 7 quater. Corresponsabilidad."
+    ],
+    [
+      "BOE-A-2011-9617",
+      "title1",
+      "art-4-ter",
+      "Artículo 4 ter. Medidas para la igualdad efectiva."
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios generales."
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title1",
+      "art-5",
+      "Artículo 5. Formación."
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title4",
+      "art-27",
+      "Artículo 27. Actuaciones específicas en el ámbito famil"
     ]
   ],
   "rodeado": [
@@ -159,6 +213,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title9",
       "art-125",
       "Artículo 125. Comisión Mixta de Economía y Hacienda."
+    ],
+    [
+      "BOE-A-2005-19154",
+      "title2",
+      "art-51",
+      "Artículo 51. Pleno del Consejo."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title7",
+      "art-184",
+      "Artículo 184. Comisión Mixta de Asuntos Económicos y Fi"
     ]
   ],
   "robos": [
@@ -167,6 +233,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-239",
       "Artículo 239. Fuerza mayor."
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-21",
+      "Artículo 21. Correcciones de los ingresos anuales proce"
     ]
   ],
   "rotulaciones": [
@@ -215,6 +287,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-96",
       "Artículo 96. Período impositivo y devengo."
+    ],
+    [
+      "BOE-A-2026-24932",
+      "title3",
+      "art-24",
+      "Artículo 24. Baja de bienes en la colección estable."
     ]
   ],
   "rodio": [
@@ -277,6 +355,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title1",
+      "art-3",
+      "Artículo 3. Símbolos."
     ]
   ],
   "rompa": [
@@ -321,6 +405,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-12",
       "Artículo 12. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2009-13761",
+      "title1",
+      "art-5",
+      "Artículo 5. El Consejo de Museos."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-12",
+      "Artículo 12. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2011-9617",
+      "title2",
+      "art-8",
+      "Artículo 8. Consejo de Política Científica, Tecnológica"
     ]
   ],
   "rotulacion": [
@@ -363,6 +465,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-28",
       "Artículo 28. Requisitos de calidad y seguridad."
+    ],
+    [
+      "BOE-A-2020-6621",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto 1955/2000, de"
     ]
   ],
   "rodaje": [
@@ -419,6 +527,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-11",
       "Artículo 11. Obligaciones de presentación de estudios d"
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-33-quater",
+      "Artículo 33 quater. Incumplimiento relativo a la biomas"
     ]
   ],
   "rodillas": [
@@ -607,6 +721,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-8",
       "Artículo 8. Pasos a nivel."
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title3",
+      "art-49",
+      "Artículo 49. Garantía de suministro."
     ]
   ],
   "rotulo": [
@@ -615,6 +735,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-108",
       "Artículo 108. Infracciones leves."
+    ],
+    [
+      "BOE-A-1985-12534",
+      "title3",
+      "articulo-diecinueve",
+      "Artículo diecinueve"
     ]
   ],
   "rotaciones": [
@@ -637,6 +763,70 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-17",
       "Artículo 17. Objetivos de la prevención de residuos."
+    ]
+  ],
+  "rodea": [
+    [
+      "BOE-A-2006-7899",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ]
+  ],
+  "romanos": [
+    [
+      "BOE-A-2005-19154",
+      "title2",
+      "art-3",
+      "Artículo 3. Denominación de las fundaciones."
+    ]
+  ],
+  "rodeara": [
+    [
+      "BOE-A-2006-839",
+      "title4",
+      "art-97",
+      "Artículo 97. Prerrogativas, tratamiento y distinciones."
+    ]
+  ],
+  "roll": [
+    [
+      "BOE-A-2021-8447",
+      "title5",
+      "art-16",
+      "Artículo 16. Transporte marítimo y puertos."
+    ]
+  ],
+  "rotativa": [
+    [
+      "BOE-A-2025-8159",
+      "title1",
+      "art-15",
+      "Artículo 15. Comisión de Control Conjunto de los Podere"
+    ]
+  ],
+  "rocas": [
+    [
+      "BOE-A-2014-6123",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ]
+  ],
+  "roj": [
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-18",
+      "Artículo 18. Incentivo a la inversión por reducción del"
+    ]
+  ],
+  "robados": [
+    [
+      "BOE-A-2003-21614",
+      "title4",
+      "art-103",
+      "Artículo 103. Régimen de los valores representativos de"
     ]
   ]
 };

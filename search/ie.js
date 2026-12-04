@@ -27,6 +27,12 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title4",
       "art-123",
       "Artículo 123. Determinación del importe total de la par"
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-26-bis",
+      "Artículo 26 bis. Efectos retributivos de la modificació"
     ]
   ],
   "ie2004": [

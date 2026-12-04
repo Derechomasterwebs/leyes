@@ -199,6 +199,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-39",
       "Artículo 39. Régimen aplicable."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title3",
+      "art-64",
+      "Artículo 64. Transportes y comunicaciones."
     ]
   ],
   "aerea": [
@@ -485,6 +491,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-8",
       "Artículo 8. Dirección General de Aviación Civil."
+    ],
+    [
+      "BOE-A-1995-27964",
+      "title5",
+      "art-35",
+      "Artículo 35. Actualización de las Tasas."
     ]
   ],
   "aereas": [
@@ -651,6 +663,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title3",
+      "art-49",
+      "Artículo 49. Garantía de suministro."
     ]
   ],
   "aeropuerto": [
@@ -719,6 +737,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-39",
       "Artículo 39. Régimen aplicable."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title3",
+      "art-64",
+      "Artículo 64. Transportes y comunicaciones."
     ]
   ],
   "aeroportuarios": [
@@ -967,6 +991,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title9",
       "art-57",
       "Artículo 57. Servidumbre de paso."
+    ],
+    [
+      "BOE-A-2021-8447",
+      "title4",
+      "art-13",
+      "Artículo 13. Objetivos de energías renovables y combust"
     ]
   ],
   "aeroportuaria": [
@@ -1033,6 +1063,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title5",
       "art-87",
       "Artículo 87."
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen jurídico de las actividades."
     ]
   ],
   "aeronautica": [
@@ -1077,6 +1113,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-66",
       "Artículo 66. Exenciones, devoluciones y reducciones."
+    ],
+    [
+      "BOE-A-2026-24912",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "aerodromo": [
@@ -1177,6 +1219,52 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "aerogenerador": [
+    [
+      "BOE-A-2020-7439",
+      "title2",
+      "art-5",
+      "Artículo 5. Instalaciones existentes."
+    ]
+  ],
+  "aerogeneradores": [
+    [
+      "BOE-A-2020-7439",
+      "title2",
+      "art-8",
+      "Artículo 8. Evaluación de la significatividad de los mó"
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-14",
+      "Artículo 14. Criterios para la aplicación del régimen r"
+    ]
+  ],
+  "aeroespacial": [
+    [
+      "BOE-A-2011-9617",
+      "title5",
+      "art-47",
+      "Artículo 47. Organismos Públicos de Investigación de la"
+    ]
+  ],
+  "aerotermica": [
+    [
+      "BOE-A-2014-6123",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ]
+  ],
+  "aemet": [
+    [
+      "BOE-A-2024-10239",
+      "title1",
+      "art-5",
+      "Artículo 5. Secretaría de Estado de Medio Ambiente."
     ]
   ]
 };

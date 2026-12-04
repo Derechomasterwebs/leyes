@@ -24,5 +24,37 @@ window.BOE_SEARCH_SHARDS["pm"] = {
       "art-14",
       "Artículo 14. Mecanismo de compensación simplificada."
     ]
+  ],
+  "pmin": [
+    [
+      "BOE-A-2026-24926",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "pmax": [
+    [
+      "BOE-A-2026-24926",
+      "title2",
+      "art-6",
+      "Artículo 6. Tipologías de demanda."
+    ]
+  ],
+  "pmj": [
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-18",
+      "Artículo 18. Incentivo a la inversión por reducción del"
+    ]
+  ],
+  "pmi": [
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-22",
+      "Artículo 22. Estimación del precio de mercado y ajuste "
+    ]
   ]
 };

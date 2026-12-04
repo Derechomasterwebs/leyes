@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["cd"] = {
       "art-14",
       "Artículo 14. Mecanismo de compensación simplificada."
     ]
+  ],
+  "cdti": [
+    [
+      "BOE-A-2011-9617",
+      "title4",
+      "art-36-sexies",
+      "Artículo 36 sexies. Compra pública de innovación."
+    ]
   ]
 };

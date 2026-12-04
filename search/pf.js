@@ -22,5 +22,29 @@ window.BOE_SEARCH_SHARDS["pf"] = {
       "art-120",
       "Artículo 120. Regla para determinar la participación en"
     ]
+  ],
+  "pfanuali": [
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-22",
+      "Artículo 22. Estimación del precio de mercado y ajuste "
+    ]
+  ],
+  "pftrimi": [
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-22",
+      "Artículo 22. Estimación del precio de mercado y ajuste "
+    ]
+  ],
+  "pfmeni": [
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-22",
+      "Artículo 22. Estimación del precio de mercado y ajuste "
+    ]
   ]
 };

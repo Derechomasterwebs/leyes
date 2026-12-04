@@ -35,6 +35,24 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title4",
       "art-70",
       "Artículo 70. Lugar de realización de las prestaciones d"
+    ],
+    [
+      "BOE-A-1985-12534",
+      "title6",
+      "articulo-cuarenta-y-uno",
+      "Artículo cuarenta y uno"
+    ],
+    [
+      "BOE-A-1985-12534",
+      "title6",
+      "articulo-cuarenta-y-cuatro",
+      "Artículo cuarenta y cuatro"
+    ],
+    [
+      "BOE-A-1995-27964",
+      "title5",
+      "art-35",
+      "Artículo 35. Actualización de las Tasas."
     ]
   ],
   "azucares": [
@@ -81,6 +99,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title13",
       "art-201",
       "Artículo 201. Extinción de la autorización de residenci"
+    ],
+    [
+      "BOE-A-2021-8447",
+      "title6",
+      "art-26",
+      "Artículo 26. Fomento de la capacidad de absorción de lo"
     ]
   ],
   "azudes": [
@@ -111,6 +135,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title3",
       "art-11",
       "Artículo 11. Restricciones a la venta e instalación de "
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "azulejos": [
@@ -119,6 +149,14 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title4",
       "art-30",
       "Artículo 30. Residuos de construcción y demolición."
+    ]
+  ],
+  "azud": [
+    [
+      "BOE-A-2014-6123",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ]
 };

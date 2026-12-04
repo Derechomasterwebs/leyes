@@ -37,6 +37,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title4",
       "art-137",
       "Artículo 137. Acreditaciones, certificados y titulacion"
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title5",
+      "art-51",
+      "Artículo 51. Procedimientos administrativos a efectos r"
     ]
   ],
   "xiv": [

@@ -43,6 +43,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title4",
       "art-37",
       "Artículo 37. Contenido mínimo del contrato de acceso de"
+    ],
+    [
+      "BOE-A-2020-17278",
+      "title7",
+      "art-26",
+      "Artículo 26. Caducidad de los permisos de acceso y de c"
     ]
   ],
   "cnig": [
@@ -103,6 +109,14 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title2",
       "art-24",
       "Artículo 24. Disolución del Consorcio BSC-CNS y entrada"
+    ]
+  ],
+  "cne": [
+    [
+      "BOE-A-1998-23284",
+      "title6",
+      "art-109",
+      "Artículo 109. Infracciones muy graves."
     ]
   ]
 };

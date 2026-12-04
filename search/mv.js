@@ -13,6 +13,12 @@ window.BOE_SEARCH_SHARDS["mv"] = {
       "title4",
       "art-10",
       "Artículo 10. Equipos de medida de las instalaciones aco"
+    ],
+    [
+      "BOE-A-2007-16478",
+      "title2",
+      "art-7",
+      "Artículo 7. Clasificación de los puntos de medida y fro"
     ]
   ],
   "mvdi": [

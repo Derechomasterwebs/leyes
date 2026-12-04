@@ -73,6 +73,18 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title15",
       "art-246",
       "Artículo 246. Reconocimiento de resoluciones de expulsi"
+    ],
+    [
+      "BOE-A-2014-3248",
+      "title4",
+      "art-50",
+      "Artículo 50. Oficinas Consulares conjuntas con Estados "
+    ],
+    [
+      "BOE-A-1995-27964",
+      "title5",
+      "art-35",
+      "Artículo 35. Actualización de las Tasas."
     ]
   ],
   "scheme": [

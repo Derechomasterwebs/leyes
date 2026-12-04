@@ -54,5 +54,35 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "art-17",
       "Artículo 17. Patrimonio y recursos propios."
     ]
+  ],
+  "icom": [
+    [
+      "BOE-A-2009-13761",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2009-13761",
+      "title1",
+      "art-5",
+      "Artículo 5. El Consejo de Museos."
+    ]
+  ],
+  "icex": [
+    [
+      "BOE-A-2014-3248",
+      "title4",
+      "art-58",
+      "Artículo 58. De la formación del personal del Servicio "
+    ]
+  ],
+  "icts": [
+    [
+      "BOE-A-2011-9617",
+      "title2",
+      "art-8",
+      "Artículo 8. Consejo de Política Científica, Tecnológica"
+    ]
   ]
 };

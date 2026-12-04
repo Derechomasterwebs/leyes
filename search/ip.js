@@ -66,5 +66,13 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "art-5",
       "Artículo 5. Planificación de infraestructuras ferroviar"
     ]
+  ],
+  "ipcc": [
+    [
+      "BOE-A-2021-8447",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ]
   ]
 };

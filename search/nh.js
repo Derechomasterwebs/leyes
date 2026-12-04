@@ -14,5 +14,37 @@ window.BOE_SEARCH_SHARDS["nh"] = {
       "art-4",
       "Artículo 4. Certificados y acreditaciones personales."
     ]
+  ],
+  "nhj": [
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-18",
+      "Artículo 18. Incentivo a la inversión por reducción del"
+    ]
+  ],
+  "nhinst": [
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-21",
+      "Artículo 21. Correcciones de los ingresos anuales proce"
+    ]
+  ],
+  "nhmin": [
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-21",
+      "Artículo 21. Correcciones de los ingresos anuales proce"
+    ]
+  ],
+  "nhi": [
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-22",
+      "Artículo 22. Estimación del precio de mercado y ajuste "
+    ]
   ]
 };

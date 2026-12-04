@@ -43,6 +43,18 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title2",
       "art-11-ter",
       "Artículo 11 ter. Legitimación para la defensa del derec"
+    ],
+    [
+      "BOE-A-2015-6645",
+      "title3",
+      "art-7-bis",
+      "Artículo 7 bis. Funciones del Comité Ejecutivo del Depo"
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title1",
+      "art-5",
+      "Artículo 5. Formación."
     ]
   ],
   "lgtbifobia": [
@@ -57,6 +69,12 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title10",
       "art-124",
       "Artículo 124. Instalaciones deportivas."
+    ],
+    [
+      "BOE-A-2015-6645",
+      "title3",
+      "art-7-bis",
+      "Artículo 7 bis. Funciones del Comité Ejecutivo del Depo"
     ]
   ]
 };

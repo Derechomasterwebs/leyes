@@ -19,6 +19,12 @@ window.BOE_SEARCH_SHARDS["yo"] = {
       "title1",
       "art-2",
       "Artículo 2. Duración de los programas de apoyo."
+    ],
+    [
+      "BOE-A-2021-8447",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
     ]
   ]
 };

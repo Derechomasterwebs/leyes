@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["iz"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2008-978",
+      "title3",
+      "art-20",
+      "Artículo 20. Ordenación de los asientos."
     ]
   ],
   "izquierda": [
