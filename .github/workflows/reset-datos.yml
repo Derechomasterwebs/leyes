@@ -1,0 +1,30 @@
+name: Resetear Datos BOE (Limpieza Total)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  reset-datos:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Clonar repositorio (soporte nativo SHA-256)
+        run: |
+          git clone "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" .
+          git checkout "${{ github.ref_name }}"
+
+      - name: Borrar datos autogenerados antiguos
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git rm -rf --ignore-unmatch leyes/ l/ search/ BOE-*/ sitemap.xml robots.txt llms.txt
+
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: reset limpio de datos autogenerados para arquitectura por Títulos"
+            git push
+          else
+            echo "El repositorio ya estaba limpio."
+          fi
