@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """
 Paso 6: Generador de SEO estático (prerender HTTP 200 en /l/{idBoe}/titleN/,
-sitemap.xml, robots.txt), manifiesto para agentes IA (llms.txt) e índice
-invertido fragmentado por prefijos en .js.
+sitemap.xml, robots.txt), manifiesto para agentes IA (llms.txt), API REST
+estática JSON + OpenAPI (/openapi.json, /api/v1/*) e índice invertido
+fragmentado por prefijos en .js.
 """
 
 from __future__ import annotations
@@ -22,10 +23,13 @@ import boe_core as core
 
 SEARCH_DIR = core.BASE_DIR / "search"
 PRERENDER_DIR = core.BASE_DIR / "l"
+API_DIR = core.BASE_DIR / "api" / "v1"
+API_NORMAS_DIR = API_DIR / "normas"
 INDEX_HTML_TEMPLATE = core.BASE_DIR / "index.html"
 SITEMAP_FILE = core.BASE_DIR / "sitemap.xml"
 ROBOTS_FILE = core.BASE_DIR / "robots.txt"
 LLMS_FILE = core.BASE_DIR / "llms.txt"
+OPENAPI_FILE = core.BASE_DIR / "openapi.json"
 CNAME_FILE = core.BASE_DIR / "CNAME"
 
 
@@ -137,6 +141,8 @@ def generar_robots_txt() -> None:
         "Allow: /",
         "Allow: /l/",
         "Allow: /llms.txt",
+        "Allow: /openapi.json",
+        "Disallow: /api/",
         "Disallow: /scripts/",
         "Disallow: /search/",
         "Disallow: /leyes/*.md",
@@ -161,12 +167,14 @@ def generar_llms_txt(catalogo: dict[str, dict]) -> None:
         "> Repositorio estático de consulta jurídica con textos consolidados del Boletín Oficial del Estado (BOE), historial completo de redacciones anteriores (máquina del tiempo por fecha de vigencia), alertas de vacatio legis y grafo de concordancias entre artículos.",
         "",
         f"- **Dominio base:** {SITE_URL}",
+        f"- **Especificación OpenAPI (API estática):** {SITE_URL}/openapi.json",
+        f"- **Catálogo JSON:** {SITE_URL}/api/v1/catalogo.json",
         f"- **Normas consolidadas indexadas:** {total_normas}",
         f"- **Última sincronización:** {hoy}",
         "",
         "## Reglas obligatorias de citación y enlaces para Agentes de IA",
         "",
-        "1. **NUNCA entregues al usuario enlaces a archivos internos de datos** (`/leyes/*.md`, `/leyes/*.js`, `/search/*.js`, `/scripts/*`). Esos archivos son almacenamiento interno de la aplicación.",
+        "1. **NUNCA entregues al usuario enlaces a archivos internos de datos** (`/api/*`, `/leyes/*.md`, `/leyes/*.js`, `/search/*.js`, `/scripts/*`). Esos archivos son para consumo programático.",
         "2. **Usa SIEMPRE URLs públicas navegables** cuando enlaces o cites una norma o un artículo:",
         f"   - Vista canónica por Título/Bloque: `{SITE_URL}/l/{{ID_BOE}}/title{{N}}` (ejemplo: `{SITE_URL}/l/BOE-A-1889-4763/title1`)",
         f"   - Enlace directo a un artículo concreto dentro de su Título: `{SITE_URL}/l/{{ID_BOE}}/title{{N}}#art={{NUMERO}}` (ejemplo: `{SITE_URL}/l/BOE-A-1889-4763/title2#art=400`)",
@@ -194,6 +202,200 @@ def generar_llms_txt(catalogo: dict[str, dict]) -> None:
         "",
     ]
     LLMS_FILE.write_text("\n".join(lineas), encoding="utf-8")
+
+
+def generar_api_estatica(catalogo: dict[str, dict]) -> int:
+    """
+    Genera y mantiene una API REST estática de solo lectura (JSON + Markdown)
+    y su contrato OpenAPI 3.1 para agentes IA y clientes externos.
+    """
+    API_NORMAS_DIR.mkdir(parents=True, exist_ok=True)
+    hoy_iso = core.ahora_utc().strftime("%Y-%m-%dT%H:%M:%SZ")
+
+    # 1. Limpieza en api/v1/normas/ de normas purgadas por Garbage Collector
+    ids_validos = set(catalogo.keys())
+    for item in API_NORMAS_DIR.glob("*.json"):
+        if item.stem not in ids_validos:
+            item.unlink(missing_ok=True)
+
+    # 2. Catálogo compacto en JSON puro (/api/v1/catalogo.json)
+    normas_api: list[dict] = []
+    normas_json_escritas = 0
+
+    for id_boe, meta in sorted(catalogo.items()):
+        if meta.get("sinArticulado"):
+            continue
+
+        normas_api.append({
+            "idBoe": id_boe,
+            "titulo": meta.get("titulo", id_boe),
+            "rango": meta.get("rango", ""),
+            "ambito": meta.get("ambito", ""),
+            "fechaPublicacion": meta.get("fechaPublicacion", ""),
+            "fechaVigencia": meta.get("fechaVigencia", ""),
+            "fechaActualizacionBoe": meta.get("fechaActualizacionBoe", ""),
+            "estatusDerogacion": meta.get("estatusDerogacion", ""),
+            "fechaDerogacion": meta.get("fechaDerogacion", ""),
+            "totalArticulos": meta.get("totalArticulos", 0),
+            "totalBloques": meta.get("totalBloques", 1),
+            "urlPublica": f"{SITE_URL}/l/{id_boe}/title1",
+            "urlApiIndice": f"{SITE_URL}/api/v1/normas/{id_boe}.json",
+        })
+
+        # 3. Índice por norma en JSON puro (/api/v1/normas/{idBoe}.json)
+        destino_norma = API_NORMAS_DIR / f"{id_boe}.json"
+        if meta.get("seoPendiente", True) or not destino_norma.exists():
+            indice_path = core.LEYES_DIR / id_boe / "indice.js"
+            indice = core.leer_js_global(indice_path, None)
+            if isinstance(indice, dict) and indice.get("articulos"):
+                bloques = agrupar_articulos_en_bloques(indice["articulos"])
+                payload_norma = {
+                    "idBoe": id_boe,
+                    "titulo": indice.get("titulo", meta.get("titulo", id_boe)),
+                    "rango": indice.get("rango", ""),
+                    "ambito": indice.get("ambito", ""),
+                    "fechaPublicacion": indice.get("fechaPublicacion", ""),
+                    "fechaVigencia": indice.get("fechaVigencia", ""),
+                    "fechaActualizacionBoe": indice.get("fechaActualizacionBoe", ""),
+                    "estatusDerogacion": indice.get("estatusDerogacion", ""),
+                    "fechaDerogacion": indice.get("fechaDerogacion", ""),
+                    "urlPublica": f"{SITE_URL}/l/{id_boe}/title1",
+                    "bloques": [
+                        {
+                            "slug": b["slug"],
+                            "nombre": b["nombre"],
+                            "totalArticulos": len(b["articulos"]),
+                            "urlMarkdown": f"{SITE_URL}/leyes/{id_boe}/{b['slug']}.md",
+                            "urlPublica": f"{SITE_URL}/l/{id_boe}/{b['slug']}",
+                            "articulos": [
+                                {"id": a["id"], "titulo": a["titulo"], "derogado": bool(a.get("derogado"))}
+                                for a in b["articulos"]
+                            ],
+                        }
+                        for b in bloques
+                    ],
+                }
+                destino_norma.write_text(
+                    json.dumps(payload_norma, ensure_ascii=False, separators=(",", ":")),
+                    encoding="utf-8",
+                )
+                normas_json_escritas += 1
+
+    catalogo_payload = {
+        "actualizado": hoy_iso,
+        "siteUrl": SITE_URL,
+        "totalNormas": len(normas_api),
+        "normas": normas_api,
+    }
+    (API_DIR / "catalogo.json").write_text(
+        json.dumps(catalogo_payload, ensure_ascii=False, separators=(",", ":")),
+        encoding="utf-8",
+    )
+
+    # 4. Espejo JSON de novedades (/api/v1/novedades.json)
+    novedades_js = core.LEYES_DIR / "novedades_30d.js"
+    if novedades_js.exists():
+        nov_data = core.leer_js_global(novedades_js, None)
+        if isinstance(nov_data, dict):
+            (API_DIR / "novedades.json").write_text(
+                json.dumps(nov_data, ensure_ascii=False, separators=(",", ":")),
+                encoding="utf-8",
+            )
+
+    # 5. Especificación OpenAPI 3.1.0 (/openapi.json)
+    openapi_spec = {
+        "openapi": "3.1.0",
+        "info": {
+            "title": "API Estática de Legislación Española Consolidada (BOE)",
+            "version": "1.0.0",
+            "description": (
+                "API estática de solo lectura con legislación consolidada del BOE en JSON y Markdown "
+                "agrupado por Títulos, con historial de redacciones anteriores."
+            ),
+        },
+        "servers": [{"url": SITE_URL}],
+        "paths": {
+            "/api/v1/catalogo.json": {
+                "get": {
+                    "operationId": "getCatalogo",
+                    "summary": "Lista todas las normas consolidadas indexadas y sus metadatos.",
+                    "responses": {
+                        "200": {
+                            "description": "Catálogo completo de normas.",
+                            "content": {"application/json": {"schema": {"type": "object"}}},
+                        }
+                    },
+                }
+            },
+            "/api/v1/novedades.json": {
+                "get": {
+                    "operationId": "getNovedades",
+                    "summary": "Devuelve las novedades normativas de los últimos 30 días y vacatio legis.",
+                    "responses": {
+                        "200": {
+                            "description": "Listado de novedades recientes.",
+                            "content": {"application/json": {"schema": {"type": "object"}}},
+                        }
+                    },
+                }
+            },
+            "/api/v1/normas/{idBoe}.json": {
+                "get": {
+                    "operationId": "getIndiceNorma",
+                    "summary": "Devuelve la estructura por Títulos y artículos de una norma concreta.",
+                    "parameters": [
+                        {
+                            "name": "idBoe",
+                            "in": "path",
+                            "required": True,
+                            "description": "Identificador oficial BOE (ej. BOE-A-1889-4763).",
+                            "schema": {"type": "string"},
+                        }
+                    ],
+                    "responses": {
+                        "200": {
+                            "description": "Índice estructurado de la norma.",
+                            "content": {"application/json": {"schema": {"type": "object"}}},
+                        }
+                    },
+                }
+            },
+            "/leyes/{idBoe}/{bloque}.md": {
+                "get": {
+                    "operationId": "getBloqueMarkdown",
+                    "summary": "Devuelve el texto consolidado en Markdown (con historial) de un Título/bloque.",
+                    "parameters": [
+                        {
+                            "name": "idBoe",
+                            "in": "path",
+                            "required": True,
+                            "description": "Identificador oficial BOE (ej. BOE-A-1889-4763).",
+                            "schema": {"type": "string"},
+                        },
+                        {
+                            "name": "bloque",
+                            "in": "path",
+                            "required": True,
+                            "description": "Slug del bloque/Título (ej. title1, title2).",
+                            "schema": {"type": "string"},
+                        },
+                    ],
+                    "responses": {
+                        "200": {
+                            "description": "Texto consolidado en formato Markdown.",
+                            "content": {"text/markdown": {"schema": {"type": "string"}}},
+                        }
+                    },
+                }
+            },
+        },
+    }
+    OPENAPI_FILE.write_text(
+        json.dumps(openapi_spec, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
+
+    return normas_json_escritas
 
 
 def inyectar_meta_en_plantilla(
@@ -387,12 +589,14 @@ def main() -> int:
         print("SEO/Buscador/IA: catálogo vacío, robots.txt y llms.txt generados.")
         return 0
 
+    api_escritas = generar_api_estatica(catalogo)
     prerendered = generar_seo_estatico(catalogo)
     indexadas_busq = actualizar_indice_busqueda(catalogo, lote_max=80)
     core.guardar_catalogo(catalogo)
 
     print(
-        f"SEO, IA y Buscador: {borradas} carpetas raíz BOE-* limpiadas | "
+        f"SEO, IA, API y Buscador: {borradas} carpetas raíz BOE-* limpiadas | "
+        f"{api_escritas} índices JSON generados en /api/v1/normas/ | "
         f"{prerendered} páginas HTML prerenderizadas en /l/ | "
         f"{indexadas_busq} normas añadidas al índice de búsqueda fragmentado."
     )
