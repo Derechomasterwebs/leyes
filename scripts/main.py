@@ -35,13 +35,16 @@ def main() -> int:
     # 3. Generar feed de novedades (últimos 30 días) y tablón de cambios normativos
     lanzar_script("03_novedades_tablon.py")
 
-    # 4. Garbage collector: purgar normas que hayan superado los 10 años derogadas
+    # 4. Secretario auditor: completar metadatos faltantes (fechas de vigencia/derogación/anulación)
+    lanzar_script("07_auditor_metadatos.py", "--limite", "300")
+
+    # 5. Garbage collector: purgar normas que hayan superado los 5 años derogadas/anuladas
     lanzar_script("04_garbage_collector.py")
 
-    # 5. Actualizar grafo de remisiones y concordancias entre artículos/leyes
+    # 6. Actualizar grafo de remisiones y concordancias entre artículos/leyes
     lanzar_script("05_remisiones.py")
 
-    # 6. Actualizar robots.txt, sitemap.xml, prerender SEO y shards de búsqueda
+    # 7. Actualizar robots.txt, sitemap.xml, prerender SEO y shards de búsqueda
     lanzar_script("06_seo_y_buscador.py")
 
     print("\nPipeline finalizado correctamente.")
