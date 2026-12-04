@@ -827,6 +827,15 @@
           ? recientes.map((n) => renderLawCard(n)).join("")
           : `<p style="color:var(--text-muted);">Aún no hay normas descargadas para este filtro.</p>`}
       </div>
+
+      <footer style="margin-top:36px;padding-top:14px;border-top:1px solid var(--border);font-size:0.76rem;color:var(--text-muted);display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;">
+        <span>Fuente: BOE Datos Abiertos (texto consolidado).</span>
+        <span>
+          Agentes y API:
+          <a href="/openapi.json" target="_blank" rel="noopener noreferrer" style="color:inherit;">OpenAPI 3.1</a> ·
+          <a href="/llms.txt" target="_blank" rel="noopener noreferrer" style="color:inherit;">llms.txt</a>
+        </span>
+      </footer>
     `;
 
     bindRecentSearchButtons(reader);
