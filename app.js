@@ -100,15 +100,15 @@
   function updateSEO({ title, description, canonicalPath, noindex = false, jsonLd = null }) {
     document.title = title;
 
-    let metaDesc = document.querySelector('meta[name="description"]');
+    const metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) metaDesc.setAttribute("content", description);
 
-    let metaRobots = document.querySelector('meta[name="robots"]');
+    const metaRobots = document.querySelector('meta[name="robots"]');
     if (metaRobots) {
       metaRobots.setAttribute("content", noindex ? "noindex, follow" : "index, follow");
     }
 
-    let linkCanon = document.querySelector('link[rel="canonical"]');
+    const linkCanon = document.querySelector('link[rel="canonical"]');
     if (linkCanon) {
       const origin = window.location.origin;
       const cleanPath = canonicalPath.startsWith("/") ? canonicalPath : `/${canonicalPath}`;
@@ -134,7 +134,6 @@
     const grupos = [];
     const mapa = new Map();
 
-    // Determinamos nivel de agrupación óptimo (Título > Libro > Capítulo > Único)
     const tieneTitulos = articulos.some((a) => a.tituloNorma);
     const tieneLibros = articulos.some((a) => a.libro);
     const tieneCapitulos = articulos.some((a) => a.capitulo);
@@ -170,7 +169,7 @@
   // -------------------------------------------------------------------------
 
   function escapeHtml(str) {
-    return str
+    return String(str)
       .replace(/&/g, "&amp;")
       .replace(/</g, "&lt;")
       .replace(/>/g, "&gt;")
@@ -222,7 +221,6 @@
         continue;
       }
 
-      // Omitimos el H1 inicial porque ya lo pintamos en la cabecera de la tarjeta
       if (i === 0 && line.startsWith("# ")) continue;
 
       if (line.startsWith("|") && line.endsWith("|")) {
@@ -270,7 +268,7 @@
     const path = window.location.pathname.replace(/^\/+|\/+$/g, "");
     const hash = window.location.hash.replace(/^#/, "");
     const params = new URLSearchParams(hash);
-    const artParam = params.get("art"); // ej. #art=400 -> art-400
+    const artParam = params.get("art");
 
     if (!path) return { view: "home" };
     if (path === "tablon") return { view: "tablon" };
@@ -281,7 +279,7 @@
       return {
         view: "norma",
         idBoe: parts[0].toUpperCase(),
-        subVista: (parts[1] || "").toLowerCase(), // "", "title1", "title2", "completa"
+        subVista: (parts[1] || "").toLowerCase(),
         targetArt: artParam ? normalizeArtSlug(artParam) : null,
       };
     }
@@ -340,6 +338,8 @@
       .sort((a, b) => (b.fechaActualizacionBoe || "").localeCompare(a.fechaActualizacionBoe || ""))
       .slice(0, 12);
 
+    const history = getSearchHistory();
+
     const reader = document.getElementById("reader");
     reader.innerHTML = `
       <section class="norma-header">
@@ -349,7 +349,14 @@
         </p>
       </section>
 
-      <div id="search-results-area"></div>
+      <div id="search-results-area">
+        ${history.length ? `
+          <div style="margin-bottom:20px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;">
+            <span style="font-size:0.78rem;color:var(--text-muted);">Búsquedas recientes:</span>
+            ${history.map((h) => `<button type="button" class="art-btn btn-recent-search" data-q="${escapeHtml(h)}">${escapeHtml(h)}</button>`).join("")}
+          </div>
+        ` : ""}
+      </div>
 
       ${destacadas.length ? `
         <h2>Códigos y Leyes Fundamentales</h2>
@@ -365,6 +372,8 @@
           : `<p style="color:var(--text-muted);">Aún no hay normas descargadas. Ejecuta el workflow de GitHub Actions para poblar el catálogo.</p>`}
       </div>
     `;
+
+    bindRecentSearchButtons(reader);
   }
 
   function renderLawCard(n) {
@@ -411,20 +420,17 @@
     const bloques = agruparEnBloques(indice.articulos);
     const esCompleta = subVista === "completa";
 
-    // Determinar bloque activo
     let bloqueActivo = bloques[0];
     if (!esCompleta) {
       if (subVista) {
         const encontrado = bloques.find((b) => b.slug === subVista);
         if (encontrado) bloqueActivo = encontrado;
       } else if (targetArt) {
-        // Si entró por /BOE-A-1889-4763#art=400, localizamos en qué título está el art-400
         const conArt = bloques.find((b) => b.articulos.some((a) => a.id === targetArt));
         if (conArt) bloqueActivo = conArt;
       }
     }
 
-    // SEO: La canónica SIEMPRE apunta a la vista por Título (/BOE-.../titleX)
     const bloqueCanonico = esCompleta
       ? (targetArt ? bloques.find((b) => b.articulos.some((a) => a.id === targetArt)) || bloques[0] : bloques[0])
       : bloqueActivo;
@@ -438,7 +444,7 @@
       title: tituloPagina,
       description: `${indice.titulo}. ${bloqueActivo.nombre} (${indice.idBoe}). Texto consolidado vigente, historial de reformas y concordancias.`,
       canonicalPath: canonicalUrl,
-      noindex: esCompleta, // Evita contenido duplicado frente a los títulos canónicos
+      noindex: esCompleta,
       jsonLd: {
         "@context": "https://schema.org",
         "@type": "Legislation",
@@ -450,7 +456,6 @@
       },
     });
 
-    // Pintar Sidebar con estructura de bloques + navegación rápida a artículos del bloque
     const articulosVista = esCompleta ? indice.articulos : bloqueActivo.articulos;
     const sidebar = document.getElementById("sidebar");
     sidebar.innerHTML = `
@@ -504,7 +509,6 @@
       <div id="scroll-sentinel" style="height:40px;"></div>
     `;
 
-    // Renderizado progresivo (inmediato para un Título; en lotes de 45 para Ley Completa)
     const container = document.getElementById("articles-container");
     const remisionesData = await ensureRemisiones();
     const remNorma = (remisionesData.normas && remisionesData.normas[idBoe]) || {};
@@ -575,7 +579,6 @@
       renderedCount = targetEnd;
     }
 
-    // Si hay ancla #art=400, aseguramos que se renderice hasta ese índice antes de hacer scroll
     let targetIndex = 0;
     if (targetArt) {
       const foundIdx = articulosVista.findIndex((a) => a.id === targetArt);
@@ -588,7 +591,6 @@
       focusArticle(targetArt);
     }
 
-    // Infinite scroll suave para modo Ley Completa
     if (STATE.activeObserver) STATE.activeObserver.disconnect();
     if (esCompleta && renderedCount < articulosVista.length) {
       const sentinel = document.getElementById("scroll-sentinel");
@@ -600,7 +602,6 @@
       STATE.activeObserver.observe(sentinel);
     }
 
-    // Filtro en vivo dentro de la vista actual
     const filterInput = document.getElementById("in-law-filter");
     const chkDerogados = document.getElementById("chk-hide-derogados");
 
@@ -608,7 +609,6 @@
       const q = filterInput.value.trim().toLowerCase();
       const hideDer = chkDerogados.checked;
       if (q && renderedCount < articulosVista.length) {
-        // Si el usuario filtra por texto en ley completa, cargamos el resto para buscar en todo
         await renderNextBatch(articulosVista.length);
       }
       container.querySelectorAll(".articulo-card").forEach((card) => {
@@ -625,7 +625,6 @@
     filterInput.addEventListener("input", applyInLawFilter);
     chkDerogados.addEventListener("change", applyInLawFilter);
 
-    // Delegación de eventos en botones de cada artículo (Citar / Concordancias)
     container.addEventListener("click", (ev) => {
       const btnCopy = ev.target.closest(".btn-copy-cita");
       if (btnCopy) {
@@ -764,11 +763,97 @@
   }
 
   // -------------------------------------------------------------------------
-  // Buscador global en vivo + Eventos UI
+  // Buscador global híbrido (Normas + Índice invertido por shards + Historial)
   // -------------------------------------------------------------------------
 
+  const SEARCH_HISTORY_KEY = "lex_search_history_v1";
+  const MAX_SEARCH_HISTORY = 15;
+
+  function getSearchHistory() {
+    try {
+      const raw = JSON.parse(localStorage.getItem(SEARCH_HISTORY_KEY) || "[]");
+      return Array.isArray(raw) ? raw : [];
+    } catch {
+      return [];
+    }
+  }
+
+  function saveSearchHistory(term) {
+    const clean = term.trim();
+    if (clean.length < 3) return;
+    const prev = getSearchHistory().filter((x) => x.toLowerCase() !== clean.toLowerCase());
+    prev.unshift(clean);
+    localStorage.setItem(SEARCH_HISTORY_KEY, JSON.stringify(prev.slice(0, MAX_SEARCH_HISTORY)));
+  }
+
+  function bindRecentSearchButtons(rootEl) {
+    rootEl.querySelectorAll(".btn-recent-search").forEach((btn) => {
+      btn.onclick = () => {
+        const input = document.getElementById("global-search");
+        input.value = btn.dataset.q;
+        handleGlobalSearch(btn.dataset.q);
+      };
+    });
+  }
+
+  function normalizeSearchToken(word) {
+    return word
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .toLowerCase()
+      .replace(/[^a-z0-9]/g, "");
+  }
+
+  async function queryShardIndex(query) {
+    const rawWords = query.split(/\s+/).map(normalizeSearchToken).filter((w) => w.length >= 3);
+    if (!rawWords.length) return [];
+
+    window.BOE_SEARCH_SHARDS = window.BOE_SEARCH_SHARDS || {};
+    const shardsNeeded = [...new Set(rawWords.map((w) => w.slice(0, 2)))];
+
+    await Promise.all(
+      shardsNeeded.map((sh) =>
+        loadScriptOnce(`search/${sh}.js`).catch(() => null)
+      )
+    );
+
+    const candidateSets = [];
+    for (const w of rawWords) {
+      const sh = w.slice(0, 2);
+      const bucket = window.BOE_SEARCH_SHARDS[sh] || {};
+      const matches = [];
+      for (const [tok, refs] of Object.entries(bucket)) {
+        if (tok === w || tok.startsWith(w)) {
+          matches.push(...refs);
+        }
+      }
+      candidateSets.push(matches);
+    }
+
+    if (!candidateSets.length || !candidateSets[0].length) return [];
+
+    const scored = new Map();
+    candidateSets.forEach((list, termIdx) => {
+      const seenInTerm = new Set();
+      for (const ref of list) {
+        const key = `${ref[0]}::${ref[2]}`;
+        if (seenInTerm.has(key)) continue;
+        seenInTerm.add(key);
+        const entry = scored.get(key) || { ref, score: 0 };
+        entry.score += termIdx === 0 ? 2 : 1;
+        scored.set(key, entry);
+      }
+    });
+
+    return [...scored.values()]
+      .filter((item) => item.score >= candidateSets.length)
+      .sort((a, b) => b.score - a.score)
+      .slice(0, 40)
+      .map((item) => item.ref);
+  }
+
   async function handleGlobalSearch(query) {
-    const q = query.trim().toLowerCase();
+    const q = query.trim();
     if (!q) {
       const area = document.getElementById("search-results-area");
       if (area) area.innerHTML = "";
@@ -780,26 +865,70 @@
     }
 
     const cat = await ensureCatalogo();
-    const normas = Object.values(cat.normas || {});
-    const matches = normas
+    const normasMap = cat.normas || {};
+    const normas = Object.values(normasMap);
+    const qLower = q.toLowerCase();
+
+    const lawMatches = normas
       .filter((n) =>
-        (n.titulo || "").toLowerCase().includes(q) ||
-        (n.idBoe || "").toLowerCase().includes(q)
+        (n.titulo || "").toLowerCase().includes(qLower) ||
+        (n.idBoe || "").toLowerCase().includes(qLower)
       )
-      .slice(0, 30);
+      .slice(0, 18);
+
+    const articleRefs = await queryShardIndex(q);
+    if (lawMatches.length || articleRefs.length) {
+      saveSearchHistory(q);
+    }
 
     const area = document.getElementById("search-results-area");
     if (!area) return;
 
+    const history = getSearchHistory();
+
     area.innerHTML = `
-      <h2>Resultados para "${escapeHtml(query)}" (${matches.length}${matches.length === 30 ? "+" : ""})</h2>
-      <div class="grid-cards" style="margin-bottom:32px;">
-        ${matches.length
-          ? matches.map((n) => renderLawCard(n)).join("")
-          : `<p style="color:var(--text-muted);">No se encontraron normas con ese criterio.</p>`}
-      </div>
+      ${history.length ? `
+        <div style="margin-bottom:16px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;">
+          <span style="font-size:0.78rem;color:var(--text-muted);">Búsquedas recientes:</span>
+          ${history.map((h) => `<button type="button" class="art-btn btn-recent-search" data-q="${escapeHtml(h)}">${escapeHtml(h)}</button>`).join("")}
+        </div>
+      ` : ""}
+
+      ${lawMatches.length ? `
+        <h2>Normas coincidentes (${lawMatches.length})</h2>
+        <div class="grid-cards" style="margin-bottom:28px;">
+          ${lawMatches.map((n) => renderLawCard(n)).join("")}
+        </div>
+      ` : ""}
+
+      <h2>Artículos que contienen "${escapeHtml(q)}" (${articleRefs.length}${articleRefs.length === 40 ? "+" : ""})</h2>
+      ${articleRefs.length ? `
+        <div style="display:flex;flex-direction:column;gap:10px;margin-bottom:32px;">
+          ${articleRefs.map(([idBoe, bloqueSlug, artSlug, artTitulo]) => {
+            const metaNorma = normasMap[idBoe];
+            const numArt = artSlug.replace(/^art-/, "");
+            return `
+              <a href="/${idBoe}/${bloqueSlug}#art=${encodeURIComponent(numArt)}" class="law-card" data-link>
+                <div style="display:flex;justify-content:space-between;gap:8px;align-items:center;">
+                  <strong style="color:var(--primary);">${escapeHtml(artTitulo || artSlug)}</strong>
+                  <span class="tag">${escapeHtml(idBoe)}</span>
+                </div>
+                <div style="font-size:0.84rem;color:var(--text-muted);">
+                  ${escapeHtml(metaNorma ? metaNorma.titulo : idBoe)}
+                </div>
+              </a>
+            `;
+          }).join("")}
+        </div>
+      ` : `<p style="color:var(--text-muted);margin-bottom:28px;">Sin coincidencias en el índice de texto completo.</p>`}
     `;
+
+    bindRecentSearchButtons(area);
   }
+
+  // -------------------------------------------------------------------------
+  // Enrutado y arranque UI
+  // -------------------------------------------------------------------------
 
   async function renderCurrentRoute() {
     const route = parseRoute();
@@ -813,7 +942,6 @@
   }
 
   function initUI() {
-    // Tema oscuro/claro persistente
     const savedTheme = localStorage.getItem("lex_theme");
     if (savedTheme) document.documentElement.dataset.theme = savedTheme;
 
@@ -830,7 +958,6 @@
     document.getElementById("btn-tablon").onclick = () => navigate("/tablon");
     document.getElementById("btn-novedades").onclick = () => navigate("/novedades");
 
-    // Interceptar enlaces internos [data-link] para navegación SPA sin recarga
     document.addEventListener("click", (ev) => {
       const link = ev.target.closest("a[data-link]");
       if (!link) return;
@@ -838,7 +965,6 @@
       navigate(link.getAttribute("href"));
     });
 
-    // Cambio de ancla #art=400 dentro de la misma vista sin recargar
     window.addEventListener("hashchange", () => {
       const route = parseRoute();
       if (route.view === "norma" && route.targetArt) {
@@ -852,7 +978,6 @@
 
     window.addEventListener("popstate", renderCurrentRoute);
 
-    // Buscador global y atajo "/"
     const searchInput = document.getElementById("global-search");
     let debounceTimer;
     searchInput.addEventListener("input", () => {
@@ -867,7 +992,6 @@
       }
     });
 
-    // Cargar contador de novedades en segundo plano
     ensureNovedades().then((nov) => {
       const badge = document.getElementById("badge-novedades");
       if (badge && nov.items && nov.items.length > 0) {
