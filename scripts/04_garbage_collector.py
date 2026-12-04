@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """
 Paso 4: Garbage Collector.
-Purga del repositorio aquellas normas descargadas que lleven más de 5 años
-derogadas o anuladas (consultando /id/{id}/metadatos cuando falta la fecha)
-o pertenezcan a rangos excluidos.
+Purga del repositorio aquellas normas descargadas que:
+- Pertenezcan a rangos excluidos (Órdenes, Circulares, Resoluciones...),
+- Lleven más de 5 años derogadas o anuladas, o
+- Estén marcadas como derogadas/anuladas/vigencia agotada sin fecha de baja informada.
 """
 
 from __future__ import annotations
@@ -96,11 +97,13 @@ def main() -> int:
 
         if f_baja and hace_mas_de_n_anos(f_baja, ahora, ANOS_RETENCION_DEROGADAS):
             a_purgar.append((id_boe, f"derogada/anulada el {core.fmt_fecha(f_baja)} (>{ANOS_RETENCION_DEROGADAS} años)"))
+        elif es_baja and not f_baja:
+            a_purgar.append((id_boe, "derogada/vigencia agotada sin fecha informada en BOE"))
 
     if not a_purgar:
         if actualizado_catalogo:
             core.guardar_catalogo(catalogo)
-        print(f"Garbage Collector: 0 normas superan los {ANOS_RETENCION_DEROGADAS} años de derogación ni tienen rango excluido.")
+        print(f"Garbage Collector: 0 normas para purgar.")
         return 0
 
     for id_boe, motivo in a_purgar:
