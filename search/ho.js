@@ -105,6 +105,60 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-38",
       "Artículo 38. Modificación del contrato de acceso de ter"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-5",
+      "Artículo 5. Planificación de infraestructuras ferroviar"
+    ],
+    [
+      "BOE-A-2013-11332",
+      "title1",
+      "art-2",
+      "Artículo 2. Resolución de compatibilidad de las instala"
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title1",
+      "art-4",
+      "Artículo 4. Planificación eléctrica."
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title4",
+      "art-23",
+      "Artículo 23. Sistema de ofertas en el mercado diario de"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-44",
+      "Artículo 44. Informe anual de cobertura de la demanda."
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-45",
+      "Artículo 45. Riesgos de cobertura de la demanda en el c"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-46",
+      "Artículo 46. Convocatoria del procedimiento para el oto"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title6",
+      "art-68",
+      "Artículo 68. Información a facilitar al operador del si"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title6",
+      "art-69",
+      "Artículo 69. Procedimiento de despacho de la generación"
     ]
   ],
   "homologaciones": [
@@ -161,6 +215,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-6",
       "Artículo 6. Órganos competentes en los procedimientos d"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title6",
+      "art-84",
+      "Artículo 84. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title7",
+      "art-106",
+      "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title7",
+      "art-107",
+      "Artículo 107. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title3",
+      "art-135",
+      "Artículo 135. Supuestos de homologación."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title3",
+      "art-136",
+      "Artículo 136. Procedimiento y criterios de resolución."
     ]
   ],
   "homologacion": [
@@ -589,6 +673,138 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-21",
       "Artículo 21. Criterios y condiciones de la convalidació"
+    ],
+    [
+      "BOE-A-2014-3520",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title5",
+      "art-65",
+      "Artículo 65. Agencia Estatal de Seguridad Ferroviaria."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title6",
+      "art-84",
+      "Artículo 84. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title7",
+      "art-106",
+      "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title7",
+      "art-109",
+      "Artículo 109. Sanciones."
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title4",
+      "art-26",
+      "Artículo 26. Derechos y obligaciones de los productores"
+    ],
+    [
+      "BOE-A-2009-17005",
+      "title4",
+      "art-13",
+      "Artículo 13. Registro de los títulos de Máster."
+    ],
+    [
+      "BOE-A-2009-17005",
+      "title4",
+      "art-15",
+      "Artículo 15. Acceso a las enseñanzas artísticas oficial"
+    ],
+    [
+      "BOE-A-2009-17005",
+      "title4",
+      "art-17",
+      "Artículo 17. Renovación de la acreditación de los títul"
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title3",
+      "art-126",
+      "Artículo 126. Elementos formativos convalidables."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title3",
+      "art-129",
+      "Artículo 129. Convalidación entre estudios extranjeros "
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title3",
+      "art-135",
+      "Artículo 135. Supuestos de homologación."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title3",
+      "art-136",
+      "Artículo 136. Procedimiento y criterios de resolución."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title9",
+      "art-201",
+      "Artículo 201. Régimen de centros extranjeros de Formaci"
+    ],
+    [
+      "BOE-A-2026-24932",
+      "title4",
+      "art-53",
+      "Artículo 53. Objetivos."
+    ],
+    [
+      "BOE-A-2026-24919",
+      "title3",
+      "art-18",
+      "Artículo 18. Requisitos de acceso a los estudios de gra"
+    ],
+    [
+      "BOE-A-2026-24919",
+      "title3",
+      "art-24",
+      "Artículo 24. Exenciones de realización de la prueba esp"
+    ],
+    [
+      "BOE-A-2026-24919",
+      "title4",
+      "art-32",
+      "Artículo 32. Acceso y admisión."
+    ],
+    [
+      "BOE-A-2015-6645",
+      "title3",
+      "art-8",
+      "Artículo 8. Dirección General de Deportes."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title1",
+      "art-6-bis",
+      "Artículo 6 bis. Distribución de competencias."
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title5",
+      "art-80",
+      "Artículo 80. Centros extranjeros de formación profesion"
+    ],
+    [
+      "BOE-A-2006-839",
+      "title6",
+      "art-109",
+      "Artículo 109. Concurso de traslado."
     ]
   ],
   "hospital": [
@@ -597,6 +813,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-116",
       "Artículo 116. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-6586",
+      "title3",
+      "art-53",
+      "Artículo 53. Modalidades de reconocimiento de los títul"
+    ],
+    [
+      "BOE-A-2017-6586",
+      "title3",
+      "art-59",
+      "Artículo 59. Formación básica en Farmacia."
     ]
   ],
   "homologados": [
@@ -623,6 +851,48 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title18",
       "art-545",
       "Artículo 545. Tribunal competente. Forma de las resoluc"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title5",
+      "art-68",
+      "Artículo 68. Condiciones y requisitos de los subsistema"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title5",
+      "art-69",
+      "Artículo 69. Régimen aplicable al personal ferroviario."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title7",
+      "art-106",
+      "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title8",
+      "art-95",
+      "Artículo 95. Normas generales de aplicación del impuest"
+    ],
+    [
+      "BOE-A-2009-17005",
+      "title1",
+      "art-3",
+      "Artículo 3. Enseñanzas artísticas superiores y expedici"
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title1",
+      "art-6",
+      "Artículo 6. Currículo."
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title3",
+      "art-27",
+      "Artículo 27. Títulos, certificados y acreditaciones."
     ]
   ],
   "hora": [
@@ -1195,6 +1465,204 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-7",
       "Artículo 7. Canon por utilización de estaciones de tran"
+    ],
+    [
+      "BOE-A-2019-5089",
+      "title5",
+      "art-14",
+      "Artículo 14. Mecanismo de compensación simplificada."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title2",
+      "art-21",
+      "Artículo 21. Trazabilidad de los productos del tabaco."
+    ],
+    [
+      "BOE-A-2017-1679",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento para la expedición de certifi"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-8",
+      "Artículo 8. Pasos a nivel."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title6",
+      "art-98",
+      "Artículo 98. Cánones por la utilización de instalacione"
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title7",
+      "art-40",
+      "Artículo 40. Obligaciones y derechos de las empresas di"
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title8",
+      "art-46",
+      "Artículo 46. Obligaciones y derechos de las empresas co"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title2",
+      "art-5",
+      "Artículo 5. Participantes y funcionamiento del despacho"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen económico de las instalaciones cate"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-22",
+      "Artículo 22. Retribución por costes fijos."
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-23",
+      "Artículo 23. Componentes de la retribución por costes f"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-30",
+      "Artículo 30. Órdenes de arranque."
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-32",
+      "Artículo 32. Retribución por costes variables de funcio"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-34",
+      "Artículo 34. Retribución por costes de banda de regulac"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-37",
+      "Artículo 37. Retribución por costes de los derechos de "
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-40",
+      "Artículo 40. Cálculo de los precios de combustible."
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title6",
+      "art-62",
+      "Artículo 62. Costes variables de combustible de despach"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title6",
+      "art-65",
+      "Artículo 65. Costes de banda de regulación de despacho."
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title6",
+      "art-66",
+      "Artículo 66. Coste de los derechos de emisión de despac"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title6",
+      "art-67",
+      "Artículo 67. Funciones del operador del sistema."
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title6",
+      "art-68",
+      "Artículo 68. Información a facilitar al operador del si"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title6",
+      "art-69",
+      "Artículo 69. Procedimiento de despacho de la generación"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title6",
+      "art-70",
+      "Artículo 70. Cálculo del precio de adquisición de la de"
+    ],
+    [
+      "BOE-A-2009-5391",
+      "title3",
+      "art-18-ter",
+      "Artículo 18 ter. Actividad de asesoramiento."
+    ],
+    [
+      "BOE-A-2009-5391",
+      "title3",
+      "art-18-quater",
+      "Artículo 18 quáter. Asesoramiento independiente."
+    ],
+    [
+      "BOE-A-2013-13069",
+      "title3",
+      "art-16",
+      "Artículo 16. Funcionamiento del Pleno."
+    ],
+    [
+      "BOE-A-2013-13069",
+      "title3",
+      "art-18",
+      "Artículo 18. Funcionamiento de la Comisión Permanente."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title3",
+      "art-87",
+      "Artículo 87. Currículo."
+    ],
+    [
+      "BOE-A-2011-1643",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-19242",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento de conexión abreviada."
+    ],
+    [
+      "BOE-A-2005-19154",
+      "title2",
+      "art-9",
+      "Artículo 9. Convocatoria y constitución del patronato."
+    ],
+    [
+      "BOE-A-2005-19154",
+      "title2",
+      "art-31",
+      "Artículo 31. Auditoría externa."
+    ],
+    [
+      "BOE-A-2006-839",
+      "title4",
+      "art-33",
+      "Artículo 33. Tribunales de selección."
     ]
   ],
   "hombres": [
@@ -1671,6 +2139,432 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-9",
       "Artículo 9. Principios de actuación."
+    ],
+    [
+      "BOE-A-2005-21534",
+      "title1",
+      "art-5",
+      "Artículo 5. Fines de los Centros integrados de formació"
+    ],
+    [
+      "BOE-A-2008-2825",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2010-44",
+      "title1",
+      "art-11",
+      "Artículo 11. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2011-15044",
+      "title4",
+      "art-12",
+      "Artículo 12. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2011-15044",
+      "title4",
+      "art-28-bis",
+      "Artículo 28 bis. El Comité de Productos Sanitarios."
+    ],
+    [
+      "BOE-A-2011-15044",
+      "title4",
+      "art-35-bis",
+      "Artículo 35 bis. El Centro Nacional de Certificación de"
+    ],
+    [
+      "BOE-A-2011-15044",
+      "title5",
+      "art-40",
+      "Artículo 40. Del Personal Directivo."
+    ],
+    [
+      "BOE-A-2009-17005",
+      "title1",
+      "art-3",
+      "Artículo 3. Enseñanzas artísticas superiores y expedici"
+    ],
+    [
+      "BOE-A-2009-17432",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2009-17432",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos generales para la solicitud del "
+    ],
+    [
+      "BOE-A-2009-17432",
+      "title2",
+      "art-10",
+      "Artículo 10. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2009-17432",
+      "title3",
+      "art-11",
+      "Artículo 11. Facultades."
+    ],
+    [
+      "BOE-A-2009-17432",
+      "title3",
+      "art-12",
+      "Artículo 12. Obligaciones generales para las empresas d"
+    ],
+    [
+      "BOE-A-2009-17432",
+      "title4",
+      "art-17",
+      "Artículo 17. Suspensión."
+    ],
+    [
+      "BOE-A-2009-17432",
+      "title4",
+      "art-18",
+      "Artículo 18. Revocación."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title1",
+      "art-3",
+      "Artículo 3. Función y objetivos generales del Sistema d"
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title9",
+      "art-204",
+      "Artículo 204. Centros privados sostenidos con fondos pú"
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title11",
+      "art-227",
+      "Artículo 227. Composición."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title11",
+      "art-229",
+      "Artículo 229. Constitución y composición."
+    ],
+    [
+      "BOE-A-2026-24916",
+      "title3",
+      "art-13",
+      "Artículo 13. Definición y características de los centro"
+    ],
+    [
+      "BOE-A-2026-24916",
+      "title3",
+      "art-14",
+      "Artículo 14. Funciones de los centros asociados."
+    ],
+    [
+      "BOE-A-2026-24916",
+      "title5",
+      "art-36",
+      "Artículo 36. Definición y características de los centro"
+    ],
+    [
+      "BOE-A-2019-6484",
+      "title2",
+      "art-14",
+      "Artículo 14. Comisión Técnica de Valoración de las Cons"
+    ],
+    [
+      "BOE-A-2026-24932",
+      "title4",
+      "art-55",
+      "Artículo 55. El Consejo de Cooperación Museística."
+    ],
+    [
+      "BOE-A-2026-24919",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios rectores de los planes de estudi"
+    ],
+    [
+      "BOE-A-2015-6645",
+      "title3",
+      "art-7",
+      "Artículo 7. El Comité Ejecutivo del Deporte Español."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title1",
+      "art-1",
+      "Artículo 1. Principios."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title2",
+      "art-17",
+      "Artículo 17. Objetivos de la educación primaria."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title2",
+      "art-18",
+      "Artículo 18. Organización."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title2",
+      "art-23",
+      "Artículo 23. Objetivos."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title2",
+      "art-25",
+      "Artículo 25. Organización del cuarto curso de educación"
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title2",
+      "art-33",
+      "Artículo 33. Objetivos."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title2",
+      "art-40",
+      "Artículo 40. Objetivos."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title2",
+      "art-42",
+      "Artículo 42. Contenido y organización de la oferta."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title2",
+      "art-66",
+      "Artículo 66. Objetivos y principios."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title3",
+      "art-86",
+      "Artículo 86. Igualdad en la aplicación de las normas de"
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title6",
+      "art-119",
+      "Artículo 119. Participación en el funcionamiento y el g"
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title6",
+      "art-121",
+      "Artículo 121. Proyecto educativo."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title6",
+      "art-126",
+      "Artículo 126. Composición del Consejo Escolar."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title6",
+      "art-127",
+      "Artículo 127. Competencias del Consejo Escolar."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title6",
+      "art-135",
+      "Artículo 135. Procedimiento de selección."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title8",
+      "art-151",
+      "Artículo 151. Funciones de la inspección educativa."
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivos."
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title2",
+      "art-13",
+      "Artículo 13. Currículo y elementos básicos."
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title3",
+      "art-25",
+      "Artículo 25. Destinatarios de ofertas de formación."
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title4",
+      "art-60",
+      "Artículo 60. Tutor o tutora dual del centro de formació"
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title5",
+      "art-79",
+      "Artículo 79. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2005-19154",
+      "title2",
+      "art-51",
+      "Artículo 51. Pleno del Consejo."
+    ],
+    [
+      "BOE-A-2005-19154",
+      "title2",
+      "art-53",
+      "Artículo 53. Comisión Permanente."
+    ],
+    [
+      "BOE-A-2005-19154",
+      "title2",
+      "art-54",
+      "Artículo 54. Comisión de Cooperación e Información Regi"
+    ],
+    [
+      "BOE-A-2026-24931",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición y adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2007-6115",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2007-6115",
+      "title2",
+      "art-3",
+      "Artículo 3. El principio de igualdad de trato entre muj"
+    ],
+    [
+      "BOE-A-2007-6115",
+      "title2",
+      "art-4",
+      "Artículo 4. Integración del principio de igualdad en la"
+    ],
+    [
+      "BOE-A-2007-6115",
+      "title2",
+      "art-5",
+      "Artículo 5. Igualdad de trato y de oportunidades en el "
+    ],
+    [
+      "BOE-A-2007-6115",
+      "title2",
+      "art-9",
+      "Artículo 9. Indemnidad frente a represalias."
+    ],
+    [
+      "BOE-A-2007-6115",
+      "title2",
+      "art-11",
+      "Artículo 11. Acciones positivas."
+    ],
+    [
+      "BOE-A-2007-6115",
+      "title2",
+      "art-12",
+      "Artículo 12. Tutela judicial efectiva."
+    ],
+    [
+      "BOE-A-2007-6115",
+      "title3",
+      "art-14",
+      "Artículo 14. Criterios generales de actuación de los Po"
+    ],
+    [
+      "BOE-A-2007-6115",
+      "title3",
+      "art-15",
+      "Artículo 15. Transversalidad del principio de igualdad "
+    ],
+    [
+      "BOE-A-2007-6115",
+      "title3",
+      "art-16",
+      "Artículo 16. Nombramientos realizados por los Poderes P"
+    ],
+    [
+      "BOE-A-2007-6115",
+      "title3",
+      "art-17",
+      "Artículo 17. Plan Estratégico de Igualdad de Oportunida"
+    ],
+    [
+      "BOE-A-2007-6115",
+      "title3",
+      "art-18",
+      "Artículo 18. Informe periódico."
+    ],
+    [
+      "BOE-A-2007-6115",
+      "title3",
+      "art-20",
+      "Artículo 20. Adecuación de las estadísticas y estudios."
+    ],
+    [
+      "BOE-A-2007-6115",
+      "title3",
+      "art-21",
+      "Artículo 21. Colaboración entre las Administraciones pú"
+    ],
+    [
+      "BOE-A-2007-6115",
+      "title3",
+      "art-22",
+      "Artículo 22. Acciones de planificación equitativa de lo"
+    ],
+    [
+      "BOE-A-2007-6115",
+      "title3",
+      "art-23",
+      "Artículo 23. La educación para la igualdad de mujeres y"
+    ],
+    [
+      "BOE-A-2007-6115",
+      "title3",
+      "art-24",
+      "Artículo 24. Integración del principio de igualdad en l"
+    ],
+    [
+      "BOE-A-2007-6115",
+      "title3",
+      "art-25",
+      "Artículo 25. La igualdad en el ámbito de la educación s"
+    ],
+    [
+      "BOE-A-2007-6115",
+      "title3",
+      "art-26",
+      "Artículo 26. La igualdad en el ámbito de la creación y "
     ]
   ],
   "homogeneos": [
@@ -1787,6 +2681,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-16",
       "Artículo 16. Excepciones a la necesidad de formulación "
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title3",
+      "art-14",
+      "Artículo 14. Retribución de las actividades."
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title6",
+      "art-36",
+      "Artículo 36. Derechos y obligaciones del transportista."
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title7",
+      "art-38",
+      "Artículo 38. Regulación de la distribución."
+    ],
+    [
+      "BOE-A-2011-15044",
+      "title4",
+      "art-28",
+      "Artículo 28. El Comité de Coordinación de Servicios Far"
     ]
   ],
   "homogeneidad": [
@@ -1819,6 +2737,84 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-10",
       "Artículo 10. Regímenes especiales."
+    ],
+    [
+      "BOE-A-2019-5089",
+      "title7",
+      "art-20",
+      "Artículo 20. Inscripción en el registro administrativo "
+    ],
+    [
+      "BOE-A-2011-2705",
+      "title4",
+      "art-16",
+      "Artículo 16. Funciones de las Comisiones."
+    ],
+    [
+      "BOE-A-2011-2705",
+      "title5",
+      "art-29",
+      "Artículo 29. Nuevas especies."
+    ],
+    [
+      "BOE-A-2011-2705",
+      "title5",
+      "art-33",
+      "Artículo 33. Ensayos de identificación."
+    ],
+    [
+      "BOE-A-2011-2705",
+      "title5",
+      "art-35",
+      "Artículo 35. Ensayos de identificación de variedades mo"
+    ],
+    [
+      "BOE-A-2011-2705",
+      "title5",
+      "art-36",
+      "Artículo 36. Ensayos de variedades de conservación."
+    ],
+    [
+      "BOE-A-2011-2705",
+      "title5",
+      "art-37",
+      "Artículo 37. Informe técnico sobre el resultado de los "
+    ],
+    [
+      "BOE-A-2011-2705",
+      "title5",
+      "art-45",
+      "Artículo 45. Inscripción provisional en el Registro de "
+    ],
+    [
+      "BOE-A-2011-2705",
+      "title7",
+      "art-59",
+      "Artículo 59. Material necesario y ensayos."
+    ],
+    [
+      "BOE-A-2011-2705",
+      "title7",
+      "art-62",
+      "Artículo 62. Pérdida de la condición de conservador."
+    ],
+    [
+      "BOE-A-2011-15044",
+      "title4",
+      "art-22",
+      "Artículo 22. El Comité Técnico del Sistema Español de F"
+    ],
+    [
+      "BOE-A-2011-15044",
+      "title4",
+      "art-27",
+      "Artículo 27. El Comité Técnico de Inspección."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title7",
+      "art-143",
+      "Artículo 143. Evaluación general del sistema educativo."
     ]
   ],
   "hombre": [
@@ -1881,6 +2877,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-169",
       "Artículo 169. Concepto."
+    ],
+    [
+      "BOE-A-1985-12534",
+      "title3",
+      "articulo-quince",
+      "Artículo quince"
+    ],
+    [
+      "BOE-A-1985-12534",
+      "title6",
+      "articulo-cuarenta",
+      "Artículo cuarenta"
     ]
   ],
   "homogeneo": [
@@ -1969,6 +2977,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title22",
       "art-750",
       "Artículo 750. Representación y defensa de las partes."
+    ],
+    [
+      "BOE-A-2017-6586",
+      "title3",
+      "art-39",
+      "Artículo 39. Formación específica en Medicina general."
+    ],
+    [
+      "BOE-A-2017-6586",
+      "title3",
+      "art-53",
+      "Artículo 53. Modalidades de reconocimiento de los títul"
+    ],
+    [
+      "BOE-A-2026-24919",
+      "title3",
+      "art-18",
+      "Artículo 18. Requisitos de acceso a los estudios de gra"
     ]
   ],
   "homologara": [
@@ -2045,6 +3071,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-170",
       "Artículo 170. Diligencia de embargo y anotación prevent"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-31",
+      "Artículo 31. Retribución por costes variables de genera"
     ]
   ],
   "hojas": [
@@ -2095,6 +3127,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-59",
       "Artículo 59. Conceptos y definiciones."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2005-19154",
+      "title2",
+      "art-12",
+      "Artículo 12. Actas de las sesiones del patronato."
+    ],
+    [
+      "BOE-A-2005-19154",
+      "title2",
+      "art-28",
+      "Artículo 28. Cuentas anuales."
     ]
   ],
   "horarios": [
@@ -2253,6 +3303,66 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-8",
       "Artículo 8. Canon por utilización de otras instalacione"
+    ],
+    [
+      "BOE-A-2019-5089",
+      "title4",
+      "art-11",
+      "Artículo 11. Requisitos generales de medida de las inst"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title6",
+      "art-102",
+      "Artículo 102. Publicación de los precios y condiciones "
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title6",
+      "art-68",
+      "Artículo 68. Información a facilitar al operador del si"
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title2",
+      "art-25",
+      "Artículo 25. Condiciones y requisitos básicos para el d"
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title2",
+      "art-35",
+      "Artículo 35. Carácter y autorización de las ofertas."
+    ],
+    [
+      "BOE-A-2026-24919",
+      "title6",
+      "art-40",
+      "Artículo 40. Modalidad de enseñanza aprendizaje dual."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title1",
+      "art-6",
+      "Artículo 6. Currículo."
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title2",
+      "art-13",
+      "Artículo 13. Currículo y elementos básicos."
+    ],
+    [
+      "BOE-A-2006-839",
+      "title5",
+      "art-103",
+      "Artículo 103. Establecimiento de jornada y horarios de "
+    ],
+    [
+      "BOE-A-2006-839",
+      "title5",
+      "art-104",
+      "Artículo 104. Régimen de guardias."
     ]
   ],
   "horas": [
@@ -3077,6 +4187,84 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-17",
       "Artículo 17. Convocatoria, quórum y adopción de acuerdo"
+    ],
+    [
+      "BOE-A-2019-5089",
+      "title6",
+      "art-16-bis",
+      "Artículo 16 bis. Definición del término de descuento po"
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title3",
+      "art-35",
+      "Artículo 35. Obligaciones relacionadas con los efectos "
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title6",
+      "art-98",
+      "Artículo 98. Cánones por la utilización de instalacione"
+    ],
+    [
+      "BOE-A-2017-6586",
+      "title3",
+      "art-35",
+      "Artículo 35. Formación básica en Medicina."
+    ],
+    [
+      "BOE-A-2017-6586",
+      "title3",
+      "art-36",
+      "Artículo 36. Formación médica especializada."
+    ],
+    [
+      "BOE-A-2017-6586",
+      "title3",
+      "art-42",
+      "Artículo 42. Formación en Enfermería responsable de cui"
+    ],
+    [
+      "BOE-A-2017-6586",
+      "title3",
+      "art-46",
+      "Artículo 46. Formación en Odontología."
+    ],
+    [
+      "BOE-A-2017-6586",
+      "title3",
+      "art-53",
+      "Artículo 53. Modalidades de reconocimiento de los títul"
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title3",
+      "art-14",
+      "Artículo 14. Retribución de las actividades."
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title8",
+      "art-44",
+      "Artículo 44. Derechos y obligaciones de los consumidore"
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title8",
+      "art-52",
+      "Artículo 52. Suspensión del suministro."
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title10",
+      "art-61",
+      "Artículo 61. Facultades de inspección."
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-22",
+      "Artículo 22. Retribución por costes fijos."
     ]
   ],
   "hogar": [
@@ -3169,6 +4357,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title12",
       "art-441",
       "Artículo 441. Casos especiales en la tramitación inicia"
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title8",
+      "art-45-bis",
+      "Artículo 45 bis. Suministro mínimo vital."
     ]
   ],
   "honor": [
@@ -3237,6 +4437,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title17",
       "art-525",
       "Artículo 525. Sentencias no provisionalmente ejecutable"
+    ],
+    [
+      "BOE-A-2009-17005",
+      "title1",
+      "art-5",
+      "Artículo 5. Sistema de calificaciones."
+    ],
+    [
+      "BOE-A-2026-24919",
+      "title2",
+      "art-9",
+      "Artículo 9. Sistema de calificaciones."
+    ],
+    [
+      "BOE-A-1985-12534",
+      "title8",
+      "articulo-cincuenta-y-siete",
+      "Artículo cincuenta y siete"
     ]
   ],
   "horaria": [
@@ -3347,6 +4565,180 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-11",
       "Artículo 11. Contenido preceptivo de la solicitud."
+    ],
+    [
+      "BOE-A-2019-5089",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5089",
+      "title2",
+      "art-4",
+      "Artículo 4. Clasificación de modalidades de autoconsumo"
+    ],
+    [
+      "BOE-A-2019-5089",
+      "title4",
+      "art-10",
+      "Artículo 10. Equipos de medida de las instalaciones aco"
+    ],
+    [
+      "BOE-A-2019-5089",
+      "title4",
+      "art-11",
+      "Artículo 11. Requisitos generales de medida de las inst"
+    ],
+    [
+      "BOE-A-2019-5089",
+      "title5",
+      "art-13",
+      "Artículo 13. Régimen económico de la energía excedentar"
+    ],
+    [
+      "BOE-A-2019-5089",
+      "title5",
+      "art-14",
+      "Artículo 14. Mecanismo de compensación simplificada."
+    ],
+    [
+      "BOE-A-2019-5089",
+      "title5",
+      "art-15",
+      "Artículo 15. Liquidación y facturación en la modalidad "
+    ],
+    [
+      "BOE-A-2019-5089",
+      "title6",
+      "art-16",
+      "Artículo 16. Peajes de acceso a las redes de transporte"
+    ],
+    [
+      "BOE-A-2019-5089",
+      "title6",
+      "art-16-bis",
+      "Artículo 16 bis. Definición del término de descuento po"
+    ],
+    [
+      "BOE-A-2019-5089",
+      "title6",
+      "art-17",
+      "Artículo 17. Peajes de acceso a las redes de transporte"
+    ],
+    [
+      "BOE-A-2019-5089",
+      "title6",
+      "art-18",
+      "Artículo 18. Cargos del sistema eléctrico de aplicación"
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title10",
+      "art-64",
+      "Artículo 64. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title10",
+      "art-65",
+      "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-32",
+      "Artículo 32. Retribución por costes variables de funcio"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-37",
+      "Artículo 37. Retribución por costes de los derechos de "
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title6",
+      "art-62",
+      "Artículo 62. Costes variables de combustible de despach"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title6",
+      "art-66",
+      "Artículo 66. Coste de los derechos de emisión de despac"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title6",
+      "art-68",
+      "Artículo 68. Información a facilitar al operador del si"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title6",
+      "art-69",
+      "Artículo 69. Procedimiento de despacho de la generación"
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias en materia de currículo."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title2",
+      "art-9",
+      "Artículo 9. Currículo y fase de formación en empresa u "
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title3",
+      "art-87",
+      "Artículo 87. Currículo."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title6",
+      "art-167",
+      "Artículo 167. Condiciones específicas del profesorado."
+    ],
+    [
+      "BOE-A-2026-24916",
+      "title5",
+      "art-38",
+      "Artículo 38. Obligaciones de los centros de excelencia "
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title3",
+      "art-30",
+      "Artículo 30. Estructura, duración y acceso."
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title3",
+      "art-33",
+      "Artículo 33. Estructura, duración y acceso."
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title3",
+      "art-37",
+      "Artículo 37. Estructura, duración y acceso."
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title5",
+      "art-84",
+      "Artículo 84. Colaboración en la acción formativa."
+    ],
+    [
+      "BOE-A-2005-19154",
+      "title2",
+      "art-30",
+      "Artículo 30. Descripción de las actividades fundacional"
     ]
   ],
   "horario": [
@@ -3631,6 +5023,282 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-20",
       "Artículo 20. Flexibilización de los requisitos de insta"
+    ],
+    [
+      "BOE-A-2019-5089",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5089",
+      "title5",
+      "art-14",
+      "Artículo 14. Mecanismo de compensación simplificada."
+    ],
+    [
+      "BOE-A-1998-10407",
+      "title1",
+      "art-4",
+      "Artículo 4. Del comercio al por menor de labores de tab"
+    ],
+    [
+      "BOE-A-1998-10407",
+      "title1",
+      "art-7",
+      "Artículo 7. De las infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-38",
+      "Artículo 38. Derechos de uso de capacidad."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title4",
+      "art-59",
+      "Artículo 59. Servicios de transporte ferroviario sujeto"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title6",
+      "art-97",
+      "Artículo 97. Cánones de acceso mínimo a las líneas ferr"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title6",
+      "art-98",
+      "Artículo 98. Cánones por la utilización de instalacione"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen económico de las instalaciones cate"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen económico de las instalaciones sin "
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-22",
+      "Artículo 22. Retribución por costes fijos."
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-23",
+      "Artículo 23. Componentes de la retribución por costes f"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-31",
+      "Artículo 31. Retribución por costes variables de genera"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-37",
+      "Artículo 37. Retribución por costes de los derechos de "
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title6",
+      "art-66",
+      "Artículo 66. Coste de los derechos de emisión de despac"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title6",
+      "art-67",
+      "Artículo 67. Funciones del operador del sistema."
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title6",
+      "art-68",
+      "Artículo 68. Información a facilitar al operador del si"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title6",
+      "art-70",
+      "Artículo 70. Cálculo del precio de adquisición de la de"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title6",
+      "art-71",
+      "Artículo 71. Cálculo del precio final horario de genera"
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title2",
+      "art-9",
+      "Artículo 9. Currículo y fase de formación en empresa u "
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title2",
+      "art-10",
+      "Artículo 10. Autonomía de los centros."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title2",
+      "art-31",
+      "Artículo 31. Formato de las ofertas en modalidad modula"
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title3",
+      "art-92",
+      "Artículo 92. Criterios pedagógicos."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title3",
+      "art-96",
+      "Artículo 96. Estructura."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title3",
+      "art-97",
+      "Artículo 97. Módulos profesionales de la parte troncal "
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title3",
+      "art-102",
+      "Artículo 102. Optatividad del currículo de los ciclos f"
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title5",
+      "art-153",
+      "Artículo 153. Finalidades de la fase de formación en la"
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title5",
+      "art-156",
+      "Artículo 156. Formalización de los periodos de formació"
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title5",
+      "art-157",
+      "Artículo 157. Plan de formación."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title6",
+      "art-165",
+      "Artículo 165. Requisitos."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title6",
+      "art-167",
+      "Artículo 167. Condiciones específicas del profesorado."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title9",
+      "art-205",
+      "Artículo 205. Centros privados no sostenidos con fondos"
+    ],
+    [
+      "BOE-A-2026-24916",
+      "title4",
+      "art-32",
+      "Artículo 32. Personal docente, formador, orientador y p"
+    ],
+    [
+      "BOE-A-1987-11621",
+      "title3",
+      "art-21",
+      "Artículo 21. Visita pública."
+    ],
+    [
+      "BOE-A-2026-24932",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen general de acceso a los museos."
+    ],
+    [
+      "BOE-A-2026-24919",
+      "title2",
+      "art-12",
+      "Artículo 12. Prácticas académicas externas."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title2",
+      "art-19",
+      "Artículo 19. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title2",
+      "art-26",
+      "Artículo 26. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title3",
+      "art-88",
+      "Artículo 88. Garantías de gratuidad."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title6",
+      "art-120",
+      "Artículo 120. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title6",
+      "art-132",
+      "Artículo 132. Competencias del director o directora."
+    ],
+    [
+      "BOE-A-2006-839",
+      "title3",
+      "art-24",
+      "Artículo 24. Proceso electoral. Sustitución de miembros"
+    ],
+    [
+      "BOE-A-2006-839",
+      "title4",
+      "art-42",
+      "Artículo 42. Derechos y deberes de los funcionarios en "
+    ],
+    [
+      "BOE-A-2006-839",
+      "title4",
+      "art-83",
+      "Artículo 83. Deberes."
+    ],
+    [
+      "BOE-A-2006-839",
+      "title5",
+      "art-103",
+      "Artículo 103. Establecimiento de jornada y horarios de "
+    ],
+    [
+      "BOE-A-2006-839",
+      "title5",
+      "art-104",
+      "Artículo 104. Régimen de guardias."
     ]
   ],
   "hospitalizacion": [
@@ -3765,6 +5433,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-21",
       "Artículo 21. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2011-15044",
+      "title4",
+      "art-35-bis",
+      "Artículo 35 bis. El Centro Nacional de Certificación de"
+    ],
+    [
+      "BOE-A-2006-839",
+      "title4",
+      "art-84",
+      "Artículo 84. Vacaciones."
     ]
   ],
   "homogeneas": [
@@ -3833,6 +5513,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1998-10407",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de la importación y distri"
     ]
   ],
   "homogeneizar": [
@@ -3853,6 +5539,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-6",
       "Artículo 6. Órganos competentes en los procedimientos d"
+    ],
+    [
+      "BOE-A-2006-839",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones como directores técnico-procesale"
     ]
   ],
   "homogenea": [
@@ -3891,6 +5583,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title20",
       "art-439-sexies",
       "Artículo 439 sexies."
+    ],
+    [
+      "BOE-A-2026-24932",
+      "title3",
+      "art-32",
+      "Artículo 32. Condiciones para la gestión de los bienes "
+    ],
+    [
+      "BOE-A-2026-24919",
+      "title2",
+      "art-5",
+      "Artículo 5. Estructura de las enseñanzas artísticas sup"
+    ],
+    [
+      "BOE-A-2005-19154",
+      "title2",
+      "art-42",
+      "Artículo 42. Funciones de apoyo, impulso y asesoramient"
     ]
   ],
   "hosteleria": [
@@ -3953,6 +5663,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-62",
       "Artículo 62. Exenciones."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-24",
+      "Artículo 24. Administración y construcción de la infrae"
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title3",
+      "art-18",
+      "Artículo 18. Medidas de prevención."
     ]
   ],
   "hoteles": [
@@ -3997,6 +5725,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-20",
       "Artículo 20. Hecho imponible."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title3",
+      "art-18",
+      "Artículo 18. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title2",
+      "art-12-bis",
+      "Artículo 12 bis. Comunidades de energías renovables."
+    ],
+    [
+      "BOE-A-2026-24927",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos y obligaciones de los socios o mie"
+    ],
+    [
+      "BOE-A-2026-24927",
+      "title3",
+      "art-14",
+      "Artículo 14. Derechos y obligaciones de los socios o mi"
     ]
   ],
   "honorabilidad": [
@@ -4077,6 +5835,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title8",
       "art-87-decies",
       "Artículo 87 decies. Supervisión de los requisitos de ho"
+    ],
+    [
+      "BOE-A-2009-5391",
+      "title1",
+      "art-3-ter",
+      "Artículo 3 ter. Requisitos de inscripción."
+    ],
+    [
+      "BOE-A-1999-10738",
+      "title4",
+      "art-6",
+      "Artículo 6. Régimen del Consejo General."
     ]
   ],
   "hospitalario": [
@@ -4127,6 +5897,42 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-190",
       "Artículo 190. Situación protegida."
+    ],
+    [
+      "BOE-A-2026-24928",
+      "title4",
+      "art-13",
+      "Artículo 13. Registros electrónicos."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title8",
+      "art-75",
+      "Artículo 75. Exenciones."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title8",
+      "art-81",
+      "Artículo 81. Devoluciones."
+    ],
+    [
+      "BOE-A-2017-6586",
+      "title3",
+      "art-36",
+      "Artículo 36. Formación médica especializada."
+    ],
+    [
+      "BOE-A-2017-6586",
+      "title3",
+      "art-39",
+      "Artículo 39. Formación específica en Medicina general."
+    ],
+    [
+      "BOE-A-2006-839",
+      "title4",
+      "art-84",
+      "Artículo 84. Vacaciones."
     ]
   ],
   "honorables": [
@@ -4161,6 +5967,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-53",
       "Artículo 53. Imposibilidad de corte a los suministros d"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-8",
+      "Artículo 8. Pasos a nivel."
+    ],
+    [
+      "BOE-A-2017-6586",
+      "title3",
+      "art-35",
+      "Artículo 35. Formación básica en Medicina."
+    ],
+    [
+      "BOE-A-2017-6586",
+      "title3",
+      "art-42",
+      "Artículo 42. Formación en Enfermería responsable de cui"
+    ],
+    [
+      "BOE-A-2017-6586",
+      "title3",
+      "art-60",
+      "Artículo 60. Ejercicio de las actividades profesionales"
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title8",
+      "art-52",
+      "Artículo 52. Suspensión del suministro."
     ]
   ],
   "horizontal": [
@@ -4235,6 +6071,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title18",
       "art-544",
       "Artículo 544. Entidades sin personalidad jurídica."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-13",
+      "Artículo 13. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-15",
+      "Artículo 15. Límite de edificación."
+    ],
+    [
+      "BOE-A-2009-17432",
+      "title2",
+      "art-10",
+      "Artículo 10. Criterios de valoración."
     ]
   ],
   "honorarios": [
@@ -4375,6 +6229,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title10",
       "art-342",
       "Artículo 342. Llamamiento al perito designado, aceptaci"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-22",
+      "Artículo 22. Administración general de las infraestruct"
+    ],
+    [
+      "BOE-A-2009-5391",
+      "title2",
+      "art-15",
+      "Artículo 15. Tasación del bien y otros servicios acceso"
     ]
   ],
   "homologadas": [
@@ -4383,6 +6249,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-8",
       "Artículo 8. Tasación previa."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title2",
+      "art-62",
+      "Artículo 62. Correspondencia con otras enseñanzas."
     ]
   ],
   "homologada": [
@@ -4425,6 +6297,78 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-38",
       "Artículo 38. Bienes obtenidos por productores agrícolas"
+    ],
+    [
+      "BOE-A-2011-2705",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-2705",
+      "title3",
+      "art-5",
+      "Artículo 5. Mantenimiento de variedades."
+    ],
+    [
+      "BOE-A-2011-2705",
+      "title3",
+      "art-12",
+      "Artículo 12. Listas de Variedades Comerciales."
+    ],
+    [
+      "BOE-A-2011-2705",
+      "title5",
+      "art-25",
+      "Artículo 25. Solicitud de inscripción de variedades de "
+    ],
+    [
+      "BOE-A-2011-2705",
+      "title5",
+      "art-33",
+      "Artículo 33. Ensayos de identificación."
+    ],
+    [
+      "BOE-A-2011-2705",
+      "title5",
+      "art-45",
+      "Artículo 45. Inscripción provisional en el Registro de "
+    ],
+    [
+      "BOE-A-2011-2705",
+      "title5",
+      "art-46",
+      "Artículo 46. Inscripción definitiva en el Registro de V"
+    ],
+    [
+      "BOE-A-2011-2705",
+      "title5",
+      "art-50",
+      "Artículo 50. Renovación de la inscripción."
+    ],
+    [
+      "BOE-A-2011-2705",
+      "title5",
+      "art-51",
+      "Artículo 51. Cancelación."
+    ],
+    [
+      "BOE-A-2011-2705",
+      "title6",
+      "art-53",
+      "Artículo 53. Requisitos de las denominaciones."
+    ],
+    [
+      "BOE-A-2011-2705",
+      "title6",
+      "art-56",
+      "Artículo 56. Denominaciones de variedades de conservaci"
+    ],
+    [
+      "BOE-A-2011-2705",
+      "title7",
+      "art-58",
+      "Artículo 58. Solicitud."
     ]
   ],
   "homenaje": [
@@ -4621,6 +6565,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-35",
       "Artículo 35. Metodología de asignación de las pérdidas "
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-32",
+      "Artículo 32. Contenido, elaboración, características y "
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-33",
+      "Artículo 33. Concepto de adjudicación de capacidad."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title6",
+      "art-97",
+      "Artículo 97. Cánones de acceso mínimo a las líneas ferr"
+    ],
+    [
+      "BOE-A-2006-839",
+      "title5",
+      "art-103",
+      "Artículo 103. Establecimiento de jornada y horarios de "
     ]
   ],
   "honorifica": [
@@ -4651,6 +6619,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Símbolos y capitalidad."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title6",
+      "art-97",
+      "Artículo 97. Cánones de acceso mínimo a las líneas ferr"
+    ],
+    [
+      "BOE-A-2011-15044",
+      "title4",
+      "art-31",
+      "Artículo 31. La Secretaría General."
     ]
   ],
   "hormigon": [
@@ -4683,6 +6663,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-9",
       "Artículo 9. Canon por utilización de puntos de carga ti"
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title4",
+      "art-30",
+      "Artículo 30. Residuos de construcción y demolición."
     ]
   ],
   "honorario": [
@@ -4735,6 +6721,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-15",
       "Artículo 15. Dispensación extrahospitalaria de medicame"
+    ],
+    [
+      "BOE-A-2026-24928",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "hospederia": [
@@ -4837,6 +6829,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-33",
       "Artículo 33. Definición de las pérdidas en la red de tr"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title6",
+      "art-70",
+      "Artículo 70. Cálculo del precio de adquisición de la de"
     ]
   ],
   "horizontes": [
@@ -4949,6 +6947,38 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-14",
       "Artículo 14. Requisitos formativos complementarios en p"
+    ]
+  ],
+  "horizontalmente": [
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-15",
+      "Artículo 15. Límite de edificación."
+    ]
+  ],
+  "homopolar": [
+    [
+      "BOE-A-2011-19242",
+      "title3",
+      "art-14",
+      "Artículo 14. Protecciones."
+    ]
+  ],
+  "honorificas": [
+    [
+      "BOE-A-2006-7899",
+      "title6",
+      "art-122-bis",
+      "Artículo 122 bis. Acciones destinadas a fomentar la cal"
+    ]
+  ],
+  "honorifico": [
+    [
+      "BOE-A-2005-19154",
+      "title2",
+      "art-55",
+      "Artículo 55. Funcionamiento."
     ]
   ]
 };

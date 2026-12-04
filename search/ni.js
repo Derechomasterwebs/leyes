@@ -571,6 +571,336 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-22",
       "Artículo 22. Estudios universitarios extranjeros objeto"
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title2",
+      "art-4",
+      "Artículo 4. Régimen de emisiones."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de comunicación en relación co"
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title3",
+      "art-28",
+      "Artículo 28. Requisitos de calidad y seguridad."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title5",
+      "art-44",
+      "Artículo 44. Laboratorios de verificación."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-7",
+      "Artículo 7. Incidencia de las infraestructuras ferrovia"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title4",
+      "art-58",
+      "Artículo 58. Obligaciones de las empresas ferroviarias."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title5",
+      "art-64",
+      "Artículo 64. Seguridad ferroviaria."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title4",
+      "art-33",
+      "Artículo 33. Autorización de las operaciones de recogid"
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title9",
+      "art-99",
+      "Artículo 99. Declaración de suelos contaminados."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title9",
+      "art-100",
+      "Artículo 100. Sujetos responsables de la descontaminaci"
+    ],
+    [
+      "BOE-A-2017-6586",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-6586",
+      "title3",
+      "art-19",
+      "Artículo 19. Niveles de cualificación profesional."
+    ],
+    [
+      "BOE-A-2017-6586",
+      "title3",
+      "art-66",
+      "Artículo 66. Marco común de formación."
+    ],
+    [
+      "BOE-A-2011-2705",
+      "title4",
+      "art-16",
+      "Artículo 16. Funciones de las Comisiones."
+    ],
+    [
+      "BOE-A-2010-884",
+      "title1",
+      "art-4",
+      "Artículo 4. Complementos específicos."
+    ],
+    [
+      "BOE-A-2010-884",
+      "title1",
+      "art-5",
+      "Artículo 5. Retribuciones por sustituciones que implica"
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title1",
+      "art-4",
+      "Artículo 4. Planificación eléctrica."
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title3",
+      "art-14",
+      "Artículo 14. Retribución de las actividades."
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title3",
+      "art-15",
+      "Artículo 15. Criterios de redes y criterios de funciona"
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title5",
+      "art-30",
+      "Artículo 30. Operador del sistema."
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title6",
+      "art-36",
+      "Artículo 36. Derechos y obligaciones del transportista."
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title7",
+      "art-40",
+      "Artículo 40. Obligaciones y derechos de las empresas di"
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title8",
+      "art-44",
+      "Artículo 44. Derechos y obligaciones de los consumidore"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-23",
+      "Artículo 23. Componentes de la retribución por costes f"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-37",
+      "Artículo 37. Retribución por costes de los derechos de "
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title6",
+      "art-66",
+      "Artículo 66. Coste de los derechos de emisión de despac"
+    ],
+    [
+      "BOE-A-2011-15044",
+      "title4",
+      "art-24",
+      "Artículo 24. El Comité Técnico del Sistema Español de F"
+    ],
+    [
+      "BOE-A-2009-17432",
+      "title2",
+      "art-10",
+      "Artículo 10. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title2",
+      "art-4",
+      "Artículo 4. Grados."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title4",
+      "art-137",
+      "Artículo 137. Acreditaciones, certificados y titulacion"
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title4",
+      "art-142",
+      "Artículo 142. Requisitos para participar en las pruebas"
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title7",
+      "art-177",
+      "Artículo 177. Destinatarios y requisitos."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title9",
+      "art-197",
+      "Artículo 197. Centros del Sistema de Formación Profesio"
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title9",
+      "art-202",
+      "Artículo 202. Régimen de centros de modalidad virtual."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title10",
+      "art-218",
+      "Artículo 218. Marco de Evaluación y Garantía de Calidad"
+    ],
+    [
+      "BOE-A-2011-1643",
+      "title1",
+      "art-3",
+      "Artículo 3. Actualización del catálogo de actividades p"
+    ],
+    [
+      "BOE-A-2011-1643",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligaciones de los titulares en relación a"
+    ],
+    [
+      "BOE-A-2011-19242",
+      "title2",
+      "art-4",
+      "Artículo 4. Solicitud de punto de acceso y conexión."
+    ],
+    [
+      "BOE-A-2011-19242",
+      "title3",
+      "art-14",
+      "Artículo 14. Protecciones."
+    ],
+    [
+      "BOE-A-2011-19242",
+      "title3",
+      "art-16",
+      "Artículo 16. Armónicos y compatibilidad electromagnétic"
+    ],
+    [
+      "BOE-A-2026-24919",
+      "title2",
+      "art-3",
+      "Artículo 3. Títulos oficiales de enseñanzas artísticas "
+    ],
+    [
+      "BOE-A-2026-24919",
+      "title6",
+      "art-36",
+      "Artículo 36. Finalidad de las estrategias de innovación"
+    ],
+    [
+      "BOE-A-2015-6645",
+      "title3",
+      "art-8",
+      "Artículo 8. Dirección General de Deportes."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title1",
+      "art-3",
+      "Artículo 3. Las enseñanzas."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title2",
+      "art-59",
+      "Artículo 59. Organización."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title2",
+      "art-60",
+      "Artículo 60. Escuelas oficiales de idiomas."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title2",
+      "art-61",
+      "Artículo 61. Certificados."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title3",
+      "art-74",
+      "Artículo 74. Escolarización."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title5",
+      "art-111-bis",
+      "Artículo 111 bis. Tecnologías de la Información y la Co"
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición y función."
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido y organización."
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title2",
+      "art-10",
+      "Artículo 10. Contenido y alcance."
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title2",
+      "art-12",
+      "Artículo 12. Organización y contenido."
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title3",
+      "art-28",
+      "Artículo 28. Tipología de ofertas."
     ]
   ],
   "ningun": [
@@ -3151,6 +3481,132 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-9",
       "Artículo 9. Principios de actuación."
+    ],
+    [
+      "BOE-A-2019-5089",
+      "title3",
+      "art-5",
+      "Artículo 5. Requisitos generales para acogerse a una mo"
+    ],
+    [
+      "BOE-A-2019-5089",
+      "title3",
+      "art-6",
+      "Artículo 6. Calidad del servicio."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title2",
+      "art-20",
+      "Artículo 20. Aspecto y contenido de las unidades de env"
+    ],
+    [
+      "BOE-A-1998-10407",
+      "title1",
+      "art-4",
+      "Artículo 4. Del comercio al por menor de labores de tab"
+    ],
+    [
+      "BOE-A-2017-1679",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones específicas relativas a la dis"
+    ],
+    [
+      "BOE-A-2014-3520",
+      "title1",
+      "art-4",
+      "Artículo 4. Reserva de denominación."
+    ],
+    [
+      "BOE-A-2014-3520",
+      "title3",
+      "art-17",
+      "Artículo 17. Censo electoral."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-7",
+      "Artículo 7. Incidencia de las infraestructuras ferrovia"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-21",
+      "Artículo 21. Independencia e imparcialidad del administ"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title3",
+      "art-43",
+      "Artículo 43. Acceso a las instalaciones de servicio."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title4",
+      "art-59",
+      "Artículo 59. Servicios de transporte ferroviario sujeto"
+    ],
+    [
+      "BOE-A-2026-24928",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones específicas relativas a la di"
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title1",
+      "art-6",
+      "Artículo 6. Clasificación y Lista europea de residuos."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title4",
+      "art-21",
+      "Artículo 21. Obligaciones del productor inicial u otro "
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title10",
+      "art-115",
+      "Artículo 115. Medidas de carácter provisional."
+    ],
+    [
+      "BOE-A-2017-6586",
+      "title1",
+      "art-8",
+      "Artículo 8. Tarjeta profesional europea para la prestac"
+    ],
+    [
+      "BOE-A-2011-2705",
+      "title3",
+      "art-7",
+      "Artículo 7. Límites a la comercialización de variedades"
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title4",
+      "art-21",
+      "Artículo 21. Actividades de producción de energía eléct"
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title5",
+      "art-30",
+      "Artículo 30. Operador del sistema."
     ]
   ],
   "nif": [
@@ -3533,6 +3989,30 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title7",
       "art-131",
       "Artículo 131. Condicionados y aprobación de proyecto."
+    ],
+    [
+      "BOE-A-2019-5089",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de los ingredientes y aditivos."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title3",
+      "art-28",
+      "Artículo 28. Requisitos de calidad y seguridad."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title3",
+      "art-84",
+      "Artículo 84. Admisión de alumnos."
     ]
   ],
   "niega": [
@@ -3661,6 +4141,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title10",
       "art-349",
       "Artículo 349. Cotejo de letras."
+    ],
+    [
+      "BOE-A-2006-839",
+      "title7",
+      "art-148",
+      "Artículo 148. Procedimiento de recusación."
     ]
   ],
   "nino": [
@@ -3699,6 +4185,24 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title22",
       "art-778-quinquies",
       "Artículo 778 quinquies. Procedimiento."
+    ],
+    [
+      "BOE-A-2017-6586",
+      "title3",
+      "art-54",
+      "Artículo 54. Ejercicio de las actividades profesionales"
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title1",
+      "art-1",
+      "Artículo 1. Principios."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title2",
+      "art-14",
+      "Artículo 14. Ordenación y principios pedagógicos."
     ]
   ],
   "ninos": [
@@ -3773,6 +4277,102 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-12",
       "Artículo 12. Requisitos de titulación académica del pro"
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title3",
+      "art-28",
+      "Artículo 28. Requisitos de calidad y seguridad."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title3",
+      "art-30",
+      "Artículo 30. Etiquetado, envasado y diseño del producto"
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title6",
+      "art-52",
+      "Artículo 52. Requisitos de calidad y seguridad."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title6",
+      "art-53",
+      "Artículo 53. Requisitos de etiquetado y envasado."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title6",
+      "art-55",
+      "Artículo 55. Requisitos de calidad y seguridad."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title6",
+      "art-56",
+      "Artículo 56. Requisitos de etiquetado y envasado."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title1",
+      "art-1",
+      "Artículo 1. Principios."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title1",
+      "art-8",
+      "Artículo 8. Cooperación entre Administraciones."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title2",
+      "art-12",
+      "Artículo 12. Principios generales."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title2",
+      "art-13",
+      "Artículo 13. Objetivos."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title2",
+      "art-14",
+      "Artículo 14. Ordenación y principios pedagógicos."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title2",
+      "art-17",
+      "Artículo 17. Objetivos de la educación primaria."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title3",
+      "art-81",
+      "Artículo 81. Escolarización."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title3",
+      "art-82",
+      "Artículo 82. Igualdad de oportunidades en el ámbito rur"
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title4",
+      "art-92",
+      "Artículo 92. Profesorado de educación infantil."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title5",
+      "art-111-bis",
+      "Artículo 111 bis. Tecnologías de la Información y la Co"
     ]
   ],
   "nivelacion": [
@@ -3853,6 +4453,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title8",
       "art-173",
       "Artículo 173. Exigibilidad de las obligaciones, prerrog"
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "niquel": [
@@ -3911,6 +4517,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-17",
       "Artículo 17. Documentación e información que debe acomp"
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title2",
+      "art-19",
+      "Artículo 19. Documentos de evaluación."
     ]
   ],
   "nietos": [
@@ -3981,6 +4593,60 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-6",
       "Artículo 6. Personas con discapacidad y deporte inclusi"
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title1",
+      "art-1",
+      "Artículo 1. Principios."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title2",
+      "art-12",
+      "Artículo 12. Principios generales."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title2",
+      "art-13",
+      "Artículo 13. Objetivos."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title2",
+      "art-14",
+      "Artículo 14. Ordenación y principios pedagógicos."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title2",
+      "art-17",
+      "Artículo 17. Objetivos de la educación primaria."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title4",
+      "art-92",
+      "Artículo 92. Profesorado de educación infantil."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title5",
+      "art-111-bis",
+      "Artículo 111 bis. Tecnologías de la Información y la Co"
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title6",
+      "art-121",
+      "Artículo 121. Proyecto educativo."
+    ],
+    [
+      "BOE-A-2007-6115",
+      "title3",
+      "art-14",
+      "Artículo 14. Criterios generales de actuación de los Po"
     ]
   ],
   "nina": [
@@ -4075,6 +4741,186 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-64-2",
       "Artículo 64 nonies. Devoluciones."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title2",
+      "art-4",
+      "Artículo 4. Régimen de emisiones."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de los ingredientes y aditivos."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title2",
+      "art-8",
+      "Artículo 8. Estudios adicionales sobre aditivos."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title2",
+      "art-19",
+      "Artículo 19. Presentación de los productos del tabaco."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title3",
+      "art-26",
+      "Artículo 26. Obligaciones de comunicación relativas a l"
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title3",
+      "art-27",
+      "Artículo 27. Otras obligaciones de comunicación."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title3",
+      "art-28",
+      "Artículo 28. Requisitos de calidad y seguridad."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title3",
+      "art-29",
+      "Artículo 29. Obligaciones relativas a los ensayos."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title3",
+      "art-30",
+      "Artículo 30. Etiquetado, envasado y diseño del producto"
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title3",
+      "art-32",
+      "Artículo 32. Creación del registro."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title3",
+      "art-33",
+      "Artículo 33. Funcionamiento del registro."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title3",
+      "art-34",
+      "Artículo 34. Sistema de recopilación de información."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title3",
+      "art-35",
+      "Artículo 35. Obligaciones relacionadas con los efectos "
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title3",
+      "art-36",
+      "Artículo 36. Vigilancia y adopción de medidas."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title5",
+      "art-42",
+      "Artículo 42. Plan anual de verificación."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title5",
+      "art-44",
+      "Artículo 44. Laboratorios de verificación."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title5",
+      "art-45",
+      "Artículo 45. Requisitos de los laboratorios de verifica"
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title5",
+      "art-46",
+      "Artículo 46. Inicio del procedimiento de autorización."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title5",
+      "art-48",
+      "Artículo 48. Resolución del procedimiento."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title6",
+      "art-51",
+      "Artículo 51. Obligaciones de comunicación relativas a l"
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title6",
+      "art-52",
+      "Artículo 52. Requisitos de calidad y seguridad."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title6",
+      "art-53",
+      "Artículo 53. Requisitos de etiquetado y envasado."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title6",
+      "art-54",
+      "Artículo 54. Obligaciones de comunicación relativas a l"
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title6",
+      "art-55",
+      "Artículo 55. Requisitos de calidad y seguridad."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title6",
+      "art-56",
+      "Artículo 56. Requisitos de etiquetado y envasado."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title6",
+      "art-57",
+      "Artículo 57. Creación del registro."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title6",
+      "art-58",
+      "Artículo 58. Funcionamiento del registro."
     ]
   ],
   "nieguen": [
@@ -4109,6 +4955,46 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title6",
       "art-108",
       "Artículo 108. Información sobre la calidad de servicio."
+    ]
+  ],
+  "nicotinicos": [
+    [
+      "BOE-A-2017-6585",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "nismo": [
+    [
+      "BOE-A-1998-10407",
+      "title1",
+      "art-6",
+      "Artículo 6. De la actividad promocional y de la publici"
+    ]
+  ],
+  "nima": [
+    [
+      "BOE-A-2022-5809",
+      "title4",
+      "art-21",
+      "Artículo 21. Obligaciones del productor inicial u otro "
+    ]
+  ],
+  "nitidez": [
+    [
+      "BOE-A-2013-13645",
+      "title3",
+      "art-20",
+      "Artículo 20. Contabilidad e información."
+    ]
+  ],
+  "nica": [
+    [
+      "BOE-A-2006-7899",
+      "title6",
+      "art-118",
+      "Artículo 118. Principios generales."
     ]
   ]
 };

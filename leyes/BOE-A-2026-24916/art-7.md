@@ -1,0 +1,7 @@
+# Artículo 7. Condiciones y requisitos mínimos para la autorización administrativa en relación con las instalaciones, equipamientos y recursos tecnológicos.
+
+1. En función de las ofertas de grados D y E para las que soliciten autorización, los centros deberán disponer de los espacios mínimos establecidos en el correspondiente real decreto por el que se establezca el título o curso de especialización, así como de los equipamientos necesarios y adecuados para el desarrollo y logro de los resultados de aprendizaje y de la competencia profesional correspondiente.
+
+2. Los centros privados que soliciten autorización para impartir ofertas de grados D y E en modalidad semipresencial o virtual deberán cumplir, además, los requisitos específicos sobre instalaciones, espacios presenciales, equipamientos, plataforma de aprendizaje, recursos tecnológicos y condiciones materiales establecidos para dichas modalidades en el Real Decreto 659/2023, de 18 de julio, y en este real decreto.
+
+3. Los centros deberán contar, además, con al menos un espacio flexible y adaptable, dotado de equipamiento tecnológico adecuado, destinado al desarrollo de habilidades transversales, a la mejora de la empleabilidad del alumnado y a su formación como ciudadanía activa. Este espacio deberá permitir la simulación de entornos profesionales y el trabajo con nuevos modelos socioprofesionales, mediante recursos tales como simuladores, gemelos digitales, realidad virtual u otros medios tecnológicos adecuados a las familias profesionales y ofertas autorizadas.

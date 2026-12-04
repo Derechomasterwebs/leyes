@@ -25,6 +25,38 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title3",
       "art-58",
       "Artículo 58. Modificación de la cuantía de las tasas."
+    ],
+    [
+      "BOE-A-2009-5391",
+      "title1",
+      "art-3-bis",
+      "Artículo 3 bis. Registros públicos de intermediarios de"
+    ],
+    [
+      "BOE-A-2009-5391",
+      "title1",
+      "art-3-ter",
+      "Artículo 3 ter. Requisitos de inscripción."
+    ],
+    [
+      "BOE-A-2026-24927",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "pymes": [
+    [
+      "BOE-A-2013-13645",
+      "title2",
+      "art-6",
+      "Artículo 6. Sujetos."
+    ],
+    [
+      "BOE-A-2026-24927",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

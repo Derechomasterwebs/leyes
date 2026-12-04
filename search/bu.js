@@ -427,6 +427,54 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title19",
       "art-684",
       "Artículo 684. Competencia."
+    ],
+    [
+      "BOE-A-2026-24928",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-24928",
+      "title2",
+      "art-4",
+      "Artículo 4. Certificados y acreditaciones personales."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias administrativas."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title4",
+      "art-20",
+      "Artículo 20. Obligaciones del productor inicial u otro "
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title4",
+      "art-35",
+      "Artículo 35. Comunicación previa al inicio de las activ"
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title6",
+      "art-60",
+      "Artículo 60. Regímenes de responsabilidad ampliada del "
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title10",
+      "art-108",
+      "Artículo 108. Infracciones."
     ]
   ],
   "buque": [
@@ -639,6 +687,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title19",
       "art-684",
       "Artículo 684. Competencia."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title4",
+      "art-20",
+      "Artículo 20. Obligaciones del productor inicial u otro "
     ]
   ],
   "buen": [
@@ -1127,6 +1181,138 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-9",
       "Artículo 9. Principios de actuación."
+    ],
+    [
+      "BOE-A-2019-5089",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-3520",
+      "title2",
+      "art-14",
+      "Artículo 14. Director gerente."
+    ],
+    [
+      "BOE-A-2014-3520",
+      "title5",
+      "art-30",
+      "Artículo 30. Personal."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title7",
+      "art-113",
+      "Artículo 113. Procedimiento sancionador y medidas provi"
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias administrativas."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title4",
+      "art-24",
+      "Artículo 24. Preparación para la reutilización, recicla"
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title2",
+      "art-6",
+      "Artículo 6. Sujetos."
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title5",
+      "art-30",
+      "Artículo 30. Operador del sistema."
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title7",
+      "art-40",
+      "Artículo 40. Obligaciones y derechos de las empresas di"
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title8",
+      "art-46",
+      "Artículo 46. Obligaciones y derechos de las empresas co"
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title10",
+      "art-77",
+      "Artículo 77. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2013-13069",
+      "title2",
+      "art-10",
+      "Artículo 10. Deberes de los Vocales."
+    ],
+    [
+      "BOE-A-1999-10738",
+      "title4",
+      "art-6",
+      "Artículo 6. Régimen del Consejo General."
+    ],
+    [
+      "BOE-A-1999-10738",
+      "title4",
+      "art-9",
+      "Artículo 9. Régimen de convocatorias, constitución y ad"
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title1",
+      "art-3",
+      "Artículo 3. Función y objetivos generales del Sistema d"
+    ],
+    [
+      "BOE-A-1987-11621",
+      "title3",
+      "art-21",
+      "Artículo 21. Visita pública."
+    ],
+    [
+      "BOE-A-2015-6645",
+      "title3",
+      "art-5",
+      "Artículo 5. La presidencia del Consejo Superior de Depo"
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title6",
+      "art-124",
+      "Artículo 124. Normas de organización, funcionamiento y "
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title12",
+      "art-117",
+      "Artículo 117. Organizaciones empresariales y sindicales"
+    ],
+    [
+      "BOE-A-2005-19154",
+      "title2",
+      "art-27",
+      "Artículo 27. Libros de contabilidad."
+    ],
+    [
+      "BOE-A-2006-839",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones como impulsores y ordenadores del"
+    ],
+    [
+      "BOE-A-2006-839",
+      "title3",
+      "art-18",
+      "Artículo 18. Competencias de los Secretarios Coordinado"
     ]
   ],
   "busqueda": [
@@ -1255,6 +1441,48 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-95-bis",
       "Artículo 95 bis. Publicidad de situaciones de incumplim"
+    ],
+    [
+      "BOE-A-2017-1679",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-24928",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title7",
+      "art-181",
+      "Artículo 181. Información y orientación."
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido y organización."
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title3",
+      "art-41",
+      "Artículo 41. Proyecto intermodular."
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title7",
+      "art-91",
+      "Artículo 91. Interesados en el procedimiento, otros suj"
+    ],
+    [
+      "BOE-A-2008-3526",
+      "title1",
+      "art-9",
+      "Artículo 9. Organización."
     ]
   ],
   "buscan": [
@@ -1331,6 +1559,132 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-7",
       "Artículo 7. Colaboración, cooperación y coordinación ad"
+    ],
+    [
+      "BOE-A-2014-3520",
+      "title2",
+      "art-16",
+      "Artículo 16. Reglamento de Régimen Interior y Código de"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-20",
+      "Artículo 20. Paquete de acceso mínimo a la infraestruct"
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title3",
+      "art-18",
+      "Artículo 18. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title4",
+      "art-25",
+      "Artículo 25. Recogida separada de residuos para su valo"
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title4",
+      "art-29",
+      "Artículo 29. Aceites usados."
+    ],
+    [
+      "BOE-A-2017-6586",
+      "title3",
+      "art-50",
+      "Artículo 50. Formación básica en Veterinaria."
+    ],
+    [
+      "BOE-A-2017-6586",
+      "title5",
+      "art-76",
+      "Artículo 76. Coordinación de las actividades de las aut"
+    ],
+    [
+      "BOE-A-2011-15044",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias de la Agencia Española de Medi"
+    ],
+    [
+      "BOE-A-2011-15044",
+      "title4",
+      "art-24",
+      "Artículo 24. El Comité Técnico del Sistema Español de F"
+    ],
+    [
+      "BOE-A-2011-15044",
+      "title4",
+      "art-34",
+      "Artículo 34. El Departamento de Inspección y Control de"
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title10",
+      "art-219",
+      "Artículo 219. Promoción de la interconexión del sistema"
+    ],
+    [
+      "BOE-A-2026-24916",
+      "title4",
+      "art-30",
+      "Artículo 30. Redes de centros de segunda oportunidad."
+    ],
+    [
+      "BOE-A-2026-24916",
+      "title5",
+      "art-38",
+      "Artículo 38. Obligaciones de los centros de excelencia "
+    ],
+    [
+      "BOE-A-2026-24919",
+      "title6",
+      "art-40",
+      "Artículo 40. Modalidad de enseñanza aprendizaje dual."
+    ],
+    [
+      "BOE-A-2026-24919",
+      "title8",
+      "art-71",
+      "Artículo 71. Procedimiento de seguimiento de los título"
+    ],
+    [
+      "BOE-A-2015-6645",
+      "title3",
+      "art-7-bis",
+      "Artículo 7 bis. Funciones del Comité Ejecutivo del Depo"
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title1",
+      "art-10",
+      "Artículo 10. Difusión de información."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title2",
+      "art-19",
+      "Artículo 19. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title10",
+      "art-106",
+      "Artículo 106. Objetivos de la internacionalización."
+    ],
+    [
+      "BOE-A-2007-6115",
+      "title5",
+      "art-48",
+      "Artículo 48. Medidas específicas para prevenir la comis"
+    ],
+    [
+      "BOE-A-2026-24914",
+      "title4",
+      "art-15",
+      "Artículo 15. Facultades."
     ]
   ],
   "buena": [
@@ -1669,6 +2023,66 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title19",
       "art-587",
       "Artículo 587. Momento del embargo."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title4",
+      "art-59",
+      "Artículo 59. Servicios de transporte ferroviario sujeto"
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title5",
+      "art-43",
+      "Artículo 43. Alcance de la contribución financiera de l"
+    ],
+    [
+      "BOE-A-2017-6586",
+      "title2",
+      "art-16",
+      "Artículo 16. Cooperación administrativa."
+    ],
+    [
+      "BOE-A-2017-6586",
+      "title3",
+      "art-35",
+      "Artículo 35. Formación básica en Medicina."
+    ],
+    [
+      "BOE-A-2017-6586",
+      "title3",
+      "art-46",
+      "Artículo 46. Formación en Odontología."
+    ],
+    [
+      "BOE-A-2011-15044",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias de la Agencia Española de Medi"
+    ],
+    [
+      "BOE-A-2011-15044",
+      "title4",
+      "art-34",
+      "Artículo 34. El Departamento de Inspección y Control de"
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title1",
+      "art-10",
+      "Artículo 10. Difusión de información."
+    ],
+    [
+      "BOE-A-1985-12534",
+      "title4",
+      "articulo-veintinueve",
+      "Artículo veintinueve"
+    ],
+    [
+      "BOE-A-2002-25180",
+      "title8",
+      "art-37",
+      "Artículo 37. Efectos."
     ]
   ],
   "bueno": [
@@ -1683,6 +2097,60 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title9",
       "art-122",
       "Artículo 122. Organización del Pleno."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title4",
+      "art-139",
+      "Artículo 139. Forma y contenido de las certificaciones "
+    ],
+    [
+      "BOE-A-2005-19154",
+      "title2",
+      "art-12",
+      "Artículo 12. Actas de las sesiones del patronato."
+    ],
+    [
+      "BOE-A-2005-19154",
+      "title2",
+      "art-14",
+      "Artículo 14. Funciones del secretario del patronato."
+    ],
+    [
+      "BOE-A-2005-19154",
+      "title2",
+      "art-26",
+      "Artículo 26. Plan de actuación."
+    ],
+    [
+      "BOE-A-2005-19154",
+      "title2",
+      "art-28",
+      "Artículo 28. Cuentas anuales."
+    ],
+    [
+      "BOE-A-2005-19154",
+      "title2",
+      "art-36",
+      "Artículo 36. Procedimiento de modificación estatutaria."
+    ],
+    [
+      "BOE-A-2005-19154",
+      "title2",
+      "art-37",
+      "Artículo 37. Procedimiento de fusión de fundaciones."
+    ],
+    [
+      "BOE-A-2005-19154",
+      "title2",
+      "art-38",
+      "Artículo 38. Procedimiento de extinción de la fundación"
+    ],
+    [
+      "BOE-A-2006-839",
+      "title4",
+      "art-33",
+      "Artículo 33. Tribunales de selección."
     ]
   ],
   "bulto": [
@@ -1691,6 +2159,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-12-1995-de-",
       "Artículo primero. Modificación de la Ley Orgánica 12/19"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title7",
+      "art-106",
+      "Artículo 106. Infracciones muy graves."
     ]
   ],
   "buceo": [
@@ -1803,6 +2277,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-5",
       "Artículo 5. Reglas relativas al origen y transformación"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title7",
+      "art-107",
+      "Artículo 107. Infracciones graves."
     ]
   ],
   "buenos": [
@@ -1963,6 +2443,34 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title20",
       "art-701",
       "Artículo 701. Entrega de cosa mueble determinada."
+    ]
+  ],
+  "bucodental": [
+    [
+      "BOE-A-2017-6586",
+      "title3",
+      "art-47",
+      "Artículo 47. Ejercicio de las actividades profesionales"
+    ]
+  ],
+  "buscando": [
+    [
+      "BOE-A-2026-24919",
+      "title7",
+      "art-47",
+      "Artículo 47. Atracción de talento."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title6",
+      "art-131",
+      "Artículo 131. El equipo directivo."
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title8",
+      "art-97",
+      "Artículo 97. Estrategia general de orientación profesio"
     ]
   ]
 };

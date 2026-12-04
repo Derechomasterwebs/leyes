@@ -31,6 +31,18 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title1",
       "art-20",
       "Artículo 20. Habilitación y condiciones generales para "
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title2",
+      "art-19",
+      "Artículo 19. Documentos de evaluación."
+    ],
+    [
+      "BOE-A-2006-839",
+      "title6",
+      "art-135",
+      "Artículo 135. Convocatoria de las bolsas."
     ]
   ]
 };

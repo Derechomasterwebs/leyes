@@ -619,6 +619,288 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1998-10407",
+      "title1",
+      "art-4",
+      "Artículo 4. Del comercio al por menor de labores de tab"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-5",
+      "Artículo 5. Planificación de infraestructuras ferroviar"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-6",
+      "Artículo 6. Aprobación de los proyectos, construcción y"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-7",
+      "Artículo 7. Incidencia de las infraestructuras ferrovia"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-8",
+      "Artículo 8. Pasos a nivel."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-9",
+      "Artículo 9. Zonas de servicio ferroviario."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-10",
+      "Artículo 10. Consideración urbanística de las zonas de "
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-12",
+      "Artículo 12. Zona de dominio público, zona de protecció"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-13",
+      "Artículo 13. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-15",
+      "Artículo 15. Límite de edificación."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-16",
+      "Artículo 16. Otras limitaciones relativas a las zonas d"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-18",
+      "Artículo 18. Obras y actividades ilegales en zonas de d"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-23",
+      "Artículo 23. Funciones de los administradores generales"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-24",
+      "Artículo 24. Administración y construcción de la infrae"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-27",
+      "Artículo 27. Patrimonio de los administradores generale"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-39",
+      "Artículo 39. Régimen aplicable."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title7",
+      "art-106",
+      "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title7",
+      "art-107",
+      "Artículo 107. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title5",
+      "art-43",
+      "Artículo 43. Alcance de la contribución financiera de l"
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title10",
+      "art-108",
+      "Artículo 108. Infracciones."
+    ],
+    [
+      "BOE-A-2011-2705",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-2705",
+      "title3",
+      "art-6",
+      "Artículo 6. Límites a la comercialización de variedades"
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title2",
+      "art-6",
+      "Artículo 6. Sujetos."
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title7",
+      "art-38",
+      "Artículo 38. Regulación de la distribución."
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title8",
+      "art-51",
+      "Artículo 51. Calidad del suministro eléctrico."
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title8",
+      "art-52",
+      "Artículo 52. Suspensión del suministro."
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title9",
+      "art-53",
+      "Artículo 53. Autorización de instalaciones de transport"
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title9",
+      "art-56",
+      "Artículo 56. Efectos de la declaración de utilidad públ"
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title10",
+      "art-64",
+      "Artículo 64. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title1",
+      "art-3",
+      "Artículo 3. Función y objetivos generales del Sistema d"
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title2",
+      "art-9",
+      "Artículo 9. Currículo y fase de formación en empresa u "
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title2",
+      "art-31",
+      "Artículo 31. Formato de las ofertas en modalidad modula"
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title5",
+      "art-153",
+      "Artículo 153. Finalidades de la fase de formación en la"
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title9",
+      "art-197",
+      "Artículo 197. Centros del Sistema de Formación Profesio"
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title9",
+      "art-210",
+      "Artículo 210. Centros asociados de formación profesiona"
+    ],
+    [
+      "BOE-A-2026-24916",
+      "title3",
+      "art-17",
+      "Artículo 17. Creación de las redes de centros asociados"
+    ],
+    [
+      "BOE-A-2026-24916",
+      "title3",
+      "art-18",
+      "Artículo 18. Calificación de centros asociados. Convoca"
+    ],
+    [
+      "BOE-A-2026-24932",
+      "title3",
+      "art-42",
+      "Artículo 42. Oferta de servicios del museo."
+    ],
+    [
+      "BOE-A-2026-24919",
+      "title3",
+      "art-17",
+      "Artículo 17. Principios generales del acceso y la admis"
+    ],
+    [
+      "BOE-A-2026-24919",
+      "title7",
+      "art-43",
+      "Artículo 43. Estrategia de internacionalización de las "
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title1",
+      "art-9",
+      "Artículo 9. Programas de cooperación territorial."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title1",
+      "art-11",
+      "Artículo 11. Oferta y recursos educativos."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title3",
+      "art-81",
+      "Artículo 81. Escolarización."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title3",
+      "art-82",
+      "Artículo 82. Igualdad de oportunidades en el ámbito rur"
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title5",
+      "art-109",
+      "Artículo 109. Programación de la red de centros."
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "zona": [
@@ -1161,6 +1443,234 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-14",
       "Artículo 14. Modificación sustancial de la instalación."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title2",
+      "art-15",
+      "Artículo 15. Advertencia general y mensaje informativo "
+    ],
+    [
+      "BOE-A-1998-10407",
+      "title1",
+      "art-5",
+      "Artículo 5. Del Organismo autónomo Comisionado para el "
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-4",
+      "Artículo 4. La Red Ferroviaria de Interés General."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-7",
+      "Artículo 7. Incidencia de las infraestructuras ferrovia"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-9",
+      "Artículo 9. Zonas de servicio ferroviario."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-10",
+      "Artículo 10. Consideración urbanística de las zonas de "
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-12",
+      "Artículo 12. Zona de dominio público, zona de protecció"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-13",
+      "Artículo 13. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-14",
+      "Artículo 14. Zona de protección."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-15",
+      "Artículo 15. Límite de edificación."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-16",
+      "Artículo 16. Otras limitaciones relativas a las zonas d"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-17",
+      "Artículo 17. Expropiación de bienes existentes en la zo"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-27",
+      "Artículo 27. Patrimonio de los administradores generale"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title7",
+      "art-106",
+      "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title7",
+      "art-107",
+      "Artículo 107. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title7",
+      "art-109",
+      "Artículo 109. Sanciones."
+    ],
+    [
+      "BOE-A-2026-24928",
+      "title3",
+      "art-11",
+      "Artículo 11. Restricciones a la venta e instalación de "
+    ],
+    [
+      "BOE-A-2026-24928",
+      "title3",
+      "art-12",
+      "Artículo 12. Etiquetado de equipos."
+    ],
+    [
+      "BOE-A-2026-24928",
+      "title4",
+      "art-13",
+      "Artículo 13. Registros electrónicos."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title4",
+      "art-21",
+      "Artículo 21. Obligaciones del productor inicial u otro "
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title4",
+      "art-23",
+      "Artículo 23. Obligaciones de los gestores de residuos."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title9",
+      "art-99",
+      "Artículo 99. Declaración de suelos contaminados."
+    ],
+    [
+      "BOE-A-2011-2705",
+      "title3",
+      "art-12",
+      "Artículo 12. Listas de Variedades Comerciales."
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title6",
+      "art-34",
+      "Artículo 34. Red de transporte de energía eléctrica."
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title7",
+      "art-39",
+      "Artículo 39. Autorización de instalaciones de distribuc"
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title7",
+      "art-42",
+      "Artículo 42. Líneas directas."
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title8",
+      "art-44",
+      "Artículo 44. Derechos y obligaciones de los consumidore"
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title8",
+      "art-51",
+      "Artículo 51. Calidad del suministro eléctrico."
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title10",
+      "art-65",
+      "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-1643",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligaciones de los titulares en relación a"
+    ],
+    [
+      "BOE-A-2011-19242",
+      "title2",
+      "art-6",
+      "Artículo 6. Determinación de las condiciones económicas"
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title3",
+      "art-82",
+      "Artículo 82. Igualdad de oportunidades en el ámbito rur"
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title3",
+      "art-84",
+      "Artículo 84. Admisión de alumnos."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title5",
+      "art-112",
+      "Artículo 112. Medios materiales y humanos."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title5",
+      "art-117",
+      "Artículo 117. Módulos de concierto."
+    ],
+    [
+      "BOE-A-1985-12534",
+      "title3",
+      "articulo-quince",
+      "Artículo quince"
+    ],
+    [
+      "BOE-A-1985-12534",
+      "title3",
+      "articulo-veinte",
+      "Artículo veinte"
+    ],
+    [
+      "BOE-A-1985-12534",
+      "title3",
+      "articulo-veintidos",
+      "Artículo veintidós"
     ]
   ],
   "zoologicos": [
@@ -1223,6 +1733,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title2",
       "art-11",
       "Artículo 11. Zonificación del territorio."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-15",
+      "Artículo 15. Límite de edificación."
     ]
   ],
   "zonificaran": [
@@ -1231,6 +1747,20 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title2",
       "art-11",
       "Artículo 11. Zonificación del territorio."
+    ]
+  ],
+  "zonales": [
+    [
+      "BOE-A-2013-11332",
+      "title1",
+      "art-1",
+      "Artículo 1. Régimen económico de las nuevas instalacion"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-55",
+      "Artículo 55. Concursos para la reducción de costes."
     ]
   ]
 };

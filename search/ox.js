@@ -14,5 +14,33 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "art-47",
       "Artículo 47. Supuestos de no sujeción."
     ]
+  ],
+  "oxidacion": [
+    [
+      "BOE-A-2022-5809",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "oxodegradable": [
+    [
+      "BOE-A-2022-5809",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title6",
+      "art-56",
+      "Artículo 56. Prohibición de determinados productos de p"
+    ]
   ]
 };

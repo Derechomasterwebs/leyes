@@ -1,0 +1,3 @@
+# Artículo 10. Estudios de Doctorado.
+
+Las Administraciones educativas, de acuerdo con el artículo 58.5 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, fomentarán convenios con las universidades para la organización de estudios de doctorado propios de las enseñanzas artísticas. Estos convenios deberán incluir los criterios de admisión y las condiciones para la realización y elaboración de la tesis doctoral y su adecuación a las particularidades de las enseñanzas artísticas superiores entre las que se podrá considerar la interpretación y la creación, de conformidad con lo establecido en este real decreto.

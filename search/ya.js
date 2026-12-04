@@ -7,6 +7,18 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title4",
       "art-24",
       "Artículo 24. Principios generales de las políticas acti"
+    ],
+    [
+      "BOE-A-1985-12534",
+      "title1",
+      "articulo-primero",
+      "Artículo primero"
+    ],
+    [
+      "BOE-A-1985-12534",
+      "title6",
+      "articulo-cuarenta-y-tres",
+      "Artículo cuarenta y tres"
     ]
   ],
   "yacentes": [
@@ -35,6 +47,14 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title3",
       "art-177",
       "Artículo 177. Procedimiento de recaudación frente a los"
+    ]
+  ],
+  "yacimiento": [
+    [
+      "BOE-A-2026-24932",
+      "title3",
+      "art-32",
+      "Artículo 32. Condiciones para la gestión de los bienes "
     ]
   ]
 };

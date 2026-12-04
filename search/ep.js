@@ -45,6 +45,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title22",
       "art-767",
       "Artículo 767. Especialidades en materia de procedimient"
+    ],
+    [
+      "BOE-A-2010-884",
+      "title1",
+      "art-5",
+      "Artículo 5. Retribuciones por sustituciones que implica"
+    ],
+    [
+      "BOE-A-1985-12534",
+      "title8",
+      "articulo-cuarenta-y-nueve",
+      "Artículo cuarenta y nueve"
     ]
   ],
   "epidemiologica": [
@@ -145,6 +157,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-84",
       "Artículo 84. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2017-1679",
+      "title2",
+      "art-3",
+      "Artículo 3. Actividades restringidas a personal en pose"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title4",
+      "art-56",
+      "Artículo 56. Revocación de la licencia."
+    ],
+    [
+      "BOE-A-2011-1643",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "epigrafe": [
@@ -273,6 +303,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-87",
       "Artículo 87. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title7",
+      "art-106",
+      "Artículo 106. Infracciones muy graves."
     ]
   ],
   "epocas": [
@@ -287,6 +323,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-9",
       "Artículo 9. Lecho o fondo de los lagos, lagunas y embal"
+    ],
+    [
+      "BOE-A-1985-12534",
+      "title5",
+      "articulo-treinta-y-nueve",
+      "Artículo treinta y nueve"
     ]
   ],
   "epidemiologicas": [
@@ -295,6 +337,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-16",
       "Artículo 16. Planes y programas para la protección de l"
+    ],
+    [
+      "BOE-A-2017-6586",
+      "title3",
+      "art-50",
+      "Artículo 50. Formación básica en Veterinaria."
     ]
   ],
   "epidemiologicos": [
@@ -303,6 +351,22 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-27",
       "Artículo 27. Sistema español de información, vigilancia"
+    ]
+  ],
+  "epizootias": [
+    [
+      "BOE-A-2022-5809",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ]
+  ],
+  "episiotomia": [
+    [
+      "BOE-A-2017-6586",
+      "title3",
+      "art-54",
+      "Artículo 54. Ejercicio de las actividades profesionales"
     ]
   ]
 };

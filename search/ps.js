@@ -31,6 +31,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2011-15044",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias de la Agencia Española de Medi"
+    ],
+    [
+      "BOE-A-2011-15044",
+      "title4",
+      "art-28",
+      "Artículo 28. El Comité de Coordinación de Servicios Far"
+    ],
+    [
+      "BOE-A-2011-15044",
+      "title4",
+      "art-34",
+      "Artículo 34. El Departamento de Inspección y Control de"
     ]
   ],
   "psicologicos": [
@@ -65,6 +83,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-29",
       "Artículo 29. Protección de la salud de las personas dep"
+    ],
+    [
+      "BOE-A-2015-6645",
+      "title3",
+      "art-7-bis",
+      "Artículo 7 bis. Funciones del Comité Ejecutivo del Depo"
     ]
   ],
   "psiquiatricos": [
@@ -111,6 +135,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-367",
       "Artículo 367. Calificación."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title6",
+      "art-138",
+      "Artículo 138. Cese del director."
+    ],
+    [
+      "BOE-A-2006-839",
+      "title6",
+      "art-135",
+      "Artículo 135. Convocatoria de las bolsas."
     ]
   ],
   "psicologos": [
@@ -151,6 +187,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title22",
       "art-778-bis",
       "Artículo 778 bis. Ingreso de menores con problemas de c"
+    ],
+    [
+      "BOE-A-2010-10153",
+      "title3",
+      "art-8",
+      "Artículo 8. Consentimiento informado de las mujeres de "
+    ],
+    [
+      "BOE-A-2026-24916",
+      "title4",
+      "art-25",
+      "Artículo 25. Definición y características de los centro"
+    ],
+    [
+      "BOE-A-2026-24916",
+      "title4",
+      "art-32",
+      "Artículo 32. Personal docente, formador, orientador y p"
     ]
   ],
   "psiquico": [
@@ -171,6 +225,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title22",
       "art-763",
       "Artículo 763. Internamiento no voluntario por razón de "
+    ],
+    [
+      "BOE-A-2006-839",
+      "title4",
+      "art-37",
+      "Artículo 37. Solicitudes y requisitos."
+    ],
+    [
+      "BOE-A-2006-839",
+      "title6",
+      "art-135",
+      "Artículo 135. Convocatoria de las bolsas."
     ]
   ],
   "psiquicamente": [
@@ -179,6 +245,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title14",
       "art-303",
       "Artículo 303."
+    ],
+    [
+      "BOE-A-2006-839",
+      "title4",
+      "art-74",
+      "Artículo 74. Plazos y documentación para el reingreso d"
     ]
   ],
   "psicosociales": [
@@ -213,6 +285,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-1",
       "Art. 1."
+    ],
+    [
+      "BOE-A-2006-839",
+      "title4",
+      "art-38",
+      "Artículo 38. Reserva de plazas y admisión al proceso se"
     ]
   ],
   "psiquicos": [
@@ -263,6 +341,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-129",
       "Artículo 129. Prestación personal."
+    ],
+    [
+      "BOE-A-1991-7270",
+      "title1",
+      "art-3",
+      "Art. 3. Determinación del grado de minusvalía o enferme"
     ]
   ],
   "psicotecnicas": [
@@ -299,6 +383,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title10",
       "art-43",
       "Artículo 43. Unidades básicas."
+    ],
+    [
+      "BOE-A-2026-24919",
+      "title3",
+      "art-17",
+      "Artículo 17. Principios generales del acceso y la admis"
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title2",
+      "art-26",
+      "Artículo 26. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title9",
+      "art-157",
+      "Artículo 157. Recursos para la mejora de los aprendizaj"
     ]
   ],
   "psicofisica": [
@@ -313,6 +415,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-22",
       "Artículo 22. Contingencias protegidas y prestaciones."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title5",
+      "art-69",
+      "Artículo 69. Régimen aplicable al personal ferroviario."
     ]
   ],
   "psicofisicas": [
@@ -333,6 +441,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-39",
       "Artículo 39. Sanidad marítima."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title5",
+      "art-69",
+      "Artículo 69. Régimen aplicable al personal ferroviario."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title7",
+      "art-106",
+      "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title2",
+      "art-22",
+      "Artículo 22. Programación de la oferta."
     ]
   ],
   "psiquiatrico": [
@@ -341,6 +467,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-144",
       "Artículo 144. Financiación de la asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2010-10153",
+      "title3",
+      "art-8",
+      "Artículo 8. Consentimiento informado de las mujeres de "
     ]
   ],
   "psicosocial": [
@@ -349,6 +481,60 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title22",
       "art-778-bis",
       "Artículo 778 bis. Ingreso de menores con problemas de c"
+    ],
+    [
+      "BOE-A-2026-24919",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios rectores de los planes de estudi"
+    ]
+  ],
+  "psicofisico": [
+    [
+      "BOE-A-2015-10440",
+      "title5",
+      "art-65",
+      "Artículo 65. Agencia Estatal de Seguridad Ferroviaria."
+    ]
+  ],
+  "psicoactivas": [
+    [
+      "BOE-A-2015-10440",
+      "title5",
+      "art-69",
+      "Artículo 69. Régimen aplicable al personal ferroviario."
+    ]
+  ],
+  "psicotropicos": [
+    [
+      "BOE-A-2015-10440",
+      "title7",
+      "art-106",
+      "Artículo 106. Infracciones muy graves."
+    ]
+  ],
+  "psicologicas": [
+    [
+      "BOE-A-2010-10153",
+      "title3",
+      "art-7",
+      "Artículo 7. Información común previa al consentimiento "
+    ]
+  ],
+  "psicopedagogia": [
+    [
+      "BOE-A-2023-16889",
+      "title6",
+      "art-168",
+      "Artículo 168. Condiciones."
+    ]
+  ],
+  "psicomotriz": [
+    [
+      "BOE-A-2006-7899",
+      "title4",
+      "art-91",
+      "Artículo 91. Funciones del profesorado."
     ]
   ]
 };

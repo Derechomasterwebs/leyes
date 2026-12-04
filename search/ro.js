@@ -91,6 +91,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-69-bis",
       "Artículo 69 bis. Publicidad relativa a la estrategia de"
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title5",
+      "art-152",
+      "Artículo 152. Identificación de empresas y organismos e"
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title4",
+      "art-59",
+      "Artículo 59. Participación de los agentes sociales."
     ]
   ],
   "roles": [
@@ -105,6 +117,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-46",
       "Artículo 46. Excedencias."
+    ],
+    [
+      "BOE-A-2007-6115",
+      "title3",
+      "art-20",
+      "Artículo 20. Adecuación de las estadísticas y estudios."
     ]
   ],
   "rodeado": [
@@ -153,6 +171,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title9",
       "art-125",
       "Artículo 125. Comisión Mixta de Economía y Hacienda."
+    ],
+    [
+      "BOE-A-2005-19154",
+      "title2",
+      "art-51",
+      "Artículo 51. Pleno del Consejo."
     ]
   ],
   "robos": [
@@ -209,6 +233,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-96",
       "Artículo 96. Período impositivo y devengo."
+    ],
+    [
+      "BOE-A-2026-24932",
+      "title3",
+      "art-24",
+      "Artículo 24. Baja de bienes en la colección estable."
     ]
   ],
   "rodio": [
@@ -303,6 +333,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title20",
       "art-434-ter",
       "Artículo 434 ter."
+    ],
+    [
+      "BOE-A-2014-3520",
+      "title5",
+      "art-26",
+      "Artículo 26. Comité ejecutivo."
+    ],
+    [
+      "BOE-A-2011-15044",
+      "title4",
+      "art-12",
+      "Artículo 12. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2009-13761",
+      "title1",
+      "art-5",
+      "Artículo 5. El Consejo de Museos."
     ]
   ],
   "rotulacion": [
@@ -347,6 +395,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-115",
       "Artículo 115. Necesidad de autorización."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title3",
+      "art-28",
+      "Artículo 28. Requisitos de calidad y seguridad."
     ]
   ],
   "rodaje": [
@@ -377,6 +431,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-59",
       "Artículo 59. Conceptos y definiciones."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title8",
+      "art-75",
+      "Artículo 75. Exenciones."
     ]
   ],
   "rollo": [
@@ -385,6 +445,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-59",
       "Artículo 59. Conceptos y definiciones."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones de presentación de estudios d"
     ]
   ],
   "rodillas": [
@@ -445,6 +517,108 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-8",
       "Artículo 8. Canon por utilización de otras instalacione"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-3",
+      "Artículo 3. La infraestructura ferroviaria."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title3",
+      "art-42",
+      "Artículo 42. Instalaciones de servicio."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title4",
+      "art-51",
+      "Artículo 51. Capacidad financiera de las solicitantes."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title4",
+      "art-58",
+      "Artículo 58. Obligaciones de las empresas ferroviarias."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title4",
+      "art-61",
+      "Artículo 61. Régimen aplicable."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title5",
+      "art-64",
+      "Artículo 64. Seguridad ferroviaria."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title5",
+      "art-65",
+      "Artículo 65. Agencia Estatal de Seguridad Ferroviaria."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title5",
+      "art-66",
+      "Artículo 66. Certificado de seguridad."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title5",
+      "art-68",
+      "Artículo 68. Condiciones y requisitos de los subsistema"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title6",
+      "art-84",
+      "Artículo 84. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title6",
+      "art-98",
+      "Artículo 98. Cánones por la utilización de instalacione"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title7",
+      "art-104",
+      "Artículo 104. Inspección de las actividades ferroviaria"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title7",
+      "art-106",
+      "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title7",
+      "art-107",
+      "Artículo 107. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title7",
+      "art-109",
+      "Artículo 109. Sanciones."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title7",
+      "art-113",
+      "Artículo 113. Procedimiento sancionador y medidas provi"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title6",
+      "art-68",
+      "Artículo 68. Información a facilitar al operador del si"
     ]
   ],
   "rogada": [
@@ -475,6 +649,112 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-20",
       "Artículo 20. Creación o participación en sociedades mer"
+    ]
+  ],
+  "rodeadas": [
+    [
+      "BOE-A-2017-6585",
+      "title2",
+      "art-12",
+      "Artículo 12. Disposiciones generales sobre advertencias"
+    ]
+  ],
+  "rodeada": [
+    [
+      "BOE-A-2017-6585",
+      "title2",
+      "art-17",
+      "Artículo 17. Etiquetado de los productos del tabaco par"
+    ]
+  ],
+  "rotulos": [
+    [
+      "BOE-A-1998-10407",
+      "title1",
+      "art-4",
+      "Artículo 4. Del comercio al por menor de labores de tab"
+    ],
+    [
+      "BOE-A-1998-10407",
+      "title1",
+      "art-7",
+      "Artículo 7. De las infracciones y sanciones."
+    ]
+  ],
+  "rodadura": [
+    [
+      "BOE-A-2015-10440",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ]
+  ],
+  "rodado": [
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-8",
+      "Artículo 8. Pasos a nivel."
+    ]
+  ],
+  "rotulo": [
+    [
+      "BOE-A-2015-10440",
+      "title7",
+      "art-108",
+      "Artículo 108. Infracciones leves."
+    ],
+    [
+      "BOE-A-1985-12534",
+      "title3",
+      "articulo-diecinueve",
+      "Artículo diecinueve"
+    ]
+  ],
+  "rotaciones": [
+    [
+      "BOE-A-2022-5809",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title8",
+      "art-68",
+      "Artículo 68. Ámbito objetivo."
+    ]
+  ],
+  "romper": [
+    [
+      "BOE-A-2022-5809",
+      "title3",
+      "art-17",
+      "Artículo 17. Objetivos de la prevención de residuos."
+    ]
+  ],
+  "rodea": [
+    [
+      "BOE-A-2006-7899",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ]
+  ],
+  "romanos": [
+    [
+      "BOE-A-2005-19154",
+      "title2",
+      "art-3",
+      "Artículo 3. Denominación de las fundaciones."
+    ]
+  ],
+  "rodeara": [
+    [
+      "BOE-A-2006-839",
+      "title4",
+      "art-97",
+      "Artículo 97. Prerrogativas, tratamiento y distinciones."
     ]
   ]
 };

@@ -2019,6 +2019,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-9",
       "Artículo 9. Principios de actuación."
+    ],
+    [
+      "BOE-A-2011-15044",
+      "title4",
+      "art-18",
+      "Artículo 18. El Comité de Medicamentos de Uso Humano."
+    ],
+    [
+      "BOE-A-2026-24919",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios rectores de los planes de estudi"
+    ],
+    [
+      "BOE-A-2026-24919",
+      "title6",
+      "art-39",
+      "Artículo 39. Modalidades de enseñanza y aprendizaje pre"
     ]
   ],
   "ritmo": [
@@ -2051,6 +2069,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-79",
       "Artículo 79. Planificación energética indicativa."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title2",
+      "art-28",
+      "Artículo 28. Modalidad de oferta modular."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title2",
+      "art-29",
+      "Artículo 29. Promoción de la modalidad modular de forma"
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title2",
+      "art-13",
+      "Artículo 13. Objetivos."
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title4",
+      "art-69",
+      "Artículo 69. Oferta de formación de Grado C, D y E."
     ]
   ],
   "rigen": [
@@ -2335,6 +2377,36 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Normativa."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title7",
+      "art-107",
+      "Artículo 107. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title3",
+      "art-16",
+      "Artículo 16. Inscripción definitiva en el registro admi"
+    ],
+    [
+      "BOE-A-2011-15044",
+      "title7",
+      "art-48",
+      "Artículo 48. Régimen de Contratación."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title3",
+      "art-68",
+      "Artículo 68. Currículo."
+    ],
+    [
+      "BOE-A-2002-25180",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto."
     ]
   ],
   "rige": [
@@ -2481,6 +2553,42 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-2",
       "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2017-6586",
+      "title5",
+      "art-81",
+      "Artículo 81. Relación de profesiones reguladas en Españ"
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title2",
+      "art-15",
+      "Artículo 15. Atención a las diferencias individuales."
+    ],
+    [
+      "BOE-A-2015-6645",
+      "title4",
+      "art-10",
+      "Artículo 10. Régimen de personal, patrimonio, recursos "
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title1",
+      "art-2-bis",
+      "Artículo 2 bis. Sistema Educativo Español."
+    ],
+    [
+      "BOE-A-2002-25180",
+      "title7",
+      "art-35",
+      "Artículo 35. Funciones del Protectorado."
+    ],
+    [
+      "BOE-A-2006-839",
+      "title6",
+      "art-119",
+      "Artículo 119. Procedimiento de libre designación."
     ]
   ],
   "rijan": [
@@ -2641,6 +2749,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-85",
       "Artículo 85. Pervivencia de organizaciones tradicionale"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-16",
+      "Artículo 16. Otras limitaciones relativas a las zonas d"
     ]
   ],
   "rinde": [
@@ -2693,6 +2807,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title19",
       "art-607",
       "Artículo 607. Embargo de sueldos y pensiones."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-24",
+      "Artículo 24. Administración y construcción de la infrae"
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title2",
+      "art-22",
+      "Artículo 22. Programación de la oferta."
     ]
   ],
   "rite": [
@@ -2775,6 +2901,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-1999-10738",
+      "title3",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title1",
+      "art-9",
+      "Artículo 9. Programas de cooperación territorial."
     ]
   ],
   "riadas": [
@@ -2881,6 +3019,90 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-20",
       "Artículo 20. Hecho imponible."
+    ]
+  ],
+  "rigidez": [
+    [
+      "BOE-A-2015-10440",
+      "title6",
+      "art-97",
+      "Artículo 97. Cánones de acceso mínimo a las líneas ferr"
+    ]
+  ],
+  "rigido": [
+    [
+      "BOE-A-2026-24928",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "rin": [
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-24",
+      "Artículo 24. Anualidad de la retribución fija."
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-27",
+      "Artículo 27. Retribución financiera de la inversión."
+    ]
+  ],
+  "riguroso": [
+    [
+      "BOE-A-1999-10738",
+      "title4",
+      "art-7",
+      "Artículo 7. Competencias del Consejo General."
+    ],
+    [
+      "BOE-A-2006-839",
+      "title6",
+      "art-137",
+      "Artículo 137. Llamamiento y nombramiento de Secretarios"
+    ]
+  ],
+  "ritmos": [
+    [
+      "BOE-A-2023-16889",
+      "title2",
+      "art-35",
+      "Artículo 35. Carácter y autorización de las ofertas."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title2",
+      "art-16",
+      "Artículo 16. Principios generales."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title2",
+      "art-26",
+      "Artículo 26. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title2",
+      "art-70-bis",
+      "Artículo 70 bis. Tecnologías digitales y formación de a"
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "rindan": [
+    [
+      "BOE-A-1985-12534",
+      "title9",
+      "articulo-setenta",
+      "Artículo setenta"
     ]
   ]
 };

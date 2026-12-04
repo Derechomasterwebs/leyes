@@ -1,0 +1,7 @@
+# Artículo 14. Publicidad de la información registrada.
+
+1. A los efectos de garantizar la transparencia del mercado de trabajo y facilitar la libre circulación de trabajadores, los registros correspondientes establecidos en el artículo 13.2, letras a) y b), serán accesibles a través del portal de internet del Ministerio para la Transición Ecológica y el Reto Demográfico, permitiendo comprobar, tanto a otras administraciones como a particulares, el estatus de las personas certificadas, empresas habilitadas y el de los centros formativos y evaluadores existentes en cada comunidad autónoma.
+
+2. Anualmente, la Oficina Española de Cambio Climático publicará un informe de síntesis sobre la información recabada en base los registros establecidos en el artículo 13.2.
+
+3. El tratamiento y cesión de los datos derivados de lo dispuesto en este real decreto y en sus disposiciones de desarrollo se realizará de conformidad con el Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las personas físicas en lo que respecta al tratamiento de sus datos personales y a la libre circulación de estos datos (Reglamento general de protección de datos, en adelante, RGPD) así como a la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, estando legitimado el tratamiento de los datos personales en base al artículo 6.1.e) del RGPD.

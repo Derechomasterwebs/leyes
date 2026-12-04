@@ -209,6 +209,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-34",
       "Artículo 34. Derechos y garantías de los obligados trib"
+    ],
+    [
+      "BOE-A-1999-10738",
+      "title3",
+      "art-4",
+      "Artículo 4. Otras funciones."
+    ],
+    [
+      "BOE-A-1999-10738",
+      "title4",
+      "art-7",
+      "Artículo 7. Competencias del Consejo General."
     ]
   ],
   "aval": [
@@ -391,6 +403,60 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title24",
       "art-823",
       "Artículo 823. Alzamiento del embargo."
+    ],
+    [
+      "BOE-A-2013-11332",
+      "title1",
+      "art-5",
+      "Artículo 5. Titularidad de las instalaciones de bombeo "
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-50",
+      "Artículo 50. Garantías."
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-56",
+      "Artículo 56. Procedimiento de otorgamiento del régimen "
+    ],
+    [
+      "BOE-A-2009-5391",
+      "title1",
+      "art-3",
+      "Artículo 3. Registros públicos de empresas."
+    ],
+    [
+      "BOE-A-2009-5391",
+      "title1",
+      "art-3-quater",
+      "Artículo 3 quáter. Contenido y acceso a los registros."
+    ],
+    [
+      "BOE-A-2009-5391",
+      "title1",
+      "art-7",
+      "Artículo 7. Seguro de responsabilidad civil o aval banc"
+    ],
+    [
+      "BOE-A-2009-5391",
+      "title2",
+      "art-14",
+      "Artículo 14. Información previa al contrato."
+    ],
+    [
+      "BOE-A-2009-5391",
+      "title3",
+      "art-20",
+      "Artículo 20. Información previa al contrato."
+    ],
+    [
+      "BOE-A-2011-19242",
+      "title2",
+      "art-4",
+      "Artículo 4. Solicitud de punto de acceso y conexión."
     ]
   ],
   "avanzada": [
@@ -453,6 +519,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17005",
+      "title2",
+      "art-9",
+      "Artículo 9. Enseñanzas artísticas de Máster."
+    ],
+    [
+      "BOE-A-2026-24919",
+      "title4",
+      "art-29",
+      "Artículo 29. Definición y organización de las enseñanza"
     ]
   ],
   "aviso": [
@@ -545,6 +623,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-43",
       "Artículo 43. Condiciones de lectura."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-37",
+      "Artículo 37. Medidas especiales en caso de perturbacion"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title7",
+      "art-108",
+      "Artículo 108. Infracciones leves."
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title8",
+      "art-44",
+      "Artículo 44. Derechos y obligaciones de los consumidore"
     ]
   ],
   "avalen": [
@@ -573,6 +669,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-41",
       "Artículo 41. Revisión de oficio."
+    ],
+    [
+      "BOE-A-2011-15044",
+      "title2",
+      "art-4",
+      "Artículo 4. Eficacia de sus actos y resoluciones."
     ]
   ],
   "avocado": [
@@ -609,6 +711,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-53",
       "Artículo 53. Operaciones de crédito a largo plazo: régi"
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title6",
+      "art-165",
+      "Artículo 165. Requisitos."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title6",
+      "art-168",
+      "Artículo 168. Condiciones."
+    ],
+    [
+      "BOE-A-2026-24932",
+      "title3",
+      "art-25",
+      "Artículo 25. Movimiento externo de bienes asignados a l"
+    ],
+    [
+      "BOE-A-2026-24932",
+      "title3",
+      "art-28",
+      "Artículo 28. Salida de bienes culturales fuera de las i"
     ]
   ],
   "avalados": [
@@ -675,6 +801,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-62",
       "Artículo 62. Concepto de empresa de servicios de invers"
+    ],
+    [
+      "BOE-A-2006-839",
+      "title3",
+      "art-24",
+      "Artículo 24. Proceso electoral. Sustitución de miembros"
     ]
   ],
   "avalar": [
@@ -689,6 +821,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title37",
       "art-574",
       "Artículo 574."
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title3",
+      "art-20",
+      "Artículo 20. Contabilidad e información."
     ]
   ],
   "avanzadas": [
@@ -703,6 +841,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. Líneas de investigación vinculadas a la sob"
+    ],
+    [
+      "BOE-A-2017-6586",
+      "title5",
+      "art-79",
+      "Artículo 79. Procedimientos por vía electrónica."
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title8",
+      "art-51",
+      "Artículo 51. Calidad del suministro eléctrico."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title9",
+      "art-211",
+      "Artículo 211. Desarrollo de la innovación e investigaci"
+    ],
+    [
+      "BOE-A-2026-24916",
+      "title5",
+      "art-36",
+      "Artículo 36. Definición y características de los centro"
     ]
   ],
   "avalista": [
@@ -761,6 +923,48 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title12",
       "art-443",
       "Artículo 443. Desarrollo de la vista."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title4",
+      "art-25",
+      "Artículo 25. Recogida separada de residuos para su valo"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title6",
+      "art-72",
+      "Artículo 72. Procedimiento de liquidaciones."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title2",
+      "art-26",
+      "Artículo 26. Promoción de la modalidades semipresencial"
+    ],
+    [
+      "BOE-A-2026-24919",
+      "title8",
+      "art-48",
+      "Artículo 48. Garantía de la calidad de las enseñanzas a"
+    ],
+    [
+      "BOE-A-2026-24926",
+      "title4",
+      "art-13",
+      "Artículo 13. Aspectos generales relativos a la notifica"
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title1",
+      "art-6",
+      "Artículo 6. Currículo."
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title5",
+      "art-84",
+      "Artículo 84. Colaboración en la acción formativa."
     ]
   ],
   "averias": [
@@ -775,6 +979,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-94",
       "Artículo 94. Equipos instalados."
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title5",
+      "art-30",
+      "Artículo 30. Operador del sistema."
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-33",
+      "Artículo 33. Retribución por costes de arranque asociad"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-35",
+      "Artículo 35. Retribución por costes variables de operac"
+    ],
+    [
+      "BOE-A-2011-19242",
+      "title3",
+      "art-11",
+      "Artículo 11. Condiciones técnicas de carácter general."
     ]
   ],
   "aviones": [
@@ -937,6 +1165,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-66",
       "Artículo 66. Exenciones, devoluciones y reducciones."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title6",
+      "art-88",
+      "Artículo 88. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title6",
+      "art-91",
+      "Artículo 91. Gestión y afectación"
     ]
   ],
   "avanzado": [
@@ -957,6 +1197,36 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-92",
       "Artículo 92. Efectos de la aceptación de la acumulación"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-21",
+      "Artículo 21. Independencia e imparcialidad del administ"
+    ],
+    [
+      "BOE-A-2017-6586",
+      "title4",
+      "art-72",
+      "Artículo 72. Conocimientos lingüísticos."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title2",
+      "art-59",
+      "Artículo 59. Organización."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title2",
+      "art-60",
+      "Artículo 60. Escuelas oficiales de idiomas."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title2",
+      "art-61",
+      "Artículo 61. Certificados."
     ]
   ],
   "avanzar": [
@@ -965,6 +1235,36 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-117",
       "Artículo 117. Denegación y extinción."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title6",
+      "art-97",
+      "Artículo 97. Cánones de acceso mínimo a las líneas ferr"
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title1",
+      "art-13",
+      "Artículo 13. Comisión de Coordinación en materia de res"
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title2",
+      "art-23",
+      "Artículo 23. Objetivos."
+    ],
+    [
+      "BOE-A-2007-6115",
+      "title3",
+      "art-22",
+      "Artículo 22. Acciones de planificación equitativa de lo"
+    ],
+    [
+      "BOE-A-2007-6115",
+      "title5",
+      "art-42",
+      "Artículo 42. Programas de mejora de la empleabilidad de"
     ]
   ],
   "averiguacion": [
@@ -1033,6 +1333,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title18",
       "art-551",
       "Artículo 551. Orden general de ejecución y despacho de "
+    ],
+    [
+      "BOE-A-1985-12534",
+      "title8",
+      "articulo-cincuenta-y-siete",
+      "Artículo cincuenta y siete"
     ]
   ],
   "avenidas": [
@@ -1103,6 +1409,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-26",
       "Artículo 26. Departamento de Coordinación del Sistema P"
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title9",
+      "art-212",
+      "Artículo 212. Acuerdos internacionales."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title2",
+      "art-26",
+      "Artículo 26. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2006-7899",
+      "title2",
+      "art-42",
+      "Artículo 42. Contenido y organización de la oferta."
     ]
   ],
   "avanzados": [
@@ -1111,6 +1435,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-47",
       "Artículo 47. Utilización de las nuevas tecnologías en l"
+    ],
+    [
+      "BOE-A-2017-6586",
+      "title5",
+      "art-79",
+      "Artículo 79. Procedimientos por vía electrónica."
+    ],
+    [
+      "BOE-A-2023-16889",
+      "title9",
+      "art-211",
+      "Artículo 211. Desarrollo de la innovación e investigaci"
+    ],
+    [
+      "BOE-A-2022-5139",
+      "title9",
+      "art-102",
+      "Artículo 102. Deberes de promoción y organización."
     ]
   ],
   "avisar": [
@@ -1271,6 +1613,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title23",
       "art-791",
       "Artículo 791. Intervención judicial de la herencia cuan"
+    ],
+    [
+      "BOE-A-2006-839",
+      "title8",
+      "art-177",
+      "Artículo 177. Resolución sobre admisión de pruebas."
     ]
   ],
   "avalistas": [
@@ -1379,6 +1727,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-6",
       "Artículo 6. Derechos del consumidor de energía eléctric"
+    ],
+    [
+      "BOE-A-2011-19242",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones del titular de la instalación"
     ]
   ],
   "avisado": [
@@ -1387,6 +1741,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-6",
       "Artículo 6. Derechos del consumidor de energía eléctric"
+    ]
+  ],
+  "avanzaran": [
+    [
+      "BOE-A-2022-5809",
+      "title6",
+      "art-55",
+      "Artículo 55. Reducción del consumo de determinados prod"
+    ]
+  ],
+  "avisados": [
+    [
+      "BOE-A-2013-13645",
+      "title8",
+      "art-44",
+      "Artículo 44. Derechos y obligaciones de los consumidore"
+    ]
+  ],
+  "avicultura": [
+    [
+      "BOE-A-2011-15044",
+      "title4",
+      "art-25",
+      "Artículo 25. El Comité de Disponibilidad de Medicamento"
     ]
   ]
 };

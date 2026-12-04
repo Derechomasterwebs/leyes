@@ -1,0 +1,7 @@
+# Artículo 45. Títulos conjuntos con instituciones de educación superior extranjeras.
+
+1. Los centros de enseñanzas artísticas impulsarán y facilitarán la internacionalización de su oferta académica, del currículo, de títulos oficiales y propios, mediante, entre otras medidas, la creación de títulos conjuntos de grado y máster o en formato de doble titulación con centros o instituciones de educación superior extranjeras, según lo establecido en el artículo 38 y en las disposiciones adicionales cuarta, quinta y sexta. Asimismo, fomentarán la elaboración de estos títulos y programas conjuntos que incorporen como opción el uso de idiomas extranjeros.
+
+2. Los centros de enseñanzas artísticas incentivarán, mediante la firma de acuerdos con las universidades u otros convenios que se ajusten a derecho, la organización de programas de doctorado conjuntos internacionales específicos de las disciplinas que integran las enseñanzas artísticas superiores, según lo establecido en el artículo 9.7 de la Ley Orgánica 2/2023, de 22 de marzo, y en el Real Decreto 99/2011, de 28 de enero, por el que se regulan las enseñanzas oficiales de doctorado.
+
+3. El ministerio competente en materia de educación y las comunidades autónomas, en el ámbito de sus respectivas competencias, impulsarán y facilitarán la creación y reconocimiento de dichos títulos conjuntos o en formato de doble titulación con centros extranjeros. Asimismo, se promoverá el establecimiento de consorcios o acuerdos bilaterales para proyectos conjuntos de investigación y creación artística.

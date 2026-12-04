@@ -1,0 +1,7 @@
+# Artículo 63. Registro de producción y gestión de residuos.
+
+1. Las comunicaciones y autorizaciones que deriven de esta ley y sus normas de desarrollo se inscribirán por las comunidades autónomas en sus respectivos registros. Esta información se incorporará al Registro de producción y gestión de residuos en un plazo no superior a quince días desde la inscripción en el registro autonómico. El Registro de Producción y Gestión de Residuos será compartido y único en todo el territorio nacional. A los efectos de esta ley, las personas físicas o jurídicas cuya comunicación o autorización esté inscrita en los correspondientes registros autonómicos tendrán la consideración de entidades o empresas registradas.
+
+Reglamentariamente, previa consulta a la Comisión de Coordinación en materia de residuos, se determinará la información del Registro que pueda hacerse pública, garantizándose la confidencialidad de los datos proporcionados que puedan considerarse secreto comercial conforme a la normativa de aplicación.
+
+2. Cuando sea posible, el Registro de producción y gestión de residuos usará los datos sobre residuos comunicados por los operadores industriales al Registro Estatal de Emisiones y Fuentes Contaminantes (PRTR-España) establecido en virtud del Real Decreto 508/2007, de 20 de abril, por el que se regula el suministro de información sobre emisiones del Reglamento E-PRTR y de las autorizaciones ambientales integradas.

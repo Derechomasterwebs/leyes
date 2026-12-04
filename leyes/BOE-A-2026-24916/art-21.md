@@ -1,0 +1,9 @@
+# Artículo 21. Financiación de los centros asociados.
+
+1. La financiación de las ofertas de grados A, B y C y de las acciones formativas del Sistema de Formación Profesional para la población activa para las que el centro haya sido calificado como centro asociado podrá realizarse, durante el periodo de vigencia de dicha calificación y por razones de interés público, social, económico o formativo, mediante la asignación de fondos por la administración competente, de acuerdo con la planificación realizada por esta y con sujeción a la normativa presupuestaria y de subvenciones que resulte aplicable.
+
+2. La financiación de los centros asociados podrá instrumentarse a través de subvenciones, convenios, contratos, programas específicos u otros instrumentos previstos en el ordenamiento jurídico, de acuerdo con la normativa que resulte aplicable en cada caso y, en particular, con lo establecido en la Ley 38/2003, de 17 de noviembre, General de Subvenciones, en su Reglamento, aprobado por el Real Decreto 887/2006, de 21 de julio, en la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico español las Directivas del Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014, y en la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.
+
+3. Cuando concurran razones que justifiquen la concesión directa de subvenciones, su otorgamiento deberá ajustarse a lo previsto en la normativa general de subvenciones y en la normativa presupuestaria aplicable, así como a las condiciones establecidas por la administración competente.
+
+4. La distribución de fondos proveniente de la cuota de formación profesional destinada a la formación de la población activa se hará en los órganos de participación y consulta de las organizaciones sindicales y empresariales más representativas.

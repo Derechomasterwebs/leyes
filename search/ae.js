@@ -193,6 +193,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-100",
       "Artículo 100. Naturaleza y hecho imponible."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-39",
+      "Artículo 39. Régimen aplicable."
     ]
   ],
   "aerea": [
@@ -615,6 +621,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-6",
       "Artículo 6. Derechos del consumidor de energía eléctric"
+    ],
+    [
+      "BOE-A-2017-1679",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-24928",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "aereas": [
@@ -715,6 +733,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-4",
       "Artículo 4. Conceptos y definiciones."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-39",
+      "Artículo 39. Régimen aplicable."
     ]
   ],
   "aeroportuarias": [
@@ -945,6 +969,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-53",
       "Artículo 53. Imposibilidad de corte a los suministros d"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-16",
+      "Artículo 16. Otras limitaciones relativas a las zonas d"
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title8",
+      "art-52",
+      "Artículo 52. Suspensión del suministro."
+    ],
+    [
+      "BOE-A-2013-13645",
+      "title9",
+      "art-57",
+      "Artículo 57. Servidumbre de paso."
     ]
   ],
   "aeroportuaria": [
@@ -1139,6 +1181,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "aeepp": [
@@ -1147,6 +1195,28 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza jurídica, adscripción y denomina"
+    ]
+  ],
+  "aerosol": [
+    [
+      "BOE-A-2017-6585",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "aesf": [
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-13",
+      "Artículo 13. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-15",
+      "Artículo 15. Límite de edificación."
     ]
   ]
 };

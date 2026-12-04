@@ -31,6 +31,12 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "title6",
       "art-86",
       "Artículo 86. Responsabilidad de los organizadores de la"
+    ],
+    [
+      "BOE-A-2015-6645",
+      "title3",
+      "art-7-bis",
+      "Artículo 7 bis. Funciones del Comité Ejecutivo del Depo"
     ]
   ]
 };

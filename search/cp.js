@@ -96,5 +96,21 @@ window.BOE_SEARCH_SHARDS["cp"] = {
       "art-9",
       "Artículo 9. Canon por utilización de puntos de carga ti"
     ]
+  ],
+  "cpasillo": [
+    [
+      "BOE-A-2015-10440",
+      "title6",
+      "art-98",
+      "Artículo 98. Cánones por la utilización de instalacione"
+    ]
+  ],
+  "cpvo": [
+    [
+      "BOE-A-2011-2705",
+      "title4",
+      "art-16",
+      "Artículo 16. Funciones de las Comisiones."
+    ]
   ]
 };

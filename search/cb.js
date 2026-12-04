@@ -7,6 +7,18 @@ window.BOE_SEARCH_SHARDS["cb"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title6",
+      "art-52",
+      "Artículo 52. Requisitos de calidad y seguridad."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title6",
+      "art-55",
+      "Artículo 55. Requisitos de calidad y seguridad."
     ]
   ],
   "cbg": [
@@ -93,6 +105,22 @@ window.BOE_SEARCH_SHARDS["cb"] = {
       "title3",
       "art-9",
       "Artículo 9. Canon por utilización de puntos de carga ti"
+    ]
+  ],
+  "cbrl": [
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-34",
+      "Artículo 34. Retribución por costes de banda de regulac"
+    ]
+  ],
+  "cbrd": [
+    [
+      "BOE-A-2015-8646",
+      "title6",
+      "art-65",
+      "Artículo 65. Costes de banda de regulación de despacho."
     ]
   ]
 };

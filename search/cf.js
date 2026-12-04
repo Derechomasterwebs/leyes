@@ -8,5 +8,25 @@ window.BOE_SEARCH_SHARDS["cf"] = {
       "art-14",
       "Artículo 14. Nota de admisión a las enseñanzas universi"
     ]
+  ],
+  "cfn": [
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-22",
+      "Artículo 22. Retribución por costes fijos."
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-23",
+      "Artículo 23. Componentes de la retribución por costes f"
+    ],
+    [
+      "BOE-A-2015-8646",
+      "title4",
+      "art-24",
+      "Artículo 24. Anualidad de la retribución fija."
+    ]
   ]
 };

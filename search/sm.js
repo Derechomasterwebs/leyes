@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["sm"] = {
       "art-6",
       "Artículo 6. Derechos del consumidor de energía eléctric"
     ]
+  ],
+  "smjera": [
+    [
+      "BOE-A-2017-6586",
+      "title3",
+      "art-58",
+      "Artículo 58. Derechos adquiridos específicos de las mat"
+    ]
   ]
 };

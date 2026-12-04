@@ -25,6 +25,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-6",
       "Artículo 6. Costes compensables, cálculo y límites."
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones de presentación de estudios d"
     ]
   ],
   "kilogramos": [
@@ -63,6 +69,36 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title3",
       "art-65",
       "Artículo 65. Hecho imponible."
+    ],
+    [
+      "BOE-A-2026-24928",
+      "title2",
+      "art-4",
+      "Artículo 4. Certificados y acreditaciones personales."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title8",
+      "art-75",
+      "Artículo 75. Exenciones."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title8",
+      "art-77",
+      "Artículo 77. Base imponible."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title8",
+      "art-82",
+      "Artículo 82. Normas generales de gestión."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title8",
+      "art-83",
+      "Artículo 83. Infracciones y sanciones."
     ]
   ],
   "kilovatio": [
@@ -121,6 +157,24 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title4",
       "art-10",
       "Artículo 10. Determinación de las liquidaciones por sub"
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-8",
+      "Artículo 8. Pasos a nivel."
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title6",
+      "art-97",
+      "Artículo 97. Cánones de acceso mínimo a las líneas ferr"
+    ],
+    [
+      "BOE-A-2026-24927",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos de proximidad aplicables a las c"
     ]
   ],
   "kilogramo": [
@@ -147,6 +201,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title2",
       "art-60",
       "Artículo 60. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2022-5809",
+      "title8",
+      "art-78",
+      "Artículo 78. Tipo impositivo."
     ]
   ],
   "kioto": [
@@ -255,6 +315,20 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title2",
       "art-6",
       "Artículo 6. Bonificación de cánones por la utilización "
+    ],
+    [
+      "BOE-A-2015-10440",
+      "title6",
+      "art-97",
+      "Artículo 97. Cánones de acceso mínimo a las líneas ferr"
+    ]
+  ],
+  "kilotoneladas": [
+    [
+      "BOE-A-2022-5809",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ]
 };

@@ -1,0 +1,11 @@
+# Artículo 43. Funcionamiento de la red estatal de centros de excelencia.
+
+1. El Ministerio de Educación, Formación Profesional y Deportes, a través de la Secretaría General de Formación Profesional, aprobará instrucciones de carácter bienal para el funcionamiento de la red estatal de centros de excelencia, previo acuerdo de la Comisión Estratégica del Consejo General de la Formación Profesional.
+
+2. Las instrucciones establecerán los objetivos prioritarios y estratégicos de la red, los sectores o subsectores profesionales de intervención, las líneas de actuación, los procedimientos y mecanismos de coordinación, seguimiento y evaluación, así como los indicadores de calidad necesarios para valorar el cumplimiento de los fines y objetivos de los centros de excelencia.
+
+3. Las actuaciones incluidas en el plan de excelencia bienal deberán ajustarse a las instrucciones de la red estatal, al convenio o acuerdo correspondiente y a la financiación asignada para su desarrollo.
+
+4. Sin perjuicio del ejercicio de las funciones de inspección, seguimiento y supervisión que correspondan a las administraciones competentes respecto de los centros de su titularidad o ámbito de gestión, el Ministerio de Educación, Formación Profesional y Deportes, a través de la Dirección General de Planificación, Innovación y de la Formación Profesional de la Secretaría General de Formación Profesional, evaluará y revisará el cumplimiento del plan de excelencia bienal de cada centro, así como de los requisitos y condiciones exigidos para mantener la calificación como centro de excelencia y la integración en la red estatal.
+
+5. En el ámbito autonómico, y con el fin de coordinar las actuaciones dirigidas a la población activa, las administraciones competentes informarán de la calificación de centros de excelencia en su territorio y de los correspondientes planes de actuación en los órganos de consulta y participación institucional del Sistema de Formación Profesional, con intervención de las organizaciones sindicales y empresariales previstos en el artículo 117 de la Ley Orgánica 3/2022, de 31 de marzo, y en el Real Decreto 659/2023, de 18 de julio. En el ámbito estatal esta participación se realizará a través de la Comisión Estatal Estratégica de la Formación Profesional.

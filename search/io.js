@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "art-2",
       "Artículo 2. Ámbito de aplicación."
     ]
+  ],
+  "ion": [
+    [
+      "BOE-A-2026-24926",
+      "title4",
+      "art-13",
+      "Artículo 13. Aspectos generales relativos a la notifica"
+    ]
   ]
 };

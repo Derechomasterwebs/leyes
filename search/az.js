@@ -15,6 +15,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title3",
       "art-65",
       "Artículo 65. Importaciones de bienes que se vinculen al"
+    ],
+    [
+      "BOE-A-2017-6585",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de los ingredientes y aditivos."
     ]
   ],
   "azar": [
@@ -29,6 +35,18 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title4",
       "art-70",
       "Artículo 70. Lugar de realización de las prestaciones d"
+    ],
+    [
+      "BOE-A-1985-12534",
+      "title6",
+      "articulo-cuarenta-y-uno",
+      "Artículo cuarenta y uno"
+    ],
+    [
+      "BOE-A-1985-12534",
+      "title6",
+      "articulo-cuarenta-y-cuatro",
+      "Artículo cuarenta y cuatro"
     ]
   ],
   "azucares": [
@@ -99,6 +117,28 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title2",
       "art-20",
       "Artículo 20. Conceptos y definiciones."
+    ]
+  ],
+  "azufre": [
+    [
+      "BOE-A-2017-1679",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones específicas relativas a la dis"
+    ],
+    [
+      "BOE-A-2026-24928",
+      "title3",
+      "art-11",
+      "Artículo 11. Restricciones a la venta e instalación de "
+    ]
+  ],
+  "azulejos": [
+    [
+      "BOE-A-2022-5809",
+      "title4",
+      "art-30",
+      "Artículo 30. Residuos de construcción y demolición."
     ]
   ]
 };

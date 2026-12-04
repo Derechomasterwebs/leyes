@@ -49,6 +49,12 @@ window.BOE_SEARCH_SHARDS["ww"] = {
       "title1",
       "art-19",
       "Artículo 19. Formas de presentación de las declaracione"
+    ],
+    [
+      "BOE-A-2011-2705",
+      "title5",
+      "art-23",
+      "Artículo 23. Solicitud de persona interesada."
     ]
   ]
 };

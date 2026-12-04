@@ -1,0 +1,5 @@
+# Artículo 46. Movilidad internacional de la comunidad educativa.
+
+1. El Gobierno, las comunidades autónomas y los centros de enseñanzas artísticas superiores, en colaboración, en su caso, con el Servicio Español para la Internacionalización de la Educación (SEPIE), promoverán programas de movilidad e intercambio del estudiantado, del personal docente e investigador y del personal técnico, de gestión y de administración y servicios, asegurando la igualdad de oportunidades y la no discriminación.
+
+2. El ministerio competente en materia de educación, las comunidades autónomas y los centros de enseñanzas artísticas promoverán y difundirán los programas de movilidad financiados con fondos de la Unión Europea, con particular referencia al programa Erasmus+, así como otros programas de movilidad que cuenten con financiación pública, asegurando la igualdad de oportunidades, la no discriminación y la movilidad ecológica y digital, en particular combinando los intercambios físicos con los virtuales, para fomentar una movilidad equilibrada.

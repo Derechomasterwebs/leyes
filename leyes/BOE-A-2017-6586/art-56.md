@@ -1,0 +1,3 @@
+# Artículo 56. Derechos adquiridos específicos de las matronas en la antigua República Democrática Alemana.
+
+Se aplicará lo dispuesto en el artículo anterior a los nacionales de los Estados miembros cuyos títulos de formación de matrona sancionen una formación adquirida en el territorio de la antigua República Democrática Alemana y que responda a todas las exigencias mínimas de formación que se establecen en el artículo 52, pero que, en virtud del artículo 53, únicamente podrán ser reconocidos por la autoridad competente española cuando vayan acompañados de la certificación de práctica profesional mencionada en el apartado 2 del citado precepto, en caso de que sancionen una formación iniciada antes del 3 de octubre de 1990.

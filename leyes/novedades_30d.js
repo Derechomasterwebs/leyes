@@ -1,10 +1,82 @@
 // Notificaciones de cambios normativos (últimos 30 días y vacatio legis próxima).
 window.BOE_NOVEDADES_30D = {
-  "generado": "2026-12-04T17:47:54.323476+00:00",
+  "generado": "2026-12-04T18:09:13.520831+00:00",
   "desde": "2026-11-04",
   "hasta": "2026-12-04",
-  "total": 14,
+  "total": 36,
   "items": [
+    {
+      "idBoe": "BOE-A-2026-24928",
+      "titulo": "Real Decreto 1066/2026, de 26 de noviembre, por el que se regula la comercialización y uso de los gases fluorados de efecto invernadero, refrigerantes naturales y equipos que los contienen, y la formación de los profesionales que los manipulan.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-02",
+      "totalArticulos": 20,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2026-24928/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-24916",
+      "titulo": "Real Decreto 1047/2026, de 26 de noviembre, de garantía de calidad de los centros privados del Sistema de Formación Profesional integrados en el sistema educativo, y por el que se regulan los centros asociados, los centros de segunda oportunidad en el Sistema de Formación Profesional, la Red Estatal de Centros de Excelencia de Formación Profesional, y se modifican el Real Decreto 1558/2005, de 23 de diciembre, por el que se regulan los requisitos básicos de los Centros integrados de formación profesional, el Real Decreto 229/2008, de 15 de febrero, por el que se regulan los Centros de Referencia Nacional en el ámbito de la formación profesional, y el Real Decreto 659/2023, de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-02",
+      "totalArticulos": 45,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2026-24916/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2023-16889",
+      "titulo": "Real Decreto 659/2023, de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-02",
+      "totalArticulos": 231,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2023-16889/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2017-1679",
+      "titulo": "Real Decreto 115/2017, de 17 de febrero, por el que se regula la comercialización y manipulación de gases fluorados y equipos basados en los mismos, así como la certificación de los profesionales que los utilizan y por el que se establecen los requisitos técnicos para las instalaciones que desarrollen actividades que emitan gases fluorados.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-02",
+      "totalArticulos": 13,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2017-1679/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2011-2705",
+      "titulo": "Real Decreto 170/2011, de 11 de febrero, por el que se aprueba el Reglamento general del registro de variedades comerciales y se modifica el Reglamento general técnico de control y certificación de semillas y plantas de vivero.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-02",
+      "totalArticulos": 65,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2011-2705/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2011-1643",
+      "titulo": "Real Decreto 100/2011, de 28 de enero, por el que se actualiza el catálogo de actividades potencialmente contaminadoras de la atmósfera y se establecen las disposiciones básicas para su aplicación.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-02",
+      "totalArticulos": 9,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2011-1643/indice.js"
+    },
     {
       "idBoe": "BOE-A-2010-4132",
       "titulo": "Real Decreto 132/2010, de 12 de febrero, por el que se establecen los requisitos mínimos de los centros que impartan las enseñanzas del segundo ciclo de la educación infantil, la educación primaria y la educación secundaria.",
@@ -18,6 +90,18 @@ window.BOE_NOVEDADES_30D = {
       "indiceScript": "leyes/BOE-A-2010-4132/indice.js"
     },
     {
+      "idBoe": "BOE-A-2008-3526",
+      "titulo": "Real Decreto 229/2008, de 15 de febrero, por el que se regulan los Centros de Referencia Nacional en el ámbito de la formación profesional.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-02",
+      "totalArticulos": 9,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2008-3526/indice.js"
+    },
+    {
       "idBoe": "BOE-A-2007-19744",
       "titulo": "Ley 34/2007, de 15 de noviembre, de calidad del aire y protección de la atmósfera.",
       "rango": "Ley",
@@ -28,6 +112,30 @@ window.BOE_NOVEDADES_30D = {
       "modificados": 0,
       "cambios": [],
       "indiceScript": "leyes/BOE-A-2007-19744/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2005-21534",
+      "titulo": "Real Decreto 1558/2005, de 23 de diciembre, por el que se regulan los requisitos básicos de los Centros integrados de formación profesional.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-02",
+      "totalArticulos": 17,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2005-21534/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-24926",
+      "titulo": "Real Decreto 1064/2026, de 26 de noviembre, por el que se establecen requisitos mínimos de diseño, equipamiento, funcionamiento y seguridad de las instalaciones que se conecten a las redes de transporte y distribución de energía eléctrica.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-01",
+      "totalArticulos": 17,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2026-24926/indice.js"
     },
     {
       "idBoe": "BOE-A-2021-10162",
@@ -76,6 +184,66 @@ window.BOE_NOVEDADES_30D = {
       "modificados": 0,
       "cambios": [],
       "indiceScript": "leyes/BOE-A-1992-28740/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-24932",
+      "titulo": "Real Decreto 1069/2026, de 26 de noviembre, por el que se aprueba el Reglamento de los Museos de titularidad estatal y del Sistema Español de Museos.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2026-12-27",
+      "totalArticulos": 56,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2026-24932/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2009-13761",
+      "titulo": "Real Decreto 1305/2009, de 31 de julio, por el que se crea la Red de Museos de España.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2026-12-27",
+      "totalArticulos": 6,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2009-13761/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-1987-11621",
+      "titulo": "Real Decreto 620/1987, de 10 de abril, por el que se aprueba el Reglamento de Museos de Titularidad Estatal y del Sistema Español de Museos.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2026-12-27",
+      "totalArticulos": 28,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-1987-11621/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-24931",
+      "titulo": "Real Decreto 1068/2026, de 26 de noviembre, por el que se regula la Comisión Liquidadora de Fundaciones de competencia estatal, se establece el procedimiento de liquidación a instancias del Protectorado de Fundaciones de competencia estatal, y se modifica el Reglamento de fundaciones de competencia estatal, aprobado por el Real Decreto 1337/2005, de 11 de noviembre.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2026-12-17",
+      "totalArticulos": 12,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2026-24931/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2005-19154",
+      "titulo": "Real Decreto 1337/2005, de 11 de noviembre, por el que se aprueba el Reglamento de fundaciones de competencia estatal.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2026-12-17",
+      "totalArticulos": 56,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2005-19154/indice.js"
     },
     {
       "idBoe": "BOE-A-2022-7002",
@@ -404,6 +572,590 @@ window.BOE_NOVEDADES_30D = {
         }
       ],
       "indiceScript": "leyes/BOE-A-2026-25027/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-24932",
+      "titulo": "Real Decreto 1069/2026, de 26 de noviembre, por el que se aprueba el Reglamento de los Museos de titularidad estatal y del Sistema Español de Museos.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-27",
+      "totalArticulos": 56,
+      "modificados": 56,
+      "cambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento",
+          "titulo": "Artículo único. Aprobación del Reglamento.",
+          "nota": "Ref. BOE-A-2026-24932 (vigencia 2026-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-24932 (vigencia 2026-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-24932 (vigencia 2026-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definición de Museo.",
+          "nota": "Ref. BOE-A-2026-24932 (vigencia 2026-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios y funciones de los museos.",
+          "nota": "Ref. BOE-A-2026-24932 (vigencia 2026-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Museos de titularidad estatal.",
+          "nota": "Ref. BOE-A-2026-24932 (vigencia 2026-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Museos Nacionales.",
+          "nota": "Ref. BOE-A-2026-24932 (vigencia 2026-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Sede, filial, sección y anexo en los museos de titularidad estatal.",
+          "nota": "Ref. BOE-A-2026-24932 (vigencia 2026-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Centros de arte y centros de residencias artísticas.",
+          "nota": "Ref. BOE-A-2026-24932 (vigencia 2026-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Régimen jurídico de los museos de titularidad estatal.",
+          "nota": "Ref. BOE-A-2026-24932 (vigencia 2026-12-27)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-24932/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-24931",
+      "titulo": "Real Decreto 1068/2026, de 26 de noviembre, por el que se regula la Comisión Liquidadora de Fundaciones de competencia estatal, se establece el procedimiento de liquidación a instancias del Protectorado de Fundaciones de competencia estatal, y se modifica el Reglamento de fundaciones de competencia estatal, aprobado por el Real Decreto 1337/2005, de 11 de noviembre.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-27",
+      "totalArticulos": 12,
+      "modificados": 12,
+      "cambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-24931 (vigencia 2026-12-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza.",
+          "nota": "Ref. BOE-A-2026-24931 (vigencia 2026-12-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2026-24931 (vigencia 2026-12-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Funciones.",
+          "nota": "Ref. BOE-A-2026-24931 (vigencia 2026-12-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Composición y adopción de acuerdos.",
+          "nota": "Ref. BOE-A-2026-24931 (vigencia 2026-12-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Iniciación.",
+          "nota": "Ref. BOE-A-2026-24931 (vigencia 2026-12-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Nombramiento del liquidador judicial.",
+          "nota": "Ref. BOE-A-2026-24931 (vigencia 2026-12-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Funciones del liquidador judicial.",
+          "nota": "Ref. BOE-A-2026-24931 (vigencia 2026-12-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Retribución del liquidador judicial.",
+          "nota": "Ref. BOE-A-2026-24931 (vigencia 2026-12-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Criterios de selección del destino de los bienes y derechos resultantes de la liquidación.",
+          "nota": "Ref. BOE-A-2026-24931 (vigencia 2026-12-17)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-24931/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-24928",
+      "titulo": "Real Decreto 1066/2026, de 26 de noviembre, por el que se regula la comercialización y uso de los gases fluorados de efecto invernadero, refrigerantes naturales y equipos que los contienen, y la formación de los profesionales que los manipulan.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-27",
+      "totalArticulos": 20,
+      "modificados": 20,
+      "cambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-24928 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2026-24928 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-24928 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Certificados y acreditaciones personales.",
+          "nota": "Ref. BOE-A-2026-24928 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Actividades habilitadas por los certificados personales y acreditaciones de formación.",
+          "nota": "Ref. BOE-A-2026-24928 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Proceso de obtención de los certificados personales y acreditaciones de formación.",
+          "nota": "Ref. BOE-A-2026-24928 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Procedimiento para la expedición de certificados y acreditaciones de formación.",
+          "nota": "Ref. BOE-A-2026-24928 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Procedimiento para la suspensión o revocación de certificaciones y acreditaciones de formación.",
+          "nota": "Ref. BOE-A-2026-24928 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Centros formativos y evaluadores.",
+          "nota": "Ref. BOE-A-2026-24928 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Obligaciones específicas relativas a la distribución, comercialización y titularidad de los gases refrigerantes y equipos basados en ellos.",
+          "nota": "Ref. BOE-A-2026-24928 (vigencia 2027-01-02)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-24928/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-24927",
+      "titulo": "Real Decreto 1065/2026, de 26 de noviembre, por el que se desarrollan las figuras de las comunidades de energías renovables y las comunidades ciudadanas de energía.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-27",
+      "totalArticulos": 17,
+      "modificados": 17,
+      "cambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-24927 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2026-24927 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Requisitos generales aplicables a las comunidades de energías renovables.",
+          "nota": "Ref. BOE-A-2026-24927 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Requisitos de proximidad aplicables a las comunidades de energías renovables.",
+          "nota": "Ref. BOE-A-2026-24927 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Requisitos aplicables a las comunidades de energías renovables de competencia estatal.",
+          "nota": "Ref. BOE-A-2026-24927 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Derechos y obligaciones de las comunidades de energías renovables.",
+          "nota": "Ref. BOE-A-2026-24927 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Derechos y obligaciones de los socios o miembros de las comunidades de energías renovables.",
+          "nota": "Ref. BOE-A-2026-24927 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Declaración responsable relativa a las comunidades de energías renovables de competencia estatal.",
+          "nota": "Ref. BOE-A-2026-24927 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Marco facilitador.",
+          "nota": "Ref. BOE-A-2026-24927 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Particularidades del régimen económico de energías renovables aplicables a las comunidades de energías renovables.",
+          "nota": "Ref. BOE-A-2026-24927 (vigencia 2026-11-28)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-24927/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-24926",
+      "titulo": "Real Decreto 1064/2026, de 26 de noviembre, por el que se establecen requisitos mínimos de diseño, equipamiento, funcionamiento y seguridad de las instalaciones que se conecten a las redes de transporte y distribución de energía eléctrica.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-27",
+      "totalArticulos": 17,
+      "modificados": 17,
+      "cambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-24926 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-24926 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2026-24926 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Modificación sustancial de las instalaciones.",
+          "nota": "Ref. BOE-A-2026-24926 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Evaluación de la significatividad de los módulos de generación de electricidad y de los módulos de almacenamiento.",
+          "nota": "Ref. BOE-A-2026-24926 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Tipologías de demanda.",
+          "nota": "Ref. BOE-A-2026-24926 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Requisitos técnicos de conexión a la red de aplicables por tipo de instalación.",
+          "nota": "Ref. BOE-A-2026-24926 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Requisitos técnicos de conexión a la red adicionales aplicables a las nuevas instalaciones que se conecten a la red de transporte.",
+          "nota": "Ref. BOE-A-2026-24926 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Requisitos técnicos de conexión a la red aplicables a otras instalaciones conectadas a la red de transporte.",
+          "nota": "Ref. BOE-A-2026-24926 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Requisitos técnicos de conexión a la red aplicables a los compensadores síncronos.",
+          "nota": "Ref. BOE-A-2026-24926 (vigencia 2027-01-01)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-24926/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-24919",
+      "titulo": "Real Decreto 1050/2026, de 26 de noviembre, por el que se establece la ordenación de las enseñanzas artísticas superiores y los procedimientos de garantía de su calidad.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-27",
+      "totalArticulos": 72,
+      "modificados": 72,
+      "cambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-24919 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-24919 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Títulos oficiales de enseñanzas artísticas superiores.",
+          "nota": "Ref. BOE-A-2026-24919 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios rectores de los planes de estudios.",
+          "nota": "Ref. BOE-A-2026-24919 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Estructura de las enseñanzas artísticas superiores.",
+          "nota": "Ref. BOE-A-2026-24919 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Contabilización del trabajo académico en créditos ECTS.",
+          "nota": "Ref. BOE-A-2026-24919 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Planes de estudios de los títulos oficiales de enseñanzas artísticas superiores.",
+          "nota": "Ref. BOE-A-2026-24919 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Planes de estudios conjuntos.",
+          "nota": "Ref. BOE-A-2026-24919 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Sistema de calificaciones.",
+          "nota": "Ref. BOE-A-2026-24919 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Reconocimiento y transferencias de créditos académicos entre las enseñanzas artísticas superiores.",
+          "nota": "Ref. BOE-A-2026-24919 (vigencia 2026-11-28)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-24919/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-24916",
+      "titulo": "Real Decreto 1047/2026, de 26 de noviembre, de garantía de calidad de los centros privados del Sistema de Formación Profesional integrados en el sistema educativo, y por el que se regulan los centros asociados, los centros de segunda oportunidad en el Sistema de Formación Profesional, la Red Estatal de Centros de Excelencia de Formación Profesional, y se modifican el Real Decreto 1558/2005, de 23 de diciembre, por el que se regulan los requisitos básicos de los Centros integrados de formación profesional, el Real Decreto 229/2008, de 15 de febrero, por el que se regulan los Centros de Referencia Nacional en el ámbito de la formación profesional, y el Real Decreto 659/2023, de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-27",
+      "totalArticulos": 45,
+      "modificados": 45,
+      "cambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-24916 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Autorización administrativa.",
+          "nota": "Ref. BOE-A-2026-24916 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Denominación de los centros privados autorizados para impartir ofertas de grados D y E del Sistema de Formación Profesional.",
+          "nota": "Ref. BOE-A-2026-24916 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Condiciones y requisitos mínimos para la autorización administrativa en el ámbito de la actividad docente.",
+          "nota": "Ref. BOE-A-2026-24916 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Condiciones y requisitos mínimos para la autorización administrativa en el ámbito de la innovación, transferencia de conocimiento, la investigación aplicada, el emprendimiento y la internacionalización.",
+          "nota": "Ref. BOE-A-2026-24916 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Condiciones y requisitos mínimos para la autorización administrativa en relación con el personal docente y formador.",
+          "nota": "Ref. BOE-A-2026-24916 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Condiciones y requisitos mínimos para la autorización administrativa en relación con las instalaciones, equipamientos y recursos tecnológicos.",
+          "nota": "Ref. BOE-A-2026-24916 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Condiciones y requisitos mínimos para la autorización administrativa en materia de orientación profesional, equidad e inclusión.",
+          "nota": "Ref. BOE-A-2026-24916 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Condiciones y requisitos mínimos de garantía de calidad, viabilidad y continuidad de la actividad formativa.",
+          "nota": "Ref. BOE-A-2026-24916 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Modificación de la autorización administrativa.",
+          "nota": "Ref. BOE-A-2026-24916 (vigencia 2027-01-02)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-24916/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-24914",
+      "titulo": "Real Decreto 1042/2026, de 25 de noviembre, por el que se regula la concesión y utilización del distintivo «Igualdad en la empresa y por una sociedad libre de violencia de género».",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-27",
+      "totalArticulos": 20,
+      "modificados": 20,
+      "cambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-24914 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Denominación del distintivo empresarial.",
+          "nota": "Ref. BOE-A-2026-24914 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Titularidad del distintivo.",
+          "nota": "Ref. BOE-A-2026-24914 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Requisitos generales para la solicitud del distintivo «Igualdad en la empresa y por una sociedad libre de violencia de género».",
+          "nota": "Ref. BOE-A-2026-24914 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Convocatorias y solicitudes.",
+          "nota": "Ref. BOE-A-2026-24914 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Documentación.",
+          "nota": "Ref. BOE-A-2026-24914 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Comisión evaluadora.",
+          "nota": "Ref. BOE-A-2026-24914 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Resolución.",
+          "nota": "Ref. BOE-A-2026-24914 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Entrega del distintivo.",
+          "nota": "Ref. BOE-A-2026-24914 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Criterios de valoración.",
+          "nota": "Ref. BOE-A-2026-24914 (vigencia 2026-11-28)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-24914/indice.js"
     },
     {
       "idBoe": "BOE-A-2026-24437",

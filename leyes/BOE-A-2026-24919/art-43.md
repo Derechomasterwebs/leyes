@@ -1,0 +1,5 @@
+# Artículo 43. Estrategia de internacionalización de las enseñanzas artísticas superiores.
+
+1. El ministerio competente en materia de educación, las comunidades autónomas y los centros de enseñanzas artísticas superiores promoverán acciones para incorporar una estrategia de internacionalización de las enseñanzas artísticas superiores conjunta acorde con el EEES, el Espacio Iberoamericano de Educación Superior y del Conocimiento, el espacio euromediterráneo u otras zonas en formación como la Atlántica, en torno a Instituciones de educación superior españolas y portuguesas, y teniendo en cuenta la Estrategia de Acción Exterior vigente.
+
+2. Con el apoyo de las administraciones educativas competentes, los centros de enseñanzas artísticas superiores podrán contar con sus propias estrategias o planes de internacionalización, tomando en consideración los objetivos conjuntos que se establezcan en la estrategia a que se refiere el apartado 1 y en las estrategias que, en su caso, hayan adoptado las comunidades autónomas en esta materia.

@@ -25,6 +25,12 @@ window.BOE_SEARCH_SHARDS["ht"] = {
       "title1",
       "art-12",
       "Artículo 12. Subsanación de los errores detectados por "
+    ],
+    [
+      "BOE-A-2011-2705",
+      "title5",
+      "art-23",
+      "Artículo 23. Solicitud de persona interesada."
     ]
   ],
   "https": [

@@ -34,5 +34,13 @@ window.BOE_SEARCH_SHARDS["ye"] = {
       "art-10",
       "Artículo 10. Determinación de las liquidaciones por sub"
     ]
+  ],
+  "yeso": [
+    [
+      "BOE-A-2022-5809",
+      "title4",
+      "art-30",
+      "Artículo 30. Residuos de construcción y demolición."
+    ]
   ]
 };

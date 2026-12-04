@@ -1,0 +1,5 @@
+# Artículo 2. Naturaleza y régimen jurídico.
+
+1. Las Cámaras Oficiales de Comercio, Industria, Servicios y Navegación son corporaciones de derecho público con personalidad jurídica y plena capacidad de obrar para el cumplimiento de sus fines, que se configuran como órganos consultivos y de colaboración con las Administraciones Públicas, sin menoscabo de los intereses privados que persiguen. Su estructura y funcionamiento deberán ser democráticos.
+
+2. Las Cámaras Oficiales de Comercio, Industria, Servicios y Navegación se ajustarán a lo dispuesto en esta Ley y a las normas de desarrollo que se dicten por la Administración General del Estado o por las Comunidades Autónomas con competencia en la materia. Les será de aplicación, con carácter supletorio, la legislación referente a la estructura y funcionamiento de las Administraciones Públicas en cuanto sea conforme con su naturaleza y finalidades. La contratación y el régimen patrimonial se regirán conforme al derecho privado y habilitando un procedimiento que garantice las condiciones de publicidad, transparencia y no discriminación.

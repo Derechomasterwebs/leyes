@@ -14,5 +14,13 @@ window.BOE_SEARCH_SHARDS["rl"] = {
       "art-138",
       "Artículo 138. Alcance de la cesión y punto de conexión "
     ]
+  ],
+  "rlpt": [
+    [
+      "BOE-A-2026-24914",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos generales para la solicitud del "
+    ]
   ]
 };

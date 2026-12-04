@@ -1,0 +1,5 @@
+# Artículo 3. Ámbito de aplicación.
+
+1. Esta norma será de aplicación a los distribuidores de gases fluorados de efecto invernadero o sus alternativas, y de equipos y productos basados en ellos, al personal que realice alguna de las actividades previstas en el artículo 5 y a los titulares de los distintos tipos de instalaciones, comercializadores y empresas instaladoras y mantenedoras de los equipos mencionados en dicho artículo, así como a las instalaciones que desarrollen actividades que emitan gases fluorados de efecto invernadero referidas en el artículo 16.
+
+2. Las obligaciones relativas a la notificación y al registro de información en los registros previstos en el artículo 13.2 serán de aplicación a los profesionales certificados, las empresas habilitadas, los centros de formación y de evaluación, los comercializadores de equipos de refrigeración, aire acondicionado y bombas de calor no herméticamente sellados cargados con gases fluorados o sus alternativas, los centros sanitarios y hospitalarios, y los operadores de aparamenta eléctrica, en los términos previstos en dicho artículo.

@@ -1,0 +1,17 @@
+# Artículo 45. Prestación de servicios en instalaciones de titularidad de los administradores generales de infraestructuras ferroviarias previstos en el artículo 22.
+
+1. La prestación de servicios complementarios y auxiliares en dichas instalaciones se efectuará en régimen de derecho privado y podrá ser realizada directamente por el administrador de infraestructuras ferroviarias con sus propios recursos o en régimen de gestión indirecta por medio de entidades seleccionadas con arreglo a la Ley 31/2007, de 30 de octubre, o bien por otros explotadores, públicos o privados, a su riesgo y ventura.
+
+2. Las empresas ferroviarias podrán prestar para sí mismas o en régimen de colaboración con otras empresas ferroviarias, bien directamente o mediante contratos con terceros, servicios auxiliares en las instalaciones de servicio de titularidad del administrador de infraestructuras ferroviarias.
+
+La utilización de las instalaciones de servicio conllevará la pertinente solicitud de capacidad por parte de la empresa ferroviaria al administrador de infraestructuras ferroviarias, que éste asignará con arreglo a criterios transparentes y no discriminatorios. Para cada instalación de servicio solicitada y previo al inicio de la realización del servicio, la empresa ferroviaria deberá dar su conformidad a las condiciones de uso de la instalación, con el objeto de preservar la explotación ordenada, eficiente y segura de las instalaciones. Para tal fin, el administrador de infraestructura hará públicos los criterios de asignación de la capacidad y las condiciones de uso de las instalaciones en la declaración sobre la red.
+
+En el caso de que las empresas ferroviarias presten servicios auxiliares por sí mismas, sólo deberán abonar el canon por utilización de la instalación de servicio requerida.
+
+No obstante, si para la prestación del servicio del transporte ferroviario la empresa ferroviaria requiriese, además del uso de la instalación de servicio, otros espacios, equipamientos o medios que el administrador de infraestructuras pueda ofrecer, éstos se regularán mediante el correspondiente contrato de arrendamiento a un coste razonable y con una duración equivalente al periodo de autoprestación.
+
+Cuando una empresa ferroviaria disponga en exclusiva de dichos bienes o espacios necesarios para la prestación de servicios, tendrá la consideración de explotador de instalación de servicios y deberá prestar servicios auxiliares a otras empresas ferroviarias de manera no discriminatoria y a coste razonable, de conformidad con lo establecido en este título.
+
+3. La realización de servicios complementarios y auxiliares, ya sea por gestión directa o por gestión indirecta con contratos con terceros, requerirá el cumplimiento de los requisitos en materia de seguridad ferroviaria y, en particular, la disposición de los títulos habilitantes pertinentes del personal ferroviario. Para ello, las empresas ferroviarias y los administradores de infraestructura deberán disponer de los procedimientos adecuados en sus sistemas de gestión de seguridad para garantizar el cumplimiento de los citados requisitos durante la prestación de servicios, tanto por su parte, como por terceros.
+
+4. Reglamentariamente se podrá regular el régimen de prestación de servicios en las instalaciones de servicio gestionadas por los administradores generales de infraestructuras ferroviarias previstos en el artículo 22, conforme a los principios de no discriminación y proporcionalidad.

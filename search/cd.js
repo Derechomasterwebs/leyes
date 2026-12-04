@@ -50,5 +50,13 @@ window.BOE_SEARCH_SHARDS["cd"] = {
       "art-9",
       "Artículo 9. Canon por utilización de puntos de carga ti"
     ]
+  ],
+  "cdsvh": [
+    [
+      "BOE-A-2019-5089",
+      "title5",
+      "art-14",
+      "Artículo 14. Mecanismo de compensación simplificada."
+    ]
   ]
 };

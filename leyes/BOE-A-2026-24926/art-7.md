@@ -1,0 +1,21 @@
+# Artículo 7. Requisitos técnicos de conexión a la red de aplicables por tipo de instalación.
+
+1. Las instalaciones a las que resulte de aplicación el presente real decreto deberán cumplir los requisitos mínimos de diseño, equipamiento, funcionamiento y seguridad para la conexión a la red establecidos en sus anexos, según corresponda:
+
+a) Los módulos de generación de electricidad; las instalaciones de demanda; las instalaciones de distribución; las redes de distribución; los sistemas HVDC y módulos de parque eléctrico en corriente continua; los módulos de almacenamiento; y cualquier otra instalación tanto del SEPE como del SENP que se conecte a la red de transporte deberán cumplir los requisitos mínimos de diseño, equipamiento, funcionamiento y seguridad para la conexión a la red exigibles a las instalaciones que se conecten a la red de transporte, establecidos en el anexo I.
+
+b) Todo módulo de generación de electricidad, con independencia de que se conecte a la red de distribución o transporte, deberá cumplir los requisitos mínimos de diseño, equipamiento, funcionamiento y seguridad para la conexión a la red exigibles a los módulos de generación de electricidad, establecidos en el anexo II.
+
+c) Toda instalación de demanda, con independencia de que se conecte a la red de distribución o transporte; y las instalaciones de distribución conectadas a la red de transporte deberán cumplir los requisitos mínimos de diseño, equipamiento, funcionamiento y seguridad para la conexión a la red exigibles a las instalaciones de demanda, establecidos en el anexo III.
+
+d) Todos los sistemas HVDC y módulos de parque eléctrico en corriente continua deberán cumplir con los requisitos mínimos de diseño, equipamiento, funcionamiento y seguridad para la conexión a la red exigibles a los sistemas HVDC, establecidos en el anexo IV.
+
+e) Todas las instalaciones híbridas que estén formadas, al menos, por un módulo de generación de electricidad o de almacenamiento al que le resulten de aplicación los requisitos de conexión a la red establecidos en el anexo II o en el anexo VI, respectivamente, deberán cumplir con los requisitos mínimos de diseño, equipamiento, funcionamiento y seguridad para la conexión a la red exigibles a las instalaciones hibridas, establecidos en el anexo V.
+
+f) Los módulos de almacenamiento, con independencia de que tengan capacidad técnica y legal para absorber potencia de la red y de que se conecten en la red de transporte o distribución, deberán cumplir con los requisitos mínimos de diseño, equipamiento, funcionamiento y seguridad para la conexión a la red exigibles a los módulos de almacenamiento, establecidos en el anexo VI.
+
+No resultarán aplicables los requisitos establecidos en el anexo VI a los equipamientos de almacenamiento cuando estos tengan el carácter de componentes plenamente integrados en la red de transporte o en la red de distribución, en aplicación de lo previsto en la Directiva (UE) 2019/944 del Parlamento Europeo y del Consejo, de 5 de junio de 2019, sobre normas comunes para el mercado interior de la electricidad y por la que se modifica la Directiva 2012/27/UE.
+
+g) Los compensadores síncronos, con independencia de que se conecten a la red de transporte o distribución, deberán cumplir con los requisitos técnicos de conexión a la red aplicables a los compensadores síncronos, establecidos en el artículo 10. Asimismo, de conformidad con lo dispuesto en el apartado 4 del citado artículo, los compensadores síncronos deberán observar además los requisitos técnicos específicos establecidos en el anexo VII.
+
+2. Toda referencia que realice el presente real decreto al cumplimiento de los requisitos técnicos establecidos en el Reglamento (UE) 2016/631, de 14 de abril de 2016; el Reglamento (UE) 2016/1388, de 17 de agosto de 2016; y en el Reglamento (UE) 2016/1447, de 26 de agosto de 2016, según corresponda, debe entenderse al cumplimiento conjunto tanto de todos los requisitos cerrados recogidos en dichos reglamentos como de los correspondientes requisitos abiertos y desarrollados en el Real Decreto 647/2020, de 7 de julio, y en la Orden TED/749/2020, de 16 de julio, o en normas posteriores que los modifiquen o sustituyan.

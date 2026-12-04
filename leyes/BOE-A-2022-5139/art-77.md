@@ -1,0 +1,9 @@
+# Artículo 77. Centros del Sistema de Formación Profesional.
+
+1. Tendrán la consideración de centros del Sistema de Formación Profesional los establecidos y gestionados por las administraciones competentes al efecto, así como los autorizados por dichas administraciones para impartir ofertas de formación profesional en cualquiera de los grados previstos en la presente ley, de forma exclusiva o simultáneamente con otro tipo de educación o formación, siempre que concluyan oficialmente en las acreditaciones, certificados y títulos de formación profesional establecidos en la presente ley. Se considerarán centros especializados de formación profesional los que impartan formación profesional en cualquiera de los grados previstos en la presente ley, de forma exclusiva, así como los dedicados, en su caso, a orientación profesional en el marco del Sistema de Formación Profesional, o acreditación de competencias profesionales.
+
+2. Las administraciones competentes en materia de formación profesional deberán articular y mantener una red estable de centros capaz de atender la programación de las actuaciones del Sistema de Formación Profesional, desarrollar de manera coherente y completa las correspondientes ofertas y hacer progresar la calidad de la formación.
+
+3. Las administraciones competentes fomentarán la existencia de una red de centros de formación profesional que garantice el acceso a esta formación de la población de zonas rurales y áreas con necesidades de desarrollo social y económico.
+
+4. Los centros que impartan ofertas de formación profesional deberán quedar inscritos en el registro de centros autonómicos que corresponda al ámbito territorial en que tengan su sede y en tantos como desarrollen su actividad en cualquiera de las ofertas y modalidades de formación profesional, de acuerdo con lo establecido en el artículo 20 de la presente ley.

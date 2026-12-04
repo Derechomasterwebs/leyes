@@ -58,5 +58,13 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "art-441",
       "Artículo 441. Casos especiales en la tramitación inicia"
     ]
+  ],
+  "ipeem": [
+    [
+      "BOE-A-2015-10440",
+      "title2",
+      "art-5",
+      "Artículo 5. Planificación de infraestructuras ferroviar"
+    ]
   ]
 };

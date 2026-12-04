@@ -1,0 +1,11 @@
+# Artículo 6. Tablón de anuncios.
+
+1. Las empresas dispondrán, en todos y cada uno de los establecimientos abiertos al público, de un tablón de anuncios permanente, que se situará en lugar destacado de forma que atraiga la atención del consumidor. Su contenido deberá resultar fácilmente legible garantizando, en los términos exigidos legal o reglamentariamente, la accesibilidad de las personas con discapacidad, pudiendo a tal efecto habilitar la consulta de la información que debe figurar en el tablón de anuncios en otro lugar del establecimiento, siempre que dicha circunstancia se ponga de manifiesto en dicho tablón.
+
+En el tablón se recogerá toda aquella información que las empresas deban poner en conocimiento de los consumidores, tales como la existencia y disponibilidad del folleto de tarifas; referencia a la existencia de mecanismos de resolución extrajudicial de conflictos; normativa que regula la protección de los consumidores; en su caso, el derecho de los consumidores a solicitar ofertas vinculantes; y demás extremos que reglamentariamente determinen las comunidades autónomas en el ejercicio de sus competencias.
+
+Las empresas que realicen actividades de intermediación además informarán en el tablón de anuncios del derecho del consumidor a desistir del contrato de intermediación en los catorces días siguientes a su formalización, sin alegación de causa y sin penalización.
+
+2. Las empresas que ofrezcan la posibilidad de realizar sus actividades a través de Internet incluirán en la dirección propia de la empresa, en posición suficientemente destacada, su denominación social y, en su caso, nombre comercial, su domicilio social así como una mención a su inscripción en los registros a que se refiere el artículo 3 de esta Ley.
+
+También incluirán, en posición similar y de forma que atraiga la atención del consumidor, las informaciones de obligatoria inserción en el tablón de anuncios regulado en este artículo, así como el folleto de tarifas de forma que su consulta sea accesible, sencilla y gratuita, sin perjuicio del coste de la conexión. Tanto las informaciones como el folleto deben ser accesibles para el público en general, no pudiendo quedar restringido su acceso a los clientes de la empresa.

@@ -46,5 +46,27 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "art-96",
       "Artículo 96. Comprobación de los equipos de medida y co"
     ]
+  ],
+  "ico": [
+    [
+      "BOE-A-1999-10738",
+      "title6",
+      "art-17",
+      "Artículo 17. Patrimonio y recursos propios."
+    ]
+  ],
+  "icom": [
+    [
+      "BOE-A-2009-13761",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2009-13761",
+      "title1",
+      "art-5",
+      "Artículo 5. El Consejo de Museos."
+    ]
   ]
 };
