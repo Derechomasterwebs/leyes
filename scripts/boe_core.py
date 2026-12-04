@@ -273,7 +273,7 @@ def descargar_analisis_json(id_boe: str) -> dict:
 
 
 # ---------------------------------------------------------------------------
-# Parser XML del BOE (Vigente + Vacatio Legis + Historial completo)
+# Parser XML del BOE (Vigente + Vacatio Legis por artículo + Historial)
 # ---------------------------------------------------------------------------
 
 
@@ -472,9 +472,9 @@ def parsear_norma_xml_completa(xml_str: str, hoy_aaaammdd: str) -> tuple[list[di
             else:
                 vigentes.append((f_vig or f_pub or "", idx, ver))
 
-        prox_vig = min((f for f, _, _ in futuras), default="")
-        if prox_vig and (not proxima_vigencia_ley or prox_vig < proxima_vigencia_ley):
-            proxima_vigencia_ley = prox_vig
+        prox_vig_bloque = min((f for f, _, _ in futuras), default="")
+        if prox_vig_bloque and (not proxima_vigencia_ley or prox_vig_bloque < proxima_vigencia_ley):
+            proxima_vigencia_ley = prox_vig_bloque
 
         if vigentes:
             vigentes.sort(key=lambda item: (item[0], item[1]))
@@ -543,6 +543,7 @@ def parsear_norma_xml_completa(xml_str: str, hoy_aaaammdd: str) -> tuple[list[di
                     "seccion": jerarquia["seccion"],
                     "notaMod": nota_mod,
                     "derogado": derogado,
+                    "proximaVigencia": prox_vig_bloque,
                 })
         else:
             articulos.append({
@@ -556,6 +557,7 @@ def parsear_norma_xml_completa(xml_str: str, hoy_aaaammdd: str) -> tuple[list[di
                 "seccion": jerarquia["seccion"],
                 "notaMod": nota_mod,
                 "derogado": es_articulo_derogado(titulo, cuerpo),
+                "proximaVigencia": prox_vig_bloque,
             })
 
     vistos: dict[str, int] = {}
