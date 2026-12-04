@@ -95,6 +95,42 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title4",
       "art-54",
       "Artículo 54. Subvenciones destinadas a la obtención de "
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title5",
+      "art-54",
+      "Artículo 54. Fondo para la Promoción del Desarrollo (FO"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title5",
+      "art-56",
+      "Artículo 56. Fondo para la Internacionalización de la E"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title5",
+      "art-57",
+      "Artículo 57. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2026-20823",
+      "title4",
+      "art-17",
+      "Artículo 17. Aprobación de una línea de avales para la "
+    ],
+    [
+      "BOE-A-2026-20823",
+      "title4",
+      "art-18",
+      "Artículo 18. Régimen de cobranza."
+    ],
+    [
+      "BOE-A-2026-20823",
+      "title5",
+      "art-19",
+      "Artículo 19. Línea TU CASA."
     ]
   ],
   "icom": [
@@ -147,6 +183,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title2",
       "art-71",
       "Artículo 71. Seguimiento de la intervención."
+    ],
+    [
+      "BOE-A-2026-18429",
+      "title1",
+      "art-15",
+      "Artículo 15. Plan ICEX de fomento de la internacionaliz"
     ]
   ],
   "icts": [
@@ -179,6 +221,134 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-5",
       "Artículo 5. Esfuerzo pesquero."
+    ]
+  ],
+  "icpi": [
+    [
+      "BOE-A-2022-22128",
+      "title7",
+      "art-94",
+      "Artículo 94. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title7",
+      "art-95",
+      "Artículo 95. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title7",
+      "art-102",
+      "Artículo 102. Cesión de la recaudación líquida del Impu"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title7",
+      "art-103",
+      "Artículo 103. Cesión de la recaudación líquida por Impu"
+    ]
+  ],
+  "icei": [
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-8",
+      "Artículo 8. Capacidad tributaria."
+    ]
+  ],
+  "icvi": [
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-8",
+      "Artículo 8. Capacidad tributaria."
+    ]
+  ],
+  "icai": [
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-8",
+      "Artículo 8. Capacidad tributaria."
+    ]
+  ],
+  "icti": [
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-8",
+      "Artículo 8. Capacidad tributaria."
+    ]
+  ],
+  "ichi": [
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-8",
+      "Artículo 8. Capacidad tributaria."
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-16",
+      "Artículo 16. Cesión parcial de la recaudación líquida p"
+    ]
+  ],
+  "icci": [
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-8",
+      "Artículo 8. Capacidad tributaria."
+    ]
+  ],
+  "icvpi": [
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-13",
+      "Artículo 13. Cesión del 50 por ciento de la recaudación"
+    ]
+  ],
+  "iccpi": [
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-14",
+      "Artículo 14. Cesión del 58 por ciento de la recaudación"
+    ]
+  ],
+  "icapi": [
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-15",
+      "Artículo 15. Cesión del 58 por ciento de la recaudación"
+    ]
+  ],
+  "ichpi": [
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-16",
+      "Artículo 16. Cesión parcial de la recaudación líquida p"
+    ]
+  ],
+  "ictpi": [
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-17",
+      "Artículo 17. Cesión del 58 por ciento de la recaudación"
+    ]
+  ],
+  "icepi": [
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-18",
+      "Artículo 18. Cesión del 100 por cien de la recaudación "
     ]
   ]
 };

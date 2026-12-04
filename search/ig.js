@@ -3427,6 +3427,186 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-4",
       "Artículo 4. Especificaciones técnicas de fuelóleos."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-127",
+      "Artículo 127."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-182",
+      "Artículo 182."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-236",
+      "Artículo 236. De las operaciones de salida de la zona f"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-239",
+      "Artículo 239. De las averías en el régimen de zona fran"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-242",
+      "Artículo 242. De las mercancías intervenidas en régimen"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-250",
+      "Artículo 250."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-256",
+      "Artículo 256 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-265",
+      "Artículo 265. Despacho de mercancías en régimen asimila"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-280",
+      "Artículo 280."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-281",
+      "Artículo 281."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-305",
+      "Artículo 305 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title5",
+      "art-338",
+      "Artículo 338."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title5",
+      "art-340",
+      "Artículo 340."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title5",
+      "art-341",
+      "Artículo 341."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-387",
+      "Artículo 387."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-413",
+      "Artículo 413."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title7",
+      "art-424",
+      "Artículo 424."
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title5",
+      "art-83",
+      "Artículo 83. Información pública."
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title6",
+      "art-106",
+      "Artículo 106. Revisión de disposiciones y actos nulos."
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title6",
+      "art-126",
+      "Artículo 126. Resolución."
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title3",
+      "art-23",
+      "Artículo 23. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-59",
+      "Artículo 59. Reducción del Impuesto sobre la Renta de l"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-60",
+      "Artículo 60. Reducción del Impuesto sobre la Renta de l"
+    ],
+    [
+      "BOE-A-2020-12215",
+      "title3",
+      "art-6",
+      "Artículo 6. Registro retributivo de las empresas con au"
+    ],
+    [
+      "BOE-A-2023-5365",
+      "title4",
+      "art-56",
+      "Artículo 56. Catálogo de servicios garantizados a perso"
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title4",
+      "art-33",
+      "Artículo 33. Alcance de la cesión y puntos de conexión "
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title4",
+      "art-55",
+      "Artículo 55. Alcance de la delegación de competencias e"
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title2",
+      "art-4",
+      "Artículo 4. Símbolos."
+    ],
+    [
+      "BOE-A-2021-3698",
+      "title4",
+      "art-36",
+      "Artículo 36. Efectos del reconocimiento del derecho."
+    ],
+    [
+      "BOE-A-1982-837",
+      "title3",
+      "articulo-sesenta-y-cuatro",
+      "Artículo sesenta y cuatro"
     ]
   ],
   "iglesias": [
@@ -3601,6 +3781,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-27",
       "Artículo 27. Actuaciones específicas en el ámbito famil"
+    ],
+    [
+      "BOE-A-2023-5365",
+      "title1",
+      "art-17",
+      "Artículo 17. Toma de decisiones fundamentada en el anál"
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios rectores de los poderes públicos"
     ]
   ],
   "iglesia": [
@@ -3705,6 +3897,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-4",
       "Artículo 4. La Secretaría General de Universidades."
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title8",
+      "art-122",
+      "Artículo 122. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "ignorancia": [
@@ -3713,6 +3911,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title16",
       "art-417",
       "Artículo 417."
+    ],
+    [
+      "BOE-A-1982-837",
+      "title3",
+      "articulo-sesenta-y-dos",
+      "Artículo sesenta y dos"
     ]
   ],
   "igualitaria": [
@@ -3751,6 +3955,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-32",
       "Artículo 32. Terminales de transporte, talleres de mate"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title2",
+      "art-6",
+      "Artículo 6. Igualdad de género e imagen de las mujeres."
     ]
   ],
   "igc": [
@@ -3915,6 +4125,24 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title4",
+      "art-44",
+      "Artículo 44. Notificación infructuosa."
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title3",
+      "art-33",
+      "Artículo 33. Legitimación, lugar de pago y forma de pag"
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title3",
+      "art-61",
+      "Artículo 61. Concepto de deudor fallido y de crédito in"
     ]
   ],
   "ignorarse": [
@@ -3949,6 +4177,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title5",
       "art-29",
       "Artículo 29. Operador del mercado."
+    ],
+    [
+      "BOE-A-2005-19005",
+      "title1",
+      "articulo-decimocuarto-enajenacion-de-los-terrenos-de-las-cen",
+      "Artículo decimocuarto. Enajenación de los terrenos de l"
     ]
   ],
   "igualen": [
@@ -4299,6 +4533,28 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title6",
       "art-38",
       "Artículo 38. Órganos competentes en materia sancionador"
+    ]
+  ],
+  "igualase": [
+    [
+      "BOE-A-2022-22128",
+      "title3",
+      "art-19",
+      "Artículo 19. Bases y coordinación de la planificación g"
+    ]
+  ],
+  "igualada": [
+    [
+      "BOE-A-2026-24003",
+      "title1",
+      "art-1",
+      "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2026-14879",
+      "title1",
+      "art-1",
+      "Artículo 1. Ampliación de la plantilla orgánica del Min"
     ]
   ]
 };

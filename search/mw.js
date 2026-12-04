@@ -97,6 +97,18 @@ window.BOE_SEARCH_SHARDS["mw"] = {
       "title3",
       "art-40",
       "Artículo 40. Tipo impositivo del Impuesto Especial sobr"
+    ],
+    [
+      "BOE-A-2020-16350",
+      "title3",
+      "art-20",
+      "Artículo 20. Costes subvencionables e importe máximo de"
+    ],
+    [
+      "BOE-A-2022-7190",
+      "title1",
+      "art-8",
+      "Artículo 8. Determinación de los costes subvencionables"
     ]
   ],
   "mw2": [
@@ -119,6 +131,14 @@ window.BOE_SEARCH_SHARDS["mw"] = {
       "title17",
       "art-188",
       "Artículo 188. Previsiones relativas a la actualización "
+    ]
+  ],
+  "mwe": [
+    [
+      "BOE-A-2005-19005",
+      "title1",
+      "articulo-octavo-creacion-de-la-entidad-publica-empresarial-e",
+      "Artículo octavo. Creación de la entidad pública empresa"
     ]
   ]
 };

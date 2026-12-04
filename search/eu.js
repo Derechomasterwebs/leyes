@@ -2713,6 +2713,18 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title2",
       "art-13",
       "Artículo 13. Competencias."
+    ],
+    [
+      "BOE-A-2023-5365",
+      "title2",
+      "art-22",
+      "Artículo 22. Competencias."
+    ],
+    [
+      "BOE-A-2023-5365",
+      "title4",
+      "art-57",
+      "Artículo 57. Catálogo de servicios garantizados a perso"
     ]
   ],
   "europeos": [
@@ -3285,6 +3297,102 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-10",
       "Artículo 10. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos exigibles para el suministro de "
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title2",
+      "art-10",
+      "Artículo 10. Normas técnicas."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title2",
+      "art-15",
+      "Artículo 15. Definición de mercados de referencia."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title2",
+      "art-34",
+      "Artículo 34. Números armonizados para los servicios arm"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title6",
+      "art-98",
+      "Artículo 98. Competencias de la Administración General "
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title5",
+      "art-47",
+      "Artículo 47. Operaciones de crédito autorizadas a organ"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-72",
+      "Artículo 72. Transposición de la Directiva (UE) 2019/22"
+    ],
+    [
+      "BOE-A-2012-5730",
+      "title4",
+      "art-21",
+      "Artículo 21. Plan económico-financiero."
+    ],
+    [
+      "BOE-A-2012-5730",
+      "title4",
+      "art-22",
+      "Artículo 22. Plan de reequilibrio."
+    ],
+    [
+      "BOE-A-2023-5365",
+      "title2",
+      "art-22",
+      "Artículo 22. Competencias."
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios rectores de los poderes públicos"
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title8",
+      "art-90",
+      "Artículo 90. Comisión Mixta de Asuntos Económicos y Fis"
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title4",
+      "art-69",
+      "Artículo 69. Exención de referencias a prescripciones t"
+    ],
+    [
+      "BOE-A-2023-24842",
+      "title1",
+      "art-4",
+      "Artículo 4. Ministerio de Hacienda."
+    ],
+    [
+      "BOE-A-2022-7190",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2022-7190",
+      "title2",
+      "art-15",
+      "Artículo 15. Comisión de evaluación."
     ]
   ],
   "europeas": [
@@ -3929,6 +4037,228 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-10",
       "Artículo 10. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title2",
+      "art-14",
+      "Artículo 14. Principios generales aplicables al acceso "
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-74",
+      "Artículo 74. Comunicaciones de emergencia y número de e"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title5",
+      "art-87",
+      "Artículo 87. Coordinación transfronteriza del espectro "
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-80",
+      "Artículo 80. Armonización y adaptación de la normativa "
+    ],
+    [
+      "BOE-A-2012-5730",
+      "title3",
+      "art-17",
+      "Artículo 17. Informes sobre cumplimiento de los objetiv"
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title2",
+      "art-2",
+      "Artículo 2. Sujetos responsables de la infracción."
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title3",
+      "art-5",
+      "Artículo 5. Concepto."
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title3",
+      "art-10-bis",
+      "Artículo 10 bis. Infracciones graves y muy graves."
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title3",
+      "art-15",
+      "Artículo 15. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title3",
+      "art-16",
+      "Artículo 16. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios rectores de los poderes públicos"
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title4",
+      "art-67",
+      "Artículo 67. Contenido de los pliegos de cláusulas admi"
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title4",
+      "art-69",
+      "Artículo 69. Exención de referencias a prescripciones t"
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title4",
+      "art-74",
+      "Artículo 74. Publicidad potestativa en el «Diario Ofici"
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title4",
+      "art-77",
+      "Artículo 77. Contenido de los anuncios de los contratos"
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title4",
+      "art-93",
+      "Artículo 93. Solicitud de ofertas y adjudicación en el "
+    ],
+    [
+      "BOE-A-2026-23759",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito objetivo de la obligación de promoci"
+    ],
+    [
+      "BOE-A-2026-23759",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligación de cuota de obra audiovisual eur"
+    ],
+    [
+      "BOE-A-2026-23759",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligación de cuota de obra audiovisual eur"
+    ],
+    [
+      "BOE-A-2026-23759",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligación de prominencia de obra audiovisu"
+    ],
+    [
+      "BOE-A-2026-23759",
+      "title2",
+      "art-7",
+      "Artículo 7. Exenciones y flexibilización relativas al c"
+    ],
+    [
+      "BOE-A-2026-23759",
+      "title3",
+      "art-9",
+      "Artículo 9. Obras audiovisuales europeas objeto de la o"
+    ],
+    [
+      "BOE-A-2026-23759",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligación de financiación anticipada de o"
+    ],
+    [
+      "BOE-A-2026-23759",
+      "title3",
+      "art-12",
+      "Artículo 12. Formas de cumplir la obligación de financi"
+    ],
+    [
+      "BOE-A-2026-23759",
+      "title3",
+      "art-17",
+      "Artículo 17. Gastos computables en producción propia, e"
+    ],
+    [
+      "BOE-A-2026-23759",
+      "title3",
+      "art-18",
+      "Artículo 18. Gastos computables de la adquisición de de"
+    ],
+    [
+      "BOE-A-2026-23759",
+      "title3",
+      "art-21",
+      "Artículo 21. Gastos computables de otras obras audiovis"
+    ],
+    [
+      "BOE-A-2026-23759",
+      "title3",
+      "art-22",
+      "Artículo 22. Gastos computables de la obligación de fin"
+    ],
+    [
+      "BOE-A-2026-23759",
+      "title4",
+      "art-24",
+      "Artículo 24. Informe de declaración de cumplimiento de "
+    ],
+    [
+      "BOE-A-2026-23759",
+      "title4",
+      "art-26",
+      "Artículo 26. Informe de declaración de cumplimiento de "
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title7",
+      "art-110",
+      "Artículo 110. Obligación de promover obra audiovisual e"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title7",
+      "art-111",
+      "Artículo 111. Obra audiovisual europea."
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title7",
+      "art-114",
+      "Artículo 114. Obligación de cuota de obra audiovisual e"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title7",
+      "art-115",
+      "Artículo 115. Cuota de obra audiovisual europea en el s"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title7",
+      "art-116",
+      "Artículo 116. Cuota de obra audiovisual europea en el c"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title11",
+      "art-157",
+      "Artículo 157. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title2",
+      "art-19",
+      "Artículo 19. Tratamientos y vacunaciones."
     ]
   ],
   "european": [
@@ -4017,6 +4347,24 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title5",
       "art-17",
       "Artículo 17. Creación y composición."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title3",
+      "art-27",
+      "Artículo 27. Prohibiciones específicas respecto de los "
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title7",
+      "art-75",
+      "Artículo 75. Infracciones muy graves."
     ]
   ],
   "euro": [
@@ -4339,6 +4687,48 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-5",
       "Artículo 5. La Secretaría General de Innovación."
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios generales."
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias específicas en materia de modi"
+    ],
+    [
+      "BOE-A-2023-24842",
+      "title1",
+      "art-1",
+      "Artículo 1. Ministerio de Asuntos Exteriores, Unión Eur"
+    ],
+    [
+      "BOE-A-2026-23759",
+      "title4",
+      "art-31",
+      "Artículo 31. Acreditación de los gastos computables."
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title7",
+      "art-111",
+      "Artículo 111. Obra audiovisual europea."
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title8",
+      "art-146",
+      "Artículo 146. Catálogo de acontecimientos de interés ge"
     ]
   ],
   "euromediterranea": [
@@ -4475,6 +4865,30 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-6",
       "Artículo 6. Comunicación de datos estadísticos."
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title1",
+      "art-3",
+      "Artículo 3. Devoluciones relacionadas con traslados no "
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title1",
+      "art-5",
+      "Artículo 5. Utilización de un documento uniforme."
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title3",
+      "art-19",
+      "Artículo 19. Destinos no autorizados."
     ]
   ],
   "eurogrupo": [
@@ -4579,6 +4993,22 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-4",
       "Artículo 4. La Secretaría General de Universidades."
+    ]
+  ],
+  "eurostat": [
+    [
+      "BOE-A-2026-22079",
+      "title1",
+      "art-5",
+      "Artículo 5. Reglas para suministro de información a la "
+    ]
+  ],
+  "eurocopa": [
+    [
+      "BOE-A-2022-11311",
+      "title8",
+      "art-146",
+      "Artículo 146. Catálogo de acontecimientos de interés ge"
     ]
   ]
 };

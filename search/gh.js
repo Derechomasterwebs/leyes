@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["gh"] = {
       "title3",
       "art-48",
       "Artículo 48. Ampliación de las bandas de frecuencia en "
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-85",
+      "Artículo 85. Tasa por reserva del dominio público radio"
     ]
   ]
 };

@@ -91,6 +91,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-17",
       "Artículo 17. Definición."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-68",
+      "Artículo 68 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-238",
+      "Artículo 238. Otras operaciones especiales en la zona f"
     ]
   ],
   "razon": [
@@ -1151,6 +1163,246 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-195",
       "Artículo 195. Infracciones graves."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title2",
+      "art-1-2",
+      "Artículo 1.º"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title2",
+      "art-3-2",
+      "Artículo 3.º"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-55",
+      "Artículo 55 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-120",
+      "Artículo 120."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-123",
+      "Artículo 123."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-124",
+      "Artículo 124 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-142",
+      "Artículo 142."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-188",
+      "Artículo 188."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-203",
+      "Artículo 203 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-221",
+      "Artículo 221 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-223",
+      "Artículo 223."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-226",
+      "Artículo 226. De los Delegados Especiales del Estado y "
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-227",
+      "Artículo 227."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-228",
+      "Artículo 228."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-230",
+      "Artículo 230."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-235",
+      "Artículo 235. De las operaciones de entrada en la zona "
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-240",
+      "Artículo 240. Del abandono y venta de géneros en zona f"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-243",
+      "Artículo 243. De los hechos penables en las zonas franc"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-246",
+      "Artículo 246."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-280",
+      "Artículo 280."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-281",
+      "Artículo 281."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-283",
+      "Artículo 283 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-335",
+      "Artículo 335 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title5",
+      "art-341",
+      "Artículo 341."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title5",
+      "art-345",
+      "Artículo 345 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title5",
+      "art-358",
+      "Artículo 358 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-391",
+      "Artículo 391."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-409",
+      "Artículo 409."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-410",
+      "Artículo 410."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-413",
+      "Artículo 413."
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title3",
+      "art-57",
+      "Artículo 57. Garantía constituida mediante contrato de "
     ]
   ],
   "razones": [
@@ -2103,6 +2355,66 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title17",
       "art-307",
       "Artículo 307. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title4",
+      "art-80",
+      "Artículo 80. Requisitos esenciales y evaluación de conf"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title4",
+      "art-82",
+      "Artículo 82. Importación, comercialización, puesta en s"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title5",
+      "art-85",
+      "Artículo 85. De la administración del dominio público r"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title5",
+      "art-96",
+      "Artículo 96. Protección activa del dominio público radi"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title6",
+      "art-99",
+      "Artículo 99. Ministerio de Asuntos Económicos y Transfo"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title8",
+      "art-106",
+      "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title8",
+      "art-107",
+      "Artículo 107. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title8",
+      "art-108",
+      "Artículo 108. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-85",
+      "Artículo 85. Tasa por reserva del dominio público radio"
     ]
   ],
   "radioelectronico": [
@@ -3265,6 +3577,60 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-5",
       "Artículo 5. Igualdad de trato y oportunidades."
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title3",
+      "art-8",
+      "Artículo 8. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title3",
+      "art-10-bis",
+      "Artículo 10 bis. Infracciones graves y muy graves."
+    ],
+    [
+      "BOE-A-2023-5365",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores de la política de emple"
+    ],
+    [
+      "BOE-A-2023-5365",
+      "title3",
+      "art-39",
+      "Artículo 39. No discriminación."
+    ],
+    [
+      "BOE-A-2023-5365",
+      "title3",
+      "art-43",
+      "Artículo 43. Agencias de colocación."
+    ],
+    [
+      "BOE-A-2023-5365",
+      "title3",
+      "art-45",
+      "Artículo 45. La actividad de selección de personal."
+    ],
+    [
+      "BOE-A-2023-24842",
+      "title1",
+      "art-19",
+      "Artículo 19. Ministerio de Igualdad."
+    ],
+    [
+      "BOE-A-2011-9280",
+      "title2",
+      "art-5",
+      "Artículo 5. Regulación de los juegos."
+    ],
+    [
+      "BOE-A-2011-9280",
+      "title2",
+      "art-7-bis",
+      "Artículo 7 bis. Principios generales para la publicidad"
     ]
   ],
   "radial": [
@@ -3299,6 +3665,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-59",
       "Artículo 59. Requisitos del plan para la regulación de "
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-297",
+      "Artículo 297 (1)."
+    ],
+    [
+      "BOE-A-2026-22614",
+      "title2",
+      "art-7",
+      "Artículo 7. Objetivos de la Red Nacional."
     ]
   ],
   "raza": [
@@ -3409,6 +3787,60 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-48",
       "Artículo 48. Igualdad y no discriminación."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-297",
+      "Artículo 297 (1)."
+    ],
+    [
+      "BOE-A-1982-837",
+      "title2",
+      "articulo-veinte",
+      "Artículo veinte"
+    ],
+    [
+      "BOE-A-2026-23763",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos específicos en la identificación"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title2",
+      "art-4",
+      "Artículo 4. Dignidad humana."
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title7",
+      "art-122",
+      "Artículo 122. Prohibiciones absolutas de determinadas c"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title7",
+      "art-124",
+      "Artículo 124. Protección de los menores frente a las co"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title11",
+      "art-157",
+      "Artículo 157. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title3",
+      "art-26",
+      "Artículo 26. Obligaciones específicas con respecto a lo"
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title4",
+      "art-55",
+      "Artículo 55. Venta de animales de compañía."
     ]
   ],
   "raciales": [
@@ -3435,6 +3867,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-5",
       "Artículo 5. Objetivos y garantías generales de actuació"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title2",
+      "art-15",
+      "Artículo 15. Códigos de conducta de autorregulación y c"
     ]
   ],
   "rastrear": [
@@ -3685,6 +4123,72 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-51",
       "Artículo 51. Solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-123",
+      "Artículo 123."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-280",
+      "Artículo 280."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-292",
+      "Artículo 292."
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title4",
+      "art-28",
+      "Artículo 28. Residencia habitual de las personas física"
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title4",
+      "art-32",
+      "Artículo 32. Alcance de la cesión y puntos de conexión "
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title4",
+      "art-33",
+      "Artículo 33. Alcance de la cesión y puntos de conexión "
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title3",
+      "art-38",
+      "Artículo 38. Registro y libro de explotación."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title3",
+      "art-40",
+      "Artículo 40. Requisitos de autorización."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title3",
+      "art-47",
+      "Artículo 47. Requisitos de los medios de transporte."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title3",
+      "art-54",
+      "Artículo 54. Requisitos de autorización de los certámen"
     ]
   ],
   "radique": [
@@ -4281,6 +4785,78 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-62",
       "Artículo 62. Presentación de solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-129",
+      "Artículo 129."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-137",
+      "Artículo 137 (1). Regímenes especiales aplicables en la"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-205",
+      "Artículo 205 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-219",
+      "Artículo 219 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-225",
+      "Artículo 225 (1)."
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title4",
+      "art-28",
+      "Artículo 28. Residencia habitual de las personas física"
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title4",
+      "art-33",
+      "Artículo 33. Alcance de la cesión y puntos de conexión "
+    ],
+    [
+      "BOE-A-2026-22081",
+      "title2",
+      "art-12",
+      "Artículo 12. Procedimiento de aprobación de los planes "
+    ],
+    [
+      "BOE-A-2026-22081",
+      "title3",
+      "art-18",
+      "Artículo 18. Obligación de inscripción en el Registro d"
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title4",
+      "art-83",
+      "Artículo 83. Embargos de bienes inmuebles y de derechos"
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de los particulares."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title3",
+      "art-57",
+      "Artículo 57. Requisitos."
     ]
   ],
   "rapidas": [
@@ -4887,6 +5463,96 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-13",
       "Artículo 13. Comunicaciones comerciales."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title2",
+      "art-14",
+      "Artículo 14. Principios generales aplicables al acceso "
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title2",
+      "art-18",
+      "Artículo 18. Obligaciones específicas aplicables a los "
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title2",
+      "art-19",
+      "Artículo 19. Compromisos de acceso o coinversión ofreci"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title2",
+      "art-20",
+      "Artículo 20. Compromisos de coinversión en redes de muy"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title2",
+      "art-21",
+      "Artículo 21. Operadores exclusivamente mayoristas."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-40",
+      "Artículo 40. Designación de los operadores encargados d"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-52",
+      "Artículo 52. Acceso a las infraestructuras susceptibles"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-55",
+      "Artículo 55. Infraestructuras comunes y redes de comuni"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-72",
+      "Artículo 72. Guías de abonados y servicios de informaci"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-76",
+      "Artículo 76. Acceso abierto a internet."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title5",
+      "art-92",
+      "Artículo 92. Uso compartido."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title6",
+      "art-100",
+      "Artículo 100. La Comisión Nacional de los Mercados y la"
+    ],
+    [
+      "BOE-A-2020-12215",
+      "title3",
+      "art-10",
+      "Artículo 10. Derecho a la información."
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title8",
+      "art-144",
+      "Artículo 144. Derecho a la información televisiva relat"
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title3",
+      "art-36",
+      "Artículo 36. Criterios generales para la inclusión de u"
     ]
   ],
   "ramas": [
@@ -5039,6 +5705,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-4",
       "Artículo 4. Partes de los productos de la pesca."
+    ],
+    [
+      "BOE-A-2021-3698",
+      "title3",
+      "art-5",
+      "Artículo 5. Información sobre los servicios de asistenc"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title3",
+      "art-20",
+      "Artículo 20. Pérdida de validez de la condición de pres"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title3",
+      "art-31",
+      "Artículo 31. Extinción de la licencia."
     ]
   ],
   "razonable": [
@@ -5833,6 +6517,114 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-74",
       "Artículo 74. Modalidades de pago de la ayuda."
+    ],
+    [
+      "BOE-A-2026-24190",
+      "title3",
+      "art-24",
+      "Artículo 24. Concepto de coste neto."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title2",
+      "art-18",
+      "Artículo 18. Obligaciones específicas aplicables a los "
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title2",
+      "art-19",
+      "Artículo 19. Compromisos de acceso o coinversión ofreci"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title2",
+      "art-25",
+      "Artículo 25. Separación funcional obligatoria."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-49",
+      "Artículo 49. Colaboración entre Administraciones públic"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-52",
+      "Artículo 52. Acceso a las infraestructuras susceptibles"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-53",
+      "Artículo 53. Coordinación de obras civiles."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-55",
+      "Artículo 55. Infraestructuras comunes y redes de comuni"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-65",
+      "Artículo 65. Derechos específicos de los usuarios final"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title4",
+      "art-83",
+      "Artículo 83. Vigilancia del mercado de equipos de telec"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title5",
+      "art-93",
+      "Artículo 93. Neutralidad tecnológica y de servicios en "
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title6",
+      "art-99",
+      "Artículo 99. Ministerio de Asuntos Económicos y Transfo"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title8",
+      "art-112",
+      "Artículo 112. Medidas cautelares en el procedimiento sa"
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title5",
+      "art-77",
+      "Artículo 77. Medios y período de prueba."
+    ],
+    [
+      "BOE-A-2012-5730",
+      "title3",
+      "art-17",
+      "Artículo 17. Informes sobre cumplimiento de los objetiv"
+    ],
+    [
+      "BOE-A-2020-12215",
+      "title3",
+      "art-8",
+      "Artículo 8. Auditoría retributiva."
+    ],
+    [
+      "BOE-A-2020-12215",
+      "title3",
+      "art-10",
+      "Artículo 10. Derecho a la información."
+    ],
+    [
+      "BOE-A-2020-12215",
+      "title3",
+      "art-11",
+      "Artículo 11. Información sobre la brecha retributiva de"
     ]
   ],
   "razonabilidad": [
@@ -5865,6 +6657,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-40",
       "Artículo 40. Componentes de coste neto del servicio uni"
+    ],
+    [
+      "BOE-A-2026-24190",
+      "title3",
+      "art-25",
+      "Artículo 25. Componentes de coste neto del servicio uni"
     ]
   ],
   "razonado": [
@@ -5999,6 +6797,48 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-189",
       "Artículo 189. Actuación del Consorcio de Compensación d"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-124",
+      "Artículo 124 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-125",
+      "Artículo 125."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-229",
+      "Artículo 229."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-230",
+      "Artículo 230."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title5",
+      "art-348",
+      "Artículo 348."
+    ],
+    [
+      "BOE-A-1982-837",
+      "title2",
+      "articulo-veintisiete",
+      "Artículo veintisiete"
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title4",
+      "art-73",
+      "Artículo 73. Actuaciones administrativas preparatorias "
     ]
   ],
   "racionalizacion": [
@@ -6235,6 +7075,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-8",
       "Artículo 8. La Subsecretaría de Ciencia, Innovación y U"
+    ],
+    [
+      "BOE-A-2012-5730",
+      "title2",
+      "art-7",
+      "Artículo 7. Principio de eficiencia en la asignación y "
+    ],
+    [
+      "BOE-A-2023-24842",
+      "title1",
+      "art-4",
+      "Artículo 4. Ministerio de Hacienda."
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title2",
+      "art-11",
+      "Artículo 11. Conciliación de la vida personal y familia"
     ]
   ],
   "razonada": [
@@ -6591,6 +7449,72 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-202",
       "Artículo 202."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title5",
+      "art-348",
+      "Artículo 348."
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title3",
+      "art-21",
+      "Artículo 21. Obligación de resolver."
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title5",
+      "art-58",
+      "Artículo 58. Iniciación de oficio."
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title5",
+      "art-61",
+      "Artículo 61. Inicio del procedimiento por petición razo"
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title5",
+      "art-83",
+      "Artículo 83. Información pública."
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title6",
+      "art-117",
+      "Artículo 117. Suspensión de la ejecución."
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title4",
+      "art-44",
+      "Artículo 44. Conflictos entre instituciones de autogobi"
+    ],
+    [
+      "BOE-A-1982-837",
+      "title1",
+      "articulo-octavo",
+      "Artículo octavo"
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title8",
+      "art-141",
+      "Artículo 141. Modificaciones acordadas como consecuenci"
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title4",
+      "art-109",
+      "Artículo 109. Adjudicación de bienes y derechos."
+    ],
+    [
+      "BOE-A-2011-9280",
+      "title6",
+      "art-44",
+      "Artículo 44. Procedimiento sancionador."
     ]
   ],
   "radicadas": [
@@ -6779,6 +7703,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-49",
       "Artículo 49. Autorización de destilerías."
+    ],
+    [
+      "BOE-A-1988-29622",
+      "title2",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1988-29622",
+      "title3",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title3",
+      "art-50",
+      "Artículo 50. Certificación oficial de movimiento."
+    ],
+    [
+      "BOE-A-2011-9280",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-9280",
+      "title7",
+      "art-48",
+      "Artículo 48. Impuesto sobre actividades de juego."
     ]
   ],
   "ratificados": [
@@ -7003,6 +7957,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-24",
       "Artículo 24. Internacionalización."
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title8",
+      "art-49",
+      "Artículo 49. Actuaciones de advertencia y recomendación"
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title3",
+      "art-12",
+      "Artículo 12. Desarrollo y ejecución de normas supranaci"
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title3",
+      "art-34",
+      "Artículo 34. Listado de especies de animales que pueden"
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title3",
+      "art-36",
+      "Artículo 36. Criterios generales para la inclusión de u"
     ]
   ],
   "razonablemente": [
@@ -7371,6 +8349,42 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-113",
       "Artículo 113. Facultades generales de supervisión."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title4",
+      "art-83",
+      "Artículo 83. Vigilancia del mercado de equipos de telec"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-85",
+      "Artículo 85. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title6",
+      "art-91",
+      "Artículo 91. Obligaciones en materia de comunicaciones "
+    ],
+    [
+      "BOE-A-1994-26003",
+      "title2",
+      "art-21",
+      "Artículo 21. Conservación de la vivienda."
+    ],
+    [
+      "BOE-A-1994-26003",
+      "title2",
+      "art-22",
+      "Artículo 22. Obras de mejora."
+    ],
+    [
+      "BOE-A-2011-9280",
+      "title7",
+      "art-48",
+      "Artículo 48. Impuesto sobre actividades de juego."
     ]
   ],
   "ratificacion": [
@@ -7673,6 +8687,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title9",
+      "art-91",
+      "Artículo 91. Procedimiento de reforma estatutaria."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title2",
+      "art-18",
+      "Artículo 18. Confirmación y declaración oficial de la e"
     ]
   ],
   "ratificado": [
@@ -7747,6 +8773,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-188",
       "Artículo 188. Junta general de acreedores."
+    ],
+    [
+      "BOE-A-2023-5365",
+      "title1",
+      "art-11",
+      "Artículo 11. Estrategia e instrumentos de planificación"
     ]
   ],
   "ratificar": [
@@ -7993,6 +9025,42 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-142",
+      "Artículo 142."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title5",
+      "art-86",
+      "Artículo 86. Facultades del Gobierno para la administra"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title6",
+      "art-99",
+      "Artículo 99. Ministerio de Asuntos Económicos y Transfo"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-85",
+      "Artículo 85. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title4",
+      "art-66",
+      "Artículo 66. Prohibición de bajar injustificadamente lo"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title5",
+      "art-78",
+      "Artículo 78. Pluralismo en el mercado de comunicación a"
     ]
   ],
   "radio": [
@@ -8175,6 +9243,132 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-32",
       "Artículo 32. Artistas en espectáculos públicos."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-55",
+      "Artículo 55 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-120",
+      "Artículo 120."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-230",
+      "Artículo 230."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-280",
+      "Artículo 280."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title5",
+      "art-354",
+      "Artículo 354."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title7",
+      "art-422",
+      "Artículo 422."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title4",
+      "art-81",
+      "Artículo 81. Reconocimiento mutuo."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title4",
+      "art-82",
+      "Artículo 82. Importación, comercialización, puesta en s"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-85",
+      "Artículo 85. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencias de desarrollo normativo y eje"
+    ],
+    [
+      "BOE-A-1982-15031",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1982-15031",
+      "title2",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2026-23759",
+      "title3",
+      "art-14",
+      "Artículo 14. Ingresos computables para determinar la cu"
+    ],
+    [
+      "BOE-A-2026-23759",
+      "title4",
+      "art-29",
+      "Artículo 29. Acreditación de los ingresos."
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title4",
+      "art-68",
+      "Artículo 68. Encomienda de gestión directa del servicio"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title4",
+      "art-69",
+      "Artículo 69. Gobernanza y control del servicio público "
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title4",
+      "art-70",
+      "Artículo 70. Procedimiento de análisis de valor público"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title4",
+      "art-71",
+      "Artículo 71. Archivos históricos audiovisuales."
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title4",
+      "art-73",
+      "Artículo 73. Prestación del servicio público de comunic"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title9",
+      "art-152",
+      "Artículo 152. Patrimonio audiovisual."
+    ],
+    [
+      "BOE-A-2011-9280",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "radicados": [
@@ -8327,6 +9521,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-69",
+      "Artículo 69. Calidad de servicio."
+    ],
+    [
+      "BOE-A-2026-18429",
+      "title1",
+      "art-8",
+      "Artículo 8. Destinatarios finales y condiciones de eleg"
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title5",
+      "art-50",
+      "Artículo 50. Tribunal Superior de Justicia de Extremadu"
+    ],
+    [
+      "BOE-A-2021-3698",
+      "title3",
+      "art-4",
+      "Artículo 4. Dependencia orgánica, soporte administrativ"
     ]
   ],
   "racismo": [
@@ -8377,6 +9595,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-53",
       "Artículo 53. Protocolos de actuación en los centros de "
+    ],
+    [
+      "BOE-A-2023-24842",
+      "title1",
+      "art-19",
+      "Artículo 19. Ministerio de Igualdad."
+    ],
+    [
+      "BOE-A-2021-1193",
+      "title5",
+      "art-11",
+      "Artículo 11. Composición del Patronato."
     ]
   ],
   "racional": [
@@ -8649,6 +9879,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-33",
       "Artículo 33. Transmisión de posibilidades de pesca."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-280",
+      "Artículo 280."
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios rectores de los poderes públicos"
     ]
   ],
   "ratificada": [
@@ -8711,6 +9953,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-200",
+      "Artículo 200."
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title3",
+      "art-19",
+      "Artículo 19. Destinos no autorizados."
     ]
   ],
   "ratifican": [
@@ -8937,6 +10191,54 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-3",
       "Artículo 3. Derechos de los usuarios finales."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-221",
+      "Artículo 221 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-241",
+      "Artículo 241. Del servicio postal en la zona franca."
+    ],
+    [
+      "BOE-A-2026-18429",
+      "title1",
+      "art-10",
+      "Artículo 10. Pago de la ayuda y exoneración de garantía"
+    ],
+    [
+      "BOE-A-2026-18429",
+      "title2",
+      "art-29",
+      "Artículo 29. Subvenciones a entidades y organizaciones "
+    ],
+    [
+      "BOE-A-2021-3698",
+      "title5",
+      "art-44",
+      "Artículo 44. Devengo de la indemnización."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligación de comunicación."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title5",
+      "art-84",
+      "Artículo 84. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title5",
+      "art-85",
+      "Artículo 85. Infracciones muy graves."
     ]
   ],
   "ratificadas": [
@@ -8975,6 +10277,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-133",
       "Artículo 133. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2021-3698",
+      "title3",
+      "art-19",
+      "Artículo 19. Silencio administrativo."
     ]
   ],
   "ratificase": [
@@ -8989,6 +10297,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-22",
       "Artículo 22. Celebración de la vista."
+    ],
+    [
+      "BOE-A-1982-837",
+      "title2",
+      "articulo-veintisiete",
+      "Artículo veintisiete"
     ]
   ],
   "radiofonicos": [
@@ -9003,6 +10317,78 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Especificaciones técnicas de las emisiones "
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title5",
+      "art-86",
+      "Artículo 86. Facultades del Gobierno para la administra"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title5",
+      "art-93",
+      "Artículo 93. Neutralidad tecnológica y de servicios en "
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title6",
+      "art-100",
+      "Artículo 100. La Comisión Nacional de los Mercados y la"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-85",
+      "Artículo 85. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title4",
+      "art-50",
+      "Artículo 50. Definición de servicio público de comunica"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title5",
+      "art-77",
+      "Artículo 77. Competencia para el otorgamiento de licenc"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title5",
+      "art-78",
+      "Artículo 78. Pluralismo en el mercado de comunicación a"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title5",
+      "art-79",
+      "Artículo 79. Emisión en cadena en servicios de comunica"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title5",
+      "art-81",
+      "Artículo 81. Servicio de comunicación audiovisual radio"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title5",
+      "art-82",
+      "Artículo 82. Cesión de la señal del servicio de comunic"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title11",
+      "art-157",
+      "Artículo 157. Infracciones muy graves."
     ]
   ],
   "radiofonica": [
@@ -9017,6 +10403,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-12",
       "Artículo 12. Resolución de conflictos."
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title4",
+      "art-55",
+      "Artículo 55. Contratos-programa."
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title8",
+      "art-145",
+      "Artículo 145. Derecho a la información audiovisual radi"
     ]
   ],
   "rama": [
@@ -9139,6 +10537,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-84",
       "Artículo 84. Subrogación en los derechos y las obligaci"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-68",
+      "Artículo 68 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-126",
+      "Artículo 126."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-201",
+      "Artículo 201 (1). Puertos francos de las islas Canarias"
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title3",
+      "art-10",
+      "Artículo 10. Infracciones."
+    ],
+    [
+      "BOE-A-2011-9280",
+      "title3",
+      "art-9",
+      "Artículo 9. Sometimiento de la actividad del juego a la"
     ]
   ],
   "razonadamente": [
@@ -9317,6 +10745,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-11",
       "Artículo 11. Prestación por reserva de capacidad de acc"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-5",
+      "Artículo 5. Recursos adicionales que se integran en el "
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title4",
+      "art-67",
+      "Artículo 67. Contenido de los pliegos de cláusulas admi"
     ]
   ],
   "ratios": [
@@ -9417,6 +10863,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-49",
       "Artículo 49. Sanciones."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title2",
+      "art-30",
+      "Artículo 30. Principios generales."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title2",
+      "art-31",
+      "Artículo 31. Planes nacionales de numeración."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title2",
+      "art-32",
+      "Artículo 32. Acceso a números o servicios."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title5",
+      "art-65",
+      "Artículo 65. Romerías, eventos feriados, belenes, cabal"
     ]
   ],
   "raiz": [
@@ -9491,6 +10961,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-11",
       "Artículo 11. El Comisionado de Salud Mental."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-201",
+      "Artículo 201 (1). Puertos francos de las islas Canarias"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title5",
+      "art-88",
+      "Artículo 88. Títulos habilitantes para el uso del domin"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title8",
+      "art-112",
+      "Artículo 112. Medidas cautelares en el procedimiento sa"
     ]
   ],
   "racionalizar": [
@@ -9547,6 +11035,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-37",
       "Artículo 37. Mecanismos de racionalización en la gestió"
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title7",
+      "art-129",
+      "Artículo 129. Principios de buena regulación."
     ]
   ],
   "ramos": [
@@ -9657,6 +11151,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-199",
       "Artículo 199. Sanciones administrativas a las entidades"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "radiologicas": [
@@ -9665,6 +11165,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-20",
       "Artículo 20. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2005-19005",
+      "title1",
+      "articulo-octavo-creacion-de-la-entidad-publica-empresarial-e",
+      "Artículo octavo. Creación de la entidad pública empresa"
     ]
   ],
   "rasante": [
@@ -9781,6 +11287,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title2",
+      "art-10",
+      "Artículo 10. Solicitud de autorización de más de un tra"
+    ],
+    [
+      "BOE-A-2005-19005",
+      "title1",
+      "articulo-octavo-creacion-de-la-entidad-publica-empresarial-e",
+      "Artículo octavo. Creación de la entidad pública empresa"
+    ],
+    [
+      "BOE-A-2005-19005",
+      "title1",
+      "articulo-decimoquinto-procedimientos-de-autorizacion-para-la",
+      "Artículo decimoquinto. Procedimientos de autorización p"
     ]
   ],
   "racistas": [
@@ -9795,6 +11331,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-34",
       "Artículo 34. Protocolos de actuación."
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title2",
+      "art-4",
+      "Artículo 4. Dignidad humana."
     ]
   ],
   "rapido": [
@@ -9893,6 +11435,96 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-71",
       "Artículo 71. Visualización y restricción de la línea de"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-65",
+      "Artículo 65."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-79",
+      "Artículo 79."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-89",
+      "Artículo 89."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-117",
+      "Artículo 117."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-228",
+      "Artículo 228."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-238",
+      "Artículo 238. Otras operaciones especiales en la zona f"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-49",
+      "Artículo 49. Colaboración entre Administraciones públic"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title5",
+      "art-85",
+      "Artículo 85. De la administración del dominio público r"
+    ],
+    [
+      "BOE-A-2021-3698",
+      "title3",
+      "art-22",
+      "Artículo 22. Iniciación y presentación de la solicitud."
+    ],
+    [
+      "BOE-A-2021-3698",
+      "title3",
+      "art-29",
+      "Artículo 29. Instrucción y resolución del procedimiento"
+    ],
+    [
+      "BOE-A-2021-3698",
+      "title4",
+      "art-33",
+      "Artículo 33. Obligaciones profesionales."
+    ],
+    [
+      "BOE-A-2021-3698",
+      "title4",
+      "art-34",
+      "Artículo 34. Régimen de guardias."
+    ],
+    [
+      "BOE-A-2021-3698",
+      "title5",
+      "art-44",
+      "Artículo 44. Devengo de la indemnización."
+    ],
+    [
+      "BOE-A-2005-19005",
+      "title2",
+      "articulo-vigesimo-septimo-impulso-a-la-tramitacion-telematic",
+      "Artículo vigésimo séptimo. Impulso a la tramitación tel"
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "racionales": [
@@ -10051,6 +11683,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-19",
       "Artículo 19. Cambios de residencia, operaciones realiza"
+    ],
+    [
+      "BOE-A-1982-837",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto"
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title6",
+      "art-68",
+      "Artículo 68. Medidas provisionales."
     ]
   ],
   "razonar": [
@@ -10239,6 +11883,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-108",
       "Artículo 108. Equivalencia del régimen de solvencia de "
+    ],
+    [
+      "BOE-A-2021-3698",
+      "title3",
+      "art-3",
+      "Artículo 3. Composición y designación de miembros."
     ]
   ],
   "radiotelevision": [
@@ -10369,6 +12019,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-19",
       "Artículo 19. Cambios en el ámbito territorial."
+    ],
+    [
+      "BOE-A-2021-3698",
+      "title4",
+      "art-32",
+      "Artículo 32. Requisitos generales mínimos exigibles a l"
     ]
   ],
   "radicara": [
@@ -10401,6 +12057,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-45",
       "Artículo 45. Competencia territorial."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-297",
+      "Artículo 297 (1)."
     ]
   ],
   "radioelectrico": [
@@ -10481,6 +12143,324 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-60",
       "Artículo 60. Otras servidumbres y limitaciones."
+    ],
+    [
+      "BOE-A-2026-24190",
+      "title2",
+      "art-2",
+      "Artículo 2. Sujetos obligados."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos y principios de la ley."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones para el suministro de redes y p"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de suministro de información."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos derivados de la notificación."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title2",
+      "art-29",
+      "Artículo 29. Resolución de conflictos transfronterizos."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-35",
+      "Artículo 35. Delimitación de las obligaciones de servic"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-47",
+      "Artículo 47. Otras servidumbres y limitaciones a la pro"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-48",
+      "Artículo 48. Estudios geográficos."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-59",
+      "Artículo 59. Interceptación de las comunicaciones elect"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title4",
+      "art-80",
+      "Artículo 80. Requisitos esenciales y evaluación de conf"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title4",
+      "art-81",
+      "Artículo 81. Reconocimiento mutuo."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title4",
+      "art-82",
+      "Artículo 82. Importación, comercialización, puesta en s"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title5",
+      "art-85",
+      "Artículo 85. De la administración del dominio público r"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title5",
+      "art-86",
+      "Artículo 86. Facultades del Gobierno para la administra"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title5",
+      "art-87",
+      "Artículo 87. Coordinación transfronteriza del espectro "
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title5",
+      "art-88",
+      "Artículo 88. Títulos habilitantes para el uso del domin"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title5",
+      "art-89",
+      "Artículo 89. Títulos habilitantes otorgados mediante un"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title5",
+      "art-90",
+      "Artículo 90. Competencia efectiva en la asignación y us"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title5",
+      "art-91",
+      "Artículo 91. Condiciones asociadas a los títulos habili"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title5",
+      "art-92",
+      "Artículo 92. Uso compartido."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title5",
+      "art-93",
+      "Artículo 93. Neutralidad tecnológica y de servicios en "
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title5",
+      "art-94",
+      "Artículo 94. Duración de los títulos habilitantes para "
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title5",
+      "art-95",
+      "Artículo 95. Modificación, extinción y revocación de lo"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title5",
+      "art-96",
+      "Artículo 96. Protección activa del dominio público radi"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title5",
+      "art-97",
+      "Artículo 97. Mercado secundario en el dominio público r"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title6",
+      "art-99",
+      "Artículo 99. Ministerio de Asuntos Económicos y Transfo"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title6",
+      "art-100",
+      "Artículo 100. La Comisión Nacional de los Mercados y la"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title7",
+      "art-101",
+      "Artículo 101. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title8",
+      "art-102",
+      "Artículo 102. Funciones inspectoras."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title8",
+      "art-103",
+      "Artículo 103. Facultades de inspección."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title8",
+      "art-104",
+      "Artículo 104. Responsabilidad por las infracciones en m"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title8",
+      "art-106",
+      "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title8",
+      "art-107",
+      "Artículo 107. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title8",
+      "art-108",
+      "Artículo 108. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title8",
+      "art-110",
+      "Artículo 110. Criterios para la determinación de la cua"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title8",
+      "art-111",
+      "Artículo 111. Medidas previas al procedimiento sanciona"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title8",
+      "art-112",
+      "Artículo 112. Medidas cautelares en el procedimiento sa"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-85",
+      "Artículo 85. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title3",
+      "art-21",
+      "Artículo 21. Régimen jurídico de la licencia para prest"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title3",
+      "art-26",
+      "Artículo 26. Concursos para la concesión de licencias."
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title3",
+      "art-29",
+      "Artículo 29. Duración y renovación de la licencia."
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title3",
+      "art-30",
+      "Artículo 30. Modificación de las condiciones de la lice"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title3",
+      "art-35",
+      "Artículo 35. Pluralismo en el mercado de comunicación a"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title3",
+      "art-43",
+      "Artículo 43. Libertad de prestación transfronteriza del"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title3",
+      "art-49",
+      "Artículo 49. Servicio de comunicación audiovisual telev"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title4",
+      "art-53",
+      "Artículo 53. La prestación del servicio público de comu"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title4",
+      "art-68",
+      "Artículo 68. Encomienda de gestión directa del servicio"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title4",
+      "art-72",
+      "Artículo 72. La prestación del servicio público de comu"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title4",
+      "art-73",
+      "Artículo 73. Prestación del servicio público de comunic"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title4",
+      "art-75",
+      "Artículo 75. La prestación del servicio público de comu"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title5",
+      "art-81",
+      "Artículo 81. Servicio de comunicación audiovisual radio"
     ]
   ],
   "radiologica": [
@@ -10495,6 +12475,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de Empleo Público, contratos y nomb"
     ]
   ],
   "radioastronomia": [
@@ -10563,6 +12549,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-3",
       "Artículo 3. Formas de presentación, conservación y prep"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-295",
+      "Artículo 295 (1)."
+    ],
+    [
+      "BOE-A-2026-22081",
+      "title2",
+      "art-15",
+      "Artículo 15. Información de las personas trabajadoras."
     ]
   ],
   "racionalmente": [
@@ -10619,6 +12617,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-207",
       "Artículo 207. Concurrencia de procedimientos administra"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title5",
+      "art-336",
+      "Artículo 336."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title5",
+      "art-341",
+      "Artículo 341."
     ]
   ],
   "ratificando": [
@@ -10767,6 +12777,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-8",
       "Artículo 8. Residencia y domicilio fiscal."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title2",
+      "art-29",
+      "Artículo 29. Resolución de conflictos transfronterizos."
     ]
   ],
   "ratificarla": [
@@ -10791,6 +12807,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-16",
       "Artículo 16. Entidades beneficiarias del mecenazgo."
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de Empleo Público, contratos y nomb"
     ]
   ],
   "race": [
@@ -11071,6 +13093,96 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-92",
       "Artículo 92. Factor de agotamiento: inversión."
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title1",
+      "art-2",
+      "Artículo 2. Productos resultantes del tratamiento de re"
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title1",
+      "art-3",
+      "Artículo 3. Devoluciones relacionadas con traslados no "
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title1",
+      "art-5",
+      "Artículo 5. Utilización de un documento uniforme."
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title1",
+      "art-8",
+      "Artículo 8. No realización del traslado."
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title2",
+      "art-9",
+      "Artículo 9. Solicitud de autorización de un traslado."
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title2",
+      "art-10",
+      "Artículo 10. Solicitud de autorización de más de un tra"
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title2",
+      "art-12",
+      "Artículo 12. Autorización del traslado."
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title2",
+      "art-14",
+      "Artículo 14. Consentimiento y denegación."
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title3",
+      "art-16",
+      "Artículo 16. Importaciones a la Unión Europea cuando Es"
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title3",
+      "art-17",
+      "Artículo 17. Tránsito por la Unión Europea."
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title3",
+      "art-18",
+      "Artículo 18. Exportaciones fuera de la Unión Europea cu"
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title3",
+      "art-19",
+      "Artículo 19. Destinos no autorizados."
+    ],
+    [
+      "BOE-A-2005-19005",
+      "title1",
+      "articulo-octavo-creacion-de-la-entidad-publica-empresarial-e",
+      "Artículo octavo. Creación de la entidad pública empresa"
     ]
   ],
   "rating": [
@@ -11087,6 +13199,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "radiacion": [
@@ -11107,6 +13231,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-85",
+      "Artículo 85. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title3",
+      "art-28",
+      "Artículo 28. Animales de compañía en espacios abiertos."
     ]
   ],
   "rastreo": [
@@ -11121,6 +13257,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-21",
       "Artículo 21. Trazabilidad de los productos del tabaco."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title2",
+      "art-23",
+      "Artículo 23. Repoblación de la explotación."
     ]
   ],
   "ramales": [
@@ -11199,6 +13347,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-89",
       "Artículo 89. Importe."
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-86",
+      "Artículo 86. Cánones ferroviarios."
     ]
   ],
   "radiofarmaceuticas": [
@@ -11267,6 +13421,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4. Dirección General de Planificación y Coordi"
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencias de desarrollo normativo y eje"
     ]
   ],
   "ramsar": [
@@ -11283,6 +13443,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title11",
+      "art-157",
+      "Artículo 157. Infracciones muy graves."
     ]
   ],
   "radicalizacion": [
@@ -11359,6 +13525,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title11",
       "art-68",
       "Artículo 68. Requisitos formales."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-90",
+      "Artículo 90."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-295",
+      "Artículo 295 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-301",
+      "Artículo 301 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-303",
+      "Artículo 303 (1)."
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-75",
+      "Artículo 75. Armonización de la normativa del Impuesto "
     ]
   ],
   "radiofonico": [
@@ -11373,6 +13569,102 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas de impulso de la tecnología DAB+ en"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title2",
+      "art-14",
+      "Artículo 14. Principios generales aplicables al acceso "
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title3",
+      "art-39",
+      "Artículo 39. Registro estatal de prestadores del servic"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title4",
+      "art-68",
+      "Artículo 68. Encomienda de gestión directa del servicio"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title5",
+      "art-76",
+      "Artículo 76. Régimen jurídico del servicio de comunicac"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title5",
+      "art-77",
+      "Artículo 77. Competencia para el otorgamiento de licenc"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title5",
+      "art-78",
+      "Artículo 78. Pluralismo en el mercado de comunicación a"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title5",
+      "art-79",
+      "Artículo 79. Emisión en cadena en servicios de comunica"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title5",
+      "art-80",
+      "Artículo 80. Negocios jurídicos sobre licencias para la"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title5",
+      "art-81",
+      "Artículo 81. Servicio de comunicación audiovisual radio"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title5",
+      "art-82",
+      "Artículo 82. Cesión de la señal del servicio de comunic"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title5",
+      "art-83",
+      "Artículo 83. Protección de los menores en el servicio d"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title5",
+      "art-85",
+      "Artículo 85. Comunicaciones comerciales audiovisuales e"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title8",
+      "art-145",
+      "Artículo 145. Derecho a la información audiovisual radi"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title11",
+      "art-158",
+      "Artículo 158. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title11",
+      "art-160",
+      "Artículo 160. Sanciones."
     ]
   ],
   "rasco": [
@@ -11467,6 +13759,96 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-18",
       "Artículo 18. Condiciones exigibles a los operadores que"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de suministro de información."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-47",
+      "Artículo 47. Otras servidumbres y limitaciones a la pro"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-49",
+      "Artículo 49. Colaboración entre Administraciones públic"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title5",
+      "art-85",
+      "Artículo 85. De la administración del dominio público r"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title5",
+      "art-88",
+      "Artículo 88. Títulos habilitantes para el uso del domin"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title5",
+      "art-91",
+      "Artículo 91. Condiciones asociadas a los títulos habili"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title6",
+      "art-99",
+      "Artículo 99. Ministerio de Asuntos Económicos y Transfo"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title8",
+      "art-103",
+      "Artículo 103. Facultades de inspección."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title8",
+      "art-106",
+      "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title8",
+      "art-107",
+      "Artículo 107. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title8",
+      "art-108",
+      "Artículo 108. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title8",
+      "art-109",
+      "Artículo 109. Sanciones."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title8",
+      "art-112",
+      "Artículo 112. Medidas cautelares en el procedimiento sa"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-85",
+      "Artículo 85. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title3",
+      "art-25",
+      "Artículo 25. Grupos y subgrupos en la clasificación de "
     ]
   ],
   "rasantes": [
@@ -11607,6 +13989,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-9",
       "Art. 9. Régimen de dedicación."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title3",
+      "art-43",
+      "Artículo 43. Clasificación de las entidades de protecci"
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title3",
+      "art-46",
+      "Artículo 46. Entidades de protección animal tipo RAS."
     ]
   ],
   "radicalmente": [
@@ -11621,6 +14015,464 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-98",
       "Artículo 98."
+    ]
+  ],
+  "radiograma": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-59",
+      "Artículo 59."
+    ]
+  ],
+  "radiotelegrafiada": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-59",
+      "Artículo 59."
+    ]
+  ],
+  "rasgaduras": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-119",
+      "Artículo 119."
+    ]
+  ],
+  "raja": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-119",
+      "Artículo 119."
+    ]
+  ],
+  "ratones": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-119",
+      "Artículo 119."
+    ]
+  ],
+  "ratas": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-119",
+      "Artículo 119."
+    ]
+  ],
+  "rancho": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-160",
+      "Artículo 160."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title5",
+      "art-340",
+      "Artículo 340."
+    ]
+  ],
+  "ratifica": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-205",
+      "Artículo 205 (1)."
+    ],
+    [
+      "BOE-A-2012-5730",
+      "title3",
+      "art-15",
+      "Artículo 15. Establecimiento de los objetivos de estabi"
+    ]
+  ],
+  "raspadura": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-305",
+      "Artículo 305 (1)."
+    ]
+  ],
+  "racionados": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-316",
+      "Artículo 316."
+    ]
+  ],
+  "radioelectrica": [
+    [
+      "BOE-A-2022-10757",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos exigibles para el suministro de "
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-47",
+      "Artículo 47. Otras servidumbres y limitaciones a la pro"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-49",
+      "Artículo 49. Colaboración entre Administraciones públic"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title5",
+      "art-85",
+      "Artículo 85. De la administración del dominio público r"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title5",
+      "art-86",
+      "Artículo 86. Facultades del Gobierno para la administra"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title5",
+      "art-93",
+      "Artículo 93. Neutralidad tecnológica y de servicios en "
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title6",
+      "art-99",
+      "Artículo 99. Ministerio de Asuntos Económicos y Transfo"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title8",
+      "art-107",
+      "Artículo 107. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title8",
+      "art-108",
+      "Artículo 108. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title8",
+      "art-111",
+      "Artículo 111. Medidas previas al procedimiento sanciona"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-85",
+      "Artículo 85. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "radiocomunicaciones": [
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-47",
+      "Artículo 47. Otras servidumbres y limitaciones a la pro"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title5",
+      "art-87",
+      "Artículo 87. Coordinación transfronteriza del espectro "
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title5",
+      "art-93",
+      "Artículo 93. Neutralidad tecnológica y de servicios en "
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title8",
+      "art-107",
+      "Artículo 107. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title8",
+      "art-108",
+      "Artículo 108. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-85",
+      "Artículo 85. Tasa por reserva del dominio público radio"
+    ]
+  ],
+  "ralentizaran": [
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-76",
+      "Artículo 76. Acceso abierto a internet."
+    ]
+  ],
+  "radioaficionados": [
+    [
+      "BOE-A-2022-10757",
+      "title4",
+      "art-80",
+      "Artículo 80. Requisitos esenciales y evaluación de conf"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title5",
+      "art-88",
+      "Artículo 88. Títulos habilitantes para el uso del domin"
+    ]
+  ],
+  "radiofrecuencias": [
+    [
+      "BOE-A-2022-10757",
+      "title5",
+      "art-85",
+      "Artículo 85. De la administración del dominio público r"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title5",
+      "art-86",
+      "Artículo 86. Facultades del Gobierno para la administra"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title5",
+      "art-93",
+      "Artículo 93. Neutralidad tecnológica y de servicios en "
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title5",
+      "art-97",
+      "Artículo 97. Mercado secundario en el dominio público r"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title6",
+      "art-99",
+      "Artículo 99. Ministerio de Asuntos Económicos y Transfo"
+    ]
+  ],
+  "radiocomunicacion": [
+    [
+      "BOE-A-2022-10757",
+      "title6",
+      "art-99",
+      "Artículo 99. Ministerio de Asuntos Económicos y Transfo"
+    ]
+  ],
+  "radioaficionado": [
+    [
+      "BOE-A-2022-10757",
+      "title8",
+      "art-108",
+      "Artículo 108. Infracciones leves."
+    ]
+  ],
+  "radiodeterminacion": [
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-85",
+      "Artículo 85. Tasa por reserva del dominio público radio"
+    ]
+  ],
+  "radiolocalizacion": [
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-85",
+      "Artículo 85. Tasa por reserva del dominio público radio"
+    ]
+  ],
+  "radioenlace": [
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-85",
+      "Artículo 85. Tasa por reserva del dominio público radio"
+    ]
+  ],
+  "radioelectricamente": [
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-85",
+      "Artículo 85. Tasa por reserva del dominio público radio"
+    ]
+  ],
+  "radionavegacion": [
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-85",
+      "Artículo 85. Tasa por reserva del dominio público radio"
+    ]
+  ],
+  "radioenlaces": [
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-85",
+      "Artículo 85. Tasa por reserva del dominio público radio"
+    ]
+  ],
+  "radiobusqueda": [
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-85",
+      "Artículo 85. Tasa por reserva del dominio público radio"
+    ]
+  ],
+  "ram": [
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-86",
+      "Artículo 86. Cánones ferroviarios."
+    ]
+  ],
+  "rastrearan": [
+    [
+      "BOE-A-2023-5365",
+      "title3",
+      "art-37",
+      "Artículo 37. El catálogo de instrumentos de empleabilid"
+    ]
+  ],
+  "rasgos": [
+    [
+      "BOE-A-2011-1638",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios rectores de los poderes públicos"
+    ]
+  ],
+  "ratificandola": [
+    [
+      "BOE-A-1982-837",
+      "title2",
+      "articulo-veintisiete",
+      "Artículo veintisiete"
+    ]
+  ],
+  "radiactivo": [
+    [
+      "BOE-A-2009-5489",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "radiactiva": [
+    [
+      "BOE-A-2009-5489",
+      "title1",
+      "art-3",
+      "Artículo 3. Devoluciones relacionadas con traslados no "
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "radiofaros": [
+    [
+      "BOE-A-2001-19995",
+      "title3",
+      "art-25",
+      "Artículo 25. Grupos y subgrupos en la clasificación de "
+    ]
+  ],
+  "rayos": [
+    [
+      "BOE-A-2026-22081",
+      "title4",
+      "art-24",
+      "Artículo 24. Procedimiento para el reconocimiento de la"
+    ]
+  ],
+  "rastreos": [
+    [
+      "BOE-A-2003-8510",
+      "title2",
+      "art-17",
+      "Artículo 17. Actuaciones inmediatas en caso de sospecha"
+    ]
+  ],
+  "ratificarlas": [
+    [
+      "BOE-A-2003-8510",
+      "title5",
+      "art-77",
+      "Artículo 77. Medidas cautelares."
+    ]
+  ],
+  "rac": [
+    [
+      "BOE-A-2023-7936",
+      "title3",
+      "art-43",
+      "Artículo 43. Clasificación de las entidades de protecci"
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title3",
+      "art-44",
+      "Artículo 44. Entidades de protección animal tipo RAC."
+    ]
+  ],
+  "rad": [
+    [
+      "BOE-A-2023-7936",
+      "title3",
+      "art-43",
+      "Artículo 43. Clasificación de las entidades de protecci"
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title3",
+      "art-45",
+      "Artículo 45. Entidades de protección animal tipo RAD."
+    ]
+  ],
+  "rara": [
+    [
+      "BOE-A-2013-13811",
+      "title1",
+      "art-3",
+      "Artículo 3. Solicitud y documentación."
     ]
   ]
 };

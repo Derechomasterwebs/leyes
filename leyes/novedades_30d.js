@@ -1,9 +1,9 @@
 // Notificaciones de cambios normativos (últimos 30 días y vacatio legis próxima).
 window.BOE_NOVEDADES_30D = {
-  "generado": "2026-12-04T22:32:19.765153+00:00",
+  "generado": "2026-12-04T22:47:31.383990+00:00",
   "desde": "2026-11-04",
   "hasta": "2026-12-04",
-  "total": 61,
+  "total": 72,
   "items": [
     {
       "idBoe": "BOE-A-2026-24928",
@@ -28,6 +28,18 @@ window.BOE_NOVEDADES_30D = {
       "modificados": 0,
       "cambios": [],
       "indiceScript": "leyes/BOE-A-2026-24916/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-23763",
+      "titulo": "Real Decreto 986/2026, de 11 de noviembre, sobre identificación de animales de compañía.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-02",
+      "totalArticulos": 8,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2026-23763/indice.js"
     },
     {
       "idBoe": "BOE-A-2023-16889",
@@ -138,6 +150,18 @@ window.BOE_NOVEDADES_30D = {
       "indiceScript": "leyes/BOE-A-2005-21534/indice.js"
     },
     {
+      "idBoe": "BOE-A-2026-3815",
+      "titulo": "Real Decreto 126/2026, de 18 de febrero, por el que se fija el salario mínimo interprofesional para 2026.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-01",
+      "totalArticulos": 4,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2026-3815/indice.js"
+    },
+    {
       "idBoe": "BOE-A-2026-24926",
       "titulo": "Real Decreto 1064/2026, de 26 de noviembre, por el que se establecen requisitos mínimos de diseño, equipamiento, funcionamiento y seguridad de las instalaciones que se conecten a las redes de transporte y distribución de energía eléctrica.",
       "rango": "Real Decreto",
@@ -162,6 +186,30 @@ window.BOE_NOVEDADES_30D = {
       "indiceScript": "leyes/BOE-A-2026-24301/indice.js"
     },
     {
+      "idBoe": "BOE-A-2026-24190",
+      "titulo": "Real Decreto 1026/2026, de 18 de noviembre, por el que se aprueba el Reglamento relativo al servicio universal de telecomunicaciones y otras obligaciones de servicio público en el suministro de redes y en la prestación de servicios de comunicaciones electrónicas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-01",
+      "totalArticulos": 38,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2026-24190/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-24189",
+      "titulo": "Real Decreto 1013/2026, de 18 de noviembre, por el que se fija el salario mínimo interprofesional para 2027.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-01",
+      "totalArticulos": 4,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2026-24189/indice.js"
+    },
+    {
       "idBoe": "BOE-A-2026-23604",
       "titulo": "Real Decreto-ley 35/2026, de 10 de noviembre, de medidas urgentes para el reconocimiento y protección a las familias monoparentales y otras medidas de apoyo a familias.",
       "rango": "Real Decreto-ley",
@@ -184,6 +232,18 @@ window.BOE_NOVEDADES_30D = {
       "modificados": 0,
       "cambios": [],
       "indiceScript": "leyes/BOE-A-2022-23047/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2022-22128",
+      "titulo": "Ley 31/2022, de 23 de diciembre, de Presupuestos Generales del Estado para el año 2023.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-01",
+      "totalArticulos": 124,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2022-22128/indice.js"
     },
     {
       "idBoe": "BOE-A-2015-11724",
@@ -2002,6 +2062,324 @@ window.BOE_NOVEDADES_30D = {
         }
       ],
       "indiceScript": "leyes/BOE-A-2026-24299/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-24190",
+      "titulo": "Real Decreto 1026/2026, de 18 de noviembre, por el que se aprueba el Reglamento relativo al servicio universal de telecomunicaciones y otras obligaciones de servicio público en el suministro de redes y en la prestación de servicios de comunicaciones electrónicas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-19",
+      "totalArticulos": 38,
+      "modificados": 38,
+      "cambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento",
+          "titulo": "Artículo único. Aprobación del reglamento.",
+          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto del reglamento.",
+          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Sujetos obligados.",
+          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios aplicables en la imposición de las obligaciones de servicio público.",
+          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Principios aplicables en el cumplimiento de las obligaciones de servicio público.",
+          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Administraciones competentes.",
+          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Categorías de obligaciones de servicio público.",
+          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Concepto y delimitación de los servicios que se incluyen en el ámbito del servicio universal.",
+          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Ámbito subjetivo del servicio universal de telecomunicaciones.",
+          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-24190/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-24189",
+      "titulo": "Real Decreto 1013/2026, de 18 de noviembre, por el que se fija el salario mínimo interprofesional para 2027.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-19",
+      "totalArticulos": 4,
+      "modificados": 4,
+      "cambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Cuantía del salario mínimo interprofesional para 2027.",
+          "nota": "Ref. BOE-A-2026-24189 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Complementos salariales.",
+          "nota": "Ref. BOE-A-2026-24189 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Compensación y absorción.",
+          "nota": "Ref. BOE-A-2026-24189 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Personas trabajadoras con contratos de trabajo de duración determinada cuyos servicios a una misma empresa no excedan de ciento veinte días y empleadas y empleados de hogar.",
+          "nota": "Ref. BOE-A-2026-24189 (vigencia 2027-01-01)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-24189/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-24003",
+      "titulo": "Real Decreto 995/2026, de 16 de noviembre, por el que se amplía y modifica la plantilla orgánica del Ministerio Fiscal para adecuarla a las necesidades existentes.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-17",
+      "totalArticulos": 2,
+      "modificados": 2,
+      "cambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ampliación de la plantilla orgánica del Ministerio Fiscal.",
+          "nota": "Ref. BOE-A-2026-24003 (vigencia 2026-11-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Plantilla de la Carrera Fiscal.",
+          "nota": "Ref. BOE-A-2026-24003 (vigencia 2026-11-18)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-24003/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-23763",
+      "titulo": "Real Decreto 986/2026, de 11 de noviembre, sobre identificación de animales de compañía.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-13",
+      "totalArticulos": 8,
+      "modificados": 8,
+      "cambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y finalidad.",
+          "nota": "Ref. BOE-A-2026-23763 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-23763 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2026-23763 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Requisitos generales para la identificación obligatoria de animales de compañía.",
+          "nota": "Ref. BOE-A-2026-23763 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Requisitos específicos en la identificación de perros, gatos y hurones.",
+          "nota": "Ref. BOE-A-2026-23763 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Requisitos específicos en la identificación de otros animales de compañía distintos de perros, gatos y hurones.",
+          "nota": "Ref. BOE-A-2026-23763 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Actuaciones del profesional veterinario identificador respecto a la identificación electrónica de animales de compañía.",
+          "nota": "Ref. BOE-A-2026-23763 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2026-23763 (vigencia 2027-01-02)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-23763/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-23760",
+      "titulo": "Real Decreto 981/2026, de 11 de noviembre, por el que se crea el Defensor/a de Víctimas de Accidentes de Transporte Colectivo, y se modifican el Real Decreto 1009/2023, de 5 de diciembre, por el que se establece la estructura orgánica básica de los departamentos ministeriales, y el Real Decreto 253/2024, de 12 de marzo, por el que se desarrolla la estructura orgánica básica del Ministerio de Transportes y Movilidad Sostenible.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-13",
+      "totalArticulos": 6,
+      "modificados": 6,
+      "cambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación del Defensor/a de Víctimas de Accidentes de Transporte Colectivo.",
+          "nota": "Ref. BOE-A-2026-23760 (vigencia 2026-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2026-23760 (vigencia 2026-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones.",
+          "nota": "Ref. BOE-A-2026-23760 (vigencia 2026-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Organización.",
+          "nota": "Ref. BOE-A-2026-23760 (vigencia 2026-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Nombramiento del Defensor/a de Víctimas de Accidentes de Transporte Colectivo.",
+          "nota": "Ref. BOE-A-2026-23760 (vigencia 2026-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Régimen de contratación, encomiendas y convenios.",
+          "nota": "Ref. BOE-A-2026-23760 (vigencia 2026-11-14)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-23760/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-23759",
+      "titulo": "Real Decreto 980/2026, de 11 de noviembre, por el que se desarrolla el régimen jurídico de la obligación de promoción de obra audiovisual europea y de la diversidad lingüística.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-13",
+      "totalArticulos": 39,
+      "modificados": 39,
+      "cambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-23759 (vigencia 2026-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito objetivo de la obligación de promoción de obra audiovisual europea y de la diversidad lingüística.",
+          "nota": "Ref. BOE-A-2026-23759 (vigencia 2026-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito subjetivo de la obligación de promoción de obra audiovisual europea y de la diversidad lingüística.",
+          "nota": "Ref. BOE-A-2026-23759 (vigencia 2026-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Obligación de cuota de obra audiovisual europea en el servicio de comunicación audiovisual televisivo lineal.",
+          "nota": "Ref. BOE-A-2026-23759 (vigencia 2026-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Obligación de cuota de obra audiovisual europea en el servicio de comunicación audiovisual televisivo a petición.",
+          "nota": "Ref. BOE-A-2026-23759 (vigencia 2026-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Obligación de prominencia de obra audiovisual europea en el servicio de comunicación audiovisual televisivo a petición.",
+          "nota": "Ref. BOE-A-2026-23759 (vigencia 2026-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Exenciones y flexibilización relativas al cumplimiento de la obligación de cuota de obra audiovisual europea.",
+          "nota": "Ref. BOE-A-2026-23759 (vigencia 2026-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Cálculo de la audiencia de un servicio de comunicación audiovisual televisivo.",
+          "nota": "Ref. BOE-A-2026-23759 (vigencia 2026-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Obras audiovisuales europeas objeto de la obligación de financiación anticipada.",
+          "nota": "Ref. BOE-A-2026-23759 (vigencia 2026-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Obligación de financiación anticipada de obra audiovisual europea para el prestador del servicio público de comunicación audiovisual televisivo.",
+          "nota": "Ref. BOE-A-2026-23759 (vigencia 2026-11-14)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-23759/indice.js"
     },
     {
       "idBoe": "BOE-A-2026-23604",

@@ -13,6 +13,18 @@ window.BOE_SEARCH_SHARDS["ui"] = {
       "title4",
       "art-28",
       "Artículo 28. Conexión a la red pública y acceso al serv"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title2",
+      "art-10",
+      "Artículo 10. Normas técnicas."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title5",
+      "art-87",
+      "Artículo 87. Coordinación transfronteriza del espectro "
     ]
   ],
   "uimp": [

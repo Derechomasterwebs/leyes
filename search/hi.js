@@ -121,6 +121,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-126",
       "Artículo 126."
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title3",
+      "art-66",
+      "Artículo 66. Otras hipotecas y derechos reales en garan"
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title4",
+      "art-74",
+      "Artículo 74. Ejecución de garantías."
     ]
   ],
   "historico": [
@@ -1853,6 +1865,78 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title7",
+      "art-96",
+      "Artículo 96. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title7",
+      "art-99",
+      "Artículo 99. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title7",
+      "art-100",
+      "Artículo 100. Entregas a cuenta."
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title7",
+      "art-104",
+      "Artículo 104. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2026-11848",
+      "title1",
+      "art-1",
+      "Artículo 1. Actualización de entregas a cuenta de Comun"
+    ],
+    [
+      "BOE-A-2026-11848",
+      "title1",
+      "art-2",
+      "Artículo 2. Actualización de las entregas a cuenta de l"
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-3",
+      "Artículo 3. Necesidades de financiación en el año 2007."
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-5",
+      "Artículo 5. Recursos adicionales que se integran en el "
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-8",
+      "Artículo 8. Capacidad tributaria."
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-16",
+      "Artículo 16. Cesión parcial de la recaudación líquida p"
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-20",
+      "Artículo 20. Fondo de Suficiencia Global: Determinación"
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title4",
+      "art-25",
+      "Artículo 25. Tributos cedidos"
     ]
   ],
   "hierba": [
@@ -2015,6 +2099,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-15-bis",
       "Artículo 15 bis. Asimetrías híbridas."
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title7",
+      "art-137",
+      "Artículo 137. Límite cuantitativo a la emisión de comun"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title7",
+      "art-141",
+      "Artículo 141. Pantalla dividida, sobreimpresiones y pub"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title11",
+      "art-158",
+      "Artículo 158. Infracciones graves."
     ]
   ],
   "higher": [
@@ -2029,6 +2131,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-58",
       "Artículo 58. Garantía de la calidad de las enseñanzas a"
+    ],
+    [
+      "BOE-A-1995-6058",
+      "title1",
+      "art-5",
+      "Artículo 5. Deber de inscripción."
     ]
   ],
   "hiciera": [
@@ -2265,6 +2373,60 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-19",
       "Artículo 19. Instrucción."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-120",
+      "Artículo 120."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-124",
+      "Artículo 124 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-222",
+      "Artículo 222."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-238",
+      "Artículo 238. Otras operaciones especiales en la zona f"
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title4",
+      "art-42",
+      "Artículo 42. Práctica de las notificaciones en papel."
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title5",
+      "art-68",
+      "Artículo 68. Subsanación y mejora de la solicitud."
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title4",
+      "art-53",
+      "Artículo 53. Supuesto de no uso de las competencias nor"
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title3",
+      "art-40",
+      "Artículo 40. Pago en especie."
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title3",
+      "art-56",
+      "Artículo 56. Compensación a instancia del obligado al p"
     ]
   ],
   "hipoteca": [
@@ -2699,6 +2861,54 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-177",
       "Artículo 177."
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title4",
+      "art-33",
+      "Artículo 33. Alcance de la cesión y puntos de conexión "
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title3",
+      "art-65",
+      "Artículo 65. Hipoteca legal tácita."
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title3",
+      "art-66",
+      "Artículo 66. Otras hipotecas y derechos reales en garan"
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title4",
+      "art-74",
+      "Artículo 74. Ejecución de garantías."
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title4",
+      "art-99",
+      "Artículo 99. Formación de lotes y orden para su enajena"
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title4",
+      "art-109",
+      "Artículo 109. Adjudicación de bienes y derechos."
+    ],
+    [
+      "BOE-A-2026-20823",
+      "title4",
+      "art-15",
+      "Artículo 15. Modificación de la Ley de 16 de diciembre "
+    ],
+    [
+      "BOE-A-2026-20823",
+      "title5",
+      "art-19",
+      "Artículo 19. Línea TU CASA."
     ]
   ],
   "hijas": [
@@ -3777,6 +3987,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-23",
       "Artículo 23. Base de cotización."
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title4",
+      "art-42",
+      "Artículo 42. Reconocimiento de complementos por mínimos"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-64",
+      "Artículo 64. Ampliación de la deducción por maternidad "
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title4",
+      "art-28",
+      "Artículo 28. Residencia habitual de las personas física"
+    ],
+    [
+      "BOE-A-1982-837",
+      "title3",
+      "articulo-cincuenta-y-siete",
+      "Artículo cincuenta y siete"
+    ],
+    [
+      "BOE-A-1994-26003",
+      "title2",
+      "art-7",
+      "Artículo 7. Condición de arrendamiento de vivienda habi"
     ]
   ],
   "hijo": [
@@ -4259,6 +4499,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-68",
       "Artículo 68. Cotización durante las situaciones de inca"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-64",
+      "Artículo 64. Ampliación de la deducción por maternidad "
     ]
   ],
   "hija": [
@@ -4473,6 +4719,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-79",
       "Artículo 79."
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title2",
+      "art-1",
+      "Artículo 1. Comunidad Autónoma de Extremadura."
+    ],
+    [
+      "BOE-A-1982-15031",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "historicos": [
@@ -4859,6 +5117,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-77",
       "Artículo 77."
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title7",
+      "art-109",
+      "Artículo 109. Participación de los Territorios Históric"
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title2",
+      "art-1",
+      "Artículo 1. Comunidad Autónoma de Extremadura."
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios rectores de los poderes públicos"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title4",
+      "art-71",
+      "Artículo 71. Archivos históricos audiovisuales."
+    ],
+    [
+      "BOE-A-2011-9280",
+      "title7",
+      "art-48",
+      "Artículo 48. Impuesto sobre actividades de juego."
     ]
   ],
   "historicas": [
@@ -5067,6 +5355,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-1982-15031",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "hierbas": [
@@ -5171,6 +5465,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-58",
       "Artículo 58. Funcionamiento del registro."
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title7",
+      "art-123",
+      "Artículo 123. Comunicaciones comerciales audiovisuales "
     ]
   ],
   "higiene": [
@@ -5437,6 +5737,84 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-61",
       "Artículo 61."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-297",
+      "Artículo 297 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title7",
+      "art-424",
+      "Artículo 424."
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title5",
+      "art-56",
+      "Artículo 56. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title3",
+      "art-12",
+      "Artículo 12. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title7",
+      "art-42",
+      "Artículo 42. Responsabilidad empresarial."
+    ],
+    [
+      "BOE-A-2026-22081",
+      "title2",
+      "art-5",
+      "Artículo 5. Evaluación y control del ambiente de trabaj"
+    ],
+    [
+      "BOE-A-2026-22081",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas de higiene personal y de protección"
+    ],
+    [
+      "BOE-A-2026-22081",
+      "title2",
+      "art-15",
+      "Artículo 15. Información de las personas trabajadoras."
+    ],
+    [
+      "BOE-A-1982-15031",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de los particulares."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title5",
+      "art-79",
+      "Artículo 79. Actuaciones inspectoras."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title3",
+      "art-26",
+      "Artículo 26. Obligaciones específicas con respecto a lo"
     ]
   ],
   "himno": [
@@ -5475,6 +5853,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title2",
+      "art-4",
+      "Artículo 4. Símbolos."
+    ],
+    [
+      "BOE-A-1982-15031",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "historia": [
@@ -5783,6 +6173,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. La Secretaría General de Salud Digital, Inf"
+    ],
+    [
+      "BOE-A-2026-22081",
+      "title2",
+      "art-17",
+      "Artículo 17. Vigilancia de la salud de las personas tra"
+    ],
+    [
+      "BOE-A-2026-23759",
+      "title3",
+      "art-9",
+      "Artículo 9. Obras audiovisuales europeas objeto de la o"
     ]
   ],
   "hidraulica": [
@@ -6183,6 +6585,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-12",
       "Artículo 12. Correcciones de valor: amortizaciones."
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title3",
+      "art-9",
+      "Artículo 9. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title3",
+      "art-25",
+      "Artículo 25. Grupos y subgrupos en la clasificación de "
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title3",
+      "art-35",
+      "Artículo 35. Clasificación directa e indirecta en subgr"
     ]
   ],
   "hidricos": [
@@ -6601,6 +7021,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-26",
       "Artículo 26. Revisión de la autorización ambiental inte"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-49",
+      "Artículo 49. Colaboración entre Administraciones públic"
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title3",
+      "art-25",
+      "Artículo 25. Grupos y subgrupos en la clasificación de "
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title3",
+      "art-35",
+      "Artículo 35. Clasificación directa e indirecta en subgr"
     ]
   ],
   "hidrologica": [
@@ -7279,6 +7717,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title8",
       "art-185",
       "Artículo 185. Normas generales de procedimiento."
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title4",
+      "art-98",
+      "Artículo 98. Títulos de propiedad."
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title4",
+      "art-101",
+      "Artículo 101. Acuerdo de enajenación y anuncio de la su"
+    ],
+    [
+      "BOE-A-2026-20823",
+      "title1",
+      "art-1",
+      "Artículo 1. Protección del mercado de la vivienda frent"
+    ],
+    [
+      "BOE-A-2026-20823",
+      "title1",
+      "art-2",
+      "Artículo 2. Suspensión de desahucios de personas vulner"
     ]
   ],
   "hidrologicos": [
@@ -7487,6 +7949,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title8",
       "art-183",
       "Artículo 183. Devolución del expediente al Instructor."
+    ],
+    [
+      "BOE-A-1994-26003",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen aplicable."
     ]
   ],
   "hipotecaria": [
@@ -7873,6 +8341,150 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-209",
       "Artículo 209."
+    ],
+    [
+      "BOE-A-2026-22614",
+      "title3",
+      "art-12",
+      "Artículo 12. Actualizaciones de la Red Nacional."
+    ],
+    [
+      "BOE-A-2026-22614",
+      "title5",
+      "art-16",
+      "Artículo 16. Información básica de la Red Nacional."
+    ],
+    [
+      "BOE-A-2025-76",
+      "title2",
+      "art-13",
+      "Artículo 13. Validez y eficacia del acuerdo."
+    ],
+    [
+      "BOE-A-2025-76",
+      "title2",
+      "art-14",
+      "Artículo 14. Medios adecuados de solución de controvers"
+    ],
+    [
+      "BOE-A-2005-19005",
+      "title2",
+      "articulo-vigesimo-sexto-agilizacion-de-plazos-de-inscripcion",
+      "Artículo vigésimo sexto. Agilización de plazos de inscr"
+    ],
+    [
+      "BOE-A-2005-19005",
+      "title2",
+      "articulo-vigesimo-septimo-impulso-a-la-tramitacion-telematic",
+      "Artículo vigésimo séptimo. Impulso a la tramitación tel"
+    ],
+    [
+      "BOE-A-2005-19005",
+      "title2",
+      "articulo-vigesimo-octavo-acceso-telematico-a-los-registros",
+      "Artículo vigésimo octavo. Acceso telemático a los Regis"
+    ],
+    [
+      "BOE-A-2005-19005",
+      "title2",
+      "articulo-vigesimo-noveno-motivos-de-recurso-o-instancia-del-",
+      "Artículo vigésimo noveno. Motivos de recurso o instanci"
+    ],
+    [
+      "BOE-A-2005-19005",
+      "title2",
+      "articulo-trigesimo-regimen-juridico-del-recurso-frente-a-la-",
+      "Artículo trigésimo. Régimen jurídico del recurso frente"
+    ],
+    [
+      "BOE-A-2005-19005",
+      "title2",
+      "articulo-trigesimo-primero-tramitacion-de-recursos",
+      "Artículo trigésimo primero. Tramitación de recursos."
+    ],
+    [
+      "BOE-A-2005-19005",
+      "title2",
+      "articulo-trigesimo-segundo-regimen-disciplinario",
+      "Artículo trigésimo segundo. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2005-19005",
+      "title2",
+      "articulo-trigesimo-tercero-responsabilidad-por-errores-y-omi",
+      "Artículo trigésimo tercero. Responsabilidad por errores"
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title3",
+      "art-66",
+      "Artículo 66. Otras hipotecas y derechos reales en garan"
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title4",
+      "art-84",
+      "Artículo 84. Anotación preventiva en el Registro de la "
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title4",
+      "art-86",
+      "Artículo 86. Presentación de los mandamientos en el Reg"
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title4",
+      "art-87",
+      "Artículo 87. Incidencias en las anotaciones preventivas"
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title4",
+      "art-88",
+      "Artículo 88. Contestaciones de los registradores."
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title4",
+      "art-88-bis",
+      "Artículo 88 bis. Prohibición de disposición de bienes i"
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title4",
+      "art-98",
+      "Artículo 98. Títulos de propiedad."
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title4",
+      "art-101",
+      "Artículo 101. Acuerdo de enajenación y anuncio de la su"
+    ],
+    [
+      "BOE-A-2026-20823",
+      "title1",
+      "art-1",
+      "Artículo 1. Protección del mercado de la vivienda frent"
+    ],
+    [
+      "BOE-A-1994-26003",
+      "title2",
+      "art-13",
+      "Artículo 13. Resolución del derecho del arrendador."
+    ],
+    [
+      "BOE-A-1994-26003",
+      "title2",
+      "art-14",
+      "Artículo 14. Enajenación de la vivienda arrendada."
+    ],
+    [
+      "BOE-A-1994-26003",
+      "title3",
+      "art-29",
+      "Artículo 29. Enajenación de la finca arrendada."
     ]
   ],
   "hipotecario": [
@@ -8205,6 +8817,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-205",
       "Artículo 205."
+    ],
+    [
+      "BOE-A-2005-19005",
+      "title2",
+      "articulo-vigesimo-septimo-impulso-a-la-tramitacion-telematic",
+      "Artículo vigésimo séptimo. Impulso a la tramitación tel"
+    ],
+    [
+      "BOE-A-2005-19005",
+      "title2",
+      "articulo-vigesimo-octavo-acceso-telematico-a-los-registros",
+      "Artículo vigésimo octavo. Acceso telemático a los Regis"
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title3",
+      "art-65",
+      "Artículo 65. Hipoteca legal tácita."
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title4",
+      "art-110",
+      "Artículo 110. Inscripción y cancelación de cargas."
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title4",
+      "art-111",
+      "Artículo 111. Escritura pública de venta y cancelación "
     ]
   ],
   "hipotesis": [
@@ -8661,6 +9303,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Solicitud de evaluación o informe."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-221",
+      "Artículo 221 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-235",
+      "Artículo 235. De las operaciones de entrada en la zona "
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-236",
+      "Artículo 236. De las operaciones de salida de la zona f"
+    ],
+    [
+      "BOE-A-2023-5365",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores de la política de emple"
     ]
   ],
   "hipotecar": [
@@ -8727,6 +9393,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title19",
       "art-691",
       "Artículo 691. Convocatoria de la subasta de bienes hipo"
+    ],
+    [
+      "BOE-A-2026-20823",
+      "title5",
+      "art-19",
+      "Artículo 19. Línea TU CASA."
     ]
   ],
   "hiciere": [
@@ -8813,6 +9485,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-220",
+      "Artículo 220."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title5",
+      "art-343",
+      "Artículo 343."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title5",
+      "art-352",
+      "Artículo 352 (1)."
+    ],
+    [
+      "BOE-A-2020-16350",
+      "title2",
+      "art-6",
+      "Artículo 6. Instrucción y finalización del procedimient"
+    ],
+    [
+      "BOE-A-2026-22079",
+      "title2",
+      "art-15",
+      "Artículo 15. Instrucción y resolución del procedimiento"
     ]
   ],
   "hipotecarias": [
@@ -9145,6 +9847,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-30",
       "Artículo 30. Artes menores de enmalle y/o enredo."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-280",
+      "Artículo 280."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-281",
+      "Artículo 281."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title7",
+      "art-425",
+      "Artículo 425 (1)."
     ]
   ],
   "historicamente": [
@@ -9361,6 +10081,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-33",
       "Artículo 33. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-142",
+      "Artículo 142."
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title3",
+      "art-12",
+      "Artículo 12. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title3",
+      "art-61",
+      "Artículo 61. Constitución de las garantías."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title2",
+      "art-20",
+      "Artículo 20. Sacrificio obligatorio."
     ]
   ],
   "hitos": [
@@ -9489,6 +10233,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-9",
       "Artículo 9. Subsecretaría de Sanidad."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-119",
+      "Artículo 119."
+    ],
+    [
+      "BOE-A-2026-22614",
+      "title3",
+      "art-8",
+      "Artículo 8. Administración y gestión de las vías pecuar"
+    ],
+    [
+      "BOE-A-2026-18429",
+      "title1",
+      "art-7",
+      "Artículo 7. Líneas de actuación financiables."
+    ],
+    [
+      "BOE-A-2026-18429",
+      "title1",
+      "art-9",
+      "Artículo 9. Convenios de ejecución."
     ]
   ],
   "hidroelectricos": [
@@ -9577,6 +10345,42 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-30",
       "Artículo 30. Presentación de reclamaciones, quejas y co"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-203",
+      "Artículo 203 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-219",
+      "Artículo 219 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-229",
+      "Artículo 229."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-235",
+      "Artículo 235. De las operaciones de entrada en la zona "
+    ],
+    [
+      "BOE-A-2020-16350",
+      "title3",
+      "art-27",
+      "Artículo 27. Formalización y presentación de solicitude"
+    ],
+    [
+      "BOE-A-2022-7190",
+      "title2",
+      "art-16",
+      "Artículo 16. Instrucción del procedimiento."
     ]
   ],
   "hipocarbonicos": [
@@ -9625,6 +10429,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-decimo-modificacion-de-la-ley-de-procedimiento-labo",
       "Artículo décimo. Modificación de la Ley de Procedimient"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-117",
+      "Artículo 117."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-124",
+      "Artículo 124 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-169",
+      "Artículo 169."
+    ],
+    [
+      "BOE-A-1982-837",
+      "title1",
+      "articulo-once",
+      "Artículo once"
+    ],
+    [
+      "BOE-A-1994-26003",
+      "title2",
+      "art-27",
+      "Artículo 27. Incumplimiento de obligaciones."
     ]
   ],
   "higienicas": [
@@ -9645,6 +10479,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-8",
       "Artículo 8. Medidas de control y erradicación."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title2",
+      "art-17",
+      "Artículo 17. Actuaciones inmediatas en caso de sospecha"
     ]
   ],
   "hidrologico": [
@@ -10127,6 +10973,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-8",
       "Artículo 8. Medidas de control y erradicación."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-280",
+      "Artículo 280."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-281",
+      "Artículo 281."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-298",
+      "Artículo 298."
     ]
   ],
   "hidrocarburo": [
@@ -10149,6 +11013,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-59",
       "Artículo 59. Conceptos y definiciones."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-298",
+      "Artículo 298."
     ]
   ],
   "hipotecadas": [
@@ -10273,6 +11143,78 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-88",
       "Artículo 88."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title2",
+      "art-17",
+      "Artículo 17. Actuaciones inmediatas en caso de sospecha"
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title3",
+      "art-47",
+      "Artículo 47. Requisitos de los medios de transporte."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title3",
+      "art-54",
+      "Artículo 54. Requisitos de autorización de los certámen"
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title2",
+      "art-23",
+      "Artículo 23. Obligaciones de los Centros públicos de pr"
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title3",
+      "art-26",
+      "Artículo 26. Obligaciones específicas con respecto a lo"
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title3",
+      "art-28",
+      "Artículo 28. Animales de compañía en espacios abiertos."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title3",
+      "art-29",
+      "Artículo 29. Acceso con animales de compañía a medios d"
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title3",
+      "art-44",
+      "Artículo 44. Entidades de protección animal tipo RAC."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title3",
+      "art-45",
+      "Artículo 45. Entidades de protección animal tipo RAD."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title3",
+      "art-46",
+      "Artículo 46. Entidades de protección animal tipo RAS."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title5",
+      "art-65",
+      "Artículo 65. Romerías, eventos feriados, belenes, cabal"
     ]
   ],
   "hibridada": [
@@ -10677,6 +11619,96 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-89",
       "Artículo 89. Importe."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-115",
+      "Artículo 115 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-117",
+      "Artículo 117."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-130",
+      "Artículo 130."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-131",
+      "Artículo 131."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-138",
+      "Artículo 138."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-156",
+      "Artículo 156."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-184",
+      "Artículo 184."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-201",
+      "Artículo 201 (1). Puertos francos de las islas Canarias"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-203",
+      "Artículo 203 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-219",
+      "Artículo 219 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-228",
+      "Artículo 228."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-292",
+      "Artículo 292."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-297",
+      "Artículo 297 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-298",
+      "Artículo 298."
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-75",
+      "Artículo 75. Armonización de la normativa del Impuesto "
     ]
   ],
   "higienica": [
@@ -10685,6 +11717,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-44",
       "Artículo 44. Articulación de la modalidad."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title2",
+      "art-17",
+      "Artículo 17. Actuaciones inmediatas en caso de sospecha"
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title2",
+      "art-22",
+      "Artículo 22. Saneamiento de los focos."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title2",
+      "art-33",
+      "Artículo 33. Condiciones mínimas de seguridad de los la"
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title3",
+      "art-37",
+      "Artículo 37. Eliminación de residuos de explotación."
     ]
   ],
   "hidrogeno": [
@@ -10735,6 +11791,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-58",
       "Artículo 58. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2023-24842",
+      "title1",
+      "art-12",
+      "Artículo 12. Ministerio para la Transición Ecológica y "
     ]
   ],
   "historias": [
@@ -10903,6 +11965,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-6",
       "Artículo 6. Dirección General del Agua."
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title7",
+      "art-71",
+      "Artículo 71. Cooperación con Portugal."
     ]
   ],
   "hileras": [
@@ -10931,6 +11999,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title10",
       "art-59",
       "Artículo 59. Requisitos de aplicación."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-229",
+      "Artículo 229."
     ]
   ],
   "hipotetica": [
@@ -10969,6 +12043,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-3",
       "Artículo 3. Formas de presentación, conservación y prep"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-59",
+      "Artículo 59."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-160",
+      "Artículo 160."
     ]
   ],
   "hibridado": [
@@ -11103,6 +12189,116 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-59",
       "Artículo 59."
+    ]
+  ],
+  "hilados": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-62",
+      "Articulo 62 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-65",
+      "Artículo 65."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-95",
+      "Artículo 95."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-298",
+      "Artículo 298."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title5",
+      "art-341",
+      "Artículo 341."
+    ]
+  ],
+  "hilazas": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-62",
+      "Articulo 62 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title5",
+      "art-341",
+      "Artículo 341."
+    ]
+  ],
+  "hidrogenacion": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-219",
+      "Artículo 219 (1)."
+    ]
+  ],
+  "higienizacion": [
+    [
+      "BOE-A-2001-19995",
+      "title3",
+      "art-37",
+      "Artículo 37. Grupos y subgrupos de clasificación en los"
+    ]
+  ],
+  "historiales": [
+    [
+      "BOE-A-2026-22081",
+      "title3",
+      "art-19",
+      "Artículo 19. Registros de datos y archivo de documentac"
+    ]
+  ],
+  "hipodermicas": [
+    [
+      "BOE-A-2005-19005",
+      "title1",
+      "articulo-octavo-creacion-de-la-entidad-publica-empresarial-e",
+      "Artículo octavo. Creación de la entidad pública empresa"
+    ]
+  ],
+  "hipotetico": [
+    [
+      "BOE-A-2026-20823",
+      "title1",
+      "art-2",
+      "Artículo 2. Suspensión de desahucios de personas vulner"
+    ]
+  ],
+  "hidratados": [
+    [
+      "BOE-A-2023-7936",
+      "title5",
+      "art-64",
+      "Artículo 64. Ferias, exposiciones y concursos."
+    ]
+  ],
+  "hipica": [
+    [
+      "BOE-A-2011-9280",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "hipicas": [
+    [
+      "BOE-A-2011-9280",
+      "title7",
+      "art-48",
+      "Artículo 48. Impuesto sobre actividades de juego."
     ]
   ]
 };

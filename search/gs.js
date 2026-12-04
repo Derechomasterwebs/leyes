@@ -19,6 +19,12 @@ window.BOE_SEARCH_SHARDS["gs"] = {
       "title6",
       "art-72",
       "Artículo 72. Supresión en origen, llamada a llamada, de"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-85",
+      "Artículo 85. Tasa por reserva del dominio público radio"
     ]
   ]
 };

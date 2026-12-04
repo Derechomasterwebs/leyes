@@ -261,6 +261,42 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-9",
       "Artículo 9. Restricciones a la circulación de vegetales"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-238",
+      "Artículo 238. Otras operaciones especiales en la zona f"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-248",
+      "Artículo 248."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-76",
+      "Artículo 76. Acceso abierto a internet."
+    ],
+    [
+      "BOE-A-2021-3698",
+      "title4",
+      "art-35",
+      "Artículo 35. Prestación de los servicios de guardia."
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title3",
+      "art-47",
+      "Artículo 47. Solicitudes de clasificación y documentaci"
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title8",
+      "art-160",
+      "Artículo 160. Variaciones sobre las unidades de obras e"
     ]
   ],
   "ira": [
@@ -611,6 +647,78 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-40",
       "Artículo 40. Procedimiento de selección y aprobación de"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-297",
+      "Artículo 297 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title7",
+      "art-424",
+      "Artículo 424."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title8",
+      "art-111",
+      "Artículo 111. Medidas previas al procedimiento sanciona"
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title5",
+      "art-67",
+      "Artículo 67. Solicitudes de iniciación en los procedimi"
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title3",
+      "art-17",
+      "Artículo 17. Tránsito por la Unión Europea."
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title3",
+      "art-18",
+      "Artículo 18. Exportaciones fuera de la Unión Europea cu"
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title8",
+      "art-173",
+      "Artículo 173. Incorporación de obras al inventario gene"
+    ],
+    [
+      "BOE-A-2002-22544",
+      "title1",
+      "art-4",
+      "Artículo 4. Control."
+    ],
+    [
+      "BOE-A-2026-22081",
+      "title4",
+      "art-23",
+      "Artículo 23. Procedimiento para el reconocimiento de la"
+    ],
+    [
+      "BOE-A-2026-22081",
+      "title4",
+      "art-24",
+      "Artículo 24. Procedimiento para el reconocimiento de la"
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title4",
+      "art-120",
+      "Artículo 120. Tramitación y resolución de la tercería."
     ]
   ],
   "irregular": [
@@ -1021,6 +1129,48 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-52",
       "Artículo 52. Observancia de las disposiciones legales p"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title2",
+      "art-32",
+      "Artículo 32. Acceso a números o servicios."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title8",
+      "art-107",
+      "Artículo 107. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-75",
+      "Artículo 75. Armonización de la normativa del Impuesto "
+    ],
+    [
+      "BOE-A-2026-19200",
+      "title2",
+      "art-3",
+      "Artículo 3. Información general."
+    ],
+    [
+      "BOE-A-2026-19200",
+      "title3",
+      "art-11",
+      "Artículo 11. Contenido mínimo del contrato de trabajo d"
+    ],
+    [
+      "BOE-A-2026-19200",
+      "title4",
+      "art-14",
+      "Artículo 14. Contenido mínimo del contrato de trabajo d"
+    ],
+    [
+      "BOE-A-2026-18429",
+      "title2",
+      "art-31",
+      "Artículo 31. Medidas excepcionales en materia de asiste"
     ]
   ],
   "irrecurrible": [
@@ -1067,6 +1217,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title9",
       "art-92",
       "Artículo 92. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios rectores de los poderes públicos"
     ]
   ],
   "irretroactividad": [
@@ -1173,6 +1329,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-61",
       "Artículo 61. Seguimiento del plan de regulación de la o"
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title6",
+      "art-66",
+      "Artículo 66. Función inspectora."
     ]
   ],
   "irregularidades": [
@@ -1505,6 +1667,30 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-25",
       "Artículo 25. Obligaciones de los operadores, de las ent"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title6",
+      "art-99",
+      "Artículo 99. Ministerio de Asuntos Económicos y Transfo"
+    ],
+    [
+      "BOE-A-2026-22081",
+      "title4",
+      "art-23",
+      "Artículo 23. Procedimiento para el reconocimiento de la"
+    ],
+    [
+      "BOE-A-2026-22081",
+      "title4",
+      "art-24",
+      "Artículo 24. Procedimiento para el reconocimiento de la"
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title5",
+      "art-83",
+      "Artículo 83. Infracciones leves."
     ]
   ],
   "irrevocables": [
@@ -1733,6 +1919,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-62",
       "Artículo 62. Profesorado especialista y profesorado vis"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-97",
+      "Artículo 97."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-297",
+      "Artículo 297 (1)."
     ]
   ],
   "irrevocable": [
@@ -1849,6 +2047,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-14",
       "Artículo 14. Provisiones y otros gastos."
+    ],
+    [
+      "BOE-A-2025-76",
+      "title2",
+      "art-17",
+      "Artículo 17. Oferta vinculante confidencial."
     ]
   ],
   "irse": [
@@ -1891,6 +2095,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-70",
       "Artículo 70. Medidas urgentes en asuntos no repartidos."
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title6",
+      "art-112",
+      "Artículo 112. Objeto y clases."
     ]
   ],
   "irrelevante": [
@@ -1923,6 +2133,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-29",
       "Artículo 29. Elementos patrimoniales afectos."
+    ],
+    [
+      "BOE-A-1994-26003",
+      "title2",
+      "art-22",
+      "Artículo 22. Obras de mejora."
     ]
   ],
   "irroguen": [
@@ -2325,6 +2541,30 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title15",
       "art-176",
       "Artículo 176. Prórroga de las medidas extraordinarias d"
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-11",
+      "Artículo 11. Evolución del sistema de financiación. Suf"
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-12",
+      "Artículo 12. Tarifa autonómica del IRPF: Determinación "
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-19",
+      "Artículo 19. Transferencia del Fondo de Garantía: Entre"
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-20",
+      "Artículo 20. Fondo de Suficiencia Global: Determinación"
     ]
   ],
   "irrogase": [
@@ -2365,6 +2605,142 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-78",
       "Artículo 78."
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title6",
+      "art-107",
+      "Artículo 107. Incumplimiento del plazo para hacer la re"
+    ]
+  ],
+  "irun": [
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-17",
+      "Artículo 17 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-38",
+      "Artículo 38 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-117",
+      "Artículo 117."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-124",
+      "Artículo 124 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-127",
+      "Artículo 127."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-130",
+      "Artículo 130."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-148",
+      "Artículo 148."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-156",
+      "Artículo 156."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-179",
+      "Artículo 179."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-280",
+      "Artículo 280."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-413",
+      "Artículo 413."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-415",
+      "Artículo 415."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title7",
+      "art-427",
+      "Artículo 427."
+    ]
+  ],
+  "irnportacion": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-137",
+      "Artículo 137 (1). Regímenes especiales aplicables en la"
+    ]
+  ],
+  "irresponsabilidad": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-297",
+      "Artículo 297 (1)."
+    ]
+  ],
+  "irradiado": [
+    [
+      "BOE-A-2009-5489",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "irav": [
+    [
+      "BOE-A-1994-26003",
+      "title2",
+      "art-17",
+      "Artículo 17. Determinación de la renta."
+    ],
+    [
+      "BOE-A-1994-26003",
+      "title2",
+      "art-18",
+      "Artículo 18. Actualización de la renta."
     ]
   ]
 };

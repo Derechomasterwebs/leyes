@@ -22,5 +22,13 @@ window.BOE_SEARCH_SHARDS["sv"] = {
       "art-17",
       "Artículo 17. Documentación e información que debe acomp"
     ]
+  ],
+  "svod": [
+    [
+      "BOE-A-2026-23759",
+      "title2",
+      "art-8",
+      "Artículo 8. Cálculo de la audiencia de un servicio de c"
+    ]
   ]
 };

@@ -121,6 +121,12 @@ window.BOE_SEARCH_SHARDS["kw"] = {
       "title1",
       "art-8",
       "Artículo 8. Asignación extraordinaria de capacidad anua"
+    ],
+    [
+      "BOE-A-2005-19005",
+      "title1",
+      "articulo-octavo-creacion-de-la-entidad-publica-empresarial-e",
+      "Artículo octavo. Creación de la entidad pública empresa"
     ]
   ]
 };

@@ -255,6 +255,30 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General de Estrategia Industrial "
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title1",
+      "art-2",
+      "Artículo 2. De la aprobación de los estados de gastos e"
+    ],
+    [
+      "BOE-A-2026-18429",
+      "title1",
+      "art-5",
+      "Artículo 5. Entidad beneficiaria y colaboración institu"
+    ],
+    [
+      "BOE-A-2026-18429",
+      "title1",
+      "art-8",
+      "Artículo 8. Destinatarios finales y condiciones de eleg"
+    ],
+    [
+      "BOE-A-2026-20823",
+      "title4",
+      "art-17",
+      "Artículo 17. Aprobación de una línea de avales para la "
     ]
   ]
 };

@@ -915,6 +915,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title11",
       "art-275",
       "Artículo 275. Régimen patrimonial y financiero."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-228",
+      "Artículo 228."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-235",
+      "Artículo 235. De las operaciones de entrada en la zona "
     ]
   ],
   "labor": [
@@ -1301,6 +1313,120 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-23",
       "Artículo 23. Delegación de tareas de control oficial."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-142",
+      "Artículo 142."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-148",
+      "Artículo 148."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-149",
+      "Artículo 149."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-168",
+      "Artículo 168."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-234",
+      "Artículo 234. Disposiciones generales relativas a zonas"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title5",
+      "art-85",
+      "Artículo 85. De la administración del dominio público r"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title5",
+      "art-87",
+      "Artículo 87. Coordinación transfronteriza del espectro "
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title8",
+      "art-103",
+      "Artículo 103. Facultades de inspección."
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title8",
+      "art-50",
+      "Artículo 50. Infracciones por obstrucción a la labor in"
+    ],
+    [
+      "BOE-A-2023-5365",
+      "title1",
+      "art-12",
+      "Artículo 12. La Estrategia Española de Apoyo Activo al "
+    ],
+    [
+      "BOE-A-2023-5365",
+      "title3",
+      "art-36",
+      "Artículo 36. La medición de la mejora de la empleabilid"
+    ],
+    [
+      "BOE-A-2023-5365",
+      "title3",
+      "art-42",
+      "Artículo 42. El servicio público de intermediación labo"
+    ],
+    [
+      "BOE-A-2021-1193",
+      "title5",
+      "art-12",
+      "Artículo 12. Funciones del Patronato."
+    ],
+    [
+      "BOE-A-2021-1193",
+      "title5",
+      "art-20",
+      "Artículo 20. Comité asesor de la Fundación."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title3",
+      "art-49",
+      "Artículo 49. Limpieza y desinfección."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title5",
+      "art-81",
+      "Artículo 81. Obligaciones de la inspección."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title2",
+      "art-19",
+      "Artículo 19. Promoción de la Protección Animal y dotaci"
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title6",
+      "art-66",
+      "Artículo 66. Función inspectora."
+    ],
+    [
+      "BOE-A-2011-9280",
+      "title5",
+      "art-24",
+      "Artículo 24. Inspección y Control."
     ]
   ],
   "larga": [
@@ -1771,6 +1897,48 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-22",
       "Artículo 22. Contenido de la autorización."
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de Empleo Público, contratos y nomb"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-85",
+      "Artículo 85. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-86",
+      "Artículo 86. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa por la prestación de servicios y real"
+    ],
+    [
+      "BOE-A-2023-5365",
+      "title3",
+      "art-50",
+      "Artículo 50. Colectivos de atención prioritaria para la"
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title4",
+      "art-93",
+      "Artículo 93. Embargo de créditos, efectos, valores y de"
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title3",
+      "art-29",
+      "Artículo 29. Acceso con animales de compañía a medios d"
     ]
   ],
   "laborales": [
@@ -3757,6 +3925,30 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-293",
+      "Artículo 293."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-387",
+      "Artículo 387."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-407",
+      "Artículo 407."
+    ],
+    [
+      "BOE-A-2026-23763",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos específicos en la identificación"
     ]
   ],
   "lavado": [
@@ -3819,6 +4011,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-3",
       "Artículo 3. Formas de presentación, conservación y prep"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-219",
+      "Artículo 219 (1)."
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-86",
+      "Artículo 86. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2026-22081",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas de higiene personal y de protección"
     ]
   ],
   "laboratorios": [
@@ -4025,6 +4235,120 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-55",
       "Artículo 55. Mesa de coordinación de la calidad diferen"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-2026-22081",
+      "title2",
+      "art-5",
+      "Artículo 5. Evaluación y control del ambiente de trabaj"
+    ],
+    [
+      "BOE-A-2026-22081",
+      "title4",
+      "art-22",
+      "Artículo 22. Carácter del reconocimiento de la capacida"
+    ],
+    [
+      "BOE-A-2026-22081",
+      "title4",
+      "art-23",
+      "Artículo 23. Procedimiento para el reconocimiento de la"
+    ],
+    [
+      "BOE-A-2026-22081",
+      "title4",
+      "art-24",
+      "Artículo 24. Procedimiento para el reconocimiento de la"
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligación de comunicación."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title2",
+      "art-29",
+      "Artículo 29. Laboratorios nacionales de referencia."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title2",
+      "art-30",
+      "Artículo 30. Laboratorios oficiales de las comunidades "
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title2",
+      "art-31",
+      "Artículo 31. Carácter oficial de los análisis."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title2",
+      "art-32",
+      "Artículo 32. Laboratorios oficiales de la Administració"
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title2",
+      "art-33",
+      "Artículo 33. Condiciones mínimas de seguridad de los la"
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title2",
+      "art-34",
+      "Artículo 34. Registro nacional de laboratorios de sanid"
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title2",
+      "art-35",
+      "Artículo 35. Análisis en laboratorios de otro país."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title4",
+      "art-61",
+      "Artículo 61. Limitaciones."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title4",
+      "art-70",
+      "Artículo 70. Limitaciones."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title5",
+      "art-84",
+      "Artículo 84. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title5",
+      "art-85",
+      "Artículo 85. Infracciones muy graves."
     ]
   ],
   "laudo": [
@@ -4215,6 +4539,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-141",
       "Artículo 141. Sentencias y laudos firmes."
+    ],
+    [
+      "BOE-A-2026-24189",
+      "title1",
+      "art-3",
+      "Artículo 3. Compensación y absorción."
+    ],
+    [
+      "BOE-A-2026-3815",
+      "title1",
+      "art-3",
+      "Artículo 3. Compensación y absorción."
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title3",
+      "art-10",
+      "Artículo 10. Infracciones."
     ]
   ],
   "lactancia": [
@@ -4535,6 +4877,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-68",
       "Artículo 68. Cotización durante las situaciones de inca"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title8",
+      "art-122",
+      "Artículo 122. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title3",
+      "art-13",
+      "Artículo 13. Infracciones muy graves."
     ]
   ],
   "lactante": [
@@ -4609,6 +4963,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-18",
       "Artículo 18. Bonificaciones en la cotización de las per"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title8",
+      "art-122",
+      "Artículo 122. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2002-22544",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "laborables": [
@@ -4647,6 +5013,36 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-67",
       "Artículo 67. Admisión en el espacio controlado de prueb"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-77",
+      "Artículo 77."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-235",
+      "Artículo 235. De las operaciones de entrada en la zona "
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-382",
+      "Artículo 382."
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title2",
+      "art-13",
+      "Artículo 13. Ingresos en la Tesorería de la Dirección G"
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title2",
+      "art-19",
+      "Artículo 19. Procedimiento de ingreso a través de entid"
     ]
   ],
   "laborable": [
@@ -5269,6 +5665,174 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-42",
       "Artículo 42. Elementos, contenido y liquidación de la c"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-280",
+      "Artículo 280."
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title7",
+      "art-96",
+      "Artículo 96. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title7",
+      "art-99",
+      "Artículo 99. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title7",
+      "art-100",
+      "Artículo 100. Entregas a cuenta."
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title7",
+      "art-104",
+      "Artículo 104. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title7",
+      "art-113",
+      "Artículo 113. Otras compensaciones y subvenciones a las"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title8",
+      "art-122",
+      "Artículo 122. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2026-11848",
+      "title1",
+      "art-1",
+      "Artículo 1. Actualización de entregas a cuenta de Comun"
+    ],
+    [
+      "BOE-A-2026-11848",
+      "title1",
+      "art-2",
+      "Artículo 2. Actualización de las entregas a cuenta de l"
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-8",
+      "Artículo 8. Capacidad tributaria."
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-17",
+      "Artículo 17. Cesión del 58 por ciento de la recaudación"
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-20",
+      "Artículo 20. Fondo de Suficiencia Global: Determinación"
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title4",
+      "art-25",
+      "Artículo 25. Tributos cedidos"
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title4",
+      "art-26",
+      "Artículo 26. Rendimiento que se cede."
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title4",
+      "art-41",
+      "Artículo 41. Alcance de la cesión y punto de conexión e"
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title4",
+      "art-54",
+      "Artículo 54. Delegación de competencias."
+    ],
+    [
+      "BOE-A-1988-29622",
+      "title2",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1982-837",
+      "title2",
+      "articulo-trece",
+      "Artículo trece"
+    ],
+    [
+      "BOE-A-1982-837",
+      "title2",
+      "articulo-dieciocho",
+      "Artículo dieciocho"
+    ],
+    [
+      "BOE-A-2026-22079",
+      "title1",
+      "art-8",
+      "Artículo 8. Composición."
+    ],
+    [
+      "BOE-A-2026-22079",
+      "title1",
+      "art-9",
+      "Artículo 9. Grupos de trabajo especializados."
+    ],
+    [
+      "BOE-A-2026-22079",
+      "title2",
+      "art-27",
+      "Artículo 27. Composición de la Comisión de coordinación"
+    ],
+    [
+      "BOE-A-2026-22079",
+      "title2",
+      "art-28",
+      "Artículo 28. Grupos de trabajo especializados."
+    ],
+    [
+      "BOE-A-2005-19005",
+      "title1",
+      "articulo-decimoctavo-liberalizacion-de-la-distribucion-mayor",
+      "Artículo decimoctavo. Liberalización de la distribución"
+    ],
+    [
+      "BOE-A-2005-19005",
+      "title1",
+      "articulo-decimonoveno-modificacion-del-comercio-al-por-menor",
+      "Artículo decimonoveno. Modificación del comercio al por"
+    ],
+    [
+      "BOE-A-2005-19005",
+      "title1",
+      "articulo-vigesimo-segundo-destruccion-de-las-labores-de-taba",
+      "Artículo vigésimo segundo. Destrucción de las labores d"
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title2",
+      "art-23",
+      "Artículo 23. Repoblación de la explotación."
     ]
   ],
   "lateralmente": [
@@ -5321,6 +5885,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title3",
+      "art-9",
+      "Artículo 9. Competencias exclusivas."
     ]
   ],
   "laica": [
@@ -5453,6 +6023,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title8",
       "art-44",
       "Artículo 44. Régimen de contratación, encargos y encomi"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title1",
+      "art-12",
+      "Artículo 12. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2023-5365",
+      "title4",
+      "art-56",
+      "Artículo 56. Catálogo de servicios garantizados a perso"
     ]
   ],
   "laboratorio": [
@@ -5629,6 +6211,114 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas cautelares."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-137",
+      "Artículo 137 (1). Regímenes especiales aplicables en la"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-170",
+      "Artículo 170."
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title8",
+      "art-130",
+      "Artículo 130. Cálculo de los precios de las distintas u"
+    ],
+    [
+      "BOE-A-2026-22081",
+      "title2",
+      "art-5",
+      "Artículo 5. Evaluación y control del ambiente de trabaj"
+    ],
+    [
+      "BOE-A-2026-22081",
+      "title4",
+      "art-22",
+      "Artículo 22. Carácter del reconocimiento de la capacida"
+    ],
+    [
+      "BOE-A-2026-22081",
+      "title4",
+      "art-23",
+      "Artículo 23. Procedimiento para el reconocimiento de la"
+    ],
+    [
+      "BOE-A-2026-22081",
+      "title4",
+      "art-24",
+      "Artículo 24. Procedimiento para el reconocimiento de la"
+    ],
+    [
+      "BOE-A-2005-19005",
+      "title2",
+      "articulo-vigesimo-septimo-impulso-a-la-tramitacion-telematic",
+      "Artículo vigésimo séptimo. Impulso a la tramitación tel"
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title2",
+      "art-17",
+      "Artículo 17. Actuaciones inmediatas en caso de sospecha"
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title2",
+      "art-19",
+      "Artículo 19. Tratamientos y vacunaciones."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title2",
+      "art-29",
+      "Artículo 29. Laboratorios nacionales de referencia."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title2",
+      "art-32",
+      "Artículo 32. Laboratorios oficiales de la Administració"
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title2",
+      "art-35",
+      "Artículo 35. Análisis en laboratorios de otro país."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title4",
+      "art-66",
+      "Artículo 66. Reactivos biológicos de diagnóstico."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title5",
+      "art-79",
+      "Artículo 79. Actuaciones inspectoras."
     ]
   ],
   "lago": [
@@ -5691,6 +6381,30 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-65",
       "Artículo 65. Importaciones de bienes que se vinculen al"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-141",
+      "Artículo 141."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-156",
+      "Artículo 156."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-280",
+      "Artículo 280."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-281",
+      "Artículo 281."
     ]
   ],
   "laminas": [
@@ -5775,6 +6489,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-61",
       "Artículo 61. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-201",
+      "Artículo 201 (1). Puertos francos de las islas Canarias"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-203",
+      "Artículo 203 (1)."
     ]
   ],
   "lanzamientos": [
@@ -5907,6 +6633,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-72",
       "Artículo 72. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-85",
+      "Artículo 85. Tasa por reserva del dominio público radio"
     ]
   ],
   "laminados": [
@@ -6037,6 +6769,36 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-35",
       "Artículo 35. Deducción por actividades de investigación"
+    ],
+    [
+      "BOE-A-1995-6058",
+      "title1",
+      "art-3",
+      "Artículo 3. Contenido de la inscripción y acceso a la i"
+    ],
+    [
+      "BOE-A-1995-6058",
+      "title1",
+      "art-5",
+      "Artículo 5. Deber de inscripción."
+    ],
+    [
+      "BOE-A-1995-6058",
+      "title1",
+      "art-6",
+      "Artículo 6. Solicitud de inscripción en el Registro Esp"
+    ],
+    [
+      "BOE-A-2026-20823",
+      "title1",
+      "art-1",
+      "Artículo 1. Protección del mercado de la vivienda frent"
+    ],
+    [
+      "BOE-A-2026-20823",
+      "title1",
+      "art-2",
+      "Artículo 2. Suspensión de desahucios de personas vulner"
     ]
   ],
   "largas": [
@@ -6077,6 +6839,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-112",
       "Artículo 112. Relaciones civiles."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-138",
+      "Artículo 138."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title2",
+      "art-30",
+      "Artículo 30. Principios generales."
+    ],
+    [
+      "BOE-A-2002-22544",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones de cría en las explotaciones de"
     ]
   ],
   "lapso": [
@@ -6125,6 +6905,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title10",
       "art-117",
       "Artículo 117. Multas coercitivas y ejecución subsidiari"
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title5",
+      "art-103",
+      "Artículo 103. Multa coercitiva."
     ]
   ],
   "laboratoriales": [
@@ -6149,6 +6935,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-26",
       "Artículo 26. Superficie afecta y no afecta a una conces"
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title3",
+      "art-19",
+      "Artículo 19. Destinos no autorizados."
     ]
   ],
   "lazo": [
@@ -6165,6 +6957,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-17-bis",
       "Artículo 17 bis. Seguimiento de autorizaciones para las"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-141",
+      "Artículo 141."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-280",
+      "Artículo 280."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-298",
+      "Artículo 298."
     ]
   ],
   "laboreo": [
@@ -6259,6 +7069,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General de Inteligencia Económic"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title5",
+      "art-55",
+      "Artículo 55. Fondo de Cooperación para Agua y Saneamien"
     ]
   ],
   "lacteo": [
@@ -6301,6 +7117,54 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-33",
       "Artículo 33. Artes menores de anzuelo."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-59",
+      "Artículo 59."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-70",
+      "Artículo 70."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-165",
+      "Artículo 165."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-203",
+      "Artículo 203 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-204",
+      "Art. 204. Territorios francos de Ceuta y Melilla y depe"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-235",
+      "Artículo 235. De las operaciones de entrada en la zona "
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-236",
+      "Artículo 236. De las operaciones de salida de la zona f"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-262",
+      "Artículo 262. Formalidades aduaneras en cuanto a los bu"
     ]
   ],
   "largar": [
@@ -6351,6 +7215,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-24190",
+      "title3",
+      "art-11",
+      "Artículo 11. Servicio de acceso a internet de banda anc"
+    ],
+    [
+      "BOE-A-2026-22081",
+      "title2",
+      "art-17",
+      "Artículo 17. Vigilancia de la salud de las personas tra"
     ]
   ],
   "largometrajes": [
@@ -6371,6 +7247,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-32",
       "Artículo 32. Artistas en espectáculos públicos."
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title7",
+      "art-113",
+      "Artículo 113. Película cinematográfica."
     ]
   ],
   "lacustres": [
@@ -6485,6 +7373,226 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-8",
       "Artículo 8. Medidas de control y erradicación."
+    ]
+  ],
+  "lazaretos": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-56",
+      "Artículo 56."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title5",
+      "art-340",
+      "Artículo 340."
+    ]
+  ],
+  "lazareto": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-56",
+      "Artículo 56."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-235",
+      "Artículo 235. De las operaciones de entrada en la zona "
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-321",
+      "Artículo 321."
+    ]
+  ],
+  "lapiz": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-107",
+      "Artículo 107."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-235",
+      "Artículo 235. De las operaciones de entrada en la zona "
+    ]
+  ],
+  "lacre": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-123",
+      "Artículo 123."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-170",
+      "Artículo 170."
+    ]
+  ],
+  "lavadoras": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-133",
+      "Artículo 133."
+    ]
+  ],
+  "lavander": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-137",
+      "Artículo 137 (1). Regímenes especiales aplicables en la"
+    ]
+  ],
+  "labranza": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-141",
+      "Artículo 141."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-407",
+      "Artículo 407."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-410",
+      "Artículo 410."
+    ]
+  ],
+  "lanzadera": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-142",
+      "Artículo 142."
+    ]
+  ],
+  "lanar": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-156",
+      "Artículo 156."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-312",
+      "Artículo 312 (1)."
+    ]
+  ],
+  "lavandera": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-168",
+      "Artículo 168."
+    ]
+  ],
+  "lanas": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-219",
+      "Artículo 219 (1)."
+    ]
+  ],
+  "latin": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-280",
+      "Artículo 280."
+    ]
+  ],
+  "labradas": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-281",
+      "Artículo 281."
+    ]
+  ],
+  "lacradas": [
+    [
+      "BOE-A-1947-11795",
+      "title7",
+      "art-427",
+      "Artículo 427."
+    ]
+  ],
+  "laureada": [
+    [
+      "BOE-A-2022-22128",
+      "title3",
+      "art-31",
+      "Artículo 31. Recompensas, cruces, medallas y pensiones "
+    ]
+  ],
+  "lactacion": [
+    [
+      "BOE-A-2002-22544",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "lanzados": [
+    [
+      "BOE-A-1995-6058",
+      "title1",
+      "art-1",
+      "Artículo 1. Registro Español de Objetos Espaciales lanz"
+    ],
+    [
+      "BOE-A-1995-6058",
+      "title1",
+      "art-2",
+      "Artículo 2. Gestión del Registro Español."
+    ],
+    [
+      "BOE-A-1995-6058",
+      "title1",
+      "art-5",
+      "Artículo 5. Deber de inscripción."
+    ]
+  ],
+  "lada": [
+    [
+      "BOE-A-2003-8510",
+      "title2",
+      "art-17",
+      "Artículo 17. Actuaciones inmediatas en caso de sospecha"
+    ]
+  ],
+  "lavados": [
+    [
+      "BOE-A-2003-8510",
+      "title3",
+      "art-49",
+      "Artículo 49. Limpieza y desinfección."
+    ]
+  ],
+  "laboratorial": [
+    [
+      "BOE-A-2003-8510",
+      "title4",
+      "art-60",
+      "Artículo 60. Autorización de productos biológicos."
     ]
   ]
 };

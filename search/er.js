@@ -157,6 +157,114 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-16",
       "Artículo 16. Indemnizaciones."
+    ],
+    [
+      "BOE-A-2023-5365",
+      "title1",
+      "art-12",
+      "Artículo 12. La Estrategia Española de Apoyo Activo al "
+    ],
+    [
+      "BOE-A-1982-837",
+      "title2",
+      "articulo-veinte",
+      "Artículo veinte"
+    ],
+    [
+      "BOE-A-2023-24842",
+      "title1",
+      "art-19",
+      "Artículo 19. Ministerio de Igualdad."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines de la ley."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title2",
+      "art-18",
+      "Artículo 18. Confirmación y declaración oficial de la e"
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title2",
+      "art-25",
+      "Artículo 25. Programas nacionales de prevención, contro"
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title2",
+      "art-28",
+      "Artículo 28. Composición y funciones."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title2",
+      "art-29",
+      "Artículo 29. Laboratorios nacionales de referencia."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title2",
+      "art-31",
+      "Artículo 31. Carácter oficial de los análisis."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title3",
+      "art-42",
+      "Artículo 42. Extensión del programa sanitario de la agr"
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title3",
+      "art-57",
+      "Artículo 57. Requisitos."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title4",
+      "art-61",
+      "Artículo 61. Limitaciones."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title4",
+      "art-66",
+      "Artículo 66. Reactivos biológicos de diagnóstico."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title4",
+      "art-69",
+      "Artículo 69. Modificación de las autorizaciones y cláus"
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title4",
+      "art-70",
+      "Artículo 70. Limitaciones."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title5",
+      "art-84",
+      "Artículo 84. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title5",
+      "art-85",
+      "Artículo 85. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-9280",
+      "title1",
+      "art-4",
+      "Artículo 4. Loterías."
     ]
   ],
   "errores": [
@@ -591,6 +699,78 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title6",
       "art-204",
       "Artículo 204."
+    ],
+    [
+      "BOE-A-2026-24190",
+      "title3",
+      "art-11",
+      "Artículo 11. Servicio de acceso a internet de banda anc"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-89",
+      "Artículo 89."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-124",
+      "Artículo 124 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-297",
+      "Artículo 297 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title5",
+      "art-354",
+      "Artículo 354."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-65",
+      "Artículo 65. Derechos específicos de los usuarios final"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-68",
+      "Artículo 68. Transparencia, comparación de ofertas y pu"
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title6",
+      "art-109",
+      "Artículo 109. Revocación de actos y rectificación de er"
+    ],
+    [
+      "BOE-A-2026-22614",
+      "title3",
+      "art-12",
+      "Artículo 12. Actualizaciones de la Red Nacional."
+    ],
+    [
+      "BOE-A-2026-22081",
+      "title4",
+      "art-24",
+      "Artículo 24. Procedimiento para el reconocimiento de la"
+    ],
+    [
+      "BOE-A-2005-19005",
+      "title2",
+      "articulo-trigesimo-tercero-responsabilidad-por-errores-y-omi",
+      "Artículo trigésimo tercero. Responsabilidad por errores"
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title3",
+      "art-39",
+      "Artículo 39. Pago mediante efectos timbrados."
     ]
   ],
   "error": [
@@ -1079,6 +1259,90 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-103",
       "Artículo 103."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-103",
+      "Artículo 103."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-124",
+      "Artículo 124 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-241",
+      "Artículo 241. Del servicio postal en la zona franca."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-297",
+      "Artículo 297 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-305",
+      "Artículo 305 (1)."
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title6",
+      "art-115",
+      "Artículo 115. Interposición de recurso."
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title6",
+      "art-125",
+      "Artículo 125. Objeto y plazos."
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title3",
+      "art-62",
+      "Artículo 62. Efectos de la retirada de la proposición, "
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title4",
+      "art-84",
+      "Artículo 84. Rechazo de proposiciones."
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title4",
+      "art-73",
+      "Artículo 73. Suspensión del procedimiento de apremio."
+    ],
+    [
+      "BOE-A-2026-20823",
+      "title5",
+      "art-20",
+      "Artículo 20. Publicidad de los arrendamientos."
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title7",
+      "art-122",
+      "Artículo 122. Prohibiciones absolutas de determinadas c"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title7",
+      "art-124",
+      "Artículo 124. Protección de los menores frente a las co"
     ]
   ],
   "erosion": [
@@ -1233,6 +1497,24 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-31",
       "Artículo 31. Perspectivas de género e igualdad de trato"
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title3",
+      "art-9",
+      "Artículo 9. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title2",
+      "art-16",
+      "Artículo 16. Obligaciones de los particulares."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title2",
+      "art-16",
+      "Artículo 16. Plan Estatal de Protección Animal."
     ]
   ],
   "eran": [
@@ -1277,6 +1559,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-106",
       "Artículo 106. Medidas y acciones."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-70",
+      "Artículo 70."
     ]
   ],
   "erupciones": [
@@ -1335,6 +1623,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title10",
       "art-161",
       "Artículo 161. Definición, requisitos y procedimiento co"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-329",
+      "Artículo 329 (1)."
     ]
   ],
   "erroneas": [
@@ -1387,6 +1681,24 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-6",
       "Artículo 6. Competencias."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title8",
+      "art-107",
+      "Artículo 107. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title8",
+      "art-110",
+      "Artículo 110. Criterios para la determinación de la cua"
+    ],
+    [
+      "BOE-A-2021-3698",
+      "title3",
+      "art-21",
+      "Artículo 21. Revocación del derecho."
     ]
   ],
   "eruptivos": [
@@ -1433,6 +1745,30 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title5",
       "art-39",
       "Artículo 39. Manipulación de cotizaciones."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title2",
+      "art-5",
+      "Artículo 5.º"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-94",
+      "Artículo 94."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-335",
+      "Artículo 335 (1)."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title2",
+      "art-22",
+      "Artículo 22. Migración desde una infraestructura hereda"
     ]
   ],
   "erasmus": [
@@ -1525,6 +1861,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title5",
       "art-50",
       "Artículo 50. Infracciones del deber de colaboración con"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title5",
+      "art-341",
+      "Artículo 341."
     ]
   ],
   "erha": [
@@ -1547,6 +1889,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title7",
       "art-197-ter-2",
       "Artículo 197 terdecies. Requisitos de organización para"
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title5",
+      "art-83",
+      "Artículo 83. Infracciones leves."
     ]
   ],
   "erupcion": [
@@ -1611,6 +1959,14 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-15",
       "Artículo 15. Consideración de la erradicación de la pla"
+    ]
+  ],
+  "erandio": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-293",
+      "Artículo 293."
     ]
   ]
 };

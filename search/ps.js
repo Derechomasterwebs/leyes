@@ -97,6 +97,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-25",
       "Artículo 25. Atribuciones de los inspectores."
+    ],
+    [
+      "BOE-A-1982-837",
+      "title2",
+      "articulo-diecinueve",
+      "Artículo diecinueve"
     ]
   ],
   "psicologicos": [
@@ -117,6 +123,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-31",
       "Artículo 31. Seguimiento de la salud."
+    ],
+    [
+      "BOE-A-2026-23760",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title3",
+      "art-25",
+      "Artículo 25. Prohibiciones generales con respecto a los"
     ]
   ],
   "psicologica": [
@@ -167,6 +185,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2025-76",
+      "title2",
+      "art-9",
+      "Artículo 9. Confidencialidad y protección de datos."
+    ],
+    [
+      "BOE-A-2026-23760",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación del Defensor/a de Víctimas de Acci"
+    ],
+    [
+      "BOE-A-2026-23760",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "psiquiatricos": [
@@ -285,6 +321,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-35",
       "Artículo 35. Cese."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title7",
+      "art-78",
+      "Artículo 78. Graduación de las sanciones."
     ]
   ],
   "psicologos": [
@@ -447,6 +489,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-11",
       "Artículo 11. El Comisionado de Salud Mental."
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title5",
+      "art-67",
+      "Artículo 67. Solicitudes de iniciación en los procedimi"
     ]
   ],
   "psiquicamente": [
@@ -711,6 +759,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-22",
       "Artículo 22. Programación de la oferta."
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title3",
+      "art-12",
+      "Artículo 12. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title3",
+      "art-13",
+      "Artículo 13. Infracciones muy graves."
     ]
   ],
   "psiquiatrico": [
@@ -731,6 +791,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-12",
       "Artículo 12. Derecho a la atención integral."
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title7",
+      "art-107",
+      "Artículo 107. Determinación de las entregas a cuenta."
     ]
   ],
   "psicosocial": [
@@ -751,6 +817,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-12",
       "Artículo 12. Derecho a la atención integral."
+    ],
+    [
+      "BOE-A-2013-13811",
+      "title2",
+      "art-6",
+      "Artículo 6. Intensidad del servicio de promoción de la "
     ]
   ],
   "psicofisico": [
@@ -839,6 +911,14 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-11",
       "Artículo 11. El Comisionado de Salud Mental."
+    ]
+  ],
+  "psa": [
+    [
+      "BOE-A-2022-22128",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
     ]
   ]
 };

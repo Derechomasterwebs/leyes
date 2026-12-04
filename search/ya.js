@@ -169,6 +169,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title2",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2023-5365",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos de la política de empleo."
     ]
   ],
   "yacentes": [
@@ -239,6 +245,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title15",
       "art-569",
       "Artículo 569. Concurso voluntario y concurso necesario "
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title5",
+      "art-127",
+      "Artículo 127. Procedimiento de recaudación frente a los"
     ]
   ],
   "yacimiento": [
@@ -283,6 +295,14 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title7",
       "art-96",
       "Artículo 96. Factor de agotamiento: requisitos."
+    ]
+  ],
+  "yacijas": [
+    [
+      "BOE-A-2003-8510",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

@@ -31,6 +31,24 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title2",
       "art-9",
       "Artículo 9. Flota civil y plataformas fijas."
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title3",
+      "art-25",
+      "Artículo 25. Grupos y subgrupos en la clasificación de "
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title3",
+      "art-28",
+      "Artículo 28. Clasificación en grupos."
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title3",
+      "art-35",
+      "Artículo 35. Clasificación directa e indirecta en subgr"
     ]
   ],
   "olite": [
@@ -147,6 +165,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title3",
       "art-3",
       "Artículo 3. Formas de presentación, conservación y prep"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-68",
+      "Artículo 68 (1)."
     ]
   ],
   "olimpicas": [
@@ -199,6 +223,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title2",
       "art-4",
       "Artículo 4. Exención de las ayudas a los deportistas de"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title8",
+      "art-146",
+      "Artículo 146. Catálogo de acontecimientos de interés ge"
     ]
   ],
   "olimpiadas": [
@@ -233,6 +263,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title3",
       "art-64",
       "Artículo 64. Odorización del gas natural."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-206",
+      "Artículo 206."
     ]
   ],
   "olimpica": [
@@ -271,6 +307,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-335",
+      "Artículo 335 (1)."
     ]
   ],
   "oleoducto": [
@@ -295,6 +337,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title3",
       "art-53",
       "Artículo 53. Control de requisitos adicionales sobre el"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-219",
+      "Artículo 219 (1)."
     ]
   ],
   "olografa": [
@@ -311,6 +359,36 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title4",
       "art-23",
       "Artículo 23. Régimen sancionador en materia de comercia"
+    ]
+  ],
+  "olvidar": [
+    [
+      "BOE-A-2022-10757",
+      "title2",
+      "art-18",
+      "Artículo 18. Obligaciones específicas aplicables a los "
+    ]
+  ],
+  "olivenza": [
+    [
+      "BOE-A-2025-11069",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-11069",
+      "title1",
+      "art-6",
+      "Artículo 6. Determinación de agrupación de partidos jud"
+    ]
+  ],
+  "olot": [
+    [
+      "BOE-A-2026-14879",
+      "title1",
+      "art-1",
+      "Artículo 1. Ampliación de la plantilla orgánica del Min"
     ]
   ]
 };

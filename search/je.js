@@ -325,6 +325,582 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-8",
       "Artículo 8. La Subsecretaría de Ciencia, Innovación y U"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title2",
+      "art-3-2",
+      "Artículo 3.º"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title2",
+      "art-5",
+      "Artículo 5.º"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-17",
+      "Artículo 17 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-22",
+      "Artículo 22 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-36",
+      "Artículo 36 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-37",
+      "Artículo 37 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-39",
+      "Artículo 39 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-56",
+      "Artículo 56."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-59",
+      "Artículo 59."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-68",
+      "Artículo 68 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-73",
+      "Artículo 73."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-75",
+      "Artículo 75."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-76",
+      "Artículo 76."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-80",
+      "Artículo 80."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-81",
+      "Artículo 81 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-85",
+      "Artículo 85."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-86",
+      "Artículo 86."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-92",
+      "Artículo 92."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-106",
+      "Artículo 106 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-110",
+      "Artículo 110."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-112",
+      "Artículo 112."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-114",
+      "Artículo 114."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-115",
+      "Artículo 115 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-117",
+      "Artículo 117."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-118",
+      "Artículo 118."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-122",
+      "Artículo 122."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-123",
+      "Artículo 123."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-124",
+      "Artículo 124 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-126",
+      "Artículo 126."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-128",
+      "Artículo 128 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-131",
+      "Artículo 131."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-132",
+      "Artículo 132 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-141",
+      "Artículo 141."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-144",
+      "Artículo 144."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-159",
+      "Artículo 159."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-162",
+      "Artículo 162."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-166",
+      "Artículo 166."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-169",
+      "Artículo 169."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-185",
+      "Artículo 185."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-186",
+      "Artículo 186."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-188",
+      "Artículo 188."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-190",
+      "Artículo 190."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-191",
+      "Artículo 191."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-196",
+      "Artículo 196."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-203",
+      "Artículo 203 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-211",
+      "Artículo 211."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-216",
+      "Artículo 216."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-222",
+      "Artículo 222."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-228",
+      "Artículo 228."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-230",
+      "Artículo 230."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-232",
+      "Artículo 232."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-234",
+      "Artículo 234. Disposiciones generales relativas a zonas"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-235",
+      "Artículo 235. De las operaciones de entrada en la zona "
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-236",
+      "Artículo 236. De las operaciones de salida de la zona f"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-237",
+      "Artículo 237. Del tránsito, en relación con la zona fra"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-238",
+      "Artículo 238. Otras operaciones especiales en la zona f"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-239",
+      "Artículo 239. De las averías en el régimen de zona fran"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-240",
+      "Artículo 240. Del abandono y venta de géneros en zona f"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-241",
+      "Artículo 241. Del servicio postal en la zona franca."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-242",
+      "Artículo 242. De las mercancías intervenidas en régimen"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-244",
+      "Artículo 244. De las faltas reglamentarias en zona fran"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-246",
+      "Artículo 246."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-248",
+      "Artículo 248."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-284",
+      "Artículo 284."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-290",
+      "Artículo 290."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-295",
+      "Artículo 295 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-297",
+      "Artículo 297 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-298",
+      "Artículo 298."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-302",
+      "Artículo 302 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-309",
+      "Artículo 309."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-311",
+      "Artículo 311 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-319",
+      "Artículo 319."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-327",
+      "Artículo 327."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-334",
+      "Artículo 334."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title5",
+      "art-338",
+      "Artículo 338."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title5",
+      "art-340",
+      "Artículo 340."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title5",
+      "art-348",
+      "Artículo 348."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-387",
+      "Artículo 387."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-388",
+      "Artículo 388."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-391",
+      "Artículo 391."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-407",
+      "Artículo 407."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-409",
+      "Artículo 409."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-411",
+      "Artículo 411."
     ]
   ],
   "jerarquia": [
@@ -579,6 +1155,36 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title5",
       "art-133",
       "Artículo 133."
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title4",
+      "art-37",
+      "Artículo 37. Inderogabilidad singular."
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title7",
+      "art-128",
+      "Artículo 128. Potestad reglamentaria."
+    ],
+    [
+      "BOE-A-1982-15031",
+      "title3",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-1982-15031",
+      "title6",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "jerarquica": [
@@ -713,6 +1319,36 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title5",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-1982-837",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo"
+    ],
+    [
+      "BOE-A-1982-837",
+      "title3",
+      "articulo-cuarenta-y-cinco",
+      "Artículo cuarenta y cinco."
+    ],
+    [
+      "BOE-A-1982-837",
+      "title3",
+      "articulo-cuarenta-y-ocho",
+      "Artículo cuarenta y ocho"
+    ],
+    [
+      "BOE-A-1982-837",
+      "title3",
+      "articulo-cincuenta-y-ocho",
+      "Artículo cincuenta y ocho"
+    ],
+    [
+      "BOE-A-1982-15031",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "jerarquicamente": [
@@ -841,6 +1477,24 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title4",
+      "art-39",
+      "Artículo 39. Efectos."
+    ],
+    [
+      "BOE-A-1982-837",
+      "title2",
+      "articulo-veintidos",
+      "Artículo veintidós"
+    ],
+    [
+      "BOE-A-1982-837",
+      "title3",
+      "articulo-treinta-y-dos",
+      "Artículo treinta y dos"
     ]
   ],
   "jerarquico": [
@@ -987,6 +1641,96 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-88",
       "Artículo 88."
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title3",
+      "art-21",
+      "Artículo 21. Obligación de resolver."
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title3",
+      "art-22",
+      "Artículo 22. Suspensión del plazo máximo para resolver."
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title3",
+      "art-23",
+      "Artículo 23. Ampliación del plazo máximo para resolver "
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title4",
+      "art-52",
+      "Artículo 52. Convalidación."
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title5",
+      "art-60",
+      "Artículo 60. Inicio del procedimiento como consecuencia"
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title6",
+      "art-114",
+      "Artículo 114. Fin de la vía administrativa."
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title6",
+      "art-121",
+      "Artículo 121. Objeto."
+    ],
+    [
+      "BOE-A-1982-837",
+      "title2",
+      "articulo-veintitres",
+      "Artículo veintitrés"
+    ],
+    [
+      "BOE-A-1982-837",
+      "title2",
+      "articulo-veinticuatro",
+      "Artículo veinticuatro"
+    ],
+    [
+      "BOE-A-1982-837",
+      "title2",
+      "articulo-veinticinco",
+      "Artículo veinticinco"
+    ],
+    [
+      "BOE-A-1982-837",
+      "title2",
+      "articulo-veintiocho",
+      "Artículo veintiocho"
+    ],
+    [
+      "BOE-A-1982-837",
+      "title3",
+      "articulo-cincuenta-y-seis",
+      "Artículo cincuenta y seis"
+    ],
+    [
+      "BOE-A-1982-837",
+      "title3",
+      "articulo-cincuenta-y-siete",
+      "Artículo cincuenta y siete"
+    ],
+    [
+      "BOE-A-1982-837",
+      "title3",
+      "articulo-sesenta-y-tres",
+      "Artículo sesenta y tres"
+    ],
+    [
+      "BOE-A-1982-837",
+      "title3",
+      "articulo-sesenta-y-cuatro",
+      "Artículo sesenta y cuatro"
     ]
   ],
   "jefatura": [
@@ -1403,6 +2147,54 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-9",
       "Artículo 9. Subsecretaría de Industria y Turismo."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title2",
+      "art-3-2",
+      "Artículo 3.º"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-17",
+      "Artículo 17 (1)."
+    ],
+    [
+      "BOE-A-1988-29622",
+      "title2",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1982-837",
+      "title2",
+      "articulo-diecisiete",
+      "Artículo diecisiete"
+    ],
+    [
+      "BOE-A-1982-837",
+      "title2",
+      "articulo-veintidos",
+      "Artículo veintidós"
+    ],
+    [
+      "BOE-A-1982-837",
+      "title2",
+      "articulo-veinticuatro",
+      "Artículo veinticuatro"
+    ],
+    [
+      "BOE-A-1982-837",
+      "title3",
+      "articulo-cuarenta-y-uno",
+      "Artículo cuarenta y uno"
+    ],
+    [
+      "BOE-A-1982-837",
+      "title3",
+      "articulo-sesenta-y-seis",
+      "Artículo sesenta y seis"
     ]
   ],
   "jefes": [
@@ -1549,6 +2341,324 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-32",
       "Artículo 32. Artistas en espectáculos públicos."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-22",
+      "Artículo 22 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-39",
+      "Artículo 39 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-44",
+      "Artículo 44 (1) ."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-81",
+      "Artículo 81 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-110",
+      "Artículo 110."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-111",
+      "Artículo 111."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-115",
+      "Artículo 115 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-120",
+      "Artículo 120."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-123",
+      "Artículo 123."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-124",
+      "Artículo 124 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-127",
+      "Artículo 127."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-177",
+      "Artículo 177."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-188",
+      "Artículo 188."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-240",
+      "Artículo 240. Del abandono y venta de géneros en zona f"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-244",
+      "Artículo 244. De las faltas reglamentarias en zona fran"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-247",
+      "Artículo 247."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-256",
+      "Artículo 256 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-280",
+      "Artículo 280."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-302",
+      "Artículo 302 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-303",
+      "Artículo 303 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-306",
+      "Artículo 306 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-390",
+      "Artículo 390."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-409",
+      "Artículo 409."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-412",
+      "Artículo 412."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title7",
+      "art-427",
+      "Artículo 427."
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-1982-837",
+      "title2",
+      "articulo-catorce",
+      "Artículo catorce"
+    ],
+    [
+      "BOE-A-1982-837",
+      "title2",
+      "articulo-dieciocho",
+      "Artículo dieciocho"
+    ],
+    [
+      "BOE-A-1982-837",
+      "title2",
+      "articulo-diecinueve",
+      "Artículo diecinueve"
+    ],
+    [
+      "BOE-A-1982-837",
+      "title2",
+      "articulo-veinte",
+      "Artículo veinte"
+    ],
+    [
+      "BOE-A-1982-837",
+      "title2",
+      "articulo-veintiuno",
+      "Artículo veintiuno"
+    ],
+    [
+      "BOE-A-1982-837",
+      "title2",
+      "articulo-veintidos",
+      "Artículo veintidós"
+    ],
+    [
+      "BOE-A-1982-837",
+      "title2",
+      "articulo-veinticuatro",
+      "Artículo veinticuatro"
+    ],
+    [
+      "BOE-A-1982-837",
+      "title2",
+      "articulo-veinticinco",
+      "Artículo veinticinco"
+    ],
+    [
+      "BOE-A-1982-837",
+      "title3",
+      "articulo-treinta-y-cinco",
+      "Artículo treinta y cinco"
+    ],
+    [
+      "BOE-A-1982-837",
+      "title3",
+      "articulo-treinta-y-seis",
+      "Artículo treinta y seis"
+    ],
+    [
+      "BOE-A-1982-837",
+      "title3",
+      "articulo-cuarenta-y-uno",
+      "Artículo cuarenta y uno"
+    ],
+    [
+      "BOE-A-1982-837",
+      "title3",
+      "articulo-cuarenta-y-cinco",
+      "Artículo cuarenta y cinco."
+    ],
+    [
+      "BOE-A-1982-837",
+      "title3",
+      "articulo-cincuenta-y-ocho",
+      "Artículo cincuenta y ocho"
+    ],
+    [
+      "BOE-A-1982-837",
+      "title3",
+      "articulo-sesenta-y-cuatro",
+      "Artículo sesenta y cuatro"
+    ],
+    [
+      "BOE-A-1982-837",
+      "title4",
+      "articulo-setenta-y-uno",
+      "Artículo setenta y uno"
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title4",
+      "art-80",
+      "Artículo 80. Forma de presentación de la documentación."
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title4",
+      "art-83",
+      "Artículo 83. Apertura de las proposiciones."
     ]
   ],
   "jerarquicos": [
@@ -1653,6 +2763,42 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title7",
       "articulo-doscientos-ocho",
       "Artículo doscientos ocho."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-1982-837",
+      "title2",
+      "articulo-veintidos",
+      "Artículo veintidós"
+    ],
+    [
+      "BOE-A-1982-837",
+      "title2",
+      "articulo-veinticuatro",
+      "Artículo veinticuatro"
+    ],
+    [
+      "BOE-A-1982-837",
+      "title3",
+      "articulo-cuarenta-y-nueve",
+      "Artículo cuarenta y nueve"
+    ],
+    [
+      "BOE-A-1982-837",
+      "title3",
+      "articulo-cincuenta-y-cinco",
+      "Artículo cincuenta y cinco"
+    ],
+    [
+      "BOE-A-1982-837",
+      "title3",
+      "articulo-sesenta-y-cuatro",
+      "Artículo sesenta y cuatro"
     ]
   ],
   "jefa": [
@@ -1667,6 +2813,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title6",
       "art-143",
       "Artículo 143. El Presidente del Tribunal Superior de Ju"
+    ],
+    [
+      "BOE-A-1982-837",
+      "title2",
+      "articulo-catorce",
+      "Artículo catorce"
     ]
   ],
   "jergas": [
@@ -1703,6 +2855,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-22",
       "Artículo 22. Elementos patrimoniales afectos a una acti"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-82",
+      "Artículo 82. Armonización de la normativa del Impuesto "
     ]
   ],
   "jefaturas": [
@@ -1771,6 +2929,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-28",
       "Artículo 28. El Comité de Partes Interesadas."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title5",
+      "art-338-bis",
+      "Artículo 338 bis."
     ]
   ],
   "jerez": [
@@ -1815,6 +2979,36 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title6",
       "art-89",
       "Artículo 89. Importe."
+    ],
+    [
+      "BOE-A-2026-24003",
+      "title1",
+      "art-1",
+      "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2025-11069",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-11069",
+      "title1",
+      "art-4",
+      "Artículo 4. Transformación de plazas de Sección de Inst"
+    ],
+    [
+      "BOE-A-2025-11069",
+      "title1",
+      "art-6",
+      "Artículo 6. Determinación de agrupación de partidos jud"
+    ],
+    [
+      "BOE-A-2026-14879",
+      "title1",
+      "art-1",
+      "Artículo 1. Ampliación de la plantilla orgánica del Min"
     ]
   ],
   "jerarquizados": [
@@ -1831,6 +3025,30 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-6",
       "Artículo 6. Alcance de la compatibilidad entre las boni"
+    ]
+  ],
+  "jerusalen": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-119",
+      "Artículo 119."
+    ]
+  ],
+  "jerarquicas": [
+    [
+      "BOE-A-2015-10565",
+      "title6",
+      "art-112",
+      "Artículo 112. Objeto y clases."
+    ]
+  ],
+  "jeringuillas": [
+    [
+      "BOE-A-2003-8510",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

@@ -903,6 +903,78 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-44",
       "Artículo 44."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-48",
+      "Artículo 48. Estudios geográficos."
+    ],
+    [
+      "BOE-A-2026-22614",
+      "title2",
+      "art-7",
+      "Artículo 7. Objetivos de la Red Nacional."
+    ],
+    [
+      "BOE-A-2026-22614",
+      "title4",
+      "art-14",
+      "Artículo 14. Objetivos del Programa de Acción de la Red"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-85",
+      "Artículo 85. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title2",
+      "art-1",
+      "Artículo 1. Comunidad Autónoma de Extremadura."
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios rectores de los poderes públicos"
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title3",
+      "art-9",
+      "Artículo 9. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title8",
+      "art-74",
+      "Artículo 74. Planificación económica."
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title8",
+      "art-86",
+      "Artículo 86. Principios generales de la financiación au"
+    ],
+    [
+      "BOE-A-1982-15031",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2023-24842",
+      "title1",
+      "art-10",
+      "Artículo 10. Ministerio de Agricultura, Pesca y Aliment"
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title4",
+      "art-65",
+      "Artículo 65. Autorización de productos zoosanitarios."
     ]
   ],
   "ruta": [
@@ -983,6 +1055,132 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-55",
+      "Artículo 55 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-62",
+      "Articulo 62 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-68",
+      "Artículo 68 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-85",
+      "Artículo 85."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-96",
+      "Artículo 96."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-115",
+      "Artículo 115 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-117",
+      "Artículo 117."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-123",
+      "Artículo 123."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-124",
+      "Artículo 124 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-130",
+      "Artículo 130."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-180",
+      "Artículo 180."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-181",
+      "Artículo 181."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-182",
+      "Artículo 182."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-191",
+      "Artículo 191."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-235",
+      "Artículo 235. De las operaciones de entrada en la zona "
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-241",
+      "Artículo 241. Del servicio postal en la zona franca."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-252",
+      "Artículo 252."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-297",
+      "Artículo 297 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title5",
+      "art-342",
+      "Artículo 342 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-407",
+      "Artículo 407."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-413",
+      "Artículo 413."
     ]
   ],
   "ruct": [
@@ -1083,6 +1281,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-13",
       "Artículo 13. Atribuciones."
+    ],
+    [
+      "BOE-A-1997-24617",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencia de los Vocales."
     ]
   ],
   "rubrica": [
@@ -1175,6 +1379,30 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-32",
       "Artículo 32. Modificación del Real Decreto-ley 24/2020,"
+    ],
+    [
+      "BOE-A-2025-76",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley Orgánica 6/1985, de "
+    ],
+    [
+      "BOE-A-2025-76",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la Ley de Enjuiciamiento C"
+    ],
+    [
+      "BOE-A-2025-76",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 1/2000, de 7 de ene"
+    ],
+    [
+      "BOE-A-2025-76",
+      "title2",
+      "art-24",
+      "Artículo 24. Modificación de la Ley 36/2011, de 10 de o"
     ]
   ],
   "rurales": [
@@ -1459,6 +1687,36 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-196",
       "Artículo 196."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-69",
+      "Artículo 69. Calidad de servicio."
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-85",
+      "Artículo 85. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2023-5365",
+      "title3",
+      "art-53",
+      "Artículo 53. Personas demandantes de servicios de emple"
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios rectores de los poderes públicos"
+    ],
+    [
+      "BOE-A-2013-13811",
+      "title2",
+      "art-7",
+      "Artículo 7. Intensidad del servicio de teleasistencia."
     ]
   ],
   "rustico": [
@@ -1565,6 +1823,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2025-76",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisito de procedibilidad."
+    ],
+    [
+      "BOE-A-1994-26003",
+      "title2",
+      "art-28",
+      "Artículo 28. Extinción del arrendamiento."
     ]
   ],
   "ruptura": [
@@ -1609,6 +1879,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-8",
       "Artículo 8. Atención al pago de alimentos en situacione"
+    ],
+    [
+      "BOE-A-2005-19005",
+      "title2",
+      "articulo-vigesimo-septimo-impulso-a-la-tramitacion-telematic",
+      "Artículo vigésimo séptimo. Impulso a la tramitación tel"
     ]
   ],
   "ruinosas": [
@@ -1837,6 +2113,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title7",
+      "art-99",
+      "Artículo 99. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-1994-26003",
+      "title1",
+      "art-5",
+      "Artículo 5. Arrendamientos excluidos."
     ]
   ],
   "ruedas": [
@@ -1893,6 +2181,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-28",
       "Artículo 28. Medidas para garantizar la accesibilidad a"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-180",
+      "Artículo 180."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-280",
+      "Artículo 280."
     ]
   ],
   "rubi": [
@@ -1907,6 +2207,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title10",
       "art-59",
       "Artículo 59. Requisitos de aplicación."
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-82",
+      "Artículo 82. Armonización de la normativa del Impuesto "
     ]
   ],
   "ruego": [
@@ -1939,6 +2245,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-de-enjuiciamiento-ci",
       "Artículo primero. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-55",
+      "Artículo 55 (1)."
     ]
   ],
   "rubricado": [
@@ -1953,6 +2265,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-199",
       "Artículo 199. Voto de Magistrados impedidos después de "
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-387",
+      "Artículo 387."
     ]
   ],
   "ruido": [
@@ -2085,6 +2403,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-78",
       "Artículo 78. Naturaleza y hecho imponible."
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title4",
+      "art-83",
+      "Artículo 83. Embargos de bienes inmuebles y de derechos"
     ]
   ],
   "ruinas": [
@@ -2125,6 +2449,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen económico."
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title3",
+      "art-39",
+      "Artículo 39. Pago mediante efectos timbrados."
     ]
   ],
   "ruidos": [
@@ -2251,6 +2581,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos de la solicitud de prestación de"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-250",
+      "Artículo 250."
     ]
   ],
   "ruinoso": [
@@ -2279,6 +2615,30 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-9",
       "Artículo 9. Estructura del registro."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-300",
+      "Artículo 300 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-301",
+      "Artículo 301 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-303",
+      "Artículo 303 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-305",
+      "Artículo 305 (1)."
     ]
   ],
   "rubricaran": [
@@ -2287,6 +2647,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-387",
+      "Artículo 387."
     ]
   ],
   "rubricada": [
@@ -2377,6 +2743,54 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-8",
       "Artículo 8. Acreditación del tiempo de desempeño de la "
+    ]
+  ],
+  "rubricandolos": [
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-26",
+      "Artículo 26."
+    ]
+  ],
+  "rubricando": [
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-40",
+      "Artículo 40."
+    ]
+  ],
+  "rugosa": [
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-75",
+      "Artículo 75. Armonización de la normativa del Impuesto "
+    ]
+  ],
+  "ruminal": [
+    [
+      "BOE-A-2026-23763",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos generales para la identificación"
+    ]
+  ],
+  "rumiantes": [
+    [
+      "BOE-A-2003-8510",
+      "title6",
+      "art-99",
+      "Artículo 99. Hecho imponible y cuantías."
+    ]
+  ],
+  "ruleta": [
+    [
+      "BOE-A-2011-9280",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

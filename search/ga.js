@@ -1961,6 +1961,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-67",
       "Artículo 67. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title3",
+      "art-25",
+      "Artículo 25. Grupos y subgrupos en la clasificación de "
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title3",
+      "art-28",
+      "Artículo 28. Clasificación en grupos."
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title3",
+      "art-35",
+      "Artículo 35. Clasificación directa e indirecta en subgr"
     ]
   ],
   "ganancias": [
@@ -2785,6 +2803,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-6",
       "Artículo 6. Competencias."
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title4",
+      "art-42",
+      "Artículo 42. Reconocimiento de complementos por mínimos"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title4",
+      "art-43",
+      "Artículo 43. Reconocimiento de los complementos por mín"
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title4",
+      "art-28",
+      "Artículo 28. Residencia habitual de las personas física"
     ]
   ],
   "gastos": [
@@ -5691,6 +5727,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-95",
       "Artículo 95. Exploración, investigación y explotación d"
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title3",
+      "art-25",
+      "Artículo 25. Grupos y subgrupos en la clasificación de "
     ]
   ],
   "garantizan": [
@@ -5861,6 +5903,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title17",
       "art-317",
       "Artículo 317. Procedimiento."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-229",
+      "Artículo 229."
+    ],
+    [
+      "BOE-A-2012-5730",
+      "title4",
+      "art-23",
+      "Artículo 23. Tramitación y seguimiento de los planes ec"
+    ],
+    [
+      "BOE-A-2020-12215",
+      "title3",
+      "art-9",
+      "Artículo 9. Valoración de puestos de trabajo en los con"
     ]
   ],
   "garantizara": [
@@ -8243,6 +8303,90 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2026-24190",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones específicas del operador desi"
+    ],
+    [
+      "BOE-A-2026-24190",
+      "title3",
+      "art-21",
+      "Artículo 21. Necesidad de designación de operador para "
+    ],
+    [
+      "BOE-A-2026-24190",
+      "title3",
+      "art-26",
+      "Artículo 26. Coste neto de las obligaciones de prestar "
+    ],
+    [
+      "BOE-A-2026-24190",
+      "title3",
+      "art-27",
+      "Artículo 27. Coste neto de las obligaciones de prestar "
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-203",
+      "Artículo 203 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-211",
+      "Artículo 211."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-40",
+      "Artículo 40. Designación de los operadores encargados d"
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title3",
+      "art-27",
+      "Artículo 27. Validez y eficacia de las copias realizada"
+    ],
+    [
+      "BOE-A-2025-76",
+      "title2",
+      "art-8",
+      "Artículo 8. Actuaciones desarrolladas por medios telemá"
+    ],
+    [
+      "BOE-A-1982-837",
+      "title2",
+      "articulo-veinte",
+      "Artículo veinte"
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title3",
+      "art-56",
+      "Artículo 56. Garantía constituida mediante aval."
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title3",
+      "art-48",
+      "Artículo 48. Garantías en aplazamientos y fraccionamien"
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title4",
+      "art-74",
+      "Artículo 74. Ejecución de garantías."
+    ],
+    [
+      "BOE-A-2026-20823",
+      "title4",
+      "art-18",
+      "Artículo 18. Régimen de cobranza."
     ]
   ],
   "garantizaran": [
@@ -9315,6 +9459,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-40",
       "Artículo 40. Registro administrativo."
+    ],
+    [
+      "BOE-A-2023-5365",
+      "title1",
+      "art-16",
+      "Artículo 16. Tratamiento de datos."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title2",
+      "art-5",
+      "Artículo 5. Consejo Estatal de Protección Animal."
     ]
   ],
   "garantizando": [
@@ -10615,6 +10771,48 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2026-22614",
+      "title2",
+      "art-7",
+      "Artículo 7. Objetivos de la Red Nacional."
+    ],
+    [
+      "BOE-A-2026-23763",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title2",
+      "art-16",
+      "Artículo 16. Obligaciones de los particulares."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title2",
+      "art-17",
+      "Artículo 17. Actuaciones inmediatas en caso de sospecha"
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title3",
+      "art-39",
+      "Artículo 39. Sistema nacional de identificación animal."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title3",
+      "art-54",
+      "Artículo 54. Requisitos de autorización de los certámen"
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title4",
+      "art-62",
+      "Artículo 62. Dispensación y distribución de medicamento"
     ]
   ],
   "ganadera": [
@@ -10725,6 +10923,42 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-20",
       "Artículo 20. Estándar de excelencia social y territoria"
+    ],
+    [
+      "BOE-A-2026-23763",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title3",
+      "art-36",
+      "Artículo 36. Condiciones sanitarias básicas."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title3",
+      "art-40",
+      "Artículo 40. Requisitos de autorización."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title3",
+      "art-42",
+      "Artículo 42. Extensión del programa sanitario de la agr"
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title3",
+      "art-43",
+      "Artículo 43. Ayudas públicas."
     ]
   ],
   "ganado": [
@@ -10895,6 +11129,138 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-41",
       "Artículo 41."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-141",
+      "Artículo 141."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-156",
+      "Artículo 156."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-183",
+      "Artículo 183."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-297",
+      "Artículo 297 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-312",
+      "Artículo 312 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title5",
+      "art-354",
+      "Artículo 354."
+    ],
+    [
+      "BOE-A-2026-23763",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de los particulares."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas sanitarias de salvaguardia."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title2",
+      "art-16-bis",
+      "Artículo 16 bis. Actuaciones sanitarias en especies cin"
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title2",
+      "art-17",
+      "Artículo 17. Actuaciones inmediatas en caso de sospecha"
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title3",
+      "art-36",
+      "Artículo 36. Condiciones sanitarias básicas."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title3",
+      "art-42",
+      "Artículo 42. Extensión del programa sanitario de la agr"
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title3",
+      "art-50",
+      "Artículo 50. Certificación oficial de movimiento."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title3",
+      "art-54",
+      "Artículo 54. Requisitos de autorización de los certámen"
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title3",
+      "art-25",
+      "Artículo 25. Prohibiciones generales con respecto a los"
+    ],
+    [
+      "BOE-A-2011-9280",
+      "title7",
+      "art-48",
+      "Artículo 48. Impuesto sobre actividades de juego."
+    ],
+    [
+      "BOE-A-2011-9280",
+      "title7",
+      "art-49",
+      "Artículo 49. Tasa por la gestión administrativa del jue"
     ]
   ],
   "ganaderos": [
@@ -11113,6 +11479,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-74",
       "Artículo 74."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-297",
+      "Artículo 297 (1)."
+    ],
+    [
+      "BOE-A-2026-22614",
+      "title3",
+      "art-10",
+      "Artículo 10. Incorporación a la Red Nacional."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title7",
+      "art-107",
+      "Artículo 107. Programas y proyectos."
     ]
   ],
   "garanticen": [
@@ -12131,6 +12521,60 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2026-22614",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias de la Dirección General de Bio"
+    ],
+    [
+      "BOE-A-2026-22614",
+      "title2",
+      "art-7",
+      "Artículo 7. Objetivos de la Red Nacional."
+    ],
+    [
+      "BOE-A-2026-22614",
+      "title4",
+      "art-14",
+      "Artículo 14. Objetivos del Programa de Acción de la Red"
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title4",
+      "art-65",
+      "Artículo 65. Autorización de productos zoosanitarios."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title4",
+      "art-67",
+      "Artículo 67. Validez y cancelación de las autorizacione"
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title4",
+      "art-68",
+      "Artículo 68. Autorizaciones excepcionales."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title4",
+      "art-69",
+      "Artículo 69. Modificación de las autorizaciones y cláus"
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title6",
+      "art-104",
+      "Artículo 104. Hecho imponible y cuantías."
     ]
   ],
   "garantiza": [
@@ -12607,6 +13051,78 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-4",
       "Artículo 4. Servicios que se incluyen en el ámbito del "
+    ],
+    [
+      "BOE-A-2026-24190",
+      "title3",
+      "art-8",
+      "Artículo 8. Concepto y delimitación de los servicios qu"
+    ],
+    [
+      "BOE-A-2026-24190",
+      "title3",
+      "art-32",
+      "Artículo 32. Fondo nacional del servicio universal. Nat"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-205",
+      "Artículo 205 (1)."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-37",
+      "Artículo 37. Concepto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-52",
+      "Artículo 52. Acceso a las infraestructuras susceptibles"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-72",
+      "Artículo 72. Guías de abonados y servicios de informaci"
+    ],
+    [
+      "BOE-A-2012-5730",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-5",
+      "Artículo 5. Recursos adicionales que se integran en el "
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-6",
+      "Artículo 6. Recursos adicionales que se integran en el "
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title8",
+      "art-86",
+      "Artículo 86. Principios generales de la financiación au"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title2",
+      "art-9",
+      "Artículo 9. Veracidad de la información."
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title3",
+      "art-43",
+      "Artículo 43. Libertad de prestación transfronteriza del"
     ]
   ],
   "garantizarse": [
@@ -12897,6 +13413,60 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-39",
       "Artículo 39. Agrupaciones de centros de enseñanzas artí"
+    ],
+    [
+      "BOE-A-2026-24190",
+      "title3",
+      "art-15",
+      "Artículo 15. Obligaciones generales de todos los provee"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-110",
+      "Artículo 110."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-148",
+      "Artículo 148."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-385",
+      "Artículo 385."
+    ],
+    [
+      "BOE-A-2023-5365",
+      "title4",
+      "art-61",
+      "Artículo 61. Cartera común de servicios del Sistema Nac"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title3",
+      "art-32",
+      "Artículo 32. Negocios jurídicos sobre la licencia."
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title5",
+      "art-80",
+      "Artículo 80. Negocios jurídicos sobre licencias para la"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title8",
+      "art-144",
+      "Artículo 144. Derecho a la información televisiva relat"
+    ],
+    [
+      "BOE-A-2013-13811",
+      "title2",
+      "art-4",
+      "Artículo 4. Intensidad de los servicios."
     ]
   ],
   "garantizado": [
@@ -13337,6 +13907,42 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-4-2",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2026-24189",
+      "title1",
+      "art-2",
+      "Artículo 2. Complementos salariales."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-56",
+      "Artículo 56. Salvaguardia de derechos fundamentales."
+    ],
+    [
+      "BOE-A-2026-3815",
+      "title1",
+      "art-2",
+      "Artículo 2. Complementos salariales."
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title11",
+      "art-200",
+      "Artículo 200. Valoraciones y certificaciones parciales."
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title4",
+      "art-74",
+      "Artículo 74. Ejecución de garantías."
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title4",
+      "art-104",
+      "Artículo 104. Desarrollo de la subasta."
     ]
   ],
   "galerias": [
@@ -13411,6 +14017,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-53",
       "Artículo 53."
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title3",
+      "art-25",
+      "Artículo 25. Grupos y subgrupos en la clasificación de "
     ]
   ],
   "ganaderia": [
@@ -13767,6 +14379,42 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-41",
       "Artículo 41."
+    ],
+    [
+      "BOE-A-2026-22614",
+      "title2",
+      "art-7",
+      "Artículo 7. Objetivos de la Red Nacional."
+    ],
+    [
+      "BOE-A-2026-22614",
+      "title4",
+      "art-13",
+      "Artículo 13. Elaboración, aprobación y vigencia del Pro"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-79",
+      "Artículo 79. Límites para la aplicación del régimen sim"
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title3",
+      "art-9",
+      "Artículo 9. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-1982-15031",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1982-15031",
+      "title5",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "garantizarles": [
@@ -15051,6 +15699,120 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-34",
       "Artículo 34. Garantías de las pruebas."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-140",
+      "Artículo 140."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-148",
+      "Artículo 148."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-220",
+      "Artículo 220."
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title3",
+      "art-16",
+      "Artículo 16. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-5365",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad de la Ley."
+    ],
+    [
+      "BOE-A-2023-5365",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores de la política de emple"
+    ],
+    [
+      "BOE-A-2023-5365",
+      "title1",
+      "art-14",
+      "Artículo 14. El Sistema Público Integrado de Informació"
+    ],
+    [
+      "BOE-A-2023-5365",
+      "title1",
+      "art-16",
+      "Artículo 16. Tratamiento de datos."
+    ],
+    [
+      "BOE-A-2023-5365",
+      "title2",
+      "art-24",
+      "Artículo 24. Estructura organizativa."
+    ],
+    [
+      "BOE-A-2023-5365",
+      "title2",
+      "art-29",
+      "Artículo 29. Dotación de las plantillas de los servicio"
+    ],
+    [
+      "BOE-A-2023-5365",
+      "title3",
+      "art-47",
+      "Artículo 47. Solicitantes y perceptores de prestaciones"
+    ],
+    [
+      "BOE-A-2023-5365",
+      "title4",
+      "art-55",
+      "Artículo 55. Servicios garantizados a personas demandan"
+    ],
+    [
+      "BOE-A-2023-5365",
+      "title4",
+      "art-56",
+      "Artículo 56. Catálogo de servicios garantizados a perso"
+    ],
+    [
+      "BOE-A-2023-5365",
+      "title4",
+      "art-57",
+      "Artículo 57. Catálogo de servicios garantizados a perso"
+    ],
+    [
+      "BOE-A-2023-5365",
+      "title4",
+      "art-59",
+      "Artículo 59. Compromisos de las personas, empresas y de"
+    ],
+    [
+      "BOE-A-2023-5365",
+      "title4",
+      "art-61",
+      "Artículo 61. Cartera común de servicios del Sistema Nac"
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title3",
+      "art-48",
+      "Artículo 48. Garantías en aplazamientos y fraccionamien"
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title4",
+      "art-81",
+      "Artículo 81. Embargo de otros créditos, efectos y derec"
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title5",
+      "art-65",
+      "Artículo 65. Romerías, eventos feriados, belenes, cabal"
     ]
   ],
   "gas": [
@@ -16279,6 +17041,36 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-55",
       "Artículo 55. Mesa de coordinación de la calidad diferen"
+    ],
+    [
+      "BOE-A-2026-24190",
+      "title3",
+      "art-21",
+      "Artículo 21. Necesidad de designación de operador para "
+    ],
+    [
+      "BOE-A-2026-24190",
+      "title3",
+      "art-22",
+      "Artículo 22. Procedimiento de designación mediante lici"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title5",
+      "art-50",
+      "Artículo 50. Importe de los Avales del Estado."
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title3",
+      "art-19-quinquies",
+      "Artículo 19 quinquies. Infracciones de las empresas de "
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title3",
+      "art-57",
+      "Artículo 57. Garantía constituida mediante contrato de "
     ]
   ],
   "garante": [
@@ -16503,6 +17295,36 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-123",
       "Artículo 123. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2020-16350",
+      "title4",
+      "art-40",
+      "Artículo 40. Responsabilidad del Estado."
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title3",
+      "art-54",
+      "Artículo 54. Actuaciones en caso de falta de pago en ap"
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title4",
+      "art-74",
+      "Artículo 74. Ejecución de garantías."
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title4",
+      "art-81",
+      "Artículo 81. Embargo de otros créditos, efectos y derec"
+    ],
+    [
+      "BOE-A-2011-9280",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "garantes": [
@@ -16631,6 +17453,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-185",
       "Artículo 185. Participantes."
+    ],
+    [
+      "BOE-A-2011-9280",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "gasolinas": [
@@ -16699,6 +17527,36 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-8",
       "Artículo 8. Utilización de biocarburantes y biolíquidos"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title7",
+      "art-96",
+      "Artículo 96. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title7",
+      "art-104",
+      "Artículo 104. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-8",
+      "Artículo 8. Capacidad tributaria."
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-16",
+      "Artículo 16. Cesión parcial de la recaudación líquida p"
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title4",
+      "art-40",
+      "Artículo 40. Alcance de la cesión y punto de conexión e"
     ]
   ],
   "gasoleos": [
@@ -16773,6 +17631,36 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-9",
       "Artículo 9. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title7",
+      "art-96",
+      "Artículo 96. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title7",
+      "art-104",
+      "Artículo 104. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-8",
+      "Artículo 8. Capacidad tributaria."
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-16",
+      "Artículo 16. Cesión parcial de la recaudación líquida p"
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title4",
+      "art-40",
+      "Artículo 40. Alcance de la cesión y punto de conexión e"
     ]
   ],
   "garajes": [
@@ -17147,6 +18035,42 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-9",
       "Artículo 9. Subsecretaría de Industria y Turismo."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-122",
+      "Artículo 122."
+    ],
+    [
+      "BOE-A-1988-29622",
+      "title2",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-2023-24842",
+      "title1",
+      "art-3",
+      "Artículo 3. Ministerio de Defensa."
+    ],
+    [
+      "BOE-A-2026-23760",
+      "title1",
+      "art-4",
+      "Artículo 4. Organización."
+    ],
+    [
+      "BOE-A-2022-7190",
+      "title2",
+      "art-15",
+      "Artículo 15. Comisión de evaluación."
+    ],
+    [
+      "BOE-A-2021-1193",
+      "title5",
+      "art-11",
+      "Artículo 11. Composición del Patronato."
     ]
   ],
   "garaje": [
@@ -17161,6 +18085,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-48",
       "Artículo 48. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1994-26003",
+      "title1",
+      "art-2",
+      "Artículo 2. Arrendamiento de vivienda."
     ]
   ],
   "gaseosas": [
@@ -17485,6 +18415,48 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-57",
       "Artículo 57."
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title7",
+      "art-121",
+      "Artículo 121. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2026-11848",
+      "title1",
+      "art-1",
+      "Artículo 1. Actualización de entregas a cuenta de Comun"
+    ],
+    [
+      "BOE-A-2026-24003",
+      "title1",
+      "art-1",
+      "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2025-11069",
+      "title1",
+      "art-3",
+      "Artículo 3. Creación y constitución de Secciones de Vio"
+    ],
+    [
+      "BOE-A-2025-11069",
+      "title1",
+      "art-4",
+      "Artículo 4. Transformación de plazas de Sección de Inst"
+    ],
+    [
+      "BOE-A-2025-11069",
+      "title1",
+      "art-7",
+      "Artículo 7. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2026-14879",
+      "title1",
+      "art-1",
+      "Artículo 1. Ampliación de la plantilla orgánica del Min"
     ]
   ],
   "gallego": [
@@ -17767,6 +18739,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-28",
       "Artículo 28. Situación de ruptura familiar."
+    ],
+    [
+      "BOE-A-2023-24842",
+      "title1",
+      "art-23",
+      "Artículo 23. Gabinetes."
     ]
   ],
   "garantista": [
@@ -17989,6 +18967,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-5-2",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-68",
+      "Artículo 68. Transparencia, comparación de ofertas y pu"
     ]
   ],
   "gananciales": [
@@ -18063,6 +19047,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title13",
       "art-106",
       "Artículo 106. Responsabilidad patrimonial del contribuy"
+    ],
+    [
+      "BOE-A-2025-76",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisito de procedibilidad."
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title4",
+      "art-76",
+      "Artículo 76. Práctica de los embargos."
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title4",
+      "art-101",
+      "Artículo 101. Acuerdo de enajenación y anuncio de la su"
     ]
   ],
   "gastronomia": [
@@ -18091,6 +19093,90 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-44",
       "Artículo 44. Ámbito de cobertura y prestaciones de las "
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-141",
+      "Artículo 141."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-156",
+      "Artículo 156."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-170",
+      "Artículo 170."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-194",
+      "Artículo 194."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-280",
+      "Artículo 280."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-283",
+      "Artículo 283 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-297",
+      "Artículo 297 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title5",
+      "art-343",
+      "Artículo 343."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title5",
+      "art-346",
+      "Artículo 346."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title5",
+      "art-354",
+      "Artículo 354."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-387",
+      "Artículo 387."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-407",
+      "Artículo 407."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-410",
+      "Artículo 410."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title7",
+      "art-428",
+      "Artículo 428."
     ]
   ],
   "garantizarlo": [
@@ -18149,6 +19235,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Especificaciones técnicas de gasolinas."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-249",
+      "Artículo 249 (1)."
     ]
   ],
   "gasoleo": [
@@ -18325,6 +19417,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-10",
       "Artículo 10. Contenido máximo de azufre de los combusti"
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title4",
+      "art-52",
+      "Artículo 52. Alcance de las competencias normativas en "
     ]
   ],
   "gaseoso": [
@@ -18877,6 +19975,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-66",
       "Artículo 66. Costes del sistema gasista reconocidos par"
+    ],
+    [
+      "BOE-A-2005-19005",
+      "title1",
+      "articulo-decimo-limitacion-del-exceso-de-capacidad-obligator",
+      "Artículo décimo. Limitación del exceso de capacidad obl"
+    ],
+    [
+      "BOE-A-2005-19005",
+      "title1",
+      "articulo-decimotercero-habilitacion-a-la-comision-nacional-d",
+      "Artículo decimotercero. Habilitación a la Comisión Naci"
     ]
   ],
   "galvanica": [
@@ -18909,6 +20019,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-44-bis",
       "Artículo 44 bis. Actividades relacionadas con el sumini"
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "gasoducto": [
@@ -19033,6 +20149,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title10",
       "art-59",
       "Artículo 59. Requisitos de aplicación."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title3",
+      "art-42",
+      "Artículo 42. Prohibiciones."
     ]
   ],
   "gardunas": [
@@ -19123,6 +20251,402 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-53",
       "Artículo 53."
+    ]
+  ],
+  "garantir": [
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-31",
+      "Artículo 31."
+    ]
+  ],
+  "galletas": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-201",
+      "Artículo 201 (1). Puertos francos de las islas Canarias"
+    ]
+  ],
+  "gabarras": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-77",
+      "Artículo 77."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-159",
+      "Artículo 159."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-194",
+      "Artículo 194."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-235",
+      "Artículo 235. De las operaciones de entrada en la zona "
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-238",
+      "Artículo 238. Otras operaciones especiales en la zona f"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-248",
+      "Artículo 248."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-250",
+      "Artículo 250."
+    ]
+  ],
+  "gaceta": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-119",
+      "Artículo 119."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-135",
+      "Artículo 135. Palomas mensajeras y las cestas en que ve"
+    ]
+  ],
+  "garantizantes": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-142",
+      "Artículo 142."
+    ]
+  ],
+  "gabarret": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-156",
+      "Artículo 156."
+    ]
+  ],
+  "galdar": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-203",
+      "Artículo 203 (1)."
+    ]
+  ],
+  "garitas": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-228",
+      "Artículo 228."
+    ]
+  ],
+  "gandia": [
+    [
+      "BOE-A-2026-24003",
+      "title1",
+      "art-1",
+      "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2026-14879",
+      "title1",
+      "art-1",
+      "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ]
+  ],
+  "gav": [
+    [
+      "BOE-A-2026-24003",
+      "title1",
+      "art-1",
+      "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2026-14879",
+      "title1",
+      "art-1",
+      "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ]
+  ],
+  "gava": [
+    [
+      "BOE-A-2025-11069",
+      "title1",
+      "art-7",
+      "Artículo 7. Ampliación de la plantilla orgánica del Min"
+    ]
+  ],
+  "gastado": [
+    [
+      "BOE-A-2009-5489",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title1",
+      "art-2",
+      "Artículo 2. Productos resultantes del tratamiento de re"
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title1",
+      "art-3",
+      "Artículo 3. Devoluciones relacionadas con traslados no "
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title1",
+      "art-5",
+      "Artículo 5. Utilización de un documento uniforme."
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title1",
+      "art-8",
+      "Artículo 8. No realización del traslado."
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title2",
+      "art-9",
+      "Artículo 9. Solicitud de autorización de un traslado."
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title2",
+      "art-10",
+      "Artículo 10. Solicitud de autorización de más de un tra"
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title2",
+      "art-12",
+      "Artículo 12. Autorización del traslado."
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title2",
+      "art-14",
+      "Artículo 14. Consentimiento y denegación."
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title3",
+      "art-16",
+      "Artículo 16. Importaciones a la Unión Europea cuando Es"
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title3",
+      "art-17",
+      "Artículo 17. Tránsito por la Unión Europea."
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title3",
+      "art-18",
+      "Artículo 18. Exportaciones fuera de la Unión Europea cu"
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title3",
+      "art-19",
+      "Artículo 19. Destinos no autorizados."
+    ],
+    [
+      "BOE-A-2005-19005",
+      "title1",
+      "articulo-octavo-creacion-de-la-entidad-publica-empresarial-e",
+      "Artículo octavo. Creación de la entidad pública empresa"
+    ]
+  ],
+  "gatos": [
+    [
+      "BOE-A-2026-23763",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-23763",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos generales para la identificación"
+    ],
+    [
+      "BOE-A-2026-23763",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos específicos en la identificación"
+    ],
+    [
+      "BOE-A-2026-23763",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos específicos en la identificación"
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title2",
+      "art-23",
+      "Artículo 23. Obligaciones de los Centros públicos de pr"
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title3",
+      "art-26",
+      "Artículo 26. Obligaciones específicas con respecto a lo"
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title3",
+      "art-27",
+      "Artículo 27. Prohibiciones específicas respecto de los "
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title3",
+      "art-34",
+      "Artículo 34. Listado de especies de animales que pueden"
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title3",
+      "art-38",
+      "Artículo 38. Principios generales."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title3",
+      "art-39",
+      "Artículo 39. Funciones de la Administración local."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title3",
+      "art-40",
+      "Artículo 40. Funciones de la Administración autonómica."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title3",
+      "art-41",
+      "Artículo 41. Obligaciones de los ciudadanos."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title3",
+      "art-42",
+      "Artículo 42. Prohibiciones."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title3",
+      "art-44",
+      "Artículo 44. Entidades de protección animal tipo RAC."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title3",
+      "art-47",
+      "Artículo 47. Entidades de protección animal tipo GCOF."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title4",
+      "art-51",
+      "Artículo 51. Identificación de animales de compañía."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title4",
+      "art-55",
+      "Artículo 55. Venta de animales de compañía."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title4",
+      "art-58",
+      "Artículo 58. Cesión y adopción de animales de compañía."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title7",
+      "art-74",
+      "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title7",
+      "art-75",
+      "Artículo 75. Infracciones muy graves."
+    ]
+  ],
+  "gala": [
+    [
+      "BOE-A-2022-11311",
+      "title8",
+      "art-146",
+      "Artículo 146. Catálogo de acontecimientos de interés ge"
+    ]
+  ],
+  "garros": [
+    [
+      "BOE-A-2022-11311",
+      "title8",
+      "art-146",
+      "Artículo 146. Catálogo de acontecimientos de interés ge"
     ]
   ]
 };

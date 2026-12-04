@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["sm"] = {
       "title5",
       "art-76",
       "Artículo 76. Medios económicos, materiales y personales"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title8",
+      "art-122",
+      "Artículo 122. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "sms": [
@@ -39,6 +45,42 @@ window.BOE_SEARCH_SHARDS["sm"] = {
       "title9",
       "art-98",
       "Artículo 98. Requisitos formales de los contratos a dis"
+    ],
+    [
+      "BOE-A-2026-24190",
+      "title3",
+      "art-18",
+      "Artículo 18. Control del gasto."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-65",
+      "Artículo 65. Derechos específicos de los usuarios final"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-72",
+      "Artículo 72. Guías de abonados y servicios de informaci"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-77",
+      "Artículo 77. Itinerancia en la Unión Europea y comunica"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title6",
+      "art-99",
+      "Artículo 99. Ministerio de Asuntos Económicos y Transfo"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title6",
+      "art-100",
+      "Artículo 100. La Comisión Nacional de los Mercados y la"
     ]
   ],
   "smjera": [

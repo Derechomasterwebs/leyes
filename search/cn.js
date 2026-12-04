@@ -85,6 +85,42 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title1",
       "art-13",
       "Artículo 13. Condiciones particulares de aplicación en "
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title8",
+      "art-122",
+      "Artículo 122. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2020-16350",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos para poder optar a la categoría "
+    ],
+    [
+      "BOE-A-2020-16350",
+      "title2",
+      "art-5",
+      "Artículo 5. Inicio del procedimiento de certificación."
+    ],
+    [
+      "BOE-A-2020-16350",
+      "title3",
+      "art-15",
+      "Artículo 15. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2020-16350",
+      "title3",
+      "art-18",
+      "Artículo 18. Beneficiarios."
+    ],
+    [
+      "BOE-A-2020-16350",
+      "title3",
+      "art-27",
+      "Artículo 27. Formalización y presentación de solicitude"
     ]
   ],
   "cnig": [
@@ -923,6 +959,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title2",
       "art-28-bis",
       "Artículo 28 bis. Seguimiento reforzado de márgenes brut"
+    ],
+    [
+      "BOE-A-2026-23759",
+      "title4",
+      "art-37",
+      "Artículo 37. Procedimiento de control y seguimiento de "
     ]
   ],
   "cnvm": [
@@ -931,6 +973,38 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title10",
       "art-238",
       "Artículo 238. Registros públicos en relación con los me"
+    ]
+  ],
+  "cnaf": [
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-85",
+      "Artículo 85. Tasa por reserva del dominio público radio"
+    ]
+  ],
+  "cni": [
+    [
+      "BOE-A-2026-18429",
+      "title2",
+      "art-27",
+      "Artículo 27. Suplementos de crédito en el presupuesto d"
+    ]
+  ],
+  "cnpa": [
+    [
+      "BOE-A-2001-19995",
+      "title4",
+      "art-67",
+      "Artículo 67. Contenido de los pliegos de cláusulas admi"
+    ]
+  ],
+  "cnsle": [
+    [
+      "BOE-A-2022-11311",
+      "title7",
+      "art-109",
+      "Artículo 109. Centros de referencia para la accesibilid"
     ]
   ]
 };

@@ -55,6 +55,40 @@ window.BOE_SEARCH_SHARDS["oy"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-75",
+      "Artículo 75."
+    ],
+    [
+      "BOE-A-1982-837",
+      "title2",
+      "articulo-veintisiete",
+      "Artículo veintisiete"
+    ]
+  ],
+  "oyente": [
+    [
+      "BOE-A-2022-11311",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "oyentes": [
+    [
+      "BOE-A-2022-11311",
+      "title5",
+      "art-83",
+      "Artículo 83. Protección de los menores en el servicio d"
     ]
   ]
 };

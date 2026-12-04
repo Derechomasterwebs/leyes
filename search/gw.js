@@ -43,6 +43,12 @@ window.BOE_SEARCH_SHARDS["gw"] = {
       "title3",
       "art-79",
       "Artículo 79. Infracciones en el ámbito del sistema naci"
+    ],
+    [
+      "BOE-A-2020-16350",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos para poder optar a la categoría "
     ]
   ]
 };

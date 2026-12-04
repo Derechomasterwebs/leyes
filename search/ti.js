@@ -415,6 +415,192 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-36",
+      "Artículo 36 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-127",
+      "Artículo 127."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-132",
+      "Artículo 132 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-142",
+      "Artículo 142."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-144",
+      "Artículo 144."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-166",
+      "Artículo 166."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-167",
+      "Artículo 167."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-169",
+      "Artículo 169."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-181",
+      "Artículo 181."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-194",
+      "Artículo 194."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-215",
+      "Artículo 215."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-235",
+      "Artículo 235. De las operaciones de entrada en la zona "
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-238",
+      "Artículo 238. Otras operaciones especiales en la zona f"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-239",
+      "Artículo 239. De las averías en el régimen de zona fran"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-244",
+      "Artículo 244. De las faltas reglamentarias en zona fran"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-247",
+      "Artículo 247."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-303",
+      "Artículo 303 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-307",
+      "Artículo 307 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-309",
+      "Artículo 309."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-310",
+      "Artículo 310."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-315",
+      "Artículo 315."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title5",
+      "art-344",
+      "Artículo 344."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title5",
+      "art-345",
+      "Artículo 345 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title5",
+      "art-346",
+      "Artículo 346."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title5",
+      "art-348",
+      "Artículo 348."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title5",
+      "art-354",
+      "Artículo 354."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-407",
+      "Artículo 407."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-410",
+      "Artículo 410."
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-85",
+      "Artículo 85. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2023-24842",
+      "title1",
+      "art-3",
+      "Artículo 3. Ministerio de Defensa."
+    ],
+    [
+      "BOE-A-1995-6058",
+      "title1",
+      "art-5",
+      "Artículo 5. Deber de inscripción."
     ]
   ],
   "tipo": [
@@ -8371,6 +8557,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-67",
       "Artículo 67. Equivalencia de las enseñanzas artísticas "
+    ],
+    [
+      "BOE-A-2023-5365",
+      "title3",
+      "art-53",
+      "Artículo 53. Personas demandantes de servicios de emple"
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title4",
+      "art-67",
+      "Artículo 67. Contenido de los pliegos de cláusulas admi"
     ]
   ],
   "tipificadas": [
@@ -9051,6 +9249,186 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-60",
       "Artículo 60."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title8",
+      "art-106",
+      "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title8",
+      "art-107",
+      "Artículo 107. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title8",
+      "art-109",
+      "Artículo 109. Sanciones."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title8",
+      "art-114",
+      "Artículo 114. Competencias y procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title5",
+      "art-63",
+      "Artículo 63. Especialidades en el inicio de los procedi"
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title2",
+      "art-1",
+      "Artículo 1. Infracciones en el orden social."
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title2",
+      "art-2",
+      "Artículo 2. Sujetos responsables de la infracción."
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title3",
+      "art-5",
+      "Artículo 5. Concepto."
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title3",
+      "art-11",
+      "Artículo 11. Infracciones leves."
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title3",
+      "art-14",
+      "Artículo 14. Infracciones leves."
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title4",
+      "art-20",
+      "Artículo 20. Concepto."
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title5",
+      "art-33",
+      "Artículo 33. Concepto."
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title7",
+      "art-39",
+      "Artículo 39. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title7",
+      "art-40",
+      "Artículo 40. Cuantía de las sanciones."
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title7",
+      "art-41",
+      "Artículo 41. Reincidencia."
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title7",
+      "art-46",
+      "Artículo 46. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title7",
+      "art-46-bis",
+      "Artículo 46 bis. Responsabilidades empresariales especí"
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title7",
+      "art-47",
+      "Artículo 47. Sanciones a los trabajadores, solicitantes"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title11",
+      "art-159",
+      "Artículo 159. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title11",
+      "art-164",
+      "Artículo 164. Medidas provisionales en el procedimiento"
+    ],
+    [
+      "BOE-A-1994-26003",
+      "title5",
+      "art-38",
+      "Artículo 38. Sujetos responsables."
+    ],
+    [
+      "BOE-A-1994-26003",
+      "title5",
+      "art-45",
+      "Artículo 45. Garantías procedimentales."
+    ],
+    [
+      "BOE-A-1994-26003",
+      "title5",
+      "art-47",
+      "Artículo 47. Incoación."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title5",
+      "art-86",
+      "Artículo 86. Responsabilidad por infracciones."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title7",
+      "art-69",
+      "Artículo 69. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title7",
+      "art-76",
+      "Artículo 76. Sanciones principales."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title7",
+      "art-80",
+      "Artículo 80. Órganos competentes."
+    ],
+    [
+      "BOE-A-2011-9280",
+      "title6",
+      "art-37",
+      "Artículo 37. Infracciones."
+    ],
+    [
+      "BOE-A-2011-9280",
+      "title6",
+      "art-38",
+      "Artículo 38. Sujetos infractores."
+    ],
+    [
+      "BOE-A-2011-9280",
+      "title6",
+      "art-41",
+      "Artículo 41. Infracciones leves."
     ]
   ],
   "titulos": [
@@ -10941,6 +11319,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title9",
       "art-187",
       "Artículo 187. Criterios para la fijación de la base imp"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-85",
+      "Artículo 85. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2020-16350",
+      "title3",
+      "art-37",
+      "Artículo 37. Sanciones."
     ]
   ],
   "tiempos": [
@@ -11147,6 +11537,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-44",
       "Artículo 44. Condiciones de ejercicio."
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title5",
+      "art-75",
+      "Artículo 75. Actos de instrucción."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title5",
+      "art-62",
+      "Artículo 62. Animales en las filmaciones y las artes es"
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title5",
+      "art-63",
+      "Artículo 63. Escenas de maltrato simulado en filmacione"
     ]
   ],
   "tipificado": [
@@ -11257,6 +11665,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-31",
       "Artículo 31. Infracciones."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title5",
+      "art-83",
+      "Artículo 83. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title5",
+      "art-84",
+      "Artículo 84. Infracciones graves."
     ]
   ],
   "titulados": [
@@ -11439,6 +11859,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-4",
       "Artículo 4. La Secretaría General de Universidades."
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title3",
+      "art-31",
+      "Artículo 31. Índice de tecnicidad."
     ]
   ],
   "tituladas": [
@@ -11561,6 +11987,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-4",
       "Artículo 4. La Secretaría General de Universidades."
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title3",
+      "art-9",
+      "Artículo 9. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-1982-15031",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title2",
+      "art-10",
+      "Artículo 10. Naturaleza del Sistema Central de Registro"
     ]
   ],
   "tipificacion": [
@@ -11641,6 +12085,36 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "articulo-doscientos-veintisiete",
       "Artículo doscientos veintisiete."
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title5",
+      "art-60",
+      "Artículo 60. Inicio del procedimiento como consecuencia"
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title5",
+      "art-61",
+      "Artículo 61. Inicio del procedimiento por petición razo"
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title3",
+      "art-10",
+      "Artículo 10. Infracciones."
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title9",
+      "art-53",
+      "Artículo 53. Contenido de las actas y de los documentos"
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title4",
+      "art-62",
+      "Artículo 62. Delitos contra la Hacienda Pública."
     ]
   ],
   "tipicidad": [
@@ -11681,6 +12155,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-28",
       "Artículo 28. Responsabilidad."
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title7",
+      "art-128",
+      "Artículo 128. Potestad reglamentaria."
     ]
   ],
   "tir": [
@@ -11745,6 +12225,90 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-7",
       "Artículo 7. De las infracciones y sanciones."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-124",
+      "Artículo 124 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-126",
+      "Artículo 126."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-127",
+      "Artículo 127."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-221",
+      "Artículo 221 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-280",
+      "Artículo 280."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-288",
+      "Artículo 288."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-290",
+      "Artículo 290."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-301",
+      "Artículo 301 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-407",
+      "Artículo 407."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-408",
+      "Artículo 408."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-409",
+      "Artículo 409."
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2005-19005",
+      "title1",
+      "articulo-decimoctavo-liberalizacion-de-la-distribucion-mayor",
+      "Artículo decimoctavo. Liberalización de la distribución"
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title3",
+      "art-39",
+      "Artículo 39. Pago mediante efectos timbrados."
     ]
   ],
   "tiendas": [
@@ -11825,6 +12389,36 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-22",
       "Artículo 22. Exención de las rentas obtenidas en el ext"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-80",
+      "Artículo 80. Armonización y adaptación de la normativa "
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title3",
+      "art-27",
+      "Artículo 27. Prohibiciones específicas respecto de los "
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title4",
+      "art-55",
+      "Artículo 55. Venta de animales de compañía."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title4",
+      "art-56",
+      "Artículo 56. Venta en tiendas de animales de compañía."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title7",
+      "art-75",
+      "Artículo 75. Infracciones muy graves."
     ]
   ],
   "tiendan": [
@@ -11881,6 +12475,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-165",
       "Artículo 165."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-144",
+      "Artículo 144."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title5",
+      "art-341-bis",
+      "Artículo 341 bis."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title5",
+      "art-354",
+      "Artículo 354."
     ]
   ],
   "ticu": [
@@ -11951,6 +12563,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-10-2",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title2",
+      "art-6",
+      "Artículo 6. Registros electrónicos de apoderamientos."
     ]
   ],
   "tipologia": [
@@ -12187,6 +12805,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-10",
       "Artículo 10. Modificación de la instalación."
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title3",
+      "art-24",
+      "Artículo 24. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2020-12215",
+      "title4",
+      "art-14",
+      "Artículo 14. Comisión para el seguimiento de la transpa"
+    ],
+    [
+      "BOE-A-2021-3698",
+      "title5",
+      "art-43",
+      "Artículo 43. Retribución de Abogados y Procuradores."
+    ],
+    [
+      "BOE-A-2013-13811",
+      "title2",
+      "art-9",
+      "Artículo 9. Intensidad del servicio de centro de día y "
     ]
   ],
   "tipica": [
@@ -12329,6 +12971,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-28",
       "Artículo 28. Secretaría General."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos y principios de la ley."
     ]
   ],
   "tipifique": [
@@ -12689,6 +13337,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-13",
       "Artículo 13. Correcciones de valor: pérdida por deterio"
+    ],
+    [
+      "BOE-A-2020-16350",
+      "title4",
+      "art-46",
+      "Artículo 46. Funciones de la Comisión de Riesgos del Me"
     ]
   ],
   "timbrados": [
@@ -12769,6 +13423,96 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-65",
       "Artículo 65. Aplazamiento y fraccionamiento del pago."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-88",
+      "Artículo 88."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-203",
+      "Artículo 203 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-295",
+      "Artículo 295 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-301",
+      "Artículo 301 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-387",
+      "Artículo 387."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-391",
+      "Artículo 391."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-407",
+      "Artículo 407."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-409",
+      "Artículo 409."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-410",
+      "Artículo 410."
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title4",
+      "art-56",
+      "Artículo 56. Alcance de la delegación de competencias e"
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title3",
+      "art-33",
+      "Artículo 33. Legitimación, lugar de pago y forma de pag"
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title3",
+      "art-39",
+      "Artículo 39. Pago mediante efectos timbrados."
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title3",
+      "art-41",
+      "Artículo 41. Justificantes y certificaciones del pago."
     ]
   ],
   "tierras": [
@@ -12885,6 +13629,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-104",
       "Artículo 104."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-141",
+      "Artículo 141."
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title3",
+      "art-25",
+      "Artículo 25. Grupos y subgrupos en la clasificación de "
     ]
   ],
   "tirada": [
@@ -12939,6 +13695,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-129",
       "Artículo 129. Normas sobre retención, transmisión y obl"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-280",
+      "Artículo 280."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-407",
+      "Artículo 407."
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title3",
+      "art-39",
+      "Artículo 39. Pago mediante efectos timbrados."
     ]
   ],
   "ticulo": [
@@ -12959,6 +13733,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-13",
       "Artículo 13. Obligaciones adicionales relacionadas con "
+    ],
+    [
+      "BOE-A-2005-19005",
+      "title2",
+      "articulo-vigesimo-octavo-acceso-telematico-a-los-registros",
+      "Artículo vigésimo octavo. Acceso telemático a los Regis"
     ]
   ],
   "tinta": [
@@ -12979,6 +13759,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-39",
       "Artículo 39. Criterios de prioridad."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-107",
+      "Artículo 107."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-138",
+      "Artículo 138."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-280",
+      "Artículo 280."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-303",
+      "Artículo 303 (1)."
     ]
   ],
   "tipificada": [
@@ -13131,6 +13935,72 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-33",
       "Artículo 33. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title5",
+      "art-96",
+      "Artículo 96. Protección activa del dominio público radi"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title8",
+      "art-104",
+      "Artículo 104. Responsabilidad por las infracciones en m"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title8",
+      "art-110",
+      "Artículo 110. Criterios para la determinación de la cua"
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title3",
+      "art-17",
+      "Artículo 17. Infracciones de los trabajadores por cuent"
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title4",
+      "art-24",
+      "Artículo 24. Infracciones leves."
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title7",
+      "art-39",
+      "Artículo 39. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title7",
+      "art-46",
+      "Artículo 46. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title7",
+      "art-46-bis",
+      "Artículo 46 bis. Responsabilidades empresariales especí"
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title7",
+      "art-47",
+      "Artículo 47. Sanciones a los trabajadores, solicitantes"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title6",
+      "art-93",
+      "Artículo 93. Supervisión y control."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title5",
+      "art-84",
+      "Artículo 84. Infracciones graves."
     ]
   ],
   "tie": [
@@ -13205,6 +14075,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-126",
+      "Artículo 126."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-203",
+      "Artículo 203 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-407",
+      "Artículo 407."
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title3",
+      "art-39",
+      "Artículo 39. Pago mediante efectos timbrados."
     ]
   ],
   "timbrar": [
@@ -13375,6 +14269,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-107",
       "Artículo 107."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-297",
+      "Artículo 297 (1)."
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title3",
+      "art-31",
+      "Artículo 31. Índice de tecnicidad."
     ]
   ],
   "ticket": [
@@ -13423,6 +14329,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title9",
       "art-194",
       "Artículo 194. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-230",
+      "Artículo 230."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-297",
+      "Artículo 297 (1)."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title2",
+      "art-17",
+      "Artículo 17. Procedimiento para la imposición de obliga"
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title4",
+      "art-58",
+      "Artículo 58. Cesión y adopción de animales de compañía."
     ]
   ],
   "tipologicas": [
@@ -13647,6 +14577,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-3",
       "Artículo 3. Formas de presentación, conservación y prep"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-281",
+      "Artículo 281."
     ]
   ],
   "titanio": [
@@ -13655,6 +14591,100 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-7",
       "Artículo 7. Valores límite de emisión y medidas técnica"
+    ]
+  ],
+  "timbradas": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-88",
+      "Artículo 88."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-203",
+      "Artículo 203 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-284",
+      "Artículo 284."
+    ]
+  ],
+  "tira": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-123",
+      "Artículo 123."
+    ]
+  ],
+  "tinglados": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-228",
+      "Artículo 228."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-235",
+      "Artículo 235. De las operaciones de entrada en la zona "
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-238",
+      "Artículo 238. Otras operaciones especiales en la zona f"
+    ]
+  ],
+  "tiro": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-281",
+      "Artículo 281."
+    ]
+  ],
+  "titeres": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-325",
+      "Artículo 325."
+    ]
+  ],
+  "tiende": [
+    [
+      "BOE-A-2022-10757",
+      "title2",
+      "art-17",
+      "Artículo 17. Procedimiento para la imposición de obliga"
+    ]
+  ],
+  "tipicamente": [
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-85",
+      "Artículo 85. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-1994-26003",
+      "title3",
+      "art-34",
+      "Artículo 34. Indemnización al arrendatario."
+    ]
+  ],
+  "tirajana": [
+    [
+      "BOE-A-2026-24003",
+      "title1",
+      "art-1",
+      "Artículo 1. Ampliación de la plantilla orgánica del Min"
     ]
   ]
 };

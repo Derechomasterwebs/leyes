@@ -7,6 +7,40 @@ window.BOE_SEARCH_SHARDS["23"] = {
       "title14",
       "art-172",
       "Artículo 172. Dotación de los créditos destinados a ate"
+    ],
+    [
+      "BOE-A-2026-18429",
+      "title2",
+      "art-20",
+      "Artículo 20. Suplemento de crédito en el presupuesto de"
+    ]
+  ],
+  "231a": [
+    [
+      "BOE-A-2022-22128",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias específicas en materia de modi"
+    ]
+  ],
+  "231g": [
+    [
+      "BOE-A-2026-18429",
+      "title2",
+      "art-21",
+      "Artículo 21. Crédito extraordinario en el Ministerio de"
+    ],
+    [
+      "BOE-A-2026-18429",
+      "title2",
+      "art-29",
+      "Artículo 29. Subvenciones a entidades y organizaciones "
     ]
   ]
 };

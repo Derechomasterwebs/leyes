@@ -13,6 +13,18 @@ window.BOE_SEARCH_SHARDS["iz"] = {
       "title3",
       "art-20",
       "Artículo 20. Ordenación de los asientos."
+    ],
+    [
+      "BOE-A-1982-15031",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2026-23763",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos específicos en la identificación"
     ]
   ],
   "izquierda": [
@@ -21,6 +33,12 @@ window.BOE_SEARCH_SHARDS["iz"] = {
       "title2",
       "art-6",
       "Artículo 6. Los símbolos de las Illes Balears."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title7",
+      "art-427",
+      "Artículo 427."
     ]
   ],
   "izado": [

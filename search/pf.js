@@ -54,5 +54,21 @@ window.BOE_SEARCH_SHARDS["pf"] = {
       "art-56",
       "Artículo 56. Agrupación de inversores."
     ]
+  ],
+  "pfgi": [
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-9",
+      "Artículo 9. Transferencia del Fondo de Garantía de Serv"
+    ]
+  ],
+  "pfci": [
+    [
+      "BOE-A-2009-20375",
+      "title3",
+      "art-24",
+      "Artículo 24. Fondo de Cooperación."
+    ]
   ]
 };

@@ -33,6 +33,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title3",
       "art-49",
       "Artículo 49. Doble declaración de animales para las ayu"
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title6",
+      "art-99",
+      "Artículo 99. Hecho imponible y cuantías."
     ]
   ],
   "ovalos": [
@@ -87,6 +93,52 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title3",
       "art-4",
       "Artículo 4. Partes de los productos de la pesca."
+    ]
+  ],
+  "oviedo": [
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-31",
+      "Artículo 31."
+    ]
+  ],
+  "overa": [
+    [
+      "BOE-A-2026-14879",
+      "title1",
+      "art-1",
+      "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ]
+  ],
+  "ovinos": [
+    [
+      "BOE-A-2026-23763",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos generales para la identificación"
+    ]
+  ],
+  "ovulos": [
+    [
+      "BOE-A-2003-8510",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title3",
+      "art-50",
+      "Artículo 50. Certificación oficial de movimiento."
+    ]
+  ],
+  "ovocitos": [
+    [
+      "BOE-A-2003-8510",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

@@ -697,6 +697,144 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-103",
       "Artículo 103."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-235",
+      "Artículo 235. De las operaciones de entrada en la zona "
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-244",
+      "Artículo 244. De las faltas reglamentarias en zona fran"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title5",
+      "art-354",
+      "Artículo 354."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-49",
+      "Artículo 49. Colaboración entre Administraciones públic"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-66",
+      "Artículo 66. Derecho a la protección de datos personale"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title8",
+      "art-107",
+      "Artículo 107. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title5",
+      "art-69",
+      "Artículo 69. Declaración responsable y comunicación."
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title5",
+      "art-76",
+      "Artículo 76. Alegaciones."
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title3",
+      "art-33",
+      "Artículo 33. Determinación o modificación de retribucio"
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title4",
+      "art-22",
+      "Artículo 22. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title4",
+      "art-26",
+      "Artículo 26. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title8",
+      "art-50",
+      "Artículo 50. Infracciones por obstrucción a la labor in"
+    ],
+    [
+      "BOE-A-2020-16350",
+      "title3",
+      "art-36",
+      "Artículo 36. Reintegros e incumplimientos."
+    ],
+    [
+      "BOE-A-2020-16350",
+      "title4",
+      "art-41",
+      "Artículo 41. Exclusión general de responsabilidad indem"
+    ],
+    [
+      "BOE-A-2021-3698",
+      "title5",
+      "art-48",
+      "Artículo 48. Justificación anual de la subvención."
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title4",
+      "art-84",
+      "Artículo 84. Rechazo de proposiciones."
+    ],
+    [
+      "BOE-A-2022-7190",
+      "title2",
+      "art-22",
+      "Artículo 22. Reintegros e incumplimientos."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title5",
+      "art-84",
+      "Artículo 84. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title5",
+      "art-85",
+      "Artículo 85. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title7",
+      "art-70",
+      "Artículo 70. Normas concursales."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title7",
+      "art-73",
+      "Artículo 73. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title7",
+      "art-74",
+      "Artículo 74. Infracciones graves."
     ]
   ],
   "omisiones": [
@@ -1581,6 +1719,24 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-128",
       "Artículo 128."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-230",
+      "Artículo 230."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-297",
+      "Artículo 297 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-299",
+      "Artículo 299 (1)."
     ]
   ],
   "omi": [
@@ -1639,6 +1795,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-132",
       "Artículo 132."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-203",
+      "Artículo 203 (1)."
     ]
   ],
   "omitir": [
@@ -1695,6 +1857,24 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title3",
       "art-79",
       "Artículo 79. Infracciones en el ámbito del sistema naci"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-244",
+      "Artículo 244. De las faltas reglamentarias en zona fran"
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title3",
+      "art-12",
+      "Artículo 12. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-20823",
+      "title5",
+      "art-20",
+      "Artículo 20. Publicidad de los arrendamientos."
     ]
   ],
   "omitido": [
@@ -1799,6 +1979,30 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title7",
       "art-86",
       "Artículo 86. Obligaciones contables."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-68",
+      "Artículo 68 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-296",
+      "Artículo 296."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-406",
+      "Artículo 406."
+    ],
+    [
+      "BOE-A-1994-26003",
+      "title2",
+      "art-25",
+      "Artículo 25. Derecho de adquisición preferente."
     ]
   ],
   "omitida": [
@@ -1949,6 +2153,36 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "articulo-decimo-modificacion-de-la-ley-de-procedimiento-labo",
       "Artículo décimo. Modificación de la Ley de Procedimient"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-292",
+      "Artículo 292."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-301",
+      "Artículo 301 (1)."
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title7",
+      "art-133",
+      "Artículo 133. Participación de los ciudadanos en el pro"
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title8",
+      "art-148",
+      "Artículo 148. Relaciones valoradas."
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title11",
+      "art-199",
+      "Artículo 199. Valoración de los trabajos y certificacio"
     ]
   ],
   "omfn": [
@@ -2031,6 +2265,36 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-4",
       "Artículo 4. Estudio justificativo de la solicitud de re"
+    ]
+  ],
+  "omitiera": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-301",
+      "Artículo 301 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-303",
+      "Artículo 303 (1)."
+    ]
+  ],
+  "omitiesen": [
+    [
+      "BOE-A-2015-10565",
+      "title4",
+      "art-40",
+      "Artículo 40. Notificación."
+    ]
+  ],
+  "omitirlos": [
+    [
+      "BOE-A-2000-15060",
+      "title4",
+      "art-21",
+      "Artículo 21. Infracciones leves."
     ]
   ]
 };

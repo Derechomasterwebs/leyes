@@ -379,6 +379,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-42",
       "Artículo 42. Gestión de las posibilidades de pesca no u"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-119",
+      "Artículo 119."
     ]
   ],
   "flotante": [
@@ -429,6 +435,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-32",
       "Artículo 32. Teléfonos públicos de pago u otros puntos "
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-255",
+      "Artículo 255."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title8",
+      "art-106",
+      "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title8",
+      "art-107",
+      "Artículo 107. Infracciones graves."
     ]
   ],
   "fletes": [
@@ -461,6 +485,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title6",
       "art-33",
       "Artículo 33. Bonificación por rentas obtenidas en Ceuta"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-240",
+      "Artículo 240. Del abandono y venta de géneros en zona f"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-320",
+      "Artículo 320."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-405",
+      "Artículo 405."
     ]
   ],
   "flotantes": [
@@ -547,6 +589,72 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title17",
       "art-308",
       "Artículo 308. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title2",
+      "art-4-2",
+      "Artículo 4.º"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-145",
+      "Artículo 145."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-247",
+      "Artículo 247."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-248",
+      "Artículo 248."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-249",
+      "Artículo 249 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-252",
+      "Artículo 252."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-253",
+      "Artículo 253."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-254",
+      "Artículo 254."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-256",
+      "Artículo 256 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-398",
+      "Artículo 398."
     ]
   ],
   "flote": [
@@ -923,6 +1031,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title8",
       "art-120",
       "Artículo 120. Obligaciones contables. Facultades de la "
+    ],
+    [
+      "BOE-A-1982-837",
+      "title2",
+      "articulo-diecinueve",
+      "Artículo diecinueve"
     ]
   ],
   "flexibilizar": [
@@ -1179,6 +1293,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-39",
       "Artículo 39. Mecanismo de optimización en la gestión de"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title2",
+      "art-20",
+      "Artículo 20. Compromisos de coinversión en redes de muy"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title5",
+      "art-85",
+      "Artículo 85. De la administración del dominio público r"
     ]
   ],
   "flexible": [
@@ -1385,6 +1511,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title6",
       "art-131",
       "Artículo 131. Definiciones y normas sobre la supervisió"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-70",
+      "Artículo 70. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2023-5365",
+      "title3",
+      "art-33",
+      "Artículo 33. Sistema de formación en el trabajo."
     ]
   ],
   "flora": [
@@ -1477,6 +1615,36 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencias de desarrollo normativo y eje"
+    ],
+    [
+      "BOE-A-1982-837",
+      "title2",
+      "articulo-dieciocho",
+      "Artículo dieciocho"
+    ],
+    [
+      "BOE-A-1982-837",
+      "title2",
+      "articulo-veinte",
+      "Artículo veinte"
+    ],
+    [
+      "BOE-A-2026-23763",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title3",
+      "art-32",
+      "Artículo 32. Condiciones específicas."
     ]
   ],
   "flagrante": [
@@ -1563,6 +1731,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title4",
+      "art-18",
+      "Artículo 18. Estatuto de los diputados."
+    ],
+    [
+      "BOE-A-1982-837",
+      "title3",
+      "articulo-cincuenta-y-seis",
+      "Artículo cincuenta y seis"
     ]
   ],
   "fluvial": [
@@ -1649,6 +1829,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title3",
+      "art-9",
+      "Artículo 9. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-1982-15031",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "flujo": [
@@ -1845,6 +2037,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title3",
+      "art-9",
+      "Artículo 9. Competencias exclusivas."
     ]
   ],
   "fletamento": [
@@ -1883,6 +2081,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title7",
       "art-114",
       "Artículo 114. Determinación de la base imponible por el"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-74",
+      "Artículo 74. Armonización y adaptación de la normativa "
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-80",
+      "Artículo 80. Armonización y adaptación de la normativa "
     ]
   ],
   "fluidos": [
@@ -2173,6 +2383,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-31",
       "Artículo 31. Medidas de gestión de los recursos pesquer"
+    ],
+    [
+      "BOE-A-2026-23759",
+      "title2",
+      "art-7",
+      "Artículo 7. Exenciones y flexibilización relativas al c"
     ]
   ],
   "flexibles": [
@@ -2265,6 +2481,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-18",
       "Artículo 18. Competencias en materia de currículo."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-280",
+      "Artículo 280."
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-70",
+      "Artículo 70. Impuesto sobre Actividades Económicas."
     ]
   ],
   "fluye": [
@@ -2357,6 +2585,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-25",
       "Artículo 25. Definición y características de los centro"
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title7",
+      "art-114",
+      "Artículo 114. Obligación de cuota de obra audiovisual e"
     ]
   ],
   "fluorados": [
@@ -2627,6 +2861,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-20",
       "Artículo 20. Préstamos inmobiliarios en moneda extranje"
+    ],
+    [
+      "BOE-A-2026-24190",
+      "title3",
+      "art-11",
+      "Artículo 11. Servicio de acceso a internet de banda anc"
     ]
   ],
   "flexibilizaciones": [
@@ -2673,6 +2913,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2023-5365",
+      "title3",
+      "art-31",
+      "Artículo 31. Concepto de las políticas activas de emple"
     ]
   ],
   "flamenco": [
@@ -2711,6 +2957,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-29",
       "Artículo 29. Departamento de atención a la clientela y "
+    ],
+    [
+      "BOE-A-2023-5365",
+      "title1",
+      "art-12",
+      "Artículo 12. La Estrategia Española de Apoyo Activo al "
     ]
   ],
   "flexibilizada": [
@@ -2869,6 +3121,30 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-4",
       "Artículo 4. La Secretaría General de Universidades."
+    ]
+  ],
+  "flotamiento": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-65",
+      "Artículo 65."
+    ]
+  ],
+  "flotando": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-335",
+      "Artículo 335 (1)."
+    ]
+  ],
+  "flight": [
+    [
+      "BOE-A-1995-6058",
+      "title1",
+      "art-5",
+      "Artículo 5. Deber de inscripción."
     ]
   ]
 };

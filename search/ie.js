@@ -69,6 +69,12 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title3",
       "art-62",
       "Artículo 62. Retribución de las actividades reguladas d"
+    ],
+    [
+      "BOE-A-2022-7190",
+      "title2",
+      "art-18",
+      "Artículo 18. Recursos."
     ]
   ],
   "ie2004": [
@@ -93,6 +99,108 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title1",
       "art-4",
       "Artículo 4. La Secretaría General de Universidades."
+    ]
+  ],
+  "ieai": [
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-8",
+      "Artículo 8. Capacidad tributaria."
+    ]
+  ],
+  "ieci": [
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-8",
+      "Artículo 8. Capacidad tributaria."
+    ]
+  ],
+  "ielte": [
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-8",
+      "Artículo 8. Capacidad tributaria."
+    ]
+  ],
+  "ieae": [
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-8",
+      "Artículo 8. Capacidad tributaria."
+    ]
+  ],
+  "ieee": [
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-8",
+      "Artículo 8. Capacidad tributaria."
+    ]
+  ],
+  "iehe": [
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-8",
+      "Artículo 8. Capacidad tributaria."
+    ]
+  ],
+  "ieei": [
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-8",
+      "Artículo 8. Capacidad tributaria."
+    ]
+  ],
+  "iece": [
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-8",
+      "Artículo 8. Capacidad tributaria."
+    ]
+  ],
+  "iehi": [
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-8",
+      "Artículo 8. Capacidad tributaria."
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-16",
+      "Artículo 16. Cesión parcial de la recaudación líquida p"
+    ]
+  ],
+  "ielti": [
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-8",
+      "Artículo 8. Capacidad tributaria."
+    ]
+  ],
+  "ieh1": [
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-16",
+      "Artículo 16. Cesión parcial de la recaudación líquida p"
+    ]
+  ],
+  "ieh2": [
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-16",
+      "Artículo 16. Cesión parcial de la recaudación líquida p"
     ]
   ]
 };

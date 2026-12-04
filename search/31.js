@@ -26,5 +26,21 @@ window.BOE_SEARCH_SHARDS["31"] = {
       "art-240",
       "Artículo 240. Concurrencia de procedimientos."
     ]
+  ],
+  "310b": [
+    [
+      "BOE-A-2022-22128",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
+    ]
+  ],
+  "313a": [
+    [
+      "BOE-A-2022-22128",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
+    ]
   ]
 };

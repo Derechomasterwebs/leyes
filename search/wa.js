@@ -15,6 +15,12 @@ window.BOE_SEARCH_SHARDS["wa"] = {
       "title1",
       "art-2",
       "Artículo 2"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-205",
+      "Artículo 205 (1)."
     ]
   ]
 };

@@ -2405,6 +2405,48 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-166",
       "Artículo 166."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-230",
+      "Artículo 230."
+    ],
+    [
+      "BOE-A-2023-5365",
+      "title1",
+      "art-10",
+      "Artículo 10. Consejo General del Sistema Nacional de Em"
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title5",
+      "art-65",
+      "Artículo 65. Consejo Superior para la Dirección y Coord"
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title4",
+      "art-18",
+      "Artículo 18. Estatuto de los diputados."
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title4",
+      "art-21",
+      "Artículo 21. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-1982-15031",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1997-24617",
+      "title1",
+      "art-22",
+      "Artículo 22. Constitución y régimen de acuerdos."
     ]
   ],
   "voz": [
@@ -3247,6 +3289,66 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-9",
       "Artículo 9. Subsecretaría de Industria y Turismo."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-240",
+      "Artículo 240. Del abandono y venta de géneros en zona f"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title7",
+      "art-421",
+      "Artículo 421 (1)."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title2",
+      "art-23",
+      "Artículo 23. Tarifas de terminación de llamadas de voz."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title2",
+      "art-34",
+      "Artículo 34. Números armonizados para los servicios arm"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-65",
+      "Artículo 65. Derechos específicos de los usuarios final"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-77",
+      "Artículo 77. Itinerancia en la Unión Europea y comunica"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title6",
+      "art-99",
+      "Artículo 99. Ministerio de Asuntos Económicos y Transfo"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title6",
+      "art-100",
+      "Artículo 100. La Comisión Nacional de los Mercados y la"
+    ],
+    [
+      "BOE-A-2023-5365",
+      "title1",
+      "art-9",
+      "Artículo 9. Conferencia Sectorial de Empleo y Asuntos L"
+    ],
+    [
+      "BOE-A-2020-16350",
+      "title3",
+      "art-28",
+      "Artículo 28. Comisión de Evaluación."
     ]
   ],
   "vocal": [
@@ -3675,6 +3777,60 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-32",
       "Artículo 32. Teléfonos públicos de pago u otros puntos "
+    ],
+    [
+      "BOE-A-2026-24190",
+      "title3",
+      "art-12",
+      "Artículo 12. Servicio de comunicación vocal."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-226",
+      "Artículo 226. De los Delegados Especiales del Estado y "
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-240",
+      "Artículo 240. Del abandono y venta de géneros en zona f"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-72",
+      "Artículo 72. Guías de abonados y servicios de informaci"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title3",
+      "art-22",
+      "Artículo 22. Retribuciones de los miembros del Consejo "
+    ],
+    [
+      "BOE-A-2020-16350",
+      "title3",
+      "art-28",
+      "Artículo 28. Comisión de Evaluación."
+    ],
+    [
+      "BOE-A-2021-3698",
+      "title7",
+      "art-55",
+      "Artículo 55. Composición."
+    ],
+    [
+      "BOE-A-2022-7190",
+      "title2",
+      "art-15",
+      "Artículo 15. Comisión de evaluación."
     ]
   ],
   "vocales": [
@@ -5425,6 +5581,60 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-8",
       "Artículo 8. Contenido de los contratos."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-60",
+      "Artículo 60."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-242",
+      "Artículo 242. De las mercancías intervenidas en régimen"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-290",
+      "Artículo 290."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-316",
+      "Artículo 316."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-70",
+      "Artículo 70. Cambio de operador y conservación de los n"
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title2",
+      "art-10",
+      "Artículo 10. Sistemas de firma admitidos por las Admini"
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title4",
+      "art-47",
+      "Artículo 47. Nulidad de pleno derecho."
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title5",
+      "art-66",
+      "Artículo 66. Solicitudes de iniciación."
     ]
   ],
   "voluntario": [
@@ -7789,6 +7999,84 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-75",
       "Artículo 75. Sujetos obligados a realizar estas aportac"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-302",
+      "Artículo 302 (1)."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-49",
+      "Artículo 49. Colaboración entre Administraciones públic"
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title5",
+      "art-64",
+      "Artículo 64. Acuerdo de iniciación en los procedimiento"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title8",
+      "art-122",
+      "Artículo 122. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title3",
+      "art-17",
+      "Artículo 17. Infracciones de los trabajadores por cuent"
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title7",
+      "art-45",
+      "Artículo 45. Sanciones a los empresarios que colaboren "
+    ],
+    [
+      "BOE-A-2023-5365",
+      "title1",
+      "art-3",
+      "Artículo 3. Otros conceptos básicos."
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title6",
+      "art-54",
+      "Artículo 54. Municipios."
+    ],
+    [
+      "BOE-A-2005-14803",
+      "title3",
+      "art-66",
+      "Artículo 66. Otras hipotecas y derechos reales en garan"
+    ],
+    [
+      "BOE-A-1994-26003",
+      "title2",
+      "art-17",
+      "Artículo 17. Determinación de la renta."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-9280",
+      "title2",
+      "art-6",
+      "Artículo 6. Prohibiciones objetivas y subjetivas."
+    ],
+    [
+      "BOE-A-2013-13811",
+      "title1",
+      "art-3",
+      "Artículo 3. Solicitud y documentación."
     ]
   ],
   "voluntarias": [
@@ -8031,6 +8319,36 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-67",
       "Artículo 67. Mejoras de las bases de cotización."
+    ],
+    [
+      "BOE-A-2015-10565",
+      "title5",
+      "art-68",
+      "Artículo 68. Subsanación y mejora de la solicitud."
+    ],
+    [
+      "BOE-A-2026-19200",
+      "title2",
+      "art-3",
+      "Artículo 3. Información general."
+    ],
+    [
+      "BOE-A-2026-19200",
+      "title3",
+      "art-11",
+      "Artículo 11. Contenido mínimo del contrato de trabajo d"
+    ],
+    [
+      "BOE-A-2026-19200",
+      "title4",
+      "art-14",
+      "Artículo 14. Contenido mínimo del contrato de trabajo d"
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title6",
+      "art-58",
+      "Artículo 58. Otras entidades locales."
     ]
   ],
   "votacion": [
@@ -8693,6 +9011,96 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title7",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-230",
+      "Artículo 230."
+    ],
+    [
+      "BOE-A-2012-5730",
+      "title3",
+      "art-15",
+      "Artículo 15. Establecimiento de los objetivos de estabi"
+    ],
+    [
+      "BOE-A-2026-18429",
+      "title1",
+      "art-18",
+      "Artículo 18. Régimen de cobranza y recuperación de las "
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title4",
+      "art-16",
+      "Artículo 16. Carácter y atribuciones."
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title4",
+      "art-22",
+      "Artículo 22. Potestad legislativa."
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title4",
+      "art-25",
+      "Artículo 25. Investidura."
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title4",
+      "art-33",
+      "Artículo 33. Legislación de urgencia."
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title7",
+      "art-65",
+      "Artículo 65. Convenios con otras Comunidades Autónomas."
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title9",
+      "art-91",
+      "Artículo 91. Procedimiento de reforma estatutaria."
+    ],
+    [
+      "BOE-A-1982-837",
+      "title3",
+      "articulo-sesenta-y-tres",
+      "Artículo sesenta y tres"
+    ],
+    [
+      "BOE-A-1982-15031",
+      "title3",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1982-15031",
+      "title3",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-1997-24617",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias de la Presidencia."
+    ],
+    [
+      "BOE-A-1997-24617",
+      "title1",
+      "art-22",
+      "Artículo 22. Constitución y régimen de acuerdos."
+    ],
+    [
+      "BOE-A-2026-20823",
+      "title4",
+      "art-18",
+      "Artículo 18. Régimen de cobranza."
     ]
   ],
   "votaciones": [
@@ -8875,6 +9283,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-6",
       "Artículo 6. La presidencia."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-230",
+      "Artículo 230."
+    ],
+    [
+      "BOE-A-1997-24617",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencia de los Vocales."
     ]
   ],
   "voten": [
@@ -8999,6 +9419,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-17",
       "Artículo 17. Disponibilidad de la capacidad."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title8",
+      "art-113",
+      "Artículo 113. Prescripción."
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title11",
+      "art-162",
+      "Artículo 162. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-1994-26003",
+      "title5",
+      "art-44",
+      "Artículo 44. Prescripción y caducidad."
+    ],
+    [
+      "BOE-A-2011-9280",
+      "title6",
+      "art-43",
+      "Artículo 43. Prescripción."
     ]
   ],
   "votado": [
@@ -9205,6 +9649,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-57",
       "Artículo 57."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title8",
+      "art-109",
+      "Artículo 109. Sanciones."
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title4",
+      "art-41",
+      "Artículo 41. Control jurisdiccional de disposiciones y "
     ]
   ],
   "vote": [
@@ -9249,6 +9705,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title4",
+      "art-28",
+      "Artículo 28. Cuestión de confianza."
+    ],
+    [
+      "BOE-A-1982-15031",
+      "title3",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "votada": [
@@ -9287,6 +9755,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title4",
+      "art-29",
+      "Artículo 29. Moción de censura."
+    ],
+    [
+      "BOE-A-1982-15031",
+      "title3",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "voluntariado": [
@@ -9499,6 +9979,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-59",
       "Artículo 59. Consecuencias del incumplimiento del requi"
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title3",
+      "art-9",
+      "Artículo 9. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title7",
+      "art-72",
+      "Artículo 72. Cooperación al desarrollo."
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title2",
+      "art-23",
+      "Artículo 23. Obligaciones de los Centros públicos de pr"
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title3",
+      "art-50",
+      "Artículo 50. Personal al servicio de las entidades de p"
     ]
   ],
   "vocalias": [
@@ -9687,6 +10191,108 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-14",
       "Artículo 14. La Presidencia, las vocalías y la secretar"
+    ],
+    [
+      "BOE-A-2020-12215",
+      "title4",
+      "art-14",
+      "Artículo 14. Comisión para el seguimiento de la transpa"
+    ],
+    [
+      "BOE-A-2020-16350",
+      "title3",
+      "art-28",
+      "Artículo 28. Comisión de Evaluación."
+    ],
+    [
+      "BOE-A-2020-16350",
+      "title4",
+      "art-45",
+      "Artículo 45. Supervisión de la gestión de la cobertura "
+    ],
+    [
+      "BOE-A-2026-22079",
+      "title1",
+      "art-8",
+      "Artículo 8. Composición."
+    ],
+    [
+      "BOE-A-2026-22079",
+      "title2",
+      "art-27",
+      "Artículo 27. Composición de la Comisión de coordinación"
+    ],
+    [
+      "BOE-A-1997-24617",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-1997-24617",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias de la Presidencia."
+    ],
+    [
+      "BOE-A-1997-24617",
+      "title1",
+      "art-6",
+      "Artículo 6. Las Vicepresidencias."
+    ],
+    [
+      "BOE-A-1997-24617",
+      "title1",
+      "art-7",
+      "Artículo 7. Competencias de las personas titulares de l"
+    ],
+    [
+      "BOE-A-1997-24617",
+      "title1",
+      "art-8",
+      "Artículo 8. Las Vocalías."
+    ],
+    [
+      "BOE-A-1997-24617",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencia de los Vocales."
+    ],
+    [
+      "BOE-A-1997-24617",
+      "title1",
+      "art-12",
+      "Artículo 12. Renovación."
+    ],
+    [
+      "BOE-A-1997-24617",
+      "title1",
+      "art-14",
+      "Artículo 14. Competencias."
+    ],
+    [
+      "BOE-A-1997-24617",
+      "title1",
+      "art-16",
+      "Artículo 16. El Pleno."
+    ],
+    [
+      "BOE-A-1997-24617",
+      "title1",
+      "art-17",
+      "Artículo 17. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-1997-24617",
+      "title1",
+      "art-22",
+      "Artículo 22. Constitución y régimen de acuerdos."
+    ],
+    [
+      "BOE-A-2021-1193",
+      "title5",
+      "art-11",
+      "Artículo 11. Composición del Patronato."
     ]
   ],
   "vocabulario": [
@@ -9713,6 +10319,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-92",
       "Artículo 92. Concreción de los requisitos y criterios d"
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title4",
+      "art-67",
+      "Artículo 67. Contenido de los pliegos de cláusulas admi"
     ]
   ],
   "vocacion": [
@@ -10019,6 +10631,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-23",
       "Artículo 23. Especialidades de los procedimientos de ev"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-238",
+      "Artículo 238. Otras operaciones especiales en la zona f"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-250",
+      "Artículo 250."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title8",
+      "art-113",
+      "Artículo 113. Prescripción."
+    ],
+    [
+      "BOE-A-2022-11311",
+      "title11",
+      "art-161",
+      "Artículo 161. Prescripción de las infracciones."
     ]
   ],
   "voluntarios": [
@@ -10165,6 +10801,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-5",
       "Art. 5. Situaciones."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-46",
+      "Artículo 46. Ubicación compartida y uso compartido de l"
     ]
   ],
   "volante": [
@@ -10591,6 +11233,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-93",
       "Artículo 93."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-76",
+      "Artículo 76. Acceso abierto a internet."
     ]
   ],
   "volatilidad": [
@@ -10769,6 +11417,36 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-25",
       "Artículo 25. El Comité de Coordinación de Servicios Far"
+    ],
+    [
+      "BOE-A-2026-22079",
+      "title1",
+      "art-8",
+      "Artículo 8. Composición."
+    ],
+    [
+      "BOE-A-2026-22079",
+      "title2",
+      "art-27",
+      "Artículo 27. Composición de la Comisión de coordinación"
+    ],
+    [
+      "BOE-A-1997-24617",
+      "title1",
+      "art-8",
+      "Artículo 8. Las Vocalías."
+    ],
+    [
+      "BOE-A-1997-24617",
+      "title1",
+      "art-17",
+      "Artículo 17. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-1997-24617",
+      "title1",
+      "art-22",
+      "Artículo 22. Constitución y régimen de acuerdos."
     ]
   ],
   "voluminosos": [
@@ -10783,6 +11461,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-25",
       "Artículo 25. Recogida separada de residuos para su valo"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-76",
+      "Artículo 76."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-110",
+      "Artículo 110."
     ]
   ],
   "volviendose": [
@@ -10791,6 +11481,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-70",
       "Artículo 70. Procedimiento de reconocimiento de cualifi"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-174",
+      "Artículo 174."
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title4",
+      "art-83",
+      "Artículo 83. Apertura de las proposiciones."
     ]
   ],
   "vocacional": [
@@ -10901,6 +11603,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title8",
       "art-95",
       "Artículo 95. Importe de las retenciones sobre rendimien"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-68",
+      "Artículo 68 (1)."
     ]
   ],
   "volanta": [
@@ -11007,6 +11715,46 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-48",
       "Artículo 48. Requisitos de los subproductos entregados "
+    ]
+  ],
+  "volverse": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-298",
+      "Artículo 298."
+    ]
+  ],
+  "volframio": [
+    [
+      "BOE-A-1947-11795",
+      "title6",
+      "art-407",
+      "Artículo 407."
+    ]
+  ],
+  "vocabularios": [
+    [
+      "BOE-A-2026-22614",
+      "title5",
+      "art-17",
+      "Artículo 17. Incorporación al Inventario Español del Pa"
+    ]
+  ],
+  "vot": [
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-86",
+      "Artículo 86. Cánones ferroviarios."
+    ]
+  ],
+  "volverla": [
+    [
+      "BOE-A-2003-8510",
+      "title5",
+      "art-90",
+      "Artículo 90. Sanciones accesorias."
     ]
   ]
 };

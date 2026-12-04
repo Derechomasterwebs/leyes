@@ -7,6 +7,18 @@ window.BOE_SEARCH_SHARDS["vl"] = {
       "title6",
       "art-89",
       "Artículo 89. Bases para el cálculo de la cuantía de la "
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-86",
+      "Artículo 86. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa por la prestación de servicios y real"
     ]
   ],
   "vli": [
@@ -29,6 +41,30 @@ window.BOE_SEARCH_SHARDS["vl"] = {
       "title1",
       "art-5",
       "Artículo 5. Especificaciones técnicas de los gases licu"
+    ]
+  ],
+  "vl3": [
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-86",
+      "Artículo 86. Cánones ferroviarios."
+    ]
+  ],
+  "vl2": [
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-86",
+      "Artículo 86. Cánones ferroviarios."
+    ]
+  ],
+  "vla": [
+    [
+      "BOE-A-2026-22081",
+      "title2",
+      "art-4",
+      "Artículo 4. Límite de exposición y prohibiciones."
     ]
   ]
 };

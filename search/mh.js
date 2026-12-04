@@ -19,6 +19,12 @@ window.BOE_SEARCH_SHARDS["mh"] = {
       "title4",
       "art-12",
       "Artículo 12. Liberación de la banda de frecuencias 694-"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-85",
+      "Artículo 85. Tasa por reserva del dominio público radio"
     ]
   ]
 };

@@ -4101,6 +4101,96 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title6",
       "art-181",
       "Artículo 181."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-62",
+      "Articulo 62 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-86",
+      "Artículo 86."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-145",
+      "Artículo 145."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-172",
+      "Artículo 172."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title7",
+      "art-424",
+      "Artículo 424."
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-55",
+      "Artículo 55. Infraestructuras comunes y redes de comuni"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-64",
+      "Artículo 64. Ampliación de la deducción por maternidad "
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-82",
+      "Artículo 82. Armonización de la normativa del Impuesto "
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-20",
+      "Artículo 20. Fondo de Suficiencia Global: Determinación"
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title4",
+      "art-25",
+      "Artículo 25. Investidura."
+    ],
+    [
+      "BOE-A-2025-76",
+      "title2",
+      "art-9",
+      "Artículo 9. Confidencialidad y protección de datos."
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title8",
+      "art-178",
+      "Artículo 178. Presupuesto de ejecución y contenido de l"
+    ],
+    [
+      "BOE-A-1982-15031",
+      "title3",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-2003-8510",
+      "title5",
+      "art-84",
+      "Artículo 84. Infracciones graves."
     ]
   ],
   "niega": [
@@ -4175,6 +4265,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-11",
       "Artículo 11. Renuncia, abstención y recusación."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title5",
+      "art-356",
+      "Artículo 356."
+    ],
+    [
+      "BOE-A-2005-19005",
+      "title2",
+      "articulo-trigesimo-regimen-juridico-del-recurso-frente-a-la-",
+      "Artículo trigésimo. Régimen jurídico del recurso frente"
     ]
   ],
   "niegue": [
@@ -4695,6 +4797,30 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title7",
       "art-4-2",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-281",
+      "Artículo 281."
+    ],
+    [
+      "BOE-A-2026-18429",
+      "title2",
+      "art-21",
+      "Artículo 21. Crédito extraordinario en el Ministerio de"
+    ],
+    [
+      "BOE-A-2026-18429",
+      "title2",
+      "art-29",
+      "Artículo 29. Subvenciones a entidades y organizaciones "
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-9",
+      "Artículo 9. Transferencia del Fondo de Garantía de Serv"
     ]
   ],
   "nino": [
@@ -4957,6 +5083,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title7",
       "art-112",
       "Artículo 112. Régimen de las comunidades titulares de m"
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title8",
+      "art-87",
+      "Artículo 87. Financiación de nivelación."
     ]
   ],
   "niquel": [
@@ -4977,6 +5109,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title7",
       "art-84",
       "Artículo 84. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-74",
+      "Artículo 74. Armonización y adaptación de la normativa "
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-75",
+      "Artículo 75. Armonización de la normativa del Impuesto "
     ]
   ],
   "nif": [
@@ -5045,6 +5189,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-3-bis",
       "Artículo 3 bis. Uso de medios electrónicos en materia d"
+    ],
+    [
+      "BOE-A-2020-16350",
+      "title2",
+      "art-5",
+      "Artículo 5. Inicio del procedimiento de certificación."
+    ],
+    [
+      "BOE-A-2020-16350",
+      "title3",
+      "art-27",
+      "Artículo 27. Formalización y presentación de solicitude"
     ]
   ],
   "nie": [
@@ -5101,6 +5257,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-3-bis",
       "Artículo 3 bis. Uso de medios electrónicos en materia d"
+    ],
+    [
+      "BOE-A-2026-22081",
+      "title4",
+      "art-23",
+      "Artículo 23. Procedimiento para el reconocimiento de la"
+    ],
+    [
+      "BOE-A-2026-22081",
+      "title4",
+      "art-24",
+      "Artículo 24. Procedimiento para el reconocimiento de la"
     ]
   ],
   "nietos": [
@@ -5471,6 +5639,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title6",
       "art-57",
       "Artículo 57. Requisito para el acceso a profesiones, of"
+    ],
+    [
+      "BOE-A-2026-18429",
+      "title2",
+      "art-21",
+      "Artículo 21. Crédito extraordinario en el Ministerio de"
+    ],
+    [
+      "BOE-A-2026-18429",
+      "title2",
+      "art-29",
+      "Artículo 29. Subvenciones a entidades y organizaciones "
     ]
   ],
   "nina": [
@@ -5825,6 +6005,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title12",
       "art-447",
       "Artículo 447. Sentencia. Ausencia de cosa juzgada en ca"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-299",
+      "Artículo 299 (1)."
     ]
   ],
   "niepi": [
@@ -5955,6 +6141,14 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-3-bis",
       "Artículo 3 bis. Uso de medios electrónicos en materia d"
+    ]
+  ],
+  "nistradores": [
+    [
+      "BOE-A-1947-11795",
+      "title3",
+      "art-27",
+      "Articulo 27. Mozos Arrumbadores"
     ]
   ]
 };

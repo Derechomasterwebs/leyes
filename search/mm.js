@@ -14,5 +14,13 @@ window.BOE_SEARCH_SHARDS["mm"] = {
       "art-58",
       "Artículo 58. Ayuda extraordinaria y temporal para sufra"
     ]
+  ],
+  "mms": [
+    [
+      "BOE-A-2026-24190",
+      "title3",
+      "art-18",
+      "Artículo 18. Control del gasto."
+    ]
   ]
 };

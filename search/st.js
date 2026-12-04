@@ -212,5 +212,13 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "art-26",
       "Artículo 26. Posibilidades de pesca no utilizadas."
     ]
+  ],
+  "statu": [
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-5",
+      "Artículo 5. Recursos adicionales que se integran en el "
+    ]
   ]
 };

@@ -19,6 +19,12 @@ window.BOE_SEARCH_SHARDS["th"] = {
       "title1",
       "art-2",
       "Artículo 2. Duración de los programas de apoyo."
+    ],
+    [
+      "BOE-A-2026-18429",
+      "title2",
+      "art-29",
+      "Artículo 29. Subvenciones a entidades y organizaciones "
     ]
   ],
   "thc": [

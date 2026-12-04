@@ -1,7 +1,7 @@
 // Tablón cronológico de cambios normativos consolidados.
 window.BOE_TABLON_CAMBIOS = {
-  "generado": "2026-12-04T22:32:19.765153+00:00",
-  "total": 32,
+  "generado": "2026-12-04T22:47:31.383990+00:00",
+  "total": 45,
   "entradas": [
     {
       "fecha": "2026-11-28",
@@ -2818,6 +2818,498 @@ window.BOE_TABLON_CAMBIOS = {
       "indiceScript": "leyes/BOE-A-2026-24299/indice.js"
     },
     {
+      "fecha": "2026-11-19",
+      "idBoe": "BOE-A-2026-24190",
+      "titulo": "Real Decreto 1026/2026, de 18 de noviembre, por el que se aprueba el Reglamento relativo al servicio universal de telecomunicaciones y otras obligaciones de servicio público en el suministro de redes y en la prestación de servicios de comunicaciones electrónicas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "2027-01-01",
+      "articulosAfectados": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento",
+          "titulo": "Artículo único. Aprobación del reglamento.",
+          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto del reglamento.",
+          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Sujetos obligados.",
+          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios aplicables en la imposición de las obligaciones de servicio público.",
+          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Principios aplicables en el cumplimiento de las obligaciones de servicio público.",
+          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Administraciones competentes.",
+          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Categorías de obligaciones de servicio público.",
+          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Concepto y delimitación de los servicios que se incluyen en el ámbito del servicio universal.",
+          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Ámbito subjetivo del servicio universal de telecomunicaciones.",
+          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Conexión subyacente en una ubicación fija.",
+          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Servicio de acceso a internet de banda ancha.",
+          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Servicio de comunicación vocal.",
+          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Solicitudes de acceso a una conexión subyacente en una ubicación fija y plazo máximo de suministro.",
+          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Objetivo general de asequibilidad.",
+          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Obligaciones generales de todos los proveedores de acceso a internet y comunicaciones vocales para garantizar asequibilidad del servicio universal a los consumidores con rentas bajas o con necesidades sociales especiales.",
+          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Obligaciones específicas del operador designado para la prestación de los servicios de comunicaciones vocales y de acceso a internet de banda ancha incluidos en el servicio universal para garantizar su asequibilidad.",
+          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Determinación y control del carácter asequible del servicio universal.",
+          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Control del gasto.",
+          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Medidas para facilitar la accesibilidad al servicio universal por las personas con discapacidad.",
+          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Prestación del servicio universal en circunstancias normales de explotación comercial.",
+          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Necesidad de designación de operador para la prestación del servicio universal.",
+          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Procedimiento de designación mediante licitación.",
+          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Procedimiento de designación directa.",
+          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Concepto de coste neto.",
+          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-24190/indice.js"
+    },
+    {
+      "fecha": "2026-11-19",
+      "idBoe": "BOE-A-2026-24189",
+      "titulo": "Real Decreto 1013/2026, de 18 de noviembre, por el que se fija el salario mínimo interprofesional para 2027.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "2027-01-01",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Cuantía del salario mínimo interprofesional para 2027.",
+          "nota": "Ref. BOE-A-2026-24189 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Complementos salariales.",
+          "nota": "Ref. BOE-A-2026-24189 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Compensación y absorción.",
+          "nota": "Ref. BOE-A-2026-24189 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Personas trabajadoras con contratos de trabajo de duración determinada cuyos servicios a una misma empresa no excedan de ciento veinte días y empleadas y empleados de hogar.",
+          "nota": "Ref. BOE-A-2026-24189 (vigencia 2027-01-01)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-24189/indice.js"
+    },
+    {
+      "fecha": "2026-11-17",
+      "idBoe": "BOE-A-2026-24003",
+      "titulo": "Real Decreto 995/2026, de 16 de noviembre, por el que se amplía y modifica la plantilla orgánica del Ministerio Fiscal para adecuarla a las necesidades existentes.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ampliación de la plantilla orgánica del Ministerio Fiscal.",
+          "nota": "Ref. BOE-A-2026-24003 (vigencia 2026-11-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Plantilla de la Carrera Fiscal.",
+          "nota": "Ref. BOE-A-2026-24003 (vigencia 2026-11-18)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-24003/indice.js"
+    },
+    {
+      "fecha": "2026-11-13",
+      "idBoe": "BOE-A-2026-23763",
+      "titulo": "Real Decreto 986/2026, de 11 de noviembre, sobre identificación de animales de compañía.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "2027-01-02",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y finalidad.",
+          "nota": "Ref. BOE-A-2026-23763 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-23763 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2026-23763 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Requisitos generales para la identificación obligatoria de animales de compañía.",
+          "nota": "Ref. BOE-A-2026-23763 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Requisitos específicos en la identificación de perros, gatos y hurones.",
+          "nota": "Ref. BOE-A-2026-23763 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Requisitos específicos en la identificación de otros animales de compañía distintos de perros, gatos y hurones.",
+          "nota": "Ref. BOE-A-2026-23763 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Actuaciones del profesional veterinario identificador respecto a la identificación electrónica de animales de compañía.",
+          "nota": "Ref. BOE-A-2026-23763 (vigencia 2027-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2026-23763 (vigencia 2027-01-02)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-23763/indice.js"
+    },
+    {
+      "fecha": "2026-11-13",
+      "idBoe": "BOE-A-2026-23760",
+      "titulo": "Real Decreto 981/2026, de 11 de noviembre, por el que se crea el Defensor/a de Víctimas de Accidentes de Transporte Colectivo, y se modifican el Real Decreto 1009/2023, de 5 de diciembre, por el que se establece la estructura orgánica básica de los departamentos ministeriales, y el Real Decreto 253/2024, de 12 de marzo, por el que se desarrolla la estructura orgánica básica del Ministerio de Transportes y Movilidad Sostenible.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación del Defensor/a de Víctimas de Accidentes de Transporte Colectivo.",
+          "nota": "Ref. BOE-A-2026-23760 (vigencia 2026-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2026-23760 (vigencia 2026-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones.",
+          "nota": "Ref. BOE-A-2026-23760 (vigencia 2026-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Organización.",
+          "nota": "Ref. BOE-A-2026-23760 (vigencia 2026-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Nombramiento del Defensor/a de Víctimas de Accidentes de Transporte Colectivo.",
+          "nota": "Ref. BOE-A-2026-23760 (vigencia 2026-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Régimen de contratación, encomiendas y convenios.",
+          "nota": "Ref. BOE-A-2026-23760 (vigencia 2026-11-14)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-23760/indice.js"
+    },
+    {
+      "fecha": "2026-11-13",
+      "idBoe": "BOE-A-2026-23759",
+      "titulo": "Real Decreto 980/2026, de 11 de noviembre, por el que se desarrolla el régimen jurídico de la obligación de promoción de obra audiovisual europea y de la diversidad lingüística.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-23759 (vigencia 2026-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito objetivo de la obligación de promoción de obra audiovisual europea y de la diversidad lingüística.",
+          "nota": "Ref. BOE-A-2026-23759 (vigencia 2026-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito subjetivo de la obligación de promoción de obra audiovisual europea y de la diversidad lingüística.",
+          "nota": "Ref. BOE-A-2026-23759 (vigencia 2026-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Obligación de cuota de obra audiovisual europea en el servicio de comunicación audiovisual televisivo lineal.",
+          "nota": "Ref. BOE-A-2026-23759 (vigencia 2026-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Obligación de cuota de obra audiovisual europea en el servicio de comunicación audiovisual televisivo a petición.",
+          "nota": "Ref. BOE-A-2026-23759 (vigencia 2026-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Obligación de prominencia de obra audiovisual europea en el servicio de comunicación audiovisual televisivo a petición.",
+          "nota": "Ref. BOE-A-2026-23759 (vigencia 2026-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Exenciones y flexibilización relativas al cumplimiento de la obligación de cuota de obra audiovisual europea.",
+          "nota": "Ref. BOE-A-2026-23759 (vigencia 2026-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Cálculo de la audiencia de un servicio de comunicación audiovisual televisivo.",
+          "nota": "Ref. BOE-A-2026-23759 (vigencia 2026-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Obras audiovisuales europeas objeto de la obligación de financiación anticipada.",
+          "nota": "Ref. BOE-A-2026-23759 (vigencia 2026-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Obligación de financiación anticipada de obra audiovisual europea para el prestador del servicio público de comunicación audiovisual televisivo.",
+          "nota": "Ref. BOE-A-2026-23759 (vigencia 2026-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Obligación de financiación anticipada de obra audiovisual europea para los prestadores del servicio de comunicación audiovisual televisivo, lineal o a petición.",
+          "nota": "Ref. BOE-A-2026-23759 (vigencia 2026-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Formas de cumplir la obligación de financiación anticipada de obra audiovisual europea.",
+          "nota": "Ref. BOE-A-2026-23759 (vigencia 2026-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Exenciones relativas al cumplimiento de la obligación de financiación anticipada de obra audiovisual europea.",
+          "nota": "Ref. BOE-A-2026-23759 (vigencia 2026-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Ingresos computables para determinar la cuantía de la obligación de financiación anticipada de obra audiovisual europea.",
+          "nota": "Ref. BOE-A-2026-23759 (vigencia 2026-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Ingresos excluidos del cómputo para determinar la cuantía de la obligación de financiación anticipada de obra audiovisual europea.",
+          "nota": "Ref. BOE-A-2026-23759 (vigencia 2026-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Gastos computables en el cumplimiento de la obligación de financiación anticipada de obra audiovisual europea.",
+          "nota": "Ref. BOE-A-2026-23759 (vigencia 2026-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Gastos computables en producción propia, encargos de producción y coproducciones.",
+          "nota": "Ref. BOE-A-2026-23759 (vigencia 2026-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Gastos computables de la adquisición de derechos de explotación.",
+          "nota": "Ref. BOE-A-2026-23759 (vigencia 2026-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Gastos computables de la contribución al Fondo de Protección a la cinematografía o al Fondo de fomento de la cinematografía y el audiovisual en lenguas cooficiales distintas al castellano.",
+          "nota": "Ref. BOE-A-2026-23759 (vigencia 2026-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Gastos computables de películas cinematográficas.",
+          "nota": "Ref. BOE-A-2026-23759 (vigencia 2026-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Gastos computables de otras obras audiovisuales europeas.",
+          "nota": "Ref. BOE-A-2026-23759 (vigencia 2026-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Gastos computables de la obligación de financiación anticipada de obra audiovisual europea en la lengua oficial del Estado o en las lenguas oficiales de las comunidades autónomas.",
+          "nota": "Ref. BOE-A-2026-23759 (vigencia 2026-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Gastos computables de la obligación de financiación anticipada de obra audiovisual europea dirigida o creada exclusivamente por mujeres.",
+          "nota": "Ref. BOE-A-2026-23759 (vigencia 2026-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Informe de declaración de cumplimiento de la obligación de cuota de obra audiovisual europea en el servicio de comunicación audiovisual televisivo lineal.",
+          "nota": "Ref. BOE-A-2026-23759 (vigencia 2026-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Informe de declaración de cumplimiento de la obligación de cuota de obra audiovisual europea en el servicio de comunicación audiovisual televisivo a petición.",
+          "nota": "Ref. BOE-A-2026-23759 (vigencia 2026-11-14)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-23759/indice.js"
+    },
+    {
       "fecha": "2026-11-11",
       "idBoe": "BOE-A-2026-23604",
       "titulo": "Real Decreto-ley 35/2026, de 10 de noviembre, de medidas urgentes para el reconocimiento y protección a las familias monoparentales y otras medidas de apoyo a familias.",
@@ -3196,6 +3688,444 @@ window.BOE_TABLON_CAMBIOS = {
       "indiceScript": "leyes/BOE-A-2026-22615/indice.js"
     },
     {
+      "fecha": "2026-10-29",
+      "idBoe": "BOE-A-2026-22614",
+      "titulo": "Real Decreto 925/2026, de 28 de octubre, por el que se desarrolla la Red Nacional de Vías Pecuarias.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-22614 (vigencia 2026-11-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2026-22614 (vigencia 2026-11-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-22614 (vigencia 2026-11-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencias de la Dirección General de Biodiversidad, Bosques y Desertificación.",
+          "nota": "Ref. BOE-A-2026-22614 (vigencia 2026-11-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Cooperación y coordinación institucional.",
+          "nota": "Ref. BOE-A-2026-22614 (vigencia 2026-11-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Composición.",
+          "nota": "Ref. BOE-A-2026-22614 (vigencia 2026-11-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Objetivos de la Red Nacional.",
+          "nota": "Ref. BOE-A-2026-22614 (vigencia 2026-11-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Administración y gestión de las vías pecuarias de la Red Nacional.",
+          "nota": "Ref. BOE-A-2026-22614 (vigencia 2026-11-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Seguimiento de la Red Nacional.",
+          "nota": "Ref. BOE-A-2026-22614 (vigencia 2026-11-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Incorporación a la Red Nacional.",
+          "nota": "Ref. BOE-A-2026-22614 (vigencia 2026-11-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Exclusión y modificación de la Red Nacional.",
+          "nota": "Ref. BOE-A-2026-22614 (vigencia 2026-11-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Actualizaciones de la Red Nacional.",
+          "nota": "Ref. BOE-A-2026-22614 (vigencia 2026-11-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Elaboración, aprobación y vigencia del Programa de Acción de la Red Nacional de Vías Pecuarias.",
+          "nota": "Ref. BOE-A-2026-22614 (vigencia 2026-11-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Objetivos del Programa de Acción de la Red Nacional de Vías Pecuarias.",
+          "nota": "Ref. BOE-A-2026-22614 (vigencia 2026-11-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Seguimiento del Programa de Acción de la Red Nacional de Vías Pecuarias.",
+          "nota": "Ref. BOE-A-2026-22614 (vigencia 2026-11-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Información básica de la Red Nacional.",
+          "nota": "Ref. BOE-A-2026-22614 (vigencia 2026-11-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Incorporación al Inventario Español del Patrimonio Natural y de la Biodiversidad y al Banco de Datos de la Naturaleza.",
+          "nota": "Ref. BOE-A-2026-22614 (vigencia 2026-11-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Objeto y contenido.",
+          "nota": "Ref. BOE-A-2026-22614 (vigencia 2026-11-18)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-22614/indice.js"
+    },
+    {
+      "fecha": "2026-10-23",
+      "idBoe": "BOE-A-2026-22081",
+      "titulo": "Real Decreto 847/2026, de 21 de octubre, por el que se establecen las disposiciones mínimas de seguridad y salud aplicables a los trabajos con riesgo de exposición al amianto.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y régimen jurídico.",
+          "nota": "Ref. BOE-A-2026-22081 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2026-22081 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-22081 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Límite de exposición y prohibiciones.",
+          "nota": "Ref. BOE-A-2026-22081 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Evaluación y control del ambiente de trabajo.",
+          "nota": "Ref. BOE-A-2026-22081 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Medidas técnicas generales de prevención y protección.",
+          "nota": "Ref. BOE-A-2026-22081 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Medidas organizativas.",
+          "nota": "Ref. BOE-A-2026-22081 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Equipos de protección individual de las vías respiratorias.",
+          "nota": "Ref. BOE-A-2026-22081 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Medidas de higiene personal y de protección individual.",
+          "nota": "Ref. BOE-A-2026-22081 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Disposiciones específicas para determinadas actividades.",
+          "nota": "Ref. BOE-A-2026-22081 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Planes de trabajo.",
+          "nota": "Ref. BOE-A-2026-22081 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Procedimiento de aprobación de los planes de trabajo.",
+          "nota": "Ref. BOE-A-2026-22081 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Comunicación de inicio de los trabajos.",
+          "nota": "Ref. BOE-A-2026-22081 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Formación de las personas trabajadoras.",
+          "nota": "Ref. BOE-A-2026-22081 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Información de las personas trabajadoras.",
+          "nota": "Ref. BOE-A-2026-22081 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Consulta y participación de las personas trabajadoras.",
+          "nota": "Ref. BOE-A-2026-22081 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Vigilancia de la salud de las personas trabajadoras.",
+          "nota": "Ref. BOE-A-2026-22081 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Obligación de inscripción en el Registro de empresas con riesgo por amianto.",
+          "nota": "Ref. BOE-A-2026-22081 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Registros de datos y archivo de documentación.",
+          "nota": "Ref. BOE-A-2026-22081 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Tratamiento de datos.",
+          "nota": "Ref. BOE-A-2026-22081 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Intercambio de información entre las Administraciones Públicas competentes.",
+          "nota": "Ref. BOE-A-2026-22081 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Carácter del reconocimiento de la capacidad técnica de los laboratorios especializados en los análisis de amianto.",
+          "nota": "Ref. BOE-A-2026-22081 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Procedimiento para el reconocimiento de la capacidad técnica de los laboratorios especializados en el análisis cuantitativo (recuento) de fibras de amianto en aire.",
+          "nota": "Ref. BOE-A-2026-22081 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Procedimiento para el reconocimiento de la capacidad técnica de los laboratorios especializados en el análisis cualitativo (identificación) de amianto en materiales.",
+          "nota": "Ref. BOE-A-2026-22081 (vigencia 2026-10-24)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-22081/indice.js"
+    },
+    {
+      "fecha": "2026-10-23",
+      "idBoe": "BOE-A-2026-22079",
+      "titulo": "Real Decreto 845/2026, de 21 de octubre, por el que se establecen las normas para la aplicación del Reglamento (UE) 2024/1252 del Parlamento Europeo y del Consejo, de 11 de abril de 2024, y del Reglamento (UE) 2024/1735 del Parlamento Europeo y del Consejo, de 13 de junio de 2024, en relación con el establecimiento de un marco para garantizar un suministro seguro y sostenible de materias primas fundamentales y para reforzar el ecosistema de fabricación de tecnologías de cero emisiones netas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Puntos de contacto únicos para proyectos de materias primas fundamentales e información a las personas interesadas.",
+          "nota": "Ref. BOE-A-2026-22079 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Efectos de la declaración de un proyecto estratégico de materias primas fundamentales.",
+          "nota": "Ref. BOE-A-2026-22079 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Programa Nacional de Exploración Minera.",
+          "nota": "Ref. BOE-A-2026-22079 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Programas Nacionales de Circularidad.",
+          "nota": "Ref. BOE-A-2026-22079 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Reglas para suministro de información a la Comisión conforme al artículo 45 del Reglamento (UE) 2024/1252 del Parlamento Europeo y del Consejo, de 11 de abril de 2024.",
+          "nota": "Ref. BOE-A-2026-22079 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Comisión de coordinación para el impulso de proyectos de materias primas fundamentales.",
+          "nota": "Ref. BOE-A-2026-22079 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Funciones.",
+          "nota": "Ref. BOE-A-2026-22079 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Composición.",
+          "nota": "Ref. BOE-A-2026-22079 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Grupos de trabajo especializados.",
+          "nota": "Ref. BOE-A-2026-22079 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Régimen de funcionamiento.",
+          "nota": "Ref. BOE-A-2026-22079 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Puntos de contacto únicos para proyectos de fabricación de tecnologías de cero emisiones netas.",
+          "nota": "Ref. BOE-A-2026-22079 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Competencias y coordinación en relación con la declaración del carácter estratégico de los proyectos de cero emisiones netas.",
+          "nota": "Ref. BOE-A-2026-22079 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Efectos de la declaración del carácter estratégico de un proyecto de cero emisiones netas en los procedimientos de concesión de autorizaciones de competencia estatal.",
+          "nota": "Ref. BOE-A-2026-22079 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Inicio del procedimiento para la declaración del carácter estratégico de proyectos de cero emisiones netas en casos de competencia estatal.",
+          "nota": "Ref. BOE-A-2026-22079 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Instrucción y resolución del procedimiento para la declaración del carácter estratégico de proyectos de cero emisiones netas en caso de competencia estatal.",
+          "nota": "Ref. BOE-A-2026-22079 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Dictamen de la Comisión Europea y modificación de la resolución de reconocimiento del carácter estratégico de proyectos de competencia estatal.",
+          "nota": "Ref. BOE-A-2026-22079 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Recursos.",
+          "nota": "Ref. BOE-A-2026-22079 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Pérdida del reconocimiento del carácter estratégico de proyectos de competencia estatal.",
+          "nota": "Ref. BOE-A-2026-22079 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Valles de aceleración de cero emisiones netas.",
+          "nota": "Ref. BOE-A-2026-22079 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Espacios controlados de pruebas de cero emisiones netas.",
+          "nota": "Ref. BOE-A-2026-22079 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Cumplimiento de las obligaciones de información a las personas interesadas.",
+          "nota": "Ref. BOE-A-2026-22079 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Seguimiento de la contribución española a los objetivos de capacidad de inyección de dióxido de carbono del Reglamento (UE) 2024/1735 del Parlamento Europeo y del Consejo, de 13 de junio de 2024.",
+          "nota": "Ref. BOE-A-2026-22079 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Seguimiento de la contribución española a los objetivos del Reglamento (UE) 2024/1735 del Parlamento Europeo y del Consejo, de 13 de junio de 2024, para reforzar el ecosistema europeo de fabricación de tecnologías de cero emisiones netas.",
+          "nota": "Ref. BOE-A-2026-22079 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Coordinación y seguimiento de los proyectos de cero emisiones netas, incluidos los proyectos estratégicos.",
+          "nota": "Ref. BOE-A-2026-22079 (vigencia 2026-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Comisión de coordinación para el impulso de proyectos de tecnologías de cero emisiones netas.",
+          "nota": "Ref. BOE-A-2026-22079 (vigencia 2026-10-24)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-22079/indice.js"
+    },
+    {
       "fecha": "2026-10-21",
       "idBoe": "BOE-A-2026-21872",
       "titulo": "Real Decreto-ley 31/2026, de 20 de octubre, para la mejora de la acción protectora de la Seguridad Social y de otras normas sociales.",
@@ -3268,6 +4198,144 @@ window.BOE_TABLON_CAMBIOS = {
       "indiceScript": "leyes/BOE-A-2026-21872/indice.js"
     },
     {
+      "fecha": "2026-10-07",
+      "idBoe": "BOE-A-2026-20823",
+      "titulo": "Real Decreto-ley 29/2026, de 6 de octubre, por el que se adoptan medidas urgentes para la protección de la función social de la vivienda y la ampliación de la oferta de vivienda asequible.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Protección del mercado de la vivienda frente a la actividad especulativa.",
+          "nota": "Ref. BOE-A-2026-20823 (vigencia 2026-10-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Suspensión de desahucios de personas vulnerables sin alternativa habitacional.",
+          "nota": "Ref. BOE-A-2026-20823 (vigencia 2026-10-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modificación de la Ley 29/1994, de 24 de noviembre, de Arrendamientos Urbanos.",
+          "nota": "Régimen sancionador aplicable a los efectos de la Ventanilla Única Digital de Arrendamientos y el Reglamento (UE) 2024/1028 del Parlamento Europeo y del Consejo, de 11 de abril de 2024, sobre la recogida y el intercambio de datos relativos a los servicios de alquiler de alojamientos de corta duración y por el que se modifica el Reglamento (UE) 2018/1724",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Modificación de la Ley 12/2023, de 24 de mayo, por el derecho a la vivienda.",
+          "nota": "«1. Los contratos de arrendamientos sometidos a la Ley 29/1994, de 24 de noviembre, de Arrendamientos Urbanos, celebrados con anterioridad a la entrada en vigor de esta ley, serán susceptibles de prórroga de conformidad con lo dispuesto en el artículo 10 de dicha ley, en la redacción introducida por la presente ley, y se actualizarán con el límite máximo aplicable de acuerdo con la disposición adicional undécima introducida por esta ley, y la redacción dada al artículo 18.1 de la Ley 29/1994, de 24 de noviembre, en la redacción dada por el Real Decreto-ley 29/2026, de 6 de octubre, por el que se adoptan medidas urgentes para la protección de la función social de la vivienda y la ampliación de la oferta de vivienda asequible, por el que se adoptan medidas urgentes en materia de vivienda para dar respuesta a la emergencia habitacional. En todo lo demás, el régimen jurídico de estos contratos será el que estuviese vigente en el momento de su celebración.»",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Modificación de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.",
+          "nota": "«2. A la demanda se acompañarán el título o títulos de crédito, revestidos de los requisitos que esta ley exige para el despacho de la ejecución, así como los demás documentos a que se refieren el artículo 550 y, en sus respectivos casos, los artículos 573 y 574 de la presente ley.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Modificación de la Ley 35/2006, de 28 de diciembre, del Impuesto de la Renta de las Personas físicas y de modificación parcial de las leyes de los Impuestos sobre Sociedades, sobre la Renta de no Residentes y sobre el Patrimonio.",
+          "nota": "El porcentaje de imputación del 1,1 por ciento previsto en el artículo 85 de esta ley resultará de aplicación en el caso de inmuebles localizados en municipios en los que los valores catastrales hayan sido revisados, modificados o determinados mediante un procedimiento de valoración colectiva de carácter general, de conformidad con la normativa catastral, siempre que hubieran entrado en vigor a partir de 1 de enero de 2012.»",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Modificación de la Ley 37/1992, de 28 de diciembre, del Impuesto sobre el Valor Añadido.",
+          "nota": "«e') Los arrendamientos de apartamentos o viviendas amueblados cuando concurran cualquiera de las siguientes circunstancias:",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Modificación del texto refundido de la Ley Reguladora de las Haciendas Locales, aprobado por Real Decreto Legislativo 2/2004, de 5 de marzo.",
+          "nota": "«Artículo 72. Tipo de gravamen. Recargo por inmuebles urbanos de uso residencial desocupados con carácter permanente y de alojamientos de uso turístico.»",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Modificación de la Ley 11/2009, de 26 de octubre, por la que se regulan las Sociedades Anónimas Cotizadas de Inversión en el Mercado Inmobiliario.",
+          "nota": "«4. La entidad estará sometida a un gravamen especial del 15 por ciento sobre el importe de los beneficios obtenidos en el ejercicio que no sea objeto de distribución, en la parte que proceda de rentas que no hayan tributado al tipo general de gravamen del Impuesto sobre Sociedades ni se trate de rentas acogidas al período de reinversión regulado en la letra b) del apartado 1 del artículo 6 de esta ley. Dicho gravamen tendrá la consideración de cuota del Impuesto sobre Sociedades.",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Impuesto sobre el Incremento de Valor de los Terrenos de Naturaleza Urbana.",
+          "nota": "Ref. BOE-A-2026-20823 (vigencia 2026-10-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Modificación de la Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas.",
+          "nota": "«Disposición adicional vigésima. Régimen patrimonial de CASA 47 Entidad Pública Empresarial.",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Cesión de inmuebles públicos a Casa 47.",
+          "nota": "Ref. BOE-A-2026-20823 (vigencia 2026-10-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Fondo de Vivienda de Impacto Social.",
+          "nota": "Ref. BOE-A-2026-20823 (vigencia 2026-10-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Regulación del concepto de vivienda asequible.",
+          "nota": "Ref. BOE-A-2026-20823 (vigencia 2026-10-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Modificación de la Ley de 16 de diciembre de 1954 sobre hipoteca mobiliaria y prenda sin desplazamiento de posesión.",
+          "nota": "«Artículo doce.",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Modificación del Real Decreto-ley 8/2023, de 27 de diciembre, por el que se adoptan medidas para afrontar las consecuencias económicas y sociales derivadas de los conflictos en Ucrania y Oriente Próximo, así como para paliar los efectos de la sequía.",
+          "nota": "6. En lo demás, en la medida en que sean compatibles con lo aquí previsto, le serán asimismo de aplicación las especialidades previstas en la disposición adicional 8.ª de la Ley 16/2022, de 5 de septiembre, de reforma del texto refundido de la Ley Concursal, aprobado por el Real Decreto Legislativo 1/2020, de 5 de mayo, para la transposición de la Directiva (UE) 2019/1023 del Parlamento Europeo y del Consejo, de 20 de junio de 2019, sobre marcos de reestructuración preventiva, exoneración de deudas e inhabilitaciones, y sobre medidas para aumentar la eficiencia de los procedimientos de reestructuración, insolvencia y exoneración de deudas, y por la que se modifica la Directiva (UE) 2017/1132 del Parlamento Europeo y del Consejo, sobre determinados aspectos del Derecho de sociedades (Directiva sobre reestructuración e insolvencia).»",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Aprobación de una línea de avales para la cobertura parcial, por cuenta del Estado, de la financiación otorgada por el ICO a fabricantes y/o promotores que presenten un proyecto con alto índice de industrialización dentro de la línea de financiación ICO CRECIMIENTO CONSTRUCCIÓN INDUSTRIALIZADA.",
+          "nota": "Ref. BOE-A-2026-20823 (vigencia 2026-10-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Régimen de cobranza.",
+          "nota": "Ref. BOE-A-2026-20823 (vigencia 2026-10-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Línea TU CASA.",
+          "nota": "Ref. BOE-A-2026-20823 (vigencia 2026-10-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Publicidad de los arrendamientos.",
+          "nota": "Ref. BOE-A-2026-20823 (vigencia 2026-10-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Modificación de la Ley 6/2023, de 17 de marzo, de los Mercados de Valores y de los Servicios de Inversión.",
+          "nota": "2. La Cuenta de Ahorro e Inversión Financia Europa se regirá por lo dispuesto en este título y por lo dispuesto en la sección 8.ª del título X de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas y de modificación parcial de las leyes de los Impuestos sobre Sociedades, sobre la Renta de no Residentes y sobre el Patrimonio.",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-20823/indice.js"
+    },
+    {
       "fecha": "2026-10-03",
       "idBoe": "BOE-A-2026-20528",
       "titulo": "Ley 4/2026, de 1 de octubre, por la que se modifican el Texto Refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social, aprobado por el Real Decreto Legislativo 1/2013, de 29 de noviembre, y la Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia, para la extensión y refuerzo de los derechos de las personas con discapacidad a la inclusión, la autonomía y la accesibilidad universal conforme al artículo 49 de la Constitución Española.",
@@ -3290,6 +4358,288 @@ window.BOE_TABLON_CAMBIOS = {
         }
       ],
       "indiceScript": "leyes/BOE-A-2026-20528/indice.js"
+    },
+    {
+      "fecha": "2026-09-15",
+      "idBoe": "BOE-A-2026-19200",
+      "titulo": "Real Decreto 723/2026, de 9 de septiembre, por el que se transpone la Directiva (UE) 2019/1152 del Parlamento Europeo y del Consejo, de 20 de junio de 2019, relativa a unas condiciones laborales transparentes y previsibles en la Unión Europea.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-19200 (vigencia 2026-10-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Se modifica el apartado 2 por el art. 4 del Real Decreto-ley 39/2026, de 17 de noviembre. Ref. BOE-A-2026-24121",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Información general.",
+          "nota": "Ref. BOE-A-2026-19200 (vigencia 2026-10-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Información adicional en los supuestos de prestación de servicios en el extranjero.",
+          "nota": "Ref. BOE-A-2026-19200 (vigencia 2026-10-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Información sobre la modificación de las condiciones de la relación laboral.",
+          "nota": "Ref. BOE-A-2026-19200 (vigencia 2026-10-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Medios de información.",
+          "nota": "Ref. BOE-A-2026-19200 (vigencia 2026-10-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Plazos de información.",
+          "nota": "Ref. BOE-A-2026-19200 (vigencia 2026-10-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. No afectación de otras disposiciones del texto refundido de la Ley del Estatuto de los Trabajadores.",
+          "nota": "Ref. BOE-A-2026-19200 (vigencia 2026-10-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Ámbito de aplicación de este capítulo.",
+          "nota": "Ref. BOE-A-2026-19200 (vigencia 2026-10-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Obligaciones relativas al contrato de trabajo de los pescadores.",
+          "nota": "Ref. BOE-A-2026-19200 (vigencia 2026-10-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Contenido mínimo del contrato de trabajo de los pescadores.",
+          "nota": "Ref. BOE-A-2026-19200 (vigencia 2026-10-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Ámbito de aplicación de este capítulo.",
+          "nota": "Ref. BOE-A-2026-19200 (vigencia 2026-10-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Obligaciones relativas al contrato de trabajo de la gente de mar.",
+          "nota": "Ref. BOE-A-2026-19200 (vigencia 2026-10-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Contenido mínimo del contrato de trabajo de la gente de mar.",
+          "nota": "Ref. BOE-A-2026-19200 (vigencia 2026-10-05)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-19200/indice.js"
+    },
+    {
+      "fecha": "2026-09-02",
+      "idBoe": "BOE-A-2026-18429",
+      "titulo": "Real Decreto-ley 22/2026, de 1 de septiembre, por el que se aprueban medidas urgentes de carácter social y económico de apoyo a la ciudad de Ceuta.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Línea de ayudas directas a empresas y profesionales.",
+          "nota": "Ref. BOE-A-2026-18429 (vigencia 2026-09-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Medidas a favor de trabajadores autónomos en el Impuesto sobre la Renta de las Personas Físicas que desarrollen su actividad en Ceuta.",
+          "nota": "«Disposición adicional sexagésima cuarta. Reducción en 2026 para el cálculo del rendimiento neto de las actividades económicas desarrolladas en Ceuta.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Medidas en el Impuesto sobre Sociedades.",
+          "nota": "«1. Tendrá una bonificación del 60 por ciento, la parte de cuota íntegra que corresponda a las rentas obtenidas en Ceuta o Melilla por entidades que operen efectiva y materialmente en dichos territorios.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Objeto y finalidad.",
+          "nota": "Ref. BOE-A-2026-18429 (vigencia 2026-09-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Entidad beneficiaria y colaboración institucional.",
+          "nota": "Ref. BOE-A-2026-18429 (vigencia 2026-09-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Cuantía máxima y financiación.",
+          "nota": "Ref. BOE-A-2026-18429 (vigencia 2026-09-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Líneas de actuación financiables.",
+          "nota": "Ref. BOE-A-2026-18429 (vigencia 2026-09-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Destinatarios finales y condiciones de elegibilidad.",
+          "nota": "Ref. BOE-A-2026-18429 (vigencia 2026-09-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Convenios de ejecución.",
+          "nota": "Ref. BOE-A-2026-18429 (vigencia 2026-09-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Pago de la ayuda y exoneración de garantías.",
+          "nota": "Ref. BOE-A-2026-18429 (vigencia 2026-09-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Compatibilidad, seguros y prohibición de doble financiación.",
+          "nota": "Ref. BOE-A-2026-18429 (vigencia 2026-09-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Obligaciones de la Cámara Oficial de Comercio, Industria, Servicios y Navegación de Ceuta.",
+          "nota": "Ref. BOE-A-2026-18429 (vigencia 2026-09-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Justificación.",
+          "nota": "Ref. BOE-A-2026-18429 (vigencia 2026-09-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Reintegro y régimen sancionador.",
+          "nota": "Ref. BOE-A-2026-18429 (vigencia 2026-09-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Plan ICEX de fomento de la internacionalización de las empresas de Ceuta.",
+          "nota": "Se modifica el apartado 2 por el art. 7 del Real Decreto-ley 38/2026, de 17 de noviembre. Ref. BOE-A-2026-24120",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Plan extraordinario de promoción internacional del turismo en la ciudad de Ceuta a través del Instituto de Turismo de España (TURESPAÑA).",
+          "nota": "Ref. BOE-A-2026-18429 (vigencia 2026-09-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Aprobación de una línea de avales para la cobertura por cuenta del Estado de la financiación otorgada a empresas y personas trabajadoras autónomas.",
+          "nota": "Ref. BOE-A-2026-18429 (vigencia 2026-09-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Régimen de cobranza y recuperación de las operaciones avaladas.",
+          "nota": "Ref. BOE-A-2026-18429 (vigencia 2026-09-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Subvención destinada a la realización de una aportación al Fondo de Provisiones Técnicas de una sociedad de garantía recíproca para el apoyo a la actividad económica en Ceuta.",
+          "nota": "Ref. BOE-A-2026-18429 (vigencia 2026-09-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Suplemento de crédito en el presupuesto del Ministerio de Inclusión, Seguridad Social y Migraciones.",
+          "nota": "Ref. BOE-A-2026-18429 (vigencia 2026-09-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Crédito extraordinario en el Ministerio de Juventud e Infancia.",
+          "nota": "Ref. BOE-A-2026-18429 (vigencia 2026-09-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Gastos extraordinarios en el INGESA relacionados con la crisis humanitaria de Ceuta.",
+          "nota": "Ref. BOE-A-2026-18429 (vigencia 2026-09-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Crédito extraordinario en el Ministerio de Sanidad para la financiación de los gastos extraordinarios relacionados con la crisis humanitaria de Ceuta.",
+          "nota": "Ref. BOE-A-2026-18429 (vigencia 2026-09-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Gastos extraordinarios del Ministerio de Política Territorial y Memoria Democrática relacionados con la crisis humanitaria de Ceuta.",
+          "nota": "Ref. BOE-A-2026-18429 (vigencia 2026-09-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Suplementos de crédito en el presupuesto del Ministerio de Política Territorial y Memoria Democrática para atender actuaciones urgentes en la Delegación del Gobierno en Ceuta.",
+          "nota": "Ref. BOE-A-2026-18429 (vigencia 2026-09-03)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-18429/indice.js"
+    },
+    {
+      "fecha": "2026-07-09",
+      "idBoe": "BOE-A-2026-14879",
+      "titulo": "Real Decreto 560/2026, de 8 de julio, por el que se amplía y modifica la plantilla orgánica del Ministerio Fiscal para adecuarla a las necesidades existentes.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ampliación de la plantilla orgánica del Ministerio Fiscal.",
+          "nota": "Ref. BOE-A-2026-14879 (vigencia 2026-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Plantilla de la Carrera Fiscal.",
+          "nota": "Se deroga por la disposición derogatoria única del Real Decreto 995/2026, de 16 de noviembre. Ref. BOE-A-2026-24003",
+          "derogado": true
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-14879/indice.js"
     }
   ]
 };

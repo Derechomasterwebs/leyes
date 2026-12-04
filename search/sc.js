@@ -289,6 +289,12 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title7",
       "art-85",
       "Artículo 85. Pérdidas de los establecimientos permanent"
+    ],
+    [
+      "BOE-A-2000-15060",
+      "title3",
+      "art-10-bis",
+      "Artículo 10 bis. Infracciones graves y muy graves."
     ]
   ],
   "scomber": [

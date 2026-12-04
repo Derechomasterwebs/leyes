@@ -915,6 +915,12 @@ window.BOE_SEARCH_SHARDS["ii"] = {
       "title5",
       "art-139",
       "Artículo 139. Alcance de la cesión y punto de conexión "
+    ],
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-19",
+      "Artículo 19. Transferencia del Fondo de Garantía: Entre"
     ]
   ],
   "iiia": [

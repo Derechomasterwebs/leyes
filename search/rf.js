@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["rf"] = {
       "art-35",
       "Artículo 35. Uso y suministro de fuentes de energía alt"
     ]
+  ],
+  "rfef": [
+    [
+      "BOE-A-2022-11311",
+      "title8",
+      "art-146",
+      "Artículo 146. Catálogo de acontecimientos de interés ge"
+    ]
   ]
 };

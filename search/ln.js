@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["ln"] = {
       "art-157",
       "Artículo 157. Cálculo de la rentabilidad anual."
     ]
+  ],
+  "lnterterritorial": [
+    [
+      "BOE-A-2022-22128",
+      "title7",
+      "art-121",
+      "Artículo 121. Fondos de Compensación Interterritorial."
+    ]
   ]
 };

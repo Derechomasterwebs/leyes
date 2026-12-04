@@ -1,0 +1,586 @@
+<!-- ART:art-92 -->
+# Artículo 92. Régimen jurídico y saldos deudores.
+
+Uno. Una vez conocida la variación de los ingresos tributarios del Estado del año 2021 respecto de 2004, y los demás datos necesarios, se procederá al cálculo de la liquidación definitiva de la participación en tributos del Estado, correspondiente al ejercicio 2021, en los términos de los artículos 111 a 124 y 135 a 146 del texto refundido de la Ley Reguladora de las Haciendas Locales, aprobado por Real Decreto Legislativo 2/2004, de 5 de marzo, teniendo además en cuenta las normas recogidas en los artículos 89 a 92, 94 y 95, 97 a 100, 102 y 104 de la Ley 11/2020, de 30 de diciembre, de Presupuestos Generales del Estado para el año 2021.
+
+Asimismo, y en aplicación de lo dispuesto en el artículo 76.Uno de la Ley 22/2021, de 28 de diciembre, de Presupuestos Generales del Estado para el año 2022, en la liquidación definitiva de la participación en tributos del Estado para el año 2021 se considerarán los criterios establecidos en la sección 1.ª del capítulo I, del título VII, de la Ley 11/2020, de 30 de diciembre, de Presupuestos Generales del Estado para el año 2021, relativos a la revisión cuatrienal del ámbito subjetivo de aplicación de los modelos de financiación de los municipios incluidos en los artículos 111, 122 y 125 del texto refundido de la Ley reguladora de las Haciendas Locales, aprobado por Real Decreto Legislativo 2/2004, de 5 de marzo, teniendo en cuenta la población de derecho según el Padrón de la población municipal vigente a 1 de enero de 2020 y aprobado oficialmente por el Gobierno.
+
+Dos. Los saldos deudores que se pudieran derivar de la liquidación a la que se refiere el apartado anterior, en el componente de financiación que no corresponda a cesión de rendimientos recaudatorios en impuestos estatales, serán reembolsados por las Entidades Locales afectadas mediante compensación con cargo a las entregas a cuenta que, en concepto de participación en los tributos del Estado definida en la sección 3.ª y en la subsección 1.ª de la sección 5.ª de este capítulo, se perciban con posterioridad a la mencionada liquidación, en un periodo máximo de tres años, mediante retenciones trimestrales equivalentes al 25 por ciento de una entrega mensual, salvo que, aplicando este criterio, se exceda el plazo señalado, en cuyo caso se ajustará la frecuencia y la cuantía de las retenciones correspondientes al objeto de que no se produzca esta situación.
+
+Tres. Los saldos deudores que se pudieran derivar de la liquidación a la que se refiere el apartado Uno anterior, en el componente de financiación que corresponda a cesión de rendimientos recaudatorios en impuestos estatales, serán reembolsados por las Entidades Locales afectadas mediante compensación con cargo a los posibles saldos acreedores que se deriven de la liquidación del componente correspondiente al concepto de participación en los tributos del Estado definida en la sección 3.ª y en la subsección 1.ª de la sección 5.ª de este capítulo. Los saldos deudores restantes después de aplicar la compensación anteriormente citada, serán reembolsados por las Entidades Locales mediante compensación en las entregas a cuenta que, por cada impuesto estatal incluido en aquella cesión, perciban, sin las limitaciones de porcentajes y plazos establecidos en el apartado anterior.
+
+Cuatro. Si el importe de las liquidaciones definitivas a que se refiere el apartado Dos de este artículo fuera a favor del Estado, se reflejará como derecho en el capítulo IV del Presupuesto de Ingresos del Estado.
+
+Cinco. El importe de la liquidación definitiva de las compensaciones derivadas de la reforma del Impuesto sobre Actividades Económicas a favor de las Comunidades Autónomas uniprovinciales de Cantabria, Madrid y la Rioja podrán ser objeto de integración en las cuantías que les correspondan en aplicación del sistema de financiación de las Comunidades Autónomas de régimen común y de las Ciudades con Estatuto de Autonomía, por acuerdo de la respectiva Comisión Mixta, previo informe de la Subcomisión de Régimen Económico, Financiero y Fiscal de la Comisión Nacional de Administración Local, mediante las modificaciones y ajustes que procedan en los respectivos créditos presupuestarios.
+
+Seis. Cuando las retenciones citadas en este artículo concurran con las reguladas en el artículo 117 tendrán carácter preferente frente a aquellas y no computarán para el cálculo de los porcentajes establecidos en el apartado Dos del citado artículo.
+
+<!-- ART:art-93 -->
+# Artículo 93. Cesión de rendimientos recaudatorios del Impuesto sobre la Renta de las Personas Físicas: Determinación de las entregas a cuenta y de la liquidación definitiva.
+
+Uno. Los municipios incluidos en el ámbito subjetivo del artículo 111 del texto refundido de la Ley Reguladora de las Haciendas Locales, aprobado por Real Decreto Legislativo 2/2004, de 5 de marzo, participarán en la recaudación líquida que se obtenga en 2023 mediante doce entregas mensuales a cuenta de la liquidación definitiva. El importe total de estas entregas a cuenta se efectuará mediante la siguiente operación:
+
+ECIRPFm = 0,021336 x CL2020m x IA2023//2020 x 0,95
+
+Siendo:
+
+– ECIRPFm: Importe anual de entregas a cuenta por cesión de rendimientos recaudatorios del Impuesto sobre la Renta de las Personas Físicas del municipio m.
+
+– CL2020m: Cuota líquida estatal del Impuesto sobre la Renta de las Personas Físicas en el municipio m en el año 2020, último conocido.
+
+– IA2023/2020: Índice de actualización de la cuota líquida estatal entre el año 2020, último conocido, y el año 2023. Este índice es el resultado de dividir el importe de la previsión presupuestaria, para 2023, por retenciones, pagos a cuenta y pagos fraccionados, entre el importe de los derechos liquidados por estos conceptos, correspondientes al año 2020, último del que se conocen las cuotas líquidas de los municipios.
+
+El importe que se obtenga en concepto de entregas a cuenta, según la fórmula anterior, se hará efectivo a cada municipio, tramitándose como devoluciones de ingresos en el concepto del Impuesto sobre la Renta de las Personas Físicas.
+
+Dos. La liquidación definitiva se determinará por la diferencia entre las entregas a cuenta percibidas y el valor definitivo de la cesión de la cuota líquida correspondiente a cada municipio, determinada en los términos del artículo 115 del texto refundido de la Ley Reguladora de las Haciendas Locales aprobado por Real Decreto Legislativo 2/2004, de 5 de marzo, y se aplicará, a estos efectos, el porcentaje de cesión recogido en el apartado anterior, conforme a lo establecido en la disposición final sexta de la Ley 2/2012, de 29 de junio, de Presupuestos Generales del Estado para el año 2012.
+
+<!-- ART:art-94 -->
+# Artículo 94. Cesión de la recaudación líquida del Impuesto sobre el Valor Añadido: Determinación de las entregas a cuenta y de la liquidación definitiva.
+
+Uno. Los municipios a los que se refiere el artículo precedente participarán en la recaudación líquida que se obtenga, por el Impuesto sobre el Valor Añadido, mediante la determinación de doce entregas mensuales a cuenta de la liquidación definitiva.
+
+La determinación para cada municipio del importe total de estas entregas a cuenta se efectuará mediante la siguiente operación:
+
+ECIVAm = PCIVA* x RPIVA x ICPi x (Pm / Pi) x 0,95
+
+Siendo:
+
+– PCIVA*: Porcentaje de cesión de rendimientos recaudatorios del Impuesto sobre el Valor Añadido a favor de los municipios, que, para estas entregas a cuenta, será del 2,3266 por ciento.
+
+– ECIVAm: Importe anual de las entregas a cuenta del municipio m, en concepto de cesión de la recaudación de Impuesto sobre el Valor Añadido prevista para el año 2023.
+
+– RPIVA: Importe de la previsión presupuestaria de la recaudación líquida que corresponde al Estado del Impuesto sobre el Valor Añadido para el año 2023
+
+– ICPi: Índice provisional de consumo de la Comunidad Autónoma i para el año 2023. A estos efectos se tendrá en cuenta el último dato disponible, que corresponde al utilizado para el cálculo de la liquidación definitiva del año 2020.
+
+– Pm y Pi: Poblaciones del municipio m y de la Comunidad Autónoma i respectiva. A estos efectos, se considerará la población de derecho según el Padrón de la población municipal vigente a 1 de enero de 2023 y aprobado oficialmente por el Gobierno.
+
+El importe que se obtenga en concepto de entregas a cuenta, según la fórmula anterior, se hará efectivo a cada municipio, tramitándose como devoluciones de ingresos en el concepto del Impuesto sobre el Valor Añadido.
+
+Dos. La liquidación definitiva se determinará por la diferencia entre las entregas a cuenta percibidas y el valor definitivo de la cesión de la recaudación líquida por IVA que resulte de la aplicación de lo dispuesto en el artículo 116 del texto refundido de la Ley Reguladora de las Haciendas Locales, aprobado por Real Decreto Legislativo 2/2004, de 5 de marzo, y se aplicará, a estos efectos, el porcentaje de cesión recogido en el apartado anterior, conforme a lo establecido en la disposición final sexta de la Ley 2/2012, de 29 de junio, de Presupuestos Generales del Estado para el año 2012. Para el cálculo de aquella liquidación, se considerará la población de derecho según el Padrón de la población municipal vigente a 31 de diciembre de 2023 y aprobado oficialmente por el Gobierno.
+
+<!-- ART:art-95 -->
+# Artículo 95. Cesión de la recaudación líquida por Impuestos Especiales sobre el alcohol y bebidas alcohólicas: Determinación de las entregas a cuenta y de la liquidación definitiva.
+
+Uno. Los municipios a los que se refiere el artículo 93, participarán en la recaudación líquida que se obtenga, por los Impuestos sobre la Cerveza, sobre el Vino y Bebidas Fermentadas, sobre Productos Intermedios y sobre el Alcohol y Bebidas Derivadas, mediante la determinación de doce entregas mensuales a cuenta de la liquidación definitiva.
+
+La determinación para cada municipio del importe total de estas entregas a cuenta se efectuará mediante la siguiente operación:
+
+ECIIEE(h)m = PCIIEE* x RPIIEE(h) x ICPi(h) x (Pm / Pi) x 0,95
+
+Siendo:
+
+– PCIIEE*: Porcentaje de cesión de rendimientos recaudatorios de los Impuestos Especiales sobre el Alcohol y Bebidas Derivadas, que, para estas entregas a cuenta, será del 2,9220 por ciento.
+
+– ECIIEE(h)m: Importe anual de las entregas a cuenta del municipio m, en concepto de cesión de la recaudación del Impuesto Especial h de los señalados en el primer párrafo de este apartado prevista en el año 2023.
+
+– RPIIEE(h): Importe de la previsión presupuestaria de la recaudación líquida que corresponde al Estado del Impuesto Especial h de los señalados en el primer párrafo de este apartado para el año 2023.
+
+– ICPi(h): Índice provisional de consumo de la Comunidad Autónoma i a la que pertenece el municipio m, elaborado, para el año 2023, a efectos de la asignación del Impuesto Especial h de los señalados en el primer párrafo de este apartado. A estos efectos se tendrán en cuenta los últimos datos disponibles, que corresponden a los utilizados para el cálculo de la liquidación definitiva del año 2020.
+
+– Pm y Pi: Poblaciones del municipio m y de la Comunidad Autónoma i respectiva. A estos efectos, se considerará la población de derecho según el Padrón de la población municipal vigente a 1 de enero de 2023 y aprobado oficialmente por el Gobierno.
+
+El importe que se obtenga en concepto de entregas a cuenta, según la fórmula anterior, se hará efectivo a cada municipio, tramitándose como devoluciones de ingresos en el concepto relativo a cada uno de los Impuestos Especiales señalados en el primer párrafo de este apartado.
+
+Dos. La liquidación definitiva se determinará por la diferencia entre las entregas a cuenta percibidas y el valor definitivo de la cesión de la recaudación líquida por los Impuestos Especiales señalados en el primer párrafo del apartado anterior que resulte de la aplicación de lo dispuesto en los apartados 1 y 2 del artículo 117 del texto refundido de la Ley reguladora de las Haciendas Locales aprobado por Real Decreto Legislativo 2/2004, de 5 de marzo, y se aplicará, a estos efectos, el porcentaje de cesión recogido en el apartado anterior, conforme a lo establecido en la disposición final sexta de la Ley 2/2012, de 29 de junio, de Presupuestos Generales del Estado para el año 2012. Para el cálculo de aquella liquidación, se considerará la población de derecho según el Padrón de la población municipal vigente a 31 de diciembre de 2023 y aprobado oficialmente por el Gobierno.
+
+<!-- ART:art-96 -->
+# Artículo 96. Cesión de la recaudación líquida por Impuestos Especiales sobre Hidrocarburos y sobre las Labores del Tabaco: Determinación de las entregas a cuenta y de la liquidación definitiva.
+
+Uno. Los municipios a los que se refiere el artículo 93, participarán en la recaudación líquida que se obtenga, por los Impuestos sobre Hidrocarburos y sobre las Labores del Tabaco, mediante la determinación de doce entregas mensuales a cuenta de la liquidación definitiva.
+
+El cálculo para cada municipio del importe total de estas entregas a cuenta se efectuará mediante la siguiente operación:
+
+ECIIEE(k)m = PCIIEE* x RPIIEE(k) x IPm(k) x 0,95
+
+Siendo:
+
+– PCIIEE*: Porcentaje de cesión de rendimientos recaudatorios de los Impuestos Especiales sobre Hidrocarburos y sobre las Labores del Tabaco, que, para estas entregas a cuenta, será del 2,9220 por ciento.
+
+– ECIIEE(k)m: Importe anual de las entregas a cuenta del municipio m, en concepto de cesión de la recaudación del Impuesto Especial k de los señalados en el primer párrafo de este apartado prevista en el año 2023.
+
+– RPIIEE(k): Importe de la previsión presupuestaria de la recaudación líquida que corresponde al Estado del Impuesto Especial k de los señalados en el primer párrafo de este apartado para el año 2023.
+
+– IPm(k): Índice provisional, para el año 2023, referido al municipio m, de entregas de gasolinas, gasóleos y fuelóleos, y el de ventas a expendedurías de tabaco, ponderadas ambas por los correspondientes tipos impositivos. A estos efectos se considerará índice provisional el que corresponda al último año disponible.
+
+El importe que se obtenga en concepto de entregas a cuenta, según la fórmula anterior, se hará efectivo a cada municipio, tramitándose como devoluciones de ingresos en el concepto relativo a cada uno de los Impuestos Especiales señalados en el primer párrafo de este apartado.
+
+Dos. La liquidación definitiva se determinará por la diferencia entre las entregas a cuenta percibidas y el valor definitivo de la cesión de la recaudación líquida por los Impuestos Especiales señalados en el primer párrafo del apartado anterior que resulte de la aplicación de lo dispuesto en el artículo 117 del texto refundido de la Ley Reguladora de las Haciendas Locales aprobado por Real Decreto Legislativo 2/2004, de 5 de marzo, y se aplicará, a estos efectos, el porcentaje de cesión recogido en el apartado anterior, conforme a lo establecido en la disposición final sexta de la Ley 2/2012, de 29 de junio, de Presupuestos Generales del Estado para el año 2012.
+
+<!-- ART:art-97 -->
+# Artículo 97. Determinación de las entregas a cuenta.
+
+Uno. El importe total de las entregas a cuenta de la participación de cada municipio incluido en el ámbito subjetivo del artículo 111 del texto refundido de la Ley Reguladora de las Haciendas Locales aprobado por Real Decreto Legislativo 2/2004, de 5 de marzo, en el Fondo Complementario de Financiación correspondiente a 2023, se reconocerá con cargo al crédito específico consignado en la Sección 38, Servicio 21, Secretaría General de Financiación Autonómica y Local. Entidades Locales, Programa 942 M Transferencias a Entidades Locales por participación en los ingresos del Estado.
+
+Dos. El citado importe será el 95 por ciento del Fondo Complementario de Financiación del año base 2004 multiplicado por el índice de evolución correspondiente según el artículo 121 del texto refundido de la Ley Reguladora de las Haciendas Locales aprobado por Real Decreto Legislativo 2/2004, de 5 de marzo, y teniendo en cuenta la disposición adicional septuagésima octava de la presente norma. Asimismo, en su caso, se tendrá en cuenta lo dispuesto en el artículo 86 de la Ley 11/2020, de 30 de diciembre.
+
+Tres. A la cuantía calculada según el apartado anterior para cada municipio, se le añadirá el 95 por ciento de las compensaciones por mermas de ingresos derivadas de la reforma del Impuesto sobre Actividades Económicas siguientes:
+
+a) Definitiva, de la disposición adicional décima de la Ley 51/2002, de 27 de diciembre, de Reforma de la Ley Reguladora de las Haciendas Locales, actualizada en los mismos términos que los ingresos tributarios del Estado en 2023 respecto a 2004
+
+b) Adicional, regulada en la disposición adicional segunda de la Ley 22/2005, de 18 de noviembre, actualizada en los mismos términos que los ingresos tributarios del Estado en 2023 respecto a 2006.
+
+Cuatro. Las entregas a cuenta de la participación en el Fondo Complementario de Financiación para el ejercicio 2023 serán abonadas mediante pagos mensuales equivalentes a la doceava parte del importe total que resulte de la aplicación de las normas recogidas en los apartados anteriores.
+
+<!-- ART:art-98 -->
+# Artículo 98. Liquidación definitiva.
+
+Uno. La práctica de la liquidación definitiva del Fondo Complementario de Financiación del año 2023 a favor de los municipios, se realizará con cargo al crédito que se dote en la Sección 38, Servicio 21, Secretaría General de Financiación Autonómica y Local. Entidades Locales, Programa 942M, Transferencias a Entidades Locales por participación en los ingresos del Estado, Concepto 468, relativo a la liquidación definitiva de años anteriores y compensaciones derivadas del nuevo sistema de financiación, con arreglo a las reglas contenidas en los artículos 119 y 121 del texto refundido de la Ley Reguladora de las Haciendas Locales aprobado por Real Decreto Legislativo 2/2004, de 5 de marzo. Asimismo, en su caso, se tendrá en cuenta lo dispuesto en el artículo 86 de la Ley 11/2020, de 30 de diciembre.
+
+Dos. A la cuantía calculada para cada municipio en los términos del apartado anterior, se le añadirán las compensaciones por mermas de ingresos derivadas de la reforma del Impuesto sobre Actividades Económicas siguientes:
+
+a) Definitiva, de la disposición adicional décima de la Ley 51/2002, de 27 de diciembre, de Reforma de la Ley Reguladora de las Haciendas Locales, actualizada en los mismos términos que los ingresos tributarios del Estado en 2023 respecto a 2004.
+
+b) Adicional, regulada en la disposición adicional segunda de la Ley 22/2005, de 18 de noviembre, actualizada en los mismos términos que los ingresos tributarios del Estado en 2023 respecto a 2006.
+
+Tres. La liquidación definitiva se determinará por la diferencia entre los importes de las entregas a cuenta calculadas con arreglo a lo dispuesto en el artículo anterior y de la participación definitiva calculada en los términos de los apartados anteriores.
+
+<!-- ART:art-99 -->
+# Artículo 99. Participación de los municipios en los tributos del Estado para el ejercicio 2023.
+
+Uno. El importe total destinado a pagar las entregas a cuenta a los municipios incluidos en el ámbito subjetivo del artículo 122 del texto refundido de la Ley Reguladora de las Haciendas Locales aprobado por Real Decreto Legislativo 2/2004, de 5 de marzo, será el equivalente al 95 por ciento de su participación total en los tributos del Estado para el año base 2004, multiplicado por el índice de evolución correspondiente según el artículo 123 del texto refundido de la Ley Reguladora de las Haciendas Locales aprobado por Real Decreto Legislativo 2/2004, de 5 de marzo, y teniendo en cuenta la disposición adicional septuagésima octava de la presente norma. Se reconocerá con cargo al crédito específico consignado en la Sección 38, Servicio 21, Secretaría General de Financiación Autonómica y Local. Entidades Locales, Programa 942M, Transferencias a Entidades Locales por participación en los ingresos del Estado. A estos efectos, se tendrá en cuenta lo dispuesto en el artículo 87 de la Ley 11/2020, de 30 de diciembre.
+
+Dos. La práctica de la liquidación definitiva correspondiente al año 2023 a favor de los municipios antes citados se realizará con arreglo a las reglas contenidas en los artículos 123 y 124 del texto refundido de la Ley Reguladora de las Haciendas Locales, aprobado por Real Decreto Legislativo 2/2004, de 5 de marzo, y con cargo al crédito que se dote en el Concepto 468, relativo a la liquidación definitiva de años anteriores y compensaciones derivadas del nuevo sistema de financiación, incluido en la Sección, Servicio y Programa citados en el apartado anterior.
+
+Tres. El importe total que resulte de la aplicación de las reglas contenidas en los apartados anteriores, se distribuirá de acuerdo con los siguientes criterios:
+
+a) Como regla general, cada ayuntamiento percibirá una cantidad igual a la resultante de la liquidación definitiva de la participación en los tributos del Estado del año 2003, calculada con arreglo a lo dispuesto en los apartados dos, tres, cuatro y cinco del artículo 65 de la Ley 52/2002, de 30 de diciembre, de Presupuestos Generales del Estado para el año 2003.
+
+b) El resto se distribuirá proporcionalmente a las diferencias positivas entre la cantidad que cada ayuntamiento obtendría de un reparto en función de las variables y porcentajes que a continuación se mencionan y las cantidades previstas en el párrafo anterior. A estos efectos, las variables y porcentajes a aplicar serán los siguientes:
+
+1. El 75 por ciento en función del número de habitantes de derecho de cada municipio, según el Padrón de la población municipal vigente a 31 de diciembre de 2023 y aprobado oficialmente por el Gobierno, ponderado por los siguientes coeficientes, según estratos de población:
+
+| Estrato | Número de habitantes | Coeficientes |
+| --- | --- | --- |
+| 1 | De más de 50.000. | 1,40 |
+| 2 | De 20.001 a 50.000. | 1,30 |
+| 3 | De 5.001 a 20.000. | 1,17 |
+| 4 | Hasta 5.000. | 1,00 |
+
+2. El 12,5 por ciento en función del esfuerzo fiscal medio de cada municipio en el ejercicio 2021 ponderado por el número de habitantes de derecho de cada municipio, según el Padrón municipal vigente a 31 de diciembre de 2023 y oficialmente aprobado por el Gobierno.
+
+A estos efectos, se considera esfuerzo fiscal municipal en el año 2021 el resultante de la aplicación de la fórmula siguiente:
+
+Efm = [∑ a(RcO/RPm)] x Pi
+
+En el desarrollo de esta fórmula se tendrán en cuenta los siguientes criterios:
+
+A. El factor a representa el peso medio relativo de cada tributo en relación con la recaudación líquida total obtenida en el ejercicio económico de 2021, durante el período voluntario, por el Impuesto sobre Bienes Inmuebles, por el Impuesto sobre Actividades Económicas, excluidas las cantidades percibidas como consecuencia de la distribución de las cuotas nacionales y provinciales del Impuesto sobre Actividades Económicas y el recargo provincial atribuible a las respectivas Diputaciones Provinciales, y por el Impuesto sobre Vehículos de Tracción Mecánica, para todos los municipios integrados en esta forma de financiación
+
+B. La relación RcO/RPm se calculará, para cada uno de los tributos citados en el párrafo precedente y en relación a cada municipio, de la siguiente manera:
+
+i. En el Impuesto sobre Bienes Inmuebles urbanos o rústicos, multiplicando el factor a por el tipo impositivo real fijado por el Pleno de la Corporación para el período de referencia, dividido por 0,4 o 0,3, respectivamente, que representan los tipos mínimos exigibles en cada caso y dividiéndolo a su vez por el tipo máximo potencialmente exigible en cada municipio. A estos efectos, se aplicarán los tipos de gravamen real y máximo, según lo dispuesto en los apartados 1 y 3 del artículo 72 del texto refundido de la Ley Reguladora de las Haciendas Locales, aprobado por Real Decreto Legislativo 2/2004, de 5 de marzo.
+
+El resultado así obtenido en el Impuesto sobre Bienes Inmuebles urbanos se ponderará por la razón entre la base imponible media por habitante de cada Ayuntamiento y la base imponible media por habitante del estrato en el que se encuadre, incluyendo, en su caso, la que corresponda a los bienes inmuebles de características especiales. A estos efectos, se deberá tener en cuenta lo dispuesto en la disposición adicional novena del texto refundido de la Ley Reguladora de las Haciendas Locales, aprobado por Real Decreto Legislativo 2/2004, de 5 de marzo, y que, además, los tramos de población se identificarán con los utilizados para la distribución del 75 por ciento asignado a la variable población.
+
+ii. En el Impuesto sobre Actividades Económicas, multiplicando el factor a por el importe del Padrón municipal del impuesto incluida la incidencia de la aplicación del coeficiente de situación a que se refiere el artículo 87 del texto refundido de la Ley reguladora de las Haciendas Locales, aprobado por el Real Decreto Legislativo 2/2004, de 5 de marzo, vigente en el período impositivo de 2021 y dividiéndolo por la suma de las cuotas mínimas fijadas en las tarifas del impuesto, en relación con cada supuesto de sujeción al mismo, y ponderadas por los coeficientes recogidos en el artículo 86 de la misma norma.
+
+iii. En el Impuesto sobre Vehículos de Tracción Mecánica, multiplicando el factor a por 1.
+
+iv. La suma ∑a(RcO/RPm) se multiplicará por el factor Pi, siendo este su población de derecho deducida del Padrón municipal vigente a 31 de diciembre de 2023 y aprobado oficialmente por el Gobierno.
+
+C. El coeficiente de esfuerzo fiscal medio por habitante, para cada municipio, en ningún caso podrá ser superior al quíntuplo del menor valor calculado del coeficiente de esfuerzo fiscal medio por habitante de los ayuntamientos incluidos en el estrato de población superior a 50.000 habitantes.
+
+3. El 12,5 por ciento en función del inverso de la capacidad tributaria. Se entenderá como capacidad tributaria la resultante de la relación existente entre las bases imponibles medias del Impuesto sobre Bienes Inmuebles urbanos por habitante de cada Ayuntamiento y la del estrato en el que este se encuadre, ponderada por la relación entre la población de derecho de cada municipio y la población total de los incluidos en esta modalidad de participación, deducidas del Padrón municipal vigente a 31 de diciembre de 2023 y aprobado oficialmente por el Gobierno. A estos efectos, los tramos de población se identificarán con los utilizados para la distribución del 75 por ciento asignado a la variable población.
+
+Para el cálculo de esta variable se tendrán en cuenta los datos relativos a las bases imponibles del Impuesto sobre Bienes Inmuebles de naturaleza urbana y de características especiales, de las entidades locales, correspondientes al ejercicio 2021.
+
+Cuatro. En la cuantía que resulte de la aplicación de las normas del apartado anterior, se le añadirán las compensaciones por mermas de ingresos derivadas de la reforma del Impuesto sobre Actividades Económicas siguientes:
+
+a) Definitiva, de la disposición adicional décima de la Ley 51/2002, de 27 de diciembre, de Reforma de la Ley Reguladora de las Haciendas Locales, actualizada en los mismos términos que los ingresos tributarios del Estado en 2023 respecto a 2004.
+
+b) Adicional, regulada en la disposición adicional segunda de la Ley 22/2005, de 18 de noviembre, actualizada en los mismos términos que los ingresos tributarios del Estado en 2023 respecto a 2006.
+
+Cinco. La participación de los municipios turísticos se determinará con arreglo al apartado 4 del artículo 125 del texto refundido de la Ley Reguladora de las Haciendas Locales, aprobado por Real Decreto Legislativo 2/2004, de 5 de marzo, y a lo dispuesto en los apartados tres y cuatro anteriores. A estos efectos se tendrán en cuenta los porcentajes de cesión recogidos en el artículo 96 de la presente norma. El importe de la cesión así calculada no podrá suponer, en ningún caso, minoración de la participación que resulte de la aplicación de los apartados Tres y Cuatro del presente artículo. Se considerarán municipios turísticos los que cumplan las condiciones recogidas en el apartado 1 del mencionado artículo 125, referidas a 1 de enero de 2021.
+
+Seis. Para los municipios turísticos resultantes de la revisión que debió resultar a 1 de enero de 2021, la cesión de la recaudación de los Impuestos sobre Hidrocarburos y sobre las Labores del Tabaco calculada para el año base 2004, a que hace referencia el artículo 125.4 del texto refundido de la Ley Reguladora de las Haciendas Locales, aprobado por Real Decreto Legislativo 2/2004, de 5 de marzo, será el resultado de dividir la cesión de la recaudación líquida de los Impuestos sobre Hidrocarburos y sobre las Labores del Tabaco correspondiente a cada municipio en el ejercicio 2023 por la evolución de los ingresos tributarios del Estado en este último respecto de 2004.
+
+<!-- ART:art-100 -->
+# Artículo 100. Entregas a cuenta.
+
+Uno. Las entregas a cuenta de la participación en los tributos del Estado para el ejercicio de 2023 a que se refiere el artículo anterior serán abonadas a los ayuntamientos mediante pagos mensuales equivalentes a la dozava parte del respectivo crédito. Para determinar el importe total se tendrá en cuenta lo dispuesto en el artículo 87 de la Ley 11/2020, de 30 de diciembre.
+
+Dos. La participación individual de cada municipio se determinará de acuerdo con los criterios establecidos para la distribución de la liquidación definitiva, con las siguientes variaciones:
+
+a) Se empleará la población del Padrón Municipal vigente y oficialmente aprobado por el Gobierno a 1 de enero del año 2023. Las variables esfuerzo fiscal e inverso de la capacidad tributaria se referirán a los datos de la última liquidación definitiva practicada. En todo caso, se considerará como entrega mínima a cuenta de la participación en los tributos del Estado para cada municipio una cantidad igual al 95 por ciento de la participación total definitiva correspondiente al año 2003, calculada con arreglo a lo dispuesto en los apartados dos, tres, cuatro y cinco del artículo 65 de la Ley 52/2002, de 30 de diciembre, de Presupuestos Generales del Estado para el año 2003.
+
+b) A la cuantía calculada según el párrafo anterior para cada municipio, se le añadirá el 95 por ciento de las compensaciones por mermas de ingresos derivadas de la reforma del Impuesto sobre Actividades Económicas siguientes:
+
+1. Definitiva, de la disposición adicional décima de la Ley 51/2002, de 27 de diciembre, de Reforma de la Ley Reguladora de las Haciendas Locales, actualizada en los mismos términos que los ingresos tributarios del Estado en 2023 respecto a 2004.
+
+2. Adicional, regulada en la disposición adicional segunda de la Ley 22/2005, de 18 de noviembre, actualizada en los mismos términos que los ingresos tributarios del Estado en 2023 respecto a 2006.
+
+Tres. La participación individual de cada municipio turístico se determinará de acuerdo con el apartado anterior. El importe resultante se reducirá en la cuantía de la cesión de la recaudación de los Impuestos sobre Hidrocarburos y sobre las Labores del Tabaco calculada en el año base 2004, incrementada en los mismos términos que la previsión de crecimiento de los ingresos tributarios del Estado en 2023 respecto de 2004, sumándose al resultado anterior la cesión que, por aquellos impuestos, les correspondiese, en concepto de entregas a cuenta en 2023, aplicando las normas del apartado Uno del artículo 96 de esta ley, sin que, en ningún caso, la cuantía a transferir sea inferior a la calculada con arreglo a lo dispuesto en el apartado anterior.
+
+<!-- ART:art-101 -->
+# Artículo 101. Cesión de rendimientos recaudatorios del Impuesto sobre la Renta de las Personas Físicas: Determinación de las entregas a cuenta y de la liquidación definitiva.
+
+Uno. Las provincias y entes asimilados incluidos en el ámbito subjetivo del artículo 135 del texto refundido de la Ley Reguladora de las Haciendas Locales, aprobado por Real Decreto Legislativo 2/2004, de 5 de marzo, participarán en la recaudación líquida que se obtenga en 2023 mediante el pago de doce entregas mensuales a cuenta de la liquidación definitiva.
+
+El cálculo global de la cuantía de estas entregas a cuenta se efectuará mediante la siguiente operación:
+
+ECIRPFp = 0,012561 x CL2020p x IA2023/2020 x 0,95
+
+Siendo:
+
+– ECIRPFp: Importe anual de entregas a cuenta por cesión de rendimientos recaudatorios del Impuesto sobre la Renta de las Personas Físicas de la entidad provincial o asimilada p.
+
+– CL2020p: Cuota líquida estatal del Impuesto sobre la Renta de las Personas Físicas en el ámbito de la entidad provincial o asimilada p en el año 2020, último conocido.
+
+– IA2023/2020: Índice de actualización de la cuota líquida estatal entre el año 2020, último conocido, y el año 2023. Este índice es el resultado de dividir el importe de la previsión presupuestaria, para 2023, por retenciones, pagos a cuenta y pagos fraccionados, entre el importe de los derechos liquidados por estos conceptos, correspondientes al año 2020, último del que se conocen las cuotas líquidas en el ámbito de la entidad provincial o asimilada.
+
+El importe que se obtenga en concepto de entregas a cuenta, según la fórmula anterior, se hará efectivo a cada provincia o entidad asimilada mediante transferencia por doceavas partes mensuales, tramitándose como devoluciones de ingresos en el concepto del Impuesto sobre la Renta de las Personas Físicas.
+
+Dos. La liquidación definitiva se determinará por la diferencia entre las entregas a cuenta percibidas y el valor definitivo de la cesión de la cuota líquida correspondiente a cada provincia o ente asimilado, determinada en los términos del artículo 137 del texto refundido de la Ley Reguladora de las Haciendas Locales, aprobado por Real Decreto Legislativo 2/2004, de 5 de marzo, y se aplicará, a estos efectos, el porcentaje de cesión recogido en el apartado anterior, conforme a lo establecido en la disposición final sexta de la Ley 2/2012, de 29 de junio, de Presupuestos Generales del Estado para el año 2012.
+
+<!-- ART:art-102 -->
+# Artículo 102. Cesión de la recaudación líquida del Impuesto sobre el Valor Añadido: Determinación de las entregas a cuenta y de la liquidación definitiva.
+
+Uno. Las provincias y entes asimilados a los que se refiere el artículo precedente participarán en la recaudación líquida que se obtenga, por el Impuesto sobre el Valor Añadido, mediante la determinación de doce entregas mensuales a cuenta de la liquidación definitiva.
+
+La determinación, para cada una de aquellas entidades, de la cuantía global de estas entregas a cuenta se efectuará mediante la siguiente operación:
+
+ECIVAp = PCIVA** x RPIVA x ICPi x (Pp/Pi) x 0,95
+
+Siendo:
+
+– PCIVA**: Porcentaje de cesión de rendimientos recaudatorios del Impuesto sobre el Valor Añadido a favor de las provincias y entes asimilados, que, para estas entregas a cuenta, será del 1,3699 por ciento.
+
+– ECIVAp: Importe anual de las entregas a cuenta de la provincia o entidad asimilada p, en concepto de cesión de la recaudación de Impuesto sobre el Valor Añadido prevista en el año 2023.
+
+– RPIVA: Importe de la previsión presupuestaria de la recaudación líquida correspondiente al Estado del Impuesto sobre el Valor Añadido para el año 2023.
+
+– ICPi: Índice provisional de consumo de la Comunidad Autónoma i para el año 2023. A estos efectos se tendrán en cuenta los últimos datos disponibles, que corresponden a los utilizados para el cálculo de la liquidación definitiva del año 2020.
+
+– Pp y Pi: Poblaciones de la provincia o ente asimilado p y de la Comunidad Autónoma i respectiva. A estos efectos, se considerará la población de derecho según el padrón de la población municipal vigente a 1 de enero de 2023 y aprobado oficialmente por el Gobierno.
+
+El importe que se obtenga en concepto de entregas a cuenta, según la fórmula anterior, se hará efectivo a cada provincia o entidad asimilada, tramitándose como devoluciones de ingresos en el concepto de Impuesto sobre el Valor Añadido.
+
+Dos. La liquidación definitiva se determinará por la diferencia entre las entregas a cuenta percibidas y el valor definitivo de la cesión de la recaudación líquida del Impuesto sobre el Valor Añadido que resulte de la aplicación de lo dispuesto en el artículo 138 del texto refundido de la Ley Reguladora de las Haciendas Locales, aprobado por Real Decreto Legislativo 2/2004, de 5 de marzo, y se aplicará, a estos efectos, el porcentaje de cesión recogido en el apartado anterior, conforme a lo establecido en la disposición final sexta de la Ley 2/2012, de 29 de junio, de Presupuestos Generales del Estado para el año 2012. Para el cálculo de aquella liquidación, se considerará la población de derecho según el Padrón de la población municipal vigente a 31 de diciembre de 2023 y aprobado oficialmente por el Gobierno.
+
+<!-- ART:art-103 -->
+# Artículo 103. Cesión de la recaudación líquida por Impuestos Especiales sobre el alcohol y bebidas alcohólicas: Determinación de las entregas a cuenta y de la liquidación definitiva.
+
+Uno. Las entidades incluidas en el ámbito subjetivo del artículo 135 del texto refundido de la Ley Reguladora de las Haciendas Locales, aprobado por Real Decreto Legislativo 2/2004, de 5 de marzo, participarán en la recaudación líquida que se obtenga, por los Impuestos sobre la Cerveza, sobre el Vino y Bebidas Fermentadas, sobre Productos Intermedios y sobre el Alcohol y Bebidas Derivadas, mediante la determinación de doce entregas mensuales a cuenta de la liquidación definitiva.
+
+El cálculo, para cada provincia o ente asimilado, de la cuantía global de estas entregas a cuenta se efectuará mediante la siguiente operación:
+
+ECIIEE(h)p = PCIIEE** x RPIIEE(h) x ICPi (h) x (Pp / Pi) x 0,95
+
+Siendo:
+
+– PCIIEE**: Porcentaje de cesión de rendimientos recaudatorios de los Impuestos Especiales sobre el Alcohol y Bebidas Derivadas a favor de las provincias y entes asimilados, que, para estas entregas a cuenta, será del 1,7206 por ciento.
+
+– ECIIEE(h)p: Importe anual de las entregas a cuenta de la provincia o ente asimilado p, en concepto de cesión de la recaudación del Impuesto Especial h de los señalados en el primer párrafo de este apartado prevista en el año 2023.
+
+– RPIIEE(h): Importe de la previsión presupuestaria de la recaudación líquida correspondiente al Estado del Impuesto Especial h de los señalados en el primer párrafo de este apartado para el año 2023.
+
+– ICPi(h): Índice provisional de consumo de la Comunidad Autónoma i a la que pertenece la provincia o entidad asimilada p, elaborado, para el año 2023 a efectos de la asignación del Impuesto Especial h de los señalados en el primer párrafo de este apartado. Para ello, se tendrán en cuenta los últimos datos disponibles, que corresponden a los utilizados para el cálculo de la liquidación definitiva del año 2020.
+
+– Pp y Pi: Poblaciones de la provincia o entidad asimilada p y de la Comunidad Autónoma i respectiva. A estos efectos, se considerará la población de derecho según el Padrón de la población municipal vigente a 1 de enero de 2023 y aprobado oficialmente por el Gobierno.
+
+El importe que se obtenga en concepto de entregas a cuenta, según la fórmula anterior, se hará efectivo a cada provincia o entidad asimilada, tramitándose como devoluciones de ingresos en el concepto relativo a cada uno de los Impuestos Especiales señalados en el primer párrafo de este apartado.
+
+Dos. La liquidación definitiva se determinará por la diferencia entre las entregas a cuenta percibidas y el valor definitivo de la cesión de la recaudación líquida por los Impuestos Especiales señalados en el primer párrafo del apartado anterior que resulte de la aplicación del artículo 139 del texto refundido de la Ley Reguladora de las Haciendas Locales, aprobado por Real Decreto Legislativo 2/2004, de 5 de marzo, y se aplicará, a estos efectos, el porcentaje de cesión recogido en el apartado anterior, conforme a lo establecido en la disposición final sexta de la Ley 2/2012, de 29 de junio, de Presupuestos Generales del Estado para el año 2012. Para el cálculo de aquella liquidación, se considerará la población de derecho según el Padrón de la población municipal vigente a 31 de diciembre de 2023 y aprobado oficialmente por el Gobierno.
+
+<!-- ART:art-104 -->
+# Artículo 104. Cesión de la recaudación líquida por Impuestos Especiales sobre Hidrocarburos y sobre las Labores del Tabaco: Determinación de las entregas a cuenta y de la liquidación definitiva.
+
+Uno. Las provincias y entes asimilados incluidos en el ámbito subjetivo del artículo 135 del texto refundido de la Ley Reguladora de las Haciendas Locales, aprobado por Real Decreto Legislativo 2/2004, de 5 de marzo, participarán en la recaudación líquida que se obtenga, por los Impuestos sobre Hidrocarburos y sobre las Labores del Tabaco, mediante la determinación de doce entregas mensuales a cuenta de la liquidación definitiva.
+
+El cálculo, para cada provincia o entidad asimilada, del importe total de estas entregas a cuenta se efectuará mediante la siguiente operación:
+
+ECIIEE(k)p = PCIIEE** x RPIIEE(k) x IPp(k) x 0,95
+
+Siendo:
+
+– PCIIEE**: Porcentaje de cesión de rendimientos recaudatorios de los Impuestos Especiales sobre Hidrocarburos y sobre las Labores del Tabaco a favor de las provincias y entes asimilados, que, para estas entregas a cuenta, será del 1,7206 por ciento.
+
+– ECIIEE(k)p: Importe anual de las entregas a cuenta de la provincia o ente asimilado p, en concepto de cesión de la recaudación del Impuesto Especial k de los señalados en el primer párrafo de este apartado prevista en el año 2023.
+
+– RPIIEE(k): Importe de la previsión presupuestaria de la recaudación líquida correspondiente al Estado del Impuesto Especial k de los señalados en el primer párrafo de este apartado para el año 2023.
+
+– IPp(k): Índice provisional, para el año 2023, referido a la provincia o ente asimilado p, de entregas de gasolinas, gasóleos y fuelóleos, y el de ventas a expendedurías de tabaco, ponderadas ambas por los correspondientes tipos impositivos. A estos efectos se tendrán en cuenta datos correspondientes al último año disponible.
+
+El importe que se obtenga en concepto de entregas a cuenta, según la fórmula anterior, se hará efectivo a cada entidad, tramitándose como devoluciones de ingresos en el concepto relativo a cada uno de los Impuestos Especiales señalados en el primer párrafo de este apartado.
+
+Dos. La liquidación definitiva se determinará por la diferencia entre las entregas a cuenta percibidas y el valor definitivo de la cesión de la recaudación líquida por los Impuestos Especiales señalados en el artículo anterior, que resulte de la aplicación del artículo 139 del texto refundido de la Ley reguladora de las Haciendas Locales, aprobado por Real Decreto Legislativo 2/2004, de 5 de marzo, y se aplicará, a estos efectos, el porcentaje de cesión recogido en el apartado anterior, conforme a lo establecido en la disposición final sexta de la Ley 2/2012, de 29 de junio, de Presupuestos Generales del Estado para el año 2012.
+
+<!-- ART:art-105 -->
+# Artículo 105. Determinación de las entregas a cuenta.
+
+Uno. El importe total de las entregas a cuenta de la participación de cada provincia y entidad asimilada incluida en el ámbito subjetivo del vigente artículo 135 del texto refundido de la Ley Reguladora de las Haciendas Locales aprobado por Real Decreto Legislativo 2/2004, de 5 de marzo, en el Fondo Complementario de Financiación correspondiente a 2022, y teniendo en cuenta la disposición adicional sexagésima novena de la presente norma, se reconocerá con cargo al crédito Transferencias a las Diputaciones y Cabildos Insulares. Entregas a cuenta a las Diputaciones y Cabildos Insulares, por su participación en los ingresos de los Capítulos I y II del Presupuesto del Estado, por recursos no susceptibles de cesión a las Comunidades Autónomas, consignado en la Sección 38, Servicio 21, Secretaría General de Financiación Autonómica y Local. Entidades Locales, Programa 942M, Transferencias a Entidades Locales por participación en los ingresos del Estado.
+
+Dos. El citado importe será el 95 por ciento del Fondo Complementario de Financiación del año 2004 aplicando el índice de evolución correspondiente según el artículo 121 del texto refundido de la Ley Reguladora de las Haciendas Locales, aprobado por el Real Decreto Legislativo 2/2004, de 5 de marzo.
+
+Tres. A la cuantía calculada según el apartado anterior, se le añadirá el 95 por ciento de las compensaciones por mermas de ingresos derivadas de la reforma del Impuesto sobre Actividades Económicas siguientes:
+
+a) Definitiva, de la disposición adicional décima de la Ley 51/2002, de 27 de diciembre, de Reforma de la Ley Reguladora de las Haciendas Locales, incrementada en los mismos términos que los ingresos tributarios del Estado en 2023 respecto a 2004.
+
+b) Adicional, regulada en la disposición adicional segunda de la Ley 22/2005, de 18 de noviembre, incrementada en los mismos términos que los ingresos tributarios del Estado en 2023 respecto a 2006.
+
+Cuatro. Las entregas a cuenta de la participación en el Fondo Complementario de Financiación para el ejercicio 2023 serán abonadas a las entidades locales a las que se refiere este artículo, mediante pagos mensuales equivalentes a la doceava parte del importe total que resulte de la aplicación de las normas recogidas en los apartados anteriores.
+
+Cinco. En el caso de que las Comunidades Autónomas uniprovinciales opten formalmente en 2023 por refundir la participación en tributos del Estado percibida por asimilación a las Diputaciones Provinciales con la percibida en aplicación del sistema de financiación de las Comunidades Autónomas, será necesaria la adopción del acuerdo de la Comisión Mixta de Transferencias correspondiente, previa comunicación al Pleno de la Comisión Nacional de Administración Local o a su Subcomisión de Régimen Económico, Financiero y Fiscal. La citada refundición se producirá a partir del 1 de enero del año siguiente a la fecha de entrada en vigor de dicho acuerdo, integrándose en el sistema de financiación de las Comunidades Autónomas como financiación no homogénea el importe correspondiente a todos los conceptos en los que hubiese participado como administración asimilada a las Diputaciones Provinciales.
+
+<!-- ART:art-106 -->
+# Artículo 106. Liquidación definitiva.
+
+Uno. La práctica de la liquidación definitiva del Fondo Complementario de Financiación del año 2023 a favor de las provincias y entidades asimiladas, se realizará con cargo al crédito que se dote en la Sección 38, Servicio 21, Secretaría General de Financiación Autonómica y Local. Entidades Locales, Programa 942M, Transferencias a Entidades Locales por participación en los ingresos del Estado, Concepto 468, relativo a la liquidación definitiva de años anteriores y compensaciones derivadas del nuevo sistema de financiación, con arreglo a las reglas contenidas en los artículos 141 y 143 del texto refundido de la Ley Reguladora de las Haciendas Locales aprobado por Real Decreto Legislativo 2/2004, de 5 de marzo.
+
+Dos. La cuantía anterior se incrementará, en su caso, en el importe de las compensaciones por mermas de ingresos derivadas de la reforma del Impuesto sobre Actividades Económicas siguientes:
+
+a) Definitiva, de la disposición adicional décima de la Ley 51/2002, de 27 de diciembre, de Reforma de la Ley Reguladora de las Haciendas Locales, actualizada en los mismos términos que los ingresos tributarios del Estado en 2023 respecto a 2004.
+
+b) Adicional, regulada en la disposición adicional segunda de la Ley 22/2005, de 18 de noviembre, actualizada en los mismos términos que los ingresos tributarios del Estado en 2023 respecto a 2006.
+
+El importe de la liquidación definitiva de las compensaciones anteriores a favor de las Comunidades Autónomas uniprovinciales de Cantabria, Madrid y La Rioja, podrán ser objeto de integración en las cuantías que les corresponden en aplicación del sistema de financiación de las Comunidades Autónomas de régimen común y de las Ciudades con Estatuto de Autonomía, por acuerdo de la respectiva Comisión Mixta, previo informe de la Subcomisión de Régimen Económico, Financiero y Fiscal de la Comisión Nacional de Administración Local, mediante las modificaciones y ajustes que procedan en los respectivos créditos presupuestarios.
+
+Tres. La liquidación definitiva se determinará por la diferencia entre la suma de los importes de las entregas a cuenta calculadas con arreglo a lo dispuesto en el artículo anterior y de la participación definitiva calculada en los términos de los apartados anteriores.
+
+<!-- ART:art-107 -->
+# Artículo 107. Determinación de las entregas a cuenta.
+
+Uno. Para el mantenimiento de los centros sanitarios de carácter no psiquiátrico de las Diputaciones, Comunidades Autónomas uniprovinciales no insulares y Consejos y Cabildos Insulares se asigna, con cargo al crédito Transferencias a las Diputaciones y Cabildos Insulares. Entregas a cuenta a las Diputaciones y Cabildos Insulares por su participación en los ingresos de los Capítulos I y II del Presupuesto del Estado por recursos no susceptibles de cesión a las Comunidades Autónomas consignado en la Sección 38, Servicio 21 Secretaría General de Financiación Autonómica y Local. Entidades Locales, Programa 942M, Transferencias a Entidades Locales por participación en los ingresos del Estado, la cantidad de 886.222,08 miles de euros en concepto de entregas a cuenta. Las entregas a cuenta de la participación en este fondo para el año 2023 serán abonadas a las Diputaciones Provinciales, Comunidades Autónomas uniprovinciales no insulares, Cabildos y Consejos Insulares mediante pagos mensuales equivalentes a la dozava parte del crédito. La asignación para el mantenimiento de los centros sanitarios se realizará en proporción a las cuantías percibidas por este concepto en la liquidación definitiva de la participación en tributos del Estado del año 2004, y se librará simultáneamente con las entregas a cuenta de la participación en el Fondo Complementario de Financiación regulado en la Subsección anterior.
+
+Dos. Cuando la gestión económica y financiera de los centros hospitalarios, en los términos previstos en la Ley 14/1986, de 25 de abril, General de Sanidad, se transfiera a las correspondientes Comunidades Autónomas, se asignará a dichas entidades las entregas a cuenta de la participación del ente transferidor del servicio, pudiendo ser objeto de integración en su participación en los tributos del Estado por acuerdo de la respectiva Comisión Mixta, previo informe de la Subcomisión de Régimen Económico, Financiero y Fiscal de la Comisión Nacional de Administración Local, mediante las modificaciones y ajustes que procedan en los respectivos créditos presupuestarios.
+
+<!-- ART:art-108 -->
+# Artículo 108. Liquidación definitiva.
+
+Uno. La práctica de la liquidación definitiva de la asignación del fondo de aportación a la asistencia sanitaria del año 2023, correspondiente a las Provincias, Comunidades Autónomas uniprovinciales no insulares e Islas, se realizará con cargo al crédito que se dote en la Sección 38, Servicio 21, Secretaría General de Financiación Autonómica y Local. Entidades Locales, Programa 942M, Transferencias a Entidades Locales por participación en los ingresos del Estado, Concepto 468, relativo a la liquidación definitiva de años anteriores y compensaciones derivadas del nuevo sistema de financiación, con arreglo a las reglas contenidas en los artículos 143 y 144 del texto refundido de la Ley Reguladora de las Haciendas Locales, aprobado por Real Decreto Legislativo 2/2004, de 5 de marzo, tomando como base de cálculo las cuantías que, por este concepto, resultaron de la liquidación definitiva de la participación en tributos del Estado del año 2004.
+
+Dos. Cuando la gestión económica y financiera de los centros hospitalarios, en los términos previstos en la Ley 14/1986, de 25 de abril, General de Sanidad, se transfiera a las correspondientes Comunidades Autónomas, se procederá en la misma medida a asignar a dichas entidades la participación del ente transferidor del servicio en el citado fondo.
+
+<!-- ART:art-109 -->
+# Artículo 109. Participación de los Territorios Históricos del País Vasco y Navarra en los tributos del Estado.
+
+Uno. La participación de los municipios del País Vasco y de Navarra en los tributos del Estado se fijará con arreglo a las normas contenidas en la Subsección 2.ª, de la Sección 3.ª de este Capítulo, en el marco del Concierto y Convenio Económico, respectivamente.
+
+Dos. La participación de las Diputaciones Forales del País Vasco y de la Comunidad Foral de Navarra en los tributos del Estado se determinará según lo establecido en el artículo 146 del texto refundido de la Ley Reguladora de las Haciendas Locales, aprobado por Real Decreto Legislativo 2/2004, de 5 de marzo, en el marco del Concierto y Convenio Económico, respectivamente.
+
+<!-- ART:art-110 -->
+# Artículo 110. Participación de las entidades locales de las Islas Canarias en los tributos del Estado.
+
+Uno. La cesión de rendimientos recaudatorios en impuestos estatales a favor de los municipios de las Islas Canarias incluidos en el ámbito subjetivo de aplicación del artículo 111 del texto refundido de la Ley reguladora de las Haciendas Locales aprobado por Real Decreto Legislativo 2/2004, de 5 de marzo, así como de los Cabildos Insulares, se ajustará a lo dispuesto en el artículo 158 de esta última norma.
+
+Dos. La participación en el Fondo Complementario de Financiación de las entidades locales citadas en el apartado anterior se determinará con arreglo a lo dispuesto en la subsección 1.ª de la sección 3.ª, y en la subsección 1.ª, de la sección 5.ª, de este capítulo, teniendo en consideración lo dispuesto en el mencionado artículo 158 de aquella norma.
+
+Tres. La participación del resto de municipios de las Islas Canarias en los tributos del Estado se determinará mediante la aplicación de las normas contenidas en la subsección 2.ª de la sección 3.ª de este capítulo y con arreglo a la misma proporción que los municipios de régimen común.
+
+<!-- ART:art-111 -->
+# Artículo 111. Participación de las Ciudades de Ceuta y de Melilla en los tributos del Estado.
+
+Uno. Las Ciudades de Ceuta y de Melilla, en cuanto entidades asimiladas a los municipios, participarán en los tributos del Estado con arreglo a las normas generales contenidas en este capítulo.
+
+Dos. Las Ciudades de Ceuta y de Melilla, en cuanto entidades asimiladas a las provincias, participarán en los tributos del Estado según lo establecido en el artículo 146 del texto refundido de la Ley Reguladora de las Haciendas Locales, aprobado por Real Decreto Legislativo 2/2004, de 5 de marzo.
+
+<!-- ART:art-112 -->
+# Artículo 112. Compensación a los Ayuntamientos de los beneficios fiscales concedidos a las personas físicas o jurídicas en los tributos locales.
+
+Uno. Para dar cumplimiento a lo previsto en el artículo 9 del texto refundido de la Ley Reguladora de las Haciendas Locales aprobado por Real Decreto Legislativo 2/2004, de 5 de marzo, se dota en la Sección 38, Servicio 21, Secretaría General de Financiación Autonómica y Local. Entidades Locales, Programa 942N, concepto 466 del vigente Presupuesto de Gastos del Estado un crédito con la finalidad de compensar los beneficios fiscales en tributos locales de exacción obligatoria que se puedan conceder por el Estado mediante Ley y en los términos previstos en el apartado dos del citado artículo 9.
+
+Dos. Las solicitudes de compensación serán objeto de comprobación previa a su pago, en el caso del Impuesto sobre Actividades Económicas con la información existente en las bases de datos de la matrícula de dicho impuesto, y en el caso del Impuesto sobre Bienes Inmuebles en las bases de datos del Catastro Inmobiliario. A dichos efectos, la Agencia Estatal de Administración Tributaria y la Dirección General del Catastro del Ministerio de Hacienda y Función Pública, facilitarán la intercomunicación informática con la Secretaría General de Financiación Autonómica y Local.
+
+Tres. Por la Secretaría General de Financiación Autonómica y Local se procederá a dictar la correspondiente resolución estableciendo los modelos que contengan el detalle de la información necesaria, así como la regulación del procedimiento para la presentación telemática de la documentación y la firma electrónica de la misma.
+
+<!-- ART:art-113 -->
+# Artículo 113. Otras compensaciones y subvenciones a las Entidades locales.
+
+Uno. Con cargo a los créditos consignados en la Sección 37, Servicio 02, Secretaría General de Financiación Autonómica y Local. Entidades Locales, Programa 942N, concepto 461, se hará efectiva la compensación de las cuotas del Impuesto sobre Vehículos de Tracción Mecánica objeto de exención, como consecuencia de la aplicación de los beneficios fiscales establecidos en el vigente Convenio de Cooperación para la Defensa con los Estados Unidos, de fecha 1 de diciembre de 1988.
+
+El cálculo de la cantidad a compensar se realizará con arreglo a lo estipulado en la Resolución dictada al efecto por la Secretaría General de Financiación Autonómica y Local.
+
+Dos. Con cargo al crédito consignado en la Sección 38, Servicio 21, Secretaría General de Financiación Autonómica y Local. Entidades Locales, Programa 942N, concepto 464, también se hará efectiva la compensación a las Ciudades de Ceuta y Melilla, por pérdidas de recaudación del Impuesto sobre la Producción, los Servicios y la Importación (IPSI), correspondiente a las importaciones y al gravamen complementario sobre las labores del tabaco, regulada en el artículo 11 de la Ley 53/2002, de 30 de diciembre, de Medidas Fiscales, Administrativas y del Orden Social.
+
+Con periodicidad mensual se tramitará un pago a cada una de aquellas Ciudades por importe equivalente a la dozava parte de la compensación definitiva reconocida en el ejercicio inmediato anterior, en concepto de anticipo a cuenta de la cantidad que resulte a pagar en el ejercicio 2023.
+
+Una vez aportada toda la documentación necesaria para efectuar los cálculos establecidos en el artículo 11 de la Ley 53/2002 antes mencionada, se procederá a realizar la liquidación correspondiente, abonándose la diferencia entre el importe de la compensación definitiva que resulte y el de las entregas a cuenta realizadas.
+
+Tres. Con cargo al crédito consignado en la Sección 38, Servicio 21, Secretaría General de Financiación Autonómica y Local. Entidades Locales, Programa 942N, Concepto 464, se hará efectiva la compensación a las Ciudades de Ceuta y Melilla, por pérdidas de recaudación del Impuesto sobre la Producción, los Servicios y la Importación (IPSI), correspondiente al gravamen complementario sobre carburantes y combustibles petrolíferos, tomando como base lo recaudado en el ejercicio 2010.
+
+La cuantía de la compensación se obtendrá por la diferencia, siempre que sea negativa, entre la recaudación líquida obtenida por tal concepto en el ejercicio 2022 y la producida en el año 2010. Para ello, deberá aportarse un certificado del Interventor de la respectiva Ciudad Autónoma acreditativo de la recaudación líquida en dichos ejercicios.
+
+Una vez aportada la documentación necesaria, se procederá a realizar la correspondiente liquidación para su abono.
+
+Cuatro. Con cargo a los créditos de la Sección 37, Servicio 02, Secretaría General de Financiación Autonómica y Local. Entidades Locales, Programa 942N, Otras transferencias a Entidades Locales, concepto 464, se concede una ayuda de 8 millones de euros para su asignación a las Ciudades de Ceuta y de Melilla, destinada a los costes de funcionamiento de las plantas desalinizadoras o desalobradoras instaladas para el abastecimiento de agua.
+
+Las ayudas a las que se refiere el párrafo anterior, se harán efectivas en la forma que establezca la resolución de concesión de la misma que dicte la Secretaria de Estado de Hacienda, que será el instrumento regulador que para el otorgamiento de subvenciones nominativas establece el artículo 28 de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, y el Real Decreto 887/2006, de 21 de julio, por el que se aprueba su Reglamento de desarrollo.
+
+La anterior cuantía se repartirá entre las Ciudades de Ceuta y Melilla en función del número de habitantes de derecho de cada municipio, según el Padrón de la población municipal vigente a 1 de enero del ejercicio inmediatamente anterior.
+
+Cinco. Con cargo a los créditos de la Sección 37, Servicio 02, Secretaría General de Financiación Autonómica y Local. Entidades Locales, Programa 942N, Otras transferencias a Entidades Locales, conceptos 465 y 466, se concede una ayuda de 10,25 millones de euros a la Ciudad de Melilla y 3,25 millones de euros a la Ciudad de Ceuta, respectivamente, para financiar actuaciones derivadas de su singularidad geográfica y fronteriza.
+
+Las ayudas a las que se refiere el párrafo anterior, se harán efectivas en la forma que establezca la resolución de concesión de la misma que dicte la Secretaría de Estado de Hacienda, que será el instrumento regulador que para el otorgamiento de subvenciones nominativas establece el artículo 28 de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, y el Real Decreto 887/2006, de 21 de julio, por el que se aprueba su Reglamento de desarrollo.
+
+<!-- ART:art-114 -->
+# Artículo 114. Anticipos a favor de los Ayuntamientos por desfases en la gestión recaudatoria de los tributos locales.
+
+Uno. Cuando por circunstancias relativas a la emisión de los padrones no se pueda liquidar el Impuesto sobre Bienes Inmuebles antes del 1 de agosto del año 2023 los ayuntamientos afectados podrán percibir del Tesoro Público anticipos a cuenta del mencionado impuesto, a fin de salvaguardar sus necesidades mínimas de tesorería, previa autorización del Pleno de la respectiva corporación.
+
+Tales anticipos serán concedidos a solicitud de los respectivos municipios, previo informe de la Dirección General del Catastro y serán tramitados y resueltos por la Secretaría General de Financiación Autonómica y Local.
+
+En la tramitación de los expedientes se tendrán en cuenta los siguientes condicionamientos:
+
+a) Los anticipos no podrán exceder del 75 por ciento del importe de la recaudación previsible como imputable a cada padrón.
+
+b) El importe anual a anticipar a cada corporación mediante esta fórmula no excederá del doble de la última anualidad percibida por la misma en concepto de participación en los tributos del Estado.
+
+c) En ningún caso podrán solicitarse anticipos correspondientes a más de dos períodos impositivos sucesivos con referencia a un mismo tributo.
+
+d) Las diputaciones provinciales, cabildos y consejos insulares y comunidades autónomas uniprovinciales y otros organismos públicos recaudadores que, a su vez, hayan realizado anticipos a los Ayuntamientos de referencia, en la forma prevista en el artículo 149.2 del texto refundido de la Ley Reguladora de las Haciendas Locales, aprobado por Real Decreto Legislativo 2/2004, de 5 de marzo, podrán ser perceptores de la cuantía que corresponda del anticipo, hasta el importe de lo efectivamente anticipado y con el fin de poder cancelar en todo o en parte las correspondientes operaciones de tesorería, previa la oportuna justificación.
+
+e) Una vez dictada la correspondiente resolución definitiva, los anticipos se librarán por su importe neto a favor de los Ayuntamientos o entidades a que se refiere la letra d anterior por cuartas partes mensuales, a partir del día 1 de septiembre de cada año, y se suspenderán las correlativas entregas en el mes siguiente a aquel en que se subsanen las deficiencias señaladas en el párrafo primero de este apartado.
+
+Los anticipos concedidos con arreglo a lo dispuesto en este apartado, estarán sometidos, en su caso, a las mismas retenciones previstas en la disposición adicional cuarta del texto refundido de la Ley Reguladora de las Haciendas Locales, aprobado por Real Decreto Legislativo 2/2004, de 5 de marzo, y serán reintegrados por las respectivas entidades locales una vez recibido informe de la Dirección General del Catastro comunicando la rectificación de los mencionados padrones.
+
+Dos. Mediante resolución de la Secretaría General de Financiación Autonómica y Local se podrán conceder a los Ayuntamientos, en caso de urgente y extraordinaria necesidad de tesorería, anticipos a reintegrar dentro del ejercicio corriente con cargo a su participación en los tributos del Estado. Para la concesión de estos anticipos se deberán cumplir los siguientes requisitos:
+
+a) Acuerdo del Pleno de la Corporación, autorizando a su Presidente la solicitud del anticipo y fijando los términos de tal solicitud.
+
+b) Informe de la Intervención municipal en el que se concrete la situación económico financiera de la Entidad Local que justifique con precisión la causa extraordinaria que hace necesario el anticipo.
+
+c) Informe de la Tesorería municipal de la previsión de ingresos y los gastos del ejercicio correspondiente.
+
+<!-- ART:art-115 -->
+# Artículo 115. Normas de gestión presupuestaria de determinados créditos a favor de las Entidades locales.
+
+Uno. Se autoriza al Ministerio de Hacienda y Función Pública a comprometer gastos con cargo al ejercicio de 2024, hasta un importe máximo equivalente a la dozava parte de los créditos consignados en el Presupuesto para 2023, destinados a satisfacer las entregas a cuenta de la participación en tributos del Estado a favor de los Ayuntamientos y Diputaciones Provinciales o entes asimilados, del mes de enero de 2024. Las diferencias que pudieran surgir en relación con la determinación de las entregas a cuenta definitivas imputables al mencionado ejercicio serán objeto de ajuste en las entregas a cuenta del mes de febrero del ejercicio citado.
+
+Dos. Los expedientes de gasto y las órdenes de pago conjuntas que se expidan a efectos de cumplir los compromisos que se establecen en los artículos precedentes del presente capítulo se tramitarán, simultáneamente, a favor de las Corporaciones locales afectadas, y su cumplimiento, en cuanto a la disposición efectiva de fondos, podrá realizarse con cargo a las cuentas de acreedores no presupuestarios que, a estos fines, están habilitadas en la Secretaría General del Tesoro y Financiación Internacional, de forma que se produzca el pago conjunto y simultáneo de las respectivas obligaciones a todos los perceptores en razón de la fecha de las correspondientes resoluciones y en igualdad de condiciones.
+
+Se declaran de urgente tramitación los expedientes de modificación de crédito con relación a los compromisos señalados y los expedientes de gasto, vinculados a los compromisos de referencia, a que se refiere la Orden de 27 de diciembre de 1995.
+
+A estos efectos, deberán ser objeto de acumulación las distintas fases del procedimiento de gestión presupuestaria, adoptándose en igual medida procedimientos especiales de registro contable de las respectivas operaciones.
+
+Tres. En los supuestos previstos en el apartado anterior, cuando proceda la tramitación de expedientes de ampliación de crédito y a los efectos previstos en el artículo 54 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria, las solicitudes de incrementos de crédito se justificarán, en todo caso, en base a las peticiones adicionales formuladas por las Entidades Locales afectadas.
+
+Cuatro. Los créditos incluidos en el Presupuesto de Gastos a los fines señalados en el apartado Uno anterior se podrán transferir con la periodicidad necesaria a la cuenta extrapresupuestaria correspondiente, habilitada a estos efectos en la Secretaría General del Tesoro y Financiación Internacional. Este procedimiento se podrá aplicar al objeto de materializar el pago simultáneo de las obligaciones que se deriven de la participación de las Entidades locales en los tributos del Estado, tanto en concepto de entregas a cuenta como de liquidación definitiva, así como para proceder al pago simultáneo de las obligaciones que traigan causa de las solicitudes presentadas por las Corporaciones locales, una vez se dicten las resoluciones pertinentes que den origen al reconocimiento de dichas obligaciones por parte del Estado.
+
+<!-- ART:art-116 -->
+# Artículo 116. Información a suministrar por las Corporaciones locales.
+
+Uno. Con el fin de proceder a la liquidación definitiva de la participación de los Ayuntamientos en los tributos del Estado, correspondiente a 2023, las respectivas Corporaciones locales deberán facilitar, antes del 30 de junio del año 2023, en la forma que se determine por los órganos competentes del Ministerio de Hacienda y Función Pública, la siguiente documentación:
+
+1. Una certificación comprensiva de la recaudación líquida obtenida en 2021 así como de los tipos exigibles en el municipio, por el Impuesto sobre Bienes Inmuebles, por el Impuesto sobre Actividades Económicas y por el Impuesto sobre Vehículos de Tracción Mecánica. En el Impuesto sobre Bienes Inmuebles se especificará la recaudación y tipos de gravamen correspondientes a los bienes inmuebles de características especiales.
+
+2. Una certificación comprensiva de las bases liquidables correspondientes al Impuesto sobre Bienes Inmuebles urbanos, deducidas de los padrones del año 2021, así como de las altas producidas en los mismos, una vez aplicadas las reducciones a las que se refiere la disposición adicional novena del texto refundido de la Ley reguladora de las Haciendas Locales, aprobado por Real Decreto Legislativo 2/2004, de 5 de marzo. También se especificará la información tributaria correspondiente a los bienes inmuebles de características especiales.
+
+3. Una certificación de las cuotas exigibles en el Impuesto sobre Actividades Económicas en 2021, incluida la incidencia de la aplicación del coeficiente a que se refiere el artículo 86 del texto refundido de la Ley Reguladora de las Haciendas Locales, aprobado por Real Decreto Legislativo 2/2004, de 5 de marzo, vigentes en aquel período impositivo.
+
+Dos. La documentación se transmitirá electrónicamente en los modelos habilitados para tal fin, mediante firma electrónica del Interventor o, en su caso, del titular del órgano de la Corporación local que tenga atribuida la función de contabilidad. Los modelos que contengan el detalle de la información necesaria, así como la regulación del procedimiento para la presentación telemática de la documentación y la firma electrónica de la misma, serán los establecidos por Resolución de la Secretaría General de Financiación Autonómica y Local.
+
+La firma electrónica reconocida, entendida en los términos previstos por la Ley 6/2020, de 11 de noviembre, reguladora de determinados aspectos de los servicios electrónicos de confianza, tendrá respecto de los datos transmitidos por la Entidad local el mismo valor que la firma manuscrita, por lo que no podrá remitirse la citada documentación en soporte papel.
+
+Tres. A los municipios que, estando en el ámbito de aplicación de la subsección 2.ª de la sección 3.ª de este capítulo, no aportaran la documentación que se determina en las condiciones señaladas anteriormente se les aplicará, en su caso, un módulo de ponderación equivalente al 60 por ciento del esfuerzo fiscal medio aplicable al municipio con menor coeficiente por este concepto, dentro del tramo de población en que se encuadre, a efectos de practicar la liquidación definitiva de su participación en los tributos del Estado para el año 2023.
+
+<!-- ART:art-117 -->
+# Artículo 117. Retenciones a practicar a las Entidades locales en aplicación de la disposición adicional cuarta del texto refundido de la Ley Reguladora de las Haciendas Locales aprobado por Real Decreto Legislativo 2/2004, de 5 de marzo.
+
+Uno. Previa solicitud del órgano competente que tenga atribuida legalmente la gestión recaudatoria, de acuerdo con la normativa específica aplicable, la Secretaría General de Financiación Autonómica y Local aplicará las retenciones que deban practicarse en la participación de los municipios y provincias en los tributos del Estado.
+
+Si concurrieran en la retención deudas derivadas de tributos del Estado y deudas por cuotas de la Seguridad Social y conceptos de recaudación conjunta con las mismas, y la cuantía de todas ellas superase la cantidad retenida, aquella se prorrateará en función de los importes de estas.
+
+Dos. El importe de la retención será el 50 por ciento de la cuantía asignada a la respectiva entidad local, tanto en cada entrega a cuenta como en la liquidación definitiva anual correspondiente a la participación en los tributos del Estado, excepto cuando la cuantía de la deuda sea inferior a esa cantidad.
+
+Cuando se trate de deudas derivadas de tributos del Estado que hayan sido legalmente repercutidos, de ingresos a cuenta correspondientes a retribuciones en especie, de cantidades retenidas o que se hubieran debido retener a cuenta de cualquier impuesto, o de cotizaciones sociales que hayan sido o hubieran debido ser objeto de retención, la retención a practicar será del 100 por ciento de la cuantía asignada a la respectiva entidad local, tanto en cada entrega a cuenta como en la liquidación definitiva anual correspondiente a la participación en los tributos del Estado, excepto cuando la cuantía de la deuda sea inferior a esa cantidad.
+
+Tres. La cuantía a retener en el conjunto del ejercicio podrá reducirse cuando se justifique la existencia de graves desfases de tesorería generados por la prestación de aquellas obligaciones relativas:
+
+a) Al cumplimiento regular de las obligaciones de personal;
+
+b) a la prestación de los servicios públicos obligatorios en función del número de habitantes del municipio;
+
+c) a la prestación de servicios sociales, protección civil y extinción de incendios, para cuya realización no se exija contraprestación alguna en forma de precio público o tasa equivalente al coste del servicio realizado.
+
+En ningún caso podrá establecerse un porcentaje de retención inferior al 25 por ciento de la entrega a cuenta.
+
+No será aplicable la reducción de retenciones a aquellas entidades locales que se hayan integrado en consorcios de saneamiento financiero del que formen parte instituciones de otras administraciones públicas.
+
+En los procedimientos de reducción del porcentaje de retención, la Secretaría General de Financiación Autonómica y Local dictará la resolución correspondiente, teniendo en cuenta la situación financiera de la entidad y la necesidad de garantizar la prestación de los servicios públicos obligatorios. Para ello, la entidad local deberá aportar, con carácter imprescindible y no exclusivo:
+
+– Certificado expedido por los órganos de recaudación de las Entidades acreedoras por el que se acredite haber atendido el pago de las obligaciones corrientes en los doce meses precedentes al mes inmediato anterior a la fecha de solicitud de la certificación;
+
+– Informe de la situación financiera actual suscrito por el Interventor local que incluya el cálculo del remanente de tesorería a la fecha de solicitud de la reducción del porcentaje de retención y ponga de manifiesto los términos en los que dicha situación afecta al cumplimiento de las obligaciones recogidas en el párrafo primero del presente apartado;
+
+– Plan de Saneamiento, aprobado por el Pleno, que incluya el ejercicio en curso. A estos efectos, se considerará equivalente al plan de saneamiento la existencia de un plan de ajuste valorado favorablemente por el Ministerio de Hacienda y Función Pública en el marco de medidas extraordinarias de liquidez a las que se refiere la disposición adicional primera de la Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera.
+
+En la resolución se fijará el período de tiempo en que el porcentaje de retención habrá de ser reducido, sin que quepa la extensión de este más allá de la finalización del ejercicio económico. En todo caso, tal reducción estará condicionada a la aprobación por la entidad local de un plan de saneamiento, o a la verificación del cumplimento de otro en curso.
+
+Cuatro. Cuando la deuda nazca como consecuencia del reintegro de anticipos de financiación a cargo del Tesoro Público, la retención habrá de adecuarse a las condiciones fijadas en la resolución de concesión del correspondiente anticipo, ya sea mediante la cancelación total del débito en forma singular, o en retenciones sucesivas hasta la definitiva extinción de este.
+
+Cinco. Las resoluciones declarando la extinción de las deudas con cargo a las cantidades que se hayan retenido corresponderán, en cada caso, al órgano legalmente competente que tenga atribuida la gestión recaudatoria, de acuerdo con la normativa específica aplicable, produciendo sus efectos, en la parte concurrente de la deuda, desde el momento en que se efectuó la retención.
+
+Seis. Las normas contenidas en este artículo serán de aplicación en los supuestos de deudas firmes contraídas por las Entidades Locales con el Instituto de Crédito Oficial, por la línea de crédito instruida por este último a las que se refiere la sección segunda del capítulo II del Real Decreto-Ley 8/2011, de 1 de julio.
+
+Siete. Serán de aplicación las normas de este precepto en los supuestos de deudas firmes contraídas con cualquiera de los compartimentos del Fondo de Financiación a Entidades Locales, constituido por el artículo 7 del Real Decreto-ley 17/2014, de 26 de diciembre, de medidas de sostenibilidad financiera de las comunidades autónomas y entidades locales y otras de carácter económico. No obstante, previa solicitud de la entidad local, que deberá presentarse antes de 1 de marzo, en casos debidamente justificados, atendiendo a la situación financiera de la entidad solicitante y a su capacidad para cancelar la deuda, por orden de la Ministra de Hacienda y Función Pública se podrá excepcionar con arreglo a criterios objetivos lo dispuesto en el apartado Tres de este artículo y aprobar, con carácter específico, la reducción de los porcentajes de retención o la forma en la que se cancelarán estas deudas, así como los aspectos que se consideren necesarios para su aplicación.
+
+Ocho. En el caso de que resulte de aplicación la medida contenida en el artículo 18.5 de la Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera, el porcentaje de retención aplicable será, como máximo, el fijado en el primer párrafo del apartado dos de este artículo, siempre que las deudas con proveedores a las que se refiere aquel precepto no concurran con otras de las entidades locales con acreedores públicos, a las que resulte de aplicación este precepto.
+
+En el caso de que exista la mencionada concurrencia de deudas, la retención aplicable será, como máximo y con carácter general, del 70 por ciento, sin que pueda reducirse por aplicación del apartado tres, correspondiendo el 50 por ciento, como máximo, a los acreedores públicos y el 20 por ciento, como máximo, a los proveedores de las entidades locales a las que resulte de aplicación en artículo 18.5 de la Ley Orgánica 2/2012. El primer tramo citado se asignará a los acreedores públicos de acuerdo con el criterio recogido en los apartados uno y dos de este artículo.
+
+En el caso de que exista concurrencia de deudas con proveedores y deudas derivadas de tributos del Estado que hayan sido legalmente repercutidos, de ingresos a cuenta correspondientes a retribuciones en especie, de cantidades retenidas o que se hubieran debido retener a cuenta de cualquier impuesto, o de cotizaciones sociales que hayan sido o hubieran debido ser objeto de retención, la retención a practicar será del 100 por ciento de la cuantía asignada a la respectiva entidad local, de acuerdo con lo dispuesto en el segundo párrafo del apartado Tres anterior, sin que el importe que se asigne para el pago a proveedores de las entidades locales pueda exceder del 20 por ciento de la cuantía que, en términos brutos, les corresponda por todos los conceptos que integran su participación en tributos del Estado.
+
+<!-- ART:art-118 -->
+# Artículo 118. Entregas a cuenta del Fondo de Suficiencia Global.
+
+Los créditos presupuestarios destinados a hacer efectivas las entregas a cuenta del Fondo de Suficiencia Global establecidas en el artículo 20 de la Ley 22/2009, de 18 de diciembre, por la que se regula el sistema de financiación de las Comunidades Autónomas de régimen común y Ciudades con Estatuto de Autonomía y se modifican determinadas normas tributarias, una vez tenidas en cuenta las revisiones y demás preceptos aplicables a las mismas son, para cada Comunidad Autónoma y Ciudad con Estatuto de Autonomía, los que se incluyen en los correspondientes Servicios de la Sección 38 «Sistemas de financiación de Entes Territoriales», Programa 941M «Transferencias a Comunidades Autónomas por participación en los ingresos del Estado», concepto 451 «Fondo de Suficiencia Global».
+
+<!-- ART:art-119 -->
+# Artículo 119. Liquidación definitiva de los recursos del Sistema de Financiación de las Comunidades Autónomas y Ciudades con Estatuto de Autonomía y participación en los Fondos de Convergencia.
+
+Uno. De conformidad con lo que establece el apartado 2 del artículo 11 de la Ley 22/2009, de 18 de diciembre, cuando se conozcan los valores definitivos en el año 2023 de todos los recursos correspondientes al año 2021 regulados en el Título I de la citada Ley, se practicará la liquidación de dicho ejercicio. De acuerdo con lo previsto en el apartado 3 del citado artículo 11, en ese momento se determinará, según lo establecido en los artículos 23 y 24, en el párrafo tercero del apartado Siete de la Disposición transitoria primera y en la disposición adicional primera de la Ley 22/2009, de 18 de diciembre, la participación de cada Comunidad o Ciudad con Estatuto de Autonomía en los Fondos de Convergencia Autonómica regulados en el título II de la citada Ley correspondientes a 2021.
+
+Dos. En el supuesto de que el saldo global de la liquidación correspondiente al año 2021 fuera a favor de la Comunidad Autónoma o Ciudad con Estatuto de Autonomía, se realizarán los pagos de las liquidaciones positivas descontando de ellos, mediante compensación, el importe de las liquidaciones a favor del Estado.
+
+Tres. En el supuesto de que el saldo global de la liquidación fuera a favor del Estado, se realizarán, de acuerdo a lo establecido en el artículo 11.3 de la Ley 22/2009, de 18 de diciembre, los pagos de las liquidaciones a favor de la Comunidad descontando en ellos, por este mismo orden de prelación, el saldo a favor del Estado de la Transferencia del Fondo de Garantía, el saldo de los tributos cedidos y el saldo del Fondo de Suficiencia Global.
+
+Los saldos restantes de la liquidación que no hubieran podido ser objeto de compensación se compensarán conforme a lo previsto en el artículo 11.3 de la Ley 22/2009, de 18 de diciembre.
+
+Cuatro. En cumplimiento de lo previsto en la Disposición adicional tercera de la Ley 22/2009, de 18 de diciembre, el Estado compensará, en el supuesto legalmente previsto, a las Comunidades Autónomas cuyos importes, tanto de la transferencia del Fondo de Garantía de Servicios Públicos Fundamentales como del Fondo de Suficiencia Global, correspondientes a 2021, sean negativos, a través del crédito presupuestario señalado en el apartado Cinco. El importe de esta compensación, que tendrá signo positivo, para cada Comunidad Autónoma acreedora de la misma, será aquel que permita que, después de haberse repartido la totalidad de los recursos del Fondo de Competitividad, el índice de financiación descrito en el apartado 5 del artículo 23 de la Ley 22/2009, de 18 de diciembre, alcance la unidad, con el límite del importe del valor definitivo de su Fondo de Suficiencia Global negativo.
+
+A los efectos de lo previsto en los apartados anteriores de este artículo, el importe de esta compensación se incluirá en la liquidación definitiva de la participación de la Comunidad en el Fondo de Competitividad.
+
+Cinco. A los créditos de los subconceptos que corresponda dotados en la Sección 38, Servicio 20 – «Secretaría General de Financiación Autonómica y Local. Varias CC. AA.», Programa 941M «Transferencias a Comunidades Autónomas por participación en los ingresos del Estado», concepto 452 «Liquidación definitiva de la financiación de las Comunidades Autónomas y ciudades con Estatuto de Autonomía de ejercicios anteriores», se aplicarán según su naturaleza:
+
+1) El importe de las liquidaciones definitivas del año 2021 del Fondo de Suficiencia Global, regulado en el artículo 20 de la Ley 22/2009, de 18 de diciembre, así como de la aportación del Estado al Fondo de Garantía de Servicios Públicos Fundamentales, que resulten a favor de las Comunidades Autónomas y Ciudades con Estatuto de Autonomía.
+
+Si el importe de las liquidaciones definitivas a que se refiere el párrafo anterior fuera a favor del Estado, se reflejará como derecho en el capítulo IV del Presupuesto de Ingresos del Estado.
+
+2) El importe de las liquidaciones definitivas del año 2021 de las participaciones de las Comunidades Autónomas y Ciudades con Estatuto de Autonomía en los Fondos de Convergencia Autonómica, regulados en los artículos 23, 24, en el párrafo tercero del apartado Siete de la Disposición transitoria primera y en la Disposición adicional primera de la Ley 22/2009, de 18 de diciembre, determinadas conforme el apartado uno de este artículo.
+
+3) La compensación prevista en la Disposición adicional tercera de la Ley 22/2009, de 18 de diciembre, si resultara esta compensación aplicable, determinada conforme el apartado cuatro de este artículo.
+
+<!-- ART:art-120 -->
+# Artículo 120. Transferencias a Comunidades Autónomas correspondientes al coste de los nuevos servicios traspasados.
+
+Si a partir de 1 de enero de 2023 se efectuaran nuevas transferencias de servicios a las Comunidades Autónomas, se dotarán en los conceptos específicos de la Sección 38 que, en su momento, determine la Dirección General de Presupuestos, los créditos que se precisen para transferir a las Comunidades Autónomas el coste efectivo de los servicios asumidos.
+
+A estos efectos, los Reales Decretos que aprueben las nuevas transferencias de servicios contendrán como mínimo los siguientes extremos:
+
+a) Fecha en que la Comunidad Autónoma debe asumir efectivamente la gestión del servicio transferido.
+
+b) La financiación anual, en euros del ejercicio 2023, desglosada en los diferentes capítulos de gasto que comprenda.
+
+c) La valoración referida al año base 2007, correspondiente al coste efectivo anual del mismo, a efectos de la revisión del valor del Fondo de Suficiencia Global de la Comunidad Autónoma que corresponde prevista en el artículo 21.1 de la Ley 22/2009.
+
+<!-- ART:art-121 -->
+# Artículo 121. Fondos de Compensación Interterritorial.
+
+Uno. En la Sección 36 de los Presupuestos Generales del Estado se dotan dos Fondos de Compensación lnterterritorial ascendiendo la suma de ambos a 432.430,00 miles de euros, en cumplimiento de lo dispuesto en la Ley 22/2001, de 27 de diciembre, reguladora de los Fondos de Compensación Interterritorial modificada por la Ley 23/2009 de 18 de diciembre.
+
+Dos. El Fondo de Compensación, dotado con 324.330,61 miles de euros, se destinará a financiar gastos de inversión de acuerdo con lo previsto en el artículo 2 de la Ley 22/2001.
+
+Tres. El Fondo Complementario, dotado con 108.099,39 miles de euros, podrá aplicarse por las Comunidades Autónomas y Ciudades con Estatuto de Autonomía propio a la financiación de los gastos de puesta en marcha o funcionamiento de las inversiones realizadas con cargo a la Sección 36 de los Presupuestos Generales del Estado en los términos previstos en el Artículo 6.2 de la Ley 22/2001.
+
+Cuatro. Al objeto de determinar la base de cálculo del Fondo de Compensación Interterritorial definida en el artículo 3 de la Ley 22/2001, de 27 de diciembre, reguladora de los Fondos de Compensación Interterritorial modificada por la ley 23/2009 de 18 de diciembre, se considera inversión civil pública nueva la recogida en los artículos 60 y 62.
+
+Cinco. El porcentaje que representa el Fondo de Compensación destinado a las Comunidades Autónomas sobre la base de cálculo constituida por la inversión pública es del 23,58 por ciento, de acuerdo al artículo 2.1.a) de dicha Ley. Además, en cumplimiento de la disposición adicional única de la Ley 22/2001, el porcentaje que representa la suma del Fondo de Compensación y el Fondo Complementario destinado a las Comunidades Autónomas es del 31,44 por ciento elevándose al 31.94 por ciento si se incluyen las Ciudades con Estatuto de Autonomía de Ceuta y Melilla y alcanzando el 32,25 por ciento si se tiene en cuenta la variable «región ultraperiférica» definida en la Ley 23/2009 de modificación de la Ley 22/2001.
+
+Seis. Los proyectos de inversión que pueden financiarse con cargo a los Fondos anteriores son los que se detallan en el anexo a la Sección 36.
+
+Siete. En el ejercicio 2023 serán beneficiarias de estos Fondos las Comunidades Autónomas de: Galicia, Andalucía, Principado de Asturias, Cantabria, Región de Murcia, Comunidad Valenciana, Castilla-La Mancha, Canarias, Extremadura, Castilla y León y las Ciudades de Ceuta y Melilla de acuerdo con la disposición adicional única de la Ley 22/2001, de 27 de diciembre.
+
+Ocho. Los remanentes de crédito de los Fondos de Compensación Interterritorial de ejercicios anteriores se incorporarán automáticamente al Presupuesto del año 2023 a disposición de la misma Administración a la que correspondía la ejecución de los proyectos en 31 de diciembre de 2022.
+
+Nueve. En tanto los remanentes de créditos presupuestarios de ejercicios anteriores se incorporan al vigente, el Tesoro Público podrá efectuar anticipos de tesorería a las Comunidades Autónomas por igual importe a las peticiones de fondos efectuadas por las mismas «a cuenta» de los recursos que hayan de percibir una vez que se efectúe la antedicha incorporación.

@@ -252,5 +252,37 @@ window.BOE_SEARCH_SHARDS["fc"] = {
       "art-3-bis",
       "Artículo 3 bis. Uso de medios electrónicos en materia d"
     ]
+  ],
+  "fct": [
+    [
+      "BOE-A-2022-22128",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ]
+  ],
+  "fcas": [
+    [
+      "BOE-A-2022-22128",
+      "title5",
+      "art-55",
+      "Artículo 55. Fondo de Cooperación para Agua y Saneamien"
+    ]
+  ],
+  "fcv": [
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-69",
+      "Artículo 69. Amortización acelerada de determinados veh"
+    ]
+  ],
+  "fchv": [
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-69",
+      "Artículo 69. Amortización acelerada de determinados veh"
+    ]
   ]
 };

@@ -1,0 +1,46 @@
+// Fragmento de índice invertido (43).
+window.BOE_SEARCH_SHARDS = window.BOE_SEARCH_SHARDS || {};
+window.BOE_SEARCH_SHARDS["43"] = {
+  "431a": [
+    [
+      "BOE-A-2022-22128",
+      "title5",
+      "art-56",
+      "Artículo 56. Fondo para la Internacionalización de la E"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title5",
+      "art-57",
+      "Artículo 57. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2026-18429",
+      "title1",
+      "art-15",
+      "Artículo 15. Plan ICEX de fomento de la internacionaliz"
+    ]
+  ],
+  "432a": [
+    [
+      "BOE-A-2026-18429",
+      "title1",
+      "art-6",
+      "Artículo 6. Cuantía máxima y financiación."
+    ],
+    [
+      "BOE-A-2026-18429",
+      "title1",
+      "art-16",
+      "Artículo 16. Plan extraordinario de promoción internaci"
+    ]
+  ],
+  "431o": [
+    [
+      "BOE-A-2026-18429",
+      "title1",
+      "art-6",
+      "Artículo 6. Cuantía máxima y financiación."
+    ]
+  ]
+};

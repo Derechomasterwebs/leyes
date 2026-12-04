@@ -22,5 +22,27 @@ window.BOE_SEARCH_SHARDS["ia"] = {
       "art-58",
       "Artículo 58. Ayuda extraordinaria y temporal para sufra"
     ]
+  ],
+  "ia2023": [
+    [
+      "BOE-A-2022-22128",
+      "title7",
+      "art-93",
+      "Artículo 93. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title7",
+      "art-101",
+      "Artículo 101. Cesión de rendimientos recaudatorios del "
+    ]
+  ],
+  "iatiri": [
+    [
+      "BOE-A-2009-20375",
+      "title2",
+      "art-12",
+      "Artículo 12. Tarifa autonómica del IRPF: Determinación "
+    ]
   ]
 };

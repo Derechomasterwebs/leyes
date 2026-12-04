@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["tj"] = {
       "title2",
       "art-39",
       "Artículo 39. Causas de nulidad de derecho administrativ"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title1",
+      "art-12",
+      "Artículo 12. De la Seguridad Social."
     ]
   ]
 };

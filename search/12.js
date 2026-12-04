@@ -8,5 +8,37 @@ window.BOE_SEARCH_SHARDS["12"] = {
       "art-89",
       "Artículo 89. Importe."
     ]
+  ],
+  "122b": [
+    [
+      "BOE-A-2022-22128",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias específicas en materia de modi"
+    ]
+  ],
+  "122n": [
+    [
+      "BOE-A-2026-18429",
+      "title2",
+      "art-27",
+      "Artículo 27. Suplementos de crédito en el presupuesto d"
+    ]
+  ],
+  "122m": [
+    [
+      "BOE-A-2026-18429",
+      "title2",
+      "art-27",
+      "Artículo 27. Suplementos de crédito en el presupuesto d"
+    ]
+  ],
+  "121m": [
+    [
+      "BOE-A-2026-18429",
+      "title2",
+      "art-27",
+      "Artículo 27. Suplementos de crédito en el presupuesto d"
+    ]
   ]
 };

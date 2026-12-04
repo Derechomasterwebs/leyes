@@ -16,5 +16,19 @@ window.BOE_SEARCH_SHARDS["yu"] = {
       "art-10",
       "Artículo 10. Derecho de desistimiento."
     ]
+  ],
+  "yute": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-62",
+      "Articulo 62 (1)."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-298",
+      "Artículo 298."
+    ]
   ]
 };

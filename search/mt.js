@@ -114,5 +114,19 @@ window.BOE_SEARCH_SHARDS["mt"] = {
       "art-83",
       "Artículo 83. Importe."
     ]
+  ],
+  "mta": [
+    [
+      "BOE-A-2026-22081",
+      "title4",
+      "art-23",
+      "Artículo 23. Procedimiento para el reconocimiento de la"
+    ],
+    [
+      "BOE-A-2026-22081",
+      "title4",
+      "art-24",
+      "Artículo 24. Procedimiento para el reconocimiento de la"
+    ]
   ]
 };

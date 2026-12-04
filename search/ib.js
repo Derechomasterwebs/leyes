@@ -231,6 +231,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title11",
       "art-62-ter",
       "Artículo 62 ter. Contenido de los registros de proveedo"
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-83",
+      "Artículo 83."
     ]
   ],
   "ibiza": [
@@ -353,6 +359,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title6",
       "art-89",
       "Artículo 89. Importe."
+    ],
+    [
+      "BOE-A-2021-3698",
+      "title3",
+      "art-2",
+      "Artículo 2. Ámbito territorial de las Comisiones de Asi"
     ]
   ],
   "ibc": [
@@ -449,6 +461,18 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General de Inteligencia Económic"
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title2",
+      "art-1",
+      "Artículo 1. Comunidad Autónoma de Extremadura."
+    ],
+    [
+      "BOE-A-2023-24842",
+      "title1",
+      "art-1",
+      "Artículo 1. Ministerio de Asuntos Exteriores, Unión Eur"
     ]
   ],
   "iberoamericana": [
@@ -469,6 +493,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title4",
       "art-53",
       "Artículo 53. Cumbres Iberoamericanas de Jefes de Estado"
+    ],
+    [
+      "BOE-A-2011-1638",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios rectores de los poderes públicos"
     ]
   ],
   "iberoamericanas": [

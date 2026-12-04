@@ -14,5 +14,13 @@ window.BOE_SEARCH_SHARDS["vs"] = {
       "art-58",
       "Artículo 58. Ayuda extraordinaria y temporal para sufra"
     ]
+  ],
+  "vsat": [
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-85",
+      "Artículo 85. Tasa por reserva del dominio público radio"
+    ]
   ]
 };

@@ -139,6 +139,24 @@ window.BOE_SEARCH_SHARDS["uc"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones de personas destinatarias de l"
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title1",
+      "art-10",
+      "Artículo 10. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2023-24842",
+      "title1",
+      "art-15",
+      "Artículo 15. Ministerio de Economía, Comercio y Empresa"
+    ],
+    [
+      "BOE-A-2026-20823",
+      "title4",
+      "art-16",
+      "Artículo 16. Modificación del Real Decreto-ley 8/2023, "
     ]
   ],
   "ucranianas": [

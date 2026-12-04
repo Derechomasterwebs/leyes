@@ -50,5 +50,21 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "art-27",
       "Artículo 27. Acción Exterior en materia de deporte."
     ]
+  ],
+  "xenofobos": [
+    [
+      "BOE-A-2022-11311",
+      "title2",
+      "art-4",
+      "Artículo 4. Dignidad humana."
+    ]
+  ],
+  "xenofobo": [
+    [
+      "BOE-A-2022-11311",
+      "title11",
+      "art-157",
+      "Artículo 157. Infracciones muy graves."
+    ]
   ]
 };

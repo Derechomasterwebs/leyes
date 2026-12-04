@@ -55,6 +55,30 @@ window.BOE_SEARCH_SHARDS["cp"] = {
       "title3",
       "art-92",
       "Artículo 92. Concreción de los requisitos y criterios d"
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title3",
+      "art-11",
+      "Artículo 11. Determinación de los criterios de selecció"
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title3",
+      "art-37",
+      "Artículo 37. Grupos y subgrupos de clasificación en los"
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title3",
+      "art-46",
+      "Artículo 46. Exigencia y efectos de la clasificación de"
+    ],
+    [
+      "BOE-A-2001-19995",
+      "title4",
+      "art-67",
+      "Artículo 67. Contenido de los pliegos de cláusulas admi"
     ]
   ],
   "cpc": [
@@ -85,6 +109,14 @@ window.BOE_SEARCH_SHARDS["cp"] = {
       "title4",
       "art-16",
       "Artículo 16. Funciones de las Comisiones."
+    ]
+  ],
+  "cpd": [
+    [
+      "BOE-A-2022-10757",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de suministro de información."
     ]
   ]
 };

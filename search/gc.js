@@ -1,0 +1,18 @@
+// Fragmento de índice invertido (gc).
+window.BOE_SEARCH_SHARDS = window.BOE_SEARCH_SHARDS || {};
+window.BOE_SEARCH_SHARDS["gc"] = {
+  "gcof": [
+    [
+      "BOE-A-2023-7936",
+      "title3",
+      "art-43",
+      "Artículo 43. Clasificación de las entidades de protecci"
+    ],
+    [
+      "BOE-A-2023-7936",
+      "title3",
+      "art-47",
+      "Artículo 47. Entidades de protección animal tipo GCOF."
+    ]
+  ]
+};

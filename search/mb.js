@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["mb"] = {
       "title3",
       "art-52",
       "Artículo 52. Inclusión, como parte integrante del servi"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-37",
+      "Artículo 37. Concepto y ámbito de aplicación."
     ]
   ],
   "mbar": [
@@ -15,6 +21,26 @@ window.BOE_SEARCH_SHARDS["mb"] = {
       "title3",
       "art-65",
       "Artículo 65. Definición de interrupción del suministro."
+    ]
+  ],
+  "mbps": [
+    [
+      "BOE-A-2026-24190",
+      "title3",
+      "art-11",
+      "Artículo 11. Servicio de acceso a internet de banda anc"
+    ],
+    [
+      "BOE-A-2026-24190",
+      "title3",
+      "art-20",
+      "Artículo 20. Prestación del servicio universal en circu"
+    ],
+    [
+      "BOE-A-2022-10757",
+      "title3",
+      "art-48",
+      "Artículo 48. Estudios geográficos."
     ]
   ]
 };

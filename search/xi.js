@@ -91,6 +91,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title3",
       "art-77",
       "Artículo 77. Admisibilidad del Impuesto sobre el Valor "
+    ],
+    [
+      "BOE-A-2022-22128",
+      "title6",
+      "art-88",
+      "Artículo 88. Bonificaciones aplicables en los puertos d"
     ]
   ],
   "xiv": [
@@ -189,6 +195,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title2",
       "art-26",
       "Artículo 26. Asignación de fondos."
+    ],
+    [
+      "BOE-A-2009-5489",
+      "title4",
+      "art-20",
+      "Artículo 20. Régimen sancionador."
     ]
   ],
   "xiii": [
@@ -215,6 +227,24 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title2",
       "art-25",
       "Artículo 25. Procedimiento de selección y aprobación de"
+    ],
+    [
+      "BOE-A-2025-11069",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-11069",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la planta judicial."
+    ],
+    [
+      "BOE-A-2005-19005",
+      "title1",
+      "articulo-decimosexto-modificacion-de-la-ley-25-1964-de-29-de",
+      "Artículo decimosexto. Modificación de la Ley 25/1964, d"
     ]
   ],
   "xiphias": [
@@ -237,6 +267,20 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title2",
       "art-52",
       "Artículo 52. Cálculo de la ayuda."
+    ]
+  ],
+  "xinzo": [
+    [
+      "BOE-A-2025-11069",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-11069",
+      "title1",
+      "art-6",
+      "Artículo 6. Determinación de agrupación de partidos jud"
     ]
   ]
 };

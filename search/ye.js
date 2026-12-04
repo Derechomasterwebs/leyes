@@ -22,5 +22,19 @@ window.BOE_SEARCH_SHARDS["ye"] = {
       "art-95",
       "Artículo 95. Importe de las retenciones sobre rendimien"
     ]
+  ],
+  "yendo": [
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-194",
+      "Artículo 194."
+    ],
+    [
+      "BOE-A-1947-11795",
+      "title4",
+      "art-238",
+      "Artículo 238. Otras operaciones especiales en la zona f"
+    ]
   ]
 };
