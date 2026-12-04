@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 """
 Paso 1: Sincronizador por lotes (máx. 50 normas por ejecución) de legislación
-consolidada del BOE (Leyes, Leyes Orgánicas, Decretos, Reales Decretos y
-Reglamentos estatales y autonómicos), excluyendo Órdenes/Circulares/Resoluciones
-y normas derogadas hace más de 5 años.
+consolidada del BOE agrupada por Título (titleN.md), excluyendo Órdenes/Circulares
+y normas derogadas hace más de 5 años (verificando /analisis si falta fecha).
 """
 
 from __future__ import annotations
@@ -21,7 +20,6 @@ import boe_core as core
 LOTE_MAXIMO = 50
 ANOS_RETENCION_DEROGADAS = 5
 
-# Prefijos de rango normativo de bajo nivel que se excluyen del catálogo
 RANGOS_EXCLUIDOS_PREFIJOS = (
     "orden",
     "resolucion",
@@ -87,24 +85,35 @@ def normalizar_item_catalogo_boe(item: dict) -> dict | None:
         "fechaActualizacionBoe": str(item.get("fecha_actualizacion") or ""),
         "estatusDerogacion": str(item.get("estatus_derogacion") or ""),
         "fechaDerogacion": str(item.get("fecha_derogacion") or ""),
+        "fechaVigencia": str(item.get("fecha_vigencia") or ""),
         "vigenciaAgotada": str(item.get("vigencia_agotada") or ""),
         "urlEli": str(item.get("url_eli") or ""),
     }
+
+
+def completar_fechas_desde_analisis(meta: dict) -> None:
+    """Si la API de lista omitió fechaDerogacion o fechaVigencia, las consulta en /analisis."""
+    analisis = core.descargar_analisis_json(meta["idBoe"])
+    if not analisis:
+        return
+    if not meta.get("fechaDerogacion"):
+        f_der = str(analisis.get("fecha_derogacion") or analisis.get("fecha_vigencia_agotada") or "").strip()
+        if f_der:
+            meta["fechaDerogacion"] = f_der
+    if not meta.get("fechaVigencia"):
+        f_vig = str(analisis.get("fecha_vigencia") or "").strip()
+        if f_vig:
+            meta["fechaVigencia"] = f_vig
 
 
 def es_excluida_por_derogacion_antigua(meta: dict, ref_dt: datetime) -> bool:
     f_der = meta.get("fechaDerogacion", "")
     if f_der and hace_mas_de_n_anos(f_der, ref_dt, ANOS_RETENCION_DEROGADAS):
         return True
-    if meta.get("estatusDerogacion") == "S" or meta.get("vigenciaAgotada") == "S":
-        f_act = meta.get("fechaActualizacionBoe", "")
-        if f_act and hace_mas_de_n_anos(f_act, ref_dt, ANOS_RETENCION_DEROGADAS):
-            return True
     return False
 
 
 def prioridad_ambito(meta: dict) -> int:
-    """0 = Estatal/Europeo (máxima prioridad), 1 = Otros, 2 = Autonómico (después)."""
     amb = (meta.get("ambito") or "").lower()
     if "auton" in amb:
         return 2
@@ -134,32 +143,57 @@ def procesar_norma(meta_remota: dict, prev_local: dict | None, fecha_hoy: str, h
         })
         return registro
 
-    articulos_previos = core.leer_articulos_norma_md(carpeta_norma)
-    indice_previo = core.leer_js_global(carpeta_norma / "indice.js", {})
-    archivos_previos = {
-        art["id"]: Path(art.get("archivo", "")).stem
-        for art in indice_previo.get("articulos", [])
-        if isinstance(art, dict) and art.get("id") and art.get("archivo")
-    } if isinstance(indice_previo, dict) else {}
+    previos_md = core.leer_articulos_norma_md(carpeta_norma)
 
+    slugs_actuales = {a["slug"] for a in articulos}
+    articulos_completos = list(articulos)
+
+    for slug_ant, cont_ant in sorted(previos_md.items()):
+        if slug_ant in slugs_actuales:
+            continue
+        vigente = cont_ant.split(core.MARCADOR_HISTORIAL, 1)[0].strip()
+        primera_linea = vigente.splitlines()[0].strip() if vigente else f"# {slug_ant}"
+        nuevo_md = (
+            vigente
+            if core.PATRON_DEROGADO.search(vigente)
+            else f"{primera_linea}\n\n(Derogado / suprimido del texto consolidado BOE)"
+        )
+        articulos_completos.append({
+            "slug": slug_ant,
+            "titulo": primera_linea.lstrip("#").strip(),
+            "markdown": nuevo_md,
+            "historial_md": [],
+            "libro": "",
+            "tituloNorma": "",
+            "capitulo": "",
+            "seccion": "",
+            "notaMod": "Suprimido del texto consolidado BOE",
+            "derogado": True,
+        })
+
+    bloques = core.agrupar_articulos_por_titulo(articulos_completos)
     indice_articulos: list[dict] = []
-    articulos_por_bloque: dict[str, list[tuple[str, str]]] = {}
     modificados = 0
     con_historial = 0
     detalles_cambios: list[dict] = []
+    archivos_title_validos: set[str] = set()
 
-    for bloque in core.agrupar_articulos_por_titulo(articulos):
+    for bloque in bloques:
+        nombre_title_md = f"{bloque['slug']}.md"
+        archivos_title_validos.add(nombre_title_md)
         entradas_bloque: list[tuple[str, str]] = []
+
         for art in bloque["articulos"]:
             slug = art["slug"]
-            contenido, cambio, tiene_hist = core.construir_contenido_articulo_md(
-                articulos_previos.get(slug, ""),
-                art["markdown"],
-                art["historial_md"],
-                fecha_hoy,
-                art["notaMod"],
+            final_art_md, cambio, tiene_hist = core.construir_contenido_articulo_md(
+                contenido_previo_art=previos_md.get(slug, ""),
+                nuevo_md=art["markdown"],
+                entradas_hist_xml=art["historial_md"],
+                fecha_hoy=fecha_hoy,
+                nota_mod=art["notaMod"],
             )
-            entradas_bloque.append((slug, contenido))
+            entradas_bloque.append((slug, final_art_md))
+
             if cambio:
                 modificados += 1
                 if len(detalles_cambios) < 25:
@@ -175,7 +209,8 @@ def procesar_norma(meta_remota: dict, prev_local: dict | None, fecha_hoy: str, h
             indice_articulos.append({
                 "id": slug,
                 "titulo": art["titulo"],
-                "archivo": f"leyes/{id_boe}/{bloque['slug']}.md",
+                "bloque": bloque["slug"],
+                "archivo": f"leyes/{id_boe}/{nombre_title_md}",
                 "historial": tiene_hist,
                 "libro": art["libro"],
                 "tituloNorma": art["tituloNorma"],
@@ -183,49 +218,12 @@ def procesar_norma(meta_remota: dict, prev_local: dict | None, fecha_hoy: str, h
                 "seccion": art["seccion"],
                 "derogado": art["derogado"],
             })
-        articulos_por_bloque[bloque["slug"]] = entradas_bloque
 
-    slugs_actuales = {art["slug"] for art in articulos}
-    indice_previo_por_slug = {
-        art["id"]: art
-        for art in indice_previo.get("articulos", [])
-        if isinstance(art, dict) and art.get("id")
-    } if isinstance(indice_previo, dict) else {}
-    for slug, contenido in sorted(articulos_previos.items()):
-        if slug in slugs_actuales:
-            continue
+        core.guardar_bloque_title_md(carpeta_norma / nombre_title_md, entradas_bloque)
 
-        vigente = contenido.split(core.MARCADOR_HISTORIAL, 1)[0].strip()
-        primera_linea = vigente.splitlines()[0].strip() if vigente else f"# {slug}"
-        if not core.PATRON_DEROGADO.search(vigente):
-            nuevo_md = f"{primera_linea}\n\n(Derogado / suprimido del texto consolidado BOE)"
-            contenido, cambio, tiene_hist = core.construir_contenido_articulo_md(
-                contenido, nuevo_md, [], fecha_hoy, "Suprimido del texto consolidado BOE"
-            )
-            if cambio:
-                modificados += 1
-        else:
-            tiene_hist = core.MARCADOR_HISTORIAL in contenido
-
-        art_previo = indice_previo_por_slug.get(slug, {})
-        bloque_previo = archivos_previos.get(slug, "")
-        if bloque_previo not in articulos_por_bloque:
-            bloque_previo = "title1"
-        articulos_por_bloque.setdefault(bloque_previo, []).append((slug, contenido))
-        indice_articulos.append({
-            "id": slug,
-            "titulo": primera_linea.lstrip("#").strip(),
-            "archivo": f"leyes/{id_boe}/{bloque_previo}.md",
-            "historial": tiene_hist,
-            "libro": art_previo.get("libro", ""),
-            "tituloNorma": art_previo.get("tituloNorma", ""),
-            "capitulo": art_previo.get("capitulo", ""),
-            "seccion": art_previo.get("seccion", ""),
-            "derogado": True,
-        })
-
-    for slug_bloque, entradas_bloque in articulos_por_bloque.items():
-        core.guardar_bloque_title_md(carpeta_norma / f"{slug_bloque}.md", entradas_bloque)
+    for ruta_md_existente in carpeta_norma.glob("*.md"):
+        if ruta_md_existente.name not in archivos_title_validos:
+            ruta_md_existente.unlink(missing_ok=True)
 
     indice_norma = {
         "idBoe": id_boe,
@@ -234,6 +232,7 @@ def procesar_norma(meta_remota: dict, prev_local: dict | None, fecha_hoy: str, h
         "ambito": meta_remota["ambito"],
         "fechaDisposicion": meta_remota["fechaDisposicion"],
         "fechaPublicacion": meta_remota["fechaPublicacion"],
+        "fechaVigencia": meta_remota.get("fechaVigencia", ""),
         "fechaActualizacionBoe": meta_remota["fechaActualizacionBoe"],
         "estatusDerogacion": meta_remota["estatusDerogacion"],
         "fechaDerogacion": meta_remota["fechaDerogacion"],
@@ -241,13 +240,14 @@ def procesar_norma(meta_remota: dict, prev_local: dict | None, fecha_hoy: str, h
         "urlEli": meta_remota["urlEli"],
         "actualizadoLocal": fecha_hoy,
         "proximaVigenciaBoe": proxima_vigencia,
+        "totalBloques": len(bloques),
         "articulos": indice_articulos,
     }
     core.escribir_js_global(
         carpeta_norma / "indice.js",
         f'window.BOE_INDICES["{id_boe}"]',
         indice_norma,
-        f"Índice de artículos de {id_boe}.",
+        f"Índice de artículos de {id_boe} agrupados por Título.",
     )
 
     registro = dict(meta_remota)
@@ -256,6 +256,7 @@ def procesar_norma(meta_remota: dict, prev_local: dict | None, fecha_hoy: str, h
         "actualizadoLocal": fecha_hoy,
         "esNuevaAlta": prev_local is None,
         "totalArticulos": len(indice_articulos),
+        "totalBloques": len(bloques),
         "articulosConHistorial": con_historial,
         "modificadosUltimaPasada": modificados,
         "ultimosCambios": detalles_cambios,
@@ -307,8 +308,18 @@ def main() -> int:
             pendientes.append(meta)
             continue
 
+        if prev.get("fechaDerogacion") and not meta.get("fechaDerogacion"):
+            meta["fechaDerogacion"] = prev["fechaDerogacion"]
+        if prev.get("fechaVigencia") and not meta.get("fechaVigencia"):
+            meta["fechaVigencia"] = prev["fechaVigencia"]
+
+        if es_excluida_por_derogacion_antigua(meta, ahora):
+            excluidas_derog += 1
+            continue
+
         prev["estatusDerogacion"] = meta["estatusDerogacion"]
         prev["fechaDerogacion"] = meta["fechaDerogacion"]
+        prev["fechaVigencia"] = meta["fechaVigencia"]
         prev["vigenciaAgotada"] = meta["vigenciaAgotada"]
 
         vence_vacatio = bool(prev.get("proximaVigenciaBoe") and prev["proximaVigenciaBoe"] <= hoy_aaaammdd)
@@ -329,7 +340,7 @@ def main() -> int:
     pend_autonomicas = sum(1 for m in pendientes if prioridad_ambito(m) == 2)
     print(
         f"Catálogo BOE: {len(lista_raw)} totales | "
-        f"{excluidas_rango} excluidas por rango (Órdenes/Circulares/Resoluciones) | "
+        f"{excluidas_rango} excluidas por rango | "
         f"{excluidas_derog} excluidas (>{ANOS_RETENCION_DEROGADAS} años derogadas) | "
         f"{len(pendientes)} pendientes ({len(pendientes) - pend_autonomicas} estatales/otros, {pend_autonomicas} autonómicas)."
     )
@@ -337,8 +348,7 @@ def main() -> int:
     if args.solo_comprobar:
         return 0
 
-    lote = pendientes[: args.limite]
-    if not lote:
+    if not pendientes:
         core.guardar_catalogo(
             catalogo_local,
             {
@@ -351,26 +361,41 @@ def main() -> int:
         return 0
 
     procesadas = 0
-    for idx, meta in enumerate(lote, start=1):
+    descartadas_analisis = 0
+    idx_cola = 0
+
+    while procesadas < args.limite and idx_cola < len(pendientes):
+        meta = pendientes[idx_cola]
+        idx_cola += 1
         id_boe = meta["idBoe"]
-        print(f"[{idx}/{len(lote)}] ({meta.get('ambito') or 'N/D'} · {meta.get('rango') or 'Norma'}) {id_boe} — {meta['titulo'][:70]}...")
+
+        # Si está marcada como derogada pero la lista API no traía fecha_derogacion, la consultamos en /analisis
+        es_derog_flag = meta.get("estatusDerogacion") == "S" or meta.get("vigenciaAgotada") == "S"
+        if (es_derog_flag and not meta.get("fechaDerogacion")) or not meta.get("fechaVigencia"):
+            completar_fechas_desde_analisis(meta)
+
+        if es_excluida_por_derogacion_antigua(meta, ahora):
+            descartadas_analisis += 1
+            excluidas_derog += 1
+            print(f"[DESCARTADA] {id_boe} — Derogada el {core.fmt_fecha(meta['fechaDerogacion'])} (> {ANOS_RETENCION_DEROGADAS} años).")
+            continue
+
+        print(f"[{procesadas + 1}/{args.limite}] ({meta.get('ambito') or 'N/D'} · {meta.get('rango') or 'Norma'}) {id_boe} — {meta['titulo'][:70]}...")
         try:
             reg = procesar_norma(meta, catalogo_local.get(id_boe), fecha_hoy, hoy_aaaammdd)
             if reg:
                 catalogo_local[id_boe] = reg
                 procesadas += 1
                 print(
-                    f"   -> OK: {reg['totalArticulos']} arts | "
-                    f"{reg.get('modificadosUltimaPasada', 0)} cambios | "
-                    f"próx. vigencia: {reg.get('proximaVigenciaBoe') or 'ninguna'}"
+                    f"   -> OK: {reg['totalArticulos']} arts en {reg.get('totalBloques', 1)} bloque(s) | "
+                    f"{reg.get('modificadosUltimaPasada', 0)} cambios"
                 )
         except Exception as exc:
             print(f"   -> [ERROR] {id_boe}: {exc}")
 
-        if idx < len(lote):
-            time.sleep(0.35)
+        time.sleep(0.35)
 
-    restantes = max(0, len(pendientes) - len(lote))
+    restantes = max(0, len(pendientes) - idx_cola)
     core.guardar_catalogo(
         catalogo_local,
         {
@@ -380,7 +405,11 @@ def main() -> int:
             "ultimaEjecucionLote": procesadas,
         },
     )
-    print(f"Lote completado: {procesadas}/{len(lote)} normas | Pendientes restantes: {restantes}.")
+    print(
+        f"Lote completado: {procesadas} normas descargadas | "
+        f"{descartadas_analisis} descartadas tras verificar fecha de derogación | "
+        f"Pendientes restantes: {restantes}."
+    )
     return 0
 
 
