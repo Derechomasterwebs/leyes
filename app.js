@@ -429,7 +429,7 @@
   }
 
   // -------------------------------------------------------------------------
-  // Enrutador
+  // Enrutador (soporta /l/BOE-A-.../title1 y compatibilidad con /BOE-A-...)
   // -------------------------------------------------------------------------
 
   function parseRoute() {
@@ -445,6 +445,16 @@
     if (path === "novedades") return { view: "novedades" };
 
     const parts = path.split("/");
+    if (parts[0] === "l" && parts[1] && /^BOE-[A-Z]-\d{4}-\d+$/i.test(parts[1])) {
+      return {
+        view: "norma",
+        idBoe: parts[1].toUpperCase(),
+        subVista: (parts[2] || "").toLowerCase(),
+        targetArt: artParam ? normalizeArtSlug(artParam) : null,
+        highlightQuery: qParam,
+      };
+    }
+
     if (/^BOE-[A-Z]-\d{4}-\d+$/i.test(parts[0])) {
       return {
         view: "norma",
@@ -489,7 +499,7 @@
   }
 
   // -------------------------------------------------------------------------
-  // Vista 1: Portada (Buscador + Favoritas Offline + Destacadas Personalizadas)
+  // Vista 1: Portada
   // -------------------------------------------------------------------------
 
   async function renderHome() {
@@ -619,7 +629,7 @@
     const derogada = n.estatusDerogacion === "S" || n.vigenciaAgotada === "S";
     const esFav = window.LEX_PWA && window.LEX_PWA.isFavorite(n.idBoe);
     return `
-      <a href="/${n.idBoe}/title1" class="law-card" data-link>
+      <a href="/l/${n.idBoe}/title1" class="law-card" data-link>
         <div>
           <div class="norma-meta-tags">
             <span class="tag">${escapeHtml(n.idBoe)}</span>
@@ -638,7 +648,7 @@
   }
 
   // -------------------------------------------------------------------------
-  // Vista 2: Visor de Norma (Máquina del Tiempo + Favorita + Cita Limpia)
+  // Vista 2: Visor de Norma
   // -------------------------------------------------------------------------
 
   async function renderNorma(route) {
@@ -659,7 +669,6 @@
       return;
     }
 
-    // Registrar interacción en el motor de personalización local
     if (window.LEX_PERSONALIZER) {
       window.LEX_PERSONALIZER.recordInteraction(idBoe, indice, targetArt ? 1.5 : 1.0);
     }
@@ -683,7 +692,7 @@
       ? (targetArt ? bloques.find((b) => b.articulos.some((a) => a.id === targetArt)) || bloques[0] : bloques[0])
       : bloqueActivo;
 
-    const canonicalUrl = `/${idBoe}/${bloqueCanonico.slug}`;
+    const canonicalUrl = `/l/${idBoe}/${bloqueCanonico.slug}`;
     const tituloPagina = esCompleta
       ? `${indice.titulo} (Texto Completo) — Código Jurídico`
       : `${bloqueActivo.nombre} — ${indice.titulo}`;
@@ -708,16 +717,16 @@
     const sidebar = document.getElementById("sidebar");
     sidebar.innerHTML = `
       <div class="sidebar-section-title">Modo de lectura</div>
-      <a href="/${idBoe}/${bloqueActivo.slug}" class="toc-link ${!esCompleta ? "active" : ""}" data-link>
+      <a href="/l/${idBoe}/${bloqueActivo.slug}" class="toc-link ${!esCompleta ? "active" : ""}" data-link>
         📑 Por Títulos / Bloques
       </a>
-      <a href="/${idBoe}/completa" class="toc-link ${esCompleta ? "active" : ""}" data-link>
+      <a href="/l/${idBoe}/completa" class="toc-link ${esCompleta ? "active" : ""}" data-link>
         📜 Ley completa deslizable (${indice.articulos.length})
       </a>
 
       <div class="sidebar-section-title">Estructura (${bloques.length})</div>
       ${bloques.map((b) => `
-        <a href="/${idBoe}/${b.slug}" class="toc-link ${!esCompleta && b.slug === bloqueActivo.slug ? "active" : ""}" data-link>
+        <a href="/l/${idBoe}/${b.slug}" class="toc-link ${!esCompleta && b.slug === bloqueActivo.slug ? "active" : ""}" data-link>
           ${escapeHtml(b.nombre)} <span style="opacity:0.6;font-size:0.75rem;">(${b.articulos.length})</span>
         </a>
       `).join("")}
@@ -761,8 +770,8 @@
             ${isFavInitial ? "★ Guardada offline" : "☆ Guardar offline"}
           </button>
           ${!esCompleta
-            ? `<a href="/${idBoe}/completa" class="nav-pill" data-link>Ver toda la ley deslizable</a>`
-            : `<a href="/${idBoe}/title1" class="nav-pill" data-link>Volver a vista por Títulos</a>`}
+            ? `<a href="/l/${idBoe}/completa" class="nav-pill" data-link>Ver toda la ley deslizable</a>`
+            : `<a href="/l/${idBoe}/title1" class="nav-pill" data-link>Volver a vista por Títulos</a>`}
         </div>
       </header>
 
@@ -929,7 +938,6 @@
     chkDerogados.addEventListener("change", applyInLawFilter);
 
     container.addEventListener("click", (ev) => {
-      // Botón 1: Copiar texto limpio + cita forense listo para pegar en escrito
       const btnCopy = ev.target.closest(".btn-copy-cita");
       if (btnCopy) {
         const artId = btnCopy.dataset.art;
@@ -946,13 +954,12 @@
         return;
       }
 
-      // Botón 2: Copiar enlace directo al precepto
       const btnLink = ev.target.closest(".btn-copy-link");
       if (btnLink) {
         const artId = btnLink.dataset.art;
         const numLimpio = artId.replace(/^art-/, "");
         const bloqueDelArt = bloques.find((b) => b.articulos.some((a) => a.id === artId)) || bloqueActivo;
-        const urlCompartir = `${window.location.origin}/${idBoe}/${bloqueDelArt.slug}#art=${numLimpio}`;
+        const urlCompartir = `${window.location.origin}/l/${idBoe}/${bloqueDelArt.slug}#art=${numLimpio}`;
         navigator.clipboard.writeText(urlCompartir);
         btnLink.textContent = "URL copiada ✓";
         setTimeout(() => { btnLink.textContent = "Enlace"; }, 1600);
@@ -993,7 +1000,7 @@
       ${citas.length ? citas.map((c) => {
         const destMeta = normas[c.idBoe];
         const num = c.articulo.replace(/^art-/, "");
-        const href = c.idBoe === idBoe ? `#art=${num}` : `/${c.idBoe}#art=${num}`;
+        const href = c.idBoe === idBoe ? `#art=${num}` : `/l/${c.idBoe}/title1#art=${num}`;
         return `
           <a href="${href}" class="toc-link" ${c.idBoe !== idBoe ? "data-link" : ""}>
             <strong>${escapeHtml(c.texto)}</strong><br>
@@ -1006,7 +1013,7 @@
       ${citadaPor.slice(0, 20).map((ref) => {
         const refMeta = normas[ref.idBoe];
         return `
-          <a href="/${ref.idBoe}/title1" class="toc-link" data-link>
+          <a href="/l/${ref.idBoe}/title1" class="toc-link" data-link>
             <span class="tag">${escapeHtml(ref.relacion)}</span> ${escapeHtml(ref.idBoe)}<br>
             <span style="font-size:0.76rem;color:var(--text-muted);">${escapeHtml(refMeta ? refMeta.titulo : "")}</span>
           </a>
@@ -1044,10 +1051,10 @@
             <span class="tag">${escapeHtml(it.idBoe)}</span>
             ${it.ambito ? `<span class="tag">${escapeHtml(it.ambito)}</span>` : ""}
           </div>
-          <h3 style="margin:6px 0;"><a href="/${it.idBoe}/title1" data-link style="color:var(--primary);text-decoration:none;">${escapeHtml(it.titulo)}</a></h3>
+          <h3 style="margin:6px 0;"><a href="/l/${it.idBoe}/title1" data-link style="color:var(--primary);text-decoration:none;">${escapeHtml(it.titulo)}</a></h3>
           ${it.cambios && it.cambios.length ? `
             <ul style="font-size:0.86rem;color:var(--text-muted);margin:8px 0 0;">
-              ${it.cambios.map((c) => `<li><a href="/${it.idBoe}#art=${c.slug.replace(/^art-/, "")}" data-link>${escapeHtml(c.titulo)}</a>: ${escapeHtml(c.nota || "")}</li>`).join("")}
+              ${it.cambios.map((c) => `<li><a href="/l/${it.idBoe}/title1#art=${c.slug.replace(/^art-/, "")}" data-link>${escapeHtml(c.titulo)}</a>: ${escapeHtml(c.nota || "")}</li>`).join("")}
             </ul>
           ` : ""}
         </article>
@@ -1079,7 +1086,7 @@
             ${e.ambito ? `<span class="tag">${escapeHtml(e.ambito)}</span>` : ""}
             ${e.rango ? `<span class="tag">${escapeHtml(e.rango)}</span>` : ""}
           </div>
-          <h3 style="margin:6px 0;"><a href="/${e.idBoe}/title1" data-link style="color:var(--primary);text-decoration:none;">${escapeHtml(e.titulo)}</a></h3>
+          <h3 style="margin:6px 0;"><a href="/l/${e.idBoe}/title1" data-link style="color:var(--primary);text-decoration:none;">${escapeHtml(e.titulo)}</a></h3>
         </article>
       `).join("") : `<p>El tablón aún no contiene entradas.</p>`}
     `;
@@ -1362,7 +1369,7 @@
             const metaNorma = normasMap[idBoe];
             const numArt = artSlug.replace(/^art-/, "");
             return `
-              <a href="/${idBoe}/${bloqueSlug}#art=${encodeURIComponent(numArt)}&q=${qHighlight}" class="law-card" data-link>
+              <a href="/l/${idBoe}/${bloqueSlug}#art=${encodeURIComponent(numArt)}&q=${qHighlight}" class="law-card" data-link>
                 <div style="display:flex;justify-content:space-between;gap:8px;align-items:center;">
                   <strong style="color:var(--primary);">${escapeHtml(artTitulo || artSlug)}</strong>
                   <div style="display:flex;gap:6px;">
