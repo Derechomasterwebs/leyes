@@ -121,7 +121,12 @@
     return "";
   }
 
-  function resolverVersionPorFecha(rawMd, caseDate, fechaPubNormaIso = "") {
+  function obtenerFechaDerogacionNorma(meta) {
+    if (!meta) return "";
+    return normalizarFechaIso(meta.fechaDerogacion || meta.fechaVigenciaAgotada || "");
+  }
+
+  function resolverVersionPorFecha(rawMd, caseDate, fechaPubNormaIso = "", fechaDerogNormaIso = "") {
     const [vigenteHoyRaw, historialRaw] = rawMd.split("<!-- HISTORIAL_BOE -->");
     const vigenteHoy = (vigenteHoyRaw || "").trim();
 
@@ -151,17 +156,18 @@
       : "";
 
     if (!cuerpoHist) {
+      const finNorma = fechaDerogNormaIso ? ` (vigente hasta ${fechaDerogNormaIso})` : " (vigente actualmente)";
       return {
         vigenteMd: vigenteHoy,
         historialPrevioMd: "",
-        etiquetaVigencia: `Redacción originaria (vigente el ${caseDate})`,
+        etiquetaVigencia: `Redacción originaria${finNorma}`,
         noExistiaEnFecha: false,
       };
     }
 
     const bloques = cuerpoHist.split(/\n(?=### Anterior \()/);
     const versiones = [];
-    const limiteSuperiorActual = "9999-12-31";
+    const limiteSuperiorActual = fechaDerogNormaIso || "9999-12-31";
     const parsedHist = [];
 
     for (const bloque of bloques) {
@@ -189,7 +195,7 @@
       header: "",
       body: vigenteHoy,
       desde: inicioVigenteHoy,
-      hasta: "9999-12-31",
+      hasta: limiteSuperiorActual,
     });
 
     for (const item of parsedHist) {
@@ -208,7 +214,7 @@
           noExistiaEnFecha: true,
         };
       }
-      idxSeleccionada = versiones.length - 1;
+      idxSeleccionada = 0;
     }
 
     const elegida = versiones[idxSeleccionada];
@@ -218,8 +224,8 @@
       .join("\n\n---\n\n");
 
     const infoRango = elegida.hasta === "9999-12-31"
-      ? `Vigente desde ${elegida.desde} hasta la actualidad`
-      : `Redacción vigente entre ${elegida.desde} y ${elegida.hasta}`;
+      ? `Vigente desde ${elegida.desde} (vigente actualmente)`
+      : `Vigente hasta ${elegida.hasta} (en vigor desde ${elegida.desde})`;
 
     return {
       vigenteMd: elegida.body,
@@ -498,6 +504,29 @@
     return true;
   }
 
+  function construirEtiquetaEstadoNorma(meta) {
+    const derogada = meta.estatusDerogacion === "S" || meta.vigenciaAgotada === "S";
+    const fDerog = obtenerFechaDerogacionNorma(meta);
+
+    if (STATE.caseDate) {
+      if (derogada && fDerog && fDerog <= STATE.caseDate) {
+        return { texto: `Derogada desde ${fDerog}`, clase: "derogada" };
+      }
+      if (derogada && fDerog && STATE.caseDate < fDerog) {
+        return { texto: `Vigente hasta ${fDerog}`, clase: "vigente" };
+      }
+      return { texto: `Vigente en ${STATE.caseDate}`, clase: "vigente" };
+    }
+
+    if (derogada) {
+      return {
+        texto: fDerog ? `Derogada (${fDerog})` : "Derogada",
+        clase: "derogada",
+      };
+    }
+    return { texto: "Vigente actualmente", clase: "vigente" };
+  }
+
   // -------------------------------------------------------------------------
   // Vista 1: Portada
   // -------------------------------------------------------------------------
@@ -526,7 +555,8 @@
       </p>
     `;
 
-    const favoritasRaw = window.LEX_PWA ? window.LEX_PWA.getFavorites() : [];
+    const isPwa = Boolean(window.LEX_PWA && window.LEX_PWA.isStandalone);
+    const favoritasRaw = isPwa ? window.LEX_PWA.getFavorites() : [];
     const favoritas = favoritasRaw
       .map((f) => normas[f.idBoe] || {
         idBoe: f.idBoe,
@@ -626,8 +656,9 @@
   }
 
   function renderLawCard(n) {
-    const derogada = n.estatusDerogacion === "S" || n.vigenciaAgotada === "S";
-    const esFav = window.LEX_PWA && window.LEX_PWA.isFavorite(n.idBoe);
+    const estado = construirEtiquetaEstadoNorma(n);
+    const isPwa = Boolean(window.LEX_PWA && window.LEX_PWA.isStandalone);
+    const esFav = isPwa && window.LEX_PWA.isFavorite(n.idBoe);
     return `
       <a href="/l/${n.idBoe}/title1" class="law-card" data-link>
         <div>
@@ -636,7 +667,7 @@
             ${esFav ? `<span class="tag" style="background:var(--primary-soft);color:var(--primary);">★ Offline</span>` : ""}
             ${n.ambito ? `<span class="tag">${escapeHtml(n.ambito)}</span>` : ""}
             ${n.rango ? `<span class="tag">${escapeHtml(n.rango)}</span>` : ""}
-            <span class="tag ${derogada ? "derogada" : "vigente"}">${derogada ? "Derogada" : "Vigente"}</span>
+            <span class="tag ${estado.clase}">${escapeHtml(estado.texto)}</span>
           </div>
           <h3>${escapeHtml(n.titulo || n.idBoe)}</h3>
         </div>
@@ -674,6 +705,7 @@
     }
 
     const fechaPubIso = normalizarFechaIso(indice.fechaPublicacion);
+    const fechaDerogIso = obtenerFechaDerogacionNorma(indice);
     const bloques = agruparEnBloques(indice.articulos);
     const esCompleta = subVista === "completa";
 
@@ -741,9 +773,17 @@
       </div>
     `;
 
-    const derogadaHoy = indice.estatusDerogacion === "S" || indice.vigenciaAgotada === "S";
+    const estadoNorma = construirEtiquetaEstadoNorma(indice);
     const noExistiaNormaEnFecha = Boolean(STATE.caseDate && fechaPubIso && STATE.caseDate < fechaPubIso);
-    const isFavInitial = window.LEX_PWA && window.LEX_PWA.isFavorite(idBoe);
+    const yaDerogadaEnFecha = Boolean(
+      STATE.caseDate &&
+      (indice.estatusDerogacion === "S" || indice.vigenciaAgotada === "S") &&
+      fechaDerogIso &&
+      fechaDerogIso <= STATE.caseDate
+    );
+
+    const isPwa = Boolean(window.LEX_PWA && window.LEX_PWA.isStandalone);
+    const isFavInitial = isPwa && window.LEX_PWA.isFavorite(idBoe);
 
     reader.innerHTML = `
       <header class="norma-header">
@@ -751,7 +791,7 @@
           <span class="tag">${escapeHtml(indice.idBoe)}</span>
           ${indice.ambito ? `<span class="tag">${escapeHtml(indice.ambito)}</span>` : ""}
           ${indice.rango ? `<span class="tag">${escapeHtml(indice.rango)}</span>` : ""}
-          <span class="tag ${derogadaHoy ? "derogada" : "vigente"}">${derogadaHoy ? "Derogada hoy" : "Vigente hoy"}</span>
+          <span class="tag ${estadoNorma.clase}">${escapeHtml(estadoNorma.texto)}</span>
           ${fechaPubIso ? `<span class="tag">Publicada: ${escapeHtml(fechaPubIso)}</span>` : ""}
           ${indice.proximaVigenciaBoe && !STATE.caseDate ? `<span class="tag vacatio">Vacatio legis: ${escapeHtml(indice.proximaVigenciaBoe)}</span>` : ""}
         </div>
@@ -761,14 +801,21 @@
             ⚠️ Esta norma se publicó el ${escapeHtml(fechaPubIso)}, por lo que NO existía ni era aplicable en la fecha seleccionada del caso (${escapeHtml(STATE.caseDate)}).
           </div>
         ` : ""}
+        ${yaDerogadaEnFecha ? `
+          <div style="padding:12px;border-radius:8px;background:var(--danger-soft);color:var(--danger);font-weight:600;margin-bottom:12px;">
+            ⚠️ Esta norma fue derogada el ${escapeHtml(fechaDerogIso)}, por lo que ya NO estaba vigente en la fecha seleccionada del caso (${escapeHtml(STATE.caseDate)}).
+          </div>
+        ` : ""}
         <div class="norma-toolbar">
           <input type="search" id="in-law-filter" class="filter-input" placeholder="Filtrar en esta vista (ej. prescripción, 1902)...">
           <label style="font-size:0.83rem;display:inline-flex;align-items:center;gap:5px;cursor:pointer;">
             <input type="checkbox" id="chk-hide-derogados"> Ocultar derogados
           </label>
-          <button type="button" id="btn-toggle-fav" class="nav-pill ${isFavInitial ? "active" : ""}">
-            ${isFavInitial ? "★ Guardada offline" : "☆ Guardar offline"}
-          </button>
+          ${isPwa ? `
+            <button type="button" id="btn-toggle-fav" class="nav-pill ${isFavInitial ? "active" : ""}">
+              ${isFavInitial ? "★ Guardada offline" : "☆ Guardar offline"}
+            </button>
+          ` : ""}
           ${!esCompleta
             ? `<a href="/l/${idBoe}/completa" class="nav-pill" data-link>Ver toda la ley deslizable</a>`
             : `<a href="/l/${idBoe}/title1" class="nav-pill" data-link>Volver a vista por Títulos</a>`}
@@ -780,7 +827,7 @@
     `;
 
     const btnFav = document.getElementById("btn-toggle-fav");
-    if (btnFav && window.LEX_PWA) {
+    if (btnFav && isPwa) {
       btnFav.onclick = async () => {
         const added = await window.LEX_PWA.toggleFavorite(indice);
         btnFav.textContent = added ? "★ Guardada offline" : "☆ Guardar offline";
@@ -845,10 +892,11 @@
           return;
         }
 
-        const versionResuelta = resolverVersionPorFecha(rawMd, STATE.caseDate, fechaPubIso);
+        const versionResuelta = resolverVersionPorFecha(rawMd, STATE.caseDate, fechaPubIso, fechaDerogIso);
         const citasArt = (remNorma.articulos && remNorma.articulos[art.id]) || [];
 
         const esDerogadoEnFecha = versionResuelta.noExistiaEnFecha
+          || yaDerogadaEnFecha
           || (!STATE.caseDate && art.derogado)
           || /\((?:derogad|suprimid|sin contenido)/i.test(versionResuelta.vigenteMd);
 
@@ -1240,9 +1288,9 @@
     return { refs, effectiveTerms, corrections };
   }
 
-  function extraerExtractoMd(rawMd, terms, fechaPubIso = "") {
+  function extraerExtractoMd(rawMd, terms, fechaPubIso = "", fechaDerogIso = "") {
     if (!rawMd || rawMd === "__OFFLINE_NOT_CACHED__") return "";
-    const versionResuelta = resolverVersionPorFecha(rawMd, STATE.caseDate, fechaPubIso);
+    const versionResuelta = resolverVersionPorFecha(rawMd, STATE.caseDate, fechaPubIso, fechaDerogIso);
     const fuente = versionResuelta.vigenteMd || rawMd.split("<!-- HISTORIAL_BOE -->")[0] || "";
     const cuerpo = fuente
       .replace(/^#[^\n]*\n+/, "")
@@ -1284,7 +1332,8 @@
         if (!slot) return;
         const metaNorma = normasMap[idBoe];
         const fPub = metaNorma ? normalizarFechaIso(metaNorma.fechaPublicacion) : "";
-        const extracto = extraerExtractoMd(md, effectiveTerms, fPub);
+        const fDer = metaNorma ? obtenerFechaDerogacionNorma(metaNorma) : "";
+        const extracto = extraerExtractoMd(md, effectiveTerms, fPub, fDer);
         if (extracto) {
           slot.innerHTML = extracto;
         } else if (md === "__OFFLINE_NOT_CACHED__") {
@@ -1411,7 +1460,7 @@
     if (STATE.caseDate) {
       banner.hidden = false;
       btnClear.hidden = false;
-      banner.innerHTML = `⏱ Modo Máquina del Tiempo activo: mostrando redacciones vigentes a fecha <strong>${escapeHtml(STATE.caseDate)}</strong> (reformas posteriores ocultas).`;
+      banner.innerHTML = `⏱ Modo Máquina del Tiempo activo: mostrando redacciones <strong>vigentes hasta</strong> o aplicables en <strong>${escapeHtml(STATE.caseDate)}</strong> (reformas posteriores ocultas).`;
     } else {
       banner.hidden = true;
       btnClear.hidden = true;
@@ -1447,7 +1496,6 @@
     document.getElementById("btn-tablon").onclick = () => navigate("/tablon");
     document.getElementById("btn-novedades").onclick = () => navigate("/novedades");
 
-    // Control de Fecha del Caso (Máquina del Tiempo)
     const dateInput = document.getElementById("case-date-input");
     const btnClearDate = document.getElementById("btn-clear-date");
     const savedDate = sessionStorage.getItem("lex_case_date") || "";
