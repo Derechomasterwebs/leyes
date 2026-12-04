@@ -2,7 +2,7 @@
 """
 Paso 1: Sincronizador por lotes (máx. 50 normas por ejecución) de TODO el texto
 consolidado del BOE salvo normas con > 10 años derogadas.
-Genera cada índice de norma en leyes/{idBoe}/indice.js (cero JSON).
+Prioriza normas estatales y europeas frente a autonómicas.
 """
 
 from __future__ import annotations
@@ -60,6 +60,16 @@ def es_excluida_por_derogacion_antigua(meta: dict, ref_dt) -> bool:
         if f_act and core.hace_mas_de_10_anos(f_act, ref_dt):
             return True
     return False
+
+
+def prioridad_ambito(meta: dict) -> int:
+    """0 = Estatal/Europeo (máxima prioridad), 1 = Otros, 2 = Autonómico (al final)."""
+    amb = (meta.get("ambito") or "").lower()
+    if "auton" in amb:
+        return 2
+    if "estatal" in amb or "europ" in amb:
+        return 0
+    return 1
 
 
 def procesar_norma(meta_remota: dict, prev_local: dict | None, fecha_hoy: str, hoy_aaaammdd: str) -> dict | None:
@@ -238,16 +248,22 @@ def main() -> int:
         if cambio_boe or vence_vacatio or falta_indice:
             pendientes.append(meta)
 
+    # Orden de descarga:
+    # 1. Normas ya descargadas que tienen reforma hoy (estatal antes que autonómica)
+    # 2. Normas nuevas estatales/europeas (más recientes primero)
+    # 3. Normas nuevas autonómicas (las últimas de la cola)
     pendientes.sort(
         key=lambda m: (
             0 if m["idBoe"] in catalogo_local else 1,
+            prioridad_ambito(m),
             -(int(m["fechaActualizacionBoe"]) if m["fechaActualizacionBoe"].isdigit() else 0),
         )
     )
 
+    pend_autonomicas = sum(1 for m in pendientes if prioridad_ambito(m) == 2)
     print(
         f"Catálogo BOE: {len(lista_raw)} totales | {excluidas_10y} excluidas (>10 años derogadas) | "
-        f"{len(pendientes)} pendientes de descargar/actualizar."
+        f"{len(pendientes)} pendientes ({len(pendientes) - pend_autonomicas} estatales/otros, {pend_autonomicas} autonómicas)."
     )
 
     if args.solo_comprobar:
@@ -262,7 +278,7 @@ def main() -> int:
     procesadas = 0
     for idx, meta in enumerate(lote, start=1):
         id_boe = meta["idBoe"]
-        print(f"[{idx}/{len(lote)}] Procesando {id_boe} — {meta['titulo'][:85]}...")
+        print(f"[{idx}/{len(lote)}] ({meta.get('ambito') or 'N/D'}) {id_boe} — {meta['titulo'][:75]}...")
         try:
             reg = procesar_norma(meta, catalogo_local.get(id_boe), fecha_hoy, hoy_aaaammdd)
             if reg:
