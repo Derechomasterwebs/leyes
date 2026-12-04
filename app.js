@@ -9,11 +9,11 @@
     tablon: null,
     loadedScripts: new Set(),
     activeObserver: null,
-    fileCache: new Map(),        // rutaArchivo -> texto crudo del titleN.md
-    inFlightFiles: new Map(),    // rutaArchivo -> Promise (evita fetch duplicados en paralelo)
-    parsedBlockCache: new Map(), // rutaArchivo -> Map<artSlug, rawArtMd>
-    caseDate: "",                // "YYYY-MM-DD" o "" (vigente hoy)
-    ambitoFilter: "all",         // "all" | "estatal" | "autonomico" | "europeo"
+    fileCache: new Map(),
+    inFlightFiles: new Map(),
+    parsedBlockCache: new Map(),
+    caseDate: "",
+    ambitoFilter: "all",
   };
 
   const CODIGOS_DESTACADOS = [
@@ -47,16 +47,17 @@
   }
 
   function parsearBloqueTitleMd(rawFileTxt) {
+    const normalized = String(rawFileTxt || "").replace(/\r\n/g, "\n");
     const map = new Map();
-    const rx = /^<!--\s*ART:([a-zA-Z0-9_-]+)\s*-->\s*$/gm;
-    const matches = [...rawFileTxt.matchAll(rx)];
+    const rx = /^<!--\s*ART:([^\s>]+)\s*-->\s*$/gm;
+    const matches = [...normalized.matchAll(rx)];
     if (!matches.length) return map;
 
     for (let i = 0; i < matches.length; i++) {
-      const slug = matches[i][1];
+      const slug = matches[i][1].trim();
       const ini = matches[i].index + matches[i][0].length;
-      const fin = i + 1 < matches.length ? matches[i + 1].index : rawFileTxt.length;
-      map.set(slug, rawFileTxt.slice(ini, fin).trim());
+      const fin = i + 1 < matches.length ? matches[i + 1].index : normalized.length;
+      map.set(slug, normalized.slice(ini, fin).trim());
     }
     return map;
   }
@@ -67,13 +68,14 @@
 
     const reqPromise = (async () => {
       try {
-        const r = await fetch(rutaArchivo);
+        const r = await fetch(rutaArchivo, { cache: "no-cache" });
         const txt = await r.text();
         if (txt === "__OFFLINE_NOT_CACHED__" || !r.ok) {
           STATE.fileCache.set(rutaArchivo, "__OFFLINE_NOT_CACHED__");
         } else {
-          STATE.fileCache.set(rutaArchivo, txt);
-          const parsed = parsearBloqueTitleMd(txt);
+          const normalized = txt.replace(/\r\n/g, "\n");
+          STATE.fileCache.set(rutaArchivo, normalized);
+          const parsed = parsearBloqueTitleMd(normalized);
           if (parsed.size > 0) {
             STATE.parsedBlockCache.set(rutaArchivo, parsed);
           }
@@ -99,6 +101,10 @@
     const blockMap = STATE.parsedBlockCache.get(rutaArchivo);
     if (blockMap) {
       return blockMap.get(artSlug) || "";
+    }
+    // Si el archivo contiene marcadores <!-- ART: --> pero ninguno coincidió, nunca devolvemos el archivo entero
+    if (cachedRaw.includes("<!-- ART:")) {
+      return "";
     }
     return cachedRaw;
   }
@@ -172,6 +178,14 @@
     if (!norm) return "";
     const [y, m, d] = norm.split("-");
     return `${d}/${m}/${y}`;
+  }
+
+  function hoyIsoLocal() {
+    const d = new Date();
+    const y = d.getFullYear();
+    const m = String(d.getMonth() + 1).padStart(2, "0");
+    const day = String(d.getDate()).padStart(2, "0");
+    return `${y}-${m}-${day}`;
   }
 
   function obtenerFechaDerogacionNorma(meta) {
@@ -563,6 +577,8 @@
   function construirEtiquetaEstadoNorma(meta) {
     const derogada = meta.estatusDerogacion === "S" || meta.vigenciaAgotada === "S";
     const fDerog = obtenerFechaDerogacionNorma(meta);
+    const fVigGlobal = normalizarFechaIso(meta.fechaVigencia || "");
+    const hoy = hoyIsoLocal();
 
     if (STATE.caseDate) {
       if (derogada && fDerog && fDerog <= STATE.caseDate) {
@@ -570,6 +586,9 @@
       }
       if (derogada && fDerog && STATE.caseDate < fDerog) {
         return { texto: `Vigente hasta ${formatearFechaHumana(fDerog)}`, clase: "vigente" };
+      }
+      if (fVigGlobal && STATE.caseDate < fVigGlobal) {
+        return { texto: `Vacatio legis (en vigor el ${formatearFechaHumana(fVigGlobal)})`, clase: "vacatio" };
       }
       return { texto: `Vigente en ${formatearFechaHumana(STATE.caseDate)}`, clase: "vigente" };
     }
@@ -580,6 +599,15 @@
         clase: "derogada",
       };
     }
+
+    // Vacatio legis global: solo cuando la norma completa aún no ha entrado en vigor hoy
+    if (fVigGlobal && fVigGlobal > hoy) {
+      return {
+        texto: `Vacatio legis (en vigor el ${formatearFechaHumana(fVigGlobal)})`,
+        clase: "vacatio",
+      };
+    }
+
     return { texto: "Vigente actualmente", clase: "vigente" };
   }
 
@@ -782,7 +810,6 @@
       ? (targetArt ? bloques.find((b) => b.articulos.some((a) => a.id === targetArt)) || bloques[0] : bloques[0])
       : bloqueActivo;
 
-    // Registro semántico en el personalizador (ley + Título concreto visitado)
     if (window.LEX_PERSONALIZER) {
       window.LEX_PERSONALIZER.recordInteraction(
         idBoe,
@@ -863,7 +890,6 @@
           <span class="tag ${estadoNorma.clase}">${escapeHtml(estadoNorma.texto)}</span>
           ${fechaPubIso ? `<span class="tag">Publicada: ${escapeHtml(formatearFechaHumana(fechaPubIso))}</span>` : ""}
           ${fActHumana ? `<span class="tag">Últ. actualización BOE: ${escapeHtml(fActHumana)}</span>` : ""}
-          ${indice.proximaVigenciaBoe && !STATE.caseDate ? `<span class="tag vacatio">Vacatio legis: ${escapeHtml(formatearFechaHumana(indice.proximaVigenciaBoe))}</span>` : ""}
         </div>
         <h1 class="norma-title">${escapeHtml(indice.titulo)}</h1>
         ${noExistiaNormaEnFecha ? `
