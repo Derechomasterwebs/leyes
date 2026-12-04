@@ -14,6 +14,8 @@
     parsedBlockCache: new Map(),
     caseDate: "",
     ambitoFilter: "all",
+    lastPathname: "",
+    renderToken: 0,
   };
 
   const CODIGOS_DESTACADOS = [
@@ -301,7 +303,9 @@
         vigenteMd: vigenteHoy,
         historialPrevioMd: formatearHistorialParaRender(parsedHist),
         esDerogado: esDerogadoHoy,
-        fechaBajaArtIso: esDerogadoHoy ? (fechaBajaNormaIso || (parsedHist[0]?.hasta !== "9999-12-31" ? parsedHist[0]?.hasta : "")) : "",
+        fechaBajaArtIso: esDerogadoHoy
+          ? (fechaBajaNormaIso || (parsedHist[0]?.hasta !== "9999-12-31" ? parsedHist[0]?.hasta : ""))
+          : "",
         vigenteDesdeIso: ultimaModDesde,
         reformaPendienteIso,
         etiquetaVigencia: "",
@@ -720,8 +724,10 @@
   // Vista 1: Portada
   // -------------------------------------------------------------------------
 
-  async function renderHome() {
+  async function renderHome(token) {
     const cat = await ensureCatalogo();
+    if (token !== STATE.renderToken) return;
+
     const normas = cat.normas || {};
     const total = Object.keys(normas).length;
 
@@ -833,7 +839,7 @@
           reader.querySelectorAll(".scope-pill").forEach((p) => p.classList.toggle("active", p === btn));
           handleGlobalSearch(searchInput.value);
         } else {
-          renderHome();
+          renderHome(STATE.renderToken);
         }
       };
     });
@@ -873,22 +879,25 @@
   // Vista 2: Visor de Norma
   // -------------------------------------------------------------------------
 
-  async function renderNorma(route) {
+  async function renderNorma(route, token) {
     const { idBoe, subVista, targetArt, highlightQuery } = route;
     const reader = document.getElementById("reader");
     reader.innerHTML = `<p style="color:var(--text-muted);">Cargando ${escapeHtml(idBoe)}...</p>`;
 
     const cat = await ensureCatalogo().catch(() => ({ normas: {} }));
+    if (token !== STATE.renderToken) return;
     const metaCatalogo = (cat.normas && cat.normas[idBoe]) || {};
 
     let indice;
     try {
       indice = await ensureIndiceNorma(idBoe);
     } catch {
+      if (token !== STATE.renderToken) return;
       reader.innerHTML = `<div class="norma-header"><h1>Norma no disponible aún</h1><p>La disposición <strong>${escapeHtml(idBoe)}</strong> aún no se ha descargado en este repositorio o no existe.</p><a href="/" data-link>Volver al inicio</a></div>`;
       return;
     }
 
+    if (token !== STATE.renderToken) return;
     if (!indice || !indice.articulos) {
       reader.innerHTML = `<p>Índice vacío para ${escapeHtml(idBoe)}.</p>`;
       return;
@@ -898,7 +907,6 @@
     const fechaPubIso = normalizarFechaIso(metaCombinada.fechaPublicacion);
     const fechaVigInicioIso = normalizarFechaIso(metaCombinada.fechaVigencia);
     const fechaBajaIso = obtenerFechaBajaNorma(metaCombinada);
-    const fechaProxVigNormaIso = normalizarFechaIso(metaCombinada.proximaVigenciaBoe);
     const comprobadoEnTexto = formatearFechaHoraComprobacion(
       cat.actualizado || "",
       metaCombinada.actualizadoLocal || ""
@@ -992,6 +1000,7 @@
       fechaBajaIso &&
       fechaBajaIso <= STATE.caseDate
     );
+    const normaDerogadaHoy = esNormaBaja(metaCombinada) && (!fechaBajaIso || fechaBajaIso <= hoyIsoLocal());
 
     const isPwa = Boolean(window.LEX_PWA && window.LEX_PWA.isStandalone);
     const isFavInitial = isPwa && window.LEX_PWA.isFavorite(idBoe);
@@ -1065,6 +1074,8 @@
 
     const container = document.getElementById("articles-container");
     const remisionesData = await ensureRemisiones();
+    if (token !== STATE.renderToken) return;
+
     const remNorma = (remisionesData.normas && remisionesData.normas[idBoe]) || {};
     const initialTerms = highlightQuery ? highlightQuery.split(/\s+/).filter((w) => w.length >= 3) : [];
 
@@ -1073,6 +1084,7 @@
     let lastJerarquia = "";
 
     async function renderNextBatch(minTargetIndex = 0) {
+      if (token !== STATE.renderToken) return;
       const targetEnd = Math.min(
         articulosVista.length,
         Math.max(renderedCount + BATCH_SIZE, minTargetIndex + 15)
@@ -1083,6 +1095,7 @@
       const texts = await Promise.all(
         slice.map((art) => fetchArticuloFromBloque(art.archivo, art.id))
       );
+      if (token !== STATE.renderToken) return;
 
       const frag = document.createDocumentFragment();
       slice.forEach((art, idx) => {
@@ -1131,12 +1144,11 @@
         const esDerogadoEnVista = versionResuelta.noExistiaEnFecha
           || yaDerogadaEnFecha
           || versionResuelta.esDerogado
-          || (!STATE.caseDate && art.derogado);
+          || (!STATE.caseDate && (art.derogado || normaDerogadaHoy));
 
         card.className = `articulo-card ${esDerogadoEnVista ? "derogado" : ""}`;
         card.dataset.rawVigente = esDerogadoEnVista ? "" : (versionResuelta.vigenteMd || "");
 
-        // Píldoras de estado limpias y compactas junto al título del artículo
         let badgesHtml = "";
         if (STATE.caseDate) {
           if (versionResuelta.noExistiaEnFecha) {
@@ -1164,7 +1176,6 @@
           }
         }
 
-        // Si está derogado o aún no existía en la fecha consultada, no mostramos texto vigente (solo historial abajo)
         const cuerpoHtml = esDerogadoEnVista
           ? ""
           : `<div class="articulo-body">${renderMarkdown(versionResuelta.vigenteMd, initialTerms)}</div>`;
@@ -1203,15 +1214,16 @@
     }
 
     await renderNextBatch(targetIndex);
+    if (token !== STATE.renderToken) return;
 
     if (targetArt) {
       focusArticle(targetArt);
     }
 
-    if (STATE.activeObserver) STATE.activeObserver.disconnect();
     if (esCompleta && renderedCount < articulosVista.length) {
       const sentinel = document.getElementById("scroll-sentinel");
       STATE.activeObserver = new IntersectionObserver(async (entries) => {
+        if (token !== STATE.renderToken) return;
         if (entries[0].isIntersecting && renderedCount < articulosVista.length) {
           await renderNextBatch();
         }
@@ -1227,6 +1239,7 @@
       const hideDer = chkDerogados.checked;
       if (q && renderedCount < articulosVista.length) {
         await renderNextBatch(articulosVista.length);
+        if (token !== STATE.renderToken) return;
       }
       container.querySelectorAll(".articulo-card").forEach((card) => {
         const isDer = card.classList.contains("derogado");
@@ -1287,7 +1300,9 @@
     if (el) {
       el.classList.add("focused");
       el.scrollIntoView({ behavior: "smooth", block: "start" });
+      return true;
     }
+    return false;
   }
 
   async function openConcordanciasDrawer(idBoe, artSlug, remNorma) {
@@ -1336,8 +1351,10 @@
   // Vista 3: Novedades (30 días) y Tablón de Cambios Normativos
   // -------------------------------------------------------------------------
 
-  async function renderNovedades() {
+  async function renderNovedades(token) {
     const nov = await ensureNovedades();
+    if (token !== STATE.renderToken) return;
+
     updateSEO({
       title: "Novedades Normativas (Últimos 30 días) — Código Jurídico",
       description: "Últimas leyes publicadas, reformas consolidadas y próximas entradas en vigor (vacatio legis).",
@@ -1370,8 +1387,10 @@
     `;
   }
 
-  async function renderTablon() {
+  async function renderTablon(token) {
     const tab = await ensureTablon();
+    if (token !== STATE.renderToken) return;
+
     updateSEO({
       title: "Tablón de Cambios Normativos — Código Jurídico",
       description: "Historial cronológico de reformas legislativas consolidadas en el BOE.",
@@ -1591,12 +1610,13 @@
     return highlightTerms(escapeHtml(recorte), terms);
   }
 
-  async function enriquecerConSnippets(refs, effectiveTerms, normasMap, containerEl) {
+  async function enriquecerConSnippets(refs, effectiveTerms, normasMap, containerEl, token) {
     const loteInicial = refs.slice(0, 12);
     await Promise.all(
       loteInicial.map(async ([idBoe, bloqueSlug, artSlug]) => {
         const rutaBloque = `leyes/${idBoe}/${bloqueSlug || "title1"}.md`;
         const md = await fetchArticuloFromBloque(rutaBloque, artSlug);
+        if (token !== STATE.renderToken) return;
         const slot = containerEl.querySelector(`[data-snippet="${idBoe}::${artSlug}"]`);
         if (!slot) return;
         const metaNorma = normasMap[idBoe];
@@ -1626,15 +1646,19 @@
     }
 
     if (parseRoute().view !== "home") {
-      navigate("/", true);
+      navigate("/", false);
     }
 
+    const token = STATE.renderToken;
     const cat = await ensureCatalogo();
+    if (token !== STATE.renderToken) return;
+
     const normasMap = cat.normas || {};
     const normas = Object.values(normasMap);
     const qLower = q.toLowerCase();
 
     const { refs: articleRefs, effectiveTerms, corrections } = await queryShardIndex(q, normasMap);
+    if (token !== STATE.renderToken) return;
 
     const terminosNorma = [qLower, ...effectiveTerms];
     const lawMatches = normas
@@ -1716,7 +1740,7 @@
 
     const hitsList = document.getElementById("article-hits-list");
     if (hitsList && articleRefs.length) {
-      enriquecerConSnippets(articleRefs, effectiveTerms, normasMap, hitsList);
+      enriquecerConSnippets(articleRefs, effectiveTerms, normasMap, hitsList, token);
     }
   }
 
@@ -1777,14 +1801,21 @@
   }
 
   async function renderCurrentRoute() {
+    const token = ++STATE.renderToken;
+    if (STATE.activeObserver) {
+      STATE.activeObserver.disconnect();
+      STATE.activeObserver = null;
+    }
+
     const route = parseRoute();
+    STATE.lastPathname = window.location.pathname;
     document.getElementById("drawer").hidden = true;
 
-    if (route.view === "home") await renderHome();
-    else if (route.view === "norma") await renderNorma(route);
-    else if (route.view === "novedades") await renderNovedades();
-    else if (route.view === "tablon") await renderTablon();
-    else await renderHome();
+    if (route.view === "home") await renderHome(token);
+    else if (route.view === "norma") await renderNorma(route, token);
+    else if (route.view === "novedades") await renderNovedades(token);
+    else if (route.view === "tablon") await renderTablon(token);
+    else await renderHome(token);
   }
 
   function initUI() {
@@ -1829,6 +1860,18 @@
     };
 
     document.addEventListener("click", (ev) => {
+      const artChip = ev.target.closest('a[href^="#art="]');
+      if (artChip) {
+        ev.preventDefault();
+        const href = artChip.getAttribute("href");
+        window.history.replaceState(null, "", href);
+        const slug = normalizeArtSlug(href.replace(/^#art=/, "").split("&")[0]);
+        if (!focusArticle(slug)) {
+          renderCurrentRoute();
+        }
+        return;
+      }
+
       const link = ev.target.closest("a[data-link]");
       if (!link) return;
       ev.preventDefault();
@@ -1838,15 +1881,22 @@
     window.addEventListener("hashchange", () => {
       const route = parseRoute();
       if (route.view === "norma" && route.targetArt) {
-        if (document.getElementById(route.targetArt)) {
-          focusArticle(route.targetArt);
-        } else {
+        if (!focusArticle(route.targetArt)) {
           renderCurrentRoute();
         }
       }
     });
 
-    window.addEventListener("popstate", renderCurrentRoute);
+    window.addEventListener("popstate", () => {
+      if (window.location.pathname === STATE.lastPathname) {
+        const route = parseRoute();
+        if (route.view === "norma" && route.targetArt) {
+          focusArticle(route.targetArt);
+        }
+        return;
+      }
+      renderCurrentRoute();
+    });
 
     const searchInput = document.getElementById("global-search");
     let debounceTimer;
