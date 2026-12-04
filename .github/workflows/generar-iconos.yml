@@ -13,8 +13,13 @@ jobs:
   build-icons:
     runs-on: ubuntu-latest
     steps:
+      - name: Inicializar Git con soporte SHA-256
+        run: git init --object-format=sha256
+
       - name: Checkout repositorio
         uses: actions/checkout@v4
+        with:
+          clean: false
 
       - name: Configurar Python
         uses: actions/setup-python@v5
