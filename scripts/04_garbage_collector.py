@@ -1,18 +1,59 @@
 #!/usr/bin/env python3
 """
 Paso 4: Garbage Collector.
-Purga del repositorio aquellas normas descargadas que lleven más de 10 años
-derogadas, borrando su carpeta leyes/{idBoe}/ y limpiando sus referencias.
+Purga del repositorio aquellas normas descargadas que lleven más de 5 años
+derogadas o pertenezcan a rangos excluidos (Órdenes, Circulares, Resoluciones),
+borrando su carpeta leyes/{idBoe}/ y limpiando sus referencias.
 """
 
 from __future__ import annotations
 
 import shutil
 import sys
+import unicodedata
+from datetime import datetime
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import boe_core as core
+
+ANOS_RETENCION_DEROGADAS = 5
+
+RANGOS_EXCLUIDOS_PREFIJOS = (
+    "orden",
+    "resolucion",
+    "circular",
+    "instruccion",
+    "acuerdo",
+    "convenio",
+    "correccion",
+    "anuncio",
+)
+
+
+def _norm_str(texto: str) -> str:
+    sin_tildes = "".join(
+        c for c in unicodedata.normalize("NFKD", texto or "") if not unicodedata.combining(c)
+    )
+    return sin_tildes.strip().lower()
+
+
+def hace_mas_de_n_anos(fecha_str: str, ref_dt: datetime, anos: int = ANOS_RETENCION_DEROGADAS) -> bool:
+    limpia = "".join(ch for ch in (fecha_str or "") if ch.isdigit())
+    if len(limpia) < 8:
+        return False
+    try:
+        dt_fecha = datetime.strptime(limpia[:8], "%Y%m%d").replace(tzinfo=ref_dt.tzinfo)
+    except ValueError:
+        return False
+    return (ref_dt - dt_fecha).days > int(anos * 365.25)
+
+
+def es_rango_excluido(meta: dict) -> bool:
+    rango_norm = _norm_str(meta.get("rango", ""))
+    if not rango_norm:
+        return False
+    return any(rango_norm.startswith(pref) for pref in RANGOS_EXCLUIDOS_PREFIJOS)
 
 
 def main() -> int:
@@ -22,36 +63,39 @@ def main() -> int:
         print("Garbage Collector: catálogo vacío.")
         return 0
 
-    a_purgar: list[str] = []
+    a_purgar: list[tuple[str, str]] = []
 
     for id_boe, meta in catalogo.items():
+        if es_rango_excluido(meta):
+            a_purgar.append((id_boe, f"rango excluido: {meta.get('rango')}"))
+            continue
+
         f_der = meta.get("fechaDerogacion", "")
-        if f_der and core.hace_mas_de_10_anos(f_der, ahora):
-            a_purgar.append(id_boe)
+        if f_der and hace_mas_de_n_anos(f_der, ahora, ANOS_RETENCION_DEROGADAS):
+            a_purgar.append((id_boe, f">{ANOS_RETENCION_DEROGADAS} años derogada"))
             continue
 
         if meta.get("estatusDerogacion") == "S" or meta.get("vigenciaAgotada") == "S":
             f_act = meta.get("fechaActualizacionBoe", "")
-            if f_act and core.hace_mas_de_10_anos(f_act, ahora):
-                a_purgar.append(id_boe)
+            if f_act and hace_mas_de_n_anos(f_act, ahora, ANOS_RETENCION_DEROGADAS):
+                a_purgar.append((id_boe, f">{ANOS_RETENCION_DEROGADAS} años derogada"))
 
     if not a_purgar:
-        print("Garbage Collector: 0 normas superan los 10 años de derogación.")
+        print(f"Garbage Collector: 0 normas superan los {ANOS_RETENCION_DEROGADAS} años de derogación ni tienen rango excluido.")
         return 0
 
-    for id_boe in a_purgar:
+    for id_boe, motivo in a_purgar:
         carpeta = core.LEYES_DIR / id_boe
         if carpeta.exists() and carpeta.is_dir():
             shutil.rmtree(carpeta)
         catalogo.pop(id_boe, None)
-        print(f"   -> Purgada norma {id_boe} (> 10 años derogada).")
+        print(f"   -> Purgada norma {id_boe} ({motivo}).")
 
     core.guardar_catalogo(catalogo, {"ultimaPurga": len(a_purgar)})
 
-    # Limpieza de nodos huérfanos en remisiones.js si ya existe
     remisiones = core.leer_js_global(core.REMISIONES_FILE, None)
     if isinstance(remisiones, dict) and isinstance(remisiones.get("normas"), dict):
-        purgados_set = set(a_purgar)
+        purgados_set = {id_b for id_b, _ in a_purgar}
         for id_boe in purgados_set:
             remisiones["normas"].pop(id_boe, None)
         for nodo in remisiones["normas"].values():
