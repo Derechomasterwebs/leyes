@@ -5,17 +5,21 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 jobs:
   sync-boe:
     runs-on: ubuntu-latest
     timeout-minutes: 25
+    outputs:
+      hay_cambios: ${{ steps.commit_step.outputs.pushed }}
 
     steps:
-      - name: Clonar repositorio (soporte nativo SHA-256)
+      - name: Clonar repositorio (soporte nativo SHA-256, depth=1)
         run: |
-          git clone "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" .
-          git checkout "${{ github.ref_name }}"
+          git clone --depth=1 --branch "${{ github.ref_name }}" \
+            "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" .
 
       - name: Configurar Python
         uses: actions/setup-python@v5
@@ -28,6 +32,7 @@ jobs:
         run: python3 scripts/main.py
 
       - name: Guardar cambios en el repositorio
+        id: commit_step
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -35,6 +40,13 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit -m "chore(boe): actualización consolidada $(date -u +'%Y-%m-%d %H:%M UTC')"
             git push
+            echo "pushed=true" >> "$GITHUB_OUTPUT"
           else
             echo "Sin cambios que commitear."
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
           fi
+
+  desplegar-web:
+    needs: sync-boe
+    if: needs.sync-boe.outputs.hay_cambios == 'true'
+    uses: ./.github/workflows/deploy-pages.yml
