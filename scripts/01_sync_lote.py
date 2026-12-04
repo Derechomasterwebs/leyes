@@ -1,0 +1,285 @@
+#!/usr/bin/env python3
+"""
+Paso 1: Sincronizador por lotes (máx. 50 normas por ejecución) de TODO el texto
+consolidado del BOE salvo normas con > 10 años derogadas.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+import time
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import boe_core as core
+
+LOTE_MAXIMO = 50
+
+
+def normalizar_item_catalogo_boe(item: dict) -> dict | None:
+    """Extrae campos normalizados de un elemento del listado de la API del BOE."""
+    id_boe = (
+        item.get("identificador")
+        or item.get("id")
+        or item.get("id_norma")
+        or ""
+    ).strip().upper()
+    if not id_boe.startswith("BOE-"):
+        return None
+
+    rango = item.get("rango")
+    if isinstance(rango, dict):
+        rango = rango.get("texto") or rango.get("nombre") or ""
+
+    ambito = item.get("ambito")
+    if isinstance(ambito, dict):
+        ambito = ambito.get("texto") or ambito.get("nombre") or ""
+
+    return {
+        "idBoe": id_boe,
+        "titulo": " ".join(str(item.get("titulo") or id_boe).split()),
+        "rango": str(rango or ""),
+        "ambito": str(ambito or ""),
+        "fechaDisposicion": str(item.get("fecha_disposicion") or ""),
+        "fechaPublicacion": str(item.get("fecha_publicacion") or ""),
+        "fechaActualizacionBoe": str(item.get("fecha_actualizacion") or ""),
+        "estatusDerogacion": str(item.get("estatus_derogacion") or ""),
+        "fechaDerogacion": str(item.get("fecha_derogacion") or ""),
+        "vigenciaAgotada": str(item.get("vigencia_agotada") or ""),
+        "urlEli": str(item.get("url_eli") or ""),
+    }
+
+
+def es_excluida_por_derogacion_antigua(meta: dict, ref_dt) -> bool:
+    """True si lleva más de 10 años derogada."""
+    f_der = meta.get("fechaDerogacion", "")
+    if f_der and core.hace_mas_de_10_anos(f_der, ref_dt):
+        return True
+    # Si está derogada/agotada y no hay fecha_derogacion explícita, usamos fecha_actualizacion
+    if meta.get("estatusDerogacion") == "S" or meta.get("vigenciaAgotada") == "S":
+        f_act = meta.get("fechaActualizacionBoe", "")
+        if f_act and core.hace_mas_de_10_anos(f_act, ref_dt):
+            return True
+    return False
+
+
+def procesar_norma(meta_remota: dict, prev_local: dict | None, fecha_hoy: str, hoy_aaaammdd: str) -> dict | None:
+    id_boe = meta_remota["idBoe"]
+    carpeta_norma = core.LEYES_DIR / id_boe
+    carpeta_norma.mkdir(parents=True, exist_ok=True)
+
+    xml_str = core.descargar_texto_xml(id_boe)
+    articulos, proxima_vigencia = core.parsear_norma_xml_completa(xml_str, hoy_aaaammdd)
+
+    if not articulos:
+        # Algunas disposiciones consolidadas no tienen artículos numerados (ej. órdenes/anexos)
+        # Guardamos igualmente metadato para no reintentarlas en bucle infinito
+        registro = dict(meta_remota)
+        registro.update({
+            "actualizadoLocal": fecha_hoy,
+            "totalArticulos": 0,
+            "sinArticulado": True,
+            "historialCompleto": True,
+        })
+        return registro
+
+    indice_articulos: list[dict] = []
+    modificados = 0
+    con_historial = 0
+
+    for art in articulos:
+        nombre_md = f"{art['slug']}.md"
+        ruta_md = carpeta_norma / nombre_md
+        cambio, tiene_hist = core.guardar_articulo_md(
+            ruta_md=ruta_md,
+            nuevo_md=art["markdown"],
+            entradas_hist_xml=art["historial_md"],
+            fecha_hoy=fecha_hoy,
+            nota_mod=art["notaMod"],
+        )
+        if cambio:
+            modificados += 1
+        if tiene_hist:
+            con_historial += 1
+
+        indice_articulos.append({
+            "id": art["slug"],
+            "titulo": art["titulo"],
+            "archivo": f"leyes/{id_boe}/{nombre_md}",
+            "historial": tiene_hist,
+            "libro": art["libro"],
+            "tituloNorma": art["tituloNorma"],
+            "capitulo": art["capitulo"],
+            "seccion": art["seccion"],
+            "derogado": art["derogado"],
+        })
+
+    # Marcar como derogados los artículos que existían en disco y desaparecieron del XML
+    slugs_actuales = {a["slug"] for a in articulos}
+    for ruta_md in sorted(carpeta_norma.glob("*.md")):
+        slug = ruta_md.stem
+        if slug in slugs_actuales:
+            continue
+        contenido = ruta_md.read_text(encoding="utf-8")
+        vigente = contenido.split(core.MARCADOR_HISTORIAL, 1)[0].strip()
+        primera_linea = vigente.splitlines()[0].strip() if vigente else f"# {slug}"
+        if not core.PATRON_DEROGADO.search(vigente):
+            nuevo_md = f"{primera_linea}\n\n(Derogado / suprimido del texto consolidado BOE)"
+            _, tiene_hist = core.guardar_articulo_md(
+                ruta_md, nuevo_md, [], fecha_hoy, "Suprimido del texto consolidado BOE"
+            )
+            modificados += 1
+        else:
+            tiene_hist = core.MARCADOR_HISTORIAL in contenido
+
+        indice_articulos.append({
+            "id": slug,
+            "titulo": primera_linea.lstrip("#").strip(),
+            "archivo": f"leyes/{id_boe}/{ruta_md.name}",
+            "historial": tiene_hist,
+            "libro": "",
+            "tituloNorma": "",
+            "capitulo": "",
+            "seccion": "",
+            "derogado": True,
+        })
+
+    indice_norma = {
+        "idBoe": id_boe,
+        "titulo": meta_remota["titulo"],
+        "rango": meta_remota["rango"],
+        "ambito": meta_remota["ambito"],
+        "fechaDisposicion": meta_remota["fechaDisposicion"],
+        "fechaPublicacion": meta_remota["fechaPublicacion"],
+        "fechaActualizacionBoe": meta_remota["fechaActualizacionBoe"],
+        "estatusDerogacion": meta_remota["estatusDerogacion"],
+        "fechaDerogacion": meta_remota["fechaDerogacion"],
+        "vigenciaAgotada": meta_remota["vigenciaAgotada"],
+        "urlEli": meta_remota["urlEli"],
+        "actualizadoLocal": fecha_hoy,
+        "proximaVigenciaBoe": proxima_vigencia,
+        "articulos": indice_articulos,
+    }
+    (carpeta_norma / "indice.json").write_text(
+        json.dumps(indice_norma, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
+
+    registro = dict(meta_remota)
+    registro.update({
+        "actualizadoLocal": fecha_hoy,
+        "totalArticulos": len(indice_articulos),
+        "articulosConHistorial": con_historial,
+        "modificadosUltimaPasada": modificados,
+        "proximaVigenciaBoe": proxima_vigencia,
+        "historialCompleto": True,
+    })
+    return registro
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="Sincronizador por lotes de legislación BOE")
+    parser.add_argument("--limite", type=int, default=LOTE_MAXIMO, help="Máximo de normas por ejecución")
+    parser.add_argument("--solo-comprobar", action="store_true", help="Solo comprueba si hay pendientes")
+    args = parser.parse_args()
+
+    ahora = core.ahora_utc()
+    fecha_hoy = ahora.strftime("%Y-%m-%d")
+    hoy_aaaammdd = ahora.strftime("%Y%m%d")
+
+    print("Consultando catálogo global de legislación consolidada en API BOE...")
+    lista_raw = core.obtener_catalogo_remoto_boe()
+    if not lista_raw:
+        print("[ERROR] No se recibieron datos del catálogo BOE.")
+        return 1
+
+    catalogo_local = core.cargar_catalogo()
+    pendientes: list[dict] = []
+    excluidas_10y = 0
+
+    for item_raw in lista_raw:
+        meta = normalizar_item_catalogo_boe(item_raw)
+        if not meta:
+            continue
+        if es_excluida_por_derogacion_antigua(meta, ahora):
+            excluidas_10y += 1
+            continue
+
+        id_boe = meta["idBoe"]
+        prev = catalogo_local.get(id_boe)
+
+        if prev is None:
+            pendientes.append(meta)
+            continue
+
+        # Actualizamos metadatos ligeros del catálogo aunque no cambie el texto
+        prev["estatusDerogacion"] = meta["estatusDerogacion"]
+        prev["fechaDerogacion"] = meta["fechaDerogacion"]
+        prev["vigenciaAgotada"] = meta["vigenciaAgotada"]
+
+        vence_vacatio = bool(prev.get("proximaVigenciaBoe") and prev["proximaVigenciaBoe"] <= hoy_aaaammdd)
+        cambio_boe = prev.get("fechaActualizacionBoe") != meta["fechaActualizacionBoe"]
+        falta_indice = not prev.get("sinArticulado") and not (core.LEYES_DIR / id_boe / "indice.json").exists()
+
+        if cambio_boe or vence_vacatio or falta_indice:
+            pendientes.append(meta)
+
+    # Priorizamos: 1) normas ya descargadas que se han modificado hoy, 2) normas nuevas más recientes
+    pendientes.sort(
+        key=lambda m: (
+            0 if m["idBoe"] in catalogo_local else 1,
+            -(int(m["fechaActualizacionBoe"]) if m["fechaActualizacionBoe"].isdigit() else 0),
+        )
+    )
+
+    print(
+        f"Catálogo BOE: {len(lista_raw)} totales | {excluidas_10y} excluidas (>10 años derogadas) | "
+        f"{len(pendientes)} pendientes de descargar/actualizar."
+    )
+
+    if args.solo_comprobar:
+        return 0
+
+    lote = pendientes[: args.limite]
+    if not lote:
+        core.guardar_catalogo(catalogo_local, {"pendientesRestantes": 0, "excluidas10Anos": excluidas_10y})
+        print("Todo al día. 0 normas descargadas.")
+        return 0
+
+    procesadas = 0
+    for idx, meta in enumerate(lote, start=1):
+        id_boe = meta["idBoe"]
+        print(f"[{idx}/{len(lote)}] Procesando {id_boe} — {meta['titulo'][:85]}...")
+        try:
+            reg = procesar_norma(meta, catalogo_local.get(id_boe), fecha_hoy, hoy_aaaammdd)
+            if reg:
+                catalogo_local[id_boe] = reg
+                procesadas += 1
+                print(
+                    f"   -> OK: {reg['totalArticulos']} arts | "
+                    f"{reg.get('modificadosUltimaPasada', 0)} cambios | "
+                    f"próx. vigencia: {reg.get('proximaVigenciaBoe') or 'ninguna'}"
+                )
+        except Exception as exc:
+            print(f"   -> [ERROR] {id_boe}: {exc}")
+
+        if idx < len(lote):
+            time.sleep(0.35)
+
+    restantes = max(0, len(pendientes) - len(lote))
+    core.guardar_catalogo(
+        catalogo_local,
+        {
+            "pendientesRestantes": restantes,
+            "excluidas10Anos": excluidas_10y,
+            "ultimaEjecucionLote": procesadas,
+        },
+    )
+    print(f"Lote completado: {procesadas}/{len(lote)} normas | Pendientes restantes: {restantes}.")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
