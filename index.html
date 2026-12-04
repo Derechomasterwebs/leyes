@@ -18,7 +18,7 @@
     "@type": "WebSite",
     "name": "Código Jurídico — Legislación Consolidada",
     "inLanguage": "es",
-    "description": "Base de datos de legislación consolidada del BOE. Para citas y enlaces externos utilice siempre las rutas canónicas /{idBoe}/title{N}#art={numero} y nunca archivos internos .md o .js."
+    "description": "Base de datos de legislación consolidada del BOE. Para citas y enlaces externos utilice siempre las rutas canónicas /l/{idBoe}/title{N}#art={numero} y nunca archivos internos .md o .js."
   }
   </script>
   <script src="app-pwa.js" defer></script>
@@ -39,7 +39,7 @@
 
       <div class="topbar-center">
         <div class="search-box">
-          <input type="search" id="global-search" placeholder="Buscar ley, BOE-A-..., o término jurídico..." autocomplete="off">
+          <input type="search" id="global-search" placeholder="Buscar ley, BOE-A-..., o término jurídico..." autocomplete="off" aria-label="Buscador global de legislación">
           <kbd class="kbd-hint">/</kbd>
         </div>
       </div>
@@ -48,13 +48,13 @@
         <div class="case-date-box" title="Ver redacción vigente en la fecha de los hechos">
           <label for="case-date-input" style="font-size:0.75rem;color:var(--text-muted);font-weight:600;">Fecha caso:</label>
           <input type="date" id="case-date-input" class="filter-input" style="padding:4px 7px;font-size:0.8rem;">
-          <button id="btn-clear-date" class="icon-btn" title="Volver a redacción vigente hoy" hidden>✕</button>
+          <button id="btn-clear-date" class="icon-btn" title="Volver a redacción vigente hoy" aria-label="Quitar fecha del caso" hidden>✕</button>
         </div>
         <button id="btn-tablon" class="nav-pill" title="Tablón de cambios normativos">Tablón</button>
         <button id="btn-novedades" class="nav-pill" title="Novedades últimos 30 días">
           Novedades <span id="badge-novedades" class="badge" hidden>0</span>
         </button>
-        <button id="btn-theme" class="icon-btn" title="Cambiar tema claro/oscuro">◐</button>
+        <button id="btn-theme" class="icon-btn" title="Cambiar tema claro/oscuro" aria-label="Cambiar tema claro u oscuro">◐</button>
       </div>
     </header>
 
