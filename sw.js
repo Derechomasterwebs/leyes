@@ -1,6 +1,6 @@
-const CORE_CACHE = 'lex-core-v1';
-const CONTENT_CACHE = 'lex-content-v1';
-const META_CACHE = 'lex-meta-v1';
+const CORE_CACHE = 'lex-core-v2';
+const CONTENT_CACHE = 'lex-content-v2';
+const META_CACHE = 'lex-meta-v2';
 const ACTIVE_CACHES = new Set([CORE_CACHE, CONTENT_CACHE, META_CACHE]);
 
 const ORIGIN = self.location.origin;
@@ -10,6 +10,7 @@ const CORE_STATIC_PATHS = [
   '/styles.css',
   '/app.js',
   '/app-pwa.js',
+  '/app-personalizer.js',
   '/leyes/catalogo_boe.js',
   '/leyes/novedades_30d.js',
   '/leyes/tablon_cambios.js',
@@ -24,7 +25,7 @@ const BYPASS_EXACT = new Set([
   '/llms.txt'
 ]);
 
-const CONCURRENCY = 8;
+const CONCURRENCY = 6;
 let isSyncing = false;
 
 function toCanonicalUrl(relPath) {
@@ -97,7 +98,7 @@ async function downloadPool(urls, targetCache, onProgress) {
 
 /**
  * Sincroniza el núcleo ligero + todos los shards de búsqueda (search/xx.js)
- * + las leyes marcadas como favoritas por el usuario.
+ * + los bloques titleN.md de las leyes marcadas como favoritas por el usuario.
  */
 async function syncSelectiveOffline({ favorites = [], shardPaths = [], force = false } = {}) {
   if (isSyncing) return;
@@ -165,19 +166,22 @@ async function syncSelectiveOffline({ favorites = [], shardPaths = [], force = f
         continue;
       }
 
-      const mdUrls = (indiceObj.articulos || [])
-        .map((a) => a.archivo)
-        .filter(Boolean)
-        .map(toCanonicalUrl);
+      // Deduplicamos los titleN.md (cada Título comparte un único archivo .md)
+      const uniqueMdPaths = [
+        ...new Set(
+          (indiceObj.articulos || [])
+            .map((a) => a.archivo)
+            .filter(Boolean)
+        )
+      ];
+      const mdUrls = uniqueMdPaths.map(toCanonicalUrl);
 
       const resPool = await downloadPool(mdUrls, contentCache, (done, total) => {
-        if (done % 25 === 0 || done === total) {
-          broadcast({
-            type: 'LEX_SYNC_STATUS',
-            text: `${idBoe}: ${done}/${total} artículos guardados`,
-            busy: true
-          });
-        }
+        broadcast({
+          type: 'LEX_SYNC_STATUS',
+          text: `${idBoe}: ${done}/${total} bloques guardados`,
+          busy: true
+        });
       });
 
       if (resPool.fail === 0) {
@@ -244,13 +248,13 @@ self.addEventListener('fetch', (event) => {
       const isMd = isMarkdownPath(url.pathname);
       const targetCache = await caches.open(isMd ? CONTENT_CACHE : CORE_CACHE);
 
-      // Para archivos .js del catálogo/índices: Network-First con fallback a caché (siempre frescos si hay red)
+      // Para archivos .js del catálogo/índices: Network-First con fallback a caché
       const isDynamicDataJs =
         url.pathname.startsWith('/leyes/') && url.pathname.endsWith('.js');
 
       if (isDynamicDataJs) {
         try {
-          const netRes = await fetch(req);
+          const netRes = await fetch(req, { cache: 'no-cache' });
           if (netRes && netRes.status === 200) {
             targetCache.put(url.origin + url.pathname, netRes.clone()).catch(() => {});
             return netRes;
@@ -261,7 +265,7 @@ self.addEventListener('fetch', (event) => {
         return new Response('', { status: 503 });
       }
 
-      // Para navegación SPA (/BOE-A-.../title1): servir index.html cacheado si estamos offline
+      // Para navegación SPA (/l/BOE-A-.../title1): red primero, fallback a index.html cacheado
       if (req.mode === 'navigate') {
         try {
           const netNav = await fetch(req);
@@ -272,15 +276,29 @@ self.addEventListener('fetch', (event) => {
         if (shell) return shell;
       }
 
-      // Cache-First para núcleo estático, shards y artículos .md de favoritas
+      // Network-First para núcleo HTML/CSS/JS propio para evitar versiones viejas tras un deploy
+      const isCoreAsset = CORE_STATIC_PATHS.includes(url.pathname);
       const exactKey = url.origin + url.pathname;
+
+      if (isCoreAsset) {
+        try {
+          const netCore = await fetch(req, { cache: 'no-cache' });
+          if (netCore && netCore.status === 200) {
+            targetCache.put(exactKey, netCore.clone()).catch(() => {});
+            return netCore;
+          }
+        } catch {}
+        const cachedCore = await targetCache.match(exactKey);
+        if (cachedCore) return cachedCore;
+      }
+
+      // Cache-First para shards y bloques titleN.md de favoritas
       const cached = await targetCache.match(exactKey);
       if (cached) return cached;
 
       try {
         const netRes = await fetch(req);
         if (netRes && netRes.status === 200 && !isMd) {
-          // Cacheamos núcleo/shards visitados, pero NO llenamos disco con .md de leyes no favoritas
           targetCache.put(exactKey, netRes.clone()).catch(() => {});
         }
         return netRes;
