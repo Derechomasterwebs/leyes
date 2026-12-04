@@ -247,6 +247,19 @@ def descargar_texto_xml(id_boe: str) -> str:
     return http_get(f"{API_ID_BASE}/{id_boe}/texto", accept="application/xml", timeout=45)
 
 
+def descargar_metadatos_json(id_boe: str) -> dict:
+    """Consulta /id/{id}/metadatos donde el BOE devuelve estatus_derogacion, fecha_derogacion y fecha_anulacion."""
+    try:
+        raw = http_get(f"{API_ID_BASE}/{id_boe}/metadatos", accept="application/json", timeout=25)
+        payload = json.loads(raw)
+        data = payload.get("data") or {}
+        if isinstance(data, dict) and isinstance(data.get("metadatos"), dict):
+            return data["metadatos"]
+        return data if isinstance(data, dict) else {}
+    except Exception:
+        return {}
+
+
 def descargar_analisis_json(id_boe: str) -> dict:
     try:
         raw = http_get(f"{API_ID_BASE}/{id_boe}/analisis", accept="application/json", timeout=25)
