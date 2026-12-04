@@ -1,3 +1,0 @@
-# Artículo 16. Solicitud de devolución por aplicación de convenio, relativa al Gravamen especial sobre los premios de determinadas loterías y apuestas.
-
-Los contribuyentes no residentes sin establecimiento permanente que hubieran obtenido premios sujetos al Gravamen especial sobre los premios de determinadas loterías y apuestas, cuando hubieran ingresado en el Tesoro cantidades, o soportado retenciones a cuenta de ese gravamen especial, en cuantías superiores a las que se deriven de la aplicación de un convenio para evitar la doble imposición, podrán solicitar dicha aplicación y la devolución consiguiente mediante la autoliquidación modelo 210 aprobada en el artículo 1, en la forma, lugar, plazos y con la documentación establecidos para dicha autoliquidación.

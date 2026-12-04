@@ -1,0 +1,9 @@
+# Artículo 57. Vencimiento anticipado.
+
+1. En los contratos sometidos al libro primero cabrá la inclusión de cláusulas que prevean el vencimiento anticipado y la exigencia de la devolución inmediata del capital adeudado vencido y pendiente de vencer, así como el pago de las demás cantidades adeudadas, en caso de que el consumidor se encuentre en mora en el pago de una parte del capital del préstamo o de los intereses y previo requerimiento del prestamista al consumidor realizado con una antelación mínima de un mes, todo ello sin perjuicio de la política de renegociación prevista en el artículo 66.
+
+En los contratos con obligaciones de pago mensuales, se estimará suficiente para la declaración del vencimiento anticipado de la deuda la existencia de tres mensualidades vencidas e impagadas. En el caso de los contratos de crédito con un plazo de vencimiento inferior a doce meses, se estimará suficiente para la declaración del vencimiento anticipado de la deuda la existencia de una mensualidad vencida e impagada.
+
+2. Tanto la cláusula en la que se prevea el vencimiento anticipado del préstamo, como el requerimiento indicado en el apartado anterior deberán prever en lenguaje claro y sencillo que el consumidor tiene, al menos, un mes de plazo desde la recepción de la comunicación para ponerse al corriente del pago.
+
+3. El vencimiento anticipado de créditos que cuenten con un seguro accesorio del que sea beneficiario el prestamista, por causas diferentes a las que son objeto de cobertura, dará lugar a la extinción del contrato de seguro y a la devolución por parte de la entidad aseguradora al consumidor de la parte de prima no consumida sin demora indebida, salvo que el consumidor comunique expresamente a la entidad aseguradora su deseo de que el contrato de seguro mantenga su vigencia y designe para ello un nuevo beneficiario.

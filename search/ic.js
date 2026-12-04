@@ -53,6 +53,24 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title6",
       "art-17",
       "Artículo 17. Patrimonio y recursos propios."
+    ],
+    [
+      "BOE-A-2024-8194",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Economía y Apoyo a "
+    ],
+    [
+      "BOE-A-2024-8194",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General de Política Económica."
+    ],
+    [
+      "BOE-A-2024-8194",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General de Inteligencia Económic"
     ]
   ],
   "icom": [
@@ -67,6 +85,56 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-5",
       "Artículo 5. El Consejo de Museos."
+    ]
+  ],
+  "icex": [
+    [
+      "BOE-A-2014-3248",
+      "title4",
+      "art-58",
+      "Artículo 58. De la formación del personal del Servicio "
+    ],
+    [
+      "BOE-A-2024-8194",
+      "title1",
+      "art-9",
+      "Artículo 9. Secretaría de Estado de Comercio."
+    ],
+    [
+      "BOE-A-2024-8194",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General de Inteligencia Económic"
+    ],
+    [
+      "BOE-A-2024-8194",
+      "title1",
+      "art-11-bis",
+      "Artículo 11 bis. Oficina española para la Reconstrucció"
+    ]
+  ],
+  "icts": [
+    [
+      "BOE-A-2011-9617",
+      "title2",
+      "art-8",
+      "Artículo 8. Consejo de Política Científica, Tecnológica"
+    ]
+  ],
+  "icac": [
+    [
+      "BOE-A-2024-8194",
+      "title1",
+      "art-8",
+      "Artículo 8. Dirección General de Seguros y Fondos de Pe"
+    ]
+  ],
+  "ice": [
+    [
+      "BOE-A-2024-8194",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General de Inteligencia Económic"
     ]
   ]
 };

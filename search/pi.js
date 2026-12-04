@@ -67,6 +67,48 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-148",
       "Artículo 148. Procedimiento de recusación."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-104",
+      "Artículo 104. Plazo para el ejercicio del derecho de de"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title4",
+      "art-148",
+      "Artículo 148. Fin de la prohibición de inicio o continu"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title4",
+      "art-149",
+      "Artículo 149. Efectos de la apertura de la fase de liqu"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title11",
+      "art-452",
+      "Artículo 452. Especialidades de la formación de la secc"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title11",
+      "art-453",
+      "Artículo 453. Personación de acreedores y demás legitim"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title11",
+      "art-454",
+      "Artículo 454. Contenido de los informes."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title13",
+      "art-508",
+      "Artículo 508. Secciones."
     ]
   ],
   "piezas": [
@@ -195,6 +237,60 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-21",
       "Artículo 21. Competencias del Secretario General de la "
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title6",
+      "art-148",
+      "Artículo 148. Medios materiales."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-103",
+      "Artículo 103. Excepciones al derecho de desistimiento."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-104",
+      "Artículo 104. Plazo para el ejercicio del derecho de de"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title13",
+      "art-151",
+      "Artículo 151. Definiciones."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title13",
+      "art-508",
+      "Artículo 508. Secciones."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title13",
+      "art-551",
+      "Artículo 551. Recursos en materia laboral."
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title10",
+      "art-51-bis",
+      "Artículo 51 bis. Concepto de oro de inversión."
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title10",
+      "art-59",
+      "Artículo 59. Requisitos de aplicación."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-95",
+      "Artículo 95. Importe de las retenciones sobre rendimien"
     ]
   ],
   "piensos": [
@@ -303,6 +399,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title8",
       "art-72",
       "Artículo 72. Extinción de títulos oficiales."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title5",
+      "art-59",
+      "Artículo 59. Pérdida del derecho a deducir."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title7",
+      "art-63",
+      "Artículo 63. Fraccionamiento en los supuestos de fallec"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title7",
+      "art-73",
+      "Artículo 73. Plazo de presentación de autoliquidaciones"
     ]
   ],
   "pierdan": [
@@ -353,6 +467,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-72",
       "Artículo 72. Reingreso desde situaciones que comportan "
+    ],
+    [
+      "BOE-A-2011-9617",
+      "title4",
+      "art-36-quater",
+      "Artículo 36 quater. Cooperación de los agentes públicos"
     ]
   ],
   "piden": [
@@ -387,6 +507,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-119",
       "Artículo 119. Caza, pesca, actividades marítimas y orde"
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title3",
+      "art-57",
+      "Artículo 57. Medio ambiente, espacios protegidos y sost"
     ]
   ],
   "pignoraticios": [
@@ -395,6 +521,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-70",
       "Artículo 70. Inversiones aptas de los fondos de pension"
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen jurídico de las garantías constitui"
     ]
   ],
   "pisos": [
@@ -485,6 +617,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-46",
       "Artículo 46. Causas."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-103",
+      "Artículo 103. Excepciones al derecho de desistimiento."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-41-bis",
+      "Artículo 41 bis. Concepto de vivienda habitual a efecto"
     ]
   ],
   "pignoracion": [
@@ -493,6 +637,30 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-273",
       "Artículo 273. Objeto de la hipoteca de la concesión y p"
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title2",
+      "art-3",
+      "Artículo 3. Identificación formal."
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title2",
+      "art-14",
+      "Artículo 14. Personas con responsabilidad pública."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title4",
+      "art-45",
+      "Artículo 45. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title6",
+      "art-271",
+      "Artículo 271. Requisitos del privilegio especial."
     ]
   ],
   "pignorase": [
@@ -547,6 +715,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-20",
       "Artículo 20. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-95",
+      "Artículo 95. Importe de las retenciones sobre rendimien"
     ]
   ],
   "pinturas": [
@@ -607,6 +781,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-66",
       "Artículo 66. Exenciones, devoluciones y reducciones."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-22",
+      "Artículo 22. Elementos patrimoniales afectos a una acti"
     ]
   ],
   "piedras": [
@@ -627,6 +807,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-169",
       "Artículo 169. Práctica del embargo de bienes y derechos"
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title1",
+      "art-2",
+      "Artículo 2. Sujetos obligados."
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title10",
+      "art-59",
+      "Artículo 59. Requisitos de aplicación."
     ]
   ],
   "pinos": [
@@ -765,6 +957,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-8",
       "Artículo 8. Depósito de bienes asignados a los Museos e"
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-89",
+      "Artículo 89. Controles administrativos."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title1",
+      "art-4",
+      "Artículo 4. Contratos excluidos."
     ]
   ],
   "pidieren": [
@@ -793,6 +997,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-36-quater",
       "Artículo 36 quáter. Garantías orientadas a mitigar el r"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title6",
+      "art-275",
+      "Artículo 275. Deducciones del valor razonable."
     ]
   ],
   "piensa": [
@@ -1057,6 +1267,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-22",
       "Artículo 22. Medida de seguridad de los productos del t"
+    ],
+    [
+      "BOE-A-1995-27964",
+      "title5",
+      "art-33",
+      "Artículo 33. Impuesto sobre las Labores del Tabaco."
     ]
   ],
   "piloto": [
@@ -1089,6 +1305,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-38",
       "Artículo 38. Obligaciones de los centros de excelencia "
+    ],
+    [
+      "BOE-A-2020-6621",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 24/2013, de 26 de di"
     ]
   ],
   "pie": [
@@ -1115,6 +1337,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-9",
       "Artículo 9. Marco facilitador."
+    ],
+    [
+      "BOE-A-2008-978",
+      "title5",
+      "art-42",
+      "Artículo 42. Legalización de los libros."
+    ],
+    [
+      "BOE-A-2021-8447",
+      "title5",
+      "art-14",
+      "Artículo 14. Promoción de movilidad sin emisiones."
     ]
   ],
   "pilas": [
@@ -1147,6 +1381,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-43",
       "Artículo 43. Alcance de la contribución financiera de l"
+    ],
+    [
+      "BOE-A-2024-8194",
+      "title1",
+      "art-11",
+      "Artículo 11. La Dirección General de Política Comercial"
     ]
   ],
   "piquera": [
@@ -1261,6 +1501,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title24",
       "art-815",
       "Artículo 815. Admisión de la petición y requerimiento d"
+    ],
+    [
+      "BOE-A-2020-17278",
+      "title3",
+      "art-11",
+      "Artículo 11. Evaluación de la solicitud de acceso y con"
+    ],
+    [
+      "BOE-A-2011-10970",
+      "title1",
+      "art-3",
+      "Artículo 3. Contratos excluidos."
     ]
   ],
   "pidiera": [
@@ -1337,6 +1589,30 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title19",
       "art-694",
       "Artículo 694. Realización de los bienes pignorados."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-19",
+      "Artículo 19. Titulización sintética."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title4",
+      "art-45",
+      "Artículo 45. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title6",
+      "art-270",
+      "Artículo 270. Créditos con privilegio especial."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title9",
+      "art-423-bis",
+      "Artículo 423 bis. Adjudicación de bienes hipotecados o "
     ]
   ],
   "pidiere": [
@@ -1399,6 +1675,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title24",
       "art-815",
       "Artículo 815. Admisión de la petición y requerimiento d"
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title3",
+      "art-43",
+      "Artículo 43. Sistema de intercambio de información para"
     ]
   ],
   "pii": [
@@ -1437,6 +1719,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos de instalaciones comunes a todos"
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-75",
+      "Artículo 75. Controles sobre el terreno. Principios gen"
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-79",
+      "Artículo 79. Informe de control sobre el terreno."
     ]
   ],
   "pipa": [
@@ -1483,6 +1777,88 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos individuales y sociales."
+    ],
+    [
+      "BOE-A-2014-3248",
+      "title2",
+      "art-8",
+      "Artículo 8. Las Fuerzas Armadas."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-43",
+      "Artículo 43. Declaración completa de superficies."
+    ]
+  ],
+  "pirotecnia": [
+    [
+      "BOE-A-2024-10239",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Política Energética y "
+    ]
+  ],
+  "pistas": [
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-58",
+      "Artículo 58. Controles generales de las intervenciones "
+    ]
+  ],
+  "pignorado": [
+    [
+      "BOE-A-2002-22807",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen jurídico de las garantías constitui"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title12",
+      "art-468",
+      "Artículo 468. Presentación del informe final de liquida"
+    ]
+  ],
+  "pignorarse": [
+    [
+      "BOE-A-2002-22807",
+      "title2",
+      "art-15",
+      "Artículo 15. Préstamos de valores por instituciones de "
+    ]
+  ],
+  "piscifactorias": [
+    [
+      "BOE-A-1992-28925",
+      "title10",
+      "art-44",
+      "Artículo 44. Concepto de explotación agrícola, forestal"
+    ]
+  ],
+  "pieles": [
+    [
+      "BOE-A-1992-28925",
+      "title10",
+      "art-59",
+      "Artículo 59. Requisitos de aplicación."
+    ]
+  ],
+  "pisshiki": [
+    [
+      "BOE-A-1992-28925",
+      "title10",
+      "art-59",
+      "Artículo 59. Requisitos de aplicación."
+    ]
+  ],
+  "pintado": [
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-13",
+      "Artículo 13. Gastos deducibles de los rendimientos del "
     ]
   ]
 };

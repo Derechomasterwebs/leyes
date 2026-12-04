@@ -1,0 +1,7 @@
+# Artículo 499 ter. Revocación de la exoneración en caso de plan de pagos.
+
+1. Cualquier acreedor afectado por la exoneración estará legitimado para solicitar del juez del concurso la revocación de la concesión provisional de la exoneración del pasivo insatisfecho si el deudor incumpliere el plan de pagos.
+
+2. En el caso de que los pagos previstos en el plan dependan exclusiva o fundamentalmente de la evolución de la renta y recursos disponibles del deudor, también podrá revocarse la exoneración provisional a solicitud de cualquiera de esos acreedores si, al término del plazo del plan de pagos, se evidenciase que el deudor no hubiera destinado a la satisfacción de la deuda exonerable la totalidad de las rentas y recursos efectivos del deudor que excedan del mínimo legalmente inembargable, de lo preciso para el cumplimiento de las nuevas obligaciones del deudor durante el plazo del plan de pagos, siempre que se entiendan razonables a la vista de las circunstancias, y de lo requerido para el cumplimiento de los vencimientos de la deuda no exonerable durante el plazo del plan de pagos.
+
+3. La revocación de la exoneración provisional supondrá la resolución del plan de pagos y de sus efectos sobre los créditos, y la apertura de la liquidación de la masa activa. No obstante, los actos realizados en ejecución del plan de pagos producirán plenos efectos, salvo que se probare la existencia de fraude, contravención del propio plan, o alteración de la igualdad de trato de los acreedores.

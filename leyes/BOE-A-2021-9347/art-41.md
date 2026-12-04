@@ -1,0 +1,9 @@
+# Artículo 41. Actuaciones por parte de los servicios sociales.
+
+1. El personal funcionario que desarrolle su actividad profesional en los servicios sociales, en el ejercicio de sus funciones relativas a la protección de los niños, niñas y adolescentes, tendrá la condición de agente de la autoridad y podrá solicitar en su ámbito geográfico correspondiente la colaboración de las Fuerzas y Cuerpos de Seguridad, de los servicios sanitarios y de cualquier servicio público que fuera necesario para su intervención.
+
+2. Con el fin de responder de forma adecuada a las situaciones de urgencia que puedan presentarse y en tanto no se pueda derivar el caso a la Entidad Pública de Protección a la infancia, cada comunidad autónoma determinará el procedimiento para que los funcionarios que desarrollan su actividad profesional en los servicios sociales de atención primaria, puedan adoptar las medidas oportunas de coordinación para garantizar la mejor protección de las personas menores de edad víctimas de violencia.
+
+Sin perjuicio de lo anterior y del deber de comunicación cualificado previsto en el artículo 16, cuando los servicios sociales de atención primaria tengan conocimiento de un caso de violencia en el que la persona menor de edad se encuentre además en situación de desprotección, lo comunicarán inmediatamente a la Entidad Pública de Protección a la infancia.
+
+3. Cuando la gravedad lo requiera, los y las profesionales de los servicios sociales o las Fuerzas y Cuerpos de Seguridad podrán acompañar a la persona menor de edad a un centro sanitario para que reciba la atención que precise, informando a sus progenitores o a quienes ejerzan funciones de tutela, guarda o acogimiento, salvo que se sospeche que la mencionada violencia haya sido ejercida por estos, en cuyo caso se pondrá en conocimiento del Ministerio Fiscal.

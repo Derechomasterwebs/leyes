@@ -1,0 +1,5 @@
+# Artículo 25. Desarrollo rural: política agraria, política forestal y energías renovables.
+
+El Gobierno incorporará en la aplicación de la Política Agraria Común, así como en otras estrategias, planes y programas en materia de política agraria y de desarrollo rural, y en el Plan Forestal Español, medidas encaminadas a reducir la vulnerabilidad al cambio climático de los suelos agrícolas, de los montes y de los suelos forestales y para facilitar la preservación de los mismos, entre ellas, la elaboración de un mapa de vulnerabilidad, así como la evaluación y promoción de sistemas agrícolas y prácticas de gestión forestal sostenibles para aumentar su resiliencia frente al cambio climático, que fomentarán en todo caso las sinergias con la reducción de emisiones de gases de efecto invernadero en estos ecosistemas.
+
+El despliegue de las energías renovables debe llevarse a cabo de manera compatible con la conservación del patrimonio natural y la adecuada ordenación territorial. Para ello, perseguirá revertir parte de la riqueza que genera en el territorio donde se realice el referido despliegue para activar su economía y combatir el declive demográfico.

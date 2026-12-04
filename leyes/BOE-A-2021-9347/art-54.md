@@ -1,0 +1,3 @@
+# Artículo 54. Intervención ante casos de explotación sexual y trata de personas menores de edad sujetas a medidas de protección.
+
+Los protocolos a los que se refiere el artículo anterior deberán contener actuaciones específicas de prevención, detección precoz e intervención en posibles casos de abuso, explotación sexual y trata de seres humanos que tengan como víctimas a personas menores de edad sujetas a medida protectora y que residan en centros residenciales bajo su responsabilidad. Se tendrá muy especialmente en cuenta para la elaboración de estas actuaciones la perspectiva de género, así como las medidas necesarias de coordinación con el Ministerio Fiscal, las Fuerzas y Cuerpos de Seguridad y el resto de agentes sociales implicados.

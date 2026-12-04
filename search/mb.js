@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["mb"] = {
       "art-52",
       "Artículo 52. Inclusión, como parte integrante del servi"
     ]
+  ],
+  "mbar": [
+    [
+      "BOE-A-2002-25421",
+      "title3",
+      "art-65",
+      "Artículo 65. Definición de interrupción del suministro."
+    ]
   ]
 };

@@ -1175,6 +1175,42 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title12",
       "art-114",
       "Artículo 114. Ministerio de Educación y Formación Profe"
+    ],
+    [
+      "BOE-A-2011-9617",
+      "title1",
+      "art-4-bis",
+      "Artículo 4 bis. Transversalidad de género."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title3",
+      "art-58",
+      "Artículo 58. Administración concursal dual."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title3",
+      "art-81",
+      "Artículo 81. Ejercicio de funciones en caso de administ"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title3",
+      "art-94",
+      "Artículo 94. Presupuestos de la responsabilidad."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title7",
+      "art-290",
+      "Artículo 290. Deber de presentación del informe."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title15",
+      "art-575",
+      "Artículo 575. Incompatibilidades y prohibiciones."
     ]
   ],
   "duelo": [
@@ -1293,6 +1329,30 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-127",
       "Artículo 127. Comisión de servicio."
+    ],
+    [
+      "BOE-A-2011-9617",
+      "title3",
+      "art-21",
+      "Artículo 21. Contrato predoctoral."
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title3",
+      "art-56",
+      "Artículo 56. Suspensión del suministro a consumidores a"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones relativas al régimen de los co"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-108-bis",
+      "Artículo 108 bis. Requisitos y contenido de la informac"
     ]
   ],
   "duplicacion": [
@@ -1387,6 +1447,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-141",
       "Artículo 141. Pruebas libres para la superación de módu"
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-38",
+      "Artículo 38. Control de los ingresos agrarios."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-48",
+      "Artículo 48. Doble declaración de superficies."
     ]
   ],
   "duplicidades": [
@@ -1443,6 +1515,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-57",
       "Artículo 57."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-48",
+      "Artículo 48. Doble declaración de superficies."
     ]
   ],
   "duplo": [
@@ -1457,6 +1535,42 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title8",
+      "art-56",
+      "Artículo 56. Sanciones por infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title3",
+      "art-17",
+      "Artículo 17. Criterios de graduación, cuantías y medida"
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title4",
+      "art-23",
+      "Artículo 23. Régimen sancionador en materia de comercia"
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title4",
+      "art-24",
+      "Artículo 24. Régimen sancionador en determinados ámbito"
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title4",
+      "art-26",
+      "Artículo 26. Normativa sancionadora en materia de cría "
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title4",
+      "art-27",
+      "Artículo 27. Régimen sancionador en materia de nutrició"
     ]
   ],
   "dudas": [
@@ -1597,6 +1711,54 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-38",
       "Artículo 38. Reserva de plazas y admisión al proceso se"
+    ],
+    [
+      "BOE-A-2008-978",
+      "title6",
+      "art-49",
+      "Artículo 49. Certificación de denominación."
+    ],
+    [
+      "BOE-A-2026-24912",
+      "title4",
+      "art-9",
+      "Artículo 9. Nombramiento y régimen de los miembros del "
+    ],
+    [
+      "BOE-A-2011-9617",
+      "title4",
+      "art-36-bis",
+      "Artículo 36 bis. Aplicación del Derecho privado a las t"
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title2",
+      "art-7",
+      "Artículo 7. Aplicación de las medidas de diligencia deb"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title14",
+      "art-166",
+      "Artículo 166. Reconocimiento mutuo de la protección fre"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title2",
+      "art-24",
+      "Artículo 24. Resolución sobre la solicitud."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title23",
+      "art-713",
+      "Artículo 713. Solicitud de nombramiento de un administr"
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title9",
+      "art-31",
+      "Artículo 31. Devoluciones a empresarios o profesionales"
     ]
   ],
   "durara": [
@@ -1617,6 +1779,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-10",
       "Artículo 10. Pleno."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title22",
+      "art-697-quinquies",
+      "Artículo 697 quinquies. Alegaciones y votación del plan"
     ]
   ],
   "duradero": [
@@ -1703,6 +1871,264 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto."
+    ],
+    [
+      "BOE-A-2011-10970",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos de la información."
+    ],
+    [
+      "BOE-A-2011-10970",
+      "title2",
+      "art-10",
+      "Artículo 10. Información previa al contrato."
+    ],
+    [
+      "BOE-A-2011-10970",
+      "title2",
+      "art-12",
+      "Artículo 12. Información previa a determinados contrato"
+    ],
+    [
+      "BOE-A-2011-10970",
+      "title4",
+      "art-16",
+      "Artículo 16. Forma y contenido de los contratos."
+    ],
+    [
+      "BOE-A-2011-10970",
+      "title4",
+      "art-19",
+      "Artículo 19. Obligación de información vinculada a los "
+    ],
+    [
+      "BOE-A-2011-10970",
+      "title4",
+      "art-27",
+      "Artículo 27. Contratos de crédito de duración indefinid"
+    ],
+    [
+      "BOE-A-2011-10970",
+      "title4",
+      "art-28",
+      "Artículo 28. Derecho de desistimiento."
+    ],
+    [
+      "BOE-A-2011-10970",
+      "title6",
+      "art-33",
+      "Artículo 33. Obligaciones de los intermediarios de créd"
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title2",
+      "art-9",
+      "Artículo 9. Información general de los préstamos inmobi"
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title2",
+      "art-19",
+      "Artículo 19. Actividad de asesoramiento en préstamos in"
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title2",
+      "art-22",
+      "Artículo 22. Forma y contenido de los contratos."
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title2",
+      "art-23",
+      "Artículo 23. Reembolso anticipado."
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title3",
+      "art-35",
+      "Artículo 35. Requisitos de información de los intermedi"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones relativas al régimen de los co"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-25",
+      "Artículo 25. Deber de suministro de la información prec"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-31",
+      "Artículo 31. Forma y contenido del contrato de crédito."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-44",
+      "Artículo 44. Derecho de desistimiento."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-54",
+      "Artículo 54. Soporte de la información y documentación "
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title6",
+      "art-96",
+      "Artículo 96. Capacidad para recibir y mantener fondos."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title8",
+      "art-110",
+      "Artículo 110. Relación con el prestatario, comunicación"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title2",
+      "art-21",
+      "Artículo 21. Régimen de comprobación y servicios de ate"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title7",
+      "art-59-bis",
+      "Artículo 59 bis. Definiciones."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-97",
+      "Artículo 97. Información precontractual de los contrato"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-98",
+      "Artículo 98. Requisitos formales de los contratos a dis"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-99",
+      "Artículo 99. Requisitos formales de los contratos celeb"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-106",
+      "Artículo 106. Ejercicio y efectos del derecho de desist"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-106-bis",
+      "Artículo 106 bis. Ejercicio del derecho de desistimient"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-108-bis",
+      "Artículo 108 bis. Requisitos y contenido de la informac"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-108-quinquies",
+      "Artículo 108 quinquies. Asistencia al consumidor."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title10",
+      "art-126",
+      "Artículo 126. Modificación de los contenidos o servicio"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title10",
+      "art-127",
+      "Artículo 127. Garantías comerciales."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title14",
+      "art-155",
+      "Artículo 155. Contenido del contrato de viaje combinado"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title14",
+      "art-157",
+      "Artículo 157. Cesión del contrato de viaje combinado a "
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title14",
+      "art-158",
+      "Artículo 158. Modificación del precio."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title14",
+      "art-159",
+      "Artículo 159. Alteración de otras cláusulas del contrat"
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title5",
+      "art-29-quater",
+      "Artículo 29 quater. Admisión a trámite."
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title5",
+      "art-29-septies",
+      "Artículo 29 septies. Finalización y notificación."
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title5",
+      "art-30",
+      "Artículo 30. Presentación de reclamaciones, quejas y co"
+    ],
+    [
+      "BOE-A-2007-13411",
+      "title2",
+      "art-6",
+      "Artículo 6. Instrumentos técnicos."
+    ],
+    [
+      "BOE-A-2007-13411",
+      "title2",
+      "art-9",
+      "Artículo 9. Comunicación de las condiciones contractual"
+    ],
+    [
+      "BOE-A-2007-13411",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho de desistimiento."
+    ],
+    [
+      "BOE-A-2007-13411",
+      "title3",
+      "art-18",
+      "Artículo 18. Sanciones administrativas."
     ]
   ],
   "duplicados": [
@@ -1803,6 +2229,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-79-bis",
       "Artículo 79 bis. Validación de los documentos."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title8",
+      "art-80",
+      "Artículo 80. Requisitos de las cláusulas no negociadas "
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title23",
+      "art-706",
+      "Artículo 706. Determinación de los créditos y del inven"
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title10",
+      "art-61-septies-2",
+      "Artículo 61 septiesdecies. Condiciones y requisitos par"
     ]
   ],
   "duren": [
@@ -1927,6 +2371,36 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title9",
       "art-59",
       "Artículo 59. Relaciones civiles."
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title4",
+      "art-104",
+      "Artículo 104. Expropiación a instancia del dueño del pr"
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title4",
+      "art-105",
+      "Artículo 105. Modificación de la servidumbre a instanci"
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title4",
+      "art-112",
+      "Artículo 112. Relaciones civiles."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title4",
+      "art-136",
+      "Artículo 136. Nuevos juicios declarativos."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title4",
+      "art-139",
+      "Artículo 139. Suspensión de la tramitación de juicios d"
     ]
   ],
   "duovicies": [
@@ -1947,6 +2421,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title10",
       "art-163-ter-2",
       "Artículo 163 tervicies. Derecho a la deducción de las c"
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title10",
+      "art-61-ter-2",
+      "Artículo 61 terdecies. Opción y renuncia. Efectos."
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title10",
+      "art-61-quater-2",
+      "Artículo 61 quaterdecies. Exclusión y efectos."
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title10",
+      "art-61-quinquies-2",
+      "Artículo 61 quinquiesdecies. Obligaciones de informació"
     ]
   ],
   "duodecies": [
@@ -1973,6 +2465,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-177-duodecies",
       "Artículo 177 duodecies. Competencia para la revisión de"
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title10",
+      "art-61-septies",
+      "Artículo 61 septies. Opción por la aplicación del régim"
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title10",
+      "art-61-duodecies",
+      "Artículo 61 duodecies. Definiciones."
     ]
   ],
   "duotricies": [
@@ -2013,6 +2517,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title3",
+      "art-19",
+      "Artículo 19. Prestaciones de servicios relacionados con"
     ]
   ],
   "duplicado": [
@@ -2051,6 +2561,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-154",
       "Artículo 154. Lugar de comunicación de los actos a los "
+    ],
+    [
+      "BOE-A-2008-978",
+      "title4",
+      "art-27",
+      "Artículo 27. Requisitos formales de la documentación."
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title3",
+      "art-10",
+      "Artículo 10. Exenciones en las operaciones asimiladas a"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-92",
+      "Artículo 92. Requisitos fiscales para la transmisión, r"
     ]
   ],
   "duodecimo": [
@@ -2059,6 +2587,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-duodecimo",
       "Artículo duodécimo."
+    ],
+    [
+      "BOE-A-1995-27964",
+      "title5",
+      "art-28",
+      "Artículo 28. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title1",
+      "art-8",
+      "Artículo 8. Reforma del régimen jurídico de las Cajas d"
     ]
   ],
   "duraran": [
@@ -2067,6 +2607,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title5",
+      "art-103",
+      "Artículo 103. Organización y funcionamiento."
     ]
   ],
   "duodecima": [
@@ -2099,6 +2645,30 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title9",
       "art-53",
       "Artículo 53. Autorización de instalaciones de transport"
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen jurídico de las garantías constitui"
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title2",
+      "art-16",
+      "Artículo 16. Flexibilización del régimen de garantías."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-83",
+      "Artículo 83. Base para calcular el tipo de retención."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-108",
+      "Artículo 108. Obligaciones formales del retenedor y del"
     ]
   ],
   "duplicada": [
@@ -2107,6 +2677,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-71",
       "Art. 71."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title7",
+      "art-76",
+      "Artículo 76. Devolución de sumas percibidas por el empr"
     ]
   ],
   "duplicadas": [
@@ -2153,6 +2729,30 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-20",
       "Artículo 20. Información previa al contrato."
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title5",
+      "art-130",
+      "Artículo 130. Contenido de la Cuenta General del Estado"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title5",
+      "art-47",
+      "Artículo 47. Infracciones en materia de defensa de los "
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title7",
+      "art-63",
+      "Artículo 63. Confirmación documental de la contratación"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-98",
+      "Artículo 98. Requisitos formales de los contratos a dis"
     ]
   ],
   "dudar": [
@@ -2181,6 +2781,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-3",
       "Artículo 3. Trabajadores por cuenta ajena."
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title10",
+      "art-44",
+      "Artículo 44. Concepto de explotación agrícola, forestal"
     ]
   ],
   "duchas": [
@@ -2267,6 +2873,162 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-18-ter",
       "Artículo 18 ter. Actividad de asesoramiento."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title1",
+      "art-89",
+      "Artículo 89. Objeto."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title1",
+      "art-90",
+      "Artículo 90. Definiciones relativas al régimen de compr"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title1",
+      "art-91",
+      "Artículo 91. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title1",
+      "art-92",
+      "Artículo 92. Exclusiones al ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title6",
+      "art-93",
+      "Artículo 93. Reserva de actividad de la administración "
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title6",
+      "art-94",
+      "Artículo 94. Autorización y requisitos exigibles para s"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title6",
+      "art-95",
+      "Artículo 95. Modificaciones posteriores a la autorizaci"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title6",
+      "art-96",
+      "Artículo 96. Capacidad para recibir y mantener fondos."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title6",
+      "art-97",
+      "Artículo 97. Procedimiento de autorización."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title6",
+      "art-99",
+      "Artículo 99. Registro de administradores de créditos."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title6",
+      "art-100",
+      "Artículo 100. Libre ejercicio de la actividad de admini"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title6",
+      "art-101",
+      "Artículo 101. Libre ejercicio de la actividad de admini"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title7",
+      "art-102",
+      "Artículo 102. No alteración de las obligaciones, derech"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title7",
+      "art-103",
+      "Artículo 103. Derecho a la información en relación con "
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title7",
+      "art-104",
+      "Artículo 104. Información al supervisor por parte de la"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title7",
+      "art-105",
+      "Artículo 105. Obligación de designar a un administrador"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title7",
+      "art-106",
+      "Artículo 106. Obligación de nombrar representantes y ad"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title7",
+      "art-107",
+      "Artículo 107. Comunicación del administrador de crédito"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title7",
+      "art-108",
+      "Artículo 108. Información al Banco de España sobre la c"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title8",
+      "art-111",
+      "Artículo 111. Contrato de administración de créditos."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title9",
+      "art-113",
+      "Artículo 113. Supervisión del Banco de España."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title11",
+      "art-121",
+      "Artículo 121. Carácter de normas de ordenación y discip"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title11",
+      "art-126",
+      "Artículo 126. Infracciones."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title11",
+      "art-127",
+      "Artículo 127. Aplicación del régimen sancionador."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-108-ter",
+      "Artículo 108 ter. Derecho de desistimiento en los contr"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-108-quinquies",
+      "Artículo 108 quinquies. Asistencia al consumidor."
     ]
   ],
   "dudosa": [
@@ -2275,6 +3037,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title10",
       "art-350",
       "Artículo 350. Documentos indubitados o cuerpo de escrit"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title1",
+      "art-90",
+      "Artículo 90. Definiciones relativas al régimen de compr"
     ]
   ],
   "dudoso": [
@@ -2283,6 +3051,54 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title10",
       "art-394",
       "Artículo 394. Condena en las costas de la primera insta"
+    ],
+    [
+      "BOE-A-2002-22188",
+      "title4",
+      "art-10",
+      "Artículo 10. Condiciones de la información y consentimi"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title1",
+      "art-90",
+      "Artículo 90. Definiciones relativas al régimen de compr"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title6",
+      "art-93",
+      "Artículo 93. Reserva de actividad de la administración "
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title6",
+      "art-96",
+      "Artículo 96. Capacidad para recibir y mantener fondos."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title7",
+      "art-102",
+      "Artículo 102. No alteración de las obligaciones, derech"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title8",
+      "art-110",
+      "Artículo 110. Relación con el prestatario, comunicación"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title11",
+      "art-126",
+      "Artículo 126. Infracciones."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-13",
+      "Artículo 13. Gastos deducibles de los rendimientos del "
     ]
   ],
   "durar": [
@@ -2297,6 +3113,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "articulo-veinticinco",
       "Artículo veinticinco"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title23",
+      "art-708",
+      "Artículo 708. Ejecución de las operaciones de liquidaci"
     ]
   ],
   "dura": [
@@ -2331,6 +3153,42 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title10",
       "art-108",
       "Artículo 108. Infracciones."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-80",
+      "Artículo 80. Controles a posteriori."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-92",
+      "Artículo 92. Controles a posteriori."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-113-bis",
+      "Artículo 113 bis. Controles a posteriori."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title7",
+      "art-59-bis",
+      "Artículo 59 bis. Definiciones."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title10",
+      "art-115-ter",
+      "Artículo 115 ter. Requisitos objetivos para la conformi"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title10",
+      "art-127",
+      "Artículo 127. Garantías comerciales."
     ]
   ],
   "duraderos": [
@@ -2365,6 +3223,68 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-166",
       "Artículo 166. Funciones, perfiles o equipos docentes en"
+    ]
+  ],
+  "duraderas": [
+    [
+      "BOE-A-2008-978",
+      "title4",
+      "art-33",
+      "Artículo 33. Inscripciones posteriores."
+    ]
+  ],
+  "durase": [
+    [
+      "BOE-A-2002-25421",
+      "title3",
+      "art-66",
+      "Artículo 66. Interrupciones de suministro de gas natura"
+    ]
+  ],
+  "duero": [
+    [
+      "BOE-A-2024-10239",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General del Agua."
+    ]
+  ],
+  "dunares": [
+    [
+      "BOE-A-2024-10239",
+      "title1",
+      "art-9",
+      "Artículo 9. Dirección General de la Costa y el Mar."
+    ]
+  ],
+  "duplique": [
+    [
+      "BOE-A-2010-6737",
+      "title8",
+      "art-59",
+      "Artículo 59. Graduación de las sanciones."
+    ]
+  ],
+  "duplicaciones": [
+    [
+      "BOE-A-2026-24702",
+      "title4",
+      "art-82",
+      "Artículo 82. Cooperación entre autoridades competentes."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title9",
+      "art-117",
+      "Artículo 117. Cooperación entre autoridades competentes"
+    ]
+  ],
+  "duros": [
+    [
+      "BOE-A-2007-20555",
+      "title7",
+      "art-59-bis",
+      "Artículo 59 bis. Definiciones."
     ]
   ]
 };

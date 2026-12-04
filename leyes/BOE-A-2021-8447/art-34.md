@@ -1,0 +1,3 @@
+# Artículo 34. Estrategia de descarbonización del sector eléctrico.
+
+De acuerdo con el desarrollo de la Estrategia de Descarbonización a 2050 establecida en el artículo 5, se habilita al Gobierno a requerir al operador del mercado, al operador del sistema, al transportista y a los distribuidores, definidos en el artículo 6 de la Ley 24/2013, de 26 de diciembre, del Sector Eléctrico, para que elaboren y presenten una estrategia de descarbonización en lo referente a su ámbito de actuación. Reglamentariamente se establecerán las condiciones y criterios mínimos que deberán incluir dichas estrategias.

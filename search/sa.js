@@ -1287,6 +1287,78 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-103",
       "Artículo 103. Establecimiento de jornada y horarios de "
+    ],
+    [
+      "BOE-A-2014-3248",
+      "title4",
+      "art-59",
+      "Artículo 59. Del apoyo a las familias."
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title4",
+      "art-64",
+      "Artículo 64. El Gestor Técnico del Sistema."
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title5",
+      "art-34",
+      "Artículo 34. Obligación de declarar."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-87",
+      "Artículo 87. Controles en retiradas de mercado."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title13",
+      "art-151",
+      "Artículo 151. Definiciones."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title14",
+      "art-153",
+      "Artículo 153. Información precontractual."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title14",
+      "art-155",
+      "Artículo 155. Contenido del contrato de viaje combinado"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title14",
+      "art-161",
+      "Artículo 161. Responsabilidad por la ejecución del viaj"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title14",
+      "art-164",
+      "Artículo 164. Efectividad y alcance de la garantía fren"
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title3",
+      "art-9",
+      "Artículo 9. Exenciones relativas a las exportaciones."
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title3",
+      "art-18",
+      "Artículo 18. Reimportaciones de bienes exentas del Impu"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title5",
+      "art-58",
+      "Artículo 58. Deducción por rentas obtenidas en Ceuta y "
     ]
   ],
   "sanidad": [
@@ -1799,6 +1871,396 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-15",
       "Artículo 15. Obligación de inscripción y derecho de acc"
+    ],
+    [
+      "BOE-A-2026-24909",
+      "title2",
+      "art-8",
+      "Artículo 8. Información a las mujeres extranjeras."
+    ],
+    [
+      "BOE-A-2002-22188",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios básicos."
+    ],
+    [
+      "BOE-A-2002-22188",
+      "title1",
+      "art-3",
+      "Artículo 3. Las definiciones legales."
+    ],
+    [
+      "BOE-A-2002-22188",
+      "title4",
+      "art-11",
+      "Artículo 11. Instrucciones previas."
+    ],
+    [
+      "BOE-A-2002-22188",
+      "title5",
+      "art-16",
+      "Artículo 16. Usos de la historia clínica."
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title2",
+      "art-11",
+      "Artículo 11. Elaboración de la Estrategia Estatal de Sa"
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title3",
+      "art-19-ter",
+      "Artículo 19 ter. Registros de personas objetoras de con"
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title4",
+      "art-27",
+      "Artículo 27. Principios."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title3",
+      "art-48",
+      "Artículo 48. Agricultura, ganadería, pesca, aprovechami"
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title3",
+      "art-55",
+      "Artículo 55. Salud, sanidad y farmacia."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title3",
+      "art-84",
+      "Artículo 84. Organización de servicios básicos."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title7",
+      "art-175",
+      "Artículo 175. Principios generales."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica y adscripción orgánica."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title2",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios de actuación y confidencialidad."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias de la Agencia estatal «Agencia"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-10",
+      "Artículo 10. La Presidencia."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-12",
+      "Artículo 12. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-14",
+      "Artículo 14. La Dirección."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-18",
+      "Artículo 18. El Comité de Medicamentos de Uso Humano."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-19",
+      "Artículo 19. El Comité de Seguridad de Medicamentos de "
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-20",
+      "Artículo 20. El Comité de Medicamentos Veterinarios."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-22",
+      "Artículo 22. El Comité Técnico del Sistema Español de F"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-23",
+      "Artículo 23. El Comité de Disponibilidad de Medicamento"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-24",
+      "Artículo 24. El Comité Técnico de Inspección."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-25",
+      "Artículo 25. El Comité de Coordinación de Servicios Far"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-26",
+      "Artículo 26. El Comité de Productos Sanitarios."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-27",
+      "Artículo 27. El Comité de Coordinación del Plan Naciona"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-28",
+      "Artículo 28. El Comité de Partes Interesadas."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-31",
+      "Artículo 31. La Dirección Adjunta."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-35",
+      "Artículo 35. El Departamento de Inspección y Control de"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-36",
+      "Artículo 36. El Departamento de Productos Sanitarios."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-38",
+      "Artículo 38. El Centro Nacional de Certificación de Pro"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title6",
+      "art-45",
+      "Artículo 45. El Contrato de gestión."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title6",
+      "art-46",
+      "Artículo 46. Plan de Acción Anual, informe de actividad"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title9",
+      "art-54",
+      "Artículo 54. Régimen presupuestario y económico-financi"
+    ],
+    [
+      "BOE-A-2026-24906",
+      "title2",
+      "art-8",
+      "Artículo 8. Vocales de la Comisión."
+    ],
+    [
+      "BOE-A-2014-3248",
+      "title2",
+      "art-31",
+      "Artículo 31. Acción Exterior en materia de salud."
+    ],
+    [
+      "BOE-A-1995-27964",
+      "title1",
+      "art-3",
+      "Artículo 3. Financiación de los gastos en Sanidad."
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title2",
+      "art-36",
+      "Artículo 36. Procedimiento de elaboración."
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title2",
+      "art-57",
+      "Artículo 57. Créditos extraordinarios y suplementos de "
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title2",
+      "art-63",
+      "Artículo 63. Competencias de los ministros."
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title4",
+      "art-21",
+      "Artículo 21. Estrategia de erradicación de la violencia"
+    ],
+    [
+      "BOE-A-2003-17157",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y fines."
+    ],
+    [
+      "BOE-A-2003-17157",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title2",
+      "art-15",
+      "Artículo 15. Sistema de identificación y registro anima"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title4",
+      "art-40",
+      "Artículo 40. Conferencia Sectorial de Consumo."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title5",
+      "art-48",
+      "Artículo 48. Calificación y Graduación de las infraccio"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title5",
+      "art-49",
+      "Artículo 49. Sanciones."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-14",
+      "Artículo 14. De las competencias en vigilancia de la sa"
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-16",
+      "Artículo 16. La promoción de la salud."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-18",
+      "Artículo 18. Comunicación en salud pública."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-22",
+      "Artículo 22. La prevención de enfermedades y la promoci"
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-24",
+      "Artículo 24. De la colaboración de otros centros y esta"
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-25",
+      "Artículo 25. Carácter y objetivos de la gestión sanitar"
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-30",
+      "Artículo 30. De la sanidad ambiental."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-31",
+      "Artículo 31. Actuaciones del Ministerio de Sanidad, Pol"
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-36",
+      "Artículo 36. Finalidad de la sanidad exterior."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-37",
+      "Artículo 37. Funciones de sanidad exterior."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-38",
+      "Artículo 38. De las actuaciones en sanidad exterior."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-39",
+      "Artículo 39. Acciones en materia de salud internacional"
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title4",
+      "art-45",
+      "Artículo 45. Creación y composición del Consejo Asesor "
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title4",
+      "art-47",
+      "Artículo 47. Agencia Estatal de Salud Pública."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title6",
+      "art-52",
+      "Artículo 52. La Autoridad Sanitaria estatal."
     ]
   ],
   "salvamento": [
@@ -1951,6 +2413,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-9",
       "Artículo 9. Exenciones."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title3",
+      "art-66",
+      "Artículo 66. Protección civil y emergencias."
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title3",
+      "art-10",
+      "Artículo 10. Exenciones en las operaciones asimiladas a"
     ]
   ],
   "satisfaccion": [
@@ -2307,6 +2781,252 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-97",
       "Artículo 97. Estrategia general de orientación profesio"
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title7",
+      "art-189",
+      "Artículo 189. Asignación del gasto público."
+    ],
+    [
+      "BOE-A-2022-21677",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-8159",
+      "title1",
+      "art-12",
+      "Artículo 12. Régimen aplicable a la actuación de TRAGSA"
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title4",
+      "art-91",
+      "Artículo 91. Funciones del Tesoro Público."
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title4",
+      "art-108",
+      "Artículo 108. Cuentas del Tesoro Público y operaciones "
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title1",
+      "art-4",
+      "Artículo 4. Fuerza mayor y circunstancias excepcionales"
+    ],
+    [
+      "BOE-A-2011-10970",
+      "title4",
+      "art-29",
+      "Artículo 29. Contratos de crédito vinculados. Derechos "
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-18",
+      "Artículo 18. Pasivo de los fondos de titulización."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-39",
+      "Artículo 39. Derechos ejercitables."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title5",
+      "art-51",
+      "Artículo 51. Personas responsables."
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title1",
+      "art-6",
+      "Artículo 6. Gestión de la Tesorería del Estado."
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title5",
+      "art-29-sexies",
+      "Artículo 29 sexies. Allanamiento y desistimiento."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title2",
+      "art-37-quater",
+      "Artículo 37 quater. Solicitud de nombramiento de admini"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title4",
+      "art-166",
+      "Artículo 166. Rehabilitación de contratos de financiaci"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title4",
+      "art-167",
+      "Artículo 167. Rehabilitación de contratos de adquisició"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-211",
+      "Artículo 211. Dación en pago o para pago de los bienes "
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-213",
+      "Artículo 213. Destino del importe obtenido."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-219",
+      "Artículo 219. Regla de la preferencia."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-225",
+      "Artículo 225. Cancelación de cargas."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-245",
+      "Artículo 245. Momento del pago de los créditos contra l"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title8",
+      "art-318",
+      "Artículo 318. Prohibiciones."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title8",
+      "art-323",
+      "Artículo 323. Propuesta de convenio con previsiones par"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title8",
+      "art-383",
+      "Artículo 383. Motivos de oposición."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title10",
+      "art-430",
+      "Artículo 430. Pago de créditos con privilegio especial."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title12",
+      "art-465",
+      "Artículo 465. Causas."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title12",
+      "art-468",
+      "Artículo 468. Presentación del informe final de liquida"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title12",
+      "art-474",
+      "Artículo 474. Presupuesto de la solicitud."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title12",
+      "art-475",
+      "Artículo 475. Oposición a la conclusión."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title12",
+      "art-476",
+      "Artículo 476. Solicitud de continuación del concurso."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title12",
+      "art-477",
+      "Artículo 477. Conclusión por satisfacción a los acreedo"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title12",
+      "art-496",
+      "Artículo 496. Contenido del plan de pagos."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title12",
+      "art-498-bis",
+      "Artículo 498 bis. Impugnación del plan de pagos."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title12",
+      "art-499-ter",
+      "Artículo 499 ter. Revocación de la exoneración en caso "
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title17",
+      "art-596",
+      "Artículo 596. Garantía de terceros."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title18",
+      "art-652",
+      "Artículo 652. Garantías de terceros."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title18",
+      "art-654",
+      "Artículo 654. Impugnación del auto de homologación del "
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title23",
+      "art-707-bis",
+      "Artículo 707 bis. Modificación del plan de liquidación."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title23",
+      "art-710",
+      "Artículo 710. Transmisión de la empresa o de sus unidad"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title23",
+      "art-713",
+      "Artículo 713. Solicitud de nombramiento de un administr"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title23",
+      "art-714",
+      "Artículo 714. Solicitud de nombramiento de un experto p"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title23",
+      "art-720",
+      "Artículo 720. Conclusión del procedimiento especial."
     ]
   ],
   "saneamiento": [
@@ -2477,6 +3197,42 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-5",
       "Artículo 5. Acreditación de las aportaciones a la dotac"
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title3",
+      "art-50",
+      "Artículo 50. Agua."
+    ],
+    [
+      "BOE-A-2021-8447",
+      "title3",
+      "art-7",
+      "Artículo 7. Generación eléctrica en dominio público hid"
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title5",
+      "art-134",
+      "Artículo 134. Seguimiento de la situación de desequilib"
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title6",
+      "art-171",
+      "Artículo 171. Auditoría de contratos-programas y de seg"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title10",
+      "art-116",
+      "Artículo 116. Incompatibilidad de acciones."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title15",
+      "art-578",
+      "Artículo 578. Régimen especial del concurso de acreedor"
     ]
   ],
   "salvaguarda": [
@@ -2635,6 +3391,60 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-31",
       "Artículo 31. Admisión de bienes en concepto de depósito"
+    ],
+    [
+      "BOE-A-2008-978",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios registrales."
+    ],
+    [
+      "BOE-A-2002-22188",
+      "title4",
+      "art-9",
+      "Artículo 9. Límites del consentimiento informado y cons"
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title3",
+      "art-19-ter",
+      "Artículo 19 ter. Registros de personas objetoras de con"
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title1",
+      "art-10",
+      "Artículo 10. Objetivos básicos de la Comunidad Autónoma"
+    ],
+    [
+      "BOE-A-2011-9617",
+      "title4",
+      "art-35",
+      "Artículo 35. Titularidad y carácter patrimonial de los "
+    ],
+    [
+      "BOE-A-1980-15955",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title5",
+      "art-38",
+      "Artículo 38. Régimen de la comunicación de información "
+    ],
+    [
+      "BOE-A-2013-5940",
+      "title2",
+      "art-9",
+      "Artículo 9. Supervisión y control en materia de mercado"
+    ],
+    [
+      "BOE-A-2013-5940",
+      "title4",
+      "art-31",
+      "Artículo 31. Régimen jurídico del personal."
     ]
   ],
   "salvo": [
@@ -4385,6 +5195,60 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-45",
       "Artículo 45. Elaboración y aplicación de los planes de "
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title3",
+      "art-57",
+      "Artículo 57. Medio ambiente, espacios protegidos y sost"
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title3",
+      "art-58",
+      "Artículo 58. Actividad económica."
+    ],
+    [
+      "BOE-A-2020-6621",
+      "title3",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 18/2014, de 15 de oc"
+    ],
+    [
+      "BOE-A-2020-17278",
+      "title9",
+      "art-30",
+      "Artículo 30. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de los productores a partir de"
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-32",
+      "Artículo 32. Incumplimiento de las condiciones de efici"
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-33",
+      "Artículo 33. Incumplimiento de los límites en el consum"
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-33-quater",
+      "Artículo 33 quater. Incumplimiento relativo a la biomas"
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title5",
+      "art-49",
+      "Artículo 49. Cancelación de la inscripción en el regist"
     ]
   ],
   "satisfecho": [
@@ -4735,6 +5599,120 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "articulo-veintinueve",
       "Artículo veintinueve"
+    ],
+    [
+      "BOE-A-2025-8159",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen económico."
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-29-bis",
+      "Artículo 29 bis. Particularidades relativas a las oblig"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-58",
+      "Artículo 58. Cargos por mora."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title11",
+      "art-133",
+      "Artículo 133. Intervención de un tercero."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title12",
+      "art-143",
+      "Artículo 143. Prescripción de la acción."
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title2",
+      "art-14",
+      "Artículo 14. Cuotas participativas."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title4",
+      "art-154",
+      "Artículo 154. Suspensión del derecho de retención."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-211",
+      "Artículo 211. Dación en pago o para pago de los bienes "
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title6",
+      "art-264",
+      "Artículo 264. Reconocimiento en caso de pagos parciales"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title10",
+      "art-438",
+      "Artículo 438. Pago de crédito reconocido en dos o más c"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title12",
+      "art-487",
+      "Artículo 487. Excepción."
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title10",
+      "art-40",
+      "Artículo 40. Obligaciones formales."
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title10",
+      "art-49",
+      "Artículo 49. Deducción de las compensaciones."
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title10",
+      "art-61-quinquies",
+      "Artículo 61 quinquies. Obligaciones formales específica"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-14",
+      "Artículo 14. Gastos de amortización de los rendimientos"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title6",
+      "art-60",
+      "Artículo 60. Procedimiento para la práctica de la deduc"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title7",
+      "art-69",
+      "Artículo 69. Otras obligaciones formales de información"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-91",
+      "Artículo 91. Concepto y clasificación de activos financ"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-108",
+      "Artículo 108. Obligaciones formales del retenedor y del"
     ]
   ],
   "sanitarios": [
@@ -5193,6 +6171,450 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines y beneficiarios."
+    ],
+    [
+      "BOE-A-2026-24909",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-24909",
+      "title2",
+      "art-4",
+      "Artículo 4. Información común obligatoria."
+    ],
+    [
+      "BOE-A-2026-24909",
+      "title2",
+      "art-10",
+      "Artículo 10. Tratamiento de datos."
+    ],
+    [
+      "BOE-A-2002-22188",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-22188",
+      "title1",
+      "art-3",
+      "Artículo 3. Las definiciones legales."
+    ],
+    [
+      "BOE-A-2002-22188",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho a la información epidemiológica."
+    ],
+    [
+      "BOE-A-2002-22188",
+      "title3",
+      "art-7",
+      "Artículo 7. El derecho a la intimidad."
+    ],
+    [
+      "BOE-A-2002-22188",
+      "title4",
+      "art-9",
+      "Artículo 9. Límites del consentimiento informado y cons"
+    ],
+    [
+      "BOE-A-2002-22188",
+      "title4",
+      "art-12",
+      "Artículo 12. Información en el Sistema Nacional de Salu"
+    ],
+    [
+      "BOE-A-2002-22188",
+      "title5",
+      "art-14",
+      "Artículo 14. Definición y archivo de la historia clínic"
+    ],
+    [
+      "BOE-A-2002-22188",
+      "title5",
+      "art-16",
+      "Artículo 16. Usos de la historia clínica."
+    ],
+    [
+      "BOE-A-2002-22188",
+      "title5",
+      "art-17",
+      "Artículo 17. La conservación de la documentación clínic"
+    ],
+    [
+      "BOE-A-2002-22188",
+      "title5",
+      "art-18",
+      "Artículo 18. Derechos de acceso a la historia clínica."
+    ],
+    [
+      "BOE-A-2002-22188",
+      "title5",
+      "art-19",
+      "Artículo 19. Derechos relacionados con la custodia de l"
+    ],
+    [
+      "BOE-A-2002-22188",
+      "title6",
+      "art-23",
+      "Artículo 23. Obligaciones profesionales de información "
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title2",
+      "art-7-quinquies",
+      "Artículo 7 quinquies. Anticoncepción de urgencia."
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title2",
+      "art-10-quinquies",
+      "Artículo 10 quinquies. Campañas institucionales de prev"
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title3",
+      "art-18-bis",
+      "Artículo 18 bis. Medidas para garantizar la información"
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title3",
+      "art-19",
+      "Artículo 19. Medidas para garantizar la prestación sani"
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title4",
+      "art-25",
+      "Artículo 25. Sensibilización e información."
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title4",
+      "art-28",
+      "Artículo 28. Investigación y recogida de datos."
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title4",
+      "art-30",
+      "Artículo 30. Políticas públicas y protocolos."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title1",
+      "art-10",
+      "Artículo 10. Objetivos básicos de la Comunidad Autónoma"
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title2",
+      "art-22",
+      "Artículo 22. Salud."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title3",
+      "art-55",
+      "Artículo 55. Salud, sanidad y farmacia."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title1",
+      "articulo-unico-aprobacion-del-estatuto-de-la-agencia-estatal",
+      "Artículo único. Aprobación del Estatuto de la Agencia e"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica y adscripción orgánica."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title2",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title2",
+      "art-4",
+      "Artículo 4. Eficacia de sus actos y resoluciones."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title3",
+      "art-6",
+      "Artículo 6. Objeto de la Agencia estatal «Agencia Españ"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias de la Agencia estatal «Agencia"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-12",
+      "Artículo 12. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-13",
+      "Artículo 13. Competencias y régimen jurídico del Consej"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-14",
+      "Artículo 14. La Dirección."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-17",
+      "Artículo 17. Órganos de asesoramiento y coordinación."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-22",
+      "Artículo 22. El Comité Técnico del Sistema Español de F"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-24",
+      "Artículo 24. El Comité Técnico de Inspección."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-25",
+      "Artículo 25. El Comité de Coordinación de Servicios Far"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-26",
+      "Artículo 26. El Comité de Productos Sanitarios."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-28",
+      "Artículo 28. El Comité de Partes Interesadas."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-30",
+      "Artículo 30. Estructura administrativa."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-31",
+      "Artículo 31. La Dirección Adjunta."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-36",
+      "Artículo 36. El Departamento de Productos Sanitarios."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-38",
+      "Artículo 38. El Centro Nacional de Certificación de Pro"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-39",
+      "Artículo 39. Independencia, transparencia de las actuac"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-40",
+      "Artículo 40. Red de Personas Expertas."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title5",
+      "art-43",
+      "Artículo 43. Del Personal Directivo."
+    ],
+    [
+      "BOE-A-2014-3248",
+      "title2",
+      "art-29",
+      "Artículo 29. Acción Exterior en materia agraria, alimen"
+    ],
+    [
+      "BOE-A-2014-3248",
+      "title2",
+      "art-31",
+      "Artículo 31. Acción Exterior en materia de salud."
+    ],
+    [
+      "BOE-A-2021-8447",
+      "title5",
+      "art-14",
+      "Artículo 14. Promoción de movilidad sin emisiones."
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title3",
+      "art-60",
+      "Artículo 60. Servicios declarados esenciales."
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title3",
+      "art-16",
+      "Artículo 16. Deber de comunicación cualificado."
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title4",
+      "art-29",
+      "Artículo 29. Situación de violencia de género en el ámb"
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title4",
+      "art-40",
+      "Artículo 40. Actuaciones de los centros y servicios san"
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title4",
+      "art-41",
+      "Artículo 41. Actuaciones por parte de los servicios soc"
+    ],
+    [
+      "BOE-A-2003-17157",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-38",
+      "Artículo 38. Control de los ingresos agrarios."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-53",
+      "Artículo 53. Control de requisitos adicionales sobre el"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title2",
+      "art-21",
+      "Artículo 21. Régimen de comprobación y servicios de ate"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title5",
+      "art-49",
+      "Artículo 49. Sanciones."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-93",
+      "Artículo 93. Excepciones."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title10",
+      "art-114",
+      "Artículo 114. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title12",
+      "art-148",
+      "Artículo 148. Régimen especial de responsabilidad."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title14",
+      "art-153",
+      "Artículo 153. Información precontractual."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title14",
+      "art-163",
+      "Artículo 163. Posibilidad de ponerse en contacto con el"
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title2",
+      "art-9",
+      "Artículo 9. Deber de comunicación."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-21",
+      "Artículo 21. Reconocimientos sanitarios previos."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-22",
+      "Artículo 22. La prevención de enfermedades y la promoci"
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-24",
+      "Artículo 24. De la colaboración de otros centros y esta"
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-26",
+      "Artículo 26. La gestión sanitaria en el Área de Salud."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-33",
+      "Artículo 33. La actuación sanitaria en el ámbito de la "
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-36",
+      "Artículo 36. Finalidad de la sanidad exterior."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-37",
+      "Artículo 37. Funciones de sanidad exterior."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-39",
+      "Artículo 39. Acciones en materia de salud internacional"
     ]
   ],
   "salidas": [
@@ -5291,6 +6713,42 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-99",
       "Artículo 99. Protocolos de actuación y modalidades de p"
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title4",
+      "art-64",
+      "Artículo 64. El Gestor Técnico del Sistema."
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title4",
+      "art-65",
+      "Artículo 65. Normas de gestión técnica del sistema."
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title5",
+      "art-34",
+      "Artículo 34. Obligación de declarar."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title2",
+      "art-12",
+      "Artículo 12. Supervisión y solvencia."
+    ],
+    [
+      "BOE-A-2013-5940",
+      "title2",
+      "art-7",
+      "Artículo 7. Supervisión y control en el sector eléctric"
+    ],
+    [
+      "BOE-A-2013-12529",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-13-1985-de-25-de-may",
+      "Artículo primero. Modificación de la Ley 13/1985, de 25"
     ]
   ],
   "sancionadora": [
@@ -5671,6 +7129,156 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-187",
       "Artículo 187. Ejecución de las sanciones."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title3",
+      "art-63",
+      "Artículo 63. Empleo, relaciones laborales y seguridad s"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias de la Agencia estatal «Agencia"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title3",
+      "art-8",
+      "Artículo 8. Del ejercicio de las potestades."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title9",
+      "art-53",
+      "Artículo 53. Recursos económicos y su gestión."
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title6",
+      "art-115",
+      "Artículo 115. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2024-10239",
+      "title1",
+      "art-7",
+      "Artículo 7. Oficina Española del Cambio Climático."
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title8",
+      "art-60",
+      "Artículo 60. Prescripción de las infracciones y de las "
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title8",
+      "art-61",
+      "Artículo 61. Procedimiento sancionador y medidas cautel"
+    ],
+    [
+      "BOE-A-2011-10970",
+      "title7",
+      "art-34",
+      "Artículo 34. Infracciones y sanciones administrativas."
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title3",
+      "art-32",
+      "Artículo 32. Revocación de la inscripción en el registr"
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-39",
+      "Artículo 39. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title5",
+      "art-85",
+      "Artículo 85. Potestad sancionadora del Banco de España."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title11",
+      "art-122",
+      "Artículo 122. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title5",
+      "art-50",
+      "Artículo 50. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title5",
+      "art-51",
+      "Artículo 51. Personas responsables."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title5",
+      "art-52",
+      "Artículo 52. Prescripción y caducidad."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title5",
+      "art-52-bis",
+      "Artículo 52 bis. Administración competente."
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title3",
+      "art-19",
+      "Artículo 19. Procedimiento sancionador y órganos compet"
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title4",
+      "art-23",
+      "Artículo 23. Régimen sancionador en materia de comercia"
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title4",
+      "art-24",
+      "Artículo 24. Régimen sancionador en determinados ámbito"
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title4",
+      "art-25",
+      "Artículo 25. Régimen sancionador en materia de contrata"
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title4",
+      "art-26",
+      "Artículo 26. Normativa sancionadora en materia de cría "
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title4",
+      "art-27",
+      "Artículo 27. Régimen sancionador en materia de nutrició"
+    ],
+    [
+      "BOE-A-2013-5940",
+      "title4",
+      "art-29",
+      "Artículo 29. Potestad sancionadora."
+    ],
+    [
+      "BOE-A-2007-13411",
+      "title3",
+      "art-18",
+      "Artículo 18. Sanciones administrativas."
     ]
   ],
   "satisfacer": [
@@ -6225,6 +7833,258 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-18",
       "Artículo 18. Competencias de los Secretarios Coordinado"
+    ],
+    [
+      "BOE-A-2025-8159",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen económico."
+    ],
+    [
+      "BOE-A-2020-17278",
+      "title5",
+      "art-20-quater",
+      "Artículo 20 quater. Procedimiento para la activación de"
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title3",
+      "art-52",
+      "Artículo 52. Entidad Central de Almacenamiento."
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title2",
+      "art-27",
+      "Artículo 27. Principios y reglas de gestión presupuesta"
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title2",
+      "art-54",
+      "Artículo 54. Créditos ampliables."
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title2",
+      "art-79",
+      "Artículo 79. Pagos a justificar."
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title6",
+      "art-144",
+      "Artículo 144. Principios de actuación y prerrogativas."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title1",
+      "art-4",
+      "Artículo 4. Fuerza mayor y circunstancias excepcionales"
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title2",
+      "art-14",
+      "Artículo 14. Normas de transparencia en la comercializa"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title8",
+      "art-85",
+      "Artículo 85. Cláusulas abusivas por vincular el contrat"
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title1",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title5",
+      "art-41",
+      "Artículo 41. Modificación del régimen jurídico de las i"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title3",
+      "art-86",
+      "Artículo 86. Reglas de determinación de la retribución."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title4",
+      "art-133",
+      "Artículo 133. Embargo de bienes."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title4",
+      "art-168",
+      "Artículo 168. Rehabilitación de contratos de arrendamie"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-206",
+      "Artículo 206. Excepciones a la prohibición legal de ena"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title10",
+      "art-429",
+      "Artículo 429. Deducción para pagos de créditos contra l"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title10",
+      "art-430",
+      "Artículo 430. Pago de créditos con privilegio especial."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title10",
+      "art-432",
+      "Artículo 432. Pago de créditos con privilegio general."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title11",
+      "art-456",
+      "Artículo 456. Condena a la cobertura del déficit."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title12",
+      "art-465",
+      "Artículo 465. Causas."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title12",
+      "art-473",
+      "Artículo 473. Informe de la administración concursal so"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title12",
+      "art-486",
+      "Artículo 486. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title12",
+      "art-492",
+      "Artículo 492. Efectos de la exoneración sobre obligados"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title12",
+      "art-492-bis",
+      "Artículo 492 bis. Efectos de la exoneración sobre las d"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title12",
+      "art-501",
+      "Artículo 501. Solicitud de exoneración tras la liquidac"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title18",
+      "art-620",
+      "Artículo 620. Resolución de contratos con obligaciones "
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title19",
+      "art-672",
+      "Artículo 672. Nombramiento obligatorio de experto."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title19",
+      "art-673",
+      "Artículo 673. Supuesto especial de nombramiento de expe"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title19",
+      "art-678",
+      "Artículo 678. Sustitución del experto."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title23",
+      "art-706",
+      "Artículo 706. Determinación de los créditos y del inven"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title23",
+      "art-719",
+      "Artículo 719. Informe final de liquidación."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title23",
+      "art-720",
+      "Artículo 720. Conclusión del procedimiento especial."
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 1041/1990, de"
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title10",
+      "art-61-quater-2",
+      "Artículo 61 quaterdecies. Exclusión y efectos."
+    ],
+    [
+      "BOE-A-2013-5940",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones de la Comisión Nacional de los Me"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-41",
+      "Artículo 41. Exención por reinversión en vivienda habit"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-48",
+      "Artículo 48. Precio ofertado."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-83",
+      "Artículo 83. Base para calcular el tipo de retención."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-87",
+      "Artículo 87. Regularización del tipo de retención."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-89",
+      "Artículo 89. Procedimientos especiales en materia de re"
+    ],
+    [
+      "BOE-A-2007-13411",
+      "title2",
+      "art-13",
+      "Artículo 13. Servicios no solicitados."
     ]
   ],
   "sabiendas": [
@@ -6257,6 +8117,42 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-106",
       "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, definiciones y ámbito de aplicación"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title12",
+      "art-146",
+      "Artículo 146. Responsabilidad del proveedor."
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title4",
+      "art-23",
+      "Artículo 23. Régimen sancionador en materia de comercia"
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title4",
+      "art-26",
+      "Artículo 26. Normativa sancionadora en materia de cría "
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title4",
+      "art-27",
+      "Artículo 27. Régimen sancionador en materia de nutrició"
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title4",
+      "art-28",
+      "Artículo 28. Régimen sancionador en relación al registr"
     ]
   ],
   "salido": [
@@ -6283,6 +8179,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title10",
       "art-108",
       "Artículo 108. Infracciones."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title11",
+      "art-443",
+      "Artículo 443. Supuestos especiales."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title11",
+      "art-445-bis",
+      "Artículo 445 bis. Incumplimiento culpable del convenio."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title12",
+      "art-507",
+      "Artículo 507. Inventario y lista de acreedores en caso "
     ]
   ],
   "salvaguardar": [
@@ -6387,6 +8301,72 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-71",
       "Artículo 71. Procedimiento de seguimiento de los título"
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title3",
+      "art-13-bis",
+      "Artículo 13 bis. Edad."
+    ],
+    [
+      "BOE-A-2026-24912",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-1995-27964",
+      "title5",
+      "art-35",
+      "Artículo 35. Actualización de las Tasas."
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title2",
+      "art-25-bis",
+      "Artículo 25 bis. Cesión de los derechos."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-47",
+      "Artículo 47. Cesión de los derechos."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-66",
+      "Artículo 66. Política de renegociación de deudas."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-67",
+      "Artículo 67. Políticas de remuneración."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title7",
+      "art-102",
+      "Artículo 102. No alteración de las obligaciones, derech"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title5",
+      "art-46",
+      "Artículo 46. Principios generales."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title19",
+      "art-672",
+      "Artículo 672. Nombramiento obligatorio de experto."
+    ],
+    [
+      "BOE-A-2013-5940",
+      "title2",
+      "art-11",
+      "Artículo 11. Supervisión y control en el sector ferrovi"
     ]
   ],
   "sancionadas": [
@@ -6599,6 +8579,60 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title10",
       "articulo-setenta-y-seis",
       "Artículo setenta y seis"
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title6",
+      "art-113",
+      "Artículo 113. Sanciones."
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title4",
+      "art-52",
+      "Artículo 52. De la Agencia Española de Protección de Da"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title5",
+      "art-49",
+      "Artículo 49. Sanciones."
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title1",
+      "art-5",
+      "Artículo 5. Flexibilización del régimen aplicable a las"
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title5",
+      "art-36",
+      "Artículo 36. Régimen de los establecimientos de cambio "
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title5",
+      "art-40",
+      "Artículo 40. Potestades de la Comisión Nacional del Mer"
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title5",
+      "art-43",
+      "Artículo 43. Modificación del régimen sancionador de la"
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title7",
+      "art-55",
+      "Artículo 55. Sujetos responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title4",
+      "art-24",
+      "Artículo 24. Régimen sancionador en determinados ámbito"
     ]
   ],
   "salud": [
@@ -7671,6 +9705,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-113",
       "Artículo 113. Requisitos y condiciones de participación"
+    ],
+    [
+      "BOE-A-2011-10970",
+      "title1",
+      "art-5",
+      "Artículo 5. Carácter imperativo de las normas."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title2",
+      "art-11",
+      "Artículo 11. Requisitos de autorización."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title6",
+      "art-94",
+      "Artículo 94. Autorización y requisitos exigibles para s"
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title7",
+      "art-56",
+      "Artículo 56. Infracciones y régimen sancionador."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title12",
+      "art-487",
+      "Artículo 487. Excepción."
     ]
   ],
   "sancionado": [
@@ -7943,6 +10007,96 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-184",
       "Artículo 184. Resolución."
+    ],
+    [
+      "BOE-A-2020-17278",
+      "title9",
+      "art-30",
+      "Artículo 30. Régimen sancionador."
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title6",
+      "art-113",
+      "Artículo 113. Sanciones."
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title6",
+      "art-42",
+      "Artículo 42. Sanciones y contramedidas financieras inte"
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title8",
+      "art-56",
+      "Artículo 56. Sanciones por infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-10970",
+      "title7",
+      "art-34",
+      "Artículo 34. Infracciones y sanciones administrativas."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title5",
+      "art-84",
+      "Artículo 84. Carácter de normas de ordenación y discipl"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title6",
+      "art-98",
+      "Artículo 98. Revocación de la autorización."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title5",
+      "art-47",
+      "Artículo 47. Infracciones en materia de defensa de los "
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title12",
+      "art-487",
+      "Artículo 487. Excepción."
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title3",
+      "art-15",
+      "Artículo 15. Sanciones."
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title4",
+      "art-26",
+      "Artículo 26. Normativa sancionadora en materia de cría "
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title4",
+      "art-27",
+      "Artículo 27. Régimen sancionador en materia de nutrició"
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title4",
+      "art-28",
+      "Artículo 28. Régimen sancionador en relación al registr"
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title10",
+      "art-61-septies-2",
+      "Artículo 61 septiesdecies. Condiciones y requisitos par"
+    ],
+    [
+      "BOE-A-2007-13411",
+      "title3",
+      "art-18",
+      "Artículo 18. Sanciones administrativas."
     ]
   ],
   "sancion": [
@@ -8919,6 +11073,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-10",
       "Artículo 10. Tratamiento y acceso a los datos relativos"
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title3",
+      "art-44",
+      "Artículo 44. Registro de instalaciones de distribución "
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title8",
+      "art-61",
+      "Artículo 61. Procedimiento sancionador y medidas cautel"
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-42",
+      "Artículo 42. Sanciones."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title5",
+      "art-46",
+      "Artículo 46. Principios generales."
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title6",
+      "art-67",
+      "Artículo 67. Competencias sancionadoras de la Agencia d"
     ]
   ],
   "salazon": [
@@ -9001,6 +11185,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title18",
+      "art-623",
+      "Artículo 623. Criterios generales de formación de clase"
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title10",
+      "art-45",
+      "Artículo 45. Actividades que no se considerarán proceso"
     ]
   ],
   "sacrificados": [
@@ -10559,6 +12755,48 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-141",
       "Artículo 141. Prohibiciones."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title1",
+      "art-4",
+      "Artículo 4. Capitalidad y sedes."
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto 2402/1985, de"
+    ],
+    [
+      "BOE-A-2013-5940",
+      "title3",
+      "art-16",
+      "Artículo 16. Funcionamiento del Consejo."
+    ],
+    [
+      "BOE-A-2013-5940",
+      "title3",
+      "art-18",
+      "Artículo 18. Las salas del Consejo."
+    ],
+    [
+      "BOE-A-2013-5940",
+      "title3",
+      "art-21",
+      "Artículo 21. Competencias de pleno y salas."
+    ],
+    [
+      "BOE-A-2013-5940",
+      "title3",
+      "art-26",
+      "Artículo 26. Estatuto Orgánico y Reglamento de funciona"
+    ],
+    [
+      "BOE-A-2013-5940",
+      "title4",
+      "art-36",
+      "Artículo 36. Recursos contra los actos, las decisiones "
     ]
   ],
   "sanitarias": [
@@ -10945,6 +13183,390 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-27",
       "Artículo 27. Integración del principio de igualdad en l"
+    ],
+    [
+      "BOE-A-2026-24909",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-24909",
+      "title2",
+      "art-6",
+      "Artículo 6. Calidad, elaboración y accesibilidad de la "
+    ],
+    [
+      "BOE-A-2026-24909",
+      "title3",
+      "art-13",
+      "Artículo 13. Confidencialidad."
+    ],
+    [
+      "BOE-A-2002-22188",
+      "title1",
+      "art-3",
+      "Artículo 3. Las definiciones legales."
+    ],
+    [
+      "BOE-A-2002-22188",
+      "title4",
+      "art-9",
+      "Artículo 9. Límites del consentimiento informado y cons"
+    ],
+    [
+      "BOE-A-2002-22188",
+      "title5",
+      "art-14",
+      "Artículo 14. Definición y archivo de la historia clínic"
+    ],
+    [
+      "BOE-A-2002-22188",
+      "title5",
+      "art-16",
+      "Artículo 16. Usos de la historia clínica."
+    ],
+    [
+      "BOE-A-2002-22188",
+      "title6",
+      "art-20",
+      "Artículo 20. Informe de alta."
+    ],
+    [
+      "BOE-A-2002-22188",
+      "title6",
+      "art-23",
+      "Artículo 23. Obligaciones profesionales de información "
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivos y garantías generales de actuació"
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title3",
+      "art-16",
+      "Artículo 16. Comité clínico."
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title3",
+      "art-18",
+      "Artículo 18. Garantía del acceso a la prestación."
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title3",
+      "art-19",
+      "Artículo 19. Medidas para garantizar la prestación sani"
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title3",
+      "art-19-bis",
+      "Artículo 19 bis. Objeción de conciencia."
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title3",
+      "art-19-ter",
+      "Artículo 19 ter. Registros de personas objetoras de con"
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title4",
+      "art-28",
+      "Artículo 28. Investigación y recogida de datos."
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title4",
+      "art-29",
+      "Artículo 29. Prevención y formación."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title3",
+      "art-55",
+      "Artículo 55. Salud, sanidad y farmacia."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title3",
+      "art-58",
+      "Artículo 58. Actividad económica."
+    ],
+    [
+      "BOE-A-2026-24912",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios de actuación y confidencialidad."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias de la Agencia estatal «Agencia"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-19",
+      "Artículo 19. El Comité de Seguridad de Medicamentos de "
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-27",
+      "Artículo 27. El Comité de Coordinación del Plan Naciona"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-33",
+      "Artículo 33. El Departamento de Medicamentos de Uso Hum"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-39",
+      "Artículo 39. Independencia, transparencia de las actuac"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-40",
+      "Artículo 40. Red de Personas Expertas."
+    ],
+    [
+      "BOE-A-2011-9617",
+      "title4",
+      "art-36-bis",
+      "Artículo 36 bis. Aplicación del Derecho privado a las t"
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho a la atención integral."
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title4",
+      "art-36",
+      "Artículo 36. Implicación de la Educación Superior en la"
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title4",
+      "art-38",
+      "Artículo 38. Actuaciones en el ámbito sanitario."
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title4",
+      "art-39",
+      "Artículo 39. Comisión frente a la violencia en los niño"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-93",
+      "Artículo 93. Excepciones."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title2",
+      "art-9",
+      "Artículo 9. Deber de comunicación."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title2",
+      "art-10",
+      "Artículo 10. Información pública sobre riesgos para la "
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title2",
+      "art-11",
+      "Artículo 11. Colaboración en salud pública e imparciali"
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-13-bis",
+      "Artículo 13 bis. Articulación de la preparación y respu"
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-14",
+      "Artículo 14. De las competencias en vigilancia de la sa"
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-15",
+      "Artículo 15. Recursos para la salud pública."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-18",
+      "Artículo 18. Comunicación en salud pública."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-19",
+      "Artículo 19. La prevención de problemas de salud."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-20",
+      "Artículo 20. Actuaciones específicas sobre cribados."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-22",
+      "Artículo 22. La prevención de enfermedades y la promoci"
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-23",
+      "Artículo 23. De la colaboración entre los servicios asi"
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-24",
+      "Artículo 24. De la colaboración de otros centros y esta"
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-29",
+      "Artículo 29. Autorización sanitaria y registros."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-30",
+      "Artículo 30. De la sanidad ambiental."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-33",
+      "Artículo 33. La actuación sanitaria en el ámbito de la "
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-35",
+      "Artículo 35. La evaluación del impacto en salud."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-37",
+      "Artículo 37. Funciones de sanidad exterior."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-38",
+      "Artículo 38. De las actuaciones en sanidad exterior."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-39",
+      "Artículo 39. Acciones en materia de salud internacional"
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-41",
+      "Artículo 41. Organización de los sistemas de informació"
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title4",
+      "art-47",
+      "Artículo 47. Agencia Estatal de Salud Pública."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title5",
+      "art-48",
+      "Artículo 48. Principios generales para el ejercicio de "
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title5",
+      "art-50",
+      "Artículo 50. Promoción de la investigación en salud púb"
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title5",
+      "art-51",
+      "Artículo 51. Comunicación de los resultados de la inves"
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title6",
+      "art-52",
+      "Artículo 52. La Autoridad Sanitaria estatal."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title6",
+      "art-53",
+      "Artículo 53. Agentes de la Autoridad Sanitaria estatal."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title7",
+      "art-57",
+      "Artículo 57. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2025-15652",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivo y fines generales."
+    ],
+    [
+      "BOE-A-2025-15652",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligación del suministro de datos."
+    ],
+    [
+      "BOE-A-2024-8194",
+      "title1",
+      "art-11",
+      "Artículo 11. La Dirección General de Política Comercial"
     ]
   ],
   "salvajes": [
@@ -11639,6 +14261,234 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-27",
       "Artículo 27. Integración del principio de igualdad en l"
+    ],
+    [
+      "BOE-A-2026-24909",
+      "title2",
+      "art-5",
+      "Artículo 5. Información de carácter voluntario a petici"
+    ],
+    [
+      "BOE-A-2026-24909",
+      "title3",
+      "art-11",
+      "Artículo 11. Naturaleza y composición del comité clínic"
+    ],
+    [
+      "BOE-A-2026-24909",
+      "title3",
+      "art-12",
+      "Artículo 12. Actuación del comité, régimen de funcionam"
+    ],
+    [
+      "BOE-A-2002-22188",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios básicos."
+    ],
+    [
+      "BOE-A-2002-22188",
+      "title1",
+      "art-3",
+      "Artículo 3. Las definiciones legales."
+    ],
+    [
+      "BOE-A-2002-22188",
+      "title2",
+      "art-5",
+      "Artículo 5. Titular del derecho a la información asiste"
+    ],
+    [
+      "BOE-A-2002-22188",
+      "title5",
+      "art-15",
+      "Artículo 15. Contenido de la historia clínica de cada p"
+    ],
+    [
+      "BOE-A-2002-22188",
+      "title5",
+      "art-16",
+      "Artículo 16. Usos de la historia clínica."
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivos y garantías generales de actuació"
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title2",
+      "art-5-bis",
+      "Artículo 5 bis. La salud sexual como estándar de salud."
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title2",
+      "art-7",
+      "Artículo 7. Atención a la salud sexual."
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title2",
+      "art-7-bis",
+      "Artículo 7 bis. Atención a la salud reproductiva."
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title2",
+      "art-11",
+      "Artículo 11. Elaboración de la Estrategia Estatal de Sa"
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title3",
+      "art-16",
+      "Artículo 16. Comité clínico."
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title3",
+      "art-17",
+      "Artículo 17. Información vinculada a la interrupción vo"
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title3",
+      "art-19",
+      "Artículo 19. Medidas para garantizar la prestación sani"
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title3",
+      "art-19-ter",
+      "Artículo 19 ter. Registros de personas objetoras de con"
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title3",
+      "art-20",
+      "Artículo 20. Protección del derecho a la intimidad, a l"
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title3",
+      "art-22",
+      "Artículo 22. Acceso y cesión de datos de carácter perso"
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title3",
+      "art-55",
+      "Artículo 55. Salud, sanidad y farmacia."
+    ],
+    [
+      "BOE-A-2020-6621",
+      "title4",
+      "art-9",
+      "Artículo 9. Definición temporal de plaza kilómetro."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias de la Agencia estatal «Agencia"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-21",
+      "Artículo 21. El Comité Técnico del Sistema Español de F"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-31",
+      "Artículo 31. La Dirección Adjunta."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-36",
+      "Artículo 36. El Departamento de Productos Sanitarios."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-38",
+      "Artículo 38. El Centro Nacional de Certificación de Pro"
+    ],
+    [
+      "BOE-A-2014-3248",
+      "title2",
+      "art-31",
+      "Artículo 31. Acción Exterior en materia de salud."
+    ],
+    [
+      "BOE-A-2014-3248",
+      "title3",
+      "art-40",
+      "Artículo 40. Grupo de emergencia consular."
+    ],
+    [
+      "BOE-A-2014-3248",
+      "title4",
+      "art-59",
+      "Artículo 59. Del apoyo a las familias."
+    ],
+    [
+      "BOE-A-2011-9617",
+      "title3",
+      "art-22",
+      "Artículo 22. Contrato de acceso de personal investigado"
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title4",
+      "art-93",
+      "Artículo 93. Tarifa de último recurso."
+    ],
+    [
+      "BOE-A-1995-27964",
+      "title7",
+      "art-41",
+      "Artículo 41. Costes de Integración en la Seguridad Soci"
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title2",
+      "art-36",
+      "Artículo 36. Procedimiento de elaboración."
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title2",
+      "art-57",
+      "Artículo 57. Créditos extraordinarios y suplementos de "
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title2",
+      "art-63",
+      "Artículo 63. Competencias de los ministros."
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title4",
+      "art-26",
+      "Artículo 26. Prevención en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title4",
+      "art-38",
+      "Artículo 38. Actuaciones en el ámbito sanitario."
     ]
   ],
   "saldo": [
@@ -11905,6 +14755,204 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-20",
       "Artículo 20. Fondo de Provisión."
+    ],
+    [
+      "BOE-A-2020-6621",
+      "title4",
+      "art-6",
+      "Artículo 6. Destino del superávit de las entidades loca"
+    ],
+    [
+      "BOE-A-2007-16478",
+      "title3",
+      "art-15",
+      "Artículo 15. Corrección de registros de medidas."
+    ],
+    [
+      "BOE-A-2026-24912",
+      "title7",
+      "art-30",
+      "Artículo 30. Fondo de Provisión."
+    ],
+    [
+      "BOE-A-2025-8159",
+      "title1",
+      "art-11",
+      "Artículo 11. Encargos de construcción o explotación de "
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-22",
+      "Artículo 22. Estimación del precio de mercado y ajuste "
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title2",
+      "art-34",
+      "Artículo 34. Ámbito temporal."
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title4",
+      "art-93",
+      "Artículo 93. Información a las Cortes Generales sobre l"
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title4",
+      "art-94",
+      "Artículo 94. Habilitación legal para la creación de Deu"
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title7",
+      "art-45",
+      "Artículo 45. Órganos de apoyo de la Comisión de Prevenc"
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-89",
+      "Artículo 89. Controles administrativos."
+    ],
+    [
+      "BOE-A-2011-10970",
+      "title1",
+      "art-4",
+      "Artículo 4. Aplicación parcial de la Ley."
+    ],
+    [
+      "BOE-A-2011-10970",
+      "title4",
+      "art-19",
+      "Artículo 19. Obligación de información vinculada a los "
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones relativas al régimen de los co"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-36",
+      "Artículo 36. Modificación del tipo deudor del crédito."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-45",
+      "Artículo 45. Contratos de crédito de duración indefinid"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-58",
+      "Artículo 58. Cargos por mora."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title7",
+      "art-104",
+      "Artículo 104. Información al supervisor por parte de la"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title7",
+      "art-108",
+      "Artículo 108. Información al Banco de España sobre la c"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title14",
+      "art-153",
+      "Artículo 153. Información precontractual."
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen jurídico de las garantías constitui"
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title1",
+      "art-8",
+      "Artículo 8. Reforma del régimen jurídico de las Cajas d"
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title2",
+      "art-16",
+      "Artículo 16. Flexibilización del régimen de garantías."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-197",
+      "Artículo 197. Cuentas indistintas."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title6",
+      "art-263",
+      "Artículo 263. Créditos garantizados con un patrimonio a"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title6",
+      "art-273",
+      "Artículo 273. Determinación del valor razonable."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title17",
+      "art-599",
+      "Artículo 599. Especialidades para determinados acuerdos"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title18",
+      "art-619",
+      "Artículo 619. Especialidades para determinados acuerdos"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title18",
+      "art-620",
+      "Artículo 620. Resolución de contratos con obligaciones "
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title9",
+      "art-30",
+      "Artículo 30. Devoluciones al término de cada período de"
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title10",
+      "art-61-3",
+      "Artículo 61 octodecies. Gestión de los pagos a cuenta d"
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title12",
+      "art-71",
+      "Artículo 71. Liquidación del Impuesto. Normas generales"
+    ],
+    [
+      "BOE-A-2013-5940",
+      "title2",
+      "art-7",
+      "Artículo 7. Supervisión y control en el sector eléctric"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-13",
+      "Artículo 13. Gastos deducibles de los rendimientos del "
     ]
   ],
   "satisfechas": [
@@ -12231,6 +15279,216 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-48",
       "Artículo 48. Suministros especiales."
+    ],
+    [
+      "BOE-A-2011-9617",
+      "title4",
+      "art-36-sexies",
+      "Artículo 36 sexies. Compra pública de innovación."
+    ],
+    [
+      "BOE-A-2020-17278",
+      "title3",
+      "art-15",
+      "Artículo 15. Emisión de los permisos de acceso y de con"
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title2",
+      "art-27",
+      "Artículo 27. Principios y reglas de gestión presupuesta"
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title4",
+      "art-108",
+      "Artículo 108. Cuentas del Tesoro Público y operaciones "
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title5",
+      "art-128",
+      "Artículo 128. Contenido de las cuentas anuales de las e"
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title2",
+      "art-24",
+      "Artículo 24. Vencimiento anticipado."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-35",
+      "Artículo 35. Informe anual e informes trimestrales."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-31",
+      "Artículo 31. Forma y contenido del contrato de crédito."
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title1",
+      "art-6",
+      "Artículo 6. Gestión de la Tesorería del Estado."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title23",
+      "art-719",
+      "Artículo 719. Informe final de liquidación."
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title9",
+      "art-27",
+      "Artículo 27. Deducciones de las cuotas soportadas o sat"
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title9",
+      "art-28",
+      "Artículo 28. Opción y solicitudes en materia de deducci"
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title10",
+      "art-38",
+      "Artículo 38. Contenido del régimen simplificado."
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title10",
+      "art-61-quinquies",
+      "Artículo 61 quinquies. Obligaciones formales específica"
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title12",
+      "art-71",
+      "Artículo 71. Liquidación del Impuesto. Normas generales"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title2",
+      "art-2",
+      "Artículo 2. Exención de becas al estudio y de formación"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title2",
+      "art-5",
+      "Artículo 5. Exención de las gratificaciones extraordina"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-10",
+      "Artículo 10. Gastos deducibles por cuotas satisfechas a"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-12",
+      "Artículo 12. Aplicación de la reducción del 30 por cien"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-17",
+      "Artículo 17. Disposición parcial en contratos de seguro"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-18",
+      "Artículo 18. Tributación de la rentabilidad obtenida ha"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-46",
+      "Artículo 46. Rendimientos del trabajo exentos por gasto"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-48",
+      "Artículo 48. Precio ofertado."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-51",
+      "Artículo 51. Excesos de aportaciones a los sistemas de "
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title7",
+      "art-69",
+      "Artículo 69. Otras obligaciones formales de información"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-75",
+      "Artículo 75. Rentas sujetas a retención o ingreso a cue"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-87",
+      "Artículo 87. Regularización del tipo de retención."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-89",
+      "Artículo 89. Procedimientos especiales en materia de re"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-93",
+      "Artículo 93. Base de retención sobre los rendimientos d"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-102",
+      "Artículo 102. Ingresos a cuenta sobre retribuciones en "
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-103",
+      "Artículo 103. Ingresos a cuenta sobre retribuciones en "
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-104",
+      "Artículo 104. Ingresos a cuenta sobre retribuciones en "
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-105",
+      "Artículo 105. Ingresos a cuenta sobre determinadas gana"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-108",
+      "Artículo 108. Obligaciones formales del retenedor y del"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title9",
+      "art-114",
+      "Artículo 114. Contenido del régimen especial de tributa"
     ]
   ],
   "satisfagan": [
@@ -12323,6 +15581,60 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-84",
       "Artículo 84. Colaboración en la acción formativa."
+    ],
+    [
+      "BOE-A-2011-9617",
+      "title4",
+      "art-36-sexies",
+      "Artículo 36 sexies. Compra pública de innovación."
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto 1041/1990, de"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-74",
+      "Artículo 74. Obligación de practicar retenciones e ingr"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-76",
+      "Artículo 76. Obligados a retener o ingresar a cuenta."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-78",
+      "Artículo 78. Nacimiento de la obligación de retener o d"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-80",
+      "Artículo 80. Importe de las retenciones sobre rendimien"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-82",
+      "Artículo 82. Procedimiento general para determinar el i"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-100",
+      "Artículo 100. Importe de las retenciones sobre arrendam"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-108",
+      "Artículo 108. Obligaciones formales del retenedor y del"
     ]
   ],
   "saberes": [
@@ -12573,6 +15885,90 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-46",
       "Artículo 46. Concepto y contenido de los planes de igua"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title5",
+      "art-44",
+      "Artículo 44. Del régimen retributivo."
+    ],
+    [
+      "BOE-A-2011-9617",
+      "title3",
+      "art-23-bis",
+      "Artículo 23 bis. Contrato de actividades científico-téc"
+    ],
+    [
+      "BOE-A-2011-9617",
+      "title3",
+      "art-28",
+      "Artículo 28. Derechos y deberes del personal técnico al"
+    ],
+    [
+      "BOE-A-1995-27964",
+      "title2",
+      "art-4",
+      "Artículo 4. Gastos del personal al servicio del sector "
+    ],
+    [
+      "BOE-A-1995-27964",
+      "title7",
+      "art-39",
+      "Artículo 39. Actualización de las Bases de cotización a"
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title1",
+      "art-10",
+      "Artículo 10. Prerrogativas correspondientes a los derec"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-224",
+      "Artículo 224. Efectos sobre los créditos pendientes de "
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-230",
+      "Artículo 230. Actos no rescindibles."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-243",
+      "Artículo 243. Fondo de Garantía Salarial."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title7",
+      "art-310",
+      "Artículo 310. Sustituciones del acreedor inicial en la "
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title12",
+      "art-489",
+      "Artículo 489. Extensión de la exoneración."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title13",
+      "art-514",
+      "Artículo 514. Condición de parte del Fondo de Garantía "
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title13",
+      "art-541",
+      "Artículo 541. Incidente concursal en materia laboral."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title13",
+      "art-551",
+      "Artículo 551. Recursos en materia laboral."
     ]
   ],
   "salariales": [
@@ -12653,6 +16049,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-46",
       "Artículo 46. Concepto y contenido de los planes de igua"
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-42",
+      "Artículo 42. Reducción de pagos en la ayuda básica a la"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title4",
+      "art-152",
+      "Artículo 152. Suspensión del devengo de intereses."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title7",
+      "art-310",
+      "Artículo 310. Sustituciones del acreedor inicial en la "
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-12",
+      "Artículo 12. Aplicación de la reducción del 30 por cien"
     ]
   ],
   "salarios": [
@@ -12835,6 +16255,84 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-117",
       "Artículo 117. Módulos de concierto."
+    ],
+    [
+      "BOE-A-2011-9617",
+      "title3",
+      "art-23",
+      "Artículo 23. Contrato de investigador/a distinguido/a."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title2",
+      "art-2",
+      "Artículo 2. Presupuesto objetivo."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-224",
+      "Artículo 224. Efectos sobre los créditos pendientes de "
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-242",
+      "Artículo 242. Créditos contra la masa."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-243",
+      "Artículo 243. Fondo de Garantía Salarial."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-245",
+      "Artículo 245. Momento del pago de los créditos contra l"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-250",
+      "Artículo 250. Pago de los créditos contra la masa en ca"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title6",
+      "art-280",
+      "Artículo 280. Créditos con privilegio general."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title7",
+      "art-302",
+      "Artículo 302. Cancelación de garantías."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title12",
+      "art-489",
+      "Artículo 489. Extensión de la exoneración."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title13",
+      "art-514",
+      "Artículo 514. Condición de parte del Fondo de Garantía "
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title18",
+      "art-667",
+      "Artículo 667. Protección frente a acciones rescisorias."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title21",
+      "art-691-quinquies",
+      "Artículo 691 quinquies. Especialidad en caso de solicit"
     ]
   ],
   "salvedad": [
@@ -12909,6 +16407,42 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-18",
       "Artículo 18. Definición del régimen retributivo adicion"
+    ],
+    [
+      "BOE-A-1995-27964",
+      "title3",
+      "art-6",
+      "Artículo 6. Actualización de pensiones y otras prestaci"
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title1",
+      "art-25",
+      "Artículo 25. Prescripción de las obligaciones."
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title2",
+      "art-74",
+      "Artículo 74. Competencias en materia de gestión de gast"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title5",
+      "art-85",
+      "Artículo 85. Potestad sancionadora del Banco de España."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title11",
+      "art-122",
+      "Artículo 122. Disposiciones generales."
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title12",
+      "art-71",
+      "Artículo 71. Liquidación del Impuesto. Normas generales"
     ]
   ],
   "salario": [
@@ -13241,6 +16775,54 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-77",
       "Artículo 77. Categorías."
+    ],
+    [
+      "BOE-A-2011-9617",
+      "title3",
+      "art-14",
+      "Artículo 14. Derechos del personal investigador."
+    ],
+    [
+      "BOE-A-2011-9617",
+      "title3",
+      "art-21",
+      "Artículo 21. Contrato predoctoral."
+    ],
+    [
+      "BOE-A-1995-27964",
+      "title5",
+      "art-17",
+      "Artículo 17. Deducciones."
+    ],
+    [
+      "BOE-A-1995-27964",
+      "title7",
+      "art-39",
+      "Artículo 39. Actualización de las Bases de cotización a"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-242",
+      "Artículo 242. Créditos contra la masa."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-250",
+      "Artículo 250. Pago de los créditos contra la masa en ca"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title6",
+      "art-280",
+      "Artículo 280. Créditos con privilegio general."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title12",
+      "art-489",
+      "Artículo 489. Extensión de la exoneración."
     ]
   ],
   "sancionable": [
@@ -13419,6 +17001,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-6",
       "Artículo 6. Objetivos."
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title9",
+      "art-27",
+      "Artículo 27. Deducciones de las cuotas soportadas o sat"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-77",
+      "Artículo 77. Importe de la retención o ingreso a cuenta"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-85",
+      "Artículo 85. Cuota de retención."
     ]
   ],
   "satisfecha": [
@@ -13547,6 +17147,102 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title24",
       "art-815",
       "Artículo 815. Admisión de la petición y requerimiento d"
+    ],
+    [
+      "BOE-A-2025-8159",
+      "title1",
+      "art-11",
+      "Artículo 11. Encargos de construcción o explotación de "
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-29-bis",
+      "Artículo 29 bis. Particularidades relativas a las oblig"
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-68",
+      "Artículo 68. Contenido del informe de control."
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen jurídico de las garantías constitui"
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title1",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title3",
+      "art-87",
+      "Artículo 87. Cuantía de la retribución y vencimiento de"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-195",
+      "Artículo 195. Presunción de donaciones."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-211",
+      "Artículo 211. Dación en pago o para pago de los bienes "
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-213",
+      "Artículo 213. Destino del importe obtenido."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-214",
+      "Artículo 214. Bienes y derechos incluidos en establecim"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title9",
+      "art-426",
+      "Artículo 426. De la liberación de las cantidades consig"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title10",
+      "art-430",
+      "Artículo 430. Pago de créditos con privilegio especial."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title12",
+      "art-492-bis",
+      "Artículo 492 bis. Efectos de la exoneración sobre las d"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title23",
+      "art-714",
+      "Artículo 714. Solicitud de nombramiento de un experto p"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-89",
+      "Artículo 89. Procedimientos especiales en materia de re"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-93",
+      "Artículo 93. Base de retención sobre los rendimientos d"
     ]
   ],
   "satisfechos": [
@@ -13675,6 +17371,102 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-39",
       "Artículo 39. Procedimiento y criterios de liquidación."
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title3",
+      "art-27",
+      "Artículo 27. Criterios generales aplicables a las acome"
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title2",
+      "art-78",
+      "Artículo 78. Anticipos de caja fija y fondos de maniobr"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-224",
+      "Artículo 224. Efectos sobre los créditos pendientes de "
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title8",
+      "art-401-bis",
+      "Artículo 401 bis. De la modificación del convenio."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title10",
+      "art-433",
+      "Artículo 433. Pago de créditos ordinarios."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title10",
+      "art-435",
+      "Artículo 435. Pago de los créditos subordinados."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title12",
+      "art-493-ter",
+      "Artículo 493 ter. Efectos de la revocación de la conces"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title12",
+      "art-496",
+      "Artículo 496. Contenido del plan de pagos."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title18",
+      "art-616-bis",
+      "Artículo 616 bis. Créditos de Derecho público."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title26",
+      "art-743",
+      "Artículo 743. Administrador o representante extranjero."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-14",
+      "Artículo 14. Gastos de amortización de los rendimientos"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-75",
+      "Artículo 75. Rentas sujetas a retención o ingreso a cue"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-95",
+      "Artículo 95. Importe de las retenciones sobre rendimien"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-101",
+      "Artículo 101. Importe de las retenciones sobre derechos"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-105",
+      "Artículo 105. Ingresos a cuenta sobre determinadas gana"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-108",
+      "Artículo 108. Obligaciones formales del retenedor y del"
     ]
   ],
   "sabado": [
@@ -13695,6 +17487,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-44",
       "Artículo 44. Condiciones de facturación de peajes y car"
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title3",
+      "art-54",
+      "Artículo 54. Período de pago de los contratos de sumini"
     ]
   ],
   "sancionadores": [
@@ -13913,6 +17711,126 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-8",
       "Artículo 8. Dirección General de Deportes."
+    ],
+    [
+      "BOE-A-2020-6621",
+      "title3",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 18/2014, de 15 de oc"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title3",
+      "art-8",
+      "Artículo 8. Del ejercicio de las potestades."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-32",
+      "Artículo 32. La Secretaría General."
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title3",
+      "art-52",
+      "Artículo 52. Entidad Central de Almacenamiento."
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title6",
+      "art-115",
+      "Artículo 115. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title4",
+      "art-115",
+      "Artículo 115. Inspecciones."
+    ],
+    [
+      "BOE-A-2024-10239",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Política Energética y "
+    ],
+    [
+      "BOE-A-2024-10239",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de Planificación y Coordi"
+    ],
+    [
+      "BOE-A-2024-10239",
+      "title1",
+      "art-7",
+      "Artículo 7. Oficina Española del Cambio Climático."
+    ],
+    [
+      "BOE-A-2024-10239",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General de Biodiversidad, Bosque"
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title7",
+      "art-45",
+      "Artículo 45. Órganos de apoyo de la Comisión de Prevenc"
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title8",
+      "art-61",
+      "Artículo 61. Procedimiento sancionador y medidas cautel"
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title6",
+      "art-94",
+      "Artículo 94. Modificación de la Ley 24/1988, de 28 de j"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title5",
+      "art-52-bis",
+      "Artículo 52 bis. Administración competente."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title7",
+      "art-55",
+      "Artículo 55. Sujetos responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title7",
+      "art-61",
+      "Artículo 61. Órganos competentes para imponer sanciones"
+    ],
+    [
+      "BOE-A-2024-8194",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General del Tesoro y Política Fin"
+    ],
+    [
+      "BOE-A-2013-5940",
+      "title3",
+      "art-20",
+      "Artículo 20. Funciones del Consejo de la Comisión Nacio"
+    ],
+    [
+      "BOE-A-2013-5940",
+      "title3",
+      "art-26",
+      "Artículo 26. Estatuto Orgánico y Reglamento de funciona"
+    ],
+    [
+      "BOE-A-2013-5940",
+      "title5",
+      "art-37",
+      "Artículo 37. Publicidad de las actuaciones."
     ]
   ],
   "satisfacerse": [
@@ -14011,6 +17929,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-34",
       "Artículo 34. Cuenta del procurador."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title5",
+      "art-51",
+      "Artículo 51. Personas responsables."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-236",
+      "Artículo 236. Régimen del derecho a la contraprestación"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title12",
+      "art-498-bis",
+      "Artículo 498 bis. Impugnación del plan de pagos."
     ]
   ],
   "sancionarse": [
@@ -14043,6 +17979,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title10",
       "art-71",
       "Artículo 71. Concurrencia de responsabilidades."
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title8",
+      "art-62",
+      "Artículo 62. Concurrencia de sanciones y vinculación co"
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title7",
+      "art-56",
+      "Artículo 56. Infracciones y régimen sancionador."
     ]
   ],
   "satisfactoria": [
@@ -14245,6 +18193,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-12",
       "Artículo 12. Suspensión."
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title4",
+      "art-47",
+      "Artículo 47. Sanciones."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title11",
+      "art-130",
+      "Artículo 130. Sanciones."
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title4",
+      "art-23",
+      "Artículo 23. Régimen sancionador en materia de comercia"
     ]
   ],
   "sancionaran": [
@@ -14361,6 +18327,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title10",
       "art-109",
       "Artículo 109. Sanciones."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title5",
+      "art-52-bis",
+      "Artículo 52 bis. Administración competente."
     ]
   ],
   "sanguesa": [
@@ -14413,6 +18385,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-111",
       "Artículo 111. Objeto."
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title4",
+      "art-67",
+      "Artículo 67. Objeto."
     ]
   ],
   "sanitario": [
@@ -14679,6 +18657,258 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-32",
       "Artículo 32. Personal docente, formador, orientador y p"
+    ],
+    [
+      "BOE-A-2026-24909",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-24909",
+      "title2",
+      "art-4",
+      "Artículo 4. Información común obligatoria."
+    ],
+    [
+      "BOE-A-2002-22188",
+      "title1",
+      "art-3",
+      "Artículo 3. Las definiciones legales."
+    ],
+    [
+      "BOE-A-2002-22188",
+      "title4",
+      "art-9",
+      "Artículo 9. Límites del consentimiento informado y cons"
+    ],
+    [
+      "BOE-A-2002-22188",
+      "title4",
+      "art-11",
+      "Artículo 11. Instrucciones previas."
+    ],
+    [
+      "BOE-A-2002-22188",
+      "title5",
+      "art-16",
+      "Artículo 16. Usos de la historia clínica."
+    ],
+    [
+      "BOE-A-2002-22188",
+      "title5",
+      "art-17",
+      "Artículo 17. La conservación de la documentación clínic"
+    ],
+    [
+      "BOE-A-2002-22188",
+      "title6",
+      "art-20",
+      "Artículo 20. Informe de alta."
+    ],
+    [
+      "BOE-A-2002-22188",
+      "title6",
+      "art-21",
+      "Artículo 21. El alta del paciente."
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title3",
+      "art-13",
+      "Artículo 13. Requisitos comunes."
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title3",
+      "art-17",
+      "Artículo 17. Información vinculada a la interrupción vo"
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title3",
+      "art-19",
+      "Artículo 19. Medidas para garantizar la prestación sani"
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title3",
+      "art-19-bis",
+      "Artículo 19 bis. Objeción de conciencia."
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title3",
+      "art-20",
+      "Artículo 20. Protección del derecho a la intimidad, a l"
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title3",
+      "art-22",
+      "Artículo 22. Acceso y cesión de datos de carácter perso"
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title4",
+      "art-30",
+      "Artículo 30. Políticas públicas y protocolos."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title2",
+      "art-19",
+      "Artículo 19. Mayores."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title2",
+      "art-22",
+      "Artículo 22. Salud."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title3",
+      "art-55",
+      "Artículo 55. Salud, sanidad y farmacia."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias de la Agencia estatal «Agencia"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-23",
+      "Artículo 23. El Comité de Disponibilidad de Medicamento"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-28",
+      "Artículo 28. El Comité de Partes Interesadas."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-33",
+      "Artículo 33. El Departamento de Medicamentos de Uso Hum"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-36",
+      "Artículo 36. El Departamento de Productos Sanitarios."
+    ],
+    [
+      "BOE-A-2011-9617",
+      "title4",
+      "art-36-quinquies",
+      "Artículo 36 quinquies. Mecanismos de evaluación de las "
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho a la atención integral."
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title4",
+      "art-21",
+      "Artículo 21. Estrategia de erradicación de la violencia"
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title4",
+      "art-23",
+      "Artículo 23. De la prevención."
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title4",
+      "art-34",
+      "Artículo 34. Protocolos de actuación."
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title4",
+      "art-38",
+      "Artículo 38. Actuaciones en el ámbito sanitario."
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title4",
+      "art-39",
+      "Artículo 39. Comisión frente a la violencia en los niño"
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title4",
+      "art-41",
+      "Artículo 41. Actuaciones por parte de los servicios soc"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-93",
+      "Artículo 93. Excepciones."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title10",
+      "art-114",
+      "Artículo 114. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title1",
+      "art-3",
+      "Artículo 3. De los principios generales de acción en sa"
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-14",
+      "Artículo 14. De las competencias en vigilancia de la sa"
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-16",
+      "Artículo 16. La promoción de la salud."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-19",
+      "Artículo 19. La prevención de problemas de salud."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-39",
+      "Artículo 39. Acciones en materia de salud internacional"
+    ],
+    [
+      "BOE-A-2025-15652",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligación del suministro de datos."
+    ],
+    [
+      "BOE-A-2024-8194",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General de Política Económica."
     ]
   ],
   "satisfaran": [
@@ -14699,6 +18929,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-114",
       "Artículo 114. Canon de regulación y tarifa de utilizaci"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-250",
+      "Artículo 250. Pago de los créditos contra la masa en ca"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title8",
+      "art-332",
+      "Artículo 332. El plan de viabilidad."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title23",
+      "art-720",
+      "Artículo 720. Conclusión del procedimiento especial."
     ]
   ],
   "satisfactorio": [
@@ -14881,6 +19129,48 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-6",
       "Artículo 6. Régimen del Consejo General."
+    ],
+    [
+      "BOE-A-2026-24912",
+      "title4",
+      "art-9",
+      "Artículo 9. Nombramiento y régimen de los miembros del "
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-88",
+      "Artículo 88. Controles de las operaciones de cosecha en"
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title2",
+      "art-18",
+      "Artículo 18. Política de remuneración."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title6",
+      "art-94",
+      "Artículo 94. Modificación de la Ley 24/1988, de 28 de j"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title5",
+      "art-87",
+      "Artículo 87. Infracciones."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title11",
+      "art-124",
+      "Artículo 124. Infracciones."
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title5",
+      "art-36",
+      "Artículo 36. Régimen de los establecimientos de cambio "
     ]
   ],
   "saldos": [
@@ -14985,6 +19275,96 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-32",
       "Artículo 32. Destino de rentas e ingresos."
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-22",
+      "Artículo 22. Estimación del precio de mercado y ajuste "
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title3",
+      "art-88",
+      "Artículo 88. Liquidaciones definitivas."
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title6",
+      "art-43",
+      "Artículo 43. Fichero de Titularidades Financieras."
+    ],
+    [
+      "BOE-A-2011-10970",
+      "title2",
+      "art-10",
+      "Artículo 10. Información previa al contrato."
+    ],
+    [
+      "BOE-A-2011-10970",
+      "title2",
+      "art-12",
+      "Artículo 12. Información previa a determinados contrato"
+    ],
+    [
+      "BOE-A-2011-10970",
+      "title4",
+      "art-16",
+      "Artículo 16. Forma y contenido de los contratos."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones relativas al régimen de los co"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-25",
+      "Artículo 25. Deber de suministro de la información prec"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-31",
+      "Artículo 31. Forma y contenido del contrato de crédito."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-58",
+      "Artículo 58. Cargos por mora."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-76",
+      "Artículo 76. Incumplimiento de las obligaciones de eval"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title6",
+      "art-96",
+      "Artículo 96. Capacidad para recibir y mantener fondos."
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title5",
+      "art-56",
+      "Artículo 56. Revisión de la actividad de depósito y adm"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title3",
+      "art-91",
+      "Artículo 91. Constitución, gestión y funcionamiento de "
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-13",
+      "Artículo 13. Gastos deducibles de los rendimientos del "
     ]
   ],
   "salvedades": [
@@ -15065,6 +19445,54 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-51",
       "Artículo 51. Organización."
+    ],
+    [
+      "BOE-A-1995-27964",
+      "title3",
+      "art-6",
+      "Artículo 6. Actualización de pensiones y otras prestaci"
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title2",
+      "art-49",
+      "Artículo 49. Temporalidad de los créditos."
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title5",
+      "art-131",
+      "Artículo 131. Formación y remisión de la Cuenta General"
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title6",
+      "art-166",
+      "Artículo 166. Informes de auditoría."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-17",
+      "Artículo 17. Transmisión de activos."
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title1",
+      "art-8",
+      "Artículo 8. Reforma del régimen jurídico de las Cajas d"
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title5",
+      "art-38",
+      "Artículo 38. Régimen de la comunicación de información "
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title11",
+      "art-62",
+      "Artículo 62. Libros registros del Impuesto sobre el Val"
     ]
   ],
   "satisfacerlas": [
@@ -15117,6 +19545,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-29",
       "Artículo 29. Modificación de los Estatutos."
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title3",
+      "art-33",
+      "Artículo 33. Instalaciones receptoras."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title2",
+      "art-21",
+      "Artículo 21. Régimen de comprobación y servicios de ate"
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title5",
+      "art-29",
+      "Artículo 29. Departamento de atención a la clientela y "
     ]
   ],
   "satisface": [
@@ -15149,6 +19595,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title6",
+      "art-142",
+      "Artículo 142. Objetivos del control."
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title10",
+      "art-61-bis",
+      "Artículo 61 bis. Información censal y definición de vin"
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title10",
+      "art-61-decies",
+      "Artículo 61 decies. Obligaciones registrales específica"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-76",
+      "Artículo 76. Obligados a retener o ingresar a cuenta."
     ]
   ],
   "sangre": [
@@ -15225,6 +19695,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-64-octies",
       "Artículo 64 octies. Exenciones."
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias de las autoridades reguladoras"
     ]
   ],
   "sake": [
@@ -15353,6 +19829,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-9",
       "Artículo 9. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title7",
+      "art-48",
+      "Artículo 48. Régimen de colaboración."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title5",
+      "art-46",
+      "Artículo 46. Principios generales."
     ]
   ],
   "satisfara": [
@@ -15367,6 +19855,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title4",
+      "art-124",
+      "Artículo 124. Deber de alimentos."
     ]
   ],
   "sano": [
@@ -15509,6 +20003,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-189",
       "Artículo 189. Cancelación de la anotación de las sancio"
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title4",
+      "art-24",
+      "Artículo 24. Responsabilidad institucional."
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias de las autoridades reguladoras"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title9",
+      "art-114",
+      "Artículo 114. Supervisión de los administradores de cré"
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen del intercambio de información con "
     ]
   ],
   "sabados": [
@@ -15553,6 +20071,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-101",
       "Artículo 101. Continuidad del suministro."
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title11",
+      "art-69-bis",
+      "Artículo 69 bis. Plazos para la remisión electrónica de"
     ]
   ],
   "sancione": [
@@ -15641,6 +20165,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-4",
       "Artículo 4. Clasificación de modalidades de autoconsumo"
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title3",
+      "art-40",
+      "Artículo 40. Resolución de los contratos de suministro."
     ]
   ],
   "salientes": [
@@ -15693,6 +20223,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-28-bis",
       "Artículo 28 bis. El Comité de Productos Sanitarios."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title7",
+      "art-189",
+      "Artículo 189. Asignación del gasto público."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-26",
+      "Artículo 26. El Comité de Productos Sanitarios."
+    ],
+    [
+      "BOE-A-2014-3248",
+      "title2",
+      "art-23",
+      "Artículo 23. Acción Exterior en materia de emigración e"
+    ],
+    [
+      "BOE-A-2024-10239",
+      "title1",
+      "art-11",
+      "Artículo 11. Secretaría General para el Reto Demográfic"
+    ],
+    [
+      "BOE-A-1980-15955",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "salubridad": [
@@ -15747,6 +20307,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-96",
       "Artículo 96"
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title8",
+      "art-60",
+      "Artículo 60. Prescripción de las infracciones y de las "
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title5",
+      "art-46",
+      "Artículo 46. Principios generales."
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title3",
+      "art-11",
+      "Artículo 11. Concepto de infracción."
     ]
   ],
   "salvado": [
@@ -15767,6 +20345,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-179",
       "Artículo 179. Principio de responsabilidad en materia d"
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title7",
+      "art-179",
+      "Artículo 179. Responsabilidad de los interventores y or"
     ]
   ],
   "saneen": [
@@ -15827,6 +20411,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-127",
       "Artículo 127. Competencias del Consejo Escolar."
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title2",
+      "art-7-bis",
+      "Artículo 7 bis. Atención a la salud reproductiva."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title2",
+      "art-28",
+      "Artículo 28. Medio ambiente."
+    ],
+    [
+      "BOE-A-2021-8447",
+      "title8",
+      "art-31",
+      "Artículo 31. Contratación pública."
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title4",
+      "art-35",
+      "Artículo 35. Coordinador o Coordinadora de bienestar y "
     ]
   ],
   "saludables": [
@@ -15889,6 +20497,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-66",
       "Artículo 66. Objetivos y principios."
+    ],
+    [
+      "BOE-A-2021-8447",
+      "title5",
+      "art-14",
+      "Artículo 14. Promoción de movilidad sin emisiones."
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title4",
+      "art-30",
+      "Artículo 30. Principios."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title1",
+      "art-3",
+      "Artículo 3. De los principios generales de acción en sa"
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-33",
+      "Artículo 33. La actuación sanitaria en el ámbito de la "
     ]
   ],
   "satelite": [
@@ -15897,6 +20529,54 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-11",
       "Artículo 11. Dirección General de Estrategias de Movili"
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title2",
+      "art-8",
+      "Artículo 8. Instalaciones de distribución."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title1",
+      "art-7",
+      "Artículo 7. Contribución al objetivo transversal de sim"
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title2",
+      "art-27",
+      "Artículo 27. Evaluación de la calidad de la declaración"
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title2",
+      "art-28",
+      "Artículo 28. Evaluación de la calidad del Sistema de mo"
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title2",
+      "art-29",
+      "Artículo 29. Adquisición de imágenes de satélite."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title2",
+      "art-30",
+      "Artículo 30. Evaluación de la calidad de los indicadore"
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-94",
+      "Artículo 94. Controles específicos adicionales relativo"
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title4",
+      "art-137",
+      "Artículo 137. Colaboración entre Administraciones Públi"
     ]
   ],
   "sancionen": [
@@ -15989,6 +20669,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-81",
       "Artículo 81"
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title5",
+      "art-38",
+      "Artículo 38. Régimen de la comunicación de información "
     ]
   ],
   "santos": [
@@ -16155,6 +20841,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-194",
+      "Artículo 194. Derechos de adquisición del cónyuge del c"
     ]
   ],
   "sacas": [
@@ -16197,6 +20889,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-35",
       "Artículo 35. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-235",
+      "Artículo 235. Efectos de la rescisión."
     ]
   ],
   "salen": [
@@ -16589,6 +21287,174 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-83",
       "Artículo 83. Deberes."
+    ]
+  ],
+  "salvando": [
+    [
+      "BOE-A-2002-22188",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho a la información asistencial."
+    ]
+  ],
+  "sanitariamente": [
+    [
+      "BOE-A-2007-5825",
+      "title2",
+      "art-22",
+      "Artículo 22. Salud."
+    ]
+  ],
+  "satisfacen": [
+    [
+      "BOE-A-2020-7439",
+      "title2",
+      "art-8",
+      "Artículo 8. Evaluación de la significatividad de los mó"
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-14",
+      "Artículo 14. Criterios para la aplicación del régimen r"
+    ]
+  ],
+  "salvadas": [
+    [
+      "BOE-A-2011-9617",
+      "title3",
+      "art-12",
+      "Artículo 12. Ámbito de aplicación."
+    ]
+  ],
+  "satelites": [
+    [
+      "BOE-A-1998-23284",
+      "title4",
+      "art-73",
+      "Artículo 73. Autorización de instalaciones de distribuc"
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title2",
+      "art-22",
+      "Artículo 22. Definición y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title2",
+      "art-28",
+      "Artículo 28. Evaluación de la calidad del Sistema de mo"
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-56",
+      "Artículo 56. Controles por monitorización."
+    ]
+  ],
+  "saturadas": [
+    [
+      "BOE-A-2002-25421",
+      "title2",
+      "art-12",
+      "Artículo 12. Conexión del distribuidor con las redes de"
+    ]
+  ],
+  "sargento": [
+    [
+      "BOE-A-1995-27964",
+      "title2",
+      "art-5",
+      "Artículo 5. Reclasificación de Personal de las Fuerzas "
+    ]
+  ],
+  "sat": [
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-38",
+      "Artículo 38. Control de los ingresos agrarios."
+    ]
+  ],
+  "saldra": [
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-54",
+      "Artículo 54. Control de requisitos adicionales sobre el"
+    ]
+  ],
+  "satelitales": [
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-56",
+      "Artículo 56. Controles por monitorización."
+    ]
+  ],
+  "sancionarlas": [
+    [
+      "BOE-A-2019-3814",
+      "title3",
+      "art-34",
+      "Artículo 34. Supervisión de la actuación a través de su"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title4",
+      "art-79",
+      "Artículo 79. Supervisión de la actuación de los prestam"
+    ]
+  ],
+  "sareb": [
+    [
+      "BOE-A-2026-24702",
+      "title1",
+      "art-92",
+      "Artículo 92. Exclusiones al ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-8194",
+      "title1",
+      "art-3",
+      "Artículo 3. Secretaría General del Tesoro y Financiació"
+    ]
+  ],
+  "salutogenico": [
+    [
+      "BOE-A-2025-15652",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivo y fines generales."
+    ]
+  ],
+  "salieron": [
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-235",
+      "Artículo 235. Efectos de la rescisión."
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title3",
+      "art-18",
+      "Artículo 18. Reimportaciones de bienes exentas del Impu"
+    ]
+  ],
+  "salvarse": [
+    [
+      "BOE-A-1992-28925",
+      "title11",
+      "art-68",
+      "Artículo 68. Requisitos formales."
     ]
   ]
 };

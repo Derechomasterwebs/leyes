@@ -19,6 +19,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title2",
       "art-4",
       "Artículo 4. Conceptos y definiciones."
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title5",
+      "art-107",
+      "Artículo 107. Servidumbres y autorizaciones de paso."
     ]
   ],
   "olvido": [
@@ -27,6 +33,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-8",
       "Artículo 8. Información."
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title2",
+      "art-9",
+      "Artículo 9. Formación sobre salud sexual y reproductiva"
     ]
   ],
   "olite": [
@@ -91,6 +103,18 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title3",
       "art-7-bis",
       "Artículo 7 bis. Funciones del Comité Ejecutivo del Depo"
+    ],
+    [
+      "BOE-A-2014-3248",
+      "title2",
+      "art-27",
+      "Artículo 27. Acción Exterior en materia de deporte."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title2",
+      "art-4",
+      "Artículo 4. Exención de las ayudas a los deportistas de"
     ]
   ],
   "oleaginosos": [
@@ -107,6 +131,18 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title8",
       "art-91",
       "Artículo 91. Tipos impositivos reducidos."
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title4",
+      "art-23",
+      "Artículo 23. Régimen sancionador en materia de comercia"
     ]
   ],
   "oleaginosas": [
@@ -115,6 +151,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-53",
+      "Artículo 53. Control de requisitos adicionales sobre el"
     ]
   ],
   "olimpicas": [
@@ -155,6 +197,18 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title4",
       "art-17",
       "Art. 17."
+    ],
+    [
+      "BOE-A-2014-3248",
+      "title2",
+      "art-27",
+      "Artículo 27. Acción Exterior en materia de deporte."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title2",
+      "art-4",
+      "Artículo 4. Exención de las ayudas a los deportistas de"
     ]
   ],
   "olimpiadas": [
@@ -183,6 +237,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title2",
       "art-5",
       "Artículo 5. Régimen de los ingredientes y aditivos."
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title3",
+      "art-64",
+      "Artículo 64. Odorización del gas natural."
     ]
   ],
   "olimpica": [
@@ -205,6 +265,46 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-7",
       "Artículo 7. Protección de la salud humana y el medio am"
+    ]
+  ],
+  "olas": [
+    [
+      "BOE-A-2014-6123",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ]
+  ],
+  "oleoducto": [
+    [
+      "BOE-A-1998-23284",
+      "title5",
+      "art-103",
+      "Artículo 103. Declaración de utilidad pública."
+    ]
+  ],
+  "olfato": [
+    [
+      "BOE-A-2002-25421",
+      "title3",
+      "art-64",
+      "Artículo 64. Odorización del gas natural."
+    ]
+  ],
+  "olografa": [
+    [
+      "BOE-A-2020-4859",
+      "title8",
+      "art-355",
+      "Artículo 355. Formas de adhesión y de oposición."
+    ]
+  ],
+  "oleicolas": [
+    [
+      "BOE-A-2022-22127",
+      "title4",
+      "art-23",
+      "Artículo 23. Régimen sancionador en materia de comercia"
     ]
   ]
 };

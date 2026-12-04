@@ -391,6 +391,150 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title3",
       "art-15",
       "Artículo 15. Declaración responsable relativa a las com"
+    ],
+    [
+      "BOE-A-2022-21677",
+      "title3",
+      "art-9",
+      "Artículo 9. Modalidades de evaluación según su contenid"
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title5",
+      "art-49",
+      "Artículo 49. Cancelación de la inscripción en el regist"
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title6",
+      "art-109",
+      "Artículo 109. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title6",
+      "art-110",
+      "Artículo 110. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title3",
+      "art-62",
+      "Artículo 62. Fraudes."
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title6",
+      "art-156",
+      "Artículo 156. Omisión de fiscalización."
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title6",
+      "art-58",
+      "Artículo 58. Consecuencias de la existencia de antecede"
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title3",
+      "art-21",
+      "Artículo 21. Colaboración con la Comisión de Prevención"
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title5",
+      "art-34",
+      "Artículo 34. Obligación de declarar."
+    ],
+    [
+      "BOE-A-2022-23049",
+      "title2",
+      "art-14",
+      "Artículo 14. Aplicación de penalizaciones."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-43",
+      "Artículo 43. Declaración completa de superficies."
+    ],
+    [
+      "BOE-A-2011-10970",
+      "title4",
+      "art-21",
+      "Artículo 21. Penalización por falta de forma y por omis"
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title3",
+      "art-33",
+      "Artículo 33. Supervisión de los intermediarios de crédi"
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title3",
+      "art-38",
+      "Artículo 38. Responsabilidades de los intermediarios de"
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-39",
+      "Artículo 39. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-40",
+      "Artículo 40. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title2",
+      "art-19",
+      "Artículo 19. Principio general y prácticas comerciales."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title5",
+      "art-48",
+      "Artículo 48. Calificación y Graduación de las infraccio"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title7",
+      "art-65",
+      "Artículo 65. Integración del contrato."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title8",
+      "art-86",
+      "Artículo 86. Cláusulas abusivas por limitar los derecho"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-105",
+      "Artículo 105. Omisión de información sobre el derecho d"
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title7",
+      "art-56",
+      "Artículo 56. Infracciones y régimen sancionador."
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title3",
+      "art-12",
+      "Artículo 12. Responsables."
     ]
   ],
   "omisiones": [
@@ -699,6 +843,132 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title10",
       "art-64",
       "Artículo 64. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title6",
+      "art-108",
+      "Artículo 108. Infracciones."
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title6",
+      "art-109",
+      "Artículo 109. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title6",
+      "art-110",
+      "Artículo 110. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title8",
+      "art-59",
+      "Artículo 59. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title8",
+      "art-62",
+      "Artículo 62. Concurrencia de sanciones y vinculación co"
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-47",
+      "Artículo 47. Presentación de solicitud única incompleta"
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title5",
+      "art-51",
+      "Artículo 51. Ficha de datos fundamentales de la inversi"
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title5",
+      "art-52",
+      "Artículo 52. Ficha de datos fundamentales de la platafo"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title5",
+      "art-46",
+      "Artículo 46. Principios generales."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title5",
+      "art-47",
+      "Artículo 47. Infracciones en materia de defensa de los "
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title5",
+      "art-52-bis",
+      "Artículo 52 bis. Administración competente."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title7",
+      "art-55",
+      "Artículo 55. Sujetos responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title7",
+      "art-56",
+      "Artículo 56. Infracciones y régimen sancionador."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title7",
+      "art-57",
+      "Artículo 57. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title3",
+      "art-94",
+      "Artículo 94. Presupuestos de la responsabilidad."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title3",
+      "art-95",
+      "Artículo 95. Carácter solidario de la responsabilidad."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title3",
+      "art-98",
+      "Artículo 98. Acción individual de responsabilidad."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title13",
+      "art-541",
+      "Artículo 541. Incidente concursal en materia laboral."
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title3",
+      "art-11",
+      "Artículo 11. Concepto de infracción."
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title11",
+      "art-68",
+      "Artículo 68. Requisitos formales."
     ]
   ],
   "omi": [
@@ -747,6 +1017,30 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title8",
       "art-170",
       "Artículo 170. Reclamación administrativa: legitimación "
+    ],
+    [
+      "BOE-A-2026-24909",
+      "title2",
+      "art-7",
+      "Artículo 7. Información a las menores de 16 años."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title11",
+      "art-124",
+      "Artículo 124. Infracciones."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title11",
+      "art-126",
+      "Artículo 126. Infracciones."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title11",
+      "art-128",
+      "Artículo 128. Infracciones."
     ]
   ],
   "omitido": [
@@ -791,6 +1085,36 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title6",
       "art-215",
       "Artículo 215. Subsanación y complemento de sentencias y"
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title6",
+      "art-154",
+      "Artículo 154. Reparos."
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title6",
+      "art-156",
+      "Artículo 156. Omisión de fiscalización."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-43",
+      "Artículo 43. Declaración completa de superficies."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title7",
+      "art-75",
+      "Artículo 75. Imposibilidad de devolver la prestación po"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title7",
+      "art-76-bis",
+      "Artículo 76 bis. Efectos del ejercicio del derecho de d"
     ]
   ],
   "omitida": [
@@ -815,6 +1139,24 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title8",
       "art-99",
       "Artículo 99"
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title5",
+      "art-51",
+      "Artículo 51. Ficha de datos fundamentales de la inversi"
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title5",
+      "art-52",
+      "Artículo 52. Ficha de datos fundamentales de la platafo"
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title5",
+      "art-38",
+      "Artículo 38. Régimen de la comunicación de información "
     ]
   ],
   "omitiendo": [
@@ -823,6 +1165,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title8",
       "art-99",
       "Artículo 99"
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-40",
+      "Artículo 40. Infracciones graves."
     ]
   ],
   "omitan": [
@@ -831,6 +1179,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-184",
       "Artículo 184. Calificación de las infracciones tributar"
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-39",
+      "Artículo 39. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title5",
+      "art-29-quater",
+      "Artículo 29 quater. Admisión a trámite."
     ]
   ],
   "omitirse": [
@@ -851,6 +1211,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-18",
       "Artículo 18. Procedimiento de declaración de equivalenc"
+    ],
+    [
+      "BOE-A-2008-978",
+      "title3",
+      "art-21",
+      "Artículo 21. Redacción de los asientos."
     ]
   ],
   "omfn": [
@@ -865,6 +1231,46 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-29",
       "Artículo 29. Método de cálculo de la anualidad de la re"
+    ]
+  ],
+  "omip": [
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-22",
+      "Artículo 22. Estimación del precio de mercado y ajuste "
+    ]
+  ],
+  "oms": [
+    [
+      "BOE-A-2003-17157",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones y competencias."
+    ]
+  ],
+  "omitira": [
+    [
+      "BOE-A-2002-22807",
+      "title6",
+      "art-61",
+      "Artículo 61. Información sobre los datos declarados."
+    ]
+  ],
+  "omitiran": [
+    [
+      "BOE-A-2002-22807",
+      "title6",
+      "art-61",
+      "Artículo 61. Información sobre los datos declarados."
+    ]
+  ],
+  "omc": [
+    [
+      "BOE-A-2024-8194",
+      "title1",
+      "art-11",
+      "Artículo 11. La Dirección General de Política Comercial"
     ]
   ]
 };

@@ -1,0 +1,42 @@
+// Fragmento de índice invertido (gn).
+window.BOE_SEARCH_SHARDS = window.BOE_SEARCH_SHARDS || {};
+window.BOE_SEARCH_SHARDS["gn"] = {
+  "gnl": [
+    [
+      "BOE-A-1998-23284",
+      "title4",
+      "art-58",
+      "Artículo 58. Sujetos que actúan en el sistema."
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title4",
+      "art-61",
+      "Artículo 61. Incorporación de gas natural al sistema."
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title4",
+      "art-81",
+      "Artículo 81. Derechos y Obligaciones de los comercializ"
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title2",
+      "art-18-bis",
+      "Artículo 18 bis. Traspaso de clientes a una empresa com"
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title4",
+      "art-70",
+      "Artículo 70. Actos administrativos de la autorización."
+    ],
+    [
+      "BOE-A-2013-5940",
+      "title2",
+      "art-7",
+      "Artículo 7. Supervisión y control en el sector eléctric"
+    ]
+  ]
+};

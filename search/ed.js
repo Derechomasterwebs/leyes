@@ -109,6 +109,66 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "articulo-dieciseis",
       "Artículo dieciséis"
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title3",
+      "art-56",
+      "Artículo 56. Vivienda, urbanismo, ordenación del territ"
+    ],
+    [
+      "BOE-A-2021-8447",
+      "title3",
+      "art-8",
+      "Artículo 8. Eficiencia energética y rehabilitación de e"
+    ],
+    [
+      "BOE-A-2021-8447",
+      "title5",
+      "art-15",
+      "Artículo 15. Instalación de puntos de recarga eléctrica"
+    ],
+    [
+      "BOE-A-2021-8447",
+      "title6",
+      "art-21",
+      "Artículo 21. Consideración del cambio climático en la p"
+    ],
+    [
+      "BOE-A-2021-8447",
+      "title8",
+      "art-31",
+      "Artículo 31. Contratación pública."
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title5",
+      "art-107",
+      "Artículo 107. Servidumbres y autorizaciones de paso."
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title4",
+      "art-112",
+      "Artículo 112. Relaciones civiles."
+    ],
+    [
+      "BOE-A-1995-27964",
+      "title5",
+      "art-28",
+      "Artículo 28. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title7",
+      "art-64",
+      "Artículo 64. Documentación complementaria en la comprav"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-41-bis",
+      "Artículo 41 bis. Concepto de vivienda habitual a efecto"
     ]
   ],
   "edad": [
@@ -1121,6 +1181,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-144",
       "Artículo 144. Información pública."
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title4",
+      "art-96",
+      "Artículo 96. Información pública."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title14",
+      "art-553",
+      "Artículo 553. Edictos."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title14",
+      "art-554",
+      "Artículo 554. Difusión de los edictos."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title14",
+      "art-561",
+      "Artículo 561. Organización del registro."
     ]
   ],
   "edicto": [
@@ -1171,6 +1255,42 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title19",
       "art-691",
       "Artículo 691. Convocatoria de la subasta de bienes hipo"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title2",
+      "art-35",
+      "Artículo 35. Publicidad de la declaración de concurso."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title2",
+      "art-37-ter",
+      "Artículo 37 ter. Especialidades de la declaración de co"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title3",
+      "art-51",
+      "Artículo 51. Declinatoria."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title12",
+      "art-482",
+      "Artículo 482. Publicidad."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title18",
+      "art-627",
+      "Artículo 627. Comunicación de la propuesta."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title18",
+      "art-645",
+      "Artículo 645. Publicación de la providencia."
     ]
   ],
   "editar": [
@@ -4511,6 +4631,108 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-42",
       "Artículo 42. Programas de mejora de la empleabilidad de"
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivos y garantías generales de actuació"
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title2",
+      "art-5-quater",
+      "Artículo 5 quater. Medidas de distribución de productos"
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title2",
+      "art-10-quinquies",
+      "Artículo 10 quinquies. Campañas institucionales de prev"
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title1",
+      "art-10",
+      "Artículo 10. Objetivos básicos de la Comunidad Autónoma"
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title2",
+      "art-21",
+      "Artículo 21. Educación."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title3",
+      "art-52",
+      "Artículo 52. Educación."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title9",
+      "art-211",
+      "Artículo 211. Medios de comunicación públicos."
+    ],
+    [
+      "BOE-A-2014-3248",
+      "title2",
+      "art-26",
+      "Artículo 26. Acción Exterior en materia educativa."
+    ],
+    [
+      "BOE-A-2021-8447",
+      "title7",
+      "art-28",
+      "Artículo 28. Convenios de transición justa."
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes de información de los centros educ"
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title3",
+      "art-20",
+      "Artículo 20. Protección y seguridad."
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title4",
+      "art-29",
+      "Artículo 29. Situación de violencia de género en el ámb"
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title4",
+      "art-31",
+      "Artículo 31. De la organización educativa."
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title4",
+      "art-32",
+      "Artículo 32. Supervisión de la contratación de los cent"
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title4",
+      "art-34",
+      "Artículo 34. Protocolos de actuación."
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title4",
+      "art-35",
+      "Artículo 35. Coordinador o Coordinadora de bienestar y "
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title3",
+      "art-7",
+      "Artículo 7. Exenciones de las operaciones relativas a l"
     ]
   ],
   "education": [
@@ -5741,6 +5963,90 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title8",
       "articulo-sesenta-y-cuatro",
       "Artículo sesenta y cuatro"
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title3",
+      "art-56",
+      "Artículo 56. Vivienda, urbanismo, ordenación del territ"
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title6",
+      "art-148",
+      "Artículo 148. Medios materiales."
+    ],
+    [
+      "BOE-A-2021-8447",
+      "title3",
+      "art-8",
+      "Artículo 8. Eficiencia energética y rehabilitación de e"
+    ],
+    [
+      "BOE-A-2021-8447",
+      "title5",
+      "art-15",
+      "Artículo 15. Instalación de puntos de recarga eléctrica"
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-27",
+      "Artículo 27. Condiciones de eficiencia energética de la"
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title4",
+      "art-93",
+      "Artículo 93. Tarifa de último recurso."
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title4",
+      "art-112",
+      "Artículo 112. Relaciones civiles."
+    ],
+    [
+      "BOE-A-2024-10239",
+      "title1",
+      "art-7",
+      "Artículo 7. Oficina Española del Cambio Climático."
+    ],
+    [
+      "BOE-A-1995-27964",
+      "title5",
+      "art-26",
+      "Artículo 26. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title2",
+      "art-43",
+      "Artículo 43. Especificación de los presupuestos del Est"
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title2",
+      "art-44",
+      "Artículo 44. Especificación del presupuesto de los orga"
+    ],
+    [
+      "BOE-A-2011-10970",
+      "title1",
+      "art-3",
+      "Artículo 3. Contratos excluidos."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-93",
+      "Artículo 93. Excepciones."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-95",
+      "Artículo 95. Importe de las retenciones sobre rendimien"
     ]
   ],
   "edades": [
@@ -5785,6 +6091,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-14",
       "Artículo 14. Ordenación y principios pedagógicos."
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title3",
+      "art-18-bis",
+      "Artículo 18 bis. Medidas para garantizar la información"
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title4",
+      "art-46",
+      "Artículo 46. Diagnóstico y control de contenidos."
     ]
   ],
   "edificio": [
@@ -5859,6 +6177,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title8",
       "art-52",
       "Artículo 52. Suspensión del suministro."
+    ],
+    [
+      "BOE-A-2021-8447",
+      "title3",
+      "art-8",
+      "Artículo 8. Eficiencia energética y rehabilitación de e"
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title3",
+      "art-30-bis",
+      "Artículo 30 bis. Instalaciones receptoras comunes."
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title3",
+      "art-51",
+      "Artículo 51. Lectura de los suministros."
     ]
   ],
   "edificados": [
@@ -5905,6 +6241,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title9",
       "art-59",
       "Artículo 59. Relaciones civiles."
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title4",
+      "art-112",
+      "Artículo 112. Relaciones civiles."
     ]
   ],
   "edificaciones": [
@@ -6039,6 +6381,78 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "articulo-cuarenta-y-siete",
       "Artículo cuarenta y siete"
+    ],
+    [
+      "BOE-A-2020-7439",
+      "title2",
+      "art-8",
+      "Artículo 8. Evaluación de la significatividad de los mó"
+    ],
+    [
+      "BOE-A-2021-8447",
+      "title5",
+      "art-15",
+      "Artículo 15. Instalación de puntos de recarga eléctrica"
+    ],
+    [
+      "BOE-A-2021-8447",
+      "title6",
+      "art-21",
+      "Artículo 21. Consideración del cambio climático en la p"
+    ],
+    [
+      "BOE-A-2021-8447",
+      "title8",
+      "art-31",
+      "Artículo 31. Contratación pública."
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-14",
+      "Artículo 14. Criterios para la aplicación del régimen r"
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title4",
+      "art-66",
+      "Artículo 66. La red de transporte de combustibles gaseo"
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title6",
+      "art-110",
+      "Artículo 110. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title2",
+      "art-4",
+      "Artículo 4. Instalaciones de transporte."
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title2",
+      "art-8",
+      "Artículo 8. Instalaciones de distribución."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title2",
+      "art-20",
+      "Artículo 20. Responsabilidad del beneficiario de ayudas"
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title6",
+      "art-24-quater",
+      "Artículo 24 quater. Aplicación de las reglas de inversi"
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title10",
+      "art-59",
+      "Artículo 59. Requisitos de aplicación."
     ]
   ],
   "edificables": [
@@ -6093,6 +6507,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-19",
       "Artículo 19. Área de Bienes Culturales."
+    ],
+    [
+      "BOE-A-2024-10239",
+      "title1",
+      "art-13",
+      "Artículo 13. Subsecretaría para la Transición Ecológica"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title10",
+      "art-114",
+      "Artículo 114. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-8194",
+      "title1",
+      "art-13",
+      "Artículo 13. Secretaría General Técnica."
     ]
   ],
   "editor": [
@@ -6135,6 +6567,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-31",
       "Artículo 31. La Secretaría General."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-31",
+      "Artículo 31. La Dirección Adjunta."
     ]
   ],
   "ediciones": [
@@ -6211,6 +6649,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title19",
       "art-582",
       "Artículo 582. Lugar del requerimiento de pago."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title2",
+      "art-35",
+      "Artículo 35. Publicidad de la declaración de concurso."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title2",
+      "art-37-ter",
+      "Artículo 37 ter. Especialidades de la declaración de co"
     ]
   ],
   "edificabilidad": [
@@ -6287,6 +6737,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title12",
       "art-441",
       "Artículo 441. Casos especiales en la tramitación inicia"
+    ],
+    [
+      "BOE-A-2026-24912",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2021-8447",
+      "title3",
+      "art-8",
+      "Artículo 8. Eficiencia energética y rehabilitación de e"
+    ],
+    [
+      "BOE-A-1995-27964",
+      "title5",
+      "art-13",
+      "Artículo 13. Rendimientos íntegros de determinados bien"
     ]
   ],
   "edificatorio": [
@@ -6337,6 +6805,64 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title8",
       "articulo-cincuenta",
       "Artículo cincuenta"
+    ]
+  ],
+  "educador": [
+    [
+      "BOE-A-2021-9347",
+      "title1",
+      "art-5",
+      "Artículo 5. Formación."
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title4",
+      "art-34",
+      "Artículo 34. Protocolos de actuación."
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title4",
+      "art-45",
+      "Artículo 45. Uso seguro y responsable de Internet."
+    ]
+  ],
+  "educadores": [
+    [
+      "BOE-A-2021-9347",
+      "title4",
+      "art-45",
+      "Artículo 45. Uso seguro y responsable de Internet."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title4",
+      "art-42",
+      "Artículo 42. Cooperación en materia de formación."
+    ]
+  ],
+  "ede": [
+    [
+      "BOE-A-2015-4607",
+      "title2",
+      "art-8",
+      "Artículo 8. Reserva de denominación."
+    ]
+  ],
+  "edificatoria": [
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-41",
+      "Artículo 41. Exención por reinversión en vivienda habit"
+    ]
+  ],
+  "editen": [
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-95",
+      "Artículo 95. Importe de las retenciones sobre rendimien"
     ]
   ]
 };

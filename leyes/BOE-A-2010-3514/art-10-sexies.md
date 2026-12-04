@@ -1,0 +1,3 @@
+# Artículo 10 sexies. Formación en los ámbitos de las ciencias jurídicas, las ciencias de la educación y las ciencias sociales.
+
+Las administraciones educativas, en el ámbito de sus competencias, promoverán la incorporación de contenidos de calidad, adaptados y suficientes sobre salud, derechos sexuales y reproductivos en las titulaciones relacionadas con las ciencias jurídicas, las ciencias de la educación y las ciencias sociales. Asimismo, dichos contenidos se incorporarán a los temarios de oposiciones vinculados al acceso a los cuerpos y escalas de las administraciones públicas relacionadas con los ámbitos de las ciencias de la educación, las ciencias jurídicas y las ciencias sociales.

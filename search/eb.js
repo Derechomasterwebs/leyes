@@ -20,5 +20,13 @@ window.BOE_SEARCH_SHARDS["eb"] = {
       "art-116",
       "Artículo 116. Infracciones muy graves."
     ]
+  ],
+  "ebro": [
+    [
+      "BOE-A-2024-10239",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General del Agua."
+    ]
   ]
 };

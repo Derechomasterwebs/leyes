@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["dv"] = {
       "title1",
       "art-10",
       "Artículo 10. Presentación del modelo 190 en soporte dir"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title7",
+      "art-59-bis",
+      "Artículo 59 bis. Definiciones."
     ]
   ]
 };

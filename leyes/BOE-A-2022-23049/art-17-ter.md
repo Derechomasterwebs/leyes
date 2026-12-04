@@ -1,0 +1,3 @@
+# Artículo 17 ter. RLG 3. Recolección mecánica nocturna.
+
+Para cumplir con las obligaciones establecidas por el RLG 3 en relación con la Directiva 2009/147/CE del Parlamento Europeo y del Consejo, de 30 de noviembre de 2009, relativa a la conservación de aves silvestres, no podrá realizarse la recolección mecánica nocturna en los cultivos permanentes que presenten plantaciones intensivas en seto de porte alto, denso follaje y en los que se produzca la anidación o pernoctación de aves, con objeto de proteger a las aves durante la época de cría y reproducción, en las fechas que establezcan las comunidades autónomas.

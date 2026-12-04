@@ -607,6 +607,108 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title6",
       "art-56",
       "Artículo 56. Permisos y beneficios de protección a la m"
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title6",
+      "art-147",
+      "Artículo 147. Medios personales."
+    ],
+    [
+      "BOE-A-2011-9617",
+      "title3",
+      "art-18",
+      "Artículo 18. Participación del personal de investigació"
+    ],
+    [
+      "BOE-A-2011-9617",
+      "title3",
+      "art-21",
+      "Artículo 21. Contrato predoctoral."
+    ],
+    [
+      "BOE-A-2011-9617",
+      "title3",
+      "art-22",
+      "Artículo 22. Contrato de acceso de personal investigado"
+    ],
+    [
+      "BOE-A-2011-9617",
+      "title3",
+      "art-23",
+      "Artículo 23. Contrato de investigador/a distinguido/a."
+    ],
+    [
+      "BOE-A-1995-27964",
+      "title1",
+      "art-1",
+      "Artículo 1. Gestión de gastos y de presupuestos docente"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title3",
+      "art-53",
+      "Artículo 53. Jurisdicción del juez del concurso en mate"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title4",
+      "art-114",
+      "Artículo 114. Cierre de oficinas y establecimientos."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title4",
+      "art-169",
+      "Artículo 169. Legislación aplicable."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title4",
+      "art-170",
+      "Artículo 170. Medidas colectivas en tramitación."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title4",
+      "art-171",
+      "Artículo 171. Legitimación activa."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title4",
+      "art-184",
+      "Artículo 184. Suspensión del derecho de rescisión de co"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-220",
+      "Artículo 220. Audiencia de los representantes de los tr"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title13",
+      "art-541",
+      "Artículo 541. Incidente concursal en materia laboral."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title13",
+      "art-551",
+      "Artículo 551. Recursos en materia laboral."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title18",
+      "art-633",
+      "Artículo 633. Contenido del plan de reestructuración."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title6",
+      "art-60-bis",
+      "Artículo 60 bis. Procedimiento para la práctica de las "
     ]
   ],
   "jovenes": [
@@ -921,6 +1023,78 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title8",
       "art-96",
       "Artículo 96. Condiciones de prestación."
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title1",
+      "art-10",
+      "Artículo 10. Objetivos básicos de la Comunidad Autónoma"
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title2",
+      "art-37",
+      "Artículo 37. Principios rectores."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title3",
+      "art-74",
+      "Artículo 74. Políticas de juventud."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title7",
+      "art-169",
+      "Artículo 169. Políticas de empleo."
+    ],
+    [
+      "BOE-A-2021-8447",
+      "title10",
+      "art-39",
+      "Artículo 39. Participación pública."
+    ],
+    [
+      "BOE-A-2011-9617",
+      "title4",
+      "art-33",
+      "Artículo 33. Medidas."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title2",
+      "art-8",
+      "Artículo 8. Ámbito de aplicación. Particularidades de l"
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-44",
+      "Artículo 44. Controles relativos a la figura de joven a"
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-45",
+      "Artículo 45. Controles relativos a la figura de nuevo a"
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-46",
+      "Artículo 46. Controles relativos a la figura de respons"
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-99",
+      "Artículo 99. Ámbito de aplicación."
     ]
   ],
   "jornadas": [
@@ -1061,6 +1235,30 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title4",
       "art-16",
       "Artículo 16. Oficinas de Transformación Comunitaria."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-24",
+      "Artículo 24. El Comité Técnico de Inspección."
+    ],
+    [
+      "BOE-A-2011-9617",
+      "title3",
+      "art-21",
+      "Artículo 21. Contrato predoctoral."
+    ],
+    [
+      "BOE-A-2011-9617",
+      "title3",
+      "art-22",
+      "Artículo 22. Contrato de acceso de personal investigado"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title6",
+      "art-60-bis",
+      "Artículo 60 bis. Procedimiento para la práctica de las "
     ]
   ],
   "joven": [
@@ -1075,6 +1273,36 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title10",
       "art-174",
       "Artículo 174. Acceso a la mayoría de edad del menor ext"
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title2",
+      "art-5-sexies",
+      "Artículo 5 sexies. Servicios de asistencia integral esp"
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title2",
+      "art-7",
+      "Artículo 7. Atención a la salud sexual."
+    ],
+    [
+      "BOE-A-2011-9617",
+      "title4",
+      "art-33",
+      "Artículo 33. Medidas."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-44",
+      "Artículo 44. Controles relativos a la figura de joven a"
     ]
   ],
   "joyas": [
@@ -1089,6 +1317,18 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title19",
       "art-592",
       "Artículo 592. Orden en los embargos. Embargo de empresa"
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title1",
+      "art-2",
+      "Artículo 2. Sujetos obligados."
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title10",
+      "art-59",
+      "Artículo 59. Requisitos de aplicación."
     ]
   ],
   "joyeria": [
@@ -1145,6 +1385,18 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title19",
       "art-607",
       "Artículo 607. Embargo de sueldos y pensiones."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-9",
+      "Artículo 9. Dietas y asignaciones para gastos de locomo"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-83",
+      "Artículo 83. Base para calcular el tipo de retención."
     ]
   ],
   "joaquin": [
@@ -1197,6 +1449,14 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title4",
       "art-10",
       "Artículo 10. Determinación de las liquidaciones por sub"
+    ]
+  ],
+  "jornal": [
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-83",
+      "Artículo 83. Base para calcular el tipo de retención."
     ]
   ]
 };

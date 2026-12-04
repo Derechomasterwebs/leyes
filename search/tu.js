@@ -25,6 +25,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-7",
       "Artículo 7. Devengo."
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title5",
+      "art-107",
+      "Artículo 107. Servidumbres y autorizaciones de paso."
     ]
   ],
   "turismo": [
@@ -705,6 +711,228 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-7-bis",
       "Artículo 7 bis. Funciones del Comité Ejecutivo del Depo"
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title3",
+      "art-71",
+      "Artículo 71. Turismo."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title3",
+      "art-74",
+      "Artículo 74. Políticas de juventud."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title4",
+      "art-92",
+      "Artículo 92. Competencias propias de los municipios."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title8",
+      "art-197",
+      "Artículo 197. Producción y desarrollo sostenible."
+    ],
+    [
+      "BOE-A-2007-16478",
+      "title3",
+      "art-8",
+      "Artículo 8. Modelo."
+    ],
+    [
+      "BOE-A-2007-16478",
+      "title3",
+      "art-9",
+      "Artículo 9. Equipos de medida básicos."
+    ],
+    [
+      "BOE-A-2007-16478",
+      "title3",
+      "art-12",
+      "Artículo 12. Responsables de los puntos de medida."
+    ],
+    [
+      "BOE-A-2007-16478",
+      "title3",
+      "art-15",
+      "Artículo 15. Corrección de registros de medidas."
+    ],
+    [
+      "BOE-A-2007-16478",
+      "title6",
+      "art-26",
+      "Artículo 26. Acceso a la información contenida en los c"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-12",
+      "Artículo 12. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-18",
+      "Artículo 18. El Comité de Medicamentos de Uso Humano."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-20",
+      "Artículo 20. El Comité de Medicamentos Veterinarios."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-26",
+      "Artículo 26. El Comité de Productos Sanitarios."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-38",
+      "Artículo 38. El Centro Nacional de Certificación de Pro"
+    ],
+    [
+      "BOE-A-2014-3248",
+      "title2",
+      "art-28",
+      "Artículo 28. Acción Exterior en materia de turismo."
+    ],
+    [
+      "BOE-A-2021-8447",
+      "title7",
+      "art-27",
+      "Artículo 27. Estrategia de Transición Justa."
+    ],
+    [
+      "BOE-A-2021-8447",
+      "title7",
+      "art-28",
+      "Artículo 28. Convenios de transición justa."
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de los productores a partir de"
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title2",
+      "art-8",
+      "Artículo 8. Remisión de documentación."
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-12",
+      "Artículo 12. Otorgamiento del régimen retributivo espec"
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-13",
+      "Artículo 13. Instalaciones tipo."
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-16",
+      "Artículo 16. Retribución a la inversión de la instalaci"
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-17",
+      "Artículo 17. Retribución a la operación de la instalaci"
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-18",
+      "Artículo 18. Incentivo a la inversión por reducción del"
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-19",
+      "Artículo 19. Revisión del valor sobre el que girará la "
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-20",
+      "Artículo 20. Revisión y actualización de los parámetros"
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-21",
+      "Artículo 21. Correcciones de los ingresos anuales proce"
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-22",
+      "Artículo 22. Estimación del precio de mercado y ajuste "
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-24",
+      "Artículo 24. Ayudas públicas y otros ingresos derivados"
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-25",
+      "Artículo 25. Retribución de las instalaciones híbridas."
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-27",
+      "Artículo 27. Condiciones de eficiencia energética de la"
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-28",
+      "Artículo 28. Devengo del régimen retributivo."
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-33",
+      "Artículo 33. Incumplimiento de los límites en el consum"
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title5",
+      "art-35",
+      "Artículo 35. Competencias administrativas."
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title5",
+      "art-37",
+      "Artículo 37. Inscripción en el registro administrativo "
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title5",
+      "art-38",
+      "Artículo 38. Coordinación con las comunidades autónomas"
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title5",
+      "art-43",
+      "Artículo 43. Registro de régimen retributivo específico"
     ]
   ],
   "tutela": [
@@ -1529,6 +1757,84 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-12",
       "Artículo 12. Tutela judicial efectiva."
+    ],
+    [
+      "BOE-A-2026-24909",
+      "title2",
+      "art-7",
+      "Artículo 7. Información a las menores de 16 años."
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title3",
+      "art-13-bis",
+      "Artículo 13 bis. Edad."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title3",
+      "art-60",
+      "Artículo 60. Régimen local."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title3",
+      "art-61",
+      "Artículo 61. Servicios sociales, voluntariado, menores "
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title3",
+      "art-84",
+      "Artículo 84. Organización de servicios básicos."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title7",
+      "art-192",
+      "Artículo 192. Colaboración de la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica y adscripción orgánica."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-14",
+      "Artículo 14. La Dirección."
+    ],
+    [
+      "BOE-A-2011-9617",
+      "title4",
+      "art-36-quater",
+      "Artículo 36 quater. Cooperación de los agentes públicos"
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title3",
+      "art-52",
+      "Artículo 52. Entidad Central de Almacenamiento."
+    ],
+    [
+      "BOE-A-2024-10239",
+      "title1",
+      "art-2",
+      "Artículo 2. La Secretaría de Estado de Energía."
+    ],
+    [
+      "BOE-A-2024-10239",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General del Agua."
+    ],
+    [
+      "BOE-A-2024-10239",
+      "title1",
+      "art-9",
+      "Artículo 9. Dirección General de la Costa y el Mar."
     ]
   ],
   "tutelar": [
@@ -1603,6 +1909,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo"
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title6",
+      "art-140",
+      "Artículo 140. El Tribunal Superior de Justicia de Andal"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-14",
+      "Artículo 14. La Dirección."
+    ],
+    [
+      "BOE-A-2025-8159",
+      "title1",
+      "art-12",
+      "Artículo 12. Régimen aplicable a la actuación de TRAGSA"
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title4",
+      "art-26",
+      "Artículo 26. Prevención en el ámbito familiar."
     ]
   ],
   "tuviere": [
@@ -1743,6 +2073,108 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-57",
       "Artículo 57. Iniciación."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title4",
+      "art-45",
+      "Artículo 45. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen del intercambio de información con "
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title2",
+      "art-7",
+      "Artículo 7. Documentos generales."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title4",
+      "art-124",
+      "Artículo 124. Deber de alimentos."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title4",
+      "art-125",
+      "Artículo 125. Derecho a solicitar la disolución de la s"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title8",
+      "art-318",
+      "Artículo 318. Prohibiciones."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title8",
+      "art-354",
+      "Artículo 354. Contenido de la adhesión."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title8",
+      "art-355",
+      "Artículo 355. Formas de adhesión y de oposición."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title10",
+      "art-436",
+      "Artículo 436. Pago anticipado."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title11",
+      "art-442",
+      "Artículo 442. Concurso culpable."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title11",
+      "art-445",
+      "Artículo 445. Cómplices."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title11",
+      "art-445-bis",
+      "Artículo 445 bis. Incumplimiento culpable del convenio."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title12",
+      "art-465",
+      "Artículo 465. Causas."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title12",
+      "art-491",
+      "Artículo 491. Efectos de la exoneración respecto de los"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title18",
+      "art-616-bis",
+      "Artículo 616 bis. Créditos de Derecho público."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title19",
+      "art-676",
+      "Artículo 676. Nombramiento del experto por el juez."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title22",
+      "art-698",
+      "Artículo 698. Aprobación del plan."
     ]
   ],
   "turisticos": [
@@ -1799,6 +2231,36 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-125",
       "Artículo 125. Municipios turísticos."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title3",
+      "art-71",
+      "Artículo 71. Turismo."
+    ],
+    [
+      "BOE-A-2014-3248",
+      "title2",
+      "art-28",
+      "Artículo 28. Acción Exterior en materia de turismo."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title13",
+      "art-151",
+      "Artículo 151. Definiciones."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title14",
+      "art-153",
+      "Artículo 153. Información precontractual."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title14",
+      "art-158",
+      "Artículo 158. Modificación del precio."
     ]
   ],
   "tuvieran": [
@@ -2125,6 +2587,144 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-48",
       "Artículo 48. Medidas específicas para prevenir la comis"
+    ],
+    [
+      "BOE-A-2011-17630",
+      "title1",
+      "art-2",
+      "Artículo 2. Especialidades docentes del Cuerpo de Maest"
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title4",
+      "art-62",
+      "Artículo 62. Contabilidad e información."
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title3",
+      "art-16",
+      "Artículo 16. Deber de comunicación cualificado."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title10",
+      "art-118",
+      "Artículo 118. Régimen jurídico de la puesta en conformi"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title2",
+      "art-7",
+      "Artículo 7. Documentos generales."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-235",
+      "Artículo 235. Efectos de la rescisión."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-240",
+      "Artículo 240. Imposibilidad de separación por enajenaci"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title6",
+      "art-267",
+      "Artículo 267. Cómputo de los créditos en dinero."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title6",
+      "art-287",
+      "Artículo 287. Subclasificación de los créditos privileg"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title8",
+      "art-327",
+      "Artículo 327. Propuesta de convenio con conversión de c"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title8",
+      "art-397",
+      "Artículo 397. Extensión del convenio a los créditos pri"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title10",
+      "art-433",
+      "Artículo 433. Pago de créditos ordinarios."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title11",
+      "art-455",
+      "Artículo 455. Sentencia de calificación."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title13",
+      "art-517",
+      "Artículo 517. Extensión de facultades del juez del conc"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title13",
+      "art-519",
+      "Artículo 519. Prejudicialidad penal."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title13",
+      "art-520",
+      "Artículo 520. Medidas cautelares a solicitud de jueces "
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title17",
+      "art-608",
+      "Artículo 608. Levantamiento de la prórroga o de sus efe"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title18",
+      "art-623",
+      "Artículo 623. Criterios generales de formación de clase"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title18",
+      "art-665",
+      "Artículo 665. Financiación interina."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title22",
+      "art-697-quinquies",
+      "Artículo 697 quinquies. Alegaciones y votación del plan"
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title10",
+      "art-61-bis",
+      "Artículo 61 bis. Información censal y definición de vin"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-23",
+      "Artículo 23. Valores de afectación y desafectación."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title6",
+      "art-60-bis",
+      "Artículo 60 bis. Procedimiento para la práctica de las "
     ]
   ],
   "tutorizacion": [
@@ -2407,6 +3007,36 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-84",
       "Artículo 84. Colaboración en la acción formativa."
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title2",
+      "art-13",
+      "Artículo 13. Legitimación para la defensa de derechos e"
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title4",
+      "art-31",
+      "Artículo 31. De la organización educativa."
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title8",
+      "art-26-bis",
+      "Artículo 26 bis. Tipo impositivo reducido."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title6",
+      "art-60",
+      "Artículo 60. Procedimiento para la práctica de la deduc"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title7",
+      "art-69",
+      "Artículo 69. Otras obligaciones formales de información"
     ]
   ],
   "tutora": [
@@ -2911,6 +3541,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-127",
       "Artículo 127. Competencias del Consejo Escolar."
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title2",
+      "art-10",
+      "Artículo 10. Apoyo a la comunidad educativa."
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title4",
+      "art-35",
+      "Artículo 35. Coordinador o Coordinadora de bienestar y "
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title4",
+      "art-52",
+      "Artículo 52. De la Agencia Española de Protección de Da"
     ]
   ],
   "tuviera": [
@@ -3393,6 +4041,324 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-146",
       "Artículo 146. Causas."
+    ],
+    [
+      "BOE-A-2020-6621",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto 1955/2000, de"
+    ],
+    [
+      "BOE-A-2020-6621",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 21/2013, de 9 de dic"
+    ],
+    [
+      "BOE-A-2026-24912",
+      "title5",
+      "art-23",
+      "Artículo 23. Régimen de incompatibilidades."
+    ],
+    [
+      "BOE-A-2020-7439",
+      "title2",
+      "art-5",
+      "Artículo 5. Instalaciones existentes."
+    ],
+    [
+      "BOE-A-2020-7439",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificaciones que necesariamente requerirá"
+    ],
+    [
+      "BOE-A-2020-17278",
+      "title7",
+      "art-26",
+      "Artículo 26. Caducidad de los permisos de acceso y de c"
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title1",
+      "art-4",
+      "Artículo 4. Instalaciones híbridas."
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title3",
+      "art-45",
+      "Artículo 45. Cambio de un consumidor del mercado regula"
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title3",
+      "art-46",
+      "Artículo 46. Cambio de comercializador en el mercado li"
+    ],
+    [
+      "BOE-A-1995-27964",
+      "title3",
+      "art-7",
+      "Artículo 7. Otras normas en materia de pensiones públic"
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title2",
+      "art-67",
+      "Artículo 67. Modificaciones Presupuestarias."
+    ],
+    [
+      "BOE-A-2022-23049",
+      "title2",
+      "art-4",
+      "Artículo 4. Autoridades competentes del control."
+    ],
+    [
+      "BOE-A-2022-23049",
+      "title2",
+      "art-15",
+      "Artículo 15. Cálculo de las penalizaciones."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title4",
+      "art-43",
+      "Artículo 43. Modificación de la Ley 24/1988, de 28 de j"
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title4",
+      "art-45",
+      "Artículo 45. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title2",
+      "art-15",
+      "Artículo 15. Autorizaciones posteriores a la inscripció"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title2",
+      "art-19",
+      "Artículo 19. Principio general y prácticas comerciales."
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title5",
+      "art-29-quater",
+      "Artículo 29 quater. Admisión a trámite."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title2",
+      "art-7",
+      "Artículo 7. Documentos generales."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title2",
+      "art-22",
+      "Artículo 22. Celebración de la vista."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title2",
+      "art-33",
+      "Artículo 33. Notificación del auto de declaración de co"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title2",
+      "art-35",
+      "Artículo 35. Publicidad de la declaración de concurso."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title2",
+      "art-36",
+      "Artículo 36. Anotación e inscripción en los registros p"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title2",
+      "art-37",
+      "Artículo 37. Anotación e inscripción en los registros p"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title3",
+      "art-69",
+      "Artículo 69. Nuevo nombramiento."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title3",
+      "art-70",
+      "Artículo 70. Inhabilitación por falta de comparecencia,"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-194",
+      "Artículo 194. Derechos de adquisición del cónyuge del c"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-242",
+      "Artículo 242. Créditos contra la masa."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title6",
+      "art-283",
+      "Artículo 283. Personas especialmente relacionadas con e"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title6",
+      "art-286",
+      "Artículo 286. Contenido de la lista de acreedores."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title7",
+      "art-294",
+      "Artículo 294. Publicidad de la presentación del informe"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title7",
+      "art-304",
+      "Artículo 304. Remisión de los textos definitivos."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title8",
+      "art-316",
+      "Artículo 316. Firma de la propuesta de convenio."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title8",
+      "art-354",
+      "Artículo 354. Contenido de la adhesión."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title8",
+      "art-376",
+      "Artículo 376. Mayorías necesarias para la aceptación de"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title9",
+      "art-423",
+      "Artículo 423. Regla de la subasta."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title11",
+      "art-448",
+      "Artículo 448. Informe de calificación del administrador"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title14",
+      "art-561",
+      "Artículo 561. Organización del registro."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title15",
+      "art-572",
+      "Artículo 572. Comunicaciones especiales de la solicitud"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title15",
+      "art-575",
+      "Artículo 575. Incompatibilidades y prohibiciones."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title17",
+      "art-592",
+      "Artículo 592. Declinatoria."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title17",
+      "art-608",
+      "Artículo 608. Levantamiento de la prórroga o de sus efe"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title18",
+      "art-671",
+      "Artículo 671. Incumplimiento del plan de reestructuraci"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title19",
+      "art-672",
+      "Artículo 672. Nombramiento obligatorio de experto."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title19",
+      "art-674",
+      "Artículo 674. Condiciones subjetivas."
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title2",
+      "art-9",
+      "Artículo 9. Penalizaciones."
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title6",
+      "art-24",
+      "Artículo 24. Modificación de la base imponible."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-41",
+      "Artículo 41. Exención por reinversión en vivienda habit"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title6",
+      "art-60-bis",
+      "Artículo 60 bis. Procedimiento para la práctica de las "
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-76",
+      "Artículo 76. Obligados a retener o ingresar a cuenta."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title9",
+      "art-121",
+      "Artículo 121. Plazo de declaración."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title9",
+      "art-123",
+      "Artículo 123. Cambio de residencia a otros Estados de l"
+    ],
+    [
+      "BOE-A-2007-13411",
+      "title3",
+      "art-18",
+      "Artículo 18. Sanciones administrativas."
     ]
   ],
   "turnos": [
@@ -3521,6 +4487,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-131",
       "Artículo 131. Efectividad y comunicación."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title7",
+      "art-184",
+      "Artículo 184. Comisión Mixta de Asuntos Económicos y Fi"
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title10",
+      "art-220",
+      "Artículo 220. Comisión Bilateral de Cooperación Junta d"
     ]
   ],
   "tuviese": [
@@ -3613,6 +4591,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-50",
       "Artículo 50. Pena principal o accesoria de inhabilitaci"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title3",
+      "art-49",
+      "Artículo 49. Competencia por razón de radicar en España"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title4",
+      "art-157",
+      "Artículo 157. Efectos sobre los contratos pendientes de"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title18",
+      "art-616",
+      "Artículo 616. Créditos afectados."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-14",
+      "Artículo 14. Gastos de amortización de los rendimientos"
     ]
   ],
   "turno": [
@@ -3897,6 +4899,42 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-136",
       "Artículo 136. Constitución de las bolsas."
+    ],
+    [
+      "BOE-A-2011-9617",
+      "title3",
+      "art-26",
+      "Artículo 26. Acceso al empleo público y promoción inter"
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho a la asistencia jurídica gratuita."
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title4",
+      "art-50",
+      "Artículo 50. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title2",
+      "art-19",
+      "Artículo 19. Principio general y prácticas comerciales."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-93",
+      "Artículo 93. Excepciones."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title3",
+      "art-62",
+      "Artículo 62. Del nombramiento."
     ]
   ],
   "tuvieren": [
@@ -4019,6 +5057,60 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-59",
       "Artículo 59. Criterios para la formulación de la propue"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title2",
+      "art-7",
+      "Artículo 7. Documentos generales."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title2",
+      "art-41",
+      "Artículo 41. Acumulación de concursos."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title3",
+      "art-61",
+      "Artículo 61. Requisitos para la inscripción."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-199",
+      "Artículo 199. Descripción de los bienes y derechos."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-201",
+      "Artículo 201. Valoración de los bienes y derechos."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title6",
+      "art-280",
+      "Artículo 280. Créditos con privilegio general."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title8",
+      "art-318",
+      "Artículo 318. Prohibiciones."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title18",
+      "art-616-bis",
+      "Artículo 616 bis. Créditos de Derecho público."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title22",
+      "art-698",
+      "Artículo 698. Aprobación del plan."
     ]
   ],
   "tuvo": [
@@ -4093,6 +5185,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-228",
       "Artículo 228. Incidente excepcional de nulidad de actua"
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-33",
+      "Artículo 33. Sustitución forzosa."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-41-bis",
+      "Artículo 41 bis. Concepto de vivienda habitual a efecto"
     ]
   ],
   "tuviesen": [
@@ -4185,6 +5289,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-36",
       "Artículo 36. Independencia, transparencia de las actuac"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-39",
+      "Artículo 39. Independencia, transparencia de las actuac"
     ]
   ],
   "tutelado": [
@@ -4205,6 +5315,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-30",
       "Artículo 30. Directrices generales para el diseño de lo"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title6",
+      "art-60",
+      "Artículo 60. Procedimiento para la práctica de la deduc"
     ]
   ],
   "tudela": [
@@ -4263,6 +5379,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-20",
       "Artículo 20. Deportistas de alto nivel y de alto rendim"
+    ],
+    [
+      "BOE-A-1980-15955",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "turistico": [
@@ -4319,6 +5441,36 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-125",
       "Artículo 125. Municipios turísticos."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title2",
+      "art-37",
+      "Artículo 37. Principios rectores."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title3",
+      "art-71",
+      "Artículo 71. Turismo."
+    ],
+    [
+      "BOE-A-2014-3248",
+      "title2",
+      "art-28",
+      "Artículo 28. Acción Exterior en materia de turismo."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-93",
+      "Artículo 93. Excepciones."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title13",
+      "art-151",
+      "Artículo 151. Definiciones."
     ]
   ],
   "tumultuosos": [
@@ -4327,6 +5479,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-239",
       "Artículo 239. Fuerza mayor."
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-21",
+      "Artículo 21. Correcciones de los ingresos anuales proce"
     ]
   ],
   "tuneles": [
@@ -4373,6 +5531,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-2014-3248",
+      "title2",
+      "art-28",
+      "Artículo 28. Acción Exterior en materia de turismo."
     ]
   ],
   "tumbas": [
@@ -4405,6 +5569,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title9",
       "art-96",
       "Artículo 96. Exclusiones y restricciones del derecho a "
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title10",
+      "art-59",
+      "Artículo 59. Requisitos de aplicación."
     ]
   ],
   "tutorizada": [
@@ -4477,6 +5647,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-146",
       "Artículo 146. Causas."
+    ],
+    [
+      "BOE-A-2025-8159",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title4",
+      "art-27",
+      "Artículo 27. Actuaciones específicas en el ámbito famil"
     ]
   ],
   "tuteladas": [
@@ -4567,6 +5749,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-65",
       "Artículo 65. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-3248",
+      "title2",
+      "art-28",
+      "Artículo 28. Acción Exterior en materia de turismo."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title14",
+      "art-153",
+      "Artículo 153. Información precontractual."
     ]
   ],
   "tuberia": [
@@ -4593,6 +5787,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-9",
       "Artículo 9. Categorías de los sistemas de control de lo"
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title5",
+      "art-107",
+      "Artículo 107. Servidumbres y autorizaciones de paso."
     ]
   ],
   "turbidez": [
@@ -4635,6 +5835,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title8",
       "art-112-bis",
       "Artículo 112 bis. Canon por utilización de las aguas co"
+    ],
+    [
+      "BOE-A-2021-8447",
+      "title3",
+      "art-7",
+      "Artículo 7. Generación eléctrica en dominio público hid"
     ]
   ],
   "turismos": [
@@ -4643,6 +5849,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-95",
       "Artículo 95. Cuota."
+    ],
+    [
+      "BOE-A-2021-8447",
+      "title5",
+      "art-14",
+      "Artículo 14. Promoción de movilidad sin emisiones."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title13",
+      "art-151",
+      "Artículo 151. Definiciones."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-48-bis",
+      "Artículo 48 bis. Reducción de la valoración de los rend"
     ]
   ],
   "turba": [
@@ -4675,6 +5899,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title19",
       "art-691",
       "Artículo 691. Convocatoria de la subasta de bienes hipo"
+    ],
+    [
+      "BOE-A-1995-27964",
+      "title2",
+      "art-5",
+      "Artículo 5. Reclasificación de Personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title11",
+      "art-66",
+      "Artículo 66. Libro Registro de determinadas operaciones"
     ]
   ],
   "tutelante": [
@@ -4771,6 +6007,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-6123",
+      "title1",
+      "art-3",
+      "Artículo 3. Potencia instalada."
     ]
   ],
   "tutorial": [
@@ -4847,6 +6089,82 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-166",
       "Artículo 166. Funciones, perfiles o equipos docentes en"
+    ]
+  ],
+  "turbinacion": [
+    [
+      "BOE-A-2020-17278",
+      "title5",
+      "art-20-quinquies",
+      "Artículo 20 quinquies. Reserva de capacidad de almacena"
+    ]
+  ],
+  "turbina": [
+    [
+      "BOE-A-2014-6123",
+      "title1",
+      "art-3",
+      "Artículo 3. Potencia instalada."
+    ]
+  ],
+  "tubos": [
+    [
+      "BOE-A-1998-23284",
+      "title5",
+      "art-107",
+      "Artículo 107. Servidumbres y autorizaciones de paso."
+    ],
+    [
+      "BOE-A-1998-23284",
+      "title6",
+      "art-110",
+      "Artículo 110. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title6",
+      "art-24-ter",
+      "Artículo 24 ter. Concepto de oro sin elaborar y de prod"
+    ]
+  ],
+  "tur": [
+    [
+      "BOE-A-2002-25421",
+      "title3",
+      "art-43",
+      "Artículo 43. Sistema de intercambio de información para"
+    ]
+  ],
+  "tue": [
+    [
+      "BOE-A-2010-6737",
+      "title6",
+      "art-42",
+      "Artículo 42. Sanciones y contramedidas financieras inte"
+    ]
+  ],
+  "tuitivas": [
+    [
+      "BOE-A-2019-3814",
+      "title4",
+      "art-45",
+      "Artículo 45. Obligaciones tuitivas y disuasorias de las"
+    ]
+  ],
+  "tutelara": [
+    [
+      "BOE-A-2015-4607",
+      "title4",
+      "art-45",
+      "Artículo 45. Modificación del texto refundido de la Ley"
+    ]
+  ],
+  "turones": [
+    [
+      "BOE-A-1992-28925",
+      "title10",
+      "art-59",
+      "Artículo 59. Requisitos de aplicación."
     ]
   ]
 };

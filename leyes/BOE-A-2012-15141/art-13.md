@@ -1,7 +1,0 @@
-# Artículo 13. Procedimiento de modificación de la cuantía del modelo 696.
-
-1. Si en el transcurso de la tramitación del procedimiento, el órgano judicial fijara una cuantía superior a la que inicialmente se determinó por el sujeto pasivo, éste deberá presentar una autoliquidación complementaria en el plazo de un mes a contar desde la firmeza de la resolución que determine la cuantía. Lo mismo ocurrirá en el caso en que la cuantía del procedimiento no se hubiese determinado inicialmente por el sujeto pasivo o en los casos de inadecuación del procedimiento.
-
-Si, por el contrario, la cuantía fijada por el órgano competente fuere inferior a la inicialmente determinada por el sujeto pasivo, éste podrá solicitar que se rectifique la autoliquidación presentada, y en su caso que se devuelva la parte de la cuota tributaria presentada en exceso, de conformidad con lo previsto en la normativa reguladora de las devoluciones de ingresos indebidos de naturaleza tributaria.
-
-2. La Oficina judicial bajo la dirección del Secretario judicial, en el plazo de cinco días desde la notificación de la resolución en la que se determine la cuantía definitiva, comunicará a la Agencia Estatal de Administración Tributaria a través de la «Red de Servicios del Punto Neutro del Consejo General del Poder Judicial», los datos de cada autoliquidación que se modifica entre los que deberá figurar, además del número de justificante de la autoliquidación modificada, la fecha de la notificación de la resolución y la modificación de la cuantía.

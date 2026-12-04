@@ -121,6 +121,54 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title2",
       "articulo-once",
       "Artículo once"
+    ],
+    [
+      "BOE-A-2020-6621",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 24/2013, de 26 de di"
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-18",
+      "Artículo 18. El Comité de Medicamentos de Uso Humano."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-20",
+      "Artículo 20. El Comité de Medicamentos Veterinarios."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title4",
+      "art-43",
+      "Artículo 43. Modificación de la Ley 24/1988, de 28 de j"
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title4",
+      "art-45",
+      "Artículo 45. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title6",
+      "art-94",
+      "Artículo 94. Modificación de la Ley 24/1988, de 28 de j"
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title1",
+      "art-1",
+      "Artículo 1. Integración de los sistemas de compensación"
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title8",
+      "art-26-bis",
+      "Artículo 26 bis. Tipo impositivo reducido."
     ]
   ],
   "oneroso": [
@@ -315,6 +363,24 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title2",
       "art-17",
       "Artículo 17. Régimen de disposición y gravamen de los b"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-195",
+      "Artículo 195. Presunción de donaciones."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-228",
+      "Artículo 228. Presunciones relativas de perjuicio."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title25",
+      "art-725",
+      "Artículo 725. Terceros adquirentes."
     ]
   ],
   "onerosos": [
@@ -329,6 +395,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title4",
       "art-36",
       "Artículo 36"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title7",
+      "art-62",
+      "Artículo 62. Contrato."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title8",
+      "art-87",
+      "Artículo 87. Cláusulas abusivas por falta de reciprocid"
     ]
   ],
   "onerosas": [
@@ -415,6 +493,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title4",
       "art-22",
       "Artículo 22. Herencias y donaciones."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-30",
+      "Artículo 30. Bases de datos."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title7",
+      "art-62",
+      "Artículo 62. Contrato."
     ]
   ],
   "onzas": [
@@ -423,6 +513,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title3",
       "art-36",
       "Artículo 36. Importaciones de pequeños envíos."
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title10",
+      "art-51-bis",
+      "Artículo 51 bis. Concepto de oro de inversión."
     ]
   ],
   "onerosa": [
@@ -507,6 +603,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title21",
       "art-727",
       "Artículo 727. Medidas cautelares específicas."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-22",
+      "Artículo 22. Elementos patrimoniales afectos a una acti"
     ]
   ],
   "onda": [
@@ -577,6 +679,22 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title2",
       "art-18",
       "Artículo 18. Procedimiento de declaración de equivalenc"
+    ]
+  ],
+  "oncologicas": [
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-51",
+      "Artículo 51. Estándares de conducta en la concesión de "
+    ]
+  ],
+  "online": [
+    [
+      "BOE-A-2007-6820",
+      "title9",
+      "art-119",
+      "Artículo 119. Comunicaciones a la Administración tribut"
     ]
   ]
 };

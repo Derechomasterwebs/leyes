@@ -14,5 +14,13 @@ window.BOE_SEARCH_SHARDS["pd"] = {
       "art-23",
       "Artículo 23. Componentes de la retribución por costes f"
     ]
+  ],
+  "pdr": [
+    [
+      "BOE-A-2022-23047",
+      "title1",
+      "art-5",
+      "Artículo 5. Doble financiación."
+    ]
   ]
 };

@@ -51,6 +51,12 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title6",
       "art-86",
       "Artículo 86. Responsabilidad de los organizadores de la"
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title4",
+      "art-22",
+      "Artículo 22. De la sensibilización."
     ]
   ],
   "odontologo": [
@@ -123,6 +129,36 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios rectores de los planes de estudi"
+    ]
+  ],
+  "odorizacion": [
+    [
+      "BOE-A-2002-25421",
+      "title2",
+      "art-12",
+      "Artículo 12. Conexión del distribuidor con las redes de"
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title3",
+      "art-64",
+      "Artículo 64. Odorización del gas natural."
+    ]
+  ],
+  "odorizantes": [
+    [
+      "BOE-A-2002-25421",
+      "title3",
+      "art-64",
+      "Artículo 64. Odorización del gas natural."
+    ]
+  ],
+  "odorizado": [
+    [
+      "BOE-A-2002-25421",
+      "title3",
+      "art-64",
+      "Artículo 64. Odorización del gas natural."
     ]
   ]
 };

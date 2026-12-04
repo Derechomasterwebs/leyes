@@ -15,6 +15,12 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "title4",
       "art-13",
       "Artículo 13. Aspectos generales relativos a la notifica"
+    ],
+    [
+      "BOE-A-2020-7439",
+      "title3",
+      "art-9",
+      "Artículo 9. Aspectos generales relativos a la notificac"
     ]
   ]
 };

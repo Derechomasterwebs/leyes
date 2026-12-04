@@ -20,5 +20,13 @@ window.BOE_SEARCH_SHARDS["th"] = {
       "art-2",
       "Artículo 2. Duración de los programas de apoyo."
     ]
+  ],
+  "thc": [
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-53",
+      "Artículo 53. Control de requisitos adicionales sobre el"
+    ]
   ]
 };

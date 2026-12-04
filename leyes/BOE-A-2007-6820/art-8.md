@@ -1,0 +1,5 @@
+# Artículo 8. Concepto de valores o participaciones homogéneos.
+
+A los exclusivos efectos de este Impuesto, se considerarán valores o participaciones homogéneos procedentes de un mismo emisor aquéllos que formen parte de una misma operación financiera o respondan a una unidad de propósito, incluida la obtención sistemática de financiación, sean de igual naturaleza y régimen de transmisión, y atribuyan a sus titulares un contenido sustancialmente similar de derechos y obligaciones.
+
+No obstante, la homogeneidad de un conjunto de valores no se verá afectada por la eventual existencia de diferencias entre ellos en lo relativo a su importe unitario; fechas de puesta en circulación, de entrega material o de fijación de precios; procedimientos de colocación, incluida la existencia de tramos o bloques destinados a categorías específicas de inversores; o cualesquiera otros aspectos de naturaleza accesoria. En particular, la homogeneidad no resultará alterada por el fraccionamiento de la emisión en tramos sucesivos o por la previsión de ampliaciones.

@@ -64,5 +64,21 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "art-66",
       "Artículo 66. Coste de los derechos de emisión de despac"
     ]
+  ],
+  "pcesta": [
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-22",
+      "Artículo 22. Estimación del precio de mercado y ajuste "
+    ]
+  ],
+  "pcs": [
+    [
+      "BOE-A-2002-25421",
+      "title3",
+      "art-53",
+      "Artículo 53. Contenido de las facturas."
+    ]
   ]
 };

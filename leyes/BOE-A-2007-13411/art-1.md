@@ -1,0 +1,3 @@
+# Artículo 1. Objeto.
+
+Esta Ley establece el régimen específico que habrá de aplicarse a los contratos con consumidores de servicios financieros prestados, negociados y celebrados a distancia, sin perjuicio de la aplicación de la normativa general sobre servicios de la sociedad de la información y comercio electrónico que se contiene en la Ley 34/2002, de 11 de julio, de servicios de la sociedad de la información y comercio electrónico y, en su caso, en el capítulo II del Título III y disposición adicional primera de la Ley 7/1996, de 15 de enero, de ordenación del comercio minorista y demás normativa de aplicación general a los consumidores, así como la normativa especial que rige la prestación de los servicios financieros en cada caso.

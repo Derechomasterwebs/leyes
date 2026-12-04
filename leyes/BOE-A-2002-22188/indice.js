@@ -1,0 +1,272 @@
+// Índice de artículos de BOE-A-2002-22188.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2002-22188"] = {
+  "idBoe": "BOE-A-2002-22188",
+  "titulo": "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica.",
+  "rango": "Ley",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20021114",
+  "fechaPublicacion": "20021115",
+  "fechaActualizacionBoe": "20261127T112846Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/l/2002/11/14/41",
+  "actualizadoLocal": "2026-12-04",
+  "proximaVigenciaBoe": "",
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Ámbito de aplicación.",
+      "archivo": "leyes/BOE-A-2002-22188/art-1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO I — Principios generales",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Principios básicos.",
+      "archivo": "leyes/BOE-A-2002-22188/art-2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO I — Principios generales",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Las definiciones legales.",
+      "archivo": "leyes/BOE-A-2002-22188/art-3.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO I — Principios generales",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Derecho a la información asistencial.",
+      "archivo": "leyes/BOE-A-2002-22188/art-4.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO II — El derecho de información sanitaria",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Titular del derecho a la información asistencial.",
+      "archivo": "leyes/BOE-A-2002-22188/art-5.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO II — El derecho de información sanitaria",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Derecho a la información epidemiológica.",
+      "archivo": "leyes/BOE-A-2002-22188/art-6.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO II — El derecho de información sanitaria",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-7",
+      "titulo": "Artículo 7. El derecho a la intimidad.",
+      "archivo": "leyes/BOE-A-2002-22188/art-7.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO III — Derecho a la intimidad",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-8",
+      "titulo": "Artículo 8. Consentimiento informado.",
+      "archivo": "leyes/BOE-A-2002-22188/art-8.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO IV — El respeto de la autonomía del paciente",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-9",
+      "titulo": "Artículo 9. Límites del consentimiento informado y consentimiento por representación.",
+      "archivo": "leyes/BOE-A-2002-22188/art-9.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO IV — El respeto de la autonomía del paciente",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-10",
+      "titulo": "Artículo 10. Condiciones de la información y consentimiento por escrito.",
+      "archivo": "leyes/BOE-A-2002-22188/art-10.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO IV — El respeto de la autonomía del paciente",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-11",
+      "titulo": "Artículo 11. Instrucciones previas.",
+      "archivo": "leyes/BOE-A-2002-22188/art-11.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO IV — El respeto de la autonomía del paciente",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-12",
+      "titulo": "Artículo 12. Información en el Sistema Nacional de Salud.",
+      "archivo": "leyes/BOE-A-2002-22188/art-12.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO IV — El respeto de la autonomía del paciente",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-13",
+      "titulo": "Artículo 13. Derecho a la información para la elección de médico y de centro.",
+      "archivo": "leyes/BOE-A-2002-22188/art-13.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO IV — El respeto de la autonomía del paciente",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-14",
+      "titulo": "Artículo 14. Definición y archivo de la historia clínica.",
+      "archivo": "leyes/BOE-A-2002-22188/art-14.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO V — La historia clínica",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-15",
+      "titulo": "Artículo 15. Contenido de la historia clínica de cada paciente.",
+      "archivo": "leyes/BOE-A-2002-22188/art-15.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO V — La historia clínica",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-16",
+      "titulo": "Artículo 16. Usos de la historia clínica.",
+      "archivo": "leyes/BOE-A-2002-22188/art-16.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO V — La historia clínica",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-17",
+      "titulo": "Artículo 17. La conservación de la documentación clínica.",
+      "archivo": "leyes/BOE-A-2002-22188/art-17.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO V — La historia clínica",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-18",
+      "titulo": "Artículo 18. Derechos de acceso a la historia clínica.",
+      "archivo": "leyes/BOE-A-2002-22188/art-18.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO V — La historia clínica",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-19",
+      "titulo": "Artículo 19. Derechos relacionados con la custodia de la historia clínica.",
+      "archivo": "leyes/BOE-A-2002-22188/art-19.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO V — La historia clínica",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-20",
+      "titulo": "Artículo 20. Informe de alta.",
+      "archivo": "leyes/BOE-A-2002-22188/art-20.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO VI — Informe de alta y otra documentación clínica",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-21",
+      "titulo": "Artículo 21. El alta del paciente.",
+      "archivo": "leyes/BOE-A-2002-22188/art-21.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO VI — Informe de alta y otra documentación clínica",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-22",
+      "titulo": "Artículo 22. Emisión de certificados médicos.",
+      "archivo": "leyes/BOE-A-2002-22188/art-22.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO VI — Informe de alta y otra documentación clínica",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-23",
+      "titulo": "Artículo 23. Obligaciones profesionales de información técnica, estadística y administrativa.",
+      "archivo": "leyes/BOE-A-2002-22188/art-23.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO VI — Informe de alta y otra documentación clínica",
+      "seccion": "",
+      "derogado": false
+    }
+  ]
+};

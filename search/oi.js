@@ -295,6 +295,36 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title4",
       "art-28",
       "Artículo 28. Régimen aplicable."
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title3",
+      "art-19",
+      "Artículo 19. Medidas para garantizar la prestación sani"
+    ],
+    [
+      "BOE-A-2003-21614",
+      "title5",
+      "art-132",
+      "Artículo 132. Examen y comprobación de la Cuenta Genera"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title3",
+      "art-39",
+      "Artículo 39. Audiencia en consulta en el proceso de ela"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title4",
+      "art-108",
+      "Artículo 108. Modificación de las facultades patrimonia"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title4",
+      "art-164",
+      "Artículo 164. Mantenimiento del contrato por resolución"
     ]
   ],
   "oida": [
@@ -435,6 +465,24 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title4",
       "art-26",
       "Artículo 26. Constitución."
+    ],
+    [
+      "BOE-A-2002-22188",
+      "title4",
+      "art-9",
+      "Artículo 9. Límites del consentimiento informado y cons"
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title10",
+      "art-231",
+      "Artículo 231. Participación en la voluntad del Estado."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title13",
+      "art-511",
+      "Artículo 511. Actuación de la administración concursal."
     ]
   ],
   "oidos": [
@@ -605,6 +653,42 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title5",
       "art-104",
       "Artículo 104. Régimen de guardias."
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2021-9347",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho de las víctimas a ser escuchadas."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title4",
+      "art-80",
+      "Artículo 80. Intervención de la comercialización de cré"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title4",
+      "art-123",
+      "Artículo 123. Derecho a alimentos."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title9",
+      "art-423-bis",
+      "Artículo 423 bis. Adjudicación de bienes hipotecados o "
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title23",
+      "art-710",
+      "Artículo 710. Transmisión de la empresa o de sus unidad"
     ]
   ],
   "oicvm": [
@@ -849,6 +933,42 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title8",
       "art-152",
       "Artículo 152. Comunicaciones a las asociaciones profesi"
+    ],
+    [
+      "BOE-A-2026-24906",
+      "title2",
+      "art-8",
+      "Artículo 8. Vocales de la Comisión."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title3",
+      "art-39",
+      "Artículo 39. Audiencia en consulta en el proceso de ela"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title3",
+      "art-86",
+      "Artículo 86. Reglas de determinación de la retribución."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title4",
+      "art-120",
+      "Artículo 120. Representación y defensa procesal del con"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-194",
+      "Artículo 194. Derechos de adquisición del cónyuge del c"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title13",
+      "art-518",
+      "Artículo 518. Autorizaciones judiciales."
     ]
   ],
   "oirescon": [
@@ -955,6 +1075,24 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title6",
       "art-124",
       "Artículo 124. Cese."
+    ],
+    [
+      "BOE-A-2002-22188",
+      "title6",
+      "art-21",
+      "Artículo 21. El alta del paciente."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title2",
+      "art-22",
+      "Artículo 22. Celebración de la vista."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title17",
+      "art-589",
+      "Artículo 589. Control de la competencia internacional y"
     ]
   ],
   "oiran": [

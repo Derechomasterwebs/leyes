@@ -1,0 +1,9 @@
+# Artículo 47. De las Oficinas Consulares.
+
+1. Las Oficinas Consulares son los órganos de la Administración General del Estado encargados del ejercicio de las funciones consulares y especialmente de prestar asistencia y protección a los españoles en el exterior. Las Oficinas Consulares ejercerán las funciones que les atribuyen la normativa vigente, el Derecho Internacional y los tratados internacionales de los que España es parte.
+
+2. La creación y supresión de las Oficinas Consulares de Carrera y agencias consulares se realizará mediante real decreto del Consejo de Ministros, a iniciativa del Ministerio de Asuntos Exteriores y de Cooperación, del que dependen orgánica y funcionalmente, y a propuesta del Ministerio de Hacienda y Administraciones Públicas, previo informe del Consejo Ejecutivo de Política Exterior.
+
+3. En el supuesto de integración en las Oficinas Consulares de órganos técnicos especializados análogos a los mencionados en el artículo 45.3 de esta ley, su creación y supresión, en cuanto suponen modificación de la estructura de la Oficina, se realizará por real decreto, a iniciativa conjunta del Ministerio de Asuntos Exteriores y de Cooperación y del departamento competente, y a propuesta del Ministerio de Hacienda y Administraciones Públicas, previo informe del Consejo Ejecutivo de Política Exterior.
+
+4. El real decreto de creación fijará el ámbito territorial de la demarcación consular y la sede de la Oficina. Corresponde al Ministerio de Hacienda y Administraciones Públicas aprobar las relaciones de puestos de trabajo para las Oficinas Consulares, a propuesta del Ministerio de Asuntos Exteriores y de Cooperación y previo informe del Consejo Ejecutivo de Política Exterior. Este mismo procedimiento será de aplicación para la creación y aprobación de la estructura de las agencias consulares dependientes de una Oficina Consular de carrera.

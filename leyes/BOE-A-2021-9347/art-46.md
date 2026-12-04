@@ -1,0 +1,11 @@
+# Artículo 46. Diagnóstico y control de contenidos.
+
+1. Las administraciones públicas, en el ámbito de sus competencias, deberán realizar periódicamente diagnósticos, teniendo en cuenta criterios de edad y género, sobre el uso seguro de Internet entre los niños, niñas y adolescentes y las problemáticas de riesgo asociadas, así como de las nuevas tendencias.
+
+2. Las administraciones públicas fomentarán la colaboración con el sector privado, para la creación de entornos digitales seguros, una mayor estandarización en el uso de la clasificación por edades y el etiquetado inteligente de contenidos digitales, para conocimiento de los niños, niñas y adolescentes y apoyo de los progenitores, o de quienes ejerzan funciones de tutela, guarda o acogimiento, en la evaluación y selección de tipos de contenidos, servicios y dispositivos.
+
+Además, las administraciones públicas fomentarán la implementación y el uso de mecanismos de control parental que ayuden a proteger a las personas menores de edad del riesgo de exposición a contenidos y contactos nocivos, así como de los mecanismos de denuncia y bloqueo.
+
+3. Las administraciones públicas, en colaboración con el sector privado y el tercer sector, fomentarán los contenidos positivos en línea y el desarrollo de contenidos adaptados a las necesidades de los diferentes grupos de edad, impulsando entre la industria códigos de autorregulación y corregulación para el uso seguro y responsable en el desarrollo de productos y servicios destinados al público infantil y adolescente, así como fomentar y reforzar la incorporación por parte de la industria de mecanismos de control parental de los contenidos ofrecidos o mediante la puesta en marcha de protocolos de verificación de edad, en aplicaciones y servicios disponibles en Internet para impedir el acceso a los reservados a adultos.
+
+4. Las administraciones públicas trabajarán para conseguir que en los envases de los instrumentos de las nuevas tecnologías deba figurar un aviso mediante el que se advierta de la necesidad de un uso responsable de estas tecnologías para prevenir conductas adictivas específicas. Así mismo, se recomienda a las personas adultas responsables de la educación de la infancia y adolescencia la vigilancia y responsabilidad en el uso adecuado de estas tecnologías.

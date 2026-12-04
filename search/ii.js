@@ -924,5 +924,21 @@ window.BOE_SEARCH_SHARDS["ii"] = {
       "art-32",
       "Artículo 32. Entrada y salida de residuos del territori"
     ]
+  ],
+  "iinv": [
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-13",
+      "Artículo 13. Instalaciones tipo."
+    ]
+  ],
+  "iinvj": [
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-18",
+      "Artículo 18. Incentivo a la inversión por reducción del"
+    ]
   ]
 };

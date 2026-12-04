@@ -1,0 +1,3 @@
+# Artículo 37. Dotaciones excepcionales para asegurar el nivel mínimo en la prestación de los servicios públicos transferidos.
+
+A partir del 1 de enero de 1996, las dotaciones excepcionales de financiación destinadas a asegurar el nivel mínimo en la prestación de los servicios públicos transferidos, reconocidas a las Comunidades Autónomas en virtud de lo dispuesto en sus respectivos Estatutos de Autonomía, previo acuerdo de las correspondientes Comisiones Mixtas Paritarias, se atenderán, en su caso, con cargo a los créditos de la Sección 32, Entes Territoriales, destinados a la participación de las Comunidades Autónomas en los ingresos del Estado.

@@ -63,6 +63,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title5",
       "art-69",
       "Artículo 69. Régimen aplicable al personal ferroviario."
+    ],
+    [
+      "BOE-A-2026-24908",
+      "title4",
+      "art-25",
+      "Artículo 25. El Comité de Coordinación de Servicios Far"
     ]
   ],
   "dramaticos": [
@@ -83,6 +89,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title6",
       "art-71",
       "Artículo 71. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title3",
+      "art-68",
+      "Artículo 68. Cultura y patrimonio."
     ]
   ],
   "drenaje": [
@@ -97,6 +109,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title8",
       "art-91",
       "Artículo 91. Tipos impositivos reducidos."
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title10",
+      "art-46",
+      "Artículo 46. Servicios accesorios incluidos en el régim"
     ]
   ],
   "dragados": [

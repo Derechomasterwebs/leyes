@@ -50,5 +50,13 @@ window.BOE_SEARCH_SHARDS["cv"] = {
       "art-9",
       "Artículo 9. Canon por utilización de puntos de carga ti"
     ]
+  ],
+  "cvgj": [
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-18",
+      "Artículo 18. Incentivo a la inversión por reducción del"
+    ]
   ]
 };

@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["gs"] = {
       "title3",
       "art-47",
       "Artículo 47. Utilización de las nuevas tecnologías en l"
+    ],
+    [
+      "BOE-A-2007-16478",
+      "title5",
+      "art-21",
+      "Artículo 21. Medios y protocolos de comunicación."
     ]
   ]
 };

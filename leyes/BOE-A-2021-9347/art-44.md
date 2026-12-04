@@ -1,0 +1,5 @@
+# Artículo 44. Seguimiento y registro de los casos de violencia sobre las personas menores de edad.
+
+1. Los servicios sociales de atención primaria deberán establecer, de conformidad con el procedimiento que se regule en cada comunidad autónoma, un sistema de seguimiento y registro de los casos de violencia sobre la infancia y la adolescencia en el que consten las notificaciones y comunicaciones recibidas, los casos confirmados y las distintas medidas puestas en marcha en relación con la intervención de dichos servicios sociales.
+
+2. La información estadística de casos de violencia sobre la infancia y la adolescencia procedente de los servicios sociales de atención primaria, junto con la procedente de la entidad pública de protección a la infancia, será incorporada, con la desagregación establecida, en el Registro Unificado de Maltrato Infantil al que se refiere el artículo 22 ter de la Ley Orgánica 1/1996, de 15 de enero, y que pasa a denominarse Registro Unificado de Servicios Sociales sobre Violencia contra la Infancia (en adelante RUSSVI).

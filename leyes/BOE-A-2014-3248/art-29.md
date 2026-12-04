@@ -1,0 +1,3 @@
+# Artículo 29. Acción Exterior en materia agraria, alimentaria, pesquera y medioambiental.
+
+La Acción Exterior en materia agraria, alimentaria, pesquera y medioambiental se orientará a la promoción de los productos y servicios agroalimentarios y pesqueros españoles, a la apertura de nuevos mercados para éstos y a la remoción de los obstáculos comerciales o sanitarios a los mismos, ajustándose a los objetivos establecidos en la política agroalimentaria y pesquera y a los compromisos que, en su caso, se deriven de las estrategias de la Unión Europea, así como a la promoción de la acción internacional en materia medioambiental y de los productos y servicios medioambientales españoles.

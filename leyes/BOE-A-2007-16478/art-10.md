@@ -1,0 +1,5 @@
+# Artículo 10. Excepciones a los equipos básicos.
+
+1. El cliente o en su caso titular de la instalación de generación, podrá optar a su costa por disponer de equipos de medida de calidad o precisión superior a los requeridos para el tipo de punto de medida en el que se encuentra clasificado, sin que ello implique modificación alguna de los procedimientos de estimación de medida y liquidación correspondientes al tipo de equipo reglamentario de que se trate y, asumiendo en todos los casos, el sobrecoste que pueda implicar para el encargado de la lectura.
+
+2. También se podrán instalar, a petición del cliente y con cargo al mismo, equipos de medida de funcionamiento por monedas, tarjetas u otros sistemas de autocontrol, que se acomodarán a la estructura tarifaria vigente. Estos equipos de medida deberán ser de modelo aprobado o tener autorizado su uso y contar con verificación primitiva o la que corresponda y precintado, así como cumplir con el resto de requisitos técnicos y de lectura establecidos en este reglamento y sus instrucciones técnicas complementarias.

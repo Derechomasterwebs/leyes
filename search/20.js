@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["20"] = {
       "art-120",
       "Artículo 120. Regla para determinar la participación en"
     ]
+  ],
+  "2027y": [
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-58",
+      "Artículo 58. Controles generales de las intervenciones "
+    ]
   ]
 };

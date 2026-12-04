@@ -1,0 +1,3 @@
+# Artículo 31. Buena administración.
+
+Se garantiza el derecho a una buena administración, en los términos que establezca la ley, que comprende el derecho de todos ante las Administraciones Públicas, cuya actuación será proporcionada a sus fines, a participar plenamente en las decisiones que les afecten, obteniendo de ellas una información veraz, y a que sus asuntos se traten de manera objetiva e imparcial y sean resueltos en un plazo razonable, así como a acceder a los archivos y registros de las instituciones, corporaciones, órganos y organismos públicos de Andalucía, cualquiera que sea su soporte, con las excepciones que la ley establezca.

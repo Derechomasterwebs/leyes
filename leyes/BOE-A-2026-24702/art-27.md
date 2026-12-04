@@ -1,0 +1,5 @@
+# Artículo 27. Ofertas personalizadas basadas en un tratamiento automatizado.
+
+1. Los prestamistas y los intermediarios de crédito informarán a los consumidores de forma clara y comprensible cuando se les presente una oferta personalizada basada en el tratamiento automatizado de sus datos personales, de que el precio que se les ofrece está personalizado en función de un tratamiento automatizado de datos personales, sin perjuicio de las obligaciones establecidas en el Reglamento (UE) 2016/679, de 27 de abril de 2016, y en la Ley Orgánica 3/2018, de 5 de diciembre.
+
+2. Los prestamistas y los intermediarios deberán informar, a su vez, de las fuentes de datos externas utilizadas en caso de realizar ofertas personalizadas basadas en un tratamiento automatizado de los datos, en virtud del artículo 11.3.b) de la Ley Orgánica 3/2018, de 5 de diciembre. El deber de información relativo a las ofertas personalizadas se considerará cumplido cuando la entidad proporcione la información exigida conforme al Reglamento (UE) 2016/679, de 27 de abril de 2016.

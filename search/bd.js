@@ -20,5 +20,13 @@ window.BOE_SEARCH_SHARDS["bd"] = {
       "art-23",
       "Artículo 23. Iniciación."
     ]
+  ],
+  "bda": [
+    [
+      "BOE-A-2022-23047",
+      "title2",
+      "art-12",
+      "Artículo 12. Sistema de identificación de beneficiarios"
+    ]
   ]
 };

@@ -1,0 +1,5 @@
+# Artículo 54. Medidas cautelares.
+
+1. La jurisdicción exclusiva y excluyente del juez del concurso se extiende a cualquier medida cautelar que afecte o pudiera afectar a los bienes y derechos del concursado integrados o que se integren en la masa activa, cualquiera que sea el tribunal o la autoridad administrativa que la hubiera acordado, excepto las que se adopten en los procesos civiles sobre capacidad, filiación, matrimonio y menores, así como de cualquiera de las adoptadas por los árbitros en el procedimiento arbitral.
+
+2. Si el juez del concurso considerase que las medidas adoptadas por otros tribunales o autoridades administrativas pueden suponer un perjuicio para la adecuada tramitación del concurso de acreedores, acordará la suspensión de las mismas, cualquiera que sea el órgano que las hubiera decretado, y podrá requerirle para que proceda al levantamiento de las medidas adoptadas. Si el requerido no atendiera de inmediato al requerimiento, el juez del concurso planteará conflicto de jurisdicción, conflicto de competencia o cuestión de competencia, según proceda.

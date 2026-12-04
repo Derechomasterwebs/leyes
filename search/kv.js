@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["kv"] = {
       "title6",
       "art-100",
       "Artículo 100. Definiciones."
+    ],
+    [
+      "BOE-A-2007-16478",
+      "title2",
+      "art-7",
+      "Artículo 7. Clasificación de los puntos de medida y fro"
     ]
   ]
 };

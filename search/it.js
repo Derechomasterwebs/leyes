@@ -687,6 +687,36 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title7",
       "art-93",
       "Artículo 93. Efectos."
+    ],
+    [
+      "BOE-A-2010-3514",
+      "title3",
+      "art-18-bis",
+      "Artículo 18 bis. Medidas para garantizar la información"
+    ],
+    [
+      "BOE-A-2007-5825",
+      "title3",
+      "art-64",
+      "Artículo 64. Transportes y comunicaciones."
+    ],
+    [
+      "BOE-A-2011-9617",
+      "title3",
+      "art-22",
+      "Artículo 22. Contrato de acceso de personal investigado"
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title5",
+      "art-34",
+      "Artículo 34. Obligación de declarar."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title14",
+      "art-153",
+      "Artículo 153. Información precontractual."
     ]
   ],
   "itinerantes": [
@@ -695,6 +725,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title2",
       "art-40",
       "Artículo 40. Movilidad geográfica."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-9",
+      "Artículo 9. Dietas y asignaciones para gastos de locomo"
     ]
   ],
   "italiana": [
@@ -811,6 +847,24 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title2",
       "art-8",
       "Artículo 8. Conexión a la red y primera verificación."
+    ],
+    [
+      "BOE-A-2007-16478",
+      "title3",
+      "art-15",
+      "Artículo 15. Corrección de registros de medidas."
+    ],
+    [
+      "BOE-A-2002-25421",
+      "title2",
+      "art-14",
+      "Artículo 14. Requisitos necesarios para realizar la act"
+    ],
+    [
+      "BOE-A-2024-8194",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General de Inteligencia Económic"
     ]
   ],
   "italianas": [
@@ -841,6 +895,14 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title4",
       "art-53",
       "Artículo 53. Objetivos."
+    ]
+  ],
+  "itinerancia": [
+    [
+      "BOE-A-2013-5940",
+      "title2",
+      "art-12",
+      "Artículo 12. Resolución de conflictos."
     ]
   ]
 };

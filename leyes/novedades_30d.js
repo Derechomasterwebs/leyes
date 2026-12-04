@@ -1,9 +1,9 @@
 // Notificaciones de cambios normativos (últimos 30 días y vacatio legis próxima).
 window.BOE_NOVEDADES_30D = {
-  "generado": "2026-12-04T18:09:13.520831+00:00",
+  "generado": "2026-12-04T18:16:53.938268+00:00",
   "desde": "2026-11-04",
   "hasta": "2026-12-04",
-  "total": 36,
+  "total": 47,
   "items": [
     {
       "idBoe": "BOE-A-2026-24928",
@@ -138,6 +138,18 @@ window.BOE_NOVEDADES_30D = {
       "indiceScript": "leyes/BOE-A-2026-24926/indice.js"
     },
     {
+      "idBoe": "BOE-A-2022-23047",
+      "titulo": "Real Decreto 1047/2022, de 27 de diciembre, por el que se regula el sistema de gestión y control de las intervenciones del Plan Estratégico y otras ayudas de la Política Agrícola Común.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-01",
+      "totalArticulos": 145,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2022-23047/indice.js"
+    },
+    {
       "idBoe": "BOE-A-2021-10162",
       "titulo": "Orden HAC/611/2021, de 16 de junio, por la que se aprueba el formulario 035 \"Declaración de inicio, modificación o cese de operaciones comprendidas en los regímenes especiales aplicables a los sujetos pasivos que presten servicios a personas que no tengan la condición de sujetos pasivos o que realicen ventas a distancia de bienes o determinadas entregas nacionales de bienes\" y se determinan la forma y procedimiento para su presentación.",
       "rango": "Orden",
@@ -162,6 +174,18 @@ window.BOE_NOVEDADES_30D = {
       "indiceScript": "leyes/BOE-A-2015-11724/indice.js"
     },
     {
+      "idBoe": "BOE-A-2007-6820",
+      "titulo": "Real Decreto 439/2007, de 30 de marzo, por el que se aprueba el Reglamento del Impuesto sobre la Renta de las Personas Físicas y se modifica el Reglamento de Planes y Fondos de Pensiones, aprobado por Real Decreto 304/2004, de 20 de febrero.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-01",
+      "totalArticulos": 130,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2007-6820/indice.js"
+    },
+    {
       "idBoe": "BOE-A-2003-23186",
       "titulo": "Ley 58/2003, de 17 de diciembre, General Tributaria.",
       "rango": "Ley",
@@ -174,6 +198,18 @@ window.BOE_NOVEDADES_30D = {
       "indiceScript": "leyes/BOE-A-2003-23186/indice.js"
     },
     {
+      "idBoe": "BOE-A-1992-28925",
+      "titulo": "Real Decreto 1624/1992, de 29 de diciembre, por el que se aprueba el Reglamento del Impuesto sobre el Valor Añadido y se modifica el Real Decreto 1041/1990, de 27 de julio, por el que se regulan las declaraciones censales que han de presentar a efectos fiscales los empresarios, los profesionales y otros obligados tributarios; el Real Decreto 338/1990, de 9 de marzo, por el que se regula la composición y la forma de utilización del número de identificación fiscal, el Real Decreto 2402/1985, de 18 de diciembre, por el que se regula el deber de expedir y entregar factura que incumbe a los empresarios y profesionales, y el Real Decreto 1326/1987, de 11 de septiembre, por el que se establece el procedimiento de aplicación de las Directivas de la Comunidad Económica Europea sobre intercambio de información tributaria.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-01",
+      "totalArticulos": 128,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-1992-28925/indice.js"
+    },
+    {
       "idBoe": "BOE-A-1992-28740",
       "titulo": "Ley 37/1992, de 28 de diciembre, del Impuesto sobre el Valor Añadido.",
       "rango": "Ley",
@@ -184,6 +220,18 @@ window.BOE_NOVEDADES_30D = {
       "modificados": 0,
       "cambios": [],
       "indiceScript": "leyes/BOE-A-1992-28740/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2014-6123",
+      "titulo": "Real Decreto 413/2014, de 6 de junio, por el que se regula la actividad de producción de energía eléctrica a partir de fuentes de energía renovables, cogeneración y residuos.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2026-12-30",
+      "totalArticulos": 58,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2014-6123/indice.js"
     },
     {
       "idBoe": "BOE-A-2026-24932",
@@ -1156,6 +1204,457 @@ window.BOE_NOVEDADES_30D = {
         }
       ],
       "indiceScript": "leyes/BOE-A-2026-24914/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-24912",
+      "titulo": "Real Decreto 1040/2026, de 25 de noviembre, por el que se aprueba el Estatuto del Instituto de Crédito Oficial.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-27",
+      "totalArticulos": 35,
+      "modificados": 35,
+      "cambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-estatuto-del-instituto-de-cred",
+          "titulo": "Artículo único. Aprobación del Estatuto del Instituto de Crédito Oficial.",
+          "nota": "Ref. BOE-A-2026-24912 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza.",
+          "nota": "Ref. BOE-A-2026-24912 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Régimen Jurídico.",
+          "nota": "Ref. BOE-A-2026-24912 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Carteras de actividad: «Cartera de Financiación Promocional» y «Cartera de Financiación Transversal».",
+          "nota": "Ref. BOE-A-2026-24912 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Fines.",
+          "nota": "Ref. BOE-A-2026-24912 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Funciones.",
+          "nota": "Ref. BOE-A-2026-24912 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Actividades y facultades instrumentales.",
+          "nota": "Ref. BOE-A-2026-24912 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Determinación de los órganos del Instituto de Crédito Oficial.",
+          "nota": "Ref. BOE-A-2026-24912 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Composición del Consejo General.",
+          "nota": "Ref. BOE-A-2026-24912 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Nombramiento y régimen de los miembros del Consejo General.",
+          "nota": "Ref. BOE-A-2026-24912 (vigencia 2026-11-28)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-24912/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-24909",
+      "titulo": "Real Decreto 1037/2026, de 25 de noviembre, por el que se regula la información previa al consentimiento en la interrupción voluntaria del embarazo y el comité clínico.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-27",
+      "totalArticulos": 13,
+      "modificados": 13,
+      "cambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y finalidad.",
+          "nota": "Ref. BOE-A-2026-24909 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-24909 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios generales de actuación.",
+          "nota": "Ref. BOE-A-2026-24909 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Información común obligatoria.",
+          "nota": "Ref. BOE-A-2026-24909 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Información de carácter voluntario a petición de la mujer gestante.",
+          "nota": "Ref. BOE-A-2026-24909 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Calidad, elaboración y accesibilidad de la información.",
+          "nota": "Ref. BOE-A-2026-24909 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Información a las menores de 16 años.",
+          "nota": "Ref. BOE-A-2026-24909 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Información a las mujeres extranjeras.",
+          "nota": "Ref. BOE-A-2026-24909 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Información a las mujeres con discapacidad.",
+          "nota": "Ref. BOE-A-2026-24909 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Tratamiento de datos.",
+          "nota": "Ref. BOE-A-2026-24909 (vigencia 2026-11-28)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-24909/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-24908",
+      "titulo": "Real Decreto 1036/2026, de 25 de noviembre, por el que se aprueba el Estatuto de la Agencia estatal «Agencia Española de Medicamentos y Productos Sanitarios».",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-27",
+      "totalArticulos": 57,
+      "modificados": 57,
+      "cambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-estatuto-de-la-agencia-estatal",
+          "titulo": "Artículo único. Aprobación del Estatuto de la Agencia estatal «Agencia Española de Medicamentos y Productos Sanitarios».",
+          "nota": "Ref. BOE-A-2026-24908 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza jurídica y adscripción orgánica.",
+          "nota": "Ref. BOE-A-2026-24908 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2026-24908 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios de actuación y confidencialidad.",
+          "nota": "Ref. BOE-A-2026-24908 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Eficacia de sus actos y resoluciones.",
+          "nota": "Ref. BOE-A-2026-24908 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Sede institucional.",
+          "nota": "Ref. BOE-A-2026-24908 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Objeto de la Agencia estatal «Agencia Española de Medicamentos y Productos Sanitarios».",
+          "nota": "Ref. BOE-A-2026-24908 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Competencias de la Agencia estatal «Agencia Española de Medicamentos y Productos Sanitarios».",
+          "nota": "Ref. BOE-A-2026-24908 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Del ejercicio de las potestades.",
+          "nota": "Ref. BOE-A-2026-24908 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Órganos de Gobierno.",
+          "nota": "Ref. BOE-A-2026-24908 (vigencia 2026-11-28)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-24908/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-24907",
+      "titulo": "Real Decreto 1035/2026, de 25 de noviembre, por el que se regula la Seguridad Social de las personas acogedoras especializadas de dedicación exclusiva.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-27",
+      "totalArticulos": 9,
+      "modificados": 9,
+      "cambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-24907 (vigencia 2027-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito subjetivo de aplicación.",
+          "nota": "Ref. BOE-A-2026-24907 (vigencia 2027-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Encuadramiento en el sistema de la Seguridad Social.",
+          "nota": "Ref. BOE-A-2026-24907 (vigencia 2027-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Acción protectora.",
+          "nota": "Ref. BOE-A-2026-24907 (vigencia 2027-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Cotización.",
+          "nota": "Ref. BOE-A-2026-24907 (vigencia 2027-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Extinción del convenio especial.",
+          "nota": "Ref. BOE-A-2026-24907 (vigencia 2027-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Solicitud de suscripción del convenio especial.",
+          "nota": "Ref. BOE-A-2026-24907 (vigencia 2027-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Fecha de inicio del convenio especial.",
+          "nota": "Ref. BOE-A-2026-24907 (vigencia 2027-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Resolución de las solicitudes.",
+          "nota": "Ref. BOE-A-2026-24907 (vigencia 2027-05-27)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-24907/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-24906",
+      "titulo": "Real Decreto 1034/2026, de 25 de noviembre, por el que se regula la Comisión Asesora de Libertad Religiosa.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-27",
+      "totalArticulos": 20,
+      "modificados": 20,
+      "cambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-24906 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza y fines de la Comisión.",
+          "nota": "Ref. BOE-A-2026-24906 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones de la Comisión.",
+          "nota": "Ref. BOE-A-2026-24906 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Composición.",
+          "nota": "Ref. BOE-A-2026-24906 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Presidencia.",
+          "nota": "Ref. BOE-A-2026-24906 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Vicepresidencias.",
+          "nota": "Ref. BOE-A-2026-24906 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Secretaría de la Comisión.",
+          "nota": "Ref. BOE-A-2026-24906 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Vocales de la Comisión.",
+          "nota": "Ref. BOE-A-2026-24906 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Derechos de los Vocales.",
+          "nota": "Ref. BOE-A-2026-24906 (vigencia 2026-11-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Deberes de los Vocales.",
+          "nota": "Ref. BOE-A-2026-24906 (vigencia 2026-11-28)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-24906/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-24809",
+      "titulo": "Real Decreto 1072/2026, de 25 de noviembre, por el que se aprueba el Plan Estatal de Preparación y Respuesta frente a amenazas graves para la salud.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-26",
+      "totalArticulos": 1,
+      "modificados": 1,
+      "cambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-plan-estatal-de-preparacion-y-",
+          "titulo": "Artículo único. Aprobación del Plan Estatal de Preparación y Respuesta frente a amenazas graves para la salud.",
+          "nota": "Ref. BOE-A-2026-24809 (vigencia 2026-11-27)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-24809/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-24702",
+      "titulo": "Real Decreto-ley 44/2026, de 24 de noviembre, de contratos de créditos al consumo y de protección de los prestatarios en la cesión de carteras de créditos dudosos.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-25",
+      "totalArticulos": 130,
+      "modificados": 130,
+      "cambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones relativas al régimen de los contratos de crédito al consumo.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Contratos excluidos.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Carácter imperativo de las normas.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Nulidad del contrato.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Reserva de actividad para la concesión de créditos al consumo.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-02-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Prestación de servicios de intermediación de crédito.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-02-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Actuación mediante intermediarios de crédito.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-02-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Autorización.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-01-25)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-24702/indice.js"
     },
     {
       "idBoe": "BOE-A-2026-24437",

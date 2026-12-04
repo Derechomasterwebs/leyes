@@ -1,0 +1,5 @@
+# Artículo 36 septies. Colaboración con otras entidades o personas físicas.
+
+Los grupos de investigación reconocidos por los agentes públicos del Sistema Español de Ciencia, Tecnología e Innovación, así como su personal de investigación, tanto a través de los anteriores como a través de los órganos, centros, fundaciones o estructuras organizativas similares dedicados a la canalización de las iniciativas investigadoras del personal y a la transferencia de conocimiento, podrán celebrar contratos con personas físicas, universidades, o entidades públicas y privadas para la realización de trabajos de carácter científico y tecnológico, así como para actividades específicas de formación.
+
+Los órganos de gobierno de las entidades en que se enclavan, en el marco de las normas que dicte el Gobierno o los respectivos gobiernos de las Comunidades Autónomas en su caso, regularán los procedimientos de autorización de los trabajos y de celebración de los contratos previstos en el párrafo anterior, así como los criterios para fijar el destino de los bienes y recursos que con ellos se obtengan.

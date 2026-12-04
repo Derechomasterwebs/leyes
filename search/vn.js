@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["vn"] = {
       "art-27",
       "Artículo 27. Retribución financiera de la inversión."
     ]
+  ],
+  "vnaj": [
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-16",
+      "Artículo 16. Retribución a la inversión de la instalaci"
+    ]
   ]
 };

@@ -40,5 +40,29 @@ window.BOE_SEARCH_SHARDS["pm"] = {
       "art-6",
       "Artículo 6. Tipologías de demanda."
     ]
+  ],
+  "pmj": [
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-18",
+      "Artículo 18. Incentivo a la inversión por reducción del"
+    ]
+  ],
+  "pmi": [
+    [
+      "BOE-A-2014-6123",
+      "title4",
+      "art-22",
+      "Artículo 22. Estimación del precio de mercado y ajuste "
+    ]
+  ],
+  "pms": [
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-43",
+      "Artículo 43. Declaración completa de superficies."
+    ]
   ]
 };

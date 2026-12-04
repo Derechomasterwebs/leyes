@@ -20,5 +20,13 @@ window.BOE_SEARCH_SHARDS["tf"] = {
       "art-15",
       "Artículo 15. Directrices generales de los planes de est"
     ]
+  ],
+  "tfue": [
+    [
+      "BOE-A-2010-6737",
+      "title6",
+      "art-42",
+      "Artículo 42. Sanciones y contramedidas financieras inte"
+    ]
   ]
 };

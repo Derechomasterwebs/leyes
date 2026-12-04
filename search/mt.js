@@ -8,5 +8,21 @@ window.BOE_SEARCH_SHARDS["mt"] = {
       "art-2",
       "Artículo 2. Definiciones."
     ]
+  ],
+  "mtd": [
+    [
+      "BOE-A-2022-22127",
+      "title4",
+      "art-28",
+      "Artículo 28. Régimen sancionador en relación al registr"
+    ]
+  ],
+  "mtds": [
+    [
+      "BOE-A-2022-22127",
+      "title4",
+      "art-28",
+      "Artículo 28. Régimen sancionador en relación al registr"
+    ]
   ]
 };

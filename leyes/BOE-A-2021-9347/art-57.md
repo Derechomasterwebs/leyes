@@ -1,0 +1,7 @@
+# Artículo 57. Requisito para el acceso a profesiones, oficios y actividades que impliquen contacto habitual con personas menores de edad.
+
+1. Será requisito para el acceso y ejercicio de cualesquiera profesiones, oficios y actividades que impliquen contacto habitual con personas menores de edad, el no haber sido condenado por sentencia firme por cualquier delito contra la libertad e indemnidad sexuales tipificados en el título VIII de la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal, así como por cualquier delito de trata de seres humanos tipificado en el título VII bis del Código Penal. A tal efecto, quien pretenda el acceso a tales profesiones, oficios o actividades deberá acreditar esta circunstancia mediante la aportación de una certificación negativa del Registro Central de delincuentes sexuales
+
+2. A los efectos de esta ley, son profesiones, oficios y actividades que implican contacto habitual con personas menores de edad, todas aquellas, retribuidas o no, que por su propia naturaleza y esencia conllevan el trato repetido, directo y regular y no meramente ocasional con niños, niñas o adolescentes, así como, en todo caso, todas aquellas que tengan como destinatarios principales a personas menores de edad.
+
+3. Queda prohibido que las empresas y entidades den ocupación en cualesquiera profesiones, oficios y actividades que impliquen contacto habitual con personas menores de edad a quienes tengan antecedentes en el Registro Central de Delincuentes Sexuales y de Trata de Seres Humanos.

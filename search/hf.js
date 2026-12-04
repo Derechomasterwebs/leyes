@@ -34,5 +34,13 @@ window.BOE_SEARCH_SHARDS["hf"] = {
       "art-20",
       "Artículo 20. Régimen sancionador."
     ]
+  ],
+  "hfp": [
+    [
+      "BOE-A-2024-8194",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización general del departamento."
+    ]
   ]
 };

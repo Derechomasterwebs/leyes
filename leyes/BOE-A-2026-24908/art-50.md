@@ -1,0 +1,3 @@
+# Artículo 50. Participación en sociedades mercantiles o fundaciones.
+
+Para el mejor cumplimiento de sus fines la Agencia podrá proponer la creación o participación en sociedades mercantiles o fundaciones, cuyo objeto sea acorde con los objetivos de la Agencia. Será requisito imprescindible la pertinente aprobación de la propuesta por parte del Consejo Rector. En su caso, deberá someterse a la autorización prevista en el artículo 169 de la Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas o al procedimiento establecido en el artículo 114 de la Ley 40/2015, de 1 de octubre, si se trata de sociedades mercantiles, o seguir el procedimiento establecido en su artículo 133, cuando se trate de fundaciones del sector público estatal.

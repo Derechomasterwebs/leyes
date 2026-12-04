@@ -1,5 +1,0 @@
-# Artículo 1. Obligados a la llevanza de los libros registro del Impuesto sobre el Valor Añadido a través de la Sede electrónica de la Agencia Estatal de Administración Tributaria.
-
-1. Los empresarios o profesionales y otros sujetos pasivos del Impuesto sobre el Valor Añadido obligados a la llevanza de los libros registro del Impuesto través de la Sede electrónica de la Agencia Estatal de Administración Tributaria son los establecidos en el artículo 62.6 del Reglamento del Impuesto sobre el Valor Añadido, aprobado por el Real Decreto 1624/1992, de 29 de diciembre.
-
-2. También llevarán los libros registro del Impuesto sobre el Valor Añadido a través de la Sede electrónica de la Agencia Estatal de Administración Tributaria aquellos empresarios o profesionales y otros sujetos pasivos del Impuesto sobre el Valor Añadido que opten por este sistema de llevanza de libros en los términos establecido en el artículo 68 bis del Reglamento del Impuesto sobre el Valor Añadido, aprobado por el Real Decreto 1624/1992, de 29 de diciembre.

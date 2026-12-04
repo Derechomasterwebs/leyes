@@ -1,0 +1,3 @@
+# Artículo 79. Alegaciones.
+
+De las alegaciones presentadas, en su caso, como consecuencia de la información pública, se dará traslado al peticionario, para que éste, a su vez, comunique a la Dirección del área o, en su caso, dependencias de Industria y Energía, de las Delegaciones o Subdelegaciones del Gobierno de las provincias encargadas de la tramitación, lo que estime pertinente en un plazo no superior a quince días. Las Direcciones del área o, en su caso, dependencias de Industria y Energía remitirán las alegaciones recibidas en sus respectivas provincias y las manifestaciones del peticionario en relación con las mismas a la Dirección General de Política Energética y Minas del Ministerio de Economía.

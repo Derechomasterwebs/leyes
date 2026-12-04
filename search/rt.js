@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["rt"] = {
       "art-37",
       "Artículo 37. Corporación RTVE."
     ]
+  ],
+  "rtc": [
+    [
+      "BOE-A-2007-16478",
+      "title5",
+      "art-21",
+      "Artículo 21. Medios y protocolos de comunicación."
+    ]
   ]
 };

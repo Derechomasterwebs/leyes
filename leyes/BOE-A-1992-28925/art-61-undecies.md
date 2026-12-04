@@ -1,0 +1,5 @@
+# Artículo 61 undecies. Obligaciones específicas de facturación.
+
+1. A efectos de lo establecido en el artículo 6 del Reglamento por el que se regulan las obligaciones de facturación, aprobado por el Real Decreto 1619/2012, de 30 de noviembre, toda factura y sus copias expedida por sujetos pasivos acogidos al régimen especial del criterio de caja referentes a operaciones a las que sea aplicable el mismo, contendrá la mención de «régimen especial del criterio de caja».
+
+2. A efectos de lo establecido en el artículo 11 del Reglamento por el que se regulan las obligaciones de facturación aprobado por el Real Decreto 1619/2012, de 30 de noviembre, la expedición de la factura de las operaciones acogidas al régimen especial del criterio de caja deberá producirse en el momento de su realización, salvo cuando el destinatario de la operación sea un empresario o profesional que actúe como tal, en cuyo caso la expedición de la factura deberá realizarse antes del día 16 del mes siguiente a aquel en que se hayan realizado.

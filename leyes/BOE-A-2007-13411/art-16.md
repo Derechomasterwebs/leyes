@@ -1,0 +1,5 @@
+# Artículo 16. Reclamación extrajudicial.
+
+1. El proveedor y el consumidor podrán someter sus conflictos al arbitraje de consumo, mediante adhesión de aquéllos al Sistema Arbitral del Consumo, o a otros sistemas de resolución extrajudicial de conflictos, que figuren en la lista que publica la Comisión Europea sobre sistemas alternativos de resolución de conflictos con consumidores y que respete los principios establecidos por la normativa comunitaria, así como a los mecanismos previstos en la legislación sobre protección de los clientes de servicios financieros.
+
+2. Los órganos arbitrales de consumo o los órganos previstos en la legislación sobre protección de los clientes de servicios financieros, que intervengan en la resolución de reclamaciones sobre servicios financieros prestados a distancia, habrán de cooperar en la resolución de los conflictos de carácter transfronterizo que se produzcan a nivel intracomunitario, a través de la «Red transfronteriza de denuncia extrajudicial sobre servicios financieros» (FIN_NET) o cualquier otro mecanismo habilitado al efecto.

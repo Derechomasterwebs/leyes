@@ -38,5 +38,13 @@ window.BOE_SEARCH_SHARDS["sn"] = {
       "art-18",
       "Artículo 18. Catálogo de medidas estandarizadas de efic"
     ]
+  ],
+  "sns": [
+    [
+      "BOE-A-2025-15652",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivo y fines generales."
+    ]
   ]
 };

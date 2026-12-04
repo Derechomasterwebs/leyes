@@ -1,7 +1,0 @@
-# Artículo 13. Información por parte de las comunidades autónomas.
-
-A los efectos de cumplir con las obligaciones de información establecidas en el artículo 65 de la Ley 7/2022, de 8 de abril, las comunidades autónomas:
-
-a) Calcularán la masa de los biorresiduos municipales separados y reciclados en origen mediante compostaje doméstico y comunitario en su territorio de acuerdo con la Decisión de Ejecución (UE) 2019/1004 de la Comisión, de 7 de junio de 2019, por la que se establecen normas relativas al cálculo, la verificación y la comunicación de datos sobre residuos de conformidad con la Directiva 2008/98/CE del Parlamento Europeo y del Consejo y por la que se deroga la Decisión de Ejecución C (2012) 2384 de la Comisión. Para ello aplicarán la metodología simplificada del anexo V, sin perjuicio de que pueda aplicarse la fórmula contemplada en el anexo II apartado 1 de la Decisión de Ejecución (UE) 2019/1004 de la Comisión, de 7 de junio de 2019, siempre que se dé cumplimiento a los requisitos establecidos en la misma.
-
-b) Enviarán al Ministerio para la Transición Ecológica y el Reto Demográfico la información referida en el apartado a) antes del 1 de septiembre del año posterior respecto al que se hayan recogido los datos, indicando qué metodología de las previstas en el anexo II de la Decisión de Ejecución (UE) 2019/1004 de la Comisión, de 7 de junio de 2019, han empleado para el cálculo de los biorresiduos municipales separados y reciclados en origen mediante compostaje doméstico y comunitario.
