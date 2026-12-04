@@ -78,6 +78,8 @@ def procesar_norma(meta_remota: dict, prev_local: dict | None, fecha_hoy: str, h
             "sinArticulado": True,
             "historialCompleto": True,
             "remisionesPendientes": False,
+            "seoPendiente": False,
+            "busquedaIndexada": True,
         })
         return registro
 
@@ -184,6 +186,8 @@ def procesar_norma(meta_remota: dict, prev_local: dict | None, fecha_hoy: str, h
         "proximaVigenciaBoe": proxima_vigencia,
         "historialCompleto": True,
         "remisionesPendientes": True,
+        "seoPendiente": True,
+        "busquedaIndexada": False,
     })
     return registro
 
