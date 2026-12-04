@@ -2,9 +2,6 @@ name: Sincronizar Legislación BOE
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "15 * * * *"
-
 permissions:
   contents: write
 
@@ -31,7 +28,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A leyes/ search/ BOE-*/ sitemap.xml robots.txt
+          git add -A leyes/ search/ BOE-*/ sitemap.xml robots.txt llms.txt
           if ! git diff --cached --quiet; then
             git commit -m "chore(boe): actualización consolidada $(date -u +'%Y-%m-%d %H:%M UTC')"
             git push
