@@ -25,6 +25,12 @@ window.BOE_SEARCH_SHARDS["ui"] = {
       "title5",
       "art-87",
       "Artículo 87. Coordinación transfronteriza del espectro "
+    ],
+    [
+      "BOE-A-1999-16218",
+      "title1",
+      "art-6",
+      "Artículo 6. Coordinación internacional."
     ]
   ],
   "uimp": [

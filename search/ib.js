@@ -179,6 +179,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-6",
       "Artículo 6. Flexibilización de contratos de suministro "
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-233",
+      "Artículo 233. Régimen de la información sobre supervisi"
     ]
   ],
   "ibericas": [
@@ -365,6 +371,24 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title3",
       "art-2",
       "Artículo 2. Ámbito territorial de las Comisiones de Asi"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title3",
+      "articulo-ciento-sesenta-y-uno",
+      "Artículo ciento sesenta y uno"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title3",
+      "articulo-ciento-sesenta-y-cinco",
+      "Artículo ciento sesenta y cinco"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title4",
+      "art-69",
+      "Artículo 69"
     ]
   ],
   "ibc": [
@@ -429,6 +453,30 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-2",
       "Artículo 2. La Secretaría de Estado de Ciencia, Innovac"
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos y criterios de actuación."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title1",
+      "art-5",
+      "Artículo 5. Prioridades geográficas y temáticas."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title4",
+      "art-33",
+      "Artículo 33. Otras instituciones ejecutoras."
     ]
   ],
   "iberoamerica": [
@@ -473,6 +521,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-1",
       "Artículo 1. Ministerio de Asuntos Exteriores, Unión Eur"
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title4",
+      "art-33",
+      "Artículo 33. Otras instituciones ejecutoras."
     ]
   ],
   "iberoamericana": [
@@ -527,6 +581,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title2",
       "art-61",
       "Artículo 61. Internacionalización."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title2",
+      "art-11",
+      "Artículo 11"
     ]
   ],
   "iba": [

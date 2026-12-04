@@ -67,6 +67,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-86",
       "Artículo 86. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2026-23267",
+      "title3",
+      "art-8",
+      "Artículo 8. Condiciones para la fabricación y el almace"
+    ],
+    [
+      "BOE-A-1984-2215",
+      "title6",
+      "art-7",
+      "Artículo 7. Condiciones generales de las industrias."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title9",
+      "art-149",
+      "Artículo 149"
     ]
   ],
   "ilicitas": [
@@ -371,6 +389,66 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-47",
       "Artículo 47. Medidas en relación con los prestadores de"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title1",
+      "art-3",
+      "Artículo 3. Constitución, Estatutos y personalidad jurí"
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title1",
+      "art-4",
+      "Artículo 4. Inscripción en el Registro."
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title1",
+      "art-5",
+      "Artículo 5. Examen de los requisitos para la inscripció"
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title2",
+      "art-9",
+      "Artículo 9. Actividad."
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento."
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title3",
+      "art-12",
+      "Artículo 12. Efectos de la disolución judicial."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sexto",
+      "Artículo sexto"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cuarenta-y-cuatro",
+      "Artículo cuarenta y cuatro"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-ocho",
+      "Artículo ciento ocho"
     ]
   ],
   "ilegibilidad": [
@@ -513,6 +591,30 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-13",
       "Artículo 13. Los operadores."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-246",
+      "Artículo 246. Publicidad."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-307",
+      "Artículo 307. Infracciones por incumplimiento de las ob"
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title1",
+      "art-2",
+      "Artículo 2. Capacidad para constituir."
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title3",
+      "art-10",
+      "Artículo 10. Disolución o suspensión judicial."
     ]
   ],
   "ilicito": [
@@ -767,6 +869,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title7",
       "art-78",
       "Artículo 78. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2018-11841",
+      "title1",
+      "art-5",
+      "Artículo 5. La Delegación del Gobierno para el Plan Nac"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-304",
+      "Artículo 304. Infracciones por incumplimiento de las ob"
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-140",
+      "Artículo 140."
     ]
   ],
   "ilegalidad": [
@@ -817,6 +937,30 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-57",
       "Artículo 57."
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title3",
+      "art-10",
+      "Artículo 10. Disolución o suspensión judicial."
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sexto",
+      "Artículo sexto"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cuarenta-y-nueve",
+      "Artículo cuarenta y nueve"
     ]
   ],
   "ilimitada": [
@@ -877,6 +1021,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title10",
       "articulo-setenta-y-cinco",
       "Artículo setenta y cinco"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title2",
+      "art-17",
+      "Artículo 17"
     ]
   ],
   "ilicitos": [
@@ -969,6 +1119,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-60",
       "Artículo 60. Protección de los datos de carácter person"
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos y criterios de actuación."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title4",
+      "art-83",
+      "Artículo 83. Información y asesoramiento a la ciudadaní"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-167",
+      "Artículo 167. Criterios de interpretación de los requis"
     ]
   ],
   "ilustrisima": [
@@ -1771,6 +1939,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-114",
+      "Artículo 114. Dotación de Compensación de Insularidad."
     ]
   ],
   "ilegales": [
@@ -1941,6 +2115,54 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-24",
       "Artículo 24. Inspección y Control."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-67",
+      "Artículo 67. Obras y actividades ilegales."
+    ],
+    [
+      "BOE-A-1979-23708",
+      "title4",
+      "articulo-setenta-y-dos",
+      "Artículo setenta y dos"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sexto",
+      "Artículo sexto"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title3",
+      "articulo-ciento-cincuenta-y-cinco",
+      "Artículo ciento cincuenta y cinco"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-setenta-y-ocho",
+      "Artículo ciento setenta y ocho"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title6",
+      "articulo-doscientos-tres",
+      "Artículo doscientos tres"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title7",
+      "articulo-doscientos-once",
+      "Artículo doscientos once."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title2",
+      "art-22",
+      "Artículo 22"
     ]
   ],
   "ilegitimamente": [
@@ -2029,6 +2251,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title1",
+      "art-5",
+      "Artículo 5. Examen de los requisitos para la inscripció"
     ]
   ],
   "ilegitimos": [
@@ -2073,6 +2301,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title7",
       "art-106",
       "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-140",
+      "Artículo 140."
     ]
   ],
   "ilicitamente": [
@@ -2087,6 +2321,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-341-bis",
       "Artículo 341 bis."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-143",
+      "Artículo 143."
     ]
   ],
   "ilustrada": [
@@ -2161,6 +2401,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-19",
       "Artículo 19. Deberes."
+    ],
+    [
+      "BOE-A-2006-17498",
+      "title2",
+      "art-4",
+      "Artículo 4. Derechos y deberes."
     ]
   ],
   "ilimitado": [
@@ -2219,6 +2465,84 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-25",
       "Artículo 25. Grupos y subgrupos en la clasificación de "
+    ]
+  ],
+  "iluminados": [
+    [
+      "BOE-A-2023-7410",
+      "title9",
+      "art-45",
+      "Artículo 45. Condiciones y obligaciones para el fondeo "
+    ]
+  ],
+  "ilegalizacion": [
+    [
+      "BOE-A-2002-12756",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento."
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title3",
+      "art-12",
+      "Artículo 12. Efectos de la disolución judicial."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-ocho",
+      "Artículo ciento ocho"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-veintisiete",
+      "Artículo ciento veintisiete"
+    ]
+  ],
+  "ilegalizado": [
+    [
+      "BOE-A-2002-12756",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sexto",
+      "Artículo sexto"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-ocho",
+      "Artículo ciento ocho"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title3",
+      "articulo-ciento-cincuenta-y-cinco",
+      "Artículo ciento cincuenta y cinco"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-setenta-y-ocho",
+      "Artículo ciento setenta y ocho"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title6",
+      "articulo-doscientos-tres",
+      "Artículo doscientos tres"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title7",
+      "articulo-doscientos-once",
+      "Artículo doscientos once."
     ]
   ]
 };

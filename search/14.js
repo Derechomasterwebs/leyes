@@ -13,6 +13,12 @@ window.BOE_SEARCH_SHARDS["14"] = {
       "title5",
       "art-55",
       "Artículo 55. Fondo de Cooperación para Agua y Saneamien"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title5",
+      "art-58",
+      "Artículo 58. Fondo de Ayuda al Desarrollo."
     ]
   ]
 };

@@ -103,6 +103,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-238",
       "Artículo 238. Otras operaciones especiales en la zona f"
+    ],
+    [
+      "BOE-A-1995-24292",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas de emergencia."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title7",
+      "art-190",
+      "Artículo 190. Ejecución de las garantías."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title8",
+      "art-218",
+      "Artículo 218. Obligaciones relativas a la gestión y eje"
     ]
   ],
   "razon": [
@@ -2415,6 +2433,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-85",
       "Artículo 85. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-70",
+      "Artículo 70. Cuantificación de la tasa por reserva del "
     ]
   ],
   "radioelectronico": [
@@ -2457,6 +2481,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title17",
       "art-307",
       "Artículo 307. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title3",
+      "art-15",
+      "Artículo 15. Régimen de despacho simplificado."
     ]
   ],
   "rango": [
@@ -3631,6 +3661,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-7-bis",
       "Artículo 7 bis. Principios generales para la publicidad"
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos del Plan."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de la Ley."
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos y obligaciones de las personas en "
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title2",
+      "articulo-diez",
+      "Artículo diez"
     ]
   ],
   "radial": [
@@ -3841,6 +3901,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-55",
       "Artículo 55. Venta de animales de compañía."
+    ],
+    [
+      "BOE-A-1979-23708",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero"
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title2",
+      "art-9",
+      "Artículo 9. Actividad."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title2",
+      "art-14",
+      "Artículo 14"
     ]
   ],
   "raciales": [
@@ -4189,6 +4267,72 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-54",
       "Artículo 54. Requisitos de autorización de los certámen"
+    ],
+    [
+      "BOE-A-1996-2468",
+      "title4",
+      "art-23",
+      "Artículo 23. Comunicación para la inclusión en el Regis"
+    ],
+    [
+      "BOE-A-1996-2468",
+      "title4",
+      "art-29",
+      "Artículo 29. Comunicación para la inclusión en el Regis"
+    ],
+    [
+      "BOE-A-1996-2468",
+      "title4",
+      "art-34",
+      "Artículo 34.Comunicación para la inclusión en el Regist"
+    ],
+    [
+      "BOE-A-1996-2468",
+      "title4",
+      "art-39",
+      "Artículo 39. Comunicación para la inclusión en el Regis"
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title6",
+      "art-109",
+      "Artículo 109. Corporaciones de Derecho público."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title6",
+      "art-110",
+      "Artículo 110. Asociaciones y fundaciones."
+    ],
+    [
+      "BOE-A-1979-23708",
+      "title5",
+      "articulo-setenta-y-cinco",
+      "Artículo setenta y cinco"
+    ],
+    [
+      "BOE-A-1979-23708",
+      "title6",
+      "articulo-setenta-y-ocho",
+      "Artículo setenta y ocho"
+    ],
+    [
+      "BOE-A-2026-23267",
+      "title3",
+      "art-7",
+      "Artículo 7. Registro Oficial de Establecimientos y Serv"
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title10",
+      "art-48",
+      "Artículo 48. Administración competente."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title5",
+      "art-75",
+      "Artículo 75."
     ]
   ],
   "radique": [
@@ -4857,6 +5001,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-57",
       "Artículo 57. Requisitos."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title6",
+      "art-159",
+      "Artículo 159. Obras públicas."
+    ],
+    [
+      "BOE-A-1979-23708",
+      "title6",
+      "articulo-setenta-y-seis",
+      "Artículo setenta y seis"
     ]
   ],
   "rapidas": [
@@ -4927,6 +5083,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-36",
       "Artículo 36. Comisiones de reclamaciones."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title9",
+      "art-201",
+      "Artículo 201. Del procedimiento de reforma abreviado."
+    ],
+    [
+      "BOE-A-1995-24292",
+      "title3",
+      "art-21",
+      "Artículo 21. Riesgo grave e inminente."
     ]
   ],
   "razonables": [
@@ -5553,6 +5721,48 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-36",
       "Artículo 36. Criterios generales para la inclusión de u"
+    ],
+    [
+      "BOE-A-2006-17498",
+      "title2",
+      "art-4-bis",
+      "Artículo 4 bis. Régimen de incompatibilidades."
+    ],
+    [
+      "BOE-A-1995-24292",
+      "title3",
+      "art-29",
+      "Artículo 29. Obligaciones de los trabajadores en materi"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-117",
+      "Artículo 117. Ofertas públicas de adquisición voluntari"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-176",
+      "Artículo 176. Requisitos de organización interna."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-177",
+      "Artículo 177. Registros."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title6",
+      "art-185",
+      "Artículo 185. Requisitos de difusión, comunicación y tr"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title8",
+      "art-199",
+      "Artículo 199. Diseño y comercialización de productos fi"
     ]
   ],
   "ramas": [
@@ -6839,6 +7049,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-73",
       "Artículo 73. Actuaciones administrativas preparatorias "
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ochenta-y-cuatro",
+      "Artículo ochenta y cuatro"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-treinta-y-cuatro",
+      "Artículo ciento treinta y cuatro"
     ]
   ],
   "racionalizacion": [
@@ -7093,6 +7315,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-11",
       "Artículo 11. Conciliación de la vida personal y familia"
+    ],
+    [
+      "BOE-A-2018-11841",
+      "title1",
+      "art-11",
+      "Artículo 11. Subsecretaría de Sanidad, Consumo y Bienes"
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title4",
+      "articulo-cincuenta-y-uno",
+      "Artículo cincuenta y uno"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title6",
+      "art-91",
+      "Artículo 91."
     ]
   ],
   "razonada": [
@@ -7515,6 +7761,48 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-44",
       "Artículo 44. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title5",
+      "art-147",
+      "Artículo 147. Documentación de las acciones de supervis"
+    ],
+    [
+      "BOE-A-1979-23708",
+      "title4",
+      "articulo-sesenta-y-cuatro",
+      "Artículo sesenta y cuatro"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-119",
+      "Artículo 119. Código de Conducta."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-270",
+      "Artículo 270. Reglas para la incoación, instrucción y s"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-336",
+      "Artículo 336. Publicidad de acuerdos de iniciación de p"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title4",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-146",
+      "Artículo 146."
     ]
   ],
   "radicadas": [
@@ -7733,6 +8021,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-48",
       "Artículo 48. Impuesto sobre actividades de juego."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title3",
+      "art-11",
+      "Artículo 11. Apoyo a las asociaciones y centros."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title3",
+      "art-23",
+      "Artículo 23. Miembros del Consejo General."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title4",
+      "art-78",
+      "Artículo 78. Actuaciones."
+    ],
+    [
+      "BOE-A-2006-21991",
+      "title2",
+      "art-22",
+      "Artículo 22. Derechos en materia de empleo y ocupación."
     ]
   ],
   "ratificados": [
@@ -7981,6 +8293,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-36",
       "Artículo 36. Criterios generales para la inclusión de u"
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title2",
+      "art-10",
+      "Artículo 10. Aplicación e interpretación."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title2",
+      "art-10",
+      "Artículo 10"
     ]
   ],
   "razonablemente": [
@@ -8385,6 +8709,60 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-48",
       "Artículo 48. Impuesto sobre actividades de juego."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones de los agentes del sistema ferrov"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-70",
+      "Artículo 70. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title2",
+      "articulo-veintiseis",
+      "Artículo veintiséis"
+    ],
+    [
+      "BOE-A-1995-24292",
+      "title3",
+      "art-26",
+      "Artículo 26. Protección de la maternidad."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title8",
+      "art-199",
+      "Artículo 199. Diseño y comercialización de productos fi"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-234",
+      "Artículo 234. Facultades de supervisión e inspección."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-257",
+      "Artículo 257. Medidas de supervisión prudencial."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-275",
+      "Artículo 275. Contenido mínimo de las comunicaciones."
+    ],
+    [
+      "BOE-A-2014-7656",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas a considerar en materia de segurida"
     ]
   ],
   "ratificacion": [
@@ -8699,6 +9077,48 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-18",
       "Artículo 18. Confirmación y declaración oficial de la e"
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title9",
+      "art-200",
+      "Artículo 200. Procedimiento general de reforma del Esta"
+    ],
+    [
+      "BOE-A-2006-21991",
+      "title2",
+      "art-18",
+      "Artículo 18. Derechos en materia de la Seguridad Social"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-veinte",
+      "Artículo veinte"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title5",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title9",
+      "art-151",
+      "Artículo 151"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title11",
+      "art-167",
+      "Artículo 167"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title11",
+      "art-168",
+      "Artículo 168"
     ]
   ],
   "ratificado": [
@@ -8877,6 +9297,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-23",
       "Artículo 23. Competencias de la Comisión Ejecutiva."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title11",
+      "art-168",
+      "Artículo 168"
     ]
   ],
   "rastrojeras": [
@@ -9061,6 +9487,72 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-78",
       "Artículo 78. Pluralismo en el mercado de comunicación a"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-70",
+      "Artículo 70. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-1999-16218",
+      "title1",
+      "articulo-unico-aprobacion-del-plan-tecnico-nacional-de-la-ra",
+      "Artículo único. Aprobación del Plan técnico nacional de"
+    ],
+    [
+      "BOE-A-1999-16218",
+      "title1",
+      "art-1",
+      "Artículo 1. Bandas de frecuencias."
+    ],
+    [
+      "BOE-A-1999-16218",
+      "title1",
+      "art-2",
+      "Artículo 2. Disponibilidad de espectro radioeléctrico."
+    ],
+    [
+      "BOE-A-1999-16218",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos de cobertura."
+    ],
+    [
+      "BOE-A-1999-16218",
+      "title1",
+      "art-4",
+      "Artículo 4. Especificaciones técnicas de los transmisor"
+    ],
+    [
+      "BOE-A-1999-16218",
+      "title1",
+      "art-5",
+      "Artículo 5. Características técnicas de las estaciones."
+    ],
+    [
+      "BOE-A-1999-16218",
+      "title1",
+      "art-6",
+      "Artículo 6. Coordinación internacional."
+    ],
+    [
+      "BOE-A-1999-16218",
+      "title1",
+      "art-7",
+      "Artículo 7. Fases de cobertura."
+    ],
+    [
+      "BOE-A-2011-5834",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-5834",
+      "title3",
+      "art-4",
+      "Artículo 4. Normativa técnica aplicable."
     ]
   ],
   "radio": [
@@ -9369,6 +9861,66 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1979-23708",
+      "title3",
+      "articulo-cincuenta-y-cinco",
+      "Artículo cincuenta y cinco"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-70",
+      "Artículo 70. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-1982-634",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sexto",
+      "Artículo sexto"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cincuenta-y-tres-periodo-de-prohibicion-de-campana-",
+      "Artículo cincuenta y tres. Período de prohibición de ca"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cincuenta-y-ocho",
+      "Artículo cincuenta y ocho"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sesenta-publicidad-electoral-en-medios-de-comunicac",
+      "Artículo sesenta. Publicidad electoral en medios de com"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sesenta-y-cinco",
+      "Artículo sesenta y cinco"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title3",
+      "articulo-ciento-cincuenta-y-cinco",
+      "Artículo ciento cincuenta y cinco"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title9",
+      "art-149",
+      "Artículo 149"
     ]
   ],
   "radicados": [
@@ -9545,6 +10097,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-4",
       "Artículo 4. Dependencia orgánica, soporte administrativ"
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title6",
+      "art-161",
+      "Artículo 161. Infraestructuras del transporte."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title3",
+      "art-12",
+      "Artículo 12. Censo de Asociaciones y Centros en el Exte"
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title4",
+      "art-86",
+      "Artículo 86. Información del Retorno dentro del Portal "
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title10",
+      "art-338",
+      "Artículo 338. Exención del Impuesto sobre el Valor Añad"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title9",
+      "art-152",
+      "Artículo 152"
     ]
   ],
   "racismo": [
@@ -9891,6 +10473,42 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios rectores de los poderes públicos"
+    ],
+    [
+      "BOE-A-2018-11841",
+      "title1",
+      "art-8",
+      "Artículo 8. Dirección General de Cartera Básica de Serv"
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title6",
+      "art-131",
+      "Artículo 131. Caza, pesca, actividades marítimas y orde"
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos del Plan."
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title6",
+      "articulo-ciento-dos",
+      "Artículo ciento dos."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-treinta-y-nueve",
+      "Artículo ciento treinta y nueve"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title2",
+      "art-45",
+      "Artículo 45"
     ]
   ],
   "ratificada": [
@@ -9965,6 +10583,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-19",
       "Artículo 19. Destinos no autorizados."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title9",
+      "art-151",
+      "Artículo 151"
     ]
   ],
   "ratifican": [
@@ -10239,6 +10863,48 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-85",
       "Artículo 85. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title2",
+      "art-19",
+      "Artículo 19. Derechos en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-13",
+      "Artículo 13. Sistemas de gestión de la seguridad."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-42",
+      "Artículo 42. Pruebas empleadas en controles aleatorios "
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title3",
+      "art-34",
+      "Artículo 34. Calidad en el Sistema para la Autonomía y "
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title5",
+      "art-25",
+      "Artículo 25. Sistema nacional coordinado de alertas ali"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title8",
+      "art-218",
+      "Artículo 218. Obligaciones relativas a la gestión y eje"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-setenta-y-cinco-ejercicio-del-voto-por-personas-que",
+      "Artículo setenta y cinco. Ejercicio del voto por person"
     ]
   ],
   "ratificadas": [
@@ -10389,6 +11055,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title11",
       "art-157",
       "Artículo 157. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-70",
+      "Artículo 70. Cuantificación de la tasa por reserva del "
     ]
   ],
   "radiofonica": [
@@ -10415,6 +11087,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-145",
       "Artículo 145. Derecho a la información audiovisual radi"
+    ],
+    [
+      "BOE-A-1999-16218",
+      "title1",
+      "art-7",
+      "Artículo 7. Fases de cobertura."
     ]
   ],
   "rama": [
@@ -10567,6 +11245,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-9",
       "Artículo 9. Sometimiento de la actividad del juego a la"
+    ],
+    [
+      "BOE-A-2010-11157",
+      "title1",
+      "art-5",
+      "Artículo 5. Responsable técnico de servicios biocidas."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-139",
+      "Artículo 139. Modificaciones estructurales."
     ]
   ],
   "razonadamente": [
@@ -10763,6 +11453,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-67",
       "Artículo 67. Contenido de los pliegos de cláusulas admi"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title2",
+      "art-16",
+      "Artículo 16. Módulo económico de distribución de fondos"
     ]
   ],
   "ratios": [
@@ -10837,6 +11533,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-195",
       "Artículo 195. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title3",
+      "art-37",
+      "Artículo 37. Sistema de información del Sistema para la"
     ]
   ],
   "rangos": [
@@ -10979,6 +11681,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-112",
       "Artículo 112. Medidas cautelares en el procedimiento sa"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-12",
+      "Artículo 12. Establecimiento y notificación de nuevas n"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-258",
+      "Artículo 258. Requisitos adicionales de recursos propio"
     ]
   ],
   "racionalizar": [
@@ -11185,6 +11899,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-16",
       "Artículo 16. Otras limitaciones relativas a las zonas d"
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-87",
+      "Artículo 87. Delimitación de las áreas de regeneración "
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-99",
+      "Artículo 99. Cuantía de las ayudas."
     ]
   ],
   "razonamiento": [
@@ -11255,6 +11981,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-46",
       "Artículo 46. Controles relativos a la figura de respons"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title4",
+      "art-90",
+      "Artículo 90"
     ]
   ],
   "radiactivas": [
@@ -11317,6 +12049,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-decimoquinto-procedimientos-de-autorizacion-para-la",
       "Artículo decimoquinto. Procedimientos de autorización p"
+    ],
+    [
+      "BOE-A-1984-1791",
+      "title1",
+      "art-1",
+      "Art. 1.º Objeto y ámbito de aplicación."
     ]
   ],
   "racistas": [
@@ -11337,6 +12075,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-4",
       "Artículo 4. Dignidad humana."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title2",
+      "art-37",
+      "Artículo 37. Principios rectores."
     ]
   ],
   "rapido": [
@@ -11525,6 +12269,42 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-23267",
+      "title1",
+      "art-3",
+      "Artículo 3. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2026-23267",
+      "title5",
+      "art-18",
+      "Artículo 18. Intercambio de información y alertas."
+    ],
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-22",
+      "Artículo 22. Prevención y control toxicológico de bioci"
+    ],
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-24",
+      "Artículo 24. Intercambio de información con las Comunid"
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title5",
+      "art-25",
+      "Artículo 25. Sistema nacional coordinado de alertas ali"
+    ],
+    [
+      "BOE-A-1995-24292",
+      "title2",
+      "art-10",
+      "Artículo 10. Actuaciones de las Administraciones públic"
     ]
   ],
   "racionales": [
@@ -11695,6 +12475,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-68",
       "Artículo 68. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title1",
+      "art-5",
+      "Artículo 5. Examen de los requisitos para la inscripció"
     ]
   ],
   "razonar": [
@@ -11821,6 +12607,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-18",
       "Artículo 18. Operaciones vinculadas."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title4",
+      "art-80",
+      "Artículo 80."
     ]
   ],
   "radica": [
@@ -11927,6 +12719,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title5",
+      "art-50",
+      "Artículo 50. Asunción de deuda del Ente Público Radiote"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sexto",
+      "Artículo sexto"
     ]
   ],
   "radicado": [
@@ -12025,6 +12829,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-32",
       "Artículo 32. Requisitos generales mínimos exigibles a l"
+    ],
+    [
+      "BOE-A-1985-12978",
+      "title5",
+      "articulo-cincuenta-y-seis",
+      "Artículo cincuenta y seis."
     ]
   ],
   "radicara": [
@@ -12461,6 +13271,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-81",
       "Artículo 81. Servicio de comunicación audiovisual radio"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-70",
+      "Artículo 70. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-1999-16218",
+      "title1",
+      "art-2",
+      "Artículo 2. Disponibilidad de espectro radioeléctrico."
     ]
   ],
   "radiologica": [
@@ -12561,6 +13383,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-15",
       "Artículo 15. Información de las personas trabajadoras."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-308",
+      "Artículo 308. Infracciones por incumplimiento de las ob"
     ]
   ],
   "racionalmente": [
@@ -12629,6 +13457,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-341",
       "Artículo 341."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title6",
+      "art-138",
+      "Artículo 138. Deporte y actividades de ocio."
+    ],
+    [
+      "BOE-A-2006-17498",
+      "title2",
+      "art-4",
+      "Artículo 4. Derechos y deberes."
+    ],
+    [
+      "BOE-A-1995-24292",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-271",
+      "Artículo 271. Concurrencia de procedimientos administra"
     ]
   ],
   "ratificando": [
@@ -12791,6 +13643,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-30",
       "Artículo 30. Funciones del Presidente del Organismo."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title10",
+      "art-161",
+      "Artículo 161"
     ]
   ],
   "racionalizando": [
@@ -13211,6 +14069,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1984-1791",
+      "title1",
+      "art-6",
+      "Art. 6.º Requisitos de los establecimientos de fabricac"
     ]
   ],
   "radiacion": [
@@ -13243,6 +14107,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-28",
       "Artículo 28. Animales de compañía en espacios abiertos."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-70",
+      "Artículo 70. Cuantificación de la tasa por reserva del "
     ]
   ],
   "rastreo": [
@@ -13319,6 +14189,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-129",
       "Artículo 129. Definición y alcance del servicio al pasa"
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-98",
+      "Artículo 98. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-107",
+      "Artículo 107. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-59",
+      "Artículo 59. Equipamiento y clases de protección de los"
     ]
   ],
   "radios": [
@@ -13427,6 +14315,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-10",
       "Artículo 10. Competencias de desarrollo normativo y eje"
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title6",
+      "art-28",
+      "Artículo 28. Buques que requieren autorización expresa "
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title7",
+      "art-33",
+      "Artículo 33. Buques excluidos de operaciones fuera de l"
     ]
   ],
   "ramsar": [
@@ -13849,6 +14749,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-25",
       "Artículo 25. Grupos y subgrupos en la clasificación de "
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-70",
+      "Artículo 70. Cuantificación de la tasa por reserva del "
     ]
   ],
   "rasantes": [
@@ -14055,6 +14961,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-119",
       "Artículo 119."
+    ],
+    [
+      "BOE-A-2010-11157",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "ratas": [
@@ -14063,6 +14975,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-119",
       "Artículo 119."
+    ],
+    [
+      "BOE-A-2010-11157",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "rancho": [
@@ -14107,6 +15025,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-316",
       "Artículo 316."
+    ],
+    [
+      "BOE-A-1979-23708",
+      "title3",
+      "articulo-veinticuatro",
+      "Artículo veinticuatro"
     ]
   ],
   "radioelectrica": [
@@ -14181,6 +15105,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-70",
+      "Artículo 70. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-1999-16218",
+      "title1",
+      "art-5",
+      "Artículo 5. Características técnicas de las estaciones."
     ]
   ],
   "radiocomunicaciones": [
@@ -14219,6 +15155,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-85",
       "Artículo 85. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-70",
+      "Artículo 70. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-1999-16218",
+      "title1",
+      "art-2",
+      "Artículo 2. Disponibilidad de espectro radioeléctrico."
+    ],
+    [
+      "BOE-A-2011-5834",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ralentizaran": [
@@ -14281,6 +15235,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-99",
       "Artículo 99. Ministerio de Asuntos Económicos y Transfo"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title9",
+      "art-149",
+      "Artículo 149"
     ]
   ],
   "radioaficionado": [
@@ -14297,6 +15257,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-85",
       "Artículo 85. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-70",
+      "Artículo 70. Cuantificación de la tasa por reserva del "
     ]
   ],
   "radiolocalizacion": [
@@ -14305,6 +15271,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-85",
       "Artículo 85. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-70",
+      "Artículo 70. Cuantificación de la tasa por reserva del "
     ]
   ],
   "radioenlace": [
@@ -14313,6 +15285,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-85",
       "Artículo 85. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-70",
+      "Artículo 70. Cuantificación de la tasa por reserva del "
     ]
   ],
   "radioelectricamente": [
@@ -14329,6 +15307,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-85",
       "Artículo 85. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-70",
+      "Artículo 70. Cuantificación de la tasa por reserva del "
     ]
   ],
   "radioenlaces": [
@@ -14337,6 +15321,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-85",
       "Artículo 85. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-70",
+      "Artículo 70. Cuantificación de la tasa por reserva del "
     ]
   ],
   "radiobusqueda": [
@@ -14345,6 +15335,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-85",
       "Artículo 85. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-70",
+      "Artículo 70. Cuantificación de la tasa por reserva del "
     ]
   ],
   "ram": [
@@ -14369,6 +15365,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios rectores de los poderes públicos"
+    ],
+    [
+      "BOE-A-1979-23708",
+      "title4",
+      "articulo-sesenta-y-cinco",
+      "Artículo sesenta y cinco"
     ]
   ],
   "ratificandola": [
@@ -14421,6 +15423,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-24",
       "Artículo 24. Procedimiento para el reconocimiento de la"
+    ],
+    [
+      "BOE-A-1984-1791",
+      "title1",
+      "art-6",
+      "Art. 6.º Requisitos de los establecimientos de fabricac"
     ]
   ],
   "rastreos": [
@@ -14473,6 +15481,128 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Solicitud y documentación."
+    ]
+  ],
+  "radon": [
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-90",
+      "Artículo 90. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-98",
+      "Artículo 98. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-107",
+      "Artículo 107. Actuaciones subvencionables."
+    ]
+  ],
+  "rapidos": [
+    [
+      "BOE-A-2006-17498",
+      "title2",
+      "art-9",
+      "Artículo 9. Suspensión del contrato."
+    ],
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-22",
+      "Artículo 22. Prevención y control toxicológico de bioci"
+    ]
+  ],
+  "radiofonicas": [
+    [
+      "BOE-A-1979-23708",
+      "title3",
+      "articulo-cincuenta-y-ocho",
+      "Artículo cincuenta y ocho"
+    ]
+  ],
+  "raciones": [
+    [
+      "BOE-A-2025-7659",
+      "title2",
+      "art-4",
+      "Artículo 4. Criterios nutricionales y de sostenibilidad"
+    ],
+    [
+      "BOE-A-2025-7659",
+      "title3",
+      "art-9",
+      "Artículo 9. Requisitos y criterios para la programación"
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos de calidad nutricional y de sost"
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de programación para los estable"
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos de programación de los menús par"
+    ]
+  ],
+  "racion": [
+    [
+      "BOE-A-2025-7659",
+      "title3",
+      "art-9",
+      "Artículo 9. Requisitos y criterios para la programación"
+    ],
+    [
+      "BOE-A-2025-7659",
+      "title3",
+      "art-9-ter",
+      "Artículo 9 ter. Requisitos para la programación de desa"
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos de calidad nutricional y de sost"
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de programación para los estable"
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos de programación de los menús par"
+    ]
+  ],
+  "radioinmunoensayo": [
+    [
+      "BOE-A-2011-11604",
+      "title11",
+      "art-58",
+      "Artículo 58. Cuantías."
+    ]
+  ],
+  "ralentizacion": [
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-45",
+      "Artículo 45. Requisitos de organización y funcionamient"
     ]
   ]
 };

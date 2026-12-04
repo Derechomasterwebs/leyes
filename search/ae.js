@@ -697,6 +697,60 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title1",
+      "art-3",
+      "Artículo 3. Lejanía, insularidad y ultraperiferia."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title6",
+      "art-141",
+      "Artículo 141. Salud, sanidad y farmacia."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title6",
+      "art-161",
+      "Artículo 161. Infraestructuras del transporte."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-73",
+      "Artículo 73. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-1982-634",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1982-634",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title4",
+      "art-91",
+      "Artículo 91."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title9",
+      "art-148",
+      "Artículo 148"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title9",
+      "art-149",
+      "Artículo 149"
     ]
   ],
   "aerea": [
@@ -1425,6 +1479,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-80",
       "Artículo 80. Armonización y adaptación de la normativa "
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-73",
+      "Artículo 73. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "aeroportuario": [
@@ -1565,6 +1625,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-73",
+      "Artículo 73. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "aereas": [
@@ -2385,6 +2451,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-92",
       "Artículo 92. Embargo de los restantes bienes muebles y "
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title9",
+      "art-149",
+      "Artículo 149"
     ]
   ],
   "aeropuerto": [
@@ -2699,6 +2771,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-80",
       "Artículo 80. Armonización y adaptación de la normativa "
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-73",
+      "Artículo 73. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title4",
+      "art-91",
+      "Artículo 91."
     ]
   ],
   "aeroportuarios": [
@@ -3173,6 +3257,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-17",
       "Artículo 17. Dirección General de Seguros y Fondos de P"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-233",
+      "Artículo 233. Régimen de la información sobre supervisi"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-259",
+      "Artículo 259. Supervisión de las sociedades financieras"
     ]
   ],
   "aereo": [
@@ -3763,6 +3859,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title6",
+      "art-160",
+      "Artículo 160. Transportes."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title9",
+      "art-149",
+      "Artículo 149"
     ]
   ],
   "aeroportuaria": [
@@ -3999,6 +4107,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-80",
       "Artículo 80. Armonización y adaptación de la normativa "
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-73",
+      "Artículo 73. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-77",
+      "Artículo 77. Tasa de seguridad aeroportuaria."
     ]
   ],
   "aeronave": [
@@ -4199,6 +4319,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-80",
       "Artículo 80. Armonización y adaptación de la normativa "
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-73",
+      "Artículo 73. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "aereos": [
@@ -4441,6 +4567,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-37",
       "Artículo 37. Grupos y subgrupos de clasificación en los"
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title4",
+      "art-65",
+      "Artículo 65."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title9",
+      "art-149",
+      "Artículo 149"
     ]
   ],
   "aeronautica": [
@@ -4635,6 +4773,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-4",
       "Artículo 4. Dirección General de Programas Industriales"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-73",
+      "Artículo 73. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "aerodromo": [
@@ -4949,6 +5093,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1984-1791",
+      "title1",
+      "art-6",
+      "Art. 6.º Requisitos de los establecimientos de fabricac"
+    ],
+    [
+      "BOE-A-1984-1791",
+      "title1",
+      "art-10",
+      "Art. 10º. Manipulaciones y prácticas de seguridad."
     ]
   ],
   "aeepp": [
@@ -5783,6 +5939,138 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-6",
       "Artículo 6. Entidades."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-43",
+      "Artículo 43. Autorización."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-53",
+      "Artículo 53. Supervisión del cumplimiento de las normas"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-55",
+      "Artículo 55. Competencias de las Comunidades Autónomas "
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-70",
+      "Artículo 70. Información sobre su funcionamiento."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-77",
+      "Artículo 77. Límites a las posiciones y controles de la"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-107",
+      "Artículo 107. Medidas preventivas."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-132",
+      "Artículo 132. Registro."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-148",
+      "Artículo 148. Medidas preventivas."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-149",
+      "Artículo 149. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-166",
+      "Artículo 166. Comité de nombramientos."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-167",
+      "Artículo 167. Criterios de interpretación de los requis"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title6",
+      "art-182",
+      "Artículo 182. Clases de proveedores de suministro de da"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title6",
+      "art-183",
+      "Artículo 183. Reserva de actividad y régimen de supervi"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title6",
+      "art-184",
+      "Artículo 184. Autorización."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title8",
+      "art-217",
+      "Artículo 217. Prueba de conocimientos y competencias ne"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-233",
+      "Artículo 233. Régimen de la información sobre supervisi"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-252",
+      "Artículo 252. Cooperación e intercambio de información "
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-254",
+      "Artículo 254. Cooperación e intercambio de información "
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-264",
+      "Artículo 264. Colegios de supervisores."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-298",
+      "Artículo 298. Infracciones relativas al incumplimiento "
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-332",
+      "Artículo 332. Información y notificación de infraccione"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-333",
+      "Artículo 333. Información y notificación de sentencias "
     ]
   ],
   "aeat": [
@@ -5981,6 +6269,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-85",
       "Artículo 85. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-70",
+      "Artículo 70. Cuantificación de la tasa por reserva del "
     ]
   ],
   "aeronavegabilidad": [
@@ -6089,6 +6383,82 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-6",
       "Artículo 6. Solicitud de inscripción en el Registro Esp"
+    ]
+  ],
+  "aecid": [
+    [
+      "BOE-A-2023-4512",
+      "title2",
+      "art-13",
+      "Artículo 13. La acción humanitaria."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title2",
+      "art-16",
+      "Artículo 16. El Fondo Español de Desarrollo Sostenible "
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title2",
+      "art-19",
+      "Artículo 19. Comité Ejecutivo y gestión."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title3",
+      "art-25",
+      "Artículo 25. El Ministerio de Asuntos Exteriores, Unión"
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title3",
+      "art-28",
+      "Artículo 28. El Consejo Superior de Cooperación para el"
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title4",
+      "art-31",
+      "Artículo 31. La Agencia Española de Cooperación Interna"
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title4",
+      "art-32",
+      "Artículo 32. Las Oficinas de la cooperación española."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title4",
+      "art-35",
+      "Artículo 35. La cooperación descentralizada."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title4",
+      "art-38",
+      "Artículo 38. Organizaciones No Gubernamentales para el "
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title5",
+      "art-43",
+      "Artículo 43. Régimen jurídico del personal de la Agenci"
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title5",
+      "art-45",
+      "Artículo 45. Del voluntariado en la cooperación para el"
+    ]
+  ],
+  "aerodeslizadores": [
+    [
+      "BOE-A-2023-7410",
+      "title8",
+      "art-40",
+      "Artículo 40. Prevención de descargas contaminantes en l"
     ]
   ]
 };

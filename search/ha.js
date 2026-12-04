@@ -8099,6 +8099,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-22",
       "Artículo 22. Los Registros del sector del juego."
+    ],
+    [
+      "BOE-A-2003-21052",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de familia numerosa."
+    ],
+    [
+      "BOE-A-2008-1264",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimiento."
+    ],
+    [
+      "BOE-A-2008-1264",
+      "title1",
+      "art-12",
+      "Artículo 12. Obligaciones de los beneficiarios."
     ]
   ],
   "han": [
@@ -12671,6 +12689,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Control."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title5",
+      "art-141",
+      "Artículo 141. Acciones de supervisión."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title5",
+      "art-147",
+      "Artículo 147. Documentación de las acciones de supervis"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title5",
+      "art-149",
+      "Artículo 149. Actuaciones correctoras derivadas de las "
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title4",
+      "art-22",
+      "Artículo 22. Coordinación de los controles comunitarios"
     ]
   ],
   "halle": [
@@ -13249,6 +13291,72 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-127",
       "Artículo 127. Procedimiento de recaudación frente a los"
+    ],
+    [
+      "BOE-A-1985-12978",
+      "title5",
+      "articulo-cincuenta-y-seis",
+      "Artículo cincuenta y seis."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title3",
+      "art-83",
+      "Artículo 83. Casos de no aplicación de las Especificaci"
+    ],
+    [
+      "BOE-A-1979-23708",
+      "title3",
+      "articulo-veinticuatro",
+      "Artículo veinticuatro"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones del personal del Cuerpo de l"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title3",
+      "art-30",
+      "Artículo 30. Retribuciones del personal del Cuerpo Naci"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title4",
+      "art-46",
+      "Artículo 46. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cuarto",
+      "Artículo cuarto"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-setenta-y-seis",
+      "Artículo setenta y seis"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title5",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "hacen": [
@@ -13605,6 +13713,48 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos generales para la identificación"
+    ],
+    [
+      "BOE-A-1985-12978",
+      "title5",
+      "articulo-sesenta-y-dos",
+      "Artículo sesenta y dos."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title5",
+      "art-147",
+      "Artículo 147. Documentación de las acciones de supervis"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-70",
+      "Artículo 70. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-122",
+      "Artículo 122. Concepto de empresa de servicios de inver"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-dieciocho",
+      "Artículo dieciocho"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title5",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-2014-7656",
+      "title3",
+      "art-21",
+      "Artículo 21. Obligaciones de los administradores de la "
     ]
   ],
   "hallaren": [
@@ -13685,6 +13835,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-335",
       "Artículo 335 (1)."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-31",
+      "Artículo 31. Garantías del proceso."
     ]
   ],
   "hacerlo": [
@@ -14835,6 +14991,84 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-10",
       "Artículo 10. Naturaleza del Sistema Central de Registro"
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title2",
+      "art-17",
+      "Artículo 17. Acceso a la ayuda."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title2",
+      "art-26",
+      "Artículo 26. Acceso a la ayuda."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title2",
+      "art-36",
+      "Artículo 36. Acceso a la ayuda."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title2",
+      "art-46",
+      "Artículo 46. Acceso a la ayuda."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title2",
+      "art-63",
+      "Artículo 63. Acceso a la ayuda."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title2",
+      "art-81",
+      "Artículo 81. Acceso a la ayuda."
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title7",
+      "articulo-ciento-cinco",
+      "Artículo ciento cinco"
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title2",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title3",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title3",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title4",
+      "art-89",
+      "Artículo 89."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title4",
+      "art-103",
+      "Artículo 103."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title4",
+      "art-108",
+      "Artículo 108."
     ]
   ],
   "halla": [
@@ -15083,6 +15317,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-47",
       "Artículo 47. Medidas de salvaguarda respecto de servici"
+    ],
+    [
+      "BOE-A-1996-2468",
+      "title5",
+      "art-46",
+      "Artículo 46. Supervisión de las actuaciones de los orga"
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-28",
+      "Artículo 28. Voto por correo."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ochenta-y-ocho",
+      "Artículo ochenta y ocho"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-ochenta-y-siete-bis",
+      "Artículo ciento ochenta y siete bis"
     ]
   ],
   "haciendo": [
@@ -15781,6 +16039,72 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-26",
       "Artículo 26. Obligaciones específicas con respecto a lo"
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-27",
+      "Artículo 27. Candidaturas y proclamación."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-31",
+      "Artículo 31. Garantías del proceso."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title4",
+      "art-123",
+      "Artículo 123. Puesta en el mercado de los subsistemas m"
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title2",
+      "art-14",
+      "Artículo 14. Prestaciones de promoción de la autonomía "
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title3",
+      "art-39",
+      "Artículo 39. Acción administrativa contra el fraude."
+    ],
+    [
+      "BOE-A-1984-1791",
+      "title1",
+      "art-10",
+      "Art. 10º. Manipulaciones y prácticas de seguridad."
+    ],
+    [
+      "BOE-A-2011-5708",
+      "title1",
+      "art-8",
+      "Artículo 8. Fomento y difusión de la economía social."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cuarenta-y-seis",
+      "Artículo cuarenta y seis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title3",
+      "articulo-ciento-setenta-y-uno",
+      "Artículo ciento setenta y uno"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title5",
+      "art-75",
+      "Artículo 75."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title7",
+      "art-117",
+      "Artículo 117"
     ]
   ],
   "habiendose": [
@@ -16047,6 +16371,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-47",
       "Artículo 47. Inadmisión de solicitudes de aplazamiento "
+    ],
+    [
+      "BOE-A-2006-21991",
+      "title2",
+      "art-19",
+      "Artículo 19. Prestaciones por razones de necesidad."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-98",
+      "Artículo 98. Reglas aplicables en caso de recuperación,"
     ]
   ],
   "habilitante": [
@@ -16517,6 +16853,66 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-47-bis",
       "Artículo 47 bis. Publicación de información relativa a "
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-147",
+      "Artículo 147. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-45",
+      "Artículo 45. Actuación en el supuesto de pruebas con re"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-46",
+      "Artículo 46. Medicamentos que pueden perturbar o dismin"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title5",
+      "art-141",
+      "Artículo 141. Acciones de supervisión."
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title10",
+      "art-50",
+      "Artículo 50. Infracciones administrativas graves y sanc"
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title4",
+      "art-77",
+      "Artículo 77."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-138",
+      "Artículo 138."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-140",
+      "Artículo 140."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-141",
+      "Artículo 141."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-147",
+      "Artículo 147."
     ]
   ],
   "haberse": [
@@ -18803,6 +19199,84 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-28",
       "Artículo 28. Animales de compañía en espacios abiertos."
+    ],
+    [
+      "BOE-A-1979-23708",
+      "title3",
+      "articulo-cuarenta-y-tres",
+      "Artículo cuarenta y tres"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title4",
+      "art-45",
+      "Artículo 45. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title4",
+      "art-46",
+      "Artículo 46. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-67",
+      "Artículo 67. Modificación de la Ley 20/1991, de 7 de ju"
+    ],
+    [
+      "BOE-A-2008-1264",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de la prestación por razón de ne"
+    ],
+    [
+      "BOE-A-2008-1264",
+      "title1",
+      "art-6",
+      "Artículo 6. Rentas o ingresos computables."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title4",
+      "art-47",
+      "Artículo 47. Rentas o ingresos computables."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-128",
+      "Artículo 128. Clases de empresas de servicios de invers"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-130",
+      "Artículo 130. Agentes de empresas de servicios de inver"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title8",
+      "art-209",
+      "Artículo 209. Comercialización a minoristas de determin"
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title2",
+      "art-9",
+      "Artículo 9. Actividad."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-noventa-y-uno",
+      "Artículo noventa y uno"
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-140",
+      "Artículo 140."
     ]
   ],
   "hallasen": [
@@ -19487,6 +19961,60 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-49",
       "Artículo 49. Tasa por la gestión administrativa del jue"
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-125",
+      "Artículo 125. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-128",
+      "Artículo 128. Cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-103",
+      "Artículo 103. Normas de gestión presupuestaria de deter"
+    ],
+    [
+      "BOE-A-2026-23267",
+      "title4",
+      "art-16",
+      "Artículo 16. Formación mínima del personal técnico apli"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title11",
+      "art-343",
+      "Artículo 343. Entidades proveedoras."
+    ],
+    [
+      "BOE-A-1999-16218",
+      "title1",
+      "art-4",
+      "Artículo 4. Especificaciones técnicas de los transmisor"
+    ],
+    [
+      "BOE-A-2011-5834",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-setenta-y-cinco-ejercicio-del-voto-por-personas-que",
+      "Artículo setenta y cinco. Ejercicio del voto por person"
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title4",
+      "art-36",
+      "Artículo 36. Autorización de representantes de terceros"
     ]
   ],
   "habiles": [
@@ -20493,6 +21021,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-32",
       "Artículo 32. Condiciones específicas."
+    ],
+    [
+      "BOE-A-2026-6401",
+      "title1",
+      "art-1",
+      "Artículo 1. Obligación de relacionarse electrónicamente"
     ]
   ],
   "habitadas": [
@@ -20519,6 +21053,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-216",
       "Artículo 216."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title2",
+      "art-15",
+      "Artículo 15. Requisitos de las viviendas."
     ]
   ],
   "habilitantes": [
@@ -20755,6 +21295,66 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-48",
       "Artículo 48. Impuesto sobre actividades de juego."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-33",
+      "Artículo 33. Programas formativos."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-34",
+      "Artículo 34. Cualificación del personal ferroviario."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-72",
+      "Artículo 72. Régimen de seguridad aplicable a la presta"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-70",
+      "Artículo 70. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title3",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title3",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title4",
+      "art-108",
+      "Artículo 108."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-140",
+      "Artículo 140."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-141",
+      "Artículo 141."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-146",
+      "Artículo 146."
     ]
   ],
   "habilitar": [
@@ -20967,6 +21567,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-78",
       "Artículo 78. Personal inspector."
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title4",
+      "art-32",
+      "Artículo 32. Acreditación en la actuación por medio de "
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title4",
+      "art-36",
+      "Artículo 36. Autorización de representantes de terceros"
     ]
   ],
   "hardware": [
@@ -21517,6 +22129,84 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-49",
       "Artículo 49. Tasa por la gestión administrativa del jue"
+    ],
+    [
+      "BOE-A-1996-2468",
+      "title5",
+      "art-43",
+      "Artículo 43. Habilitación de organismos de control."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title2",
+      "art-13",
+      "Artículo 13. La acción humanitaria."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-57",
+      "Artículo 57. Nuevos cruces entre andenes."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-60",
+      "Artículo 60. Cruces para uso exclusivo de la actividad "
+    ],
+    [
+      "BOE-A-2011-5834",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-setenta-y-cinco-ejercicio-del-voto-por-personas-que",
+      "Artículo setenta y cinco. Ejercicio del voto por person"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title5",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-142",
+      "Artículo 142."
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title4",
+      "art-30",
+      "Artículo 30. Identificación o firma electrónica de las "
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title4",
+      "art-31",
+      "Artículo 31. Registro de Funcionarios Habilitados de la"
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title5",
+      "art-48",
+      "Artículo 48. Órganos competentes para la emisión de cop"
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title6",
+      "art-61",
+      "Artículo 61. Transmisiones de datos."
+    ],
+    [
+      "BOE-A-2014-7656",
+      "title3",
+      "art-12",
+      "Artículo 12. Suministro de instalaciones."
     ]
   ],
   "hallare": [
@@ -21645,6 +22335,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-18",
       "Artículo 18. Unidad Central de Juegos."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title3",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title5",
+      "art-65",
+      "Artículo 65."
     ]
   ],
   "habilidades": [
@@ -22277,6 +22979,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-7-bis",
       "Artículo 7 bis. Principios generales para la publicidad"
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title2",
+      "art-24",
+      "Artículo 24. Servicio de centro de día y de noche."
+    ],
+    [
+      "BOE-A-2026-23267",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-11157",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "habilitan": [
@@ -22357,6 +23077,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-50",
       "Artículo 50. Entidades de capital-riesgo y sus socios."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title5",
+      "art-139",
+      "Artículo 139. Actividad de supervisión e inspección de "
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title3",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title3",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title3",
+      "art-53",
+      "Artículo 53."
     ]
   ],
   "habilita": [
@@ -22761,6 +23505,36 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-54",
       "Artículo 54. Inscripción en el Registro de Criadores de"
+    ],
+    [
+      "BOE-A-1996-2468",
+      "title5",
+      "art-43",
+      "Artículo 43. Habilitación de organismos de control."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-69",
+      "Artículo 69. Secciones fronterizas."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title8",
+      "art-225",
+      "Artículo 225. Autoridad competente."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title4",
+      "art-98",
+      "Artículo 98."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title4",
+      "art-99",
+      "Artículo 99."
     ]
   ],
   "habiendolo": [
@@ -22885,6 +23659,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-17",
       "Artículo 17. Oferta vinculante confidencial."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-295",
+      "Artículo 295. Infracciones relativas al incumplimiento "
     ]
   ],
   "habil": [
@@ -23379,6 +24159,72 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-29",
       "Artículo 29. Ingresos de las entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-26",
+      "Artículo 26. Juntas electorales."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title1",
+      "art-15",
+      "Artículo 15. Traslado de valores negociables y regla de"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title6",
+      "art-185",
+      "Artículo 185. Requisitos de difusión, comunicación y tr"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title11",
+      "art-347",
+      "Artículo 347. Movilización de la Cuenta de Ahorro e Inv"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-treinta-y-cinco-actualizacion-del-censo-electoral",
+      "Artículo treinta y cinco. Actualización del Censo Elect"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-noventa-y-siete-mocion-de-censura-del-alcald",
+      "Artículo ciento noventa y siete. Moción de censura del "
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-noventa-y-siete-bis",
+      "Artículo ciento noventa y siete bis"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title3",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title5",
+      "art-63",
+      "Artículo 63."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title5",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho y obligación de relacionarse electr"
     ]
   ],
   "habiliten": [
@@ -23615,6 +24461,42 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-23",
       "Artículo 23. Competencia regulatoria."
+    ],
+    [
+      "BOE-A-2018-11841",
+      "title1",
+      "art-9",
+      "Artículo 9. Dirección General de Ordenación Profesional"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title2",
+      "art-22",
+      "Artículo 22. Competencia normativa de la CNMV."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-128",
+      "Artículo 128. Clases de empresas de servicios de invers"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-setenta-y-cinco-ejercicio-del-voto-por-personas-que",
+      "Artículo setenta y cinco. Ejercicio del voto por person"
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-140",
+      "Artículo 140."
     ]
   ],
   "hacersele": [
@@ -23685,6 +24567,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-124",
       "Artículo 124 (1)."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-noventa-y-ocho",
+      "Artículo noventa y ocho"
     ]
   ],
   "habituales": [
@@ -23885,6 +24773,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-42",
       "Artículo 42. Prohibiciones."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title5",
+      "art-46",
+      "Artículo 46. Deber de cuidado."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title6",
+      "art-89",
+      "Artículo 89."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-141",
+      "Artículo 141."
     ]
   ],
   "habiendo": [
@@ -24523,6 +25429,96 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1996-2468",
+      "title5",
+      "art-43",
+      "Artículo 43. Habilitación de organismos de control."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-28",
+      "Artículo 28. Voto por correo."
+    ],
+    [
+      "BOE-A-2003-21052",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de familia numerosa."
+    ],
+    [
+      "BOE-A-1979-23708",
+      "title2",
+      "articulo-noveno",
+      "Artículo noveno"
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title2",
+      "art-19-bis",
+      "Artículo 19 bis. Servicio de cuidados y apoyos en vivie"
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title2",
+      "art-6",
+      "Artículo 6. Definición de persona española retornada."
+    ],
+    [
+      "BOE-A-2006-21991",
+      "title2",
+      "art-19",
+      "Artículo 19. Prestaciones por razones de necesidad."
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title3",
+      "art-15",
+      "Artículo 15. Régimen de despacho simplificado."
+    ],
+    [
+      "BOE-A-1984-1791",
+      "title1",
+      "art-10",
+      "Art. 10º. Manipulaciones y prácticas de seguridad."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sesenta-y-cuatro",
+      "Artículo sesenta y cuatro"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-noventa-y-siete",
+      "Artículo noventa y siete"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title3",
+      "articulo-ciento-setenta-y-dos",
+      "Artículo ciento setenta y dos"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-ochenta-y-dos",
+      "Artículo ciento ochenta y dos"
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-140",
+      "Artículo 140."
+    ],
+    [
+      "BOE-A-2026-2622",
+      "title2",
+      "art-23",
+      "Artículo 23. Superación de las fases de oposición y con"
     ]
   ],
   "hay": [
@@ -24801,6 +25797,42 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-58",
       "Artículo 58. Cesión y adopción de animales de compañía."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title3",
+      "art-20",
+      "Artículo 20. Régimen presupuestario y cuentas anuales."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-140",
+      "Artículo 140. Revocación y suspensión de la autorizació"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-167",
+      "Artículo 167. Criterios de interpretación de los requis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-veintitres",
+      "Artículo veintitrés"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-veintisiete",
+      "Artículo veintisiete"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-noventa-y-siete",
+      "Artículo noventa y siete"
     ]
   ],
   "haciendolo": [
@@ -24893,6 +25925,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-139",
       "Artículo 139. Comprobación del replanteo."
+    ],
+    [
+      "BOE-A-2011-5834",
+      "title3",
+      "art-8",
+      "Artículo 8. Consulta e intercambio de información entre"
     ]
   ],
   "habidas": [
@@ -25547,6 +26585,180 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-146",
       "Artículo 146. Catálogo de acontecimientos de interés ge"
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, régimen jurídico y ámbito territori"
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuaciones objeto de subvención y líneas d"
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title2",
+      "art-23",
+      "Artículo 23. Objeto de la ayuda."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title2",
+      "art-24",
+      "Artículo 24. Requisitos de las viviendas."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-113",
+      "Artículo 113. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-133",
+      "Artículo 133. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-140",
+      "Artículo 140. Objeto de la ayuda."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title3",
+      "art-22",
+      "Artículo 22. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-70",
+      "Artículo 70. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-86",
+      "Artículo 86. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-99",
+      "Artículo 99. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-107",
+      "Artículo 107. Fondo especial de financiación a favor de"
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title2",
+      "articulo-catorce",
+      "Artículo catorce"
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title4",
+      "articulo-cincuenta-y-seis",
+      "Artículo cincuenta y seis"
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title4",
+      "articulo-sesenta-y-tres",
+      "Artículo sesenta y tres"
+    ],
+    [
+      "BOE-A-2011-5834",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title3",
+      "articulo-ciento-sesenta-y-cinco",
+      "Artículo ciento sesenta y cinco"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title3",
+      "articulo-ciento-setenta-y-cinco-subvencion-de-gastos-en-elec",
+      "Artículo ciento setenta y cinco. Subvención de gastos e"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-ochenta-y-cuatro-concejales-de-municipios-co",
+      "Artículo ciento ochenta y cuatro. Concejales de Municip"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-ochenta-y-siete",
+      "Artículo ciento ochenta y siete"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-noventa-y-tres-subvenciones-de-gastos-electo",
+      "Artículo ciento noventa y tres. Subvenciones de gastos "
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-noventa-y-seis",
+      "Artículo ciento noventa y seis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-noventa-y-siete-bis",
+      "Artículo ciento noventa y siete bis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title5",
+      "articulo-doscientos-uno",
+      "Artículo doscientos uno"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title6",
+      "articulo-doscientos-cinco",
+      "Artículo doscientos cinco"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title6",
+      "articulo-doscientos-siete",
+      "Artículo doscientos siete"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title7",
+      "articulo-doscientos-veintisiete-subvencion-de-gastos-elector",
+      "Artículo doscientos veintisiete. Subvención de gastos e"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title4",
+      "art-69",
+      "Artículo 69"
     ]
   ],
   "habiendolas": [
@@ -26061,6 +27273,96 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-15",
       "Artículo 15. Derechos y obligaciones de los participant"
+    ],
+    [
+      "BOE-A-1996-2468",
+      "title5",
+      "art-43",
+      "Artículo 43. Habilitación de organismos de control."
+    ],
+    [
+      "BOE-A-1996-2468",
+      "title5",
+      "art-46",
+      "Artículo 46. Supervisión de las actuaciones de los orga"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-24",
+      "Artículo 24. Vigencia del certificado de seguridad únic"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-40",
+      "Artículo 40. Controles para detección del consumo de al"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-46",
+      "Artículo 46. Medicamentos que pueden perturbar o dismin"
+    ],
+    [
+      "BOE-A-1979-23708",
+      "title3",
+      "articulo-treinta-y-ocho",
+      "Artículo treinta y ocho"
+    ],
+    [
+      "BOE-A-2021-4630",
+      "title4",
+      "art-19",
+      "Artículo 19. Transparencia y rendición de cuentas."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title11",
+      "art-352",
+      "Artículo 352. Requisitos de las IIC elegibles para la C"
+    ],
+    [
+      "BOE-A-2011-5834",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cuarenta-y-ocho",
+      "Artículo cuarenta y ocho"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-setenta-y-cinco-ejercicio-del-voto-por-personas-que",
+      "Artículo setenta y cinco. Ejercicio del voto por person"
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-140",
+      "Artículo 140."
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title4",
+      "art-30",
+      "Artículo 30. Identificación o firma electrónica de las "
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title4",
+      "art-31",
+      "Artículo 31. Registro de Funcionarios Habilitados de la"
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title5",
+      "art-48",
+      "Artículo 48. Órganos competentes para la emisión de cop"
     ]
   ],
   "habiendola": [
@@ -26637,6 +27939,66 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-51",
       "Artículo 51. Identificación de animales de compañía."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-103",
+      "Artículo 103. Normas de gestión presupuestaria de deter"
+    ],
+    [
+      "BOE-A-2026-6401",
+      "title1",
+      "art-1",
+      "Artículo 1. Obligación de relacionarse electrónicamente"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-92",
+      "Artículo 92. Reglas aplicables en caso de concurso de u"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-176",
+      "Artículo 176. Requisitos de organización interna."
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title3",
+      "art-7",
+      "Artículo 7. Punto de Acceso General electrónico."
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title4",
+      "art-35",
+      "Artículo 35. Acreditación y verificación de las represe"
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title4",
+      "art-42",
+      "Artículo 42. Práctica de las notificaciones a través de"
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title4",
+      "art-43",
+      "Artículo 43. Aviso de puesta a disposición de la notifi"
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title4",
+      "art-44",
+      "Artículo 44. Notificación a través de la Dirección Elec"
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title4",
+      "art-45",
+      "Artículo 45. Notificación electrónica en sede electróni"
     ]
   ],
   "habitacion": [
@@ -26681,6 +28043,132 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-5",
       "Artículo 5. Arrendamientos excluidos."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title2",
+      "art-22",
+      "Artículo 22. Personas arrendatarias y cesionarias."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title2",
+      "art-32",
+      "Artículo 32. Personas arrendatarias y cesionarias."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title2",
+      "art-42",
+      "Artículo 42. Personas arrendatarias y cesionarias."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title2",
+      "art-59",
+      "Artículo 59. Personas adquirentes, arrendatarias y cesi"
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title2",
+      "art-69",
+      "Artículo 69. Personas arrendatarias y cesionarias."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-115",
+      "Artículo 115. Objeto de la ayuda."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-116",
+      "Artículo 116. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-117",
+      "Artículo 117. Modificación del límite de ingresos de la"
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-118",
+      "Artículo 118. Compatibilidad de la ayuda."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-119",
+      "Artículo 119. Cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-122",
+      "Artículo 122. Abono de la ayuda."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-126",
+      "Artículo 126. Solución habitacional."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-127",
+      "Artículo 127. Renta arrendaticia o precio de la cesión."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-128",
+      "Artículo 128. Cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-131",
+      "Artículo 131. Abono de la ayuda."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-132",
+      "Artículo 132. Objeto de la ayuda."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-133",
+      "Artículo 133. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-135",
+      "Artículo 135. Modificación de la renta máxima mensual."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-136",
+      "Artículo 136. Compatibilidad de la ayuda."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-137",
+      "Artículo 137. Cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ochenta-y-seis",
+      "Artículo ochenta y seis"
     ]
   ],
   "habilitarse": [
@@ -26781,6 +28269,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-17",
       "Artículo 17. Determinación de la renta."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-123",
+      "Artículo 123. Gestión de la ayuda mediante entidades ar"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-veintitres",
+      "Artículo veintitrés"
     ]
   ],
   "haciendas": [
@@ -27317,6 +28817,180 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-10",
       "Artículo 10. Impuesto sobre el Incremento de Valor de l"
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title7",
+      "art-180",
+      "Artículo 180. Coordinación de políticas fiscales y fina"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-64",
+      "Artículo 64. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-79",
+      "Artículo 79. Régimen jurídico y saldos deudores."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-80",
+      "Artículo 80. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-81",
+      "Artículo 81. Cesión de la recaudación líquida por IVA: "
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-82",
+      "Artículo 82. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-83",
+      "Artículo 83. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-84",
+      "Artículo 84. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-85",
+      "Artículo 85. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-86",
+      "Artículo 86. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-87",
+      "Artículo 87. Entregas a cuenta."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-88",
+      "Artículo 88. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-89",
+      "Artículo 89. Cesión de la recaudación líquida por IVA: "
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-90",
+      "Artículo 90. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-91",
+      "Artículo 91. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-92",
+      "Artículo 92. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-93",
+      "Artículo 93. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-95",
+      "Artículo 95. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-96",
+      "Artículo 96. Participación de los Territorios Histórico"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-97",
+      "Artículo 97. Participación de las entidades locales de "
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-98",
+      "Artículo 98. Participación de las Ciudades de Ceuta y d"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-99",
+      "Artículo 99. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-100",
+      "Artículo 100. Compensación a los Ayuntamientos de los b"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-102",
+      "Artículo 102. Anticipos a favor de los Ayuntamientos po"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-104",
+      "Artículo 104. Información a suministrar por las Corpora"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-105",
+      "Artículo 105. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-106",
+      "Artículo 106. Financiación de instituciones del Municip"
+    ],
+    [
+      "BOE-A-1982-634",
+      "title6",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title9",
+      "art-142",
+      "Artículo 142"
     ]
   ],
   "haberlo": [
@@ -27517,6 +29191,42 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-31",
       "Artículo 31. Extinción de la licencia."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title4",
+      "art-111",
+      "Artículo 111. Evaluación del subsistema tras su constru"
+    ],
+    [
+      "BOE-A-2007-21500",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficiarios de los anticipos."
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title1",
+      "art-5",
+      "Artículo 5. Titulares de derechos."
+    ],
+    [
+      "BOE-A-1995-24292",
+      "title7",
+      "art-43",
+      "Artículo 43. Requerimientos de la Inspección de Trabajo"
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title5",
+      "art-82",
+      "Artículo 82."
     ]
   ],
   "hallarse": [
@@ -28071,6 +29781,42 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-13",
       "Artículo 13. Los operadores."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-23",
+      "Artículo 23. Candidatos elegibles."
+    ],
+    [
+      "BOE-A-1979-25084",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-16",
+      "Artículo 16. Investigación y desarrollo."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-129",
+      "Artículo 129. Reserva de actividad y denominación."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title4",
+      "art-102",
+      "Artículo 102."
+    ],
+    [
+      "BOE-A-2026-2622",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos generales."
     ]
   ],
   "habitabilidad": [
@@ -28181,6 +29927,84 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-26",
       "Artículo 26. Habitabilidad de la vivienda."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, régimen jurídico y ámbito territori"
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title2",
+      "art-15",
+      "Artículo 15. Requisitos de las viviendas."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title2",
+      "art-75",
+      "Artículo 75. Cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-95",
+      "Artículo 95. Objeto de la ayuda."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-98",
+      "Artículo 98. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-99",
+      "Artículo 99. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-102",
+      "Artículo 102. Abono de la ayuda."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-107",
+      "Artículo 107. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-108",
+      "Artículo 108. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-111",
+      "Artículo 111. Abono de las ayudas."
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title2",
+      "art-18",
+      "Artículo 18. Prestación económica para cuidados en el e"
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title2",
+      "articulo-once",
+      "Artículo once"
+    ],
+    [
+      "BOE-A-2011-5834",
+      "title3",
+      "art-10",
+      "Artículo 10. Ejecución del proyecto técnico."
     ]
   ],
   "habilitara": [
@@ -28405,6 +30229,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-21",
       "Artículo 21. Comprobación y control."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-274",
+      "Artículo 274. Canales de comunicación."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title4",
+      "art-98",
+      "Artículo 98."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title4",
+      "art-99",
+      "Artículo 99."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title5",
+      "art-119",
+      "Artículo 119."
     ]
   ],
   "habido": [
@@ -28595,6 +30443,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title12",
       "art-72",
       "Artículo 72. Clases y prescripción de las faltas."
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title9",
+      "art-46",
+      "Artículo 46. Publicidad de alimentos dirigida a menores"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-treinta-y-nueve",
+      "Artículo ciento treinta y nueve"
     ]
   ],
   "habersela": [
@@ -28749,6 +30609,66 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-49",
       "Artículo 49. Inscripción en el Registro de entidades de"
+    ],
+    [
+      "BOE-A-1996-2468",
+      "title5",
+      "art-48",
+      "Artículo 48. Extinción y suspensión temporal de las hab"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title5",
+      "art-147",
+      "Artículo 147. Documentación de las acciones de supervis"
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title3",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title3",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title3",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title3",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title3",
+      "art-56",
+      "Artículo 56."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title4",
+      "art-102",
+      "Artículo 102."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title4",
+      "art-103",
+      "Artículo 103."
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title4",
+      "art-31",
+      "Artículo 31. Registro de Funcionarios Habilitados de la"
     ]
   ],
   "haberlos": [
@@ -28939,6 +30859,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-141",
       "Artículo 141."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title10",
+      "art-338",
+      "Artículo 338. Exención del Impuesto sobre el Valor Añad"
     ]
   ],
   "habida": [
@@ -29121,6 +31047,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-34",
       "Artículo 34. Indemnización al arrendatario."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-130",
+      "Artículo 130. Acceso a la ayuda."
+    ],
+    [
+      "BOE-A-1995-24292",
+      "title3",
+      "art-21",
+      "Artículo 21. Riesgo grave e inminente."
     ]
   ],
   "hallan": [
@@ -29195,6 +31133,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-veintitres",
+      "Artículo veintitrés"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ochenta-y-dos",
+      "Artículo ochenta y dos"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ochenta-y-ocho",
+      "Artículo ochenta y ocho"
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title3",
+      "art-54",
+      "Artículo 54."
     ]
   ],
   "hayanse": [
@@ -29253,6 +31215,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-instalaciones-",
       "Artículo único. Modificación del Reglamento de Instalac"
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-98",
+      "Artículo 98. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-107",
+      "Artículo 107. Actuaciones subvencionables."
     ]
   ],
   "harinas": [
@@ -29285,6 +31259,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-179",
       "Artículo 179."
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos de programación de los menús par"
     ]
   ],
   "habitualidad": [
@@ -29365,6 +31345,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-10",
       "Artículo 10. Capacidad de obrar de las restantes empres"
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-143",
+      "Artículo 143."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-146",
+      "Artículo 146."
     ]
   ],
   "habiendolos": [
@@ -29441,6 +31433,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title15",
       "art-176",
       "Artículo 176. Prórroga de las medidas extraordinarias d"
+    ],
+    [
+      "BOE-A-2003-21052",
+      "title3",
+      "art-17",
+      "Artículo 17. Obligaciones de los titulares de familia n"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title2",
+      "art-39",
+      "Artículo 39"
     ]
   ],
   "habria": [
@@ -29617,6 +31621,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-16",
       "Artículo 16. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title4",
+      "art-72",
+      "Artículo 72."
     ]
   ],
   "habitante": [
@@ -29679,6 +31689,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-23",
       "Artículo 23. Fondo de Competitividad."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-86",
+      "Artículo 86. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-107",
+      "Artículo 107. Fondo especial de financiación a favor de"
     ]
   ],
   "hallada": [
@@ -29811,6 +31833,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-220",
       "Artículo 220."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title1",
+      "art-1",
+      "Artículo 1. Archipiélago atlántico."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title1",
+      "art-5",
+      "Artículo 5. Prioridades geográficas y temáticas."
     ]
   ],
   "hallaran": [
@@ -29897,6 +31931,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "articulo-setenta-y-dos",
       "Artículo setenta y dos"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-setenta-y-dos",
+      "Artículo setenta y dos"
     ]
   ],
   "habitan": [
@@ -29929,6 +31969,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-40",
       "Artículo 40. Funciones de la Administración autonómica."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title1",
+      "art-1",
+      "Artículo 1. Archipiélago atlántico."
     ]
   ],
   "habilitando": [
@@ -30047,6 +32093,42 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-28",
       "Artículo 28. Contenido mínimo de la licencia."
+    ],
+    [
+      "BOE-A-2006-21991",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho a ser elector y elegible."
+    ],
+    [
+      "BOE-A-2025-7659",
+      "title3",
+      "art-9-bis",
+      "Artículo 9 bis. Promoción de la lactancia materna duran"
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas sobre instalaciones y organización"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-setenta-y-cinco-ejercicio-del-voto-por-personas-que",
+      "Artículo setenta y cinco. Ejercicio del voto por person"
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title4",
+      "art-91",
+      "Artículo 91."
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title5",
+      "art-54",
+      "Artículo 54. Conservación de documentos electrónicos."
     ]
   ],
   "habilitaba": [
@@ -30185,6 +32267,72 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-33",
       "Artículo 33. La actuación sanitaria en el ámbito de la "
+    ],
+    [
+      "BOE-A-1985-12978",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title6",
+      "art-121",
+      "Artículo 121. Consumo."
+    ],
+    [
+      "BOE-A-1979-23708",
+      "title3",
+      "articulo-veintiseis",
+      "Artículo veintiséis"
+    ],
+    [
+      "BOE-A-1984-1791",
+      "title1",
+      "art-4",
+      "Art. 4.º Homologación y Registros Oficiales de Plaguici"
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines de la ley."
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title8",
+      "art-38",
+      "Artículo 38. Observatorio de la Nutrición y de Estudio "
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title8",
+      "art-39",
+      "Artículo 39. Prevención de la obesidad a través de los "
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title8",
+      "art-40",
+      "Artículo 40. Medidas especiales dirigidas al ámbito esc"
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title8",
+      "art-42",
+      "Artículo 42. Medidas dirigidas a personas dependientes "
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title9",
+      "art-46",
+      "Artículo 46. Publicidad de alimentos dirigida a menores"
     ]
   ],
   "habeas": [
@@ -30193,6 +32341,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-88",
       "Artículo 88."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title2",
+      "art-17",
+      "Artículo 17"
     ]
   ],
   "hallara": [
@@ -30457,6 +32611,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-124",
       "Artículo 124. Cotización a derechos pasivos."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title8",
+      "art-116",
+      "Artículo 116. Cotización a las Mutualidades Generales d"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-veintidos",
+      "Artículo veintidós"
     ]
   ],
   "hallar": [
@@ -30583,6 +32755,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title5",
+      "art-46",
+      "Artículo 46. Deber de cuidado."
     ]
   ],
   "hacerla": [
@@ -30729,6 +32907,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "articulo-veinticuatro",
       "Artículo veinticuatro"
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title3",
+      "art-24",
+      "Artículo 24. Mandato."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-277",
+      "Artículo 277. Protección en el ámbito laboral y contrac"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sesenta-y-ocho",
+      "Artículo sesenta y ocho"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sesenta-y-nueve",
+      "Artículo sesenta y nueve"
     ]
   ],
   "hablantes": [
@@ -30957,6 +33159,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-220",
       "Artículo 220."
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho y obligación de relacionarse electr"
     ]
   ],
   "habitacional": [
@@ -30977,6 +33185,96 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Suspensión de desahucios de personas vulner"
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title6",
+      "art-143",
+      "Artículo 143. Vivienda."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, régimen jurídico y ámbito territori"
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos del Plan."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuaciones objeto de subvención y líneas d"
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title1",
+      "art-8",
+      "Artículo 8. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-118",
+      "Artículo 118. Compatibilidad de la ayuda."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-124",
+      "Artículo 124. Objeto de la ayuda."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-125",
+      "Artículo 125. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-126",
+      "Artículo 126. Solución habitacional."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-127",
+      "Artículo 127. Renta arrendaticia o precio de la cesión."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-128",
+      "Artículo 128. Cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-130",
+      "Artículo 130. Acceso a la ayuda."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-131",
+      "Artículo 131. Abono de la ayuda."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-136",
+      "Artículo 136. Compatibilidad de la ayuda."
+    ],
+    [
+      "BOE-A-2011-5708",
+      "title1",
+      "art-5",
+      "Artículo 5. Entidades de la economía social."
     ]
   ],
   "habilitare": [
@@ -31069,6 +33367,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-250",
       "Artículo 250."
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title3",
+      "art-7",
+      "Artículo 7. Supuestos de autorización expresa para el d"
     ]
   ],
   "habitando": [
@@ -31227,6 +33531,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-8",
       "Artículo 8. Eficiencia energética y rehabilitación de e"
+    ],
+    [
+      "BOE-A-1984-1791",
+      "title1",
+      "art-2",
+      "Art. 2.º Definiciones."
+    ],
+    [
+      "BOE-A-1984-1791",
+      "title1",
+      "art-6",
+      "Art. 6.º Requisitos de los establecimientos de fabricac"
+    ],
+    [
+      "BOE-A-2026-23267",
+      "title3",
+      "art-8",
+      "Artículo 8. Condiciones para la fabricación y el almace"
     ]
   ],
   "hallaba": [
@@ -31249,6 +33571,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-254",
       "Artículo 254. Comunicación a los representantes de los "
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title2",
+      "art-9",
+      "Artículo 9. Actividad."
     ]
   ],
   "habitada": [
@@ -31285,6 +33613,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Suspensión de desahucios de personas vulner"
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-126",
+      "Artículo 126. Solución habitacional."
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title2",
+      "art-28",
+      "Artículo 28. Procedimiento para el reconocimiento de la"
     ]
   ],
   "hacerlos": [
@@ -31311,6 +33651,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-10-bis",
       "Artículo 10 bis. Infracciones graves y muy graves."
+    ],
+    [
+      "BOE-A-2006-21991",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "habilitarla": [
@@ -31427,6 +33773,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Cancelación de las operaciones de préstamo "
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title8",
+      "articulo-ciento-seis-seguimiento-de-la-sostenibilidad-del-ga",
+      "Artículo ciento seis. Seguimiento de la sostenibilidad "
     ]
   ],
   "haria": [
@@ -31443,6 +33795,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-35",
       "Artículo 35. Artes menores de trampa."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title2",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "halar": [
@@ -31549,6 +33907,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-85",
       "Artículo 85. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-70",
+      "Artículo 70. Cuantificación de la tasa por reserva del "
     ]
   ],
   "hayase": [
@@ -31565,6 +33929,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Condiciones de cría en las explotaciones de"
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos y criterios de actuación."
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "habitable": [
@@ -31601,6 +33977,44 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-59",
       "Artículo 59. Condiciones generales de transporte."
+    ]
+  ],
+  "hablado": [
+    [
+      "BOE-A-2018-15138",
+      "title6",
+      "art-137",
+      "Artículo 137. Patrimonio cultural."
+    ]
+  ],
+  "habilitaria": [
+    [
+      "BOE-A-2026-8872",
+      "title1",
+      "art-6",
+      "Artículo 6. Financiación del Plan."
+    ]
+  ],
+  "habitarla": [
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-133",
+      "Artículo 133. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-141",
+      "Artículo 141. Personas beneficiarias."
+    ]
+  ],
+  "harina": [
+    [
+      "BOE-A-2026-23265",
+      "title2",
+      "art-11",
+      "Artículo 11. Requisitos para el suministro de alimentos"
     ]
   ]
 };

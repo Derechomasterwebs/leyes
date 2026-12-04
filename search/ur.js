@@ -751,6 +751,60 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title6",
       "art-67",
       "Artículo 67. Frecuencia de la inspección."
+    ],
+    [
+      "BOE-A-1979-25084",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-1979-25084",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
+    ],
+    [
+      "BOE-A-1979-25084",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title4",
+      "art-75",
+      "Artículo 75. Los municipios."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title6",
+      "art-158",
+      "Artículo 158. Urbanismo."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title6",
+      "art-157",
+      "Artículo 157. Documentación justificativa de las actuac"
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title2",
+      "articulo-diecinueve",
+      "Artículo diecinueve"
+    ],
+    [
+      "BOE-A-1982-634",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title9",
+      "art-148",
+      "Artículo 148"
     ]
   ],
   "urbanistica": [
@@ -3079,6 +3133,36 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title7",
       "art-219",
       "Artículo 219."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title6",
+      "art-158",
+      "Artículo 158. Urbanismo."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title2",
+      "art-78",
+      "Artículo 78. Objeto de la ayuda."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title2",
+      "art-79",
+      "Artículo 79. Requisito de existencia de reserva de suel"
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-114",
+      "Artículo 114. Régimen jurídico y carácter adicional de "
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-54",
+      "Artículo 54. Criterios de actuación."
     ]
   ],
   "urgente": [
@@ -3561,6 +3645,108 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-19",
       "Artículo 19. Tratamientos y vacunaciones."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title3",
+      "art-20",
+      "Artículo 20. Régimen presupuestario y cuentas anuales."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-28",
+      "Artículo 28. Voto por correo."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title3",
+      "art-46",
+      "Artículo 46. Decretos-leyes."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title3",
+      "art-62",
+      "Artículo 62. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-12",
+      "Artículo 12. Establecimiento y notificación de nuevas n"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title3",
+      "art-75",
+      "Artículo 75. Normas nacionales en el ámbito de interope"
+    ],
+    [
+      "BOE-A-2007-21500",
+      "title4",
+      "art-16",
+      "Artículo 16. Procedimiento de urgencia."
+    ],
+    [
+      "BOE-A-1979-23708",
+      "title3",
+      "articulo-cuarenta-y-cuatro",
+      "Artículo cuarenta y cuatro"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-102",
+      "Artículo 102. Anticipos a favor de los Ayuntamientos po"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-103",
+      "Artículo 103. Normas de gestión presupuestaria de deter"
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title5",
+      "art-96",
+      "Artículo 96. Oficina Española del Retorno."
+    ],
+    [
+      "BOE-A-1982-634",
+      "title2",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-setenta-y-cinco-ejercicio-del-voto-por-personas-que",
+      "Artículo setenta y cinco. Ejercicio del voto por person"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-setenta-y-ocho",
+      "Artículo setenta y ocho"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title4",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title6",
+      "art-89",
+      "Artículo 89."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title4",
+      "art-86",
+      "Artículo 86"
     ]
   ],
   "urgentes": [
@@ -4397,6 +4583,72 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-68",
       "Artículo 68. Autorizaciones excepcionales."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title1",
+      "art-9",
+      "Artículo 9. Entidades colaboradoras y proveedoras socia"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-12",
+      "Artículo 12. Establecimiento y notificación de nuevas n"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title3",
+      "art-75",
+      "Artículo 75. Normas nacionales en el ámbito de interope"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title3",
+      "art-22",
+      "Artículo 22. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-60",
+      "Artículo 60. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-89",
+      "Artículo 89. Derecho de garantía financiera por anticip"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-98",
+      "Artículo 98. Reglas aplicables en caso de recuperación,"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-dieciseis",
+      "Artículo ciento dieciséis"
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title2",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-2026-2023",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-2622",
+      "title2",
+      "art-16",
+      "Artículo 16. Convocatorias para el acceso al Cuerpo de "
     ]
   ],
   "urnas": [
@@ -4417,6 +4669,42 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-119",
       "Artículo 119."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-28",
+      "Artículo 28. Voto por correo."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-setenta-y-cinco-ejercicio-del-voto-por-personas-que",
+      "Artículo setenta y cinco. Ejercicio del voto por person"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ochenta-y-uno",
+      "Artículo ochenta y uno"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ochenta-y-seis",
+      "Artículo ochenta y seis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ochenta-y-ocho",
+      "Artículo ochenta y ocho"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-noventa-y-siete",
+      "Artículo noventa y siete"
     ]
   ],
   "urbano": [
@@ -5283,6 +5571,42 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-9",
       "Artículo 9. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-1979-25084",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title6",
+      "art-160",
+      "Artículo 160. Transportes."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos del Plan."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-90",
+      "Artículo 90. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-95",
+      "Artículo 95. Objeto de la ayuda."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-64",
+      "Artículo 64. Cerramientos."
     ]
   ],
   "urbanizacion": [
@@ -6173,6 +6497,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-51",
       "Artículo 51. Previsión de infraestructuras de comunicac"
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title6",
+      "art-158",
+      "Artículo 158. Urbanismo."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuaciones objeto de subvención y líneas d"
     ]
   ],
   "urbanisticas": [
@@ -6811,6 +7147,24 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "articulo-noveno-habilitacion-a-las-cooperativas-agrarias-par",
       "Artículo noveno. Habilitación a las cooperativas agrari"
+    ],
+    [
+      "BOE-A-1979-25084",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-90",
+      "Artículo 90. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-64",
+      "Artículo 64. Cerramientos."
     ]
   ],
   "urbanos": [
@@ -7389,6 +7743,54 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-116",
+      "Artículo 116. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2003-21052",
+      "title2",
+      "art-12",
+      "Artículo 12. Exenciones y bonificaciones en tasas y pre"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-71",
+      "Artículo 71. Tasa de acreditación catastral."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-86",
+      "Artículo 86. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-104",
+      "Artículo 104. Información a suministrar por las Corpora"
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title3",
+      "articulo-cuarenta-y-dos",
+      "Artículo cuarenta y dos"
+    ],
+    [
+      "BOE-A-2011-5834",
+      "title3",
+      "art-13",
+      "Artículo 13. Conservación de la ICT e inspección técnic"
     ]
   ],
   "urbanizable": [
@@ -7871,6 +8273,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title7",
       "art-219",
       "Artículo 219."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-64",
+      "Artículo 64. Cerramientos."
     ]
   ],
   "urbanisticos": [
@@ -8107,6 +8515,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title7",
       "art-215",
       "Artículo 215."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-54",
+      "Artículo 54. Criterios de actuación."
     ]
   ],
   "urbana": [
@@ -8955,6 +9369,60 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-22",
       "Artículo 22. Recogida y atención de animales."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, régimen jurídico y ámbito territori"
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos del Plan."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuaciones objeto de subvención y líneas d"
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title1",
+      "art-4",
+      "Artículo 4. Convenios del Ministerio de Vivienda y Agen"
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title1",
+      "art-6",
+      "Artículo 6. Financiación del Plan."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title1",
+      "art-7",
+      "Artículo 7. Distribución de la financiación entre las l"
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title1",
+      "art-10",
+      "Artículo 10. Agentes y gestores de la rehabilitación."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title1",
+      "art-11",
+      "Artículo 11. Coordinación y cooperación con líneas de a"
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title2",
+      "art-18",
+      "Artículo 18. Gestión."
     ]
   ],
   "urbanizados": [
@@ -9317,6 +9785,42 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-86",
+      "Artículo 86. Objeto de la ayuda."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-70",
+      "Artículo 70. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-99",
+      "Artículo 99. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2022-22689",
+      "title2",
+      "art-8",
+      "Artículo 8. Requerimientos de las Zonas de Bajas Emisio"
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title2",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "urna": [
@@ -9325,6 +9829,54 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-71",
       "Artículo 71. Órgano de administración."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-31",
+      "Artículo 31. Garantías del proceso."
+    ],
+    [
+      "BOE-A-2006-21991",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho a ser elector y elegible."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-setenta-y-cinco-ejercicio-del-voto-por-personas-que",
+      "Artículo setenta y cinco. Ejercicio del voto por person"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ochenta-y-uno",
+      "Artículo ochenta y uno"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ochenta-y-cuatro",
+      "Artículo ochenta y cuatro"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ochenta-y-seis",
+      "Artículo ochenta y seis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-noventa-y-cinco",
+      "Artículo noventa y cinco"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title5",
+      "articulo-doscientos-uno",
+      "Artículo doscientos uno"
     ]
   ],
   "urgencias": [
@@ -9375,6 +9927,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-19",
       "Artículo 19. Suspensión temporal por impago del servici"
+    ],
+    [
+      "BOE-A-2006-17498",
+      "title2",
+      "art-4",
+      "Artículo 4. Derechos y deberes."
     ]
   ],
   "urbanizado": [
@@ -9745,6 +10303,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title6",
       "art-85",
       "Artículo 85. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-70",
+      "Artículo 70. Cuantificación de la tasa por reserva del "
     ]
   ],
   "urgell": [

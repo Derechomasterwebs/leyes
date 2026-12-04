@@ -65,6 +65,20 @@ window.BOE_SEARCH_SHARDS["vl"] = {
       "title2",
       "art-4",
       "Artículo 4. Límite de exposición y prohibiciones."
+    ],
+    [
+      "BOE-A-2022-22689",
+      "title3",
+      "art-12",
+      "Artículo 12. Sistema de monitorización y seguimiento."
+    ]
+  ],
+  "vlh": [
+    [
+      "BOE-A-2022-22689",
+      "title3",
+      "art-12",
+      "Artículo 12. Sistema de monitorización y seguimiento."
     ]
   ]
 };

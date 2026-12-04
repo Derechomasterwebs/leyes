@@ -19,6 +19,18 @@ window.BOE_SEARCH_SHARDS["43"] = {
       "title1",
       "art-15",
       "Artículo 15. Plan ICEX de fomento de la internacionaliz"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title5",
+      "art-56",
+      "Artículo 56. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title5",
+      "art-58",
+      "Artículo 58. Fondo de Ayuda al Desarrollo."
     ]
   ],
   "432a": [

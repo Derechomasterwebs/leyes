@@ -601,6 +601,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-5",
       "Artículo 5. Deber de inscripción."
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title3",
+      "art-7",
+      "Artículo 7. Supuestos de autorización expresa para el d"
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-141",
+      "Artículo 141."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title1",
+      "art-8",
+      "Artículo 8"
     ]
   ],
   "tipo": [
@@ -8569,6 +8587,42 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-67",
       "Artículo 67. Contenido de los pliegos de cláusulas admi"
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title6",
+      "art-131",
+      "Artículo 131. Caza, pesca, actividades marítimas y orde"
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title6",
+      "art-133",
+      "Artículo 133. Educación."
+    ],
+    [
+      "BOE-A-1979-23708",
+      "title3",
+      "articulo-cincuenta-y-seis",
+      "Artículo cincuenta y seis"
+    ],
+    [
+      "BOE-A-2006-21991",
+      "title3",
+      "art-28",
+      "Artículo 28. Fomento del empleo."
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title2",
+      "art-4",
+      "Artículo 4. Verificación documental y gestión de la inf"
+    ],
+    [
+      "BOE-A-2010-11157",
+      "title1",
+      "art-5",
+      "Artículo 5. Responsable técnico de servicios biocidas."
     ]
   ],
   "tipificadas": [
@@ -9429,6 +9483,48 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-41",
       "Artículo 41. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title4",
+      "art-42",
+      "Artículo 42. Responsables."
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title4",
+      "art-44",
+      "Artículo 44. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title10",
+      "art-47",
+      "Artículo 47. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2026-23267",
+      "title6",
+      "art-21",
+      "Artículo 21. Infracciones."
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title10",
+      "art-47",
+      "Artículo 47. Principios generales."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-279",
+      "Artículo 279. Infracciones relativas a la representació"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-280",
+      "Artículo 280. Infracciones relativas a los mercados pri"
     ]
   ],
   "titulos": [
@@ -11331,6 +11427,42 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-37",
       "Artículo 37. Sanciones."
+    ],
+    [
+      "BOE-A-2003-21052",
+      "title3",
+      "art-18",
+      "Artículo 18. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-70",
+      "Artículo 70. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-333",
+      "Artículo 333. Información y notificación de sentencias "
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title2",
+      "art-9",
+      "Artículo 9. Actividad."
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title3",
+      "art-10",
+      "Artículo 10. Disolución o suspensión judicial."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title2",
+      "art-22",
+      "Artículo 22"
     ]
   ],
   "tiempos": [
@@ -11555,6 +11687,150 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-63",
       "Artículo 63. Escenas de maltrato simulado en filmacione"
+    ],
+    [
+      "BOE-A-2006-17498",
+      "title2",
+      "art-5",
+      "Artículo 5. Jornada laboral y descansos."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-35",
+      "Artículo 35. Planificación de los tiempos de trabajo y "
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-36",
+      "Artículo 36. Tiempos máximos de conducción."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-37",
+      "Artículo 37. Tiempos máximos de conducción por equipos."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-38",
+      "Artículo 38. Tiempos máximos de actividad de control de"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-39",
+      "Artículo 39. Control de los tiempos máximos."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-40",
+      "Artículo 40. Controles para detección del consumo de al"
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title3",
+      "art-37",
+      "Artículo 37. Sistema de información del Sistema para la"
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title3",
+      "art-14",
+      "Artículo 14. Entorno, instalaciones y condiciones para "
+    ],
+    [
+      "BOE-A-2011-5834",
+      "title3",
+      "art-8",
+      "Artículo 8. Consulta e intercambio de información entre"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sesenta-y-cuatro",
+      "Artículo sesenta y cuatro"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-ochenta-y-ocho",
+      "Artículo ciento ochenta y ocho"
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title2",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title3",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title4",
+      "art-95",
+      "Artículo 95."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-138",
+      "Artículo 138."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-140",
+      "Artículo 140."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-141",
+      "Artículo 141."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-142",
+      "Artículo 142."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-143",
+      "Artículo 143."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-148",
+      "Artículo 148."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title2",
+      "art-15",
+      "Artículo 15"
     ]
   ],
   "tipificado": [
@@ -11677,6 +11953,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-84",
       "Artículo 84. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title10",
+      "art-51",
+      "Artículo 51. Graduación de las infracciones."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-140",
+      "Artículo 140."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-141",
+      "Artículo 141."
     ]
   ],
   "titulados": [
@@ -11865,6 +12159,42 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-31",
       "Artículo 31. Índice de tecnicidad."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title5",
+      "art-43",
+      "Artículo 43. Régimen jurídico del personal de la Agenci"
+    ],
+    [
+      "BOE-A-2006-17498",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, ámbito de aplicación y fuentes."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title8",
+      "art-115",
+      "Artículo 115. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title2",
+      "articulo-diez",
+      "Artículo diez"
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title4",
+      "articulo-cincuenta-y-ocho",
+      "Artículo cincuenta y ocho"
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title4",
+      "articulo-sesenta-y-nueve",
+      "Artículo sesenta y nueve"
     ]
   ],
   "tituladas": [
@@ -12005,6 +12335,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-10",
       "Artículo 10. Naturaleza del Sistema Central de Registro"
+    ],
+    [
+      "BOE-A-1982-634",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title2",
+      "art-36",
+      "Artículo 36"
     ]
   ],
   "tipificacion": [
@@ -12115,6 +12457,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-62",
       "Artículo 62. Delitos contra la Hacienda Pública."
+    ],
+    [
+      "BOE-A-1985-12978",
+      "title5",
+      "articulo-sesenta-y-dos",
+      "Artículo sesenta y dos."
+    ],
+    [
+      "BOE-A-2006-17498",
+      "title3",
+      "art-13",
+      "Artículo 13. Clases de faltas."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-167",
+      "Artículo 167. Criterios de interpretación de los requis"
     ]
   ],
   "tipicidad": [
@@ -12309,6 +12669,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-39",
       "Artículo 39. Pago mediante efectos timbrados."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title1",
+      "art-7",
+      "Artículo 7. Símbolos."
     ]
   ],
   "tiendas": [
@@ -12493,6 +12859,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-354",
       "Artículo 354."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title5",
+      "art-43",
+      "Artículo 43. Régimen jurídico del personal de la Agenci"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title5",
+      "art-153",
+      "Artículo 153. Actividades de policía de los administrad"
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title2",
+      "articulo-dieciocho",
+      "Artículo dieciocho"
+    ],
+    [
+      "BOE-A-1982-634",
+      "title1",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "ticu": [
@@ -12569,6 +12959,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-6",
       "Artículo 6. Registros electrónicos de apoderamientos."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title2",
+      "art-61",
+      "Artículo 61. Requisitos de las viviendas, alojamientos "
     ]
   ],
   "tipologia": [
@@ -12829,6 +13225,60 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-9",
       "Artículo 9. Intensidad del servicio de centro de día y "
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-90",
+      "Artículo 90. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-96",
+      "Artículo 96. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-97",
+      "Artículo 97. Requisitos de los edificios, incluidas viv"
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-98",
+      "Artículo 98. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-104",
+      "Artículo 104. Objeto de la ayuda."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-105",
+      "Artículo 105. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-113",
+      "Artículo 113. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title5",
+      "art-141",
+      "Artículo 141. Acciones de supervisión."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-42",
+      "Artículo 42. Centros de negociación."
     ]
   ],
   "tipica": [
@@ -12869,6 +13319,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-38",
       "Artículo 38. Régimen jurídico de las SICC y los FICC."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-42",
+      "Artículo 42. Centros de negociación."
     ]
   ],
   "tipicas": [
@@ -13343,6 +13799,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-46",
       "Artículo 46. Funciones de la Comisión de Riesgos del Me"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title5",
+      "art-55",
+      "Artículo 55. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-128",
+      "Artículo 128. Clases de empresas de servicios de invers"
     ]
   ],
   "timbrados": [
@@ -13649,6 +14117,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title10",
       "art-136",
       "Artículo 136. Concepto de bienes usados, objetos de art"
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title2",
+      "art-8",
+      "Artículo 8. El secretario general."
     ]
   ],
   "tiradas": [
@@ -13739,6 +14213,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "articulo-vigesimo-octavo-acceso-telematico-a-los-registros",
       "Artículo vigésimo octavo. Acceso telemático a los Regis"
+    ],
+    [
+      "BOE-A-1985-12978",
+      "title5",
+      "articulo-sesenta-y-dos",
+      "Artículo sesenta y dos."
+    ],
+    [
+      "BOE-A-2006-17498",
+      "title2",
+      "art-6",
+      "Artículo 6. Fiestas, permisos y vacaciones."
     ]
   ],
   "tinta": [
@@ -14001,6 +14487,72 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-84",
       "Artículo 84. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-22689",
+      "title4",
+      "art-15",
+      "Artículo 15. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-297",
+      "Artículo 297. Infracciones relativas al incumplimiento "
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-298",
+      "Artículo 298. Infracciones relativas al incumplimiento "
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-299",
+      "Artículo 299. Infracciones por incumplimiento de las ob"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-300",
+      "Artículo 300. Infracciones relativas a los sistemas de "
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-302",
+      "Artículo 302. Infracciones por incumplimiento de las ob"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-304",
+      "Artículo 304. Infracciones por incumplimiento de las ob"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-305",
+      "Artículo 305. Infracciones por incumplimiento de las ob"
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-140",
+      "Artículo 140."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-141",
+      "Artículo 141."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-142",
+      "Artículo 142."
     ]
   ],
   "tie": [
@@ -14049,6 +14601,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title9",
       "art-217",
       "Artículo 217. Instrumentos financieros no complejos."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title8",
+      "art-208",
+      "Artículo 208. Instrumentos financieros no complejos."
     ]
   ],
   "timbrado": [
@@ -14281,6 +14839,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-31",
       "Artículo 31. Índice de tecnicidad."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title2",
+      "art-7",
+      "Artículo 7. El director gerente."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title2",
+      "art-8",
+      "Artículo 8. El secretario general."
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title6",
+      "articulo-ciento",
+      "Artículo ciento"
+    ],
+    [
+      "BOE-A-1984-2215",
+      "title6",
+      "art-7",
+      "Artículo 7. Condiciones generales de las industrias."
     ]
   ],
   "ticket": [
@@ -14353,6 +14935,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-58",
       "Artículo 58. Cesión y adopción de animales de compañía."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title5",
+      "art-146",
+      "Artículo 146. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2026-23267",
+      "title3",
+      "art-9",
+      "Artículo 9. Condiciones para la comercialización de bio"
     ]
   ],
   "tipologicas": [
@@ -14399,6 +14993,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-26",
       "Artículo 26. Principios generales."
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title2",
+      "articulo-treinta-y-cinco",
+      "Artículo treinta y cinco"
     ]
   ],
   "titularidades": [
@@ -14491,6 +15091,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title10",
       "art-123",
       "Artículo 123. Documentación justificativa."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-73",
+      "Artículo 73. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "tickets": [
@@ -14647,6 +15253,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-281",
       "Artículo 281."
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title9",
+      "art-43",
+      "Artículo 43. Fondeo e interrupción de la navegación de "
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title9",
+      "art-45",
+      "Artículo 45. Condiciones y obligaciones para el fondeo "
     ]
   ],
   "titeres": [
@@ -14677,6 +15295,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-34",
       "Artículo 34. Indemnización al arrendatario."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-70",
+      "Artículo 70. Cuantificación de la tasa por reserva del "
     ]
   ],
   "tirajana": [
@@ -14685,6 +15309,40 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ]
+  ],
+  "titulizada": [
+    [
+      "BOE-A-2006-22865",
+      "title5",
+      "art-55",
+      "Artículo 55. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title1",
+      "art-2",
+      "Artículo 2. Instrumentos financieros sujetos a esta ley"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title8",
+      "art-208",
+      "Artículo 208. Instrumentos financieros no complejos."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title8",
+      "art-209",
+      "Artículo 209. Comercialización a minoristas de determin"
+    ]
+  ],
+  "tintes": [
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

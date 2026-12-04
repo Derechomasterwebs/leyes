@@ -166,5 +166,13 @@ window.BOE_SEARCH_SHARDS["uc"] = {
       "art-11-bis",
       "Artículo 11 bis. Oficina española para la Reconstrucció"
     ]
+  ],
+  "ucits": [
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-307",
+      "Artículo 307. Infracciones por incumplimiento de las ob"
+    ]
   ]
 };

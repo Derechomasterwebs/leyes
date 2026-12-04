@@ -145,6 +145,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-81",
       "Artículo 81. Solicitud de informes y dictámenes en los "
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title3",
+      "art-36",
+      "Artículo 36. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title5",
+      "art-71",
+      "Artículo 71."
     ]
   ],
   "evaluacion": [
@@ -2251,6 +2263,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-22",
       "Artículo 22. Saneamiento de los focos."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-98",
+      "Artículo 98. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-1995-24292",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas de emergencia."
     ]
   ],
   "evacuaciones": [
@@ -4605,6 +4629,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-13",
       "Artículo 13. Los operadores."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-70",
+      "Artículo 70. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title8",
+      "art-40",
+      "Artículo 40. Medidas especiales dirigidas al ámbito esc"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title1",
+      "art-8",
+      "Artículo 8. Entidades encargadas del registro contable "
     ]
   ],
   "evitara": [
@@ -4679,6 +4721,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-47",
       "Artículo 47. Medidas en relación con los prestadores de"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title3",
+      "art-90",
+      "Artículo 90. Autoridad notificadora."
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title3",
+      "art-18",
+      "Artículo 18. Menús especiales y necesidades nutricional"
     ]
   ],
   "evaluara": [
@@ -5173,6 +5227,78 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-93",
       "Artículo 93. Supervisión y control."
+    ],
+    [
+      "BOE-A-1996-2468",
+      "title5",
+      "art-42",
+      "Artículo 42. Acreditación de los organismos de control."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-17",
+      "Artículo 17. Resolución sobre la solicitud de otorgamie"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-23",
+      "Artículo 23. Resolución sobre la solicitud de otorgamie"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-27",
+      "Artículo 27. Cooperación con la Agencia Ferroviaria de "
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title3",
+      "art-87",
+      "Artículo 87. Procedimiento para expedir la declaración "
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title4",
+      "art-127",
+      "Artículo 127. Solicitud y emisión de la autorización de"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-70",
+      "Artículo 70. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title6",
+      "art-29",
+      "Artículo 29. Otorgamiento de autorización expresa de en"
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title8",
+      "articulo-ciento-catorce-limites-de-gasto-sanitario",
+      "Artículo ciento catorce. Límites de gasto sanitario."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-154",
+      "Artículo 154. Evaluación de la adquisición propuesta."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-162",
+      "Artículo 162. Control y evaluación periódicos del siste"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-240",
+      "Artículo 240. Revisión y evaluación supervisoras."
     ]
   ],
   "evitando": [
@@ -5457,6 +5583,60 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y fines de la ley."
+    ],
+    [
+      "BOE-A-1996-2468",
+      "title3",
+      "art-10",
+      "Artículo 10. Condiciones y requisitos de organización y"
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-26",
+      "Artículo 26. Juntas electorales."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title2",
+      "art-26",
+      "Artículo 26. Derechos en el ámbito del medio ambiente."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title3",
+      "art-101",
+      "Artículo 101. Obligaciones operativas de los organismos"
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de la Ley."
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title2",
+      "art-14",
+      "Artículo 14. Prestaciones de promoción de la autonomía "
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title3",
+      "art-39",
+      "Artículo 39. Acción administrativa contra el fraude."
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title2",
+      "articulo-tres",
+      "Artículo tres"
+    ],
+    [
+      "BOE-A-2011-5708",
+      "title1",
+      "art-6",
+      "Artículo 6. Catálogo de Entidades de Economía Social Es"
     ]
   ],
   "eventuales": [
@@ -5831,6 +6011,54 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-17",
       "Artículo 17. Resolución: Contenido y efectos."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title6",
+      "art-99",
+      "Artículo 99. Principio de territorialidad."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title6",
+      "art-156",
+      "Artículo 156. Informes trimestrales y anuales de Evalua"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-52",
+      "Artículo 52. Adecuación de los pasos a nivel a las clas"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title4",
+      "art-109",
+      "Artículo 109. Comunicación previa a la Agencia Estatal "
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title3",
+      "art-37",
+      "Artículo 37. Contratación de personal laboral con cargo"
+    ],
+    [
+      "BOE-A-1984-1791",
+      "title1",
+      "art-2",
+      "Art. 2.º Definiciones."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-85",
+      "Artículo 85. Memoria, precios y comisiones de los depos"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title6",
+      "articulo-doscientos-seis",
+      "Artículo doscientos seis"
     ]
   ],
   "eventualidades": [
@@ -6059,6 +6287,42 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-56",
       "Artículo 56. Catálogo de servicios garantizados a perso"
+    ],
+    [
+      "BOE-A-2006-17498",
+      "title2",
+      "art-3",
+      "Artículo 3. Duración del contrato."
+    ],
+    [
+      "BOE-A-2006-17498",
+      "title2",
+      "art-9",
+      "Artículo 9. Suspensión del contrato."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-54",
+      "Artículo 54. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-63",
+      "Artículo 63. Diseño y protección de los pasos superiore"
+    ],
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones para la concesión de una autori"
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title1",
+      "art-7",
+      "Artículo 7. Principio de cautela."
     ]
   ],
   "evaluativo": [
@@ -6777,6 +7041,108 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-32",
       "Artículo 32. Condiciones específicas."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-24",
+      "Artículo 24. Apertura del proceso electoral."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title4",
+      "art-109",
+      "Artículo 109. Comunicación previa a la Agencia Estatal "
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title4",
+      "art-114",
+      "Artículo 114. Funcionamiento de los subsistemas estruct"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title4",
+      "art-115",
+      "Artículo 115. Reparación de los subsistemas estructural"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title3",
+      "art-37",
+      "Artículo 37. Contratación de personal laboral con cargo"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title8",
+      "art-115",
+      "Artículo 115. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title2",
+      "articulo-treinta-y-cuatro",
+      "Artículo treinta y cuatro"
+    ],
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-30",
+      "Artículo 30. Infracciones."
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title10",
+      "art-51",
+      "Artículo 51. Graduación de las infracciones."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-98",
+      "Artículo 98. Reglas aplicables en caso de recuperación,"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-271",
+      "Artículo 271. Concurrencia de procedimientos administra"
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title1",
+      "art-3",
+      "Artículo 3. Constitución, Estatutos y personalidad jurí"
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title3",
+      "art-10",
+      "Artículo 10. Disolución o suspensión judicial."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-setenta",
+      "Artículo setenta"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title6",
+      "art-89",
+      "Artículo 89."
     ]
   ],
   "evaluable": [
@@ -6863,6 +7229,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-38",
       "Artículo 38. Régimen de personal."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title5",
+      "art-43",
+      "Artículo 43. Régimen jurídico del personal de la Agenci"
     ]
   ],
   "evidencia": [
@@ -7039,6 +7411,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-13",
       "Artículo 13. Importación."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title4",
+      "art-110",
+      "Artículo 110. Puesta en conocimiento de la Agencia Esta"
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title8",
+      "art-38",
+      "Artículo 38. Observatorio de la Nutrición y de Estudio "
     ]
   ],
   "evaluaran": [
@@ -7239,6 +7623,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-10",
       "Artículo 10. Alfabetización mediática."
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title8",
+      "art-42",
+      "Artículo 42. Medidas dirigidas a personas dependientes "
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-250",
+      "Artículo 250. Cooperación en materia de sistemas de com"
+    ],
+    [
+      "BOE-A-2026-2622",
+      "title2",
+      "art-25",
+      "Artículo 25. Inspectores e inspectoras accidentales."
     ]
   ],
   "evaluaciones": [
@@ -7859,6 +8261,150 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-18",
       "Artículo 18. Programas territoriales de protección anim"
+    ],
+    [
+      "BOE-A-1996-2468",
+      "title5",
+      "art-41",
+      "Artículo 41. Requisitos de los organismos de control."
+    ],
+    [
+      "BOE-A-2018-11841",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Salud Pública, Calidad"
+    ],
+    [
+      "BOE-A-2018-11841",
+      "title1",
+      "art-11",
+      "Artículo 11. Subsecretaría de Sanidad, Consumo y Bienes"
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title2",
+      "art-8",
+      "Artículo 8. Evaluación."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title2",
+      "art-17",
+      "Artículo 17. Modalidades de Financiación."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title2",
+      "art-20",
+      "Artículo 20. Control parlamentario."
+    ],
+    [
+      "BOE-A-2006-17498",
+      "title2",
+      "art-4",
+      "Artículo 4. Derechos y deberes."
+    ],
+    [
+      "BOE-A-2026-23606",
+      "title1",
+      "art-8",
+      "Artículo 8. Órganos colegiados en el CIERD."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-40",
+      "Artículo 40. Controles para detección del consumo de al"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-41",
+      "Artículo 41. Garantía en el tratamiento de las muestras"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title3",
+      "art-93",
+      "Artículo 93. Personal de los organismos de evaluación d"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title3",
+      "art-101",
+      "Artículo 101. Obligaciones operativas de los organismos"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title4",
+      "art-112",
+      "Artículo 112. Solicitud de autorización de entrada en s"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title4",
+      "art-132",
+      "Artículo 132. Colaboración con la Agencia Ferroviaria d"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title4",
+      "art-133",
+      "Artículo 133. Circulación para pruebas, ensayos o trasl"
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title3",
+      "art-35",
+      "Artículo 35. Calidad en la prestación de los servicios."
+    ],
+    [
+      "BOE-A-2006-21991",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho de asociación."
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title5",
+      "art-27",
+      "Artículo 27. Sistema de Información."
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title11",
+      "art-55",
+      "Artículo 55. Hecho imponible."
+    ],
+    [
+      "BOE-A-1995-24292",
+      "title3",
+      "art-25",
+      "Artículo 25. Protección de trabajadores especialmente s"
+    ],
+    [
+      "BOE-A-1995-24292",
+      "title5",
+      "art-36",
+      "Artículo 36. Competencias y facultades de los Delegados"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title8",
+      "art-206",
+      "Artículo 206. Registro relativo a las obligaciones de e"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title11",
+      "art-346",
+      "Artículo 346. Comercialización de la Cuenta de Ahorro e"
+    ],
+    [
+      "BOE-A-2011-5834",
+      "title3",
+      "art-10",
+      "Artículo 10. Ejecución del proyecto técnico."
     ]
   ],
   "evite": [
@@ -7981,6 +8527,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-101",
       "Artículo 101. Accesibilidad universal al servicio de co"
+    ],
+    [
+      "BOE-A-1996-2468",
+      "title2",
+      "art-6",
+      "Artículo 6. Agentes que realicen actividades múltiples."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-25",
+      "Artículo 25. Supervisión de certificado de seguridad ún"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-270",
+      "Artículo 270. Reglas para la incoación, instrucción y s"
     ]
   ],
   "evaluada": [
@@ -8103,6 +8667,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title8",
       "art-112",
       "Artículo 112. Medidas cautelares en el procedimiento sa"
+    ],
+    [
+      "BOE-A-2006-17498",
+      "title2",
+      "art-4",
+      "Artículo 4. Derechos y deberes."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title4",
+      "art-114",
+      "Artículo 114. Funcionamiento de los subsistemas estruct"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-156",
+      "Artículo 156. Efectos del incumplimiento de las obligac"
     ]
   ],
   "evita": [
@@ -8163,6 +8745,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-24",
       "Artículo 24. Internacionalización."
+    ],
+    [
+      "BOE-A-1996-2468",
+      "title5",
+      "art-41",
+      "Artículo 41. Requisitos de los organismos de control."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title3",
+      "art-96",
+      "Artículo 96. Organismos internos acreditados."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title3",
+      "art-102",
+      "Artículo 102. Obligación de los organismos notificados "
     ]
   ],
   "evaluarse": [
@@ -8225,6 +8825,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-75",
       "Artículo 75. Contribuciones en especie."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title3",
+      "art-92",
+      "Artículo 92. Imparcialidad de los organismos de evaluac"
     ]
   ],
   "evacuar": [
@@ -8335,6 +8941,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-97",
       "Artículo 97. Resolución de incidencias surgidas en la e"
+    ],
+    [
+      "BOE-A-2011-5708",
+      "title1",
+      "art-13",
+      "Artículo 13. Consejo para el Fomento de la Economía Soc"
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title3",
+      "art-59",
+      "Artículo 59."
     ]
   ],
   "evaluadas": [
@@ -8519,6 +9137,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title5",
+      "art-59",
+      "Artículo 59."
     ]
   ],
   "evacuados": [
@@ -8577,6 +9201,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-27",
       "Artículo 27. Actividades con efectos negativos intercom"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title2",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title4",
+      "art-30",
+      "Artículo 30."
     ]
   ],
   "evidente": [
@@ -8627,6 +9263,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-85",
       "Artículo 85. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1985-12978",
+      "title5",
+      "articulo-sesenta-y-dos",
+      "Artículo sesenta y dos."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-130",
+      "Artículo 130. Acceso a la ayuda."
+    ],
+    [
+      "BOE-A-1979-23708",
+      "title3",
+      "articulo-cuarenta-y-dos",
+      "Artículo cuarenta y dos"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title5",
+      "art-82",
+      "Artículo 82."
     ]
   ],
   "evaporada": [
@@ -8769,6 +9429,48 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-60",
       "Artículo 60. Protección de los datos de carácter person"
+    ],
+    [
+      "BOE-A-1996-2468",
+      "title5",
+      "art-41",
+      "Artículo 41. Requisitos de los organismos de control."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title1",
+      "art-8",
+      "Artículo 8. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2006-17498",
+      "title2",
+      "art-11",
+      "Artículo 11. Extinción del contrato."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title3",
+      "art-92",
+      "Artículo 92. Imparcialidad de los organismos de evaluac"
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title4",
+      "articulo-cuarenta-y-seis",
+      "Artículo cuarenta y seis"
+    ],
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-16",
+      "Artículo 16. Investigación y desarrollo."
+    ],
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-26",
+      "Artículo 26. Registro Oficial de Biocidas."
     ]
   ],
   "evitarla": [
@@ -8817,6 +9519,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-89",
       "Artículo 89. Aplicación del régimen fiscal."
+    ],
+    [
+      "BOE-A-1979-23708",
+      "title3",
+      "articulo-cuarenta-y-cinco",
+      "Artículo cuarenta y cinco"
     ]
   ],
   "eviten": [
@@ -8915,6 +9623,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-59",
       "Artículo 59. Condiciones generales de transporte."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title6",
+      "art-156",
+      "Artículo 156. Informes trimestrales y anuales de Evalua"
+    ],
+    [
+      "BOE-A-1984-1791",
+      "title1",
+      "art-6",
+      "Art. 6.º Requisitos de los establecimientos de fabricac"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title4",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "evitarse": [
@@ -9041,6 +9767,72 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title10",
       "art-310",
       "Artículo 310. Criterios determinantes de las sanciones."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-297",
+      "Artículo 297. Infracciones relativas al incumplimiento "
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-312",
+      "Artículo 312. Sanciones por infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-313",
+      "Artículo 313. Sanciones por infracciones graves."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-314",
+      "Artículo 314. Régimen aplicable a los incumplimientos d"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-316",
+      "Artículo 316. Régimen aplicable a los incumplimientos d"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-320",
+      "Artículo 320. Régimen aplicable a los incumplimientos d"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-321",
+      "Artículo 321. Régimen aplicable a los incumplimientos d"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-322",
+      "Artículo 322. Régimen aplicable a los incumplimientos d"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-323",
+      "Artículo 323. Régimen aplicable a los incumplimientos d"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-324",
+      "Artículo 324. Régimen aplicable a los incumplimientos d"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-329",
+      "Artículo 329. Criterios determinantes de las sanciones."
     ]
   ],
   "evangelicas": [
@@ -9153,6 +9945,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-15",
       "Artículo 15. Instrucción."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title4",
+      "art-112",
+      "Artículo 112. Solicitud de autorización de entrada en s"
     ]
   ],
   "evitable": [
@@ -9355,6 +10153,42 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y fines de la ley."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title4",
+      "art-110",
+      "Artículo 110. Puesta en conocimiento de la Agencia Esta"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title4",
+      "art-112",
+      "Artículo 112. Solicitud de autorización de entrada en s"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title4",
+      "art-133",
+      "Artículo 133. Circulación para pruebas, ensayos o trasl"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title5",
+      "art-148",
+      "Artículo 148. Procedimiento de supervisión."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title5",
+      "art-149",
+      "Artículo 149. Actuaciones correctoras derivadas de las "
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title5",
+      "art-97",
+      "Artículo 97. Servicio de asesoramiento laboral especial"
     ]
   ],
   "evolucionar": [
@@ -9491,6 +10325,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4. Loterías."
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title2",
+      "articulo-ocho",
+      "Artículo ocho"
+    ],
+    [
+      "BOE-A-2026-2622",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de actuación de la inspección ed"
     ]
   ],
   "evacuen": [
@@ -9517,6 +10363,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-24",
       "Artículo 24. Remisión de los acuerdos de infraestructur"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title5",
+      "art-70",
+      "Artículo 70."
     ]
   ],
   "evaluativas": [
@@ -9697,6 +10549,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-27",
       "Artículo 27. Departamento de Seguridad Química y Riesgo"
+    ],
+    [
+      "BOE-A-2026-23267",
+      "title1",
+      "art-3",
+      "Artículo 3. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title6",
+      "art-29",
+      "Artículo 29. Evaluación del riesgo."
     ]
   ],
   "evaluadores": [
@@ -9831,6 +10695,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-37",
       "Artículo 37 (1)."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-cuarenta-delitos-por-abuso-de-oficio-o-false",
+      "Artículo ciento cuarenta. Delitos por abuso de oficio o"
     ]
   ],
   "evitan": [
@@ -9901,6 +10771,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-21",
       "Artículo 21. Funciones."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-97",
+      "Artículo 97. Requisitos de los edificios, incluidas viv"
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title3",
+      "art-34",
+      "Artículo 34. Calidad en el Sistema para la Autonomía y "
+    ],
+    [
+      "BOE-A-2022-22689",
+      "title2",
+      "art-7",
+      "Artículo 7. Requerimientos de las Zonas de Bajas Emisio"
     ]
   ],
   "evacue": [
@@ -9909,6 +10797,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-21",
       "Artículo 21. Actividades de producción de energía eléct"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title5",
+      "art-67",
+      "Artículo 67."
     ]
   ],
   "evitados": [
@@ -9991,6 +10885,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-15",
       "Artículo 15. Establecimiento de los objetivos de estabi"
+    ],
+    [
+      "BOE-A-2008-1264",
+      "title3",
+      "art-24",
+      "Artículo 24. Evaluación de los servicios prestados."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title4",
+      "art-64",
+      "Artículo 64. Evaluación de los servicios prestados."
     ]
   ],
   "evaluadoras": [
@@ -10045,6 +10951,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-5",
       "Artículo 5. Inicio del procedimiento de certificación."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title6",
+      "art-154",
+      "Artículo 154. Indicadores de Seguimiento del Plan."
     ]
   ],
   "evitaran": [
@@ -10065,6 +10977,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-50",
       "Artículo 50. Ayuda extraordinaria por el incremento de "
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-46",
+      "Artículo 46. Medicamentos que pueden perturbar o dismin"
+    ],
+    [
+      "BOE-A-2006-21991",
+      "title2",
+      "art-16",
+      "Artículo 16. Igualdad de género."
+    ],
+    [
+      "BOE-A-2025-7659",
+      "title3",
+      "art-9-ter",
+      "Artículo 9 ter. Requisitos para la programación de desa"
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title3",
+      "art-14",
+      "Artículo 14. Entorno, instalaciones y condiciones para "
     ]
   ],
   "eventualidad": [
@@ -10091,6 +11027,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-18",
       "Artículo 18. Confirmación y declaración oficial de la e"
+    ],
+    [
+      "BOE-A-2014-7656",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas a considerar en la planificación de"
+    ],
+    [
+      "BOE-A-2014-7656",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas a considerar en la planificación de"
     ]
   ],
   "evacuarse": [
@@ -10187,6 +11135,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title10",
       "art-302",
       "Artículo 302. Sanciones por infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-297",
+      "Artículo 297. Infracciones relativas al incumplimiento "
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-312",
+      "Artículo 312. Sanciones por infracciones muy graves."
     ]
   ],
   "evidentemente": [
@@ -10217,6 +11177,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-42",
       "Artículo 42. Evaluación de las medidas."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title3",
+      "art-92",
+      "Artículo 92. Imparcialidad de los organismos de evaluac"
+    ],
+    [
+      "BOE-A-2010-11157",
+      "title1",
+      "art-4",
+      "Artículo 4. Acreditación de la capacitación."
     ]
   ],
   "evisceracion": [
@@ -10233,6 +11205,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General de Cartera Común de Servi"
+    ],
+    [
+      "BOE-A-2018-11841",
+      "title1",
+      "art-8",
+      "Artículo 8. Dirección General de Cartera Básica de Serv"
     ]
   ],
   "evaporacion": [
@@ -10287,6 +11265,54 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "evaluan": [
+    [
+      "BOE-A-1996-2468",
+      "title5",
+      "art-43",
+      "Artículo 43. Habilitación de organismos de control."
+    ]
+  ],
+  "evidenciales": [
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-43",
+      "Artículo 43. Realización de las pruebas de consumo de a"
+    ]
+  ],
+  "evolutivo": [
+    [
+      "BOE-A-1979-23708",
+      "title4",
+      "articulo-sesenta-y-dos",
+      "Artículo sesenta y dos"
+    ]
+  ],
+  "evolucionen": [
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-110",
+      "Artículo 110. Garantía de financiación de los servicios"
+    ]
+  ],
+  "evaluarlo": [
+    [
+      "BOE-A-2023-7053",
+      "title8",
+      "art-205",
+      "Artículo 205. Evaluación de la conveniencia."
+    ]
+  ],
+  "evacuadas": [
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-dieciocho",
+      "Artículo dieciocho"
     ]
   ]
 };

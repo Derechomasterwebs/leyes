@@ -1949,6 +1949,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1985-12978",
+      "title5",
+      "articulo-cincuenta-y-uno",
+      "Artículo cincuenta y uno."
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title4",
+      "articulo-sesenta-y-siete",
+      "Artículo sesenta y siete"
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title5",
+      "articulo-noventa",
+      "Artículo noventa"
     ]
   ],
   "lugares": [
@@ -3513,6 +3531,138 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title7",
       "art-78",
       "Artículo 78. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-1996-2468",
+      "title3",
+      "art-8",
+      "Artículo 8. Naturaleza y finalidad."
+    ],
+    [
+      "BOE-A-1985-12978",
+      "title5",
+      "articulo-cincuenta",
+      "Artículo cincuenta."
+    ],
+    [
+      "BOE-A-1985-12978",
+      "title5",
+      "articulo-sesenta-y-dos",
+      "Artículo sesenta y dos."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuaciones objeto de subvención y líneas d"
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title1",
+      "art-9",
+      "Artículo 9. Entidades colaboradoras y proveedoras socia"
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title2",
+      "art-14",
+      "Artículo 14. Objeto de la ayuda."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title2",
+      "art-15",
+      "Artículo 15. Requisitos de las viviendas."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title2",
+      "art-16",
+      "Artículo 16. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title2",
+      "art-62",
+      "Artículo 62. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title2",
+      "art-70",
+      "Artículo 70. Objeto de la ayuda."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title2",
+      "art-72",
+      "Artículo 72. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title2",
+      "art-74",
+      "Artículo 74. Gestión y precio del alquiler."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-116",
+      "Artículo 116. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-125",
+      "Artículo 125. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-133",
+      "Artículo 133. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title4",
+      "art-38",
+      "Artículo 38. Organizaciones No Gubernamentales para el "
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title5",
+      "art-44",
+      "Artículo 44. De las personas cooperantes."
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-21991",
+      "title3",
+      "art-27",
+      "Artículo 27. Oficina Española del Retorno."
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title5",
+      "articulo-noventa-y-dos",
+      "Artículo noventa y dos"
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title9",
+      "art-44",
+      "Artículo 44. Publicidad de alimentos."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title3",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "lumbar": [
@@ -3559,6 +3709,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-29",
       "Artículo 29. Ingresos de las entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2025-7659",
+      "title3",
+      "art-9",
+      "Artículo 9. Requisitos y criterios para la programación"
     ]
   ],
   "lucrativos": [
@@ -3903,6 +4059,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-99",
       "Artículo 99. Hecho imponible y cuantías."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title3",
+      "art-20",
+      "Artículo 20. Régimen presupuestario y cuentas anuales."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title4",
+      "art-38",
+      "Artículo 38. Organizaciones No Gubernamentales para el "
     ]
   ],
   "luchar": [
@@ -3977,6 +4145,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-11841",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General de Consumo."
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines de la ley."
     ]
   ],
   "lugano": [
@@ -4331,6 +4511,30 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-52",
       "Artículo 52. Acceso a las infraestructuras susceptibles"
+    ],
+    [
+      "BOE-A-1979-23708",
+      "title3",
+      "articulo-treinta-y-ocho",
+      "Artículo treinta y ocho"
+    ],
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones para la concesión de una autori"
+    ],
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-6",
+      "Artículo 6. Revisión de una autorización."
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title1",
+      "art-7",
+      "Artículo 7. Principio de cautela."
     ]
   ],
   "lucrativas": [
@@ -4463,6 +4667,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title11",
       "art-314",
       "Artículo 314. Exención del Impuesto sobre el Valor Añad"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title10",
+      "art-338",
+      "Artículo 338. Exención del Impuesto sobre el Valor Añad"
     ]
   ],
   "luces": [
@@ -4507,6 +4717,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-12",
       "Artículo 12. Prohibiciones."
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title7",
+      "art-37",
+      "Artículo 37. Procedimiento operacional."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-140",
+      "Artículo 140."
     ]
   ],
   "lucernarios": [
@@ -4597,6 +4819,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title7",
       "art-181",
       "Artículo 181. Organización en materia tributaria."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title2",
+      "art-37",
+      "Artículo 37. Principios rectores."
     ]
   ],
   "luc": [
@@ -4731,6 +4959,28 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-64",
       "Artículo 64. Ferias, exposiciones y concursos."
+    ]
+  ],
+  "luminosas": [
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-98",
+      "Artículo 98. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-107",
+      "Artículo 107. Actuaciones subvencionables."
+    ]
+  ],
+  "luna": [
+    [
+      "BOE-A-2023-4512",
+      "title2",
+      "art-13",
+      "Artículo 13. La acción humanitaria."
     ]
   ]
 };

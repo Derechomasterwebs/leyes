@@ -25,6 +25,48 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title5",
       "art-139",
       "Artículo 139. Alcance de la cesión y punto de conexión "
+    ],
+    [
+      "BOE-A-2011-5834",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-5834",
+      "title3",
+      "art-5",
+      "Artículo 5. Obligaciones y facultades de los operadores"
+    ],
+    [
+      "BOE-A-2011-5834",
+      "title3",
+      "art-8",
+      "Artículo 8. Consulta e intercambio de información entre"
+    ],
+    [
+      "BOE-A-2011-5834",
+      "title3",
+      "art-9",
+      "Artículo 9. Proyecto técnico."
+    ],
+    [
+      "BOE-A-2011-5834",
+      "title3",
+      "art-10",
+      "Artículo 10. Ejecución del proyecto técnico."
+    ],
+    [
+      "BOE-A-2011-5834",
+      "title3",
+      "art-12",
+      "Artículo 12. Colaboración con la Administración."
+    ],
+    [
+      "BOE-A-2011-5834",
+      "title3",
+      "art-13",
+      "Artículo 13. Conservación de la ICT e inspección técnic"
     ]
   ],
   "icp": [
@@ -131,6 +173,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title5",
       "art-19",
       "Artículo 19. Línea TU CASA."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title5",
+      "art-58",
+      "Artículo 58. Fondo de Ayuda al Desarrollo."
     ]
   ],
   "icom": [
@@ -189,6 +237,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-15",
       "Artículo 15. Plan ICEX de fomento de la internacionaliz"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales del Es"
     ]
   ],
   "icts": [
@@ -247,6 +301,30 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title7",
       "art-103",
       "Artículo 103. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-81",
+      "Artículo 81. Cesión de la recaudación líquida por IVA: "
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-82",
+      "Artículo 82. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-89",
+      "Artículo 89. Cesión de la recaudación líquida por IVA: "
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-90",
+      "Artículo 90. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "icei": [
@@ -349,6 +427,14 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title2",
       "art-18",
       "Artículo 18. Cesión del 100 por cien de la recaudación "
+    ]
+  ],
+  "icsms": [
+    [
+      "BOE-A-2026-23267",
+      "title5",
+      "art-18",
+      "Artículo 18. Intercambio de información y alertas."
     ]
   ]
 };

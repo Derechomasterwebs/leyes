@@ -85,6 +85,42 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-303",
       "Artículo 303 (1)."
+    ],
+    [
+      "BOE-A-2018-11841",
+      "title1",
+      "art-4",
+      "Artículo 4. La Dirección General de Políticas de Discap"
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title2",
+      "art-13",
+      "Artículo 13. La acción humanitaria."
+    ],
+    [
+      "BOE-A-2025-7659",
+      "title3",
+      "art-9",
+      "Artículo 9. Requisitos y criterios para la programación"
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de programación para los estable"
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos de programación de los menús par"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title1",
+      "art-4",
+      "Artículo 4"
     ]
   ],
   "rol": [
@@ -177,6 +213,66 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-235",
       "Artículo 235. De las operaciones de entrada en la zona "
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title2",
+      "art-11",
+      "Artículo 11. Educación para el desarrollo sostenible y "
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title3",
+      "art-16",
+      "Artículo 16. Presentación de documentación del régimen "
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title4",
+      "art-19",
+      "Artículo 19. Rol de despacho y dotación."
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title4",
+      "art-20",
+      "Artículo 20. Formato del rol de despacho y dotación."
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title5",
+      "art-22",
+      "Artículo 22. Enrolamientos múltiples y simultáneos."
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title10",
+      "art-52",
+      "Artículo 52. Infracciones administrativas graves y sanc"
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title10",
+      "art-53",
+      "Artículo 53. Infracciones administrativas graves y sanc"
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title10",
+      "art-54",
+      "Artículo 54. Infracciones administrativas graves y sanc"
     ]
   ],
   "rojo": [
@@ -233,6 +329,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-1984-2215",
+      "title9",
+      "art-16",
+      "Artículo 16. Comercio exterior."
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title11",
+      "art-58",
+      "Artículo 58. Cuantías."
     ]
   ],
   "rotacion": [
@@ -277,6 +385,42 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-67-ter",
       "Artículo 67 ter. Obligaciones de información de la SGEI"
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title5",
+      "art-43",
+      "Artículo 43. Régimen jurídico del personal de la Agenci"
+    ],
+    [
+      "BOE-A-2006-17498",
+      "title2",
+      "art-2",
+      "Artículo 2. Forma y contenido del contrato."
+    ],
+    [
+      "BOE-A-2006-17498",
+      "title2",
+      "art-8",
+      "Artículo 8. Rotaciones."
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos de programación de los menús par"
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title3",
+      "art-16",
+      "Artículo 16. Requisitos nutricionales de las dietas bas"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "roles": [
@@ -391,6 +535,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-38",
       "Artículo 38. Balizamiento de los artes menores."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title1",
+      "art-4",
+      "Artículo 4"
     ]
   ],
   "rotatoria": [
@@ -585,6 +735,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-15",
       "Artículo 15. Información de las personas trabajadoras."
+    ],
+    [
+      "BOE-A-1979-23708",
+      "title3",
+      "articulo-veintiuno",
+      "Artículo veintiuno"
+    ],
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-19",
+      "Artículo 19. Clasificación, envasado y etiquetado de bi"
     ]
   ],
   "ropas": [
@@ -611,6 +773,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-280",
       "Artículo 280."
+    ],
+    [
+      "BOE-A-1979-23708",
+      "title3",
+      "articulo-veinte",
+      "Artículo veinte"
+    ],
+    [
+      "BOE-A-1979-23708",
+      "title3",
+      "articulo-veintidos",
+      "Artículo veintidós"
     ]
   ],
   "ronda": [
@@ -729,6 +903,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-7",
       "Artículo 7. Competencias de las personas titulares de l"
+    ],
+    [
+      "BOE-A-2021-4630",
+      "title3",
+      "art-8",
+      "Artículo 8. Funcionamiento del Consejo Rector."
     ]
   ],
   "rotulacion": [
@@ -749,6 +929,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-219",
       "Artículo 219 (1)."
+    ],
+    [
+      "BOE-A-1984-2215",
+      "title7",
+      "art-11",
+      "Artículo 11. Rotulación."
     ]
   ],
   "roca": [
@@ -971,6 +1157,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Líneas de investigación vinculadas a la sob"
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title2",
+      "art-22",
+      "Artículo 22. Servicio de teleasistencia."
     ]
   ],
   "royalties": [
@@ -1027,6 +1219,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-47",
       "Artículo 47. Requisitos de los medios de transporte."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-147",
+      "Artículo 147."
     ]
   ],
   "rodadura": [
@@ -1047,6 +1245,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title9",
       "art-216",
       "Artículo 216. Cuota íntegra en otros supuestos."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "rodante": [
@@ -1151,6 +1355,60 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-68",
       "Artículo 68. Información a facilitar al operador del si"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-21",
+      "Artículo 21. Certificado de seguridad único."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-24",
+      "Artículo 24. Vigencia del certificado de seguridad únic"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-25",
+      "Artículo 25. Supervisión de certificado de seguridad ún"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-26",
+      "Artículo 26. Procedimiento de revocación del certificad"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-69",
+      "Artículo 69. Secciones fronterizas."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-70",
+      "Artículo 70. Conexiones de la Red Ferroviaria de Interé"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title3",
+      "art-76",
+      "Artículo 76. Instrucciones Ferroviarias."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title4",
+      "art-136",
+      "Artículo 136. Inspecciones de vehículos."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title5",
+      "art-139",
+      "Artículo 139. Actividad de supervisión e inspección de "
     ]
   ],
   "rodado": [
@@ -1215,6 +1473,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-122",
       "Artículo 122."
+    ],
+    [
+      "BOE-A-1984-2215",
+      "title7",
+      "art-11",
+      "Artículo 11. Rotulación."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-142",
+      "Artículo 142."
     ]
   ],
   "rotaciones": [
@@ -1235,6 +1505,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-18",
       "Artículo 18. Las salas del Consejo."
+    ],
+    [
+      "BOE-A-2006-17498",
+      "title2",
+      "art-8",
+      "Artículo 8. Rotaciones."
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title5",
+      "art-22",
+      "Artículo 22. Enrolamientos múltiples y simultáneos."
     ]
   ],
   "romper": [
@@ -1295,6 +1577,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-15",
       "Artículo 15. Comisión de Control Conjunto de los Podere"
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title3",
+      "art-28",
+      "Artículo 28. El Consejo Superior de Cooperación para el"
     ]
   ],
   "rocas": [
@@ -1449,6 +1737,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-10",
       "Artículo 10. Censos por caladero y modalidad."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito espacial."
+    ],
+    [
+      "BOE-A-1979-23708",
+      "title4",
+      "articulo-setenta-y-dos",
+      "Artículo setenta y dos"
     ]
   ],
   "rombica": [
@@ -1489,6 +1789,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-3",
       "Artículo 3. Supuestos protegidos."
+    ],
+    [
+      "BOE-A-2003-21052",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones de la familia numerosa."
     ]
   ],
   "ropciv": [
@@ -1549,6 +1855,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-75",
       "Artículo 75. Armonización de la normativa del Impuesto "
+    ],
+    [
+      "BOE-A-2026-23267",
+      "title3",
+      "art-8",
+      "Artículo 8. Condiciones para la fabricación y el almace"
     ]
   ],
   "robotizacion": [
@@ -1615,6 +1927,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title4",
+      "art-66",
+      "Artículo 66. Capitales insulares."
     ]
   ],
   "rotara": [
@@ -1639,6 +1957,110 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-65",
       "Artículo 65. Romerías, eventos feriados, belenes, cabal"
+    ]
+  ],
+  "roque": [
+    [
+      "BOE-A-2018-15138",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito espacial."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title4",
+      "art-65",
+      "Artículo 65. Islas y territorios insulares."
+    ]
+  ],
+  "roesb": [
+    [
+      "BOE-A-2026-23267",
+      "title1",
+      "art-3",
+      "Artículo 3. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2026-23267",
+      "title3",
+      "art-7",
+      "Artículo 7. Registro Oficial de Establecimientos y Serv"
+    ],
+    [
+      "BOE-A-2026-23267",
+      "title3",
+      "art-12",
+      "Artículo 12. Conservación de la documentación de las ac"
+    ],
+    [
+      "BOE-A-2026-23267",
+      "title3",
+      "art-13",
+      "Artículo 13. Registro de transacciones de biocidas."
+    ],
+    [
+      "BOE-A-2026-23267",
+      "title6",
+      "art-23",
+      "Artículo 23. Infracciones graves."
+    ]
+  ],
+  "rodenticidas": [
+    [
+      "BOE-A-2026-23267",
+      "title4",
+      "art-15",
+      "Artículo 15. Tipos de productos biocidas que requieren "
+    ],
+    [
+      "BOE-A-2026-23267",
+      "title5",
+      "art-19",
+      "Artículo 19. Controles oficiales."
+    ],
+    [
+      "BOE-A-2010-11157",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ]
+  ],
+  "roedores": [
+    [
+      "BOE-A-2010-11157",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1984-2215",
+      "title6",
+      "art-7",
+      "Artículo 7. Condiciones generales de las industrias."
+    ]
+  ],
+  "rodenticida": [
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-19",
+      "Artículo 19. Clasificación, envasado y etiquetado de bi"
+    ]
+  ],
+  "rotulados": [
+    [
+      "BOE-A-1984-2215",
+      "title9",
+      "art-16",
+      "Artículo 16. Comercio exterior."
+    ]
+  ],
+  "rombo": [
+    [
+      "BOE-A-1984-2215",
+      "title9",
+      "art-16",
+      "Artículo 16. Comercio exterior."
     ]
   ]
 };

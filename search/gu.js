@@ -313,6 +313,42 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-77",
       "Artículo 77. Medidas accesorias."
+    ],
+    [
+      "BOE-A-2003-21052",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de familia numerosa."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones del personal del Cuerpo de l"
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title6",
+      "art-30",
+      "Artículo 30. Prohibición de entrada."
+    ],
+    [
+      "BOE-A-1995-24292",
+      "title1",
+      "art-3",
+      "Artículo 3. Ambito de aplicación."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title5",
+      "art-63",
+      "Artículo 63."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title2",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "gubernativa": [
@@ -417,6 +453,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-66",
       "Artículo 66. Función inspectora."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title5",
+      "art-143",
+      "Artículo 143. Facultades del personal supervisor."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cincuenta-y-cuatro",
+      "Artículo cincuenta y cuatro"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ochenta",
+      "Artículo ochenta"
     ]
   ],
   "guias": [
@@ -947,6 +1001,48 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title11",
       "art-159",
       "Artículo 159. Infracciones leves."
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos de calidad nutricional y de sost"
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title3",
+      "art-13",
+      "Artículo 13. Cribado nutricional."
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title8",
+      "art-41",
+      "Artículo 41. Medidas dirigidas a las Administraciones p"
+    ],
+    [
+      "BOE-A-1995-24292",
+      "title2",
+      "art-6",
+      "Artículo 6. Normas reglamentarias."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title2",
+      "art-22",
+      "Artículo 22. Competencia normativa de la CNMV."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title8",
+      "art-217",
+      "Artículo 217. Prueba de conocimientos y competencias ne"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-267",
+      "Artículo 267. Elaboración de guías en materia superviso"
     ]
   ],
   "guia": [
@@ -1333,6 +1429,60 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title11",
       "art-159",
       "Artículo 159. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-16",
+      "Artículo 16. Solicitud de la autorización de seguridad."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-23",
+      "Artículo 23. Resolución sobre la solicitud de otorgamie"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title4",
+      "art-106",
+      "Artículo 106. Autorización de entrada en servicio de lo"
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title3",
+      "art-35",
+      "Artículo 35. Calidad en la prestación de los servicios."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title5",
+      "art-95",
+      "Artículo 95. Estrategia de información y asesoramiento."
+    ],
+    [
+      "BOE-A-2022-22689",
+      "title2",
+      "art-7",
+      "Artículo 7. Requerimientos de las Zonas de Bajas Emisio"
+    ],
+    [
+      "BOE-A-2013-10580",
+      "title1",
+      "art-4",
+      "Artículo 4. Actuaciones y responsabilidades."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title4",
+      "art-110",
+      "Artículo 110."
     ]
   ],
   "guidelines": [
@@ -1919,6 +2069,90 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-21052",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de familia numerosa."
+    ],
+    [
+      "BOE-A-2003-21052",
+      "title1",
+      "art-4",
+      "Artículo 4. Categorías de familia numerosa."
+    ],
+    [
+      "BOE-A-2007-21500",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficiarios de los anticipos."
+    ],
+    [
+      "BOE-A-2007-21500",
+      "title2",
+      "art-5",
+      "Artículo 5. Concepto de Unidad familiar."
+    ],
+    [
+      "BOE-A-2007-21500",
+      "title3",
+      "art-10",
+      "Artículo 10. Efectividad y pago."
+    ],
+    [
+      "BOE-A-2007-21500",
+      "title3",
+      "art-11",
+      "Artículo 11. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2007-21500",
+      "title4",
+      "art-12",
+      "Artículo 12. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title1",
+      "art-5",
+      "Artículo 5. Titulares de derechos."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title4",
+      "art-44",
+      "Artículo 44. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2011-13119",
+      "title1",
+      "art-2",
+      "Artículo 2. Situación protegida."
+    ],
+    [
+      "BOE-A-2011-13119",
+      "title1",
+      "art-4",
+      "Artículo 4. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2011-13119",
+      "title1",
+      "art-9",
+      "Artículo 9. Procedimiento para el reconocimiento del de"
+    ],
+    [
+      "BOE-A-2011-5708",
+      "title1",
+      "art-11",
+      "Artículo 11. Bonificaciones de cuotas de Seguridad Soci"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-setenta-y-cinco-ejercicio-del-voto-por-personas-que",
+      "Artículo setenta y cinco. Ejercicio del voto por person"
     ]
   ],
   "guardando": [
@@ -2013,6 +2247,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-19",
       "Artículo 19. Procedimiento para el reconocimiento del d"
+    ],
+    [
+      "BOE-A-2011-13119",
+      "title1",
+      "art-2",
+      "Artículo 2. Situación protegida."
+    ],
+    [
+      "BOE-A-2011-13119",
+      "title1",
+      "art-4",
+      "Artículo 4. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2011-13119",
+      "title1",
+      "art-7",
+      "Artículo 7. Nacimiento, duración, suspensión y extinció"
     ]
   ],
   "guardadores": [
@@ -2131,6 +2383,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2011-13119",
+      "title1",
+      "art-2",
+      "Artículo 2. Situación protegida."
     ]
   ],
   "guardadora": [
@@ -2205,6 +2463,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-19",
       "Artículo 19. Procedimiento para el reconocimiento del d"
+    ],
+    [
+      "BOE-A-2003-21052",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de familia numerosa."
+    ],
+    [
+      "BOE-A-2011-13119",
+      "title1",
+      "art-4",
+      "Artículo 4. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2011-13119",
+      "title1",
+      "art-7",
+      "Artículo 7. Nacimiento, duración, suspensión y extinció"
     ]
   ],
   "guardara": [
@@ -2249,6 +2525,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "articulo-treinta",
       "Artículo treinta"
+    ],
+    [
+      "BOE-A-1979-23708",
+      "title4",
+      "articulo-sesenta-y-dos",
+      "Artículo sesenta y dos"
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title2",
+      "art-28",
+      "Artículo 28. Procedimiento para el reconocimiento de la"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cuarenta-y-seis",
+      "Artículo cuarenta y seis"
     ]
   ],
   "guardar": [
@@ -2767,6 +3061,42 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-81",
       "Artículo 81. Obligaciones de la inspección."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title5",
+      "art-145",
+      "Artículo 145. Obligaciones del personal supervisor."
+    ],
+    [
+      "BOE-A-1979-23708",
+      "title3",
+      "articulo-veintiuno",
+      "Artículo veintiuno"
+    ],
+    [
+      "BOE-A-1995-24292",
+      "title4",
+      "art-30",
+      "Artículo 30. Protección y prevención de riesgos profesi"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title4",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title3",
+      "art-61",
+      "Artículo 61"
     ]
   ],
   "guarden": [
@@ -3063,6 +3393,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-8",
       "Artículo 8. Las Vocalías."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title3",
+      "art-23",
+      "Artículo 23. Personal del sector público estatal someti"
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-138",
+      "Artículo 138."
     ]
   ],
   "gubernativas": [
@@ -3113,6 +3455,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title37",
       "art-579",
       "Artículo 579."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "guarde": [
@@ -3223,6 +3571,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-10",
       "Artículo 10. Licencias generales."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title4",
+      "art-44",
+      "Artículo 44. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title2",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "guie": [
@@ -3359,6 +3719,102 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-19",
       "Artículo 19. Promoción de la Protección Animal y dotaci"
+    ],
+    [
+      "BOE-A-2018-11841",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Servicios Sociales."
+    ],
+    [
+      "BOE-A-2018-11841",
+      "title1",
+      "art-3",
+      "Artículo 3. La Dirección General de Servicios para las "
+    ],
+    [
+      "BOE-A-2018-11841",
+      "title1",
+      "art-5",
+      "Artículo 5. La Delegación del Gobierno para el Plan Nac"
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho de igualdad y cooperación."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title1",
+      "art-9",
+      "Artículo 9. Entidades colaboradoras y proveedoras socia"
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title2",
+      "art-62",
+      "Artículo 62. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-118",
+      "Artículo 118. Compatibilidad de la ayuda."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-125",
+      "Artículo 125. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-136",
+      "Artículo 136. Compatibilidad de la ayuda."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title2",
+      "art-13",
+      "Artículo 13. La acción humanitaria."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title3",
+      "art-28",
+      "Artículo 28. El Consejo Superior de Cooperación para el"
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title3",
+      "art-30",
+      "Artículo 30. La Conferencia Sectorial de Cooperación pa"
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title4",
+      "art-38",
+      "Artículo 38. Organizaciones No Gubernamentales para el "
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title3",
+      "art-41",
+      "Artículo 41. Órganos consultivos."
+    ],
+    [
+      "BOE-A-2021-4630",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2021-4630",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones de la Dirección."
     ]
   ],
   "guerra": [
@@ -3667,6 +4123,78 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "articulo-veinte",
       "Artículo veinte"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title4",
+      "art-39",
+      "Artículo 39. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title4",
+      "art-42",
+      "Artículo 42. Revalorización y modificación de los valor"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title4",
+      "art-45",
+      "Artículo 45. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title4",
+      "art-47",
+      "Artículo 47. Pensiones del extinguido Seguro Obligatori"
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title4",
+      "art-58",
+      "Artículo 58. Personas beneficiarias de la asistencia sa"
+    ],
+    [
+      "BOE-A-2006-21991",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title8",
+      "art-40",
+      "Artículo 40. Prevención de descargas contaminantes en l"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-117",
+      "Artículo 117. Ofertas públicas de adquisición voluntari"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title2",
+      "art-15",
+      "Artículo 15"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title3",
+      "art-63",
+      "Artículo 63"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title11",
+      "art-169",
+      "Artículo 169"
     ]
   ],
   "guiones": [
@@ -3841,6 +4369,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-64",
       "Artículo 64. Ampliación de la deducción por maternidad "
+    ],
+    [
+      "BOE-A-1979-23708",
+      "title3",
+      "articulo-treinta-y-ocho",
+      "Artículo treinta y ocho"
     ]
   ],
   "gubernamental": [
@@ -3975,6 +4509,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title8",
       "art-168",
       "Artículo 168."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title2",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "guardias": [
@@ -4019,6 +4559,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-34",
       "Artículo 34. Régimen de guardias."
+    ],
+    [
+      "BOE-A-2006-17498",
+      "title2",
+      "art-5",
+      "Artículo 5. Jornada laboral y descansos."
+    ],
+    [
+      "BOE-A-2006-17498",
+      "title2",
+      "art-7",
+      "Artículo 7. Retribuciones."
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title9",
+      "art-45",
+      "Artículo 45. Condiciones y obligaciones para el fondeo "
     ]
   ],
   "guardaran": [
@@ -4107,6 +4665,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-51",
       "Artículo 51. Embajadas y Consulados."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title2",
+      "art-13",
+      "Artículo 13. La acción humanitaria."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title2",
+      "art-15",
+      "Artículo 15. Principios rectores y objetivos."
     ]
   ],
   "guiada": [
@@ -4493,6 +5063,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-409",
       "Artículo 409."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-98",
+      "Artículo 98. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-107",
+      "Artículo 107. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "guardiamarina": [
@@ -4517,6 +5105,92 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-63",
       "Artículo 63. Escenas de maltrato simulado en filmacione"
+    ]
+  ],
+  "guiados": [
+    [
+      "BOE-A-2023-4512",
+      "title2",
+      "art-6",
+      "Artículo 6. Planificación."
+    ]
+  ],
+  "guiaran": [
+    [
+      "BOE-A-2023-4512",
+      "title2",
+      "art-6",
+      "Artículo 6. Planificación."
+    ]
+  ],
+  "guardados": [
+    [
+      "BOE-A-1979-23708",
+      "title3",
+      "articulo-veintidos",
+      "Artículo veintidós"
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-140",
+      "Artículo 140."
+    ]
+  ],
+  "guarnicion": [
+    [
+      "BOE-A-2025-7659",
+      "title3",
+      "art-9",
+      "Artículo 9. Requisitos y criterios para la programación"
+    ]
+  ],
+  "guarniciones": [
+    [
+      "BOE-A-2025-7659",
+      "title3",
+      "art-9",
+      "Artículo 9. Requisitos y criterios para la programación"
+    ],
+    [
+      "BOE-A-2025-7659",
+      "title3",
+      "art-11",
+      "Artículo 11. Información de los menús al entorno famili"
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos y criterios generales de calidad"
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos de los menús infantiles."
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de programación para los estable"
+    ]
+  ],
+  "guisos": [
+    [
+      "BOE-A-2026-23265",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos de programación de los menús par"
+    ]
+  ],
+  "gustos": [
+    [
+      "BOE-A-2026-23265",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos de programación de los menús par"
     ]
   ]
 };

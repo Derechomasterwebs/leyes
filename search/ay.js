@@ -2743,6 +2743,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-32",
       "Artículo 32. Artistas en espectáculos públicos."
+    ],
+    [
+      "BOE-A-1979-23708",
+      "title3",
+      "articulo-treinta-y-seis",
+      "Artículo treinta y seis"
     ]
   ],
   "ayudar": [
@@ -2853,6 +2859,24 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos y criterios de actuación."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title3",
+      "art-38",
+      "Artículo 38. Responsabilidad del folleto."
+    ],
+    [
+      "BOE-A-2014-7656",
+      "title3",
+      "art-14",
+      "Artículo 14. Asistencia psicológica."
     ]
   ],
   "ayuntamiento": [
@@ -3823,6 +3847,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-28",
       "Artículo 28. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title8",
+      "art-115",
+      "Artículo 115. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "ayudarse": [
@@ -3943,6 +3979,22 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-3",
       "Artículo 3. Creación y constitución de Secciones de Vio"
+    ]
+  ],
+  "ayudandolas": [
+    [
+      "BOE-A-2014-7656",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ]
+  ],
+  "ayudaran": [
+    [
+      "BOE-A-1978-31229",
+      "title2",
+      "art-27",
+      "Artículo 27"
     ]
   ]
 };

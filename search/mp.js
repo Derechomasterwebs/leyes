@@ -8,5 +8,21 @@ window.BOE_SEARCH_SHARDS["mp"] = {
       "art-2",
       "Artículo 2. Especificaciones técnicas de las emisiones "
     ]
+  ],
+  "mpmb": [
+    [
+      "BOE-A-2026-23267",
+      "title3",
+      "art-13",
+      "Artículo 13. Registro de transacciones de biocidas."
+    ]
+  ],
+  "mpmm": [
+    [
+      "BOE-A-2026-23267",
+      "title3",
+      "art-13",
+      "Artículo 13. Registro de transacciones de biocidas."
+    ]
   ]
 };

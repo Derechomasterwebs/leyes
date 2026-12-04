@@ -2821,6 +2821,66 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-28",
       "Artículo 28. Residencia habitual de las personas física"
+    ],
+    [
+      "BOE-A-2007-21500",
+      "title2",
+      "art-7",
+      "Artículo 7. Cómputo de ingresos y patrimonio."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title4",
+      "art-45",
+      "Artículo 45. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title4",
+      "art-46",
+      "Artículo 46. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-99",
+      "Artículo 99. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-316",
+      "Artículo 316. Régimen aplicable a los incumplimientos d"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-317",
+      "Artículo 317. Régimen aplicable a los incumplimientos d"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-321",
+      "Artículo 321. Régimen aplicable a los incumplimientos d"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-323",
+      "Artículo 323. Régimen aplicable a los incumplimientos d"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-329",
+      "Artículo 329. Criterios determinantes de las sanciones."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "gastos": [
@@ -5733,6 +5793,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-25",
       "Artículo 25. Grupos y subgrupos en la clasificación de "
+    ],
+    [
+      "BOE-A-2010-11157",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "garantizan": [
@@ -5921,6 +5987,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-9",
       "Artículo 9. Valoración de puestos de trabajo en los con"
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title2",
+      "art-23",
+      "Artículo 23. Derechos en el ámbito laboral y profesiona"
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title4",
+      "art-39",
+      "Artículo 39. Sector privado empresarial y economía soci"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title2",
+      "art-27",
+      "Artículo 27"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title2",
+      "art-38",
+      "Artículo 38"
     ]
   ],
   "garantizara": [
@@ -8387,6 +8477,66 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-18",
       "Artículo 18. Régimen de cobranza."
+    ],
+    [
+      "BOE-A-1996-2468",
+      "title3",
+      "art-10",
+      "Artículo 10. Condiciones y requisitos de organización y"
+    ],
+    [
+      "BOE-A-1985-12978",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
+    ],
+    [
+      "BOE-A-1985-12978",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title7",
+      "art-180",
+      "Artículo 180. Coordinación de políticas fiscales y fina"
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title1",
+      "art-9",
+      "Artículo 9. Entidades colaboradoras y proveedoras socia"
+    ],
+    [
+      "BOE-A-2026-23267",
+      "title4",
+      "art-17",
+      "Artículo 17. Funciones y formación mínima de la persona"
+    ],
+    [
+      "BOE-A-1995-24292",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas de emergencia."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title4",
+      "art-73",
+      "Artículo 73."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-141",
+      "Artículo 141."
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title5",
+      "art-47",
+      "Artículo 47. Requisitos de validez y eficacia de las co"
     ]
   ],
   "garantizaran": [
@@ -9471,6 +9621,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-5",
       "Artículo 5. Consejo Estatal de Protección Animal."
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title2",
+      "art-14",
+      "Artículo 14. Prestaciones de promoción de la autonomía "
+    ],
+    [
+      "BOE-A-2026-2622",
+      "title2",
+      "art-21",
+      "Artículo 21. Fase de oposición."
     ]
   ],
   "garantizando": [
@@ -10813,6 +10975,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-62",
       "Artículo 62. Dispensación y distribución de medicamento"
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title6",
+      "art-130",
+      "Artículo 130. Agricultura, ganadería, aprovechamientos "
     ]
   ],
   "ganadera": [
@@ -10959,6 +11127,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-43",
       "Artículo 43. Ayudas públicas."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title6",
+      "art-130",
+      "Artículo 130. Agricultura, ganadería, aprovechamientos "
     ]
   ],
   "ganado": [
@@ -11261,6 +11435,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-49",
       "Artículo 49. Tasa por la gestión administrativa del jue"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-47",
+      "Artículo 47. Consideraciones generales."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-50",
+      "Artículo 50. Inventario de pasos a nivel y otras inters"
+    ],
+    [
+      "BOE-A-1984-1791",
+      "title1",
+      "art-2",
+      "Art. 2.º Definiciones."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title5",
+      "art-83",
+      "Artículo 83."
     ]
   ],
   "ganaderos": [
@@ -11503,6 +11701,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-107",
       "Artículo 107. Programas y proyectos."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title6",
+      "art-130",
+      "Artículo 130. Agricultura, ganadería, aprovechamientos "
     ]
   ],
   "garanticen": [
@@ -12575,6 +12779,42 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-104",
       "Artículo 104. Hecho imponible y cuantías."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title2",
+      "art-37",
+      "Artículo 37. Principios rectores."
+    ],
+    [
+      "BOE-A-1984-1791",
+      "title1",
+      "art-2",
+      "Art. 2.º Definiciones."
+    ],
+    [
+      "BOE-A-1984-1791",
+      "title1",
+      "art-4",
+      "Art. 4.º Homologación y Registros Oficiales de Plaguici"
+    ],
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-4",
+      "Artículo 4. Reconocimiento mutuo de autorizaciones y re"
+    ],
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones para la concesión de una autori"
+    ],
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-24",
+      "Artículo 24. Intercambio de información con las Comunid"
     ]
   ],
   "garantiza": [
@@ -13123,6 +13363,108 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-43",
       "Artículo 43. Libertad de prestación transfronteriza del"
+    ],
+    [
+      "BOE-A-1985-12978",
+      "title1",
+      "articulo-octavo",
+      "Artículo octavo."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title2",
+      "art-16",
+      "Artículo 16. Derechos de las personas en situación de d"
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title2",
+      "art-21",
+      "Artículo 21. Derechos en el ámbito de la educación."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title2",
+      "art-29",
+      "Artículo 29. Derechos en el ámbito de los servicios soc"
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title2",
+      "art-30",
+      "Artículo 30. Derecho a la protección de los datos perso"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-13",
+      "Artículo 13. Sistemas de gestión de la seguridad."
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title2",
+      "art-6",
+      "Artículo 6. Finalidad del Sistema."
+    ],
+    [
+      "BOE-A-1982-634",
+      "title6",
+      "art-51-bis",
+      "Artículo 51 bis."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title1",
+      "art-2",
+      "Artículo 2"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title1",
+      "art-9",
+      "Artículo 9"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title2",
+      "art-13",
+      "Artículo 13"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title2",
+      "art-16",
+      "Artículo 16"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title2",
+      "art-17",
+      "Artículo 17"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title2",
+      "art-18",
+      "Artículo 18"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title9",
+      "art-138",
+      "Artículo 138"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title9",
+      "art-140",
+      "Artículo 140"
     ]
   ],
   "garantizarse": [
@@ -13467,6 +13809,66 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-4",
       "Artículo 4. Intensidad de los servicios."
+    ],
+    [
+      "BOE-A-1996-2468",
+      "title5",
+      "art-41",
+      "Artículo 41. Requisitos de los organismos de control."
+    ],
+    [
+      "BOE-A-1985-12978",
+      "title3",
+      "articulo-treinta-y-cinco",
+      "Artículo treinta y cinco."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title2",
+      "art-32",
+      "Artículo 32. Derecho a una buena administración."
+    ],
+    [
+      "BOE-A-2006-21991",
+      "title4",
+      "art-29",
+      "Artículo 29. Cooperación entre las Administraciones Púb"
+    ],
+    [
+      "BOE-A-2026-23267",
+      "title3",
+      "art-8",
+      "Artículo 8. Condiciones para la fabricación y el almace"
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title1",
+      "art-6",
+      "Artículo 6. Trazabilidad."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-181",
+      "Artículo 181. Notificación de infracciones."
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title1",
+      "art-3",
+      "Artículo 3. Constitución, Estatutos y personalidad jurí"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title3",
+      "articulo-ciento-cincuenta-y-siete",
+      "Artículo ciento cincuenta y siete"
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title4",
+      "art-25",
+      "Artículo 25. Intercambio electrónico de datos en entorn"
     ]
   ],
   "garantizado": [
@@ -13943,6 +14345,36 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-104",
       "Artículo 104. Desarrollo de la subasta."
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title2",
+      "art-9",
+      "Artículo 9. Participación de la Administración General "
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title1",
+      "articulo-uno",
+      "Artículo uno"
+    ],
+    [
+      "BOE-A-2026-23267",
+      "title3",
+      "art-14",
+      "Artículo 14. Exportación."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title7",
+      "art-190",
+      "Artículo 190. Ejecución de las garantías."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-324",
+      "Artículo 324. Régimen aplicable a los incumplimientos d"
     ]
   ],
   "galerias": [
@@ -14023,6 +14455,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-25",
       "Artículo 25. Grupos y subgrupos en la clasificación de "
+    ],
+    [
+      "BOE-A-1984-1791",
+      "title1",
+      "art-6",
+      "Art. 6.º Requisitos de los establecimientos de fabricac"
     ]
   ],
   "ganaderia": [
@@ -14415,6 +14853,84 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title6",
+      "art-130",
+      "Artículo 130. Agricultura, ganadería, aprovechamientos "
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title4",
+      "art-39",
+      "Artículo 39. Sector privado empresarial y economía soci"
+    ],
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-4",
+      "Artículo 4. Reconocimiento mutuo de autorizaciones y re"
+    ],
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones para la concesión de una autori"
+    ],
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-7",
+      "Artículo 7. Revocación o modificación de una autorizaci"
+    ],
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-15",
+      "Artículo 15. Excepciones a los requisitos para la comer"
+    ],
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-16",
+      "Artículo 16. Investigación y desarrollo."
+    ],
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-17",
+      "Artículo 17. Funciones de la autoridad competente."
+    ],
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-20",
+      "Artículo 20. Ficha de datos de seguridad."
+    ],
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-23",
+      "Artículo 23. Competencias administrativas y autoridad c"
+    ],
+    [
+      "BOE-A-1982-634",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title8",
+      "art-130",
+      "Artículo 130"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title9",
+      "art-148",
+      "Artículo 148"
     ]
   ],
   "garantizarles": [
@@ -15813,6 +16329,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-65",
       "Artículo 65. Romerías, eventos feriados, belenes, cabal"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sesenta-y-seis-garantia-de-pluralismo-politico-y-so",
+      "Artículo sesenta y seis. Garantía de pluralismo polític"
     ]
   ],
   "gas": [
@@ -17071,6 +17593,36 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-57",
       "Artículo 57. Garantía constituida mediante contrato de "
+    ],
+    [
+      "BOE-A-2008-1264",
+      "title3",
+      "art-21",
+      "Artículo 21. Prestación de asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title4",
+      "art-60",
+      "Artículo 60. Forma de prestación."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-92",
+      "Artículo 92. Reglas aplicables en caso de concurso de u"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-98",
+      "Artículo 98. Reglas aplicables en caso de recuperación,"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-116",
+      "Artículo 116. Compraventas forzosas."
     ]
   ],
   "garante": [
@@ -17325,6 +17877,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title2",
+      "art-24",
+      "Artículo 24. Servicio de centro de día y de noche."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title1",
+      "art-15",
+      "Artículo 15. Traslado de valores negociables y regla de"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title3",
+      "art-38",
+      "Artículo 38. Responsabilidad del folleto."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title3",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "garantes": [
@@ -17557,6 +18133,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-40",
       "Artículo 40. Alcance de la cesión y punto de conexión e"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-83",
+      "Artículo 83. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-91",
+      "Artículo 91. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "gasoleos": [
@@ -17661,6 +18249,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-40",
       "Artículo 40. Alcance de la cesión y punto de conexión e"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-68",
+      "Artículo 68. Impuesto sobre Hidrocarburos."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-83",
+      "Artículo 83. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-91",
+      "Artículo 91. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "garajes": [
@@ -17687,6 +18293,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title2",
+      "art-65",
+      "Artículo 65. Cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2026-23267",
+      "title3",
+      "art-8",
+      "Artículo 8. Condiciones para la fabricación y el almace"
     ]
   ],
   "galvanicos": [
@@ -18071,6 +18689,60 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-11",
       "Artículo 11. Composición del Patronato."
+    ],
+    [
+      "BOE-A-2018-11841",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización general del Departamento."
+    ],
+    [
+      "BOE-A-2018-11841",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Servicios Sociales."
+    ],
+    [
+      "BOE-A-2018-11841",
+      "title1",
+      "art-6",
+      "Artículo 6. Secretaría General de Sanidad y Consumo."
+    ],
+    [
+      "BOE-A-2018-11841",
+      "title1",
+      "art-11",
+      "Artículo 11. Subsecretaría de Sanidad, Consumo y Bienes"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sexto",
+      "Artículo sexto"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title3",
+      "articulo-ciento-cincuenta-y-cinco",
+      "Artículo ciento cincuenta y cinco"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "garaje": [
@@ -18091,6 +18763,36 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Arrendamiento de vivienda."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title2",
+      "art-20",
+      "Artículo 20. Limitación del precio del alquiler o de la"
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title2",
+      "art-29",
+      "Artículo 29. Limitación del precio del alquiler o de la"
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title2",
+      "art-39",
+      "Artículo 39. Limitación del precio del alquiler o de la"
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-127",
+      "Artículo 127. Renta arrendaticia o precio de la cesión."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title5",
+      "art-127",
+      "Artículo 127."
     ]
   ],
   "gaseosas": [
@@ -18457,6 +19159,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-112",
+      "Artículo 112. Fondos de Compensación Interterritorial."
     ]
   ],
   "gallego": [
@@ -18745,6 +19453,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-23",
       "Artículo 23. Gabinetes."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sexto",
+      "Artículo sexto"
     ]
   ],
   "garantista": [
@@ -18893,6 +19607,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-6",
       "Artículo 6. Competencias."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-60",
+      "Artículo 60. Coeficientes de actualización del valor de"
     ]
   ],
   "gama": [
@@ -18973,6 +19693,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-68",
       "Artículo 68. Transparencia, comparación de ofertas y pu"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-144",
+      "Artículo 144. Prestación de servicios sin sucursal por "
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title8",
+      "art-214",
+      "Artículo 214. Asesoramiento independiente."
     ]
   ],
   "gananciales": [
@@ -20243,6 +20975,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-79",
       "Artículo 79. Anticipos y liberación de garantías."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-noventa-y-tres-subvenciones-de-gastos-electo",
+      "Artículo ciento noventa y tres. Subvenciones de gastos "
     ]
   ],
   "galeria": [
@@ -20251,6 +20989,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-53",
       "Artículo 53."
+    ],
+    [
+      "BOE-A-1984-1791",
+      "title1",
+      "art-6",
+      "Art. 6.º Requisitos de los establecimientos de fabricac"
     ]
   ],
   "garantir": [
@@ -20647,6 +21391,36 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title8",
       "art-146",
       "Artículo 146. Catálogo de acontecimientos de interés ge"
+    ]
+  ],
+  "galibo": [
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-63",
+      "Artículo 63. Diseño y protección de los pasos superiore"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title3",
+      "art-83",
+      "Artículo 83. Casos de no aplicación de las Especificaci"
+    ]
+  ],
+  "gaseros": [
+    [
+      "BOE-A-2023-7410",
+      "title9",
+      "art-44",
+      "Artículo 44. Autorización de fondeo de buques tanque u "
+    ]
+  ],
+  "gazpachos": [
+    [
+      "BOE-A-2026-23265",
+      "title3",
+      "art-18",
+      "Artículo 18. Menús especiales y necesidades nutricional"
     ]
   ]
 };

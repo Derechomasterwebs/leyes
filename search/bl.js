@@ -121,6 +121,84 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title6",
       "art-412",
       "Artículo 412."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-31",
+      "Artículo 31. Garantías del proceso."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title1",
+      "art-7",
+      "Artículo 7. Símbolos."
+    ],
+    [
+      "BOE-A-2025-7659",
+      "title3",
+      "art-9",
+      "Artículo 9. Requisitos y criterios para la programación"
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos y criterios generales de calidad"
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos de los menús infantiles."
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de programación para los estable"
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos de programación de los menús par"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-307",
+      "Artículo 307. Infracciones por incumplimiento de las ob"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-noventa-y-seis",
+      "Artículo noventa y seis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-noventa-y-siete",
+      "Artículo noventa y siete"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-noventa-y-nueve",
+      "Artículo noventa y nueve"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-ocho",
+      "Artículo ciento ocho"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title7",
+      "articulo-doscientos-veintitres",
+      "Artículo doscientos veintitrés."
     ]
   ],
   "blanqueo": [
@@ -801,6 +879,24 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title5",
       "art-24",
       "Artículo 24. Inspección y Control."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-134",
+      "Artículo 134. Requisitos generales y específicos para l"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-167",
+      "Artículo 167. Criterios de interpretación de los requis"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-233",
+      "Artículo 233. Régimen de la información sobre supervisi"
     ]
   ],
   "bloques": [
@@ -959,6 +1055,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title7",
       "art-133",
       "Artículo 133. Espacios promocionales de apoyo a la cult"
+    ],
+    [
+      "BOE-A-1999-16218",
+      "title1",
+      "art-1",
+      "Artículo 1. Bandas de frecuencias."
+    ],
+    [
+      "BOE-A-1999-16218",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos de cobertura."
     ]
   ],
   "bloqueada": [
@@ -1023,6 +1131,30 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title2",
       "art-4",
       "Artículo 4. Símbolos."
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos y criterios generales de calidad"
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos de los menús infantiles."
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de programación para los estable"
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos de programación de los menús par"
     ]
   ],
   "bloqueo": [
@@ -1127,6 +1259,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title8",
       "art-111",
       "Artículo 111. Medidas previas al procedimiento sanciona"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-38",
+      "Artículo 38. Tiempos máximos de actividad de control de"
     ]
   ],
   "bloque": [
@@ -1237,6 +1375,30 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-3",
       "Artículo 3. Formas de presentación, conservación y prep"
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title2",
+      "art-15",
+      "Artículo 15. Requisitos de las viviendas."
+    ],
+    [
+      "BOE-A-1999-16218",
+      "title1",
+      "art-1",
+      "Artículo 1. Bandas de frecuencias."
+    ],
+    [
+      "BOE-A-1999-16218",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos de cobertura."
+    ],
+    [
+      "BOE-A-1999-16218",
+      "title1",
+      "art-5",
+      "Artículo 5. Características técnicas de las estaciones."
     ]
   ],
   "bloquear": [
@@ -1277,6 +1439,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General de Financiación Internaci"
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title2",
+      "art-15",
+      "Artículo 15. Principios rectores y objetivos."
     ]
   ],
   "bloqueado": [
@@ -1341,6 +1509,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title5",
       "art-38",
       "Artículo 38. Balizamiento de los artes menores."
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title2",
+      "art-11",
+      "Artículo 11. Requisitos para el suministro de alimentos"
     ]
   ],
   "blandas": [

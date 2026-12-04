@@ -265,6 +265,30 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-4",
       "Artículo 4. Loterías."
+    ],
+    [
+      "BOE-A-1985-12978",
+      "title3",
+      "articulo-treinta-y-uno",
+      "Artículo treinta y uno."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title2",
+      "art-37",
+      "Artículo 37. Principios rectores."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos y criterios de actuación."
     ]
   ],
   "errores": [
@@ -771,6 +795,60 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-39",
       "Artículo 39. Pago mediante efectos timbrados."
+    ],
+    [
+      "BOE-A-2008-1264",
+      "title1",
+      "art-13",
+      "Artículo 13. Revisión del derecho a la prestación y rei"
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title4",
+      "art-43",
+      "Artículo 43. Prestación económica por incapacidad absol"
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title4",
+      "art-56",
+      "Artículo 56. Mantenimiento y actualización del derecho "
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title4",
+      "art-59",
+      "Artículo 59. Procedimiento de reconocimiento del derech"
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title4",
+      "art-74",
+      "Artículo 74. Mantenimiento y actualización del derecho "
+    ],
+    [
+      "BOE-A-1984-1791",
+      "title1",
+      "art-7",
+      "Art. 7.º Características de los plaguicidas."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-treinta-y-nueve-rectificacion-del-censo-en-periodo-",
+      "Artículo treinta y nueve. Rectificación del Censo en pe"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-seis",
+      "Artículo ciento seis"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title5",
+      "art-83",
+      "Artículo 83."
     ]
   ],
   "error": [
@@ -1343,6 +1421,84 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title7",
       "art-124",
       "Artículo 124. Protección de los menores frente a las co"
+    ],
+    [
+      "BOE-A-1985-12978",
+      "title2",
+      "articulo-veinticuatro",
+      "Artículo veinticuatro."
+    ],
+    [
+      "BOE-A-1979-23708",
+      "title3",
+      "articulo-cuarenta-y-dos",
+      "Artículo cuarenta y dos"
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title2",
+      "art-30",
+      "Artículo 30. Revisión del grado de dependencia."
+    ],
+    [
+      "BOE-A-1984-1791",
+      "title1",
+      "art-7",
+      "Art. 7.º Características de los plaguicidas."
+    ],
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-19",
+      "Artículo 19. Clasificación, envasado y etiquetado de bi"
+    ],
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-21",
+      "Artículo 21. Publicidad."
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title1",
+      "art-3",
+      "Artículo 3. Constitución, Estatutos y personalidad jurí"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sesenta-y-nueve",
+      "Artículo sesenta y nueve"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-cinco",
+      "Artículo ciento cinco"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-cuarenta-delitos-por-abuso-de-oficio-o-false",
+      "Artículo ciento cuarenta. Delitos por abuso de oficio o"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title5",
+      "art-82",
+      "Artículo 82."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title2",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title7",
+      "art-121",
+      "Artículo 121"
     ]
   ],
   "erosion": [
@@ -1515,6 +1671,24 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-16",
       "Artículo 16. Plan Estatal de Protección Animal."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title2",
+      "art-24",
+      "Artículo 24. Derecho a una renta de ciudadanía."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title6",
+      "art-145",
+      "Artículo 145. Políticas de género."
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title2",
+      "art-21",
+      "Artículo 21. Servicio de prevención de las situaciones "
     ]
   ],
   "eran": [
@@ -1565,6 +1739,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-70",
       "Artículo 70."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title4",
+      "art-109",
+      "Artículo 109. Comunicación previa a la Agencia Estatal "
     ]
   ],
   "erupciones": [
@@ -1655,6 +1835,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-3",
       "Artículo 3. Establecimiento de indicios de prácticas qu"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-45",
+      "Artículo 45. Requisitos de organización y funcionamient"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-178",
+      "Artículo 178. Negociación algorítmica."
     ]
   ],
   "erronea": [
@@ -1769,6 +1961,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-22",
       "Artículo 22. Migración desde una infraestructura hereda"
+    ],
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-18",
+      "Artículo 18. Confidencialidad."
     ]
   ],
   "erasmus": [
@@ -1817,6 +2015,42 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title6",
       "art-97",
       "Artículo 97. Cánones de acceso mínimo a las líneas ferr"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title3",
+      "art-91",
+      "Artículo 91. Organismos de evaluación de la conformidad"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title4",
+      "art-107",
+      "Artículo 107. Mejora o renovación de los subsistemas es"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title4",
+      "art-109",
+      "Artículo 109. Comunicación previa a la Agencia Estatal "
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title4",
+      "art-112",
+      "Artículo 112. Solicitud de autorización de entrada en s"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title4",
+      "art-113",
+      "Artículo 113. Aplicación armonizada del ERTMS."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title4",
+      "art-118",
+      "Artículo 118. Procedimiento de autorización de puesta e"
     ]
   ],
   "eresee": [
@@ -1967,6 +2201,22 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-293",
       "Artículo 293."
+    ]
+  ],
+  "ergonomia": [
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-35",
+      "Artículo 35. Planificación de los tiempos de trabajo y "
+    ]
+  ],
+  "erratica": [
+    [
+      "BOE-A-2023-7410",
+      "title3",
+      "art-7",
+      "Artículo 7. Supuestos de autorización expresa para el d"
     ]
   ]
 };

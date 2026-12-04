@@ -185,6 +185,48 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-59",
       "Artículo 59. Mapas epizootiológicos."
+    ],
+    [
+      "BOE-A-2018-11841",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Salud Pública, Calidad"
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title6",
+      "art-141",
+      "Artículo 141. Salud, sanidad y farmacia."
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title2",
+      "articulo-ocho",
+      "Artículo ocho"
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title2",
+      "articulo-dieciocho",
+      "Artículo dieciocho"
+    ],
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-22",
+      "Artículo 22. Prevención y control toxicológico de bioci"
+    ],
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-24",
+      "Artículo 24. Intercambio de información con las Comunid"
+    ],
+    [
+      "BOE-A-1995-24292",
+      "title2",
+      "art-11",
+      "Artículo 11. Coordinación administrativa."
     ]
   ],
   "epigrafes": [
@@ -373,6 +415,42 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-52",
       "Artículo 52. Alcance de las competencias normativas en "
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-65",
+      "Artículo 65. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-68",
+      "Artículo 68. Impuesto sobre Hidrocarburos."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-70",
+      "Artículo 70. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-1984-1791",
+      "title1",
+      "art-2",
+      "Art. 2.º Definiciones."
+    ],
+    [
+      "BOE-A-1984-1791",
+      "title1",
+      "art-5",
+      "Art. 5.º Autorización de sustancias activas y límites m"
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title11",
+      "art-58",
+      "Artículo 58. Cuantías."
     ]
   ],
   "epigrafe": [
@@ -687,6 +765,42 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-13",
       "Artículo 13. Obligaciones tributarias."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-68",
+      "Artículo 68. Impuesto sobre Hidrocarburos."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-70",
+      "Artículo 70. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-1984-1791",
+      "title1",
+      "art-4",
+      "Art. 4.º Homologación y Registros Oficiales de Plaguici"
+    ],
+    [
+      "BOE-A-1984-1791",
+      "title1",
+      "art-5",
+      "Art. 5.º Autorización de sustancias activas y límites m"
+    ],
+    [
+      "BOE-A-1984-1791",
+      "title1",
+      "art-10",
+      "Art. 10º. Manipulaciones y prácticas de seguridad."
+    ],
+    [
+      "BOE-A-2026-23267",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "epocas": [
@@ -763,6 +877,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-20",
       "Artículo 20. Sacrificio obligatorio."
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title4",
+      "articulo-sesenta-y-dos",
+      "Artículo sesenta y dos"
     ]
   ],
   "epidemiologicos": [
@@ -789,6 +909,30 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-20",
       "Artículo 20. Tratamiento de datos."
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title2",
+      "articulo-ocho",
+      "Artículo ocho"
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title3",
+      "articulo-cuarenta",
+      "Artículo cuarenta"
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title4",
+      "articulo-cincuenta-y-seis",
+      "Artículo cincuenta y seis"
+    ],
+    [
+      "BOE-A-1995-24292",
+      "title2",
+      "art-10",
+      "Artículo 10. Actuaciones de las Administraciones públic"
     ]
   ],
   "epizootias": [
@@ -915,6 +1059,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-4",
       "Artículo 4. Prospecciones y controles sistemáticos y Pl"
+    ],
+    [
+      "BOE-A-2018-11841",
+      "title1",
+      "art-5",
+      "Artículo 5. La Delegación del Gobierno para el Plan Nac"
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title3",
+      "articulo-treinta-y-nueve",
+      "Artículo treinta y nueve"
     ]
   ],
   "epresa": [
@@ -1019,6 +1175,20 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-59",
       "Artículo 59. Mapas epizootiológicos."
+    ]
+  ],
+  "epi": [
+    [
+      "BOE-A-2026-23267",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-11157",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

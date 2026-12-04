@@ -2225,6 +2225,96 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-21052",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones de la familia numerosa."
+    ],
+    [
+      "BOE-A-1979-23708",
+      "title7",
+      "articulo-ochenta",
+      "Artículo ochenta"
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title2",
+      "art-18",
+      "Artículo 18. Prestación económica para cuidados en el e"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title1",
+      "art-2",
+      "Artículo 2. De la aprobación de los estados de gastos e"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title4",
+      "art-46",
+      "Artículo 46. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2008-1264",
+      "title3",
+      "art-21",
+      "Artículo 21. Prestación de asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2006-21991",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title5",
+      "articulo-noventa-y-uno",
+      "Artículo noventa y uno"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-77",
+      "Artículo 77. Límites a las posiciones y controles de la"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-78",
+      "Artículo 78. Comunicación de las posiciones en derivado"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title8",
+      "art-209",
+      "Artículo 209. Comercialización a minoristas de determin"
+    ],
+    [
+      "BOE-A-2011-5834",
+      "title3",
+      "art-6",
+      "Artículo 6. Adaptación de instalaciones existentes y re"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title5",
+      "art-59",
+      "Artículo 59."
+    ],
+    [
+      "BOE-A-2026-2622",
+      "title4",
+      "art-31",
+      "Artículo 31. Recursos técnicos e indemnizaciones por ra"
     ]
   ],
   "economica": [
@@ -6471,6 +6561,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1982-634",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "economias": [
@@ -6509,6 +6605,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-88",
       "Artículo 88. Títulos habilitantes para el uso del domin"
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos y criterios de actuación."
     ]
   ],
   "eco": [
@@ -6579,6 +6681,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y fines de la ley."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title4",
+      "art-39",
+      "Artículo 39. Sector privado empresarial y economía soci"
     ]
   ],
   "ecologicos": [
@@ -6689,6 +6797,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-7",
       "Artículo 7. Objetivos de la Red Nacional."
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "economatos": [
@@ -6837,6 +6951,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2025-7659",
+      "title2",
+      "art-4",
+      "Artículo 4. Criterios nutricionales y de sostenibilidad"
     ]
   ],
   "economizando": [
@@ -6987,6 +7107,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-15",
       "Artículo 15. Conciliación privada."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "ecosistemicos": [
@@ -7213,6 +7339,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-23",
       "Artículo 23. Seguimiento de la contribución española a "
+    ],
+    [
+      "BOE-A-2022-22689",
+      "title2",
+      "art-10",
+      "Artículo 10. Contenido mínimo del proyecto de Zonas de "
     ]
   ],
   "ecr": [
@@ -7773,6 +7905,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-7",
       "Artículo 7. Objetivos de la Red Nacional."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title6",
+      "art-131",
+      "Artículo 131. Caza, pesca, actividades marítimas y orde"
     ]
   ],
   "ecirpfm": [
@@ -7781,6 +7919,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-93",
       "Artículo 93. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-80",
+      "Artículo 80. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "ecivam": [
@@ -7789,6 +7933,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-94",
       "Artículo 94. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-81",
+      "Artículo 81. Cesión de la recaudación líquida por IVA: "
     ]
   ],
   "eciiee": [
@@ -7815,6 +7965,30 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-104",
       "Artículo 104. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-82",
+      "Artículo 82. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-83",
+      "Artículo 83. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-90",
+      "Artículo 90. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-91",
+      "Artículo 91. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "ecirpfp": [
@@ -7823,6 +7997,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-101",
       "Artículo 101. Cesión de rendimientos recaudatorios del "
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-88",
+      "Artículo 88. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "ecivap": [
@@ -7831,6 +8011,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-102",
       "Artículo 102. Cesión de la recaudación líquida del Impu"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-89",
+      "Artículo 89. Cesión de la recaudación líquida por IVA: "
     ]
   ],
   "ecd": [
@@ -7839,6 +8025,88 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-20",
       "Artículo 20. Gastos computables de películas cinematogr"
+    ]
+  ],
+  "ecoauditoria": [
+    [
+      "BOE-A-1996-2468",
+      "title5",
+      "art-50",
+      "Artículo 50. Fomento de la ecogestión y ecoauditoría."
+    ]
+  ],
+  "ecogestion": [
+    [
+      "BOE-A-1996-2468",
+      "title5",
+      "art-50",
+      "Artículo 50. Fomento de la ecogestión y ecoauditoría."
+    ]
+  ],
+  "ecc": [
+    [
+      "BOE-A-2018-11841",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General de Consumo."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-298",
+      "Artículo 298. Infracciones relativas al incumplimiento "
+    ]
+  ],
+  "ecoturisticas": [
+    [
+      "BOE-A-2018-15138",
+      "title6",
+      "art-131",
+      "Artículo 131. Caza, pesca, actividades marítimas y orde"
+    ]
+  ],
+  "ecosocial": [
+    [
+      "BOE-A-2023-4512",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos y criterios de actuación."
+    ]
+  ],
+  "echa": [
+    [
+      "BOE-A-2026-23267",
+      "title1",
+      "art-3",
+      "Artículo 3. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2026-23267",
+      "title2",
+      "art-5",
+      "Artículo 5. Comunicaciones en materia de registro."
+    ],
+    [
+      "BOE-A-2026-23267",
+      "title5",
+      "art-19",
+      "Artículo 19. Controles oficiales."
+    ]
+  ],
+  "ecotoxicologicamente": [
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones para la concesión de una autori"
+    ]
+  ],
+  "eccc": [
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-264",
+      "Artículo 264. Colegios de supervisores."
     ]
   ]
 };

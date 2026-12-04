@@ -4419,6 +4419,72 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-50",
       "Artículo 50. Procedimiento sancionador ordinario."
+    ],
+    [
+      "BOE-A-2026-23606",
+      "title1",
+      "art-9",
+      "Artículo 9. La enseñanza de idiomas a distancia."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-69",
+      "Artículo 69. Tasas."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title4",
+      "art-50",
+      "Artículo 50. Procedimiento."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title4",
+      "art-61",
+      "Artículo 61. Tramitación de los convenios."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title2",
+      "art-18",
+      "Artículo 18. Funciones de la CNMV."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title2",
+      "art-33",
+      "Artículo 33. Recursos económicos de la CNMV."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title3",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title4",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title4",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-2026-2023",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento de concesión y pago de las ay"
     ]
   ],
   "elaborara": [
@@ -6299,6 +6365,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-26",
       "Artículo 26. Departamento de Vigilancia, Preparación y "
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "elaboracion": [
@@ -7509,6 +7581,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title2",
+      "art-19",
+      "Artículo 19. Comité Ejecutivo y gestión."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title8",
+      "art-115",
+      "Artículo 115. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title2",
+      "art-20",
+      "Artículo 20. Presupuesto y control económico y financie"
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title3",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-2026-2622",
+      "title2",
+      "art-20",
+      "Artículo 20. Funciones de los órganos de selección."
     ]
   ],
   "ellas": [
@@ -9133,6 +9235,114 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-27",
       "Artículo 27. Prohibiciones específicas respecto de los "
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title2",
+      "art-37",
+      "Artículo 37. Principios rectores."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-90",
+      "Artículo 90. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-97",
+      "Artículo 97. Requisitos de los edificios, incluidas viv"
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-98",
+      "Artículo 98. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-107",
+      "Artículo 107. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-54",
+      "Artículo 54. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title2",
+      "art-25-bis",
+      "Artículo 25 bis. Servicio de provisión de productos de "
+    ],
+    [
+      "BOE-A-1984-1791",
+      "title1",
+      "art-7",
+      "Art. 7.º Características de los plaguicidas."
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title2",
+      "articulo-dieciocho",
+      "Artículo dieciocho"
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title2",
+      "articulo-veinticinco",
+      "Artículo veinticinco."
+    ],
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones para la concesión de una autori"
+    ],
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-7",
+      "Artículo 7. Revocación o modificación de una autorizaci"
+    ],
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-18",
+      "Artículo 18. Confidencialidad."
+    ],
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-19",
+      "Artículo 19. Clasificación, envasado y etiquetado de bi"
+    ],
+    [
+      "BOE-A-1995-24292",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto y carácter de la norma."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title5",
+      "art-53",
+      "Artículo 53. Tiempo de conservación y destrucción de do"
     ]
   ],
   "elevarlos": [
@@ -9159,6 +9369,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-9",
       "Artículo 9. Coordinación y seguimiento del Registro Gen"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "elaboraran": [
@@ -9797,6 +10013,120 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-23",
       "Artículo 23. Competencia regulatoria."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title3",
+      "art-16",
+      "Artículo 16. Tutela."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title3",
+      "art-20",
+      "Artículo 20. Régimen presupuestario y cuentas anuales."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones de los agentes del sistema ferrov"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas especiales en caso de perturbacione"
+    ],
+    [
+      "BOE-A-2008-1264",
+      "title3",
+      "art-24",
+      "Artículo 24. Evaluación de los servicios prestados."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title4",
+      "art-64",
+      "Artículo 64. Evaluación de los servicios prestados."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title5",
+      "art-97",
+      "Artículo 97. Servicio de asesoramiento laboral especial"
+    ],
+    [
+      "BOE-A-1984-1791",
+      "title1",
+      "art-7",
+      "Art. 7.º Características de los plaguicidas."
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title2",
+      "articulo-veintitres",
+      "Artículo veintitrés"
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title4",
+      "articulo-ochenta-y-dos",
+      "Artículo ochenta y dos"
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title4",
+      "art-20",
+      "Artículo 20. Medidas de emergencia."
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title8",
+      "art-40",
+      "Artículo 40. Medidas especiales dirigidas al ámbito esc"
+    ],
+    [
+      "BOE-A-1995-24292",
+      "title2",
+      "art-9",
+      "Artículo 9. Inspección de Trabajo y Seguridad Social."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title2",
+      "art-22",
+      "Artículo 22. Competencia normativa de la CNMV."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-85",
+      "Artículo 85. Memoria, precios y comisiones de los depos"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-86",
+      "Artículo 86. Estatutos sociales y reglamento interno de"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-98",
+      "Artículo 98. Reglas aplicables en caso de recuperación,"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-250",
+      "Artículo 250. Cooperación en materia de sistemas de com"
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title2",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "eleccion": [
@@ -12125,6 +12455,78 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-48",
       "Artículo 48. Impuesto sobre actividades de juego."
+    ],
+    [
+      "BOE-A-1996-2468",
+      "title3",
+      "art-11",
+      "Artículo 11. Obligaciones."
+    ],
+    [
+      "BOE-A-2026-23606",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección del CIDEAD."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title3",
+      "art-37",
+      "Artículo 37. Contratación de personal laboral con cargo"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title8",
+      "art-115",
+      "Artículo 115. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2021-4630",
+      "title3",
+      "art-13",
+      "Artículo 13. Funciones del Consejo Asesor."
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title4",
+      "articulo-cincuenta-y-ocho",
+      "Artículo cincuenta y ocho"
+    ],
+    [
+      "BOE-A-1995-24292",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivos de la política."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title2",
+      "art-18",
+      "Artículo 18. Funciones de la CNMV."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-veinte",
+      "Artículo veinte"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2026-2622",
+      "title1",
+      "art-7",
+      "Artículo 7. Atribuciones de los inspectores e inspector"
     ]
   ],
   "electronico": [
@@ -14495,6 +14897,114 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-5",
       "Artículo 5. Intensidad del servicio de prevención de la"
+    ],
+    [
+      "BOE-A-1996-2468",
+      "title3",
+      "art-11",
+      "Artículo 11. Obligaciones."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title2",
+      "art-6",
+      "Artículo 6. Planificación."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title5",
+      "art-148",
+      "Artículo 148. Procedimiento de supervisión."
+    ],
+    [
+      "BOE-A-1984-1791",
+      "title1",
+      "art-6",
+      "Art. 6.º Requisitos de los establecimientos de fabricac"
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title4",
+      "articulo-setenta-y-cuatro",
+      "Artículo setenta y cuatro"
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title6",
+      "articulo-noventa-y-cinco",
+      "Artículo noventa y cinco"
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title6",
+      "articulo-ciento",
+      "Artículo ciento"
+    ],
+    [
+      "BOE-A-2025-7659",
+      "title3",
+      "art-9-ter",
+      "Artículo 9 ter. Requisitos para la programación de desa"
+    ],
+    [
+      "BOE-A-2025-7659",
+      "title3",
+      "art-11",
+      "Artículo 11. Información de los menús al entorno famili"
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos y criterios generales de calidad"
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos de los menús infantiles."
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de programación para los estable"
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos de programación de los menús par"
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title2",
+      "art-11",
+      "Artículo 11. Requisitos para el suministro de alimentos"
+    ],
+    [
+      "BOE-A-1984-2215",
+      "title6",
+      "art-7",
+      "Artículo 7. Condiciones generales de las industrias."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-251",
+      "Artículo 251. Designación de la CNMV como autoridad com"
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title6",
+      "art-61",
+      "Artículo 61. Transmisiones de datos."
     ]
   ],
   "elaboran": [
@@ -14533,6 +15043,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-4",
       "Artículo 4. Estudio justificativo de la solicitud de re"
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title3",
+      "articulo-cuarenta",
+      "Artículo cuarenta"
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "eliminar": [
@@ -14847,6 +15369,54 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-18",
       "Artículo 18. Programas territoriales de protección anim"
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title2",
+      "art-25-bis",
+      "Artículo 25 bis. Servicio de provisión de productos de "
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title2",
+      "articulo-veinticinco",
+      "Artículo veinticinco."
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos de programación de los menús par"
+    ],
+    [
+      "BOE-A-1995-24292",
+      "title3",
+      "art-16",
+      "Artículo 16. Plan de prevención de riesgos laborales, e"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-121",
+      "Artículo 121. Conflictos de intereses."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-294",
+      "Artículo 294. Infracciones cometidas por los asesores d"
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title2",
+      "art-9",
+      "Artículo 9. Actividad."
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title3",
+      "art-10",
+      "Artículo 10. Disolución o suspensión judicial."
     ]
   ],
   "elaborado": [
@@ -15527,6 +16097,66 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-86",
+      "Artículo 86. Objeto de la ayuda."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title2",
+      "art-6",
+      "Artículo 6. Planificación."
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title2",
+      "art-29",
+      "Artículo 29. Programa Individual de Atención."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-82",
+      "Artículo 82. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-90",
+      "Artículo 90. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title8",
+      "articulo-ciento-catorce-limites-de-gasto-sanitario",
+      "Artículo ciento catorce. Límites de gasto sanitario."
+    ],
+    [
+      "BOE-A-1984-2215",
+      "title6",
+      "art-7",
+      "Artículo 7. Condiciones generales de las industrias."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-126",
+      "Artículo 126. Servicios auxiliares."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-279",
+      "Artículo 279. Infracciones relativas a la representació"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title9",
+      "art-146",
+      "Artículo 146"
     ]
   ],
   "elaboradas": [
@@ -15709,6 +16339,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title11",
       "art-156",
       "Artículo 156. Responsabilidad por la comisión de infrac"
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-86",
+      "Artículo 86. Objeto de la ayuda."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-99",
+      "Artículo 99. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title5",
+      "art-97",
+      "Artículo 97. Servicio de asesoramiento laboral especial"
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos de calidad nutricional y de sost"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-260",
+      "Artículo 260. Supervisión de empresas de servicios de i"
     ]
   ],
   "elaborada": [
@@ -15975,6 +16635,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-9",
       "Artículo 9. Obras audiovisuales europeas objeto de la o"
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title3",
+      "art-20",
+      "Artículo 20. Régimen presupuestario y cuentas anuales."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title5",
+      "art-43",
+      "Artículo 43. Régimen jurídico del personal de la Agenci"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-257",
+      "Artículo 257. Medidas de supervisión prudencial."
+    ],
+    [
+      "BOE-A-2011-5708",
+      "title1",
+      "art-6",
+      "Artículo 6. Catálogo de Entidades de Economía Social Es"
     ]
   ],
   "electronicas": [
@@ -18171,6 +18855,84 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-14",
       "Artículo 14. Formalización y presentación de solicitude"
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title2",
+      "art-11",
+      "Artículo 11. Causas de cese del presidente y de los car"
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-34",
+      "Artículo 34. Provisión en caso de vacantes sobrevenidas"
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title3",
+      "art-48",
+      "Artículo 48. Elección."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title3",
+      "art-57",
+      "Artículo 57. Diputación del Común."
+    ],
+    [
+      "BOE-A-2026-23606",
+      "title1",
+      "art-8",
+      "Artículo 8. Órganos colegiados en el CIERD."
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title2",
+      "art-14",
+      "Artículo 14. Prestaciones de promoción de la autonomía "
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title8",
+      "art-115",
+      "Artículo 115. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title3",
+      "art-34",
+      "Artículo 34. Presidencia y Secretaría del Consejo de Re"
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title4",
+      "art-86",
+      "Artículo 86. Información del Retorno dentro del Portal "
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title1",
+      "art-6",
+      "Artículo 6. Representación de los valores negociables."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-274",
+      "Artículo 274. Canales de comunicación."
+    ],
+    [
+      "BOE-A-1982-634",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title9",
+      "art-152",
+      "Artículo 152"
     ]
   ],
   "elegido": [
@@ -18761,6 +19523,144 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title2",
+      "art-5",
+      "Artículo 5. El presidente."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title2",
+      "art-9",
+      "Artículo 9. Pérdida de la condición de miembro del plen"
+    ],
+    [
+      "BOE-A-1985-12978",
+      "title5",
+      "articulo-sesenta-y-uno",
+      "Artículo sesenta y uno."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title3",
+      "art-38",
+      "Artículo 38. Naturaleza."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title3",
+      "art-60",
+      "Artículo 60. Comisionado de Transparencia y Acceso a la"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title3",
+      "art-87",
+      "Artículo 87. Procedimiento para expedir la declaración "
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title2",
+      "art-14",
+      "Artículo 14. Prestaciones de promoción de la autonomía "
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title2",
+      "art-23-bis",
+      "Artículo 23 bis. Servicio de asistencia personal."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title3",
+      "art-26",
+      "Artículo 26. Pérdida de la condición de miembro del Con"
+    ],
+    [
+      "BOE-A-1995-24292",
+      "title5",
+      "art-35",
+      "Artículo 35. Delegados de Prevención."
+    ],
+    [
+      "BOE-A-1982-634",
+      "title3",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title3",
+      "articulo-ciento-sesenta-y-seis",
+      "Artículo ciento sesenta y seis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-ochenta-y-tres",
+      "Artículo ciento ochenta y tres"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-doscientos",
+      "Artículo doscientos"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title2",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title3",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-2026-2023",
+      "title1",
+      "art-4",
+      "Artículo 4. Gestión de las ayudas."
+    ],
+    [
+      "BOE-A-2026-2023",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento de concesión y pago de las ay"
+    ],
+    [
+      "BOE-A-2026-2622",
+      "title2",
+      "art-21",
+      "Artículo 21. Fase de oposición."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title4",
+      "art-68",
+      "Artículo 68"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title4",
+      "art-69",
+      "Artículo 69"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title9",
+      "art-152",
+      "Artículo 152"
     ]
   ],
   "elegidos": [
@@ -19363,6 +20263,198 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title2",
+      "art-3",
+      "Artículo 3. El pleno."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title2",
+      "art-4",
+      "Artículo 4. El comité ejecutivo."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-26",
+      "Artículo 26. Juntas electorales."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-31",
+      "Artículo 31. Garantías del proceso."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-33",
+      "Artículo 33. Constitución de los órganos."
+    ],
+    [
+      "BOE-A-1979-25084",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-1985-12978",
+      "title5",
+      "articulo-cincuenta-y-seis",
+      "Artículo cincuenta y seis."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title3",
+      "art-41",
+      "Artículo 41. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title4",
+      "art-68",
+      "Artículo 68. Composición y régimen electoral."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title3",
+      "art-21",
+      "Artículo 21. Comisión Permanente."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title3",
+      "art-23",
+      "Artículo 23. Miembros del Consejo General."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title3",
+      "art-33",
+      "Artículo 33. Miembros."
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title4",
+      "articulo-cincuenta-y-nueve",
+      "Artículo cincuenta y nueve"
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title7",
+      "articulo-ciento-cinco",
+      "Artículo ciento cinco"
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title2",
+      "art-7",
+      "Artículo 7. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-septimo",
+      "Artículo séptimo"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-veintisiete",
+      "Artículo ciento veintisiete"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-veintisiete-bis",
+      "Artículo ciento veintisiete bis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-treinta-y-tres",
+      "Artículo ciento treinta y tres"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title3",
+      "articulo-ciento-cincuenta-y-cuatro",
+      "Artículo ciento cincuenta y cuatro"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title3",
+      "articulo-ciento-sesenta-y-cuatro",
+      "Artículo ciento sesenta y cuatro"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-ochenta-y-dos",
+      "Artículo ciento ochenta y dos"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-noventa-y-cinco",
+      "Artículo ciento noventa y cinco"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-noventa-y-nueve",
+      "Artículo ciento noventa y nueve"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title6",
+      "articulo-doscientos-ocho",
+      "Artículo doscientos ocho"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title2",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title2",
+      "art-23",
+      "Artículo 23"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title4",
+      "art-68",
+      "Artículo 68"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title7",
+      "art-122",
+      "Artículo 122"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title9",
+      "art-140",
+      "Artículo 140"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title9",
+      "art-146",
+      "Artículo 146"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title9",
+      "art-151",
+      "Artículo 151"
     ]
   ],
   "elaboren": [
@@ -19557,6 +20649,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-135",
       "Artículo 135. Oficinas o unidades de supervisión de pro"
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title2",
+      "art-21",
+      "Artículo 21. Servicio de prevención de las situaciones "
+    ],
+    [
+      "BOE-A-2021-2981",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "elegir": [
@@ -20021,6 +21125,126 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-13",
       "Artículo 13. Importación."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-27",
+      "Artículo 27. Candidaturas y proclamación."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title2",
+      "art-31",
+      "Artículo 31. Derechos de participación."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title3",
+      "art-43",
+      "Artículo 43. Funciones."
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos y obligaciones de las personas en "
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title2",
+      "articulo-diez",
+      "Artículo diez"
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title2",
+      "articulo-catorce",
+      "Artículo catorce"
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title8",
+      "art-40",
+      "Artículo 40. Medidas especiales dirigidas al ámbito esc"
+    ],
+    [
+      "BOE-A-1982-634",
+      "title3",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cuarenta-y-seis",
+      "Artículo cuarenta y seis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ochenta-y-seis",
+      "Artículo ochenta y seis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ochenta-y-siete",
+      "Artículo ochenta y siete"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title3",
+      "articulo-ciento-sesenta-y-dos",
+      "Artículo ciento sesenta y dos"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-ochenta-y-cuatro-concejales-de-municipios-co",
+      "Artículo ciento ochenta y cuatro. Concejales de Municip"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-ochenta-y-siete",
+      "Artículo ciento ochenta y siete"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title6",
+      "articulo-doscientos-siete",
+      "Artículo doscientos siete"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title7",
+      "articulo-doscientos-veinte",
+      "Artículo doscientos veinte."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title3",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title2",
+      "art-19",
+      "Artículo 19"
     ]
   ],
   "eludir": [
@@ -20173,6 +21397,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-47",
       "Artículo 47. Medidas de salvaguarda respecto de servici"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title10",
+      "art-338",
+      "Artículo 338. Exención del Impuesto sobre el Valor Añad"
     ]
   ],
   "elegiran": [
@@ -20313,6 +21543,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "articulo-catorce",
       "Artículo catorce"
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-26",
+      "Artículo 26. Juntas electorales."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title3",
+      "art-23",
+      "Artículo 23. Miembros del Consejo General."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-diez",
+      "Artículo diez"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title4",
+      "art-69",
+      "Artículo 69"
     ]
   ],
   "electorales": [
@@ -20567,6 +21821,642 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-22",
+      "Artículo 22. Censo electoral."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-25",
+      "Artículo 25. Convocatoria de elecciones."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-26",
+      "Artículo 26. Juntas electorales."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-31",
+      "Artículo 31. Garantías del proceso."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title2",
+      "art-31",
+      "Artículo 31. Derechos de participación."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title3",
+      "art-39",
+      "Artículo 39. Régimen electoral."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title5",
+      "art-80",
+      "Artículo 80. Competencias del Tribunal Superior de Just"
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title3",
+      "art-23",
+      "Artículo 23. Miembros del Consejo General."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title3",
+      "art-32",
+      "Artículo 32. Funciones."
+    ],
+    [
+      "BOE-A-2006-21991",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho a ser elector y elegible."
+    ],
+    [
+      "BOE-A-2006-21991",
+      "title2",
+      "art-13",
+      "Artículo 13. Funciones de los Consejos de Residentes Es"
+    ],
+    [
+      "BOE-A-1982-634",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title2",
+      "art-9",
+      "Artículo 9. Actividad."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sexto",
+      "Artículo sexto"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-octavo",
+      "Artículo octavo"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-diez",
+      "Artículo diez"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-once",
+      "Artículo once"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-doce",
+      "Artículo doce"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-trece",
+      "Artículo trece"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-catorce",
+      "Artículo catorce"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-dieciseis",
+      "Artículo dieciséis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-dieciocho",
+      "Artículo dieciocho"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-diecinueve",
+      "Artículo diecinueve"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-veintiuno",
+      "Artículo veintiuno"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-veintidos",
+      "Artículo veintidós"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-veintitres",
+      "Artículo veintitrés"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-veinticuatro",
+      "Artículo veinticuatro"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-veintiseis",
+      "Artículo veintiséis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-veintisiete",
+      "Artículo veintisiete"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-veintiocho",
+      "Artículo veintiocho"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-treinta",
+      "Artículo treinta"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-treinta-y-nueve-rectificacion-del-censo-en-periodo-",
+      "Artículo treinta y nueve. Rectificación del Censo en pe"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cuarenta-y-uno",
+      "Artículo cuarenta y uno"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cuarenta-y-cuatro-bis",
+      "Artículo cuarenta y cuatro bis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cuarenta-y-seis",
+      "Artículo cuarenta y seis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cuarenta-y-siete",
+      "Artículo cuarenta y siete"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cuarenta-y-nueve",
+      "Artículo cuarenta y nueve"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cincuenta-y-dos",
+      "Artículo cincuenta y dos"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cincuenta-y-cuatro",
+      "Artículo cincuenta y cuatro"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cincuenta-y-siete",
+      "Artículo cincuenta y siete"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cincuenta-y-ocho-bis-utilizacion-de-medios-tecnolog",
+      "Artículo cincuenta y ocho bis. Utilización de medios te"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sesenta-y-tres",
+      "Artículo sesenta y tres"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sesenta-y-cinco",
+      "Artículo sesenta y cinco"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sesenta-y-seis-garantia-de-pluralismo-politico-y-so",
+      "Artículo sesenta y seis. Garantía de pluralismo polític"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sesenta-y-nueve",
+      "Artículo sesenta y nueve"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-setenta",
+      "Artículo setenta"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-setenta-y-uno",
+      "Artículo setenta y uno"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-setenta-y-tres",
+      "Artículo setenta y tres"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-setenta-y-cinco-ejercicio-del-voto-por-personas-que",
+      "Artículo setenta y cinco. Ejercicio del voto por person"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-setenta-y-seis",
+      "Artículo setenta y seis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-setenta-y-siete",
+      "Artículo setenta y siete"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-setenta-y-ocho",
+      "Artículo setenta y ocho"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-setenta-y-nueve",
+      "Artículo setenta y nueve"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ochenta-y-seis",
+      "Artículo ochenta y seis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-noventa-y-uno",
+      "Artículo noventa y uno"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-noventa-y-seis",
+      "Artículo noventa y seis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-uno",
+      "Artículo ciento uno"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-ocho",
+      "Artículo ciento ocho"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-nueve",
+      "Artículo ciento nueve"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-doce",
+      "Artículo ciento doce"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-dieciseis",
+      "Artículo ciento dieciséis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-dieciocho",
+      "Artículo ciento dieciocho"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-veintidos",
+      "Artículo ciento veintidós"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-veintitres",
+      "Artículo ciento veintitrés"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-veinticuatro",
+      "Artículo ciento veinticuatro"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-veinticinco",
+      "Artículo ciento veinticinco"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-veintisiete",
+      "Artículo ciento veintisiete"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-veintisiete-bis",
+      "Artículo ciento veintisiete bis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-veintiocho",
+      "Artículo ciento veintiocho"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-treinta",
+      "Artículo ciento treinta"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-treinta-y-uno",
+      "Artículo ciento treinta y uno"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-treinta-y-dos",
+      "Artículo ciento treinta y dos"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-treinta-y-tres",
+      "Artículo ciento treinta y tres"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-treinta-y-cuatro",
+      "Artículo ciento treinta y cuatro"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-treinta-y-cinco",
+      "Artículo ciento treinta y cinco"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-treinta-y-nueve",
+      "Artículo ciento treinta y nueve"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-cuarenta-delitos-por-abuso-de-oficio-o-false",
+      "Artículo ciento cuarenta. Delitos por abuso de oficio o"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-cuarenta-y-tres-delitos-por-abandono-o-incum",
+      "Artículo ciento cuarenta y tres. Delitos por abandono o"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-cuarenta-y-cuatro-delitos-en-materia-de-prop",
+      "Artículo ciento cuarenta y cuatro. Delitos en materia d"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-cuarenta-y-cinco-delitos-en-materia-de-encue",
+      "Artículo ciento cuarenta y cinco. Delitos en materia de"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-cincuenta-delito-de-apropiacion-indebida-de-",
+      "Artículo ciento cincuenta. Delito de apropiación indebi"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-cincuenta-y-tres",
+      "Artículo ciento cincuenta y tres"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title3",
+      "articulo-ciento-sesenta-y-uno",
+      "Artículo ciento sesenta y uno"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title3",
+      "articulo-ciento-sesenta-y-ocho",
+      "Artículo ciento sesenta y ocho"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title3",
+      "articulo-ciento-setenta-y-uno",
+      "Artículo ciento setenta y uno"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title3",
+      "articulo-ciento-setenta-y-dos",
+      "Artículo ciento setenta y dos"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title3",
+      "articulo-ciento-setenta-y-tres",
+      "Artículo ciento setenta y tres"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title3",
+      "articulo-ciento-setenta-y-cuatro",
+      "Artículo ciento setenta y cuatro"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title3",
+      "articulo-ciento-setenta-y-cinco-subvencion-de-gastos-en-elec",
+      "Artículo ciento setenta y cinco. Subvención de gastos e"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-ochenta-y-seis",
+      "Artículo ciento ochenta y seis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-ochenta-y-nueve",
+      "Artículo ciento ochenta y nueve"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-noventa-y-uno",
+      "Artículo ciento noventa y uno"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-noventa-y-dos",
+      "Artículo ciento noventa y dos"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-noventa-y-tres-subvenciones-de-gastos-electo",
+      "Artículo ciento noventa y tres. Subvenciones de gastos "
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-doscientos",
+      "Artículo doscientos"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title5",
+      "articulo-doscientos-uno",
+      "Artículo doscientos uno"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title6",
+      "articulo-doscientos-cuatro",
+      "Artículo doscientos cuatro"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title6",
+      "articulo-doscientos-cinco",
+      "Artículo doscientos cinco"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title7",
+      "articulo-doscientos-once",
+      "Artículo doscientos once."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title7",
+      "articulo-doscientos-diecinueve",
+      "Artículo doscientos diecinueve."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title7",
+      "articulo-doscientos-veintiuno",
+      "Artículo doscientos veintiuno."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title7",
+      "articulo-doscientos-veintidos",
+      "Artículo doscientos veintidós."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title7",
+      "articulo-doscientos-veintitres",
+      "Artículo doscientos veintitrés."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title7",
+      "articulo-doscientos-veintisiete-subvencion-de-gastos-elector",
+      "Artículo doscientos veintisiete. Subvención de gastos e"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title4",
+      "art-70",
+      "Artículo 70"
     ]
   ],
   "elaborarse": [
@@ -20683,6 +22573,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-35",
       "Artículo 35. Listado positivo de animales de compañía."
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title2",
+      "art-27",
+      "Artículo 27. Valoración de la situación de dependencia."
+    ],
+    [
+      "BOE-A-1995-24292",
+      "title5",
+      "art-36",
+      "Artículo 36. Competencias y facultades de los Delegados"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-280",
+      "Artículo 280. Infracciones relativas a los mercados pri"
     ]
   ],
   "electoral": [
@@ -21459,6 +23367,132 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-13",
       "Artículo 13. Los operadores."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title2",
+      "art-13",
+      "Artículo 13. Funciones del pleno."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title3",
+      "art-19",
+      "Artículo 19. Resoluciones y acuerdos recurribles."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-21",
+      "Artículo 21. Electores."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-22",
+      "Artículo 22. Censo electoral."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-23",
+      "Artículo 23. Candidatos elegibles."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-24",
+      "Artículo 24. Apertura del proceso electoral."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-25",
+      "Artículo 25. Convocatoria de elecciones."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-26",
+      "Artículo 26. Juntas electorales."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-27",
+      "Artículo 27. Candidaturas y proclamación."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-28",
+      "Artículo 28. Voto por correo."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-29",
+      "Artículo 29. Voto electrónico."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-30",
+      "Artículo 30. Publicidad Institucional."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-31",
+      "Artículo 31. Garantías del proceso."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-33",
+      "Artículo 33. Constitución de los órganos."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-34",
+      "Artículo 34. Provisión en caso de vacantes sobrevenidas"
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title3",
+      "art-39",
+      "Artículo 39. Régimen electoral."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title3",
+      "art-56",
+      "Artículo 56. Disolución anticipada del Parlamento."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title4",
+      "art-68",
+      "Artículo 68. Composición y régimen electoral."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title6",
+      "art-105",
+      "Artículo 105. Régimen territorial."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title6",
+      "art-109",
+      "Artículo 109. Corporaciones de Derecho público."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title9",
+      "art-200",
+      "Artículo 200. Procedimiento general de reforma del Esta"
     ]
   ],
   "electores": [
@@ -21659,6 +23693,492 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-17",
       "Artículo 17. Elecciones."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title2",
+      "art-15",
+      "Artículo 15. Reglamento de Régimen Interior y Código de"
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-21",
+      "Artículo 21. Electores."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-22",
+      "Artículo 22. Censo electoral."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-24",
+      "Artículo 24. Apertura del proceso electoral."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-26",
+      "Artículo 26. Juntas electorales."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-27",
+      "Artículo 27. Candidaturas y proclamación."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-28",
+      "Artículo 28. Voto por correo."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-29",
+      "Artículo 29. Voto electrónico."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-30",
+      "Artículo 30. Publicidad Institucional."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-31",
+      "Artículo 31. Garantías del proceso."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-34",
+      "Artículo 34. Provisión en caso de vacantes sobrevenidas"
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title3",
+      "art-39",
+      "Artículo 39. Régimen electoral."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title9",
+      "art-200",
+      "Artículo 200. Procedimiento general de reforma del Esta"
+    ],
+    [
+      "BOE-A-2006-21991",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho a ser elector y elegible."
+    ],
+    [
+      "BOE-A-2006-21991",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a la participación en los órganos c"
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos y deberes de los afiliados."
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sexto",
+      "Artículo sexto"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-noveno",
+      "Artículo noveno"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-veinte",
+      "Artículo veinte"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-veintitres",
+      "Artículo veintitrés"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-veinticuatro",
+      "Artículo veinticuatro"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-veintiseis",
+      "Artículo veintiséis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-veintisiete",
+      "Artículo veintisiete"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-treinta",
+      "Artículo treinta"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-treinta-y-uno",
+      "Artículo treinta y uno"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-treinta-y-seis-actualizacion-del-censo-de-los-resid",
+      "Artículo treinta y seis. Actualización del Censo de los"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-treinta-y-nueve-rectificacion-del-censo-en-periodo-",
+      "Artículo treinta y nueve. Rectificación del Censo en pe"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cuarenta-y-uno",
+      "Artículo cuarenta y uno"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cuarenta-y-cuatro",
+      "Artículo cuarenta y cuatro"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cuarenta-y-cinco",
+      "Artículo cuarenta y cinco"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cuarenta-y-seis",
+      "Artículo cuarenta y seis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cuarenta-y-nueve",
+      "Artículo cuarenta y nueve"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cincuenta",
+      "Artículo cincuenta"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sesenta-y-cuatro",
+      "Artículo sesenta y cuatro"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-setenta-y-dos",
+      "Artículo setenta y dos"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-setenta-y-cinco-ejercicio-del-voto-por-personas-que",
+      "Artículo setenta y cinco. Ejercicio del voto por person"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-setenta-y-ocho",
+      "Artículo setenta y ocho"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ochenta",
+      "Artículo ochenta"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ochenta-y-cinco",
+      "Artículo ochenta y cinco"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ochenta-y-seis",
+      "Artículo ochenta y seis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ochenta-y-siete",
+      "Artículo ochenta y siete"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ochenta-y-ocho",
+      "Artículo ochenta y ocho"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-noventa-y-uno",
+      "Artículo noventa y uno"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-noventa-y-siete",
+      "Artículo noventa y siete"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-noventa-y-nueve",
+      "Artículo noventa y nueve"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-cinco",
+      "Artículo ciento cinco"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-ocho",
+      "Artículo ciento ocho"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-veintisiete",
+      "Artículo ciento veintisiete"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-treinta-y-uno",
+      "Artículo ciento treinta y uno"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-treinta-y-tres",
+      "Artículo ciento treinta y tres"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-treinta-y-cuatro",
+      "Artículo ciento treinta y cuatro"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-cuarenta-delitos-por-abuso-de-oficio-o-false",
+      "Artículo ciento cuarenta. Delitos por abuso de oficio o"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-cuarenta-y-seis",
+      "Artículo ciento cuarenta y seis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-cuarenta-y-nueve",
+      "Artículo ciento cuarenta y nueve"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title3",
+      "articulo-ciento-cincuenta-y-cinco",
+      "Artículo ciento cincuenta y cinco"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title3",
+      "articulo-ciento-sesenta-y-seis",
+      "Artículo ciento sesenta y seis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title3",
+      "articulo-ciento-sesenta-y-ocho",
+      "Artículo ciento sesenta y ocho"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title3",
+      "articulo-ciento-sesenta-y-nueve",
+      "Artículo ciento sesenta y nueve"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title3",
+      "articulo-ciento-setenta-y-dos",
+      "Artículo ciento setenta y dos"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title3",
+      "articulo-ciento-setenta-y-cinco-subvencion-de-gastos-en-elec",
+      "Artículo ciento setenta y cinco. Subvención de gastos e"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-setenta-y-ocho",
+      "Artículo ciento setenta y ocho"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-setenta-y-nueve",
+      "Artículo ciento setenta y nueve"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-ochenta-y-dos",
+      "Artículo ciento ochenta y dos"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-ochenta-y-siete",
+      "Artículo ciento ochenta y siete"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-noventa-y-dos",
+      "Artículo ciento noventa y dos"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-noventa-y-tres-subvenciones-de-gastos-electo",
+      "Artículo ciento noventa y tres. Subvenciones de gastos "
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-noventa-y-siete-mocion-de-censura-del-alcald",
+      "Artículo ciento noventa y siete. Moción de censura del "
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-noventa-y-nueve",
+      "Artículo ciento noventa y nueve"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title6",
+      "articulo-doscientos-tres",
+      "Artículo doscientos tres"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title6",
+      "articulo-doscientos-cinco",
+      "Artículo doscientos cinco"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title7",
+      "articulo-doscientos-once",
+      "Artículo doscientos once."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title7",
+      "articulo-doscientos-diecinueve",
+      "Artículo doscientos diecinueve."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title7",
+      "articulo-doscientos-veinte",
+      "Artículo doscientos veinte."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title7",
+      "articulo-doscientos-veintiuno",
+      "Artículo doscientos veintiuno."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title7",
+      "articulo-doscientos-veintidos",
+      "Artículo doscientos veintidós."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title7",
+      "articulo-doscientos-veintitres",
+      "Artículo doscientos veintitrés."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title7",
+      "articulo-doscientos-veintisiete-subvencion-de-gastos-elector",
+      "Artículo doscientos veintisiete. Subvención de gastos e"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title4",
+      "art-68",
+      "Artículo 68"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title9",
+      "art-151",
+      "Artículo 151"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title9",
+      "art-152",
+      "Artículo 152"
     ]
   ],
   "elecciones": [
@@ -22171,6 +24691,396 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-23",
+      "Artículo 23. Candidatos elegibles."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-24",
+      "Artículo 24. Apertura del proceso electoral."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-25",
+      "Artículo 25. Convocatoria de elecciones."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-26",
+      "Artículo 26. Juntas electorales."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-28",
+      "Artículo 28. Voto por correo."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-31",
+      "Artículo 31. Garantías del proceso."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-32",
+      "Artículo 32. Órganos en funciones."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-33",
+      "Artículo 33. Constitución de los órganos."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title5",
+      "art-36",
+      "Artículo 36. Extinción de las Cámaras."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title3",
+      "art-48",
+      "Artículo 48. Elección."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title3",
+      "art-52",
+      "Artículo 52. Cese."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title3",
+      "art-56",
+      "Artículo 56. Disolución anticipada del Parlamento."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title3",
+      "art-24",
+      "Artículo 24. Mandato."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title3",
+      "art-30",
+      "Artículo 30. Constitución."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title3",
+      "art-38",
+      "Artículo 38. Convocatoria de elecciones."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title3",
+      "art-39",
+      "Artículo 39. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2006-21991",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho a ser elector y elegible."
+    ],
+    [
+      "BOE-A-1982-634",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1982-634",
+      "title3",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title1",
+      "articulo-primero",
+      "Artículo primero"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-segundo",
+      "Artículo segundo"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cuarto",
+      "Artículo cuarto"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-septimo",
+      "Artículo séptimo"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-octavo",
+      "Artículo octavo"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-trece",
+      "Artículo trece"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-catorce",
+      "Artículo catorce"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-quince",
+      "Artículo quince"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-diecinueve",
+      "Artículo diecinueve"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-veintidos",
+      "Artículo veintidós"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-veinticinco",
+      "Artículo veinticinco"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-treinta-y-uno",
+      "Artículo treinta y uno"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-treinta-y-nueve-rectificacion-del-censo-en-periodo-",
+      "Artículo treinta y nueve. Rectificación del Censo en pe"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cuarenta-y-dos",
+      "Artículo cuarenta y dos"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cuarenta-y-cuatro-bis",
+      "Artículo cuarenta y cuatro bis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cuarenta-y-seis",
+      "Artículo cuarenta y seis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cincuenta",
+      "Artículo cincuenta"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cincuenta-y-tres-periodo-de-prohibicion-de-campana-",
+      "Artículo cincuenta y tres. Período de prohibición de ca"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cincuenta-y-seis",
+      "Artículo cincuenta y seis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cincuenta-y-siete",
+      "Artículo cincuenta y siete"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sesenta-publicidad-electoral-en-medios-de-comunicac",
+      "Artículo sesenta. Publicidad electoral en medios de com"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sesenta-y-uno",
+      "Artículo sesenta y uno"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sesenta-y-dos",
+      "Artículo sesenta y dos"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sesenta-y-tres",
+      "Artículo sesenta y tres"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sesenta-y-cuatro",
+      "Artículo sesenta y cuatro"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sesenta-y-cinco",
+      "Artículo sesenta y cinco"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sesenta-y-siete",
+      "Artículo sesenta y siete"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sesenta-y-nueve",
+      "Artículo sesenta y nueve"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-setenta",
+      "Artículo setenta"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-setenta-y-tres",
+      "Artículo setenta y tres"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-setenta-y-cinco-ejercicio-del-voto-por-personas-que",
+      "Artículo setenta y cinco. Ejercicio del voto por person"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ochenta-y-uno",
+      "Artículo ochenta y uno"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ochenta-y-tres",
+      "Artículo ochenta y tres"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ochenta-y-siete",
+      "Artículo ochenta y siete"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-noventa-y-cinco",
+      "Artículo noventa y cinco"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-noventa-y-seis",
+      "Artículo noventa y seis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-siete",
+      "Artículo ciento siete"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-doce",
+      "Artículo ciento doce"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-catorce",
+      "Artículo ciento catorce"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-veintisiete",
+      "Artículo ciento veintisiete"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-veintisiete-bis",
+      "Artículo ciento veintisiete bis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-veintiocho",
+      "Artículo ciento veintiocho"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-veintinueve-limite-de-aportacion",
+      "Artículo ciento veintinueve. Límite de aportación."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-treinta",
+      "Artículo ciento treinta"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-treinta-y-uno",
+      "Artículo ciento treinta y uno"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-treinta-y-dos",
+      "Artículo ciento treinta y dos"
     ]
   ],
   "elegibles": [
@@ -22419,6 +25329,204 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-16",
       "Artículo 16. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-23",
+      "Artículo 23. Candidatos elegibles."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-27",
+      "Artículo 27. Candidaturas y proclamación."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title3",
+      "art-39",
+      "Artículo 39. Régimen electoral."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title3",
+      "art-38",
+      "Artículo 38. Convocatoria de elecciones."
+    ],
+    [
+      "BOE-A-2006-21991",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho a ser elector y elegible."
+    ],
+    [
+      "BOE-A-2006-21991",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a la participación en los órganos c"
+    ],
+    [
+      "BOE-A-2021-2981",
+      "title1",
+      "art-4",
+      "Artículo 4. Contenido de la norma de comercialización."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-149",
+      "Artículo 149. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-151",
+      "Artículo 151. Actuación transfronteriza en España de em"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-176",
+      "Artículo 176. Requisitos de organización interna."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title8",
+      "art-192",
+      "Artículo 192. Clases de clientes."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title8",
+      "art-196",
+      "Artículo 196. Operaciones con contrapartes elegibles."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title8",
+      "art-199",
+      "Artículo 199. Diseño y comercialización de productos fi"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-293",
+      "Artículo 293. Infracciones por incumplimiento de la obl"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title11",
+      "art-342",
+      "Artículo 342. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title11",
+      "art-344",
+      "Artículo 344. Estructura de la Cuenta de Ahorro e Inver"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title11",
+      "art-345",
+      "Artículo 345. Apertura de la Cuenta de Ahorro e Inversi"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title11",
+      "art-347",
+      "Artículo 347. Movilización de la Cuenta de Ahorro e Inv"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title11",
+      "art-348",
+      "Artículo 348. Activos elegibles."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title11",
+      "art-352",
+      "Artículo 352. Requisitos de las IIC elegibles para la C"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title11",
+      "art-353",
+      "Artículo 353. Procedimiento de inscripción en el Regist"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title11",
+      "art-354",
+      "Artículo 354. Baja en el Registro de IIC Elegibles."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title11",
+      "art-355",
+      "Artículo 355. Requisito geográfico de inversión en el E"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title11",
+      "art-356",
+      "Artículo 356. Requisito de inversión en renta variable."
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos y deberes de los afiliados."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sexto",
+      "Artículo sexto"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title3",
+      "articulo-ciento-cincuenta-y-cuatro",
+      "Artículo ciento cincuenta y cuatro"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-setenta-y-siete",
+      "Artículo ciento setenta y siete"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-setenta-y-ocho",
+      "Artículo ciento setenta y ocho"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-ochenta-y-siete-bis",
+      "Artículo ciento ochenta y siete bis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title7",
+      "articulo-doscientos-diez-bis",
+      "Artículo doscientos diez bis."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title7",
+      "articulo-doscientos-veinte-bis",
+      "Artículo doscientos veinte bis."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title4",
+      "art-68",
+      "Artículo 68"
     ]
   ],
   "elector": [
@@ -22469,6 +25577,198 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-17",
       "Artículo 17. Censo electoral."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-21",
+      "Artículo 21. Electores."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-23",
+      "Artículo 23. Candidatos elegibles."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-28",
+      "Artículo 28. Voto por correo."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-31",
+      "Artículo 31. Garantías del proceso."
+    ],
+    [
+      "BOE-A-2006-21991",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho a ser elector y elegible."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cuarto",
+      "Artículo cuarto"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sexto",
+      "Artículo sexto"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-veintitres",
+      "Artículo veintitrés"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-treinta",
+      "Artículo treinta"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-treinta-y-uno",
+      "Artículo treinta y uno"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-treinta-y-dos",
+      "Artículo treinta y dos"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-treinta-y-tres",
+      "Artículo treinta y tres"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cuarenta-y-seis",
+      "Artículo cuarenta y seis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cincuenta-y-nueve",
+      "Artículo cincuenta y nueve"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-setenta-y-dos",
+      "Artículo setenta y dos"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-setenta-y-tres",
+      "Artículo setenta y tres"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-setenta-y-cinco-ejercicio-del-voto-por-personas-que",
+      "Artículo setenta y cinco. Ejercicio del voto por person"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-setenta-y-ocho",
+      "Artículo setenta y ocho"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ochenta-y-cinco",
+      "Artículo ochenta y cinco"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ochenta-y-seis",
+      "Artículo ochenta y seis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ochenta-y-ocho",
+      "Artículo ochenta y ocho"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-cuarenta-delitos-por-abuso-de-oficio-o-false",
+      "Artículo ciento cuarenta. Delitos por abuso de oficio o"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-cuarenta-y-seis",
+      "Artículo ciento cuarenta y seis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title3",
+      "articulo-ciento-sesenta-y-nueve",
+      "Artículo ciento sesenta y nueve"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title3",
+      "articulo-ciento-setenta-y-cinco-subvencion-de-gastos-en-elec",
+      "Artículo ciento setenta y cinco. Subvención de gastos e"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-setenta-y-seis",
+      "Artículo ciento setenta y seis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-ochenta-y-cuatro-concejales-de-municipios-co",
+      "Artículo ciento ochenta y cuatro. Concejales de Municip"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-noventa-y-tres-subvenciones-de-gastos-electo",
+      "Artículo ciento noventa y tres. Subvenciones de gastos "
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-noventa-y-siete-mocion-de-censura-del-alcald",
+      "Artículo ciento noventa y siete. Moción de censura del "
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title7",
+      "articulo-doscientos-diez",
+      "Artículo doscientos diez."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title7",
+      "articulo-doscientos-veinte",
+      "Artículo doscientos veinte."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title7",
+      "articulo-doscientos-veintisiete-subvencion-de-gastos-elector",
+      "Artículo doscientos veintisiete. Subvención de gastos e"
     ]
   ],
   "elige": [
@@ -22501,6 +25801,42 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title3",
+      "art-24",
+      "Artículo 24. Mandato."
+    ],
+    [
+      "BOE-A-1982-634",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sesenta-y-cinco",
+      "Artículo sesenta y cinco"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title3",
+      "articulo-ciento-sesenta-y-cinco",
+      "Artículo ciento sesenta y cinco"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-setenta-y-nueve",
+      "Artículo ciento setenta y nueve"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title7",
+      "articulo-doscientos-quince",
+      "Artículo doscientos quince."
     ]
   ],
   "electos": [
@@ -22617,6 +25953,210 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "articulo-catorce",
       "Artículo catorce"
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-26",
+      "Artículo 26. Juntas electorales."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-32",
+      "Artículo 32. Órganos en funciones."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-33",
+      "Artículo 33. Constitución de los órganos."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title3",
+      "art-30",
+      "Artículo 30. La Conferencia Sectorial de Cooperación pa"
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title3",
+      "art-11",
+      "Artículo 11. Apoyo a las asociaciones y centros."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title3",
+      "art-17",
+      "Artículo 17. Presidencia del Consejo General."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title3",
+      "art-23",
+      "Artículo 23. Miembros del Consejo General."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title3",
+      "art-26",
+      "Artículo 26. Pérdida de la condición de miembro del Con"
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title3",
+      "art-35",
+      "Artículo 35. Duración del mandato."
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title1",
+      "art-3",
+      "Artículo 3. Constitución, Estatutos y personalidad jurí"
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title2",
+      "art-9",
+      "Artículo 9. Actividad."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sexto",
+      "Artículo sexto"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-noveno",
+      "Artículo noveno"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-diez",
+      "Artículo diez"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-diecinueve",
+      "Artículo diecinueve"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-ocho",
+      "Artículo ciento ocho"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-nueve",
+      "Artículo ciento nueve"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-doce",
+      "Artículo ciento doce"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-trece",
+      "Artículo ciento trece"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-veintisiete",
+      "Artículo ciento veintisiete"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-veintisiete-bis",
+      "Artículo ciento veintisiete bis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-treinta",
+      "Artículo ciento treinta"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-treinta-y-tres",
+      "Artículo ciento treinta y tres"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title3",
+      "articulo-ciento-cincuenta-y-cinco",
+      "Artículo ciento cincuenta y cinco"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title3",
+      "articulo-ciento-sesenta-y-seis",
+      "Artículo ciento sesenta y seis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-setenta-y-ocho",
+      "Artículo ciento setenta y ocho"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-ochenta-y-cuatro-concejales-de-municipios-co",
+      "Artículo ciento ochenta y cuatro. Concejales de Municip"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-noventa-y-cinco",
+      "Artículo ciento noventa y cinco"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title6",
+      "articulo-doscientos-tres",
+      "Artículo doscientos tres"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title6",
+      "articulo-doscientos-cinco",
+      "Artículo doscientos cinco"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title6",
+      "articulo-doscientos-seis",
+      "Artículo doscientos seis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title7",
+      "articulo-doscientos-once",
+      "Artículo doscientos once."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title7",
+      "articulo-doscientos-veinte",
+      "Artículo doscientos veinte."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title7",
+      "articulo-doscientos-veinticuatro",
+      "Artículo doscientos veinticuatro."
     ]
   ],
   "electronicamente": [
@@ -23039,6 +26579,90 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-12",
       "Artículo 12. Representación."
+    ],
+    [
+      "BOE-A-2026-6401",
+      "title1",
+      "art-1",
+      "Artículo 1. Obligación de relacionarse electrónicamente"
+    ],
+    [
+      "BOE-A-2011-5834",
+      "title3",
+      "art-9",
+      "Artículo 9. Proyecto técnico."
+    ],
+    [
+      "BOE-A-2011-5834",
+      "title3",
+      "art-10",
+      "Artículo 10. Ejecución del proyecto técnico."
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho y obligación de relacionarse electr"
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title4",
+      "art-14",
+      "Artículo 14. Régimen de subsanación."
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title4",
+      "art-15",
+      "Artículo 15. Sistemas de identificación, firma y verifi"
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title4",
+      "art-26",
+      "Artículo 26. Sistemas de identificación de las personas"
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title4",
+      "art-32",
+      "Artículo 32. Acreditación en la actuación por medio de "
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title4",
+      "art-33",
+      "Artículo 33. Registro Electrónico de Apoderamientos de "
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title4",
+      "art-35",
+      "Artículo 35. Acreditación y verificación de las represe"
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title4",
+      "art-42",
+      "Artículo 42. Práctica de las notificaciones a través de"
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title5",
+      "art-51",
+      "Artículo 51. Configuración del expediente administrativ"
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title5",
+      "art-52",
+      "Artículo 52. Ejercicio del derecho de acceso al expedie"
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title6",
+      "art-61",
+      "Artículo 61. Transmisiones de datos."
     ]
   ],
   "eleve": [
@@ -23137,6 +26761,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-48",
       "Artículo 48. Impuesto sobre actividades de juego."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title3",
+      "art-15",
+      "Artículo 15. Atribuciones."
+    ],
+    [
+      "BOE-A-2006-21991",
+      "title2",
+      "art-11",
+      "Artículo 11. Atribuciones del Consejo General de la Ciu"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title4",
+      "art-75",
+      "Artículo 75."
     ]
   ],
   "eluda": [
@@ -23283,6 +26931,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-67",
       "Artículo 67. Guías de servicios de comunicaciones elect"
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-22",
+      "Artículo 22. Censo electoral."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title3",
+      "art-41",
+      "Artículo 41. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-treinta",
+      "Artículo treinta"
     ]
   ],
   "elevada": [
@@ -23537,6 +27203,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-104-bis",
       "Artículo 104 bis. Finalización, adjudicación y pago."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-70",
+      "Artículo 70. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title5",
+      "art-81",
+      "Artículo 81."
     ]
   ],
   "elegira": [
@@ -23755,6 +27433,54 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title3",
+      "art-41",
+      "Artículo 41. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title3",
+      "art-48",
+      "Artículo 48. Elección."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title3",
+      "art-23",
+      "Artículo 23. Miembros del Consejo General."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title3",
+      "art-24",
+      "Artículo 24. Mandato."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title3",
+      "art-34",
+      "Artículo 34. Presidencia y Secretaría del Consejo de Re"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-noventa-y-nueve",
+      "Artículo ciento noventa y nueve"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title5",
+      "articulo-doscientos-uno",
+      "Artículo doscientos uno"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title6",
+      "articulo-doscientos-siete",
+      "Artículo doscientos siete"
     ]
   ],
   "els": [
@@ -23807,6 +27533,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title23",
       "art-713",
       "Artículo 713. Solicitud de nombramiento de un administr"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title6",
+      "articulo-doscientos-seis",
+      "Artículo doscientos seis"
     ]
   ],
   "eligen": [
@@ -23821,6 +27553,42 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title14",
       "art-358",
       "Artículo 358."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-noveno",
+      "Artículo noveno"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-once",
+      "Artículo once"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title3",
+      "articulo-ciento-sesenta-y-cinco",
+      "Artículo ciento sesenta y cinco"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-setenta-y-nueve",
+      "Artículo ciento setenta y nueve"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title5",
+      "articulo-doscientos-uno",
+      "Artículo doscientos uno"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title4",
+      "art-72",
+      "Artículo 72"
     ]
   ],
   "electricidad": [
@@ -24857,6 +28625,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-46-bis",
       "Artículo 46 bis. Responsabilidades empresariales especí"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sesenta-y-seis-garantia-de-pluralismo-politico-y-so",
+      "Artículo sesenta y seis. Garantía de pluralismo polític"
     ]
   ],
   "eleven": [
@@ -24871,6 +28645,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-10",
       "Artículo 10. Atribuciones."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title3",
+      "art-20",
+      "Artículo 20. Secretaría del Consejo General."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-diecinueve",
+      "Artículo diecinueve"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title4",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "elegible": [
@@ -24963,6 +28755,60 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-11",
       "Artículo 11. Obligaciones en el ámbito de la gestión de"
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-23",
+      "Artículo 23. Candidatos elegibles."
+    ],
+    [
+      "BOE-A-2006-21991",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho a ser elector y elegible."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title8",
+      "art-192",
+      "Artículo 192. Clases de clientes."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title8",
+      "art-196",
+      "Artículo 196. Operaciones con contrapartes elegibles."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-293",
+      "Artículo 293. Infracciones por incumplimiento de la obl"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title11",
+      "art-352",
+      "Artículo 352. Requisitos de las IIC elegibles para la C"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title11",
+      "art-353",
+      "Artículo 353. Procedimiento de inscripción en el Regist"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title11",
+      "art-354",
+      "Artículo 354. Baja en el Registro de IIC Elegibles."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title7",
+      "articulo-doscientos-veinte-bis",
+      "Artículo doscientos veinte bis."
     ]
   ],
   "elevaran": [
@@ -25127,6 +28973,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-once",
       "Artículo once"
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title4",
+      "articulo-cincuenta-y-cinco",
+      "Artículo cincuenta y cinco"
+    ],
+    [
+      "BOE-A-1995-24292",
+      "title7",
+      "art-45",
+      "Artículo 45. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-veinte",
+      "Artículo veinte"
     ]
   ],
   "elevado": [
@@ -25495,6 +29359,54 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-32",
       "Artículo 32. Laboratorios oficiales de la Administració"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-70",
+      "Artículo 70. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title5",
+      "art-93",
+      "Artículo 93. Actuaciones en materia de retorno."
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines de la ley."
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title1",
+      "art-5",
+      "Artículo 5. Análisis del riesgo."
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de los operadores económicos."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-110",
+      "Artículo 110. Precio equitativo."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title9",
+      "art-146",
+      "Artículo 146"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title9",
+      "art-151",
+      "Artículo 151"
     ]
   ],
   "elegirse": [
@@ -25589,6 +29501,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title2",
+      "art-18",
+      "Artículo 18. Prestación económica para cuidados en el e"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title1",
+      "art-6",
+      "Artículo 6. Representación de los valores negociables."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title3",
+      "articulo-ciento-sesenta-y-tres",
+      "Artículo ciento sesenta y tres"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title3",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "electivos": [
@@ -27125,6 +31061,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-octavo-creacion-de-la-entidad-publica-empresarial-e",
       "Artículo octavo. Creación de la entidad pública empresa"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-123",
+      "Artículo 123. Supuestos de no aplicación y otras excepc"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title9",
+      "art-149",
+      "Artículo 149"
     ]
   ],
   "electromagneticos": [
@@ -27145,6 +31093,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-93",
       "Artículo 93. Neutralidad tecnológica y de servicios en "
+    ],
+    [
+      "BOE-A-2011-5834",
+      "title3",
+      "art-9",
+      "Artículo 9. Proyecto técnico."
     ]
   ],
   "eludan": [
@@ -27251,6 +31205,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-132",
       "Artículo 132."
+    ],
+    [
+      "BOE-A-2021-4630",
+      "title3",
+      "art-9",
+      "Artículo 9. Funciones de la Presidencia."
     ]
   ],
   "elegidas": [
@@ -27361,6 +31321,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-122",
       "Artículo 122. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-23",
+      "Artículo 23. Candidatos elegibles."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title11",
+      "art-168",
+      "Artículo 168"
     ]
   ],
   "elevados": [
@@ -27477,6 +31449,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-25",
       "Artículo 25. Grupos y subgrupos en la clasificación de "
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title5",
+      "art-45",
+      "Artículo 45. Del voluntariado en la cooperación para el"
+    ],
+    [
+      "BOE-A-2026-23267",
+      "title5",
+      "art-19",
+      "Artículo 19. Controles oficiales."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-232",
+      "Artículo 232. Ámbito de la supervisión, inspección y sa"
     ]
   ],
   "elevando": [
@@ -27491,6 +31481,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title2",
+      "art-15",
+      "Artículo 15. Reglamento de Régimen Interior y Código de"
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title4",
+      "articulo-cincuenta-y-cinco",
+      "Artículo cincuenta y cinco"
     ]
   ],
   "electas": [
@@ -27505,6 +31507,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-48",
       "Artículo 48. Investidura."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title3",
+      "art-23",
+      "Artículo 23. Miembros del Consejo General."
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sexto",
+      "Artículo sexto"
     ]
   ],
   "electo": [
@@ -27525,6 +31545,60 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-23",
+      "Artículo 23. Candidatos elegibles."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-31",
+      "Artículo 31. Garantías del proceso."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sexto",
+      "Artículo sexto"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title3",
+      "articulo-ciento-sesenta-y-tres",
+      "Artículo ciento sesenta y tres"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-noventa-y-tres-subvenciones-de-gastos-electo",
+      "Artículo ciento noventa y tres. Subvenciones de gastos "
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-noventa-y-seis",
+      "Artículo ciento noventa y seis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title5",
+      "articulo-doscientos-uno",
+      "Artículo doscientos uno"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title7",
+      "articulo-doscientos-veinte",
+      "Artículo doscientos veinte."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title4",
+      "art-68",
+      "Artículo 68"
     ]
   ],
   "eliminatorias": [
@@ -27655,6 +31729,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-28",
       "Artículo 28. Clasificación en grupos."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title4",
+      "art-118",
+      "Artículo 118. Procedimiento de autorización de puesta e"
     ]
   ],
   "electrico": [
@@ -29141,6 +33221,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-27",
       "Artículo 27. Prohibiciones específicas respecto de los "
+    ],
+    [
+      "BOE-A-2022-22689",
+      "title2",
+      "art-8",
+      "Artículo 8. Requerimientos de las Zonas de Bajas Emisio"
     ]
   ],
   "eliminaran": [
@@ -29191,6 +33277,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-17",
       "Artículo 17. Actuaciones inmediatas en caso de sospecha"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-58",
+      "Artículo 58. Supresión de cruces entre andenes."
     ]
   ],
   "elevaciones": [
@@ -29311,6 +33403,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-42",
       "Artículo 42. Derecho de acceso."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-264",
+      "Artículo 264. Colegios de supervisores."
     ]
   ],
   "elegibilidad": [
@@ -29403,6 +33501,60 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-19",
       "Artículo 19. Línea TU CASA."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-309-bis",
+      "Artículo 309 bis. Infracciones por incumplimiento de la"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title11",
+      "art-349",
+      "Artículo 349. Pérdida sobrevenida de elegibilidad de lo"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title11",
+      "art-351",
+      "Artículo 351. Cancelación de la Cuenta de Ahorro e Inve"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title11",
+      "art-352",
+      "Artículo 352. Requisitos de las IIC elegibles para la C"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title11",
+      "art-353",
+      "Artículo 353. Procedimiento de inscripción en el Regist"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title11",
+      "art-354",
+      "Artículo 354. Baja en el Registro de IIC Elegibles."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title11",
+      "art-355",
+      "Artículo 355. Requisito geográfico de inversión en el E"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title11",
+      "art-356",
+      "Artículo 356. Requisito de inversión en renta variable."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cuarenta-y-seis",
+      "Artículo cuarenta y seis"
     ]
   ],
   "elusion": [
@@ -29441,6 +33593,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-42",
       "Artículo 42. Responsabilidad empresarial."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title10",
+      "art-338",
+      "Artículo 338. Exención del Impuesto sobre el Valor Añad"
     ]
   ],
   "elevadas": [
@@ -29527,6 +33685,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-66",
       "Artículo 66. Prohibición de bajar injustificadamente lo"
+    ],
+    [
+      "BOE-A-1984-1791",
+      "title1",
+      "art-6",
+      "Art. 6.º Requisitos de los establecimientos de fabricac"
     ]
   ],
   "eliminarse": [
@@ -29725,6 +33889,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-25",
       "Artículo 25. Elaboración y propuesta de aprobación del "
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-veinte",
+      "Artículo veinte"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "elevarla": [
@@ -29759,6 +33935,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-24",
       "Artículo 24. Departamento de Estrategia, Cooperación y "
+    ],
+    [
+      "BOE-A-2021-4630",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones de la Dirección."
     ]
   ],
   "electrificado": [
@@ -29839,6 +34021,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-42",
       "Artículo 42. Procedimientos específicos de la intervenc"
+    ],
+    [
+      "BOE-A-1984-1791",
+      "title1",
+      "art-10",
+      "Art. 10º. Manipulaciones y prácticas de seguridad."
     ]
   ],
   "elor": [
@@ -29945,6 +34133,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-32",
       "Artículo 32. Promoción interna."
+    ],
+    [
+      "BOE-A-2026-2622",
+      "title2",
+      "art-21",
+      "Artículo 21. Fase de oposición."
     ]
   ],
   "elaborandose": [
@@ -30001,6 +34195,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-35",
       "Artículo 35. Actualización de las Tasas."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-69",
+      "Artículo 69. Tasas."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-73",
+      "Artículo 73. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-74",
+      "Artículo 74. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-75",
+      "Artículo 75. Tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-77",
+      "Artículo 77. Tasa de seguridad aeroportuaria."
     ]
   ],
   "electromagneticas": [
@@ -30059,6 +34283,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2025-7659",
+      "title2",
+      "art-4",
+      "Artículo 4. Criterios nutricionales y de sostenibilidad"
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos sobre técnicas culinarias aplica"
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title8",
+      "art-40",
+      "Artículo 40. Medidas especiales dirigidas al ámbito esc"
     ]
   ],
   "electromovilidad": [
@@ -30103,6 +34345,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-29",
       "Artículo 29. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos de programación de los menús par"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title6",
+      "articulo-doscientos-seis",
+      "Artículo doscientos seis"
     ]
   ],
   "eludiendo": [
@@ -30549,6 +34803,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-145",
       "Artículo 145."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title4",
+      "art-90",
+      "Artículo 90. Derecho a la educación."
     ]
   ],
   "electrotecnica": [
@@ -30585,6 +34845,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-1982-634",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1982-634",
+      "title3",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sexto",
+      "Artículo sexto"
     ]
   ],
   "elche": [
@@ -30637,6 +34915,76 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "elevandolos": [
+    [
+      "BOE-A-2015-8049",
+      "title3",
+      "art-20",
+      "Artículo 20. Régimen presupuestario y cuentas anuales."
+    ]
+  ],
+  "electoras": [
+    [
+      "BOE-A-2026-23384",
+      "title3",
+      "art-30",
+      "Artículo 30. Constitución."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title3",
+      "art-38",
+      "Artículo 38. Convocatoria de elecciones."
+    ]
+  ],
+  "elisa": [
+    [
+      "BOE-A-2011-11604",
+      "title11",
+      "art-58",
+      "Artículo 58. Cuantías."
+    ]
+  ],
+  "electroforesis": [
+    [
+      "BOE-A-2011-11604",
+      "title11",
+      "art-58",
+      "Artículo 58. Cuantías."
+    ]
+  ],
+  "electorado": [
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-veintitres",
+      "Artículo veintitrés"
+    ]
+  ],
+  "elimina": [
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-treinta",
+      "Artículo treinta"
+    ]
+  ],
+  "eligio": [
+    [
+      "BOE-A-1988-8678",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ]
+  ],
+  "electrogenos": [
+    [
+      "BOE-A-1987-17803",
+      "title3",
+      "art-42",
+      "Artículo 42."
     ]
   ]
 };

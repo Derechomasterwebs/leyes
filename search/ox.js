@@ -83,6 +83,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title1",
       "art-7",
       "Artículo 7. Sistema informatizado ECOGAN."
+    ],
+    [
+      "BOE-A-1984-2215",
+      "title3",
+      "art-3",
+      "Artículo 3. Clasificaciones."
     ]
   ],
   "oxigeno": [
@@ -97,6 +103,14 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title2",
       "art-8",
       "Artículo 8. Utilización de biocarburantes y biolíquidos"
+    ]
+  ],
+  "oxidante": [
+    [
+      "BOE-A-1984-2215",
+      "title3",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

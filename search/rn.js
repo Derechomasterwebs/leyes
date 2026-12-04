@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["rn"] = {
       "art-4",
       "Artículo 4. La Secretaría General de Universidades."
     ]
+  ],
+  "rnb": [
+    [
+      "BOE-A-2023-4512",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, definición y ámbito de aplicación."
+    ]
   ]
 };

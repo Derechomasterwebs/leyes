@@ -3815,6 +3815,54 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-65",
       "Artículo 65. Romerías, eventos feriados, belenes, cabal"
+    ],
+    [
+      "BOE-A-1996-2468",
+      "title4",
+      "art-21",
+      "Artículo 21. Fomento de la certificación."
+    ],
+    [
+      "BOE-A-1996-2468",
+      "title4",
+      "art-27",
+      "Artículo 27. Fomento de los ensayos."
+    ],
+    [
+      "BOE-A-1996-2468",
+      "title4",
+      "art-32",
+      "Artículo 32. Fomento de las auditorías."
+    ],
+    [
+      "BOE-A-1996-2468",
+      "title4",
+      "art-37",
+      "Artículo 37. Fomento de las calibraciones."
+    ],
+    [
+      "BOE-A-2006-17498",
+      "title3",
+      "art-13",
+      "Artículo 13. Clases de faltas."
+    ],
+    [
+      "BOE-A-1979-23708",
+      "title4",
+      "articulo-sesenta-y-nueve",
+      "Artículo sesenta y nueve"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-70",
+      "Artículo 70. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title4",
+      "art-102",
+      "Artículo 102."
     ]
   ],
   "datos": [
@@ -4731,6 +4779,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title17",
       "art-307",
       "Artículo 307. Infracciones graves."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-cuarenta-y-seis",
+      "Artículo ciento cuarenta y seis"
     ]
   ],
   "dano": [
@@ -5495,6 +5549,84 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-10",
       "Artículo 10. Licencias generales."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title5",
+      "art-153",
+      "Artículo 153. Actividades de policía de los administrad"
+    ],
+    [
+      "BOE-A-1979-23708",
+      "title4",
+      "articulo-setenta-y-dos",
+      "Artículo setenta y dos"
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title2",
+      "articulo-veinticinco",
+      "Artículo veinticinco."
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title2",
+      "articulo-treinta-y-cinco",
+      "Artículo treinta y cinco"
+    ],
+    [
+      "BOE-A-2026-23267",
+      "title6",
+      "art-22",
+      "Artículo 22. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2026-23267",
+      "title6",
+      "art-23",
+      "Artículo 23. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-23267",
+      "title6",
+      "art-27",
+      "Artículo 27. Reparación del daño e indemnización."
+    ],
+    [
+      "BOE-A-1995-24292",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1995-24292",
+      "title3",
+      "art-16",
+      "Artículo 16. Plan de prevención de riesgos laborales, e"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-279",
+      "Artículo 279. Infracciones relativas a la representació"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-300",
+      "Artículo 300. Infracciones relativas a los sistemas de "
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-334",
+      "Artículo 334. Publicación de sanciones en la web de la "
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title2",
+      "art-45",
+      "Artículo 45"
     ]
   ],
   "danados": [
@@ -5545,6 +5677,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-142",
       "Artículo 142."
+    ],
+    [
+      "BOE-A-2026-23267",
+      "title3",
+      "art-8",
+      "Artículo 8. Condiciones para la fabricación y el almace"
     ]
   ],
   "dato": [
@@ -6243,6 +6381,30 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-21",
       "Artículo 21. Ministerio para la Transformación Digital "
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-50",
+      "Artículo 50. Inventario de pasos a nivel y otras inters"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-233",
+      "Artículo 233. Régimen de la información sobre supervisi"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-treinta-y-dos",
+      "Artículo treinta y dos"
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-142",
+      "Artículo 142."
     ]
   ],
   "dan": [
@@ -6587,6 +6749,78 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-32",
       "Artículo 32. Condiciones específicas."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title5",
+      "art-36",
+      "Artículo 36. Extinción de las Cámaras."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title1",
+      "art-9",
+      "Artículo 9. Entidades colaboradoras y proveedoras socia"
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-1264",
+      "title1",
+      "art-12",
+      "Artículo 12. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title4",
+      "art-55",
+      "Artículo 55. Obligaciones de las personas beneficiarias"
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title4",
+      "art-72",
+      "Artículo 72. Obligaciones de las personas beneficiarias"
+    ],
+    [
+      "BOE-A-1995-24292",
+      "title3",
+      "art-26",
+      "Artículo 26. Protección de la maternidad."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title1",
+      "art-2",
+      "Artículo 2. Instrumentos financieros sujetos a esta ley"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-105",
+      "Artículo 105. Obligaciones del accionista y de los titu"
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title1",
+      "art-3",
+      "Artículo 3. Constitución, Estatutos y personalidad jurí"
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title2",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title6",
+      "art-116",
+      "Artículo 116"
     ]
   ],
   "darse": [
@@ -7009,6 +7243,84 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-54",
       "Artículo 54. Inscripción en el Registro de Criadores de"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-55",
+      "Artículo 55. Costes de supresión y reordenación."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title8",
+      "art-115",
+      "Artículo 115. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title4",
+      "art-43",
+      "Artículo 43. Prestación económica por incapacidad absol"
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title4",
+      "art-56",
+      "Artículo 56. Mantenimiento y actualización del derecho "
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title4",
+      "art-59",
+      "Artículo 59. Procedimiento de reconocimiento del derech"
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title4",
+      "art-74",
+      "Artículo 74. Mantenimiento y actualización del derecho "
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title2",
+      "articulo-veinticinco",
+      "Artículo veinticinco."
+    ],
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-18",
+      "Artículo 18. Confidencialidad."
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title2",
+      "art-8",
+      "Artículo 8. Principio de seguridad de los alimentos y d"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-60",
+      "Artículo 60. Participaciones en organismos rectores de "
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-91",
+      "Artículo 91. Participación en los depositarios centrale"
+    ],
+    [
+      "BOE-A-2011-5708",
+      "title1",
+      "art-12",
+      "Artículo 12. Pago único de la prestación por cese de ac"
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title4",
+      "art-101",
+      "Artículo 101."
     ]
   ],
   "dado": [
@@ -8099,6 +8411,30 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-3",
       "Artículo 3. Programa Nacional de Exploración Minera."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title9",
+      "art-201",
+      "Artículo 201. Del procedimiento de reforma abreviado."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-140",
+      "Artículo 140. Revocación y suspensión de la autorizació"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title4",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title4",
+      "art-42",
+      "Artículo 42. Práctica de las notificaciones a través de"
     ]
   ],
   "dada": [
@@ -8515,6 +8851,78 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-12",
       "Artículo 12. Requisitos y condiciones de acceso a la pr"
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title1",
+      "art-3",
+      "Artículo 3. Lejanía, insularidad y ultraperiferia."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title6",
+      "art-144",
+      "Artículo 144. Inmigración."
+    ],
+    [
+      "BOE-A-1979-23708",
+      "title4",
+      "articulo-sesenta-y-seis",
+      "Artículo sesenta y seis"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title4",
+      "art-41",
+      "Artículo 41. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title4",
+      "art-42",
+      "Artículo 42. Revalorización y modificación de los valor"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title4",
+      "art-43",
+      "Artículo 43. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title4",
+      "art-44",
+      "Artículo 44. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-67",
+      "Artículo 67. Modificación de la Ley 20/1991, de 7 de ju"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-73",
+      "Artículo 73. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-99",
+      "Artículo 99. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title8",
+      "art-115",
+      "Artículo 115. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "darle": [
@@ -8797,6 +9205,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title6",
+      "art-136",
+      "Artículo 136. Cultura."
     ]
   ],
   "darsele": [
@@ -8857,6 +9271,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento."
     ]
   ],
   "dandosele": [
@@ -9079,6 +9499,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-44",
       "Artículo 44. Entidades de protección animal tipo RAC."
+    ],
+    [
+      "BOE-A-1979-23708",
+      "title3",
+      "articulo-veintinueve",
+      "Artículo veintinueve"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title8",
+      "art-115",
+      "Artículo 115. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "darles": [
@@ -9193,6 +9625,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-26",
       "Artículo 26. Medidas de cumplimiento forzoso."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-ochenta-y-tres",
+      "Artículo ciento ochenta y tres"
     ]
   ],
   "danosas": [
@@ -9351,6 +9789,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-180",
       "Artículo 180. Medidas preventivas."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-158",
+      "Artículo 158. Medidas preventivas."
     ]
   ],
   "dana": [
@@ -9447,6 +9891,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title9",
       "art-52",
       "Artículo 52. Principios de tramitación."
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title4",
+      "art-43",
+      "Artículo 43. Aviso de puesta a disposición de la notifi"
     ]
   ],
   "danen": [
@@ -9517,6 +9967,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-7",
       "Artículo 7. Características de los aparatos receptores "
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-70",
+      "Artículo 70. Cuantificación de la tasa por reserva del "
     ]
   ],
   "danina": [
@@ -9725,6 +10181,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-14",
       "Artículo 14. Consentimiento y denegación."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-54",
+      "Artículo 54. Criterios de actuación."
     ]
   ],
   "davis": [
@@ -9733,6 +10195,22 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title8",
       "art-146",
       "Artículo 146. Catálogo de acontecimientos de interés ge"
+    ]
+  ],
+  "dactilar": [
+    [
+      "BOE-A-1979-23708",
+      "title3",
+      "articulo-quince-bis-tratamientos-de-datos-de-caracter-person",
+      "Artículo quince bis. Tratamientos de datos de carácter "
+    ]
+  ],
+  "danino": [
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

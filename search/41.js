@@ -56,5 +56,13 @@ window.BOE_SEARCH_SHARDS["41"] = {
       "art-50",
       "Artículo 50. Ayuda extraordinaria por el incremento de "
     ]
+  ],
+  "41a": [
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-307",
+      "Artículo 307. Infracciones por incumplimiento de las ob"
+    ]
   ]
 };

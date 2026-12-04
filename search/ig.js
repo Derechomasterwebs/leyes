@@ -3711,6 +3711,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-29",
       "Artículo 29. Clérigos de la Iglesia Católica y demás Mi"
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title6",
+      "art-112",
+      "Artículo 112. Relaciones con entidades religiosas."
     ]
   ],
   "iguale": [
@@ -3793,6 +3799,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios rectores de los poderes públicos"
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos y criterios de actuación."
     ]
   ],
   "iglesia": [
@@ -3903,6 +3921,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title8",
       "art-122",
       "Artículo 122. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title2",
+      "art-16",
+      "Artículo 16"
     ]
   ],
   "ignorancia": [

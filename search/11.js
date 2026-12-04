@@ -20,5 +20,35 @@ window.BOE_SEARCH_SHARDS["11"] = {
       "art-28",
       "Artículo 28. Concesión de suplementos de crédito en el "
     ]
+  ],
+  "11d": [
+    [
+      "BOE-A-1999-16218",
+      "title1",
+      "art-1",
+      "Artículo 1. Bandas de frecuencias."
+    ],
+    [
+      "BOE-A-1999-16218",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos de cobertura."
+    ]
+  ],
+  "11a": [
+    [
+      "BOE-A-1999-16218",
+      "title1",
+      "art-1",
+      "Artículo 1. Bandas de frecuencias."
+    ]
+  ],
+  "11b": [
+    [
+      "BOE-A-1999-16218",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos de cobertura."
+    ]
   ]
 };

@@ -1265,6 +1265,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-66",
       "Artículo 66. Organización de las enseñanzas artísticas "
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-99",
+      "Artículo 99. Informe financiero anual."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-114",
+      "Artículo 114. Obligaciones de los órganos de administra"
     ]
   ],
   "duelo": [
@@ -1273,6 +1285,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-37",
       "Artículo 37. Descanso semanal, fiestas y permisos."
+    ],
+    [
+      "BOE-A-2014-7656",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas a considerar en la planificación de"
     ]
   ],
   "dure": [
@@ -1455,6 +1473,30 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-142",
       "Artículo 142."
+    ],
+    [
+      "BOE-A-2006-17498",
+      "title2",
+      "art-3",
+      "Artículo 3. Duración del contrato."
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title9",
+      "art-45",
+      "Artículo 45. Condiciones y obligaciones para el fondeo "
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sexto",
+      "Artículo sexto"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "duplicacion": [
@@ -1511,6 +1553,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-55",
       "Artículo 55. Infraestructuras comunes y redes de comuni"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-25",
+      "Artículo 25. Supervisión de certificado de seguridad ún"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-54",
+      "Artículo 54. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-264",
+      "Artículo 264. Colegios de supervisores."
     ]
   ],
   "duplicidad": [
@@ -1591,6 +1651,36 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-48",
       "Artículo 48. Doble declaración de superficies."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title4",
+      "art-64",
+      "Artículo 64. Disposición general."
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title2",
+      "art-25-bis",
+      "Artículo 25 bis. Servicio de provisión de productos de "
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title6",
+      "art-104",
+      "Artículo 104. Coordinación y cooperación de las actuaci"
+    ],
+    [
+      "BOE-A-2006-21991",
+      "title4",
+      "art-31",
+      "Artículo 31. Coordinación de las actuaciones de los pod"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title4",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "duplicidades": [
@@ -1695,6 +1785,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-12",
       "Artículo 12. La Estrategia Española de Apoyo Activo al "
+    ],
+    [
+      "BOE-A-2011-5708",
+      "title1",
+      "art-6",
+      "Artículo 6. Catálogo de Entidades de Economía Social Es"
     ]
   ],
   "duplo": [
@@ -2089,6 +2185,42 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-36",
       "Artículo 36. Criterios generales para la inclusión de u"
+    ],
+    [
+      "BOE-A-2006-17498",
+      "title2",
+      "art-4-bis",
+      "Artículo 4 bis. Régimen de incompatibilidades."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title4",
+      "art-132",
+      "Artículo 132. Colaboración con la Agencia Ferroviaria d"
+    ],
+    [
+      "BOE-A-1979-23708",
+      "title4",
+      "articulo-setenta",
+      "Artículo setenta"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-167",
+      "Artículo 167. Criterios de interpretación de los requis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-noventa-y-cinco",
+      "Artículo noventa y cinco"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-treinta-y-nueve",
+      "Artículo ciento treinta y nueve"
     ]
   ],
   "durara": [
@@ -2139,6 +2271,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-140",
       "Artículo 140."
+    ],
+    [
+      "BOE-A-1982-634",
+      "title3",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "duradero": [
@@ -2561,6 +2699,36 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-67",
       "Artículo 67. Contratos."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-177",
+      "Artículo 177. Registros."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title8",
+      "art-200",
+      "Artículo 200. Deber general de información."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title8",
+      "art-202",
+      "Artículo 202. Deber de información sobre el servicio pr"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title8",
+      "art-204",
+      "Artículo 204. Evaluación de la idoneidad."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title8",
+      "art-210",
+      "Artículo 210. Registro de contratos."
     ]
   ],
   "duplicados": [
@@ -2751,6 +2919,30 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-280",
       "Artículo 280."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title4",
+      "art-133",
+      "Artículo 133. Circulación para pruebas, ensayos o trasl"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ochenta-y-dos",
+      "Artículo ochenta y dos"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ochenta-y-cinco",
+      "Artículo ochenta y cinco"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title3",
+      "art-57",
+      "Artículo 57"
     ]
   ],
   "duren": [
@@ -2771,6 +2963,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-179",
       "Artículo 179."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-91",
+      "Artículo 91. Cuantía de la ayuda."
     ]
   ],
   "dueno": [
@@ -3085,6 +3283,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-17",
       "Artículo 17. Actuaciones inmediatas en caso de sospecha"
+    ],
+    [
+      "BOE-A-1996-2468",
+      "title5",
+      "art-41",
+      "Artículo 41. Requisitos de los organismos de control."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title3",
+      "art-92",
+      "Artículo 92. Imparcialidad de los organismos de evaluac"
     ]
   ],
   "duovicies": [
@@ -3491,6 +3701,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos generales para la identificación"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ochenta-y-tres",
+      "Artículo ochenta y tres"
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-140",
+      "Artículo 140."
     ]
   ],
   "duodecimo": [
@@ -3635,6 +3857,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 29/1994, de 24 de no"
+    ],
+    [
+      "BOE-A-2026-2622",
+      "title1",
+      "art-3",
+      "Artículo 3. Ejercicio de la inspección educativa."
+    ],
+    [
+      "BOE-A-2026-2622",
+      "title2",
+      "art-14",
+      "Artículo 14. Sistema selectivo para el acceso al Cuerpo"
     ]
   ],
   "duplicadas": [
@@ -3935,6 +4169,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-9",
       "Artículo 9. Relaciones de participación o control entre"
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos y criterios de actuación."
     ]
   ],
   "dudar": [
@@ -4149,6 +4389,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-55",
       "Artículo 55. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2003-21052",
+      "title2",
+      "art-10",
+      "Artículo 10. Conservación de situaciones laborales."
     ]
   ],
   "dudosos": [
@@ -4367,6 +4613,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-4-bis",
       "Artículo 4 bis. Entidades de inversión colectiva de tip"
+    ],
+    [
+      "BOE-A-1985-12978",
+      "title3",
+      "articulo-treinta-y-dos",
+      "Artículo treinta y dos."
     ]
   ],
   "dudosa": [
@@ -4387,6 +4639,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-103",
       "Artículo 103."
+    ],
+    [
+      "BOE-A-1979-23708",
+      "title4",
+      "articulo-setenta",
+      "Artículo setenta"
     ]
   ],
   "dudoso": [
@@ -4481,6 +4739,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-55",
       "Artículo 55 (1)."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ochenta-y-cuatro",
+      "Artículo ochenta y cuatro"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title2",
+      "art-17",
+      "Artículo 17"
     ]
   ],
   "dura": [
@@ -4495,6 +4765,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title7",
       "art-138",
       "Artículo 138. Interrupciones de programas para emitir c"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cincuenta-y-uno",
+      "Artículo cincuenta y uno"
     ]
   ],
   "durabilidad": [
@@ -4563,6 +4839,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-31",
       "Artículo 31. Durabilidad de la inversión."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title1",
+      "art-12",
+      "Artículo 12. Industrialización avanzada en la construcc"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title4",
+      "art-114",
+      "Artículo 114. Funcionamiento de los subsistemas estruct"
     ]
   ],
   "duraderos": [

@@ -875,6 +875,168 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title6",
       "art-185",
       "Artículo 185. Selección y evaluación de cargos."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y contenido."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title1",
+      "art-6",
+      "Artículo 6. Representación de los valores negociables."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title1",
+      "art-8",
+      "Artículo 8. Entidades encargadas del registro contable "
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title2",
+      "art-16",
+      "Artículo 16. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title2",
+      "art-17",
+      "Artículo 17. Autonomía orgánica y funcional, e independ"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title2",
+      "art-18",
+      "Artículo 18. Funciones de la CNMV."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title2",
+      "art-19",
+      "Artículo 19. Personal al servicio de la CNMV."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title2",
+      "art-20",
+      "Artículo 20. Presupuesto y control económico y financie"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title2",
+      "art-21",
+      "Artículo 21. Régimen interior de la CNMV y control inte"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title2",
+      "art-22",
+      "Artículo 22. Competencia normativa de la CNMV."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title2",
+      "art-23",
+      "Artículo 23. Recursos contra disposiciones y resolucion"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title2",
+      "art-24",
+      "Artículo 24. El Consejo de la CNMV."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title2",
+      "art-25",
+      "Artículo 25. Facultades del Consejo de la CNMV."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title2",
+      "art-26",
+      "Artículo 26. Funciones de las personas titulares de la "
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title2",
+      "art-27",
+      "Artículo 27. El Comité Ejecutivo de la CNMV."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title2",
+      "art-28",
+      "Artículo 28. Mandato de la persona titular de la presid"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title2",
+      "art-29",
+      "Artículo 29. Cese de la persona titular de la presidenc"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title2",
+      "art-30",
+      "Artículo 30. Régimen de incompatibilidades."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title2",
+      "art-31",
+      "Artículo 31. El Comité Consultivo de la CNMV."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title2",
+      "art-32",
+      "Artículo 32. Informe del Comité Consultivo."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title2",
+      "art-33",
+      "Artículo 33. Recursos económicos de la CNMV."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title3",
+      "art-36",
+      "Artículo 36. Obligaciones relativas a la colocación de "
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title3",
+      "art-37",
+      "Artículo 37. Requisitos de información para la admisión"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title3",
+      "art-39",
+      "Artículo 39. Responsabilidad en la aprobación del folle"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title3",
+      "art-40",
+      "Artículo 40. Exención de requisitos."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-42",
+      "Artículo 42. Centros de negociación."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-43",
+      "Artículo 43. Autorización."
     ]
   ],
   "cns": [
@@ -973,6 +1135,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title10",
       "art-238",
       "Artículo 238. Registros públicos en relación con los me"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-113",
+      "Artículo 113. Otras disposiciones."
     ]
   ],
   "cnaf": [
@@ -981,6 +1149,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title6",
       "art-85",
       "Artículo 85. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-70",
+      "Artículo 70. Cuantificación de la tasa por reserva del "
     ]
   ],
   "cni": [

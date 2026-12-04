@@ -97,6 +97,24 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title6",
       "art-88",
       "Artículo 88. Bonificaciones aplicables en los puertos d"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title3",
+      "art-87",
+      "Artículo 87. Procedimiento para expedir la declaración "
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title8",
+      "art-42",
+      "Artículo 42. Medidas aplicables."
     ]
   ],
   "xiv": [
@@ -201,6 +219,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title4",
       "art-20",
       "Artículo 20. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title5",
+      "art-50",
+      "Artículo 50. Asunción de deuda del Ente Público Radiote"
     ]
   ],
   "xiii": [
@@ -245,6 +269,18 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title1",
       "articulo-decimosexto-modificacion-de-la-ley-25-1964-de-29-de",
       "Artículo decimosexto. Modificación de la Ley 25/1964, d"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title4",
+      "art-109",
+      "Artículo 109. Comunicación previa a la Agencia Estatal "
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title4",
+      "art-115",
+      "Artículo 115. Reparación de los subsistemas estructural"
     ]
   ],
   "xiphias": [
@@ -267,6 +303,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title2",
       "art-52",
       "Artículo 52. Cálculo de la ayuda."
+    ],
+    [
+      "BOE-A-1979-23708",
+      "title4",
+      "articulo-setenta-y-dos",
+      "Artículo setenta y dos"
     ]
   ],
   "xinzo": [

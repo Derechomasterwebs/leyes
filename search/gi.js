@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-42",
       "Artículo 42. La cohesión y el bienestar sociales."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-86",
+      "Artículo 86. Objeto de la ayuda."
     ]
   ],
   "giro": [
@@ -213,6 +219,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-10",
       "Artículo 10. Objetivos básicos de la Comunidad Autónoma"
+    ],
+    [
+      "BOE-A-2018-11841",
+      "title1",
+      "art-3",
+      "Artículo 3. La Dirección General de Servicios para las "
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-86",
+      "Artículo 86. Objeto de la ayuda."
     ]
   ],
   "gire": [
@@ -535,6 +553,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title4",
       "art-142",
       "Artículo 142."
+    ],
+    [
+      "BOE-A-1999-16218",
+      "title1",
+      "art-6",
+      "Artículo 6. Coordinación internacional."
     ]
   ],
   "ginecologicas": [
@@ -647,6 +671,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-3",
       "Artículo 3. Formas de presentación, conservación y prep"
+    ],
+    [
+      "BOE-A-2025-7659",
+      "title2",
+      "art-4",
+      "Artículo 4. Criterios nutricionales y de sostenibilidad"
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos sobre técnicas culinarias aplica"
     ]
   ],
   "gijon": [

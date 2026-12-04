@@ -21,6 +21,12 @@ window.BOE_SEARCH_SHARDS["rt"] = {
       "title4",
       "art-55",
       "Artículo 55. Contratos-programa."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sexto",
+      "Artículo sexto"
     ]
   ],
   "rtc": [

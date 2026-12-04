@@ -118,5 +118,13 @@ window.BOE_SEARCH_SHARDS["cp"] = {
       "art-9",
       "Artículo 9. Obligaciones de suministro de información."
     ]
+  ],
+  "cpds": [
+    [
+      "BOE-A-2023-4512",
+      "title1",
+      "art-3",
+      "Artículo 3. Coherencia de políticas para el desarrollo "
+    ]
   ]
 };

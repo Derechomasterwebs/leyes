@@ -835,6 +835,72 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title3",
       "art-3",
       "Artículo 3. Composición y designación de miembros."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title1",
+      "art-1",
+      "Artículo 1. Archipiélago atlántico."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title1",
+      "art-2",
+      "Artículo 2. Los poderes de Canarias."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito espacial."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title1",
+      "art-7",
+      "Artículo 7. Símbolos."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title1",
+      "art-8",
+      "Artículo 8. Las comunidades canarias en el exterior."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title2",
+      "art-37",
+      "Artículo 37. Principios rectores."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title3",
+      "art-39",
+      "Artículo 39. Régimen electoral."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title3",
+      "art-41",
+      "Artículo 41. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title4",
+      "art-64",
+      "Artículo 64. Disposición general."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title4",
+      "art-65",
+      "Artículo 65. Islas y territorios insulares."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title4",
+      "art-70",
+      "Artículo 70. Competencias insulares."
     ]
   ],
   "isquiopubiana": [
@@ -965,6 +1031,36 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title2",
       "art-5",
       "Artículo 5. Inicio del procedimiento de certificación."
+    ],
+    [
+      "BOE-A-1996-2468",
+      "title5",
+      "art-41",
+      "Artículo 41. Requisitos de los organismos de control."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title3",
+      "art-97",
+      "Artículo 97. Solicitud de notificación."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title3",
+      "art-104",
+      "Artículo 104. Organismos designados."
+    ],
+    [
+      "BOE-A-2013-10580",
+      "title1",
+      "art-9",
+      "Artículo 9. Laboratorios y métodos de análisis."
+    ],
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-8",
+      "Artículo 8. Requisitos para la autorización y registro."
     ]
   ],
   "isla": [
@@ -1171,6 +1267,78 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-11",
       "Artículo 11. Ministerio de Política Territorial y Memor"
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title1",
+      "art-2",
+      "Artículo 2. Los poderes de Canarias."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito espacial."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title3",
+      "art-41",
+      "Artículo 41. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title3",
+      "art-50",
+      "Artículo 50. Funciones."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title4",
+      "art-65",
+      "Artículo 65. Islas y territorios insulares."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title4",
+      "art-66",
+      "Artículo 66. Capitales insulares."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title4",
+      "art-70",
+      "Artículo 70. Competencias insulares."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title7",
+      "art-190",
+      "Artículo 190. El patrimonio insular."
+    ],
+    [
+      "BOE-A-2022-22689",
+      "title2",
+      "art-8",
+      "Artículo 8. Requerimientos de las Zonas de Bajas Emisio"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title5",
+      "articulo-doscientos-uno",
+      "Artículo doscientos uno"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title4",
+      "art-69",
+      "Artículo 69"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title9",
+      "art-143",
+      "Artículo 143"
     ]
   ],
   "islenos": [
@@ -1207,6 +1375,18 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title2",
       "art-15",
       "Artículo 15. Traslado de valores y regla de la prorrata"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title1",
+      "art-15",
+      "Artículo 15. Traslado de valores negociables y regla de"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title11",
+      "art-353",
+      "Artículo 353. Procedimiento de inscripción en el Regist"
     ]
   ],
   "israelitas": [
@@ -1255,6 +1435,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title8",
       "art-123",
       "Artículo 123. Cotización a las Mutualidades Generales d"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title8",
+      "art-116",
+      "Artículo 116. Cotización a las Mutualidades Generales d"
     ]
   ],
   "isciii": [
@@ -1329,6 +1515,20 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title5",
       "art-11",
       "Artículo 11. Composición del Patronato."
+    ]
+  ],
+  "islotes": [
+    [
+      "BOE-A-2018-15138",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito espacial."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title4",
+      "art-65",
+      "Artículo 65. Islas y territorios insulares."
     ]
   ]
 };

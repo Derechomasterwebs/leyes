@@ -43,6 +43,12 @@ window.BOE_SEARCH_SHARDS["ht"] = {
       "title3",
       "art-24",
       "Artículo 24. Tramitación electrónica."
+    ],
+    [
+      "BOE-A-2013-10580",
+      "title1",
+      "art-15",
+      "Artículo 15. Remisión de Información."
     ]
   ],
   "http": [

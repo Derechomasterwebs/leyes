@@ -141,6 +141,12 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title6",
+      "art-141",
+      "Artículo 141. Salud, sanidad y farmacia."
     ]
   ],
   "sta": [
@@ -211,6 +217,12 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title4",
       "art-26",
       "Artículo 26. Posibilidades de pesca no utilizadas."
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title3",
+      "art-19",
+      "Artículo 19. Adquisiciones y disponibilidad excepcional"
     ]
   ],
   "statu": [
@@ -219,6 +231,14 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title2",
       "art-5",
       "Artículo 5. Recursos adicionales que se integran en el "
+    ]
+  ],
+  "stot": [
+    [
+      "BOE-A-2026-23267",
+      "title3",
+      "art-13",
+      "Artículo 13. Registro de transacciones de biocidas."
     ]
   ]
 };

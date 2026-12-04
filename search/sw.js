@@ -8,5 +8,25 @@ window.BOE_SEARCH_SHARDS["sw"] = {
       "art-23",
       "Artículo 23. De los bonos hipotecarios."
     ]
+  ],
+  "swaps": [
+    [
+      "BOE-A-2023-7053",
+      "title1",
+      "art-2",
+      "Artículo 2. Instrumentos financieros sujetos a esta ley"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-126",
+      "Artículo 126. Servicios auxiliares."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title8",
+      "art-208",
+      "Artículo 208. Instrumentos financieros no complejos."
+    ]
   ]
 };

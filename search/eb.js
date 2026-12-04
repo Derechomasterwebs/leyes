@@ -126,5 +126,13 @@ window.BOE_SEARCH_SHARDS["eb"] = {
       "art-124",
       "Artículo 124. Cotización a derechos pasivos."
     ]
+  ],
+  "eba": [
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-298",
+      "Artículo 298. Infracciones relativas al incumplimiento "
+    ]
   ]
 };

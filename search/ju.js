@@ -11377,6 +11377,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-21",
       "Artículo 21. Comprobación y control."
+    ],
+    [
+      "BOE-A-1996-2468",
+      "title3",
+      "art-9",
+      "Artículo 9. Reconocimiento del Organismo y comunicación"
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title6",
+      "art-157",
+      "Artículo 157. Documentación justificativa de las actuac"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title3",
+      "art-85",
+      "Artículo 85. Procedimiento para la solicitud de no apli"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title4",
+      "art-117",
+      "Artículo 117. Procedimiento de autorización de puesta e"
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title3",
+      "art-6",
+      "Artículo 6. Creación y supresión de portales de interne"
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title3",
+      "art-10",
+      "Artículo 10. Creación y supresión de las sedes electrón"
     ]
   ],
   "judicial": [
@@ -15233,6 +15269,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-12",
       "Artículo 12. Obligaciones de la Cámara Oficial de Comer"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title4",
+      "art-113",
+      "Artículo 113. Aplicación armonizada del ERTMS."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title4",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "jurisdiccional": [
@@ -17013,6 +17061,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-27",
       "Artículo 27. Incumplimiento de obligaciones."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-97",
+      "Artículo 97. Requisitos de los edificios, incluidas viv"
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-106",
+      "Artículo 106. Requisitos de las viviendas objeto de la "
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title2",
+      "art-16",
+      "Artículo 16. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-67",
+      "Artículo 67. Modificación de la Ley 20/1991, de 7 de ju"
     ]
   ],
   "jurisdiccionales": [
@@ -19551,6 +19623,66 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-15",
       "Artículo 15. Derechos y obligaciones de los participant"
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title5",
+      "art-83",
+      "Artículo 83. Composición y atribuciones."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title5",
+      "art-85",
+      "Artículo 85. Atribuciones."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title5",
+      "art-91",
+      "Artículo 91. Demarcación y planta judiciales."
+    ],
+    [
+      "BOE-A-2007-21500",
+      "title4",
+      "art-19",
+      "Artículo 19. Comunicación de resoluciones estimatorias "
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-1995-24292",
+      "title2",
+      "art-9",
+      "Artículo 9. Inspección de Trabajo y Seguridad Social."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-234",
+      "Artículo 234. Facultades de supervisión e inspección."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-271",
+      "Artículo 271. Concurrencia de procedimientos administra"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title7",
+      "art-117",
+      "Artículo 117"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title7",
+      "art-122",
+      "Artículo 122"
     ]
   ],
   "juez": [
@@ -21199,6 +21331,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-49",
       "Artículo 49. Tasa por la gestión administrativa del jue"
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title6",
+      "art-128",
+      "Artículo 128. Juego y espectáculos."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-110",
+      "Artículo 110. Garantía de financiación de los servicios"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-setenta-y-cinco-ejercicio-del-voto-por-personas-que",
+      "Artículo setenta y cinco. Ejercicio del voto por person"
     ]
   ],
   "juegos": [
@@ -21717,6 +21867,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-48",
       "Artículo 48. Impuesto sobre actividades de juego."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title6",
+      "art-128",
+      "Artículo 128. Juego y espectáculos."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-69",
+      "Artículo 69. Tasas."
+    ],
+    [
+      "BOE-A-1982-634",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-setenta-y-cinco-ejercicio-del-voto-por-personas-que",
+      "Artículo setenta y cinco. Ejercicio del voto por person"
     ]
   ],
   "jugador": [
@@ -22117,6 +22291,48 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-33",
       "Artículo 33. Obligaciones profesionales."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title1",
+      "art-1",
+      "Artículo 1. Archipiélago atlántico."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title2",
+      "art-12",
+      "Artículo 12. Fomento de la participación, la justicia g"
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title4",
+      "art-39",
+      "Artículo 39. Sector privado empresarial y economía soci"
+    ],
+    [
+      "BOE-A-2021-4630",
+      "title2",
+      "art-3",
+      "Artículo 3. Objeto."
+    ],
+    [
+      "BOE-A-2011-5708",
+      "title1",
+      "art-8",
+      "Artículo 8. Fomento y difusión de la economía social."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title2",
+      "art-31",
+      "Artículo 31"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title9",
+      "art-138",
+      "Artículo 138"
     ]
   ],
   "justifican": [
@@ -22419,6 +22635,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-9",
       "Artículo 9. Competencia de los Vocales."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title1",
+      "art-13",
+      "Artículo 13. Calidad de la arquitectura."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title6",
+      "art-154",
+      "Artículo 154. Indicadores de Seguimiento del Plan."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title5",
+      "art-106",
+      "Artículo 106"
     ]
   ],
   "jubilacion": [
@@ -24485,6 +24719,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-40",
       "Artículo 40. Pago en especie."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title3",
+      "art-16",
+      "Artículo 16. Tutela."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title3",
+      "art-86",
+      "Artículo 86. Procedimiento para la solicitud de disconf"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title2",
+      "art-33",
+      "Artículo 33. Recursos económicos de la CNMV."
     ]
   ],
   "justificaron": [
@@ -24643,6 +24895,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-15",
       "Artículo 15. Derechos y obligaciones de los participant"
+    ],
+    [
+      "BOE-A-2007-21500",
+      "title4",
+      "art-22",
+      "Artículo 22. Extinción del derecho reconocido."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title4",
+      "art-89",
+      "Artículo 89."
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title4",
+      "art-23",
+      "Artículo 23. Certificados electrónicos de empleado públ"
     ]
   ],
   "justificado": [
@@ -25143,6 +25413,84 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-27",
       "Artículo 27. Prohibiciones específicas respecto de los "
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title7",
+      "art-166",
+      "Artículo 166. Principios básicos."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title4",
+      "art-112",
+      "Artículo 112. Solicitud de autorización de entrada en s"
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title3",
+      "art-36",
+      "Artículo 36. Pérdida de la condición de miembro."
+    ],
+    [
+      "BOE-A-1984-1791",
+      "title1",
+      "art-13",
+      "Art. 13º. Competencias administrativas."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-258",
+      "Artículo 258. Requisitos adicionales de recursos propio"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-dieciocho",
+      "Artículo dieciocho"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-treinta-y-ocho",
+      "Artículo treinta y ocho"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-treinta-y-nueve-rectificacion-del-censo-en-periodo-",
+      "Artículo treinta y nueve. Rectificación del Censo en pe"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title3",
+      "articulo-ciento-setenta-y-cinco-subvencion-de-gastos-en-elec",
+      "Artículo ciento setenta y cinco. Subvención de gastos e"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title4",
+      "articulo-ciento-noventa-y-tres-subvenciones-de-gastos-electo",
+      "Artículo ciento noventa y tres. Subvenciones de gastos "
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title7",
+      "articulo-doscientos-veintisiete-subvencion-de-gastos-elector",
+      "Artículo doscientos veintisiete. Subvención de gastos e"
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title2",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title4",
+      "art-23",
+      "Artículo 23. Certificados electrónicos de empleado públ"
     ]
   ],
   "justificativas": [
@@ -25849,6 +26197,258 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-7",
       "Artículo 7. Funciones de las Juntas de Contratación."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-25",
+      "Artículo 25. Convocatoria de elecciones."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-26",
+      "Artículo 26. Juntas electorales."
+    ],
+    [
+      "BOE-A-1979-23708",
+      "title4",
+      "articulo-sesenta-y-seis-bis",
+      "Artículo sesenta y seis bis"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title11",
+      "art-344",
+      "Artículo 344. Estructura de la Cuenta de Ahorro e Inver"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-segundo",
+      "Artículo segundo"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sexto",
+      "Artículo sexto"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-octavo",
+      "Artículo octavo"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-diez",
+      "Artículo diez"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-once",
+      "Artículo once"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-doce",
+      "Artículo doce"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-trece",
+      "Artículo trece"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-catorce",
+      "Artículo catorce"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-quince",
+      "Artículo quince"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-dieciseis",
+      "Artículo dieciséis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-diecisiete",
+      "Artículo diecisiete"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-dieciocho",
+      "Artículo dieciocho"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-diecinueve",
+      "Artículo diecinueve"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-veintiuno",
+      "Artículo veintiuno"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-veintidos",
+      "Artículo veintidós"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-veintiseis",
+      "Artículo veintiséis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-veintisiete",
+      "Artículo veintisiete"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cuarenta-y-uno",
+      "Artículo cuarenta y uno"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cuarenta-y-cuatro-bis",
+      "Artículo cuarenta y cuatro bis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cuarenta-y-seis",
+      "Artículo cuarenta y seis"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cuarenta-y-siete",
+      "Artículo cuarenta y siete"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cuarenta-y-nueve",
+      "Artículo cuarenta y nueve"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cincuenta-y-dos",
+      "Artículo cincuenta y dos"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cincuenta-y-cuatro",
+      "Artículo cincuenta y cuatro"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cincuenta-y-siete",
+      "Artículo cincuenta y siete"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sesenta-y-tres",
+      "Artículo sesenta y tres"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sesenta-y-cinco",
+      "Artículo sesenta y cinco"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-setenta",
+      "Artículo setenta"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-setenta-y-tres",
+      "Artículo setenta y tres"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-setenta-y-cinco-ejercicio-del-voto-por-personas-que",
+      "Artículo setenta y cinco. Ejercicio del voto por person"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-setenta-y-ocho",
+      "Artículo setenta y ocho"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-noventa-y-uno",
+      "Artículo noventa y uno"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-uno",
+      "Artículo ciento uno"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-siete",
+      "Artículo ciento siete"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-ocho",
+      "Artículo ciento ocho"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-nueve",
+      "Artículo ciento nueve"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-veinticuatro",
+      "Artículo ciento veinticuatro"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-veinticinco",
+      "Artículo ciento veinticinco"
     ]
   ],
   "justificarse": [
@@ -26163,6 +26763,48 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-25",
       "Artículo 25. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-101",
+      "Artículo 101. Otras subvenciones a las Entidades locale"
+    ],
+    [
+      "BOE-A-2026-23267",
+      "title6",
+      "art-22",
+      "Artículo 22. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title8",
+      "art-37",
+      "Artículo 37. Prohibición de discriminación."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cincuenta-y-tres-periodo-de-prohibicion-de-campana-",
+      "Artículo cincuenta y tres. Período de prohibición de ca"
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-141",
+      "Artículo 141."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-142",
+      "Artículo 142."
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title6",
+      "art-65",
+      "Artículo 65. Adhesión a las plataformas de la Administr"
     ]
   ],
   "justificandolo": [
@@ -26219,6 +26861,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-140",
       "Artículo 140. Acta de comprobación del replanteo y sus "
+    ],
+    [
+      "BOE-A-2026-23267",
+      "title4",
+      "art-17",
+      "Artículo 17. Funciones y formación mínima de la persona"
+    ],
+    [
+      "BOE-A-2010-11157",
+      "title1",
+      "art-5",
+      "Artículo 5. Responsable técnico de servicios biocidas."
     ]
   ],
   "jueza": [
@@ -26491,6 +27145,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-14",
       "Artículo 14. Medios adecuados de solución de controvers"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-uno",
+      "Artículo ciento uno"
     ]
   ],
   "justa": [
@@ -26937,6 +27597,162 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-123",
       "Artículo 123. Actuaciones de la Hacienda pública en pro"
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos y criterios de actuación."
+    ],
+    [
+      "BOE-A-2021-4630",
+      "title1",
+      "articulo-unico-estatuto-del-instituto-para-la-transicion-jus",
+      "Artículo único. Estatuto del Instituto para la Transici"
+    ],
+    [
+      "BOE-A-2021-4630",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, adscripción y denominación."
+    ],
+    [
+      "BOE-A-2021-4630",
+      "title2",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2021-4630",
+      "title2",
+      "art-3",
+      "Artículo 3. Objeto."
+    ],
+    [
+      "BOE-A-2021-4630",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2021-4630",
+      "title3",
+      "art-5",
+      "Artículo 5. Órganos de gobierno y órganos ejecutivos."
+    ],
+    [
+      "BOE-A-2021-4630",
+      "title3",
+      "art-6",
+      "Artículo 6. Consejo Rector."
+    ],
+    [
+      "BOE-A-2021-4630",
+      "title3",
+      "art-8",
+      "Artículo 8. Funcionamiento del Consejo Rector."
+    ],
+    [
+      "BOE-A-2021-4630",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones de la Dirección."
+    ],
+    [
+      "BOE-A-2021-4630",
+      "title3",
+      "art-11",
+      "Artículo 11. Organización interna de la Dirección."
+    ],
+    [
+      "BOE-A-2021-4630",
+      "title3",
+      "art-12",
+      "Artículo 12. Consejo Asesor."
+    ],
+    [
+      "BOE-A-2021-4630",
+      "title3",
+      "art-13",
+      "Artículo 13. Funciones del Consejo Asesor."
+    ],
+    [
+      "BOE-A-2021-4630",
+      "title3",
+      "art-14",
+      "Artículo 14. Funcionamiento del Consejo Asesor."
+    ],
+    [
+      "BOE-A-2021-4630",
+      "title4",
+      "art-15",
+      "Artículo 15. Régimen de recursos humanos."
+    ],
+    [
+      "BOE-A-2021-4630",
+      "title4",
+      "art-17",
+      "Artículo 17. Patrimonio y recursos."
+    ],
+    [
+      "BOE-A-2021-4630",
+      "title4",
+      "art-18",
+      "Artículo 18. Resoluciones y actos administrativos y rég"
+    ],
+    [
+      "BOE-A-2021-4630",
+      "title4",
+      "art-19",
+      "Artículo 19. Transparencia y rendición de cuentas."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-45",
+      "Artículo 45. Requisitos de organización y funcionamient"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-68",
+      "Artículo 68. Requisitos de organización y funcionamient"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title8",
+      "art-218",
+      "Artículo 218. Obligaciones relativas a la gestión y eje"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title2",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title4",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title4",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-2026-2023",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title8",
+      "art-131",
+      "Artículo 131"
     ]
   ],
   "justas": [
@@ -27011,6 +27827,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-100",
       "Artículo 100. La Comisión Nacional de los Mercados y la"
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos y criterios de actuación."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title2",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "justificando": [
@@ -27157,6 +27985,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-409",
       "Artículo 409."
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title2",
+      "art-9",
+      "Artículo 9. Actividad."
     ]
   ],
   "justificados": [
@@ -27735,6 +28569,78 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-66",
       "Artículo 66. Función inspectora."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-90",
+      "Artículo 90. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-99",
+      "Artículo 99. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-108",
+      "Artículo 108. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-51",
+      "Artículo 51. Equipamiento y clases de protección."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title5",
+      "art-49",
+      "Artículo 49. Operaciones de crédito autorizadas a Organ"
+    ],
+    [
+      "BOE-A-2022-22689",
+      "title2",
+      "art-5",
+      "Artículo 5. Restricción de acceso, circulación y estaci"
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title2",
+      "articulo-veinticinco",
+      "Artículo veinticinco."
+    ],
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-8",
+      "Artículo 8. Requisitos para la autorización y registro."
+    ],
+    [
+      "BOE-A-1995-24292",
+      "title3",
+      "art-26",
+      "Artículo 26. Protección de la maternidad."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-veintisiete",
+      "Artículo ciento veintisiete"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-treinta-y-cuatro",
+      "Artículo ciento treinta y cuatro"
+    ],
+    [
+      "BOE-A-2026-2622",
+      "title2",
+      "art-19",
+      "Artículo 19. Composición de los órganos de selección."
     ]
   ],
   "juridicamente": [
@@ -27881,6 +28787,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-25",
       "Artículo 25. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2011-13119",
+      "title1",
+      "art-2",
+      "Artículo 2. Situación protegida."
     ]
   ],
   "jueces": [
@@ -29397,6 +30309,54 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-56",
       "Artículo 56. Requisitos de los centros de concentración"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title5",
+      "art-146",
+      "Artículo 146. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2008-1264",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimiento."
+    ],
+    [
+      "BOE-A-2008-1264",
+      "title1",
+      "art-12",
+      "Artículo 12. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title4",
+      "art-45",
+      "Artículo 45. Solicitudes de las prestaciones económicas"
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title4",
+      "art-50",
+      "Artículo 50. Procedimiento."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title8",
+      "art-211",
+      "Artículo 211. Servicios de inversión como parte de un p"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title4",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-142",
+      "Artículo 142."
     ]
   ],
   "juzgue": [
@@ -29603,6 +30563,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-77",
       "Artículo 77. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-113",
+      "Artículo 113. Otras disposiciones."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-115",
+      "Artículo 115. Medidas de neutralización."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-117",
+      "Artículo 117. Ofertas públicas de adquisición voluntari"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-156",
+      "Artículo 156. Efectos del incumplimiento de las obligac"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sesenta-y-nueve",
+      "Artículo sesenta y nueve"
     ]
   ],
   "juvenil": [
@@ -29821,6 +30811,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title6",
+      "art-146",
+      "Artículo 146. Política de juventud."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos y criterios de actuación."
     ]
   ],
   "junta": [
@@ -30935,6 +31937,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "articulo-cuarenta-y-cinco",
       "Artículo cuarenta y cinco."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title3",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title3",
+      "art-61",
+      "Artículo 61"
     ]
   ],
   "juventud": [
@@ -31123,6 +32137,84 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-6",
       "Artículo 6. Prohibiciones objetivas y subjetivas."
+    ],
+    [
+      "BOE-A-2018-11841",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización general del Departamento."
+    ],
+    [
+      "BOE-A-2018-11841",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Servicios Sociales."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title2",
+      "art-37",
+      "Artículo 37. Principios rectores."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title4",
+      "art-75",
+      "Artículo 75. Los municipios."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title6",
+      "art-146",
+      "Artículo 146. Política de juventud."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos y criterios de actuación."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title4",
+      "art-78",
+      "Artículo 78. Actuaciones."
+    ],
+    [
+      "BOE-A-2021-4630",
+      "title3",
+      "art-12",
+      "Artículo 12. Consejo Asesor."
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title9",
+      "art-46",
+      "Artículo 46. Publicidad de alimentos dirigida a menores"
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title10",
+      "art-50",
+      "Artículo 50. Infracciones en materia de seguridad alime"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title2",
+      "art-20",
+      "Artículo 20"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title2",
+      "art-48",
+      "Artículo 48"
     ]
   ],
   "juristas": [
@@ -31269,6 +32361,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "articulo-veintinueve",
       "Artículo veintinueve"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-diez",
+      "Artículo diez"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title2",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title7",
+      "art-122",
+      "Artículo 122"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title10",
+      "art-159",
+      "Artículo 159"
     ]
   ],
   "jurisdiccionalmente": [
@@ -31277,6 +32393,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-100",
       "Artículo 100. Control de los actos del Consejo de Justi"
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title5",
+      "art-84",
+      "Artículo 84. Control de los actos del Consejo de Justic"
     ]
   ],
   "justiprecio": [
@@ -31875,6 +32997,72 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "articulo-vigesimo-octavo-acceso-telematico-a-los-registros",
       "Artículo vigésimo octavo. Acceso telemático a los Regis"
+    ],
+    [
+      "BOE-A-2007-21500",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y gestión del Fondo de Garantía "
+    ],
+    [
+      "BOE-A-2007-21500",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficiarios de los anticipos."
+    ],
+    [
+      "BOE-A-2007-21500",
+      "title2",
+      "art-5",
+      "Artículo 5. Concepto de Unidad familiar."
+    ],
+    [
+      "BOE-A-2007-21500",
+      "title3",
+      "art-8",
+      "Artículo 8. Cuantía del anticipo."
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title5",
+      "articulo-noventa-y-dos",
+      "Artículo noventa y dos"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-140",
+      "Artículo 140. Revocación y suspensión de la autorizació"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title7",
+      "art-190",
+      "Artículo 190. Ejecución de las garantías."
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title1",
+      "art-2",
+      "Artículo 2. Capacidad para constituir."
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title1",
+      "art-4",
+      "Artículo 4. Inscripción en el Registro."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cuarenta-y-cuatro",
+      "Artículo cuarenta y cuatro"
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title4",
+      "art-86",
+      "Artículo 86."
     ]
   ],
   "justificaran": [
@@ -32015,6 +33203,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-122",
       "Artículo 122. Contenido de los anteproyectos."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-103",
+      "Artículo 103. Normas de gestión presupuestaria de deter"
     ]
   ],
   "justificandose": [
@@ -32085,6 +33279,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-34",
       "Artículo 34. Establecimiento de las tarifas aeroportuar"
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title2",
+      "art-29",
+      "Artículo 29. Programa Individual de Atención."
     ]
   ],
   "jurada": [
@@ -32141,6 +33341,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-297",
       "Artículo 297 (1)."
+    ],
+    [
+      "BOE-A-1996-2468",
+      "title3",
+      "art-9",
+      "Artículo 9. Reconocimiento del Organismo y comunicación"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-167",
+      "Artículo 167. Criterios de interpretación de los requis"
     ]
   ],
   "justificante": [
@@ -32635,6 +33847,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-106",
       "Artículo 106. Devengo."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-24",
+      "Artículo 24. Apertura del proceso electoral."
+    ],
+    [
+      "BOE-A-2008-1264",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimiento."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title4",
+      "art-45",
+      "Artículo 45. Solicitudes de las prestaciones económicas"
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title3",
+      "art-11",
+      "Artículo 11. Formalidades de despacho de buques en el r"
     ]
   ],
   "justificandolas": [
@@ -32801,6 +34037,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-42",
       "Artículo 42. Prohibiciones."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-31",
+      "Artículo 31. Excepciones al sistema de certificación de"
+    ],
+    [
+      "BOE-A-2026-23267",
+      "title3",
+      "art-11",
+      "Artículo 11. Requerimientos básicos de los servicios bi"
+    ],
+    [
+      "BOE-A-2021-2981",
+      "title1",
+      "art-3",
+      "Artículo 3. Establecimiento y requisitos de la norma de"
+    ],
+    [
+      "BOE-A-1995-24292",
+      "title3",
+      "art-28",
+      "Artículo 28. Relaciones de trabajo temporales, de durac"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-117",
+      "Artículo 117. Ofertas públicas de adquisición voluntari"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ochenta-y-seis",
+      "Artículo ochenta y seis"
     ]
   ],
   "justificables": [
@@ -32981,6 +34253,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "articulo-veintidos",
       "Artículo veintidós"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title7",
+      "art-125",
+      "Artículo 125"
     ]
   ],
   "justifica": [
@@ -33139,6 +34417,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-14",
       "Artículo 14. Sustitución del profesional designado."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title5",
+      "art-149",
+      "Artículo 149. Actuaciones correctoras derivadas de las "
     ]
   ],
   "justificaciones": [
@@ -33297,6 +34581,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-127",
       "Artículo 127. Contenido de la memoria."
+    ],
+    [
+      "BOE-A-2007-21500",
+      "title4",
+      "art-21",
+      "Artículo 21. Modificación de efectos de los anticipos c"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-veintisiete",
+      "Artículo veintisiete"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title4",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title4",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "justificase": [
@@ -33429,6 +34737,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-15",
       "Artículo 15. Definición de mercados de referencia."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title5",
+      "art-50",
+      "Artículo 50."
     ]
   ],
   "juveniles": [
@@ -33461,6 +34775,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-119",
       "Artículo 119."
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title1",
+      "art-2",
+      "Artículo 2. Capacidad para constituir."
     ]
   ],
   "juridic": [
@@ -33513,6 +34833,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-5",
       "Art. 5. Situaciones."
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title2",
+      "articulo-veintiseis",
+      "Artículo veintiséis"
     ]
   ],
   "juezas": [
@@ -33815,6 +35141,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-9",
       "Artículo 9. Confidencialidad y protección de datos."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-once",
+      "Artículo once"
     ]
   ],
   "juzgando": [
@@ -33823,6 +35155,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title7",
+      "art-117",
+      "Artículo 117"
     ]
   ],
   "jurisprudencia": [
@@ -33915,6 +35253,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "articulo-veinte",
       "Artículo veinte"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title5",
+      "art-82",
+      "Artículo 82."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title10",
+      "art-161",
+      "Artículo 161"
     ]
   ],
   "juicios": [
@@ -34169,6 +35519,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-70",
       "Artículo 70. Expediente Administrativo."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title5",
+      "art-150",
+      "Artículo 150. Denuncias de infracciones."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title2",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title5",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title5",
+      "art-54",
+      "Artículo 54."
     ]
   ],
   "jubilados": [
@@ -34267,6 +35641,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-29",
       "Artículo 29. Garantía del carácter asequible del servic"
+    ],
+    [
+      "BOE-A-2003-21052",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones de la familia numerosa."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title7",
+      "art-117",
+      "Artículo 117"
     ]
   ],
   "jurista": [
@@ -34321,6 +35707,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title14",
       "art-319",
       "Artículo 319."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-ocho",
+      "Artículo ciento ocho"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title7",
+      "articulo-doscientos-veinticuatro",
+      "Artículo doscientos veinticuatro."
     ]
   ],
   "justificarla": [
@@ -34569,6 +35967,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-79",
       "Artículo 79. Petición."
+    ],
+    [
+      "BOE-A-1979-23708",
+      "title4",
+      "articulo-sesenta-y-seis",
+      "Artículo sesenta y seis"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title5",
+      "art-85",
+      "Artículo 85."
     ]
   ],
   "jurados": [
@@ -34621,6 +36031,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-297",
       "Artículo 297 (1)."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title3",
+      "art-57",
+      "Artículo 57"
     ]
   ],
   "jubilaciones": [
@@ -34787,6 +36203,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-145",
       "Artículo 145."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title5",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title10",
+      "art-161",
+      "Artículo 161"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title10",
+      "art-164",
+      "Artículo 164"
     ]
   ],
   "juzgador": [
@@ -34853,6 +36287,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-5",
       "Artículo 5. Planificación de infraestructuras ferroviar"
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title2",
+      "art-11",
+      "Artículo 11. Educación para el desarrollo sostenible y "
     ]
   ],
   "juguetes": [
@@ -34879,6 +36319,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-124",
       "Artículo 124. Protección de los menores frente a las co"
+    ],
+    [
+      "BOE-A-1996-2468",
+      "title5",
+      "art-43",
+      "Artículo 43. Habilitación de organismos de control."
     ]
   ],
   "justos": [
@@ -34905,6 +36351,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-21",
       "Artículo 21. Operadores exclusivamente mayoristas."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title4",
+      "art-40",
+      "Artículo 40. Los sindicatos."
     ]
   ],
   "justificarlos": [
@@ -34927,6 +36379,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-5",
       "Artículo 5.º"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title5",
+      "art-60",
+      "Artículo 60."
     ]
   ],
   "juegan": [

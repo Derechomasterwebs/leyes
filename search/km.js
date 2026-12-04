@@ -27,6 +27,12 @@ window.BOE_SEARCH_SHARDS["km"] = {
       "title2",
       "art-9",
       "Artículo 9. Transferencia del Fondo de Garantía de Serv"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-70",
+      "Artículo 70. Cuantificación de la tasa por reserva del "
     ]
   ]
 };

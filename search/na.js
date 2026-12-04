@@ -1913,6 +1913,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-17",
       "Artículo 17. Autorización de concursos."
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title3",
+      "art-9",
+      "Artículo 9. Supuestos de autorización expresa para el d"
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title3",
+      "art-15",
+      "Artículo 15. Régimen de despacho simplificado."
     ]
   ],
   "nacional": [
@@ -2969,6 +2981,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-17",
       "Artículo 17. Autorización de concursos."
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title3",
+      "art-9",
+      "Artículo 9. Supuestos de autorización expresa para el d"
     ]
   ],
   "navegaciones": [
@@ -3067,6 +3091,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-80",
       "Artículo 80. Armonización y adaptación de la normativa "
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title3",
+      "art-10",
+      "Artículo 10. Supuesto de autorización expresa para el d"
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title3",
+      "art-15",
+      "Artículo 15. Régimen de despacho simplificado."
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title3",
+      "art-16",
+      "Artículo 16. Presentación de documentación del régimen "
     ]
   ],
   "nacionales": [
@@ -4265,6 +4307,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-29",
       "Artículo 29. Acceso con animales de compañía a medios d"
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-21",
+      "Artículo 21. Electores."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title5",
+      "art-52",
+      "Artículo 52. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title2",
+      "art-4",
+      "Artículo 4. Verificación documental y gestión de la inf"
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title5",
+      "art-22",
+      "Artículo 22. Enrolamientos múltiples y simultáneos."
     ]
   ],
   "naviera": [
@@ -4399,6 +4465,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-81",
       "Artículo 81 (1)."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-21",
+      "Artículo 21. Electores."
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title5",
+      "art-22",
+      "Artículo 22. Enrolamientos múltiples y simultáneos."
     ]
   ],
   "navales": [
@@ -4461,6 +4539,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-160",
       "Artículo 160."
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title3",
+      "art-15",
+      "Artículo 15. Régimen de despacho simplificado."
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title8",
+      "art-40",
+      "Artículo 40. Prevención de descargas contaminantes en l"
     ]
   ],
   "naturaleza": [
@@ -5511,6 +5601,48 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-238",
       "Artículo 238. Otras operaciones especiales en la zona f"
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title3",
+      "art-5",
+      "Artículo 5. El despacho de buques."
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title3",
+      "art-6",
+      "Artículo 6. Acreditación del cumplimiento de los requis"
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title3",
+      "art-15",
+      "Artículo 15. Régimen de despacho simplificado."
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title4",
+      "art-20",
+      "Artículo 20. Formato del rol de despacho y dotación."
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title5",
+      "art-21",
+      "Artículo 21. Enrolamiento de miembros de la tripulación"
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title5",
+      "art-23",
+      "Artículo 23. Comunicación de enrolamientos y desenrolam"
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title6",
+      "art-28",
+      "Artículo 28. Buques que requieren autorización expresa "
     ]
   ],
   "nacionalidad": [
@@ -6427,6 +6559,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title10",
       "art-254",
       "Artículo 254. Responsabilidad civil."
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title3",
+      "art-15",
+      "Artículo 15. Régimen de despacho simplificado."
     ]
   ],
   "nautica": [
@@ -6625,6 +6769,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-235",
       "Artículo 235. De las operaciones de entrada en la zona "
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title3",
+      "art-17",
+      "Artículo 17. Comunicación de modificaciones en el régim"
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title9",
+      "art-44",
+      "Artículo 44. Autorización de fondeo de buques tanque u "
     ]
   ],
   "nacida": [
@@ -6657,6 +6813,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title16",
       "art-304",
       "Artículo 304. Hundimiento de buques."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title2",
+      "art-6",
+      "Artículo 6. Definición de persona española retornada."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title5",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "naufragados": [
@@ -6841,6 +7009,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-80",
       "Artículo 80. Armonización y adaptación de la normativa "
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title10",
+      "art-55",
+      "Artículo 55. Infracciones administrativas graves y sanc"
     ]
   ],
   "navegabilidad": [
@@ -6855,6 +7029,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title17",
       "art-308",
       "Artículo 308. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title9",
+      "art-43",
+      "Artículo 43. Fondeo e interrupción de la navegación de "
     ]
   ],
   "nacimiento": [
@@ -8849,6 +9029,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-47",
       "Artículo 47. Período de liquidación y contenido de la o"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title8",
+      "art-230",
+      "Artículo 230. Operaciones realizadas por personas con r"
     ]
   ],
   "navidad": [
@@ -8921,6 +9107,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-91",
       "Artículo 91. Impugnación de los actos de liquidación."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title4",
+      "art-42",
+      "Artículo 42. Prestación económica para personas español"
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title4",
+      "art-68",
+      "Artículo 68. Personas beneficiarias de la prestación ec"
     ]
   ],
   "nacido": [
@@ -9061,6 +9259,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-99",
       "Artículo 99. Protección de los acreedores."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title2",
+      "art-6",
+      "Artículo 6. Definición de persona española retornada."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title4",
+      "art-42",
+      "Artículo 42. Prestación económica para personas español"
     ]
   ],
   "nacion": [
@@ -9477,6 +9687,48 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-74",
       "Artículo 74. Planificación económica."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title3",
+      "art-30",
+      "Artículo 30. La Conferencia Sectorial de Cooperación pa"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title3",
+      "art-25",
+      "Artículo 25. Retribuciones de los Altos Cargos del Gobi"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title2",
+      "art-18",
+      "Artículo 18. Funciones de la CNMV."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title4",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title1",
+      "art-2",
+      "Artículo 2"
     ]
   ],
   "natos": [
@@ -9581,6 +9833,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-20-bis",
       "Artículo 20 bis. La Comisión de Subvenciones."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title2",
+      "art-24",
+      "Artículo 24. El Consejo de la CNMV."
     ]
   ],
   "nauticos": [
@@ -9867,6 +10125,84 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-7",
       "Artículo 7. Obligaciones de comunicación en el ámbito d"
+    ],
+    [
+      "BOE-A-2018-11841",
+      "title1",
+      "art-3",
+      "Artículo 3. La Dirección General de Servicios para las "
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, definición y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos y criterios de actuación."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title1",
+      "art-5",
+      "Artículo 5. Prioridades geográficas y temáticas."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title2",
+      "art-6",
+      "Artículo 6. Planificación."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title2",
+      "art-13",
+      "Artículo 13. La acción humanitaria."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title2",
+      "art-14",
+      "Artículo 14. Objeto."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title4",
+      "art-39",
+      "Artículo 39. Sector privado empresarial y economía soci"
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title6",
+      "art-27",
+      "Artículo 27. Régimen general de autorización tácita de "
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title8",
+      "art-42",
+      "Artículo 42. Medidas aplicables."
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title3",
+      "articulo-treinta-y-nueve",
+      "Artículo treinta y nueve"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title3",
+      "art-56",
+      "Artículo 56"
     ]
   ],
   "navarra": [
@@ -10463,6 +10799,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-48",
       "Artículo 48. Impuesto sobre actividades de juego."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, régimen jurídico y ámbito territori"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-96",
+      "Artículo 96. Participación de los Territorios Histórico"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-99",
+      "Artículo 99. Subvenciones a las Entidades locales por s"
     ]
   ],
   "navarros": [
@@ -10547,6 +10901,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-25",
       "Artículo 25. Acción Exterior en materia cultural."
+    ],
+    [
+      "BOE-A-2006-21991",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2006-21991",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho de asociación."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title1",
+      "art-2",
+      "Artículo 2"
     ]
   ],
   "nacientes": [
@@ -10695,6 +11067,120 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-70",
       "Artículo 70. Limitaciones."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-126",
+      "Artículo 126. Solución habitacional."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos y criterios de actuación."
+    ],
+    [
+      "BOE-A-2003-21052",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones de la familia numerosa."
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title1",
+      "art-1",
+      "Artículo 1. Libertad de creación y afiliación."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cuarto",
+      "Artículo cuarto"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-quinto",
+      "Artículo quinto"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-treinta-y-tres",
+      "Artículo treinta y tres"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ochenta-y-ocho",
+      "Artículo ochenta y ocho"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-noventa-y-uno",
+      "Artículo noventa y uno"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title3",
+      "articulo-ciento-cincuenta-y-cuatro",
+      "Artículo ciento cincuenta y cuatro"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title3",
+      "articulo-ciento-cincuenta-y-cinco",
+      "Artículo ciento cincuenta y cinco"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title7",
+      "articulo-doscientos-diez",
+      "Artículo doscientos diez."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title2",
+      "art-16",
+      "Artículo 16"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title2",
+      "art-17",
+      "Artículo 17"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title2",
+      "art-25",
+      "Artículo 25"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title2",
+      "art-28",
+      "Artículo 28"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title2",
+      "art-33",
+      "Artículo 33"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title4",
+      "art-67",
+      "Artículo 67"
     ]
   ],
   "nace": [
@@ -10763,6 +11249,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-14",
       "Artículo 14. Formalización y presentación de solicitude"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-cincuenta-y-uno",
+      "Artículo ciento cincuenta y uno"
     ]
   ],
   "navegado": [
@@ -10845,6 +11337,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-32",
       "Artículo 32. Ejercicio en el que se computa la financia"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-105",
+      "Artículo 105. Retenciones a practicar a las Entidades l"
     ]
   ],
   "nave": [
@@ -10943,6 +11441,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-340",
       "Artículo 340."
+    ],
+    [
+      "BOE-A-1984-1791",
+      "title1",
+      "art-10",
+      "Art. 10º. Manipulaciones y prácticas de seguridad."
     ]
   ],
   "nacidos": [
@@ -11017,6 +11521,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-100",
       "Artículo 100. Imputación de rentas positivas obtenidas "
+    ],
+    [
+      "BOE-A-2008-1264",
+      "title1",
+      "art-2",
+      "Artículo 2. Beneficiarios de la prestación por razón de"
+    ],
+    [
+      "BOE-A-2008-1264",
+      "title4",
+      "art-25",
+      "Artículo 25. Pensión asistencial por ancianidad para es"
     ]
   ],
   "nacionalizado": [
@@ -11045,6 +11561,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title8",
+      "art-42",
+      "Artículo 42. Medidas aplicables."
     ]
   ],
   "nacimientos": [
@@ -11097,6 +11619,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2025-7659",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibición de venta de alimentos y bebidas"
     ]
   ],
   "nazcan": [
@@ -11317,6 +11845,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title15",
       "art-177",
       "Artículo 177. Prórroga de las exenciones en la cotizaci"
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title8",
+      "art-36",
+      "Artículo 36. Estrategia de la nutrición, actividad físi"
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title8",
+      "art-38",
+      "Artículo 38. Observatorio de la Nutrición y de Estudio "
     ]
   ],
   "navarras": [
@@ -11437,6 +11977,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-38",
       "Artículo 38. Balizamiento de los artes menores."
+    ],
+    [
+      "BOE-A-1984-2215",
+      "title7",
+      "art-10",
+      "Artículo 10. Etiquetado, presentación y publicidad."
     ]
   ],
   "narrajera": [
@@ -11727,6 +12273,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-146",
       "Artículo 146. Catálogo de acontecimientos de interés ge"
+    ],
+    [
+      "BOE-A-2013-10580",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "naturalizado": [
@@ -11741,6 +12293,38 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-46",
       "Artículo 46. Entidades de protección animal tipo RAS."
+    ]
+  ],
+  "navegadores": [
+    [
+      "BOE-A-2022-22689",
+      "title2",
+      "art-10",
+      "Artículo 10. Contenido mínimo del proyecto de Zonas de "
+    ]
+  ],
+  "narcoticas": [
+    [
+      "BOE-A-1984-1791",
+      "title1",
+      "art-1",
+      "Art. 1.º Objeto y ámbito de aplicación."
+    ]
+  ],
+  "naeo": [
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-10",
+      "Artículo 10. Inclusión de una sustancia activa en los a"
+    ]
+  ],
+  "naturalizarse": [
+    [
+      "BOE-A-1978-31229",
+      "title2",
+      "art-11",
+      "Artículo 11"
     ]
   ]
 };

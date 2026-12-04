@@ -169,6 +169,24 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General de Estrategia Industrial "
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-76",
+      "Artículo 76. Mercado de PYME en expansión."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-286",
+      "Artículo 286. Infracciones cometidas por los SMN y SOC."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-140",
+      "Artículo 140."
     ]
   ],
   "pymes": [
@@ -279,6 +297,12 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title4",
       "art-17",
       "Artículo 17. Aprobación de una línea de avales para la "
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title1",
+      "art-2",
+      "Artículo 2. De la aprobación de los estados de gastos e"
     ]
   ]
 };

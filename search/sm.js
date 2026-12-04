@@ -183,6 +183,192 @@ window.BOE_SEARCH_SHARDS["sm"] = {
       "title10",
       "art-233",
       "Artículo 233. Ámbito de la supervisión, inspección y sa"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-42",
+      "Artículo 42. Centros de negociación."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-43",
+      "Artículo 43. Autorización."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-44",
+      "Artículo 44. Organismo rector."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-45",
+      "Artículo 45. Requisitos de organización y funcionamient"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-63",
+      "Artículo 63. Requisitos relativos a la admisión de inst"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-65",
+      "Artículo 65. Exclusión de negociación voluntaria."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-68",
+      "Artículo 68. Requisitos de organización y funcionamient"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-69",
+      "Artículo 69. Normas reguladoras del acceso y obligacion"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-70",
+      "Artículo 70. Información sobre su funcionamiento."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-72",
+      "Artículo 72. Asesor registrado."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-73",
+      "Artículo 73. Requisitos de organización y funcionamient"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-74",
+      "Artículo 74. Reglas aplicables a las relaciones entre l"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-76",
+      "Artículo 76. Mercado de PYME en expansión."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-79",
+      "Artículo 79. Internalización sistemática."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-87",
+      "Artículo 87. Acceso a los sistemas de contrapartida cen"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-109",
+      "Artículo 109. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-122",
+      "Artículo 122. Concepto de empresa de servicios de inver"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-125",
+      "Artículo 125. Servicios y actividades de inversión."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-128",
+      "Artículo 128. Clases de empresas de servicios de invers"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-131",
+      "Artículo 131. Autorización."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-134",
+      "Artículo 134. Requisitos generales y específicos para l"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title6",
+      "art-182",
+      "Artículo 182. Clases de proveedores de suministro de da"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title8",
+      "art-208",
+      "Artículo 208. Instrumentos financieros no complejos."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title8",
+      "art-228",
+      "Artículo 228. Modo y términos para la publicación de in"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title8",
+      "art-231",
+      "Artículo 231. Obligaciones para los SMN y los SOC en re"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-285",
+      "Artículo 285. Infracciones por incumplimientos de las o"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-286",
+      "Artículo 286. Infracciones cometidas por los SMN y SOC."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-298",
+      "Artículo 298. Infracciones relativas al incumplimiento "
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-300",
+      "Artículo 300. Infracciones relativas a los sistemas de "
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-304",
+      "Artículo 304. Infracciones por incumplimiento de las ob"
     ]
   ]
 };

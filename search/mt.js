@@ -128,5 +128,13 @@ window.BOE_SEARCH_SHARDS["mt"] = {
       "art-24",
       "Artículo 24. Procedimiento para el reconocimiento de la"
     ]
+  ],
+  "mtt": [
+    [
+      "BOE-A-2011-11604",
+      "title11",
+      "art-58",
+      "Artículo 58. Cuantías."
+    ]
   ]
 };

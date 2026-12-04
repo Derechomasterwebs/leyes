@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["ln"] = {
       "art-121",
       "Artículo 121. Fondos de Compensación Interterritorial."
     ]
+  ],
+  "lnstituciones": [
+    [
+      "BOE-A-1986-10499",
+      "title2",
+      "articulo-once",
+      "Artículo once"
+    ]
   ]
 };

@@ -73,6 +73,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-15",
       "Artículo 15. Criterios mínimos para la designación de Z"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-33",
+      "Artículo 33. Programas formativos."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title4",
+      "art-65",
+      "Artículo 65."
     ]
   ],
   "rural": [
@@ -1181,6 +1193,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-413",
       "Artículo 413."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title4",
+      "art-135",
+      "Artículo 135. Comprobaciones antes de la utilización de"
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-140",
+      "Artículo 140."
     ]
   ],
   "ruct": [
@@ -1287,6 +1311,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-9",
       "Artículo 9. Competencia de los Vocales."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title3",
+      "art-25",
+      "Artículo 25. Atribuciones de los miembros del Consejo G"
     ]
   ],
   "rubrica": [
@@ -1717,6 +1747,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-7",
       "Artículo 7. Intensidad del servicio de teleasistencia."
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title2",
+      "art-22",
+      "Artículo 22. Servicio de teleasistencia."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-70",
+      "Artículo 70. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2013-10580",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "rustico": [
@@ -1835,6 +1883,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-28",
       "Artículo 28. Extinción del arrendamiento."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-65",
+      "Artículo 65. Obras ruinosas."
     ]
   ],
   "ruptura": [
@@ -1885,6 +1939,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "articulo-vigesimo-septimo-impulso-a-la-tramitacion-telematic",
       "Artículo vigésimo séptimo. Impulso a la tramitación tel"
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title5",
+      "art-123",
+      "Artículo 123."
     ]
   ],
   "ruinosas": [
@@ -1899,6 +1959,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "articulo-ciento-cincuenta-y-cuatro",
       "Artículo ciento cincuenta y cuatro."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-65",
+      "Artículo 65. Obras ruinosas."
     ]
   ],
   "rustica": [
@@ -2125,6 +2191,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-5",
       "Artículo 5. Arrendamientos excluidos."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-64",
+      "Artículo 64. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-71",
+      "Artículo 71. Tasa de acreditación catastral."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-86",
+      "Artículo 86. Participación de los municipios en los tri"
     ]
   ],
   "ruedas": [
@@ -2193,6 +2277,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-280",
       "Artículo 280."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-67",
+      "Artículo 67. Modificación de la Ley 20/1991, de 7 de ju"
     ]
   ],
   "rubi": [
@@ -2369,6 +2459,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22689",
+      "title2",
+      "art-9",
+      "Artículo 9. Requerimientos de las Zonas de Bajas Emisio"
+    ],
+    [
+      "BOE-A-2022-22689",
+      "title3",
+      "art-12",
+      "Artículo 12. Sistema de monitorización y seguimiento."
     ]
   ],
   "rumores": [
@@ -2463,6 +2565,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title3",
+      "articulo-cuarenta-y-dos",
+      "Artículo cuarenta y dos"
     ]
   ],
   "rumania": [
@@ -2677,6 +2785,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-35",
       "Artículo 35. Deducción por actividades de investigación"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-35",
+      "Artículo 35. Planificación de los tiempos de trabajo y "
     ]
   ],
   "rumbo": [
@@ -2791,6 +2905,34 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "rutina": [
+    [
+      "BOE-A-2013-10580",
+      "title1",
+      "art-11",
+      "Artículo 11. Control de la calidad."
+    ],
+    [
+      "BOE-A-2013-10580",
+      "title1",
+      "art-12",
+      "Artículo 12. Situaciones de incumplimiento."
+    ],
+    [
+      "BOE-A-2013-10580",
+      "title1",
+      "art-14",
+      "Artículo 14. Información al público."
+    ]
+  ],
+  "rubricadas": [
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-noventa-y-siete",
+      "Artículo noventa y siete"
     ]
   ]
 };

@@ -463,6 +463,48 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-65",
       "Artículo 65. Consejo Superior para la Dirección y Coord"
+    ],
+    [
+      "BOE-A-2018-11841",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Salud Pública, Calidad"
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title3",
+      "art-30",
+      "Artículo 30. La Conferencia Sectorial de Cooperación pa"
+    ],
+    [
+      "BOE-A-2026-23606",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección del CIDEAD."
+    ],
+    [
+      "BOE-A-2003-21052",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones de la familia numerosa."
+    ],
+    [
+      "BOE-A-2021-4630",
+      "title3",
+      "art-9",
+      "Artículo 9. Funciones de la Presidencia."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title2",
+      "art-26",
+      "Artículo 26. Funciones de las personas titulares de la "
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title4",
+      "art-67",
+      "Artículo 67"
     ]
   ],
   "ostenten": [
@@ -2249,6 +2291,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-20",
       "Artículo 20. Comité asesor de la Fundación."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title3",
+      "art-16",
+      "Artículo 16. Tutela."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title4",
+      "art-28",
+      "Artículo 28. Voto por correo."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title3",
+      "art-52",
+      "Artículo 52. Cese."
     ]
   ],
   "osteomuscular": [
@@ -2531,6 +2591,36 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-18",
       "Artículo 18. Régimen de cobranza."
+    ],
+    [
+      "BOE-A-2015-8049",
+      "title2",
+      "art-5",
+      "Artículo 5. El presidente."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title7",
+      "art-182",
+      "Artículo 182. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2026-23606",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección del CIDEAD."
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title2",
+      "art-8",
+      "Artículo 8. Consejo Territorial de Servicios Sociales y"
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title3",
+      "art-20",
+      "Artículo 20. Secretaría del Consejo General."
     ]
   ],
   "oscilaciones": [
@@ -2551,6 +2641,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title8",
       "art-130",
       "Artículo 130. Cálculo de los precios de las distintas u"
+    ],
+    [
+      "BOE-A-2008-1264",
+      "title1",
+      "art-7",
+      "Artículo 7. Base de cálculo y cuantía de la prestación "
+    ],
+    [
+      "BOE-A-2006-21991",
+      "title2",
+      "art-19",
+      "Artículo 19. Prestaciones por razones de necesidad."
     ]
   ],
   "ostentaran": [
@@ -2673,6 +2775,30 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title7",
       "art-81",
       "Artículo 81. Partes interesadas en el procedimiento."
+    ],
+    [
+      "BOE-A-2008-1264",
+      "title1",
+      "art-2",
+      "Artículo 2. Beneficiarios de la prestación por razón de"
+    ],
+    [
+      "BOE-A-2008-1264",
+      "title4",
+      "art-25",
+      "Artículo 25. Pensión asistencial por ancianidad para es"
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title4",
+      "art-68",
+      "Artículo 68. Personas beneficiarias de la prestación ec"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title1",
+      "art-15",
+      "Artículo 15. Traslado de valores negociables y regla de"
     ]
   ],
   "ostentada": [
@@ -3145,6 +3271,30 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-21",
       "Artículo 21. Funciones."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title3",
+      "art-49",
+      "Artículo 49. Estatuto personal."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title6",
+      "art-113",
+      "Artículo 113. Protección de datos."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title3",
+      "art-25",
+      "Artículo 25. El Ministerio de Asuntos Exteriores, Unión"
+    ],
+    [
+      "BOE-A-1982-634",
+      "title3",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "ostentan": [
@@ -3321,6 +3471,30 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "articulo-once",
       "Artículo once"
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title2",
+      "art-9",
+      "Artículo 9. Titulares."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title4",
+      "art-38",
+      "Artículo 38. Organizaciones No Gubernamentales para el "
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title3",
+      "art-12",
+      "Artículo 12. Censo de Asociaciones y Centros en el Exte"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-268",
+      "Artículo 268. Cuestiones generales."
     ]
   ],
   "ostentando": [
@@ -3419,6 +3593,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-281",
       "Artículo 281."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title2",
+      "art-6",
+      "Artículo 6. Definición de persona española retornada."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title4",
+      "art-42",
+      "Artículo 42. Prestación económica para personas español"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title5",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "ostentaria": [
@@ -3519,6 +3711,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "articulo-treinta-y-uno",
       "Artículo treinta y uno"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title4",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "oscilara": [
@@ -3567,6 +3765,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title10",
       "art-191",
       "Artículo 191."
+    ],
+    [
+      "BOE-A-1984-1791",
+      "title1",
+      "art-10",
+      "Art. 10º. Manipulaciones y prácticas de seguridad."
     ]
   ],
   "oscuro": [
@@ -3699,6 +3903,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title7",
       "articulo-doscientos-quince",
       "Artículo doscientos quince."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title3",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "oscura": [
@@ -3777,6 +3987,14 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ]
+  ],
+  "osc": [
+    [
+      "BOE-A-2023-4512",
+      "title4",
+      "art-38",
+      "Artículo 38. Organizaciones No Gubernamentales para el "
     ]
   ]
 };

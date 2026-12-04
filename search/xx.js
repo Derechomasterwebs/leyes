@@ -19,6 +19,18 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title2",
       "art-57",
       "Artículo 57. Productos y países admisibles."
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title1",
+      "art-2",
+      "Artículo 2. Capacidad para constituir."
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title2",
+      "art-9",
+      "Artículo 9. Actividad."
     ]
   ],
   "xxii": [
@@ -27,6 +39,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1979-23708",
+      "title4",
+      "articulo-setenta-y-dos",
+      "Artículo setenta y dos"
     ]
   ],
   "xxiii": [
@@ -55,6 +73,18 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title2",
       "art-65",
       "Artículo 65. Procedimiento de selección de programas."
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title1",
+      "art-2",
+      "Artículo 2. Capacidad para constituir."
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title2",
+      "art-9",
+      "Artículo 9. Actividad."
     ]
   ],
   "xxvi": [
@@ -93,6 +123,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title2",
       "art-68",
       "Artículo 68. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2010-11157",
+      "title1",
+      "art-4",
+      "Artículo 4. Acreditación de la capacitación."
     ]
   ]
 };

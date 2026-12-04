@@ -13,6 +13,12 @@ window.BOE_SEARCH_SHARDS["26"] = {
       "title5",
       "art-19",
       "Artículo 19. Línea TU CASA."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title1",
+      "art-6",
+      "Artículo 6. Financiación del Plan."
     ]
   ]
 };

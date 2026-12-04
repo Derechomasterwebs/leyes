@@ -112,5 +112,13 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "art-104",
       "Artículo 104. Cesión de la recaudación líquida por Impu"
     ]
+  ],
+  "pcr": [
+    [
+      "BOE-A-2011-11604",
+      "title11",
+      "art-58",
+      "Artículo 58. Cuantías."
+    ]
   ]
 };

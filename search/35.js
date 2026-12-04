@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["35"] = {
       "art-85",
       "Artículo 85. Tasa por reserva del dominio público radio"
     ]
+  ],
+  "35b": [
+    [
+      "BOE-A-2026-23267",
+      "title6",
+      "art-23",
+      "Artículo 23. Infracciones graves."
+    ]
   ]
 };

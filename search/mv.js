@@ -48,5 +48,13 @@ window.BOE_SEARCH_SHARDS["mv"] = {
       "art-35",
       "Artículo 35. Retribución por costes variables de operac"
     ]
+  ],
+  "mvarzo": [
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-80",
+      "Artículo 80. Cesión de rendimientos recaudatorios del I"
+    ]
   ]
 };

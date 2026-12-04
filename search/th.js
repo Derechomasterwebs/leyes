@@ -62,5 +62,13 @@ window.BOE_SEARCH_SHARDS["th"] = {
       "art-31",
       "Artículo 31. Artes menores de parada."
     ]
+  ],
+  "that": [
+    [
+      "BOE-A-2026-23606",
+      "title1",
+      "art-9",
+      "Artículo 9. La enseñanza de idiomas a distancia."
+    ]
   ]
 };

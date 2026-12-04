@@ -2039,6 +2039,36 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-391",
       "Artículo 391."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title3",
+      "art-81",
+      "Artículo 81. Libre circulación de subsistemas."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-setenta-y-cinco-ejercicio-del-voto-por-personas-que",
+      "Artículo setenta y cinco. Ejercicio del voto por person"
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title2",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title4",
+      "art-102",
+      "Artículo 102."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-146",
+      "Artículo 146."
     ]
   ],
   "identicas": [
@@ -2209,6 +2239,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-83",
       "Artículo 83. Apertura de las proposiciones."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title3",
+      "art-81",
+      "Artículo 81. Libre circulación de subsistemas."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title4",
+      "art-103",
+      "Artículo 103."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title4",
+      "art-104",
+      "Artículo 104."
     ]
   ],
   "identificara": [
@@ -2445,6 +2493,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-80",
       "Artículo 80. Embargo de valores."
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title6",
+      "articulo-noventa-y-siete",
+      "Artículo noventa y siete"
+    ],
+    [
+      "BOE-A-2014-7656",
+      "title3",
+      "art-18",
+      "Artículo 18. Contenido mínimo del plan de asistencia a "
     ]
   ],
   "identificados": [
@@ -2837,6 +2897,48 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-64",
       "Artículo 64. Ferias, exposiciones y concursos."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title2",
+      "art-6",
+      "Artículo 6. Planificación."
+    ],
+    [
+      "BOE-A-1984-1791",
+      "title1",
+      "art-10",
+      "Art. 10º. Manipulaciones y prácticas de seguridad."
+    ],
+    [
+      "BOE-A-2026-23267",
+      "title1",
+      "art-3",
+      "Artículo 3. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2026-23267",
+      "title3",
+      "art-8",
+      "Artículo 8. Condiciones para la fabricación y el almace"
+    ],
+    [
+      "BOE-A-2026-23267",
+      "title3",
+      "art-14",
+      "Artículo 14. Exportación."
+    ],
+    [
+      "BOE-A-2026-23267",
+      "title5",
+      "art-18",
+      "Artículo 18. Intercambio de información y alertas."
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title1",
+      "art-6",
+      "Artículo 6. Trazabilidad."
     ]
   ],
   "identificaran": [
@@ -3055,6 +3157,48 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-51",
       "Artículo 51. Identificación de animales de compañía."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligación de registrar datos sobre sucesos"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-69",
+      "Artículo 69. Secciones fronterizas."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-70",
+      "Artículo 70. Conexiones de la Red Ferroviaria de Interé"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-86",
+      "Artículo 86. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cincuenta-y-ocho-bis-utilizacion-de-medios-tecnolog",
+      "Artículo cincuenta y ocho bis. Utilización de medios te"
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title4",
+      "art-18",
+      "Artículo 18. Identificación de las sedes electrónicas y"
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title6",
+      "art-61",
+      "Artículo 61. Transmisiones de datos."
     ]
   ],
   "identificar": [
@@ -4205,6 +4349,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-26",
       "Artículo 26. Obligaciones específicas con respecto a lo"
+    ],
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-19",
+      "Artículo 19. Clasificación, envasado y etiquetado de bi"
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-176",
+      "Artículo 176. Requisitos de organización interna."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title8",
+      "art-199",
+      "Artículo 199. Diseño y comercialización de productos fi"
     ]
   ],
   "identificadas": [
@@ -4525,6 +4693,42 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-36",
       "Artículo 36. Competencia."
+    ],
+    [
+      "BOE-A-1996-2468",
+      "title3",
+      "art-11",
+      "Artículo 11. Obligaciones."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-86",
+      "Artículo 86. Objeto de la ayuda."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title4",
+      "art-134",
+      "Artículo 134. Numeración y registro de vehículos."
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title1",
+      "art-4-bis",
+      "Artículo 4 bis. Derechos de las personas cuidadoras no "
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-165",
+      "Artículo 165. Selección y evaluación de cargos."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-233",
+      "Artículo 233. Régimen de la información sobre supervisi"
     ]
   ],
   "identidad": [
@@ -5549,6 +5753,42 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-72",
       "Artículo 72. Contratos menores."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-99",
+      "Artículo 99. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-108",
+      "Artículo 108. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-1984-1791",
+      "title1",
+      "art-11",
+      "Art. 11º. Exportación e importación."
+    ],
+    [
+      "BOE-A-1984-2215",
+      "title9",
+      "art-16",
+      "Artículo 16. Comercio exterior."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-62",
+      "Artículo 62. Miembros de los mercados regulados."
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title2",
+      "art-9",
+      "Artículo 9. Actividad."
     ]
   ],
   "idioma": [
@@ -5869,6 +6109,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de circulación sobre la Red Ferrovi"
+    ],
+    [
+      "BOE-A-1984-2215",
+      "title9",
+      "art-16",
+      "Artículo 16. Comercio exterior."
     ]
   ],
   "identico": [
@@ -6159,6 +6411,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-26",
       "Artículo 26. Concursos para la concesión de licencias."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title4",
+      "art-44",
+      "Artículo 44. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2011-13119",
+      "title1",
+      "art-4",
+      "Artículo 4. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title4",
+      "art-23",
+      "Artículo 23. Certificados electrónicos de empleado públ"
     ]
   ],
   "identificativos": [
@@ -6473,6 +6743,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-10",
       "Artículo 10. Naturaleza del Sistema Central de Registro"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title11",
+      "art-353",
+      "Artículo 353. Procedimiento de inscripción en el Regist"
     ]
   ],
   "identificativo": [
@@ -6607,6 +6883,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-20",
       "Artículo 20. Publicidad de los arrendamientos."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-70",
+      "Artículo 70. Cuantificación de la tasa por reserva del "
     ]
   ],
   "ideas": [
@@ -6705,6 +6987,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-123",
       "Artículo 123. Comunicaciones comerciales audiovisuales "
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho de igualdad y cooperación."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-164",
+      "Artículo 164. Política de idoneidad para la selección y"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-165",
+      "Artículo 165. Selección y evaluación de cargos."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title2",
+      "art-20",
+      "Artículo 20"
     ]
   ],
   "identificarse": [
@@ -6899,6 +7205,60 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-15",
       "Artículo 15. Derechos y obligaciones de los participant"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title5",
+      "art-144",
+      "Artículo 144. Acreditación del personal supervisor."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-274",
+      "Artículo 274. Canales de comunicación."
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title1",
+      "art-3",
+      "Artículo 3. Constitución, Estatutos y personalidad jurí"
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title2",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title4",
+      "art-15",
+      "Artículo 15. Sistemas de identificación, firma y verifi"
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title4",
+      "art-18",
+      "Artículo 18. Identificación de las sedes electrónicas y"
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title4",
+      "art-19",
+      "Artículo 19. Identificación mediante sello electrónico "
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title4",
+      "art-24",
+      "Artículo 24. Sistemas de identificación y firma electró"
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title4",
+      "art-26",
+      "Artículo 26. Sistemas de identificación de las personas"
     ]
   ],
   "idoneos": [
@@ -7021,6 +7381,36 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-298",
       "Artículo 298."
+    ],
+    [
+      "BOE-A-1979-23708",
+      "title2",
+      "articulo-trece",
+      "Artículo trece"
+    ],
+    [
+      "BOE-A-1984-2215",
+      "title6",
+      "art-7",
+      "Artículo 7. Condiciones generales de las industrias."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-136",
+      "Artículo 136. Denegación de la autorización."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-156",
+      "Artículo 156. Efectos del incumplimiento de las obligac"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title8",
+      "art-204",
+      "Artículo 204. Evaluación de la idoneidad."
     ]
   ],
   "identica": [
@@ -7407,6 +7797,48 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-38",
       "Artículo 38. Sujetos infractores."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title4",
+      "art-38",
+      "Artículo 38. Organizaciones No Gubernamentales para el "
+    ],
+    [
+      "BOE-A-2003-21052",
+      "title1",
+      "art-5",
+      "Artículo 5. Reconocimiento de la condición de familia n"
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-cuarenta-y-cuatro",
+      "Artículo cuarenta y cuatro"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title5",
+      "art-83",
+      "Artículo 83."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-140",
+      "Artículo 140."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-141",
+      "Artículo 141."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title10",
+      "art-159",
+      "Artículo 159"
     ]
   ],
   "identificada": [
@@ -7577,6 +8009,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title8",
       "art-107",
       "Artículo 107. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title10",
+      "art-53",
+      "Artículo 53. Sanciones accesorias."
     ]
   ],
   "identificativa": [
@@ -7669,6 +8107,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "articulo-trigesimo-cuarto-regulacion-para-la-constancia-regi",
       "Artículo trigésimo cuarto. Regulación para la constanci"
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title4",
+      "art-75",
+      "Artículo 75. Procedimiento."
+    ],
+    [
+      "BOE-A-2026-23267",
+      "title3",
+      "art-13",
+      "Artículo 13. Registro de transacciones de biocidas."
     ]
   ],
   "idoneo": [
@@ -7761,6 +8211,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-20",
       "Artículo 20. Medidas automáticas de corrección."
+    ],
+    [
+      "BOE-A-1979-23708",
+      "title4",
+      "articulo-sesenta-y-tres",
+      "Artículo sesenta y tres"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title8",
+      "art-204",
+      "Artículo 204. Evaluación de la idoneidad."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title8",
+      "art-209",
+      "Artículo 209. Comercialización a minoristas de determin"
     ]
   ],
   "ideologicas": [
@@ -7781,6 +8249,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title12",
       "art-72",
       "Artículo 72. Clases y prescripción de las faltas."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title2",
+      "art-34",
+      "Artículo 34. Derecho a la memoria histórica."
     ]
   ],
   "idae": [
@@ -7983,6 +8457,36 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligación de prominencia de obra audiovisu"
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title3",
+      "art-36",
+      "Artículo 36. Formación y cualificación de profesionales"
+    ],
+    [
+      "BOE-A-1995-24292",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivos de la política."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-180",
+      "Artículo 180. Empresas de servicios de inversión que ac"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title4",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "identifique": [
@@ -8189,6 +8693,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-65",
       "Artículo 65. Romerías, eventos feriados, belenes, cabal"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title4",
+      "art-133",
+      "Artículo 133. Circulación para pruebas, ensayos o trasl"
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title3",
+      "art-13",
+      "Artículo 13. Cribado nutricional."
+    ],
+    [
+      "BOE-A-1995-24292",
+      "title6",
+      "art-41",
+      "Artículo 41. Obligaciones de los fabricantes, importado"
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title4",
+      "art-30",
+      "Artículo 30. Identificación o firma electrónica de las "
     ]
   ],
   "identificable": [
@@ -8251,6 +8779,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-64",
       "Artículo 64. Definiciones."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title3",
+      "art-96",
+      "Artículo 96. Organismos internos acreditados."
     ]
   ],
   "idiomas": [
@@ -8451,6 +8985,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-30",
       "Artículo 30. Medidas organizativas en los centros docen"
+    ],
+    [
+      "BOE-A-2026-23606",
+      "title1",
+      "art-5",
+      "Artículo 5. Oferta y formación impartida en el CIDEAD."
+    ],
+    [
+      "BOE-A-2026-23606",
+      "title1",
+      "art-9",
+      "Artículo 9. La enseñanza de idiomas a distancia."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-69",
+      "Artículo 69. Secciones fronterizas."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title4",
+      "art-85",
+      "Artículo 85. Portal de la Ciudadanía Española en el Ext"
     ]
   ],
   "idea": [
@@ -8465,6 +9023,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos y criterios de actuación."
     ]
   ],
   "identidades": [
@@ -8503,6 +9067,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-58",
       "Artículo 58. Secreto de las comunicaciones."
+    ],
+    [
+      "BOE-A-2021-5032",
+      "title4",
+      "art-24",
+      "Artículo 24. Sistemas de identificación y firma electró"
     ]
   ],
   "identificadores": [
@@ -8711,6 +9281,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-7",
       "Artículo 7. Actuaciones del profesional veterinario ide"
+    ],
+    [
+      "BOE-A-2026-23267",
+      "title3",
+      "art-13",
+      "Artículo 13. Registro de transacciones de biocidas."
     ]
   ],
   "identificables": [
@@ -8791,6 +9367,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-61",
       "Artículo 61. Animales de compañía procedentes de la Uni"
+    ],
+    [
+      "BOE-A-1984-1791",
+      "title1",
+      "art-7",
+      "Art. 7.º Características de los plaguicidas."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title8",
+      "art-200",
+      "Artículo 200. Deber general de información."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-331",
+      "Artículo 331. Requerimiento al presunto responsable de "
     ]
   ],
   "ida": [
@@ -8859,6 +9453,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-302",
       "Artículo 302 (1)."
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-99",
+      "Artículo 99. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-1984-1791",
+      "title1",
+      "art-4",
+      "Art. 4.º Homologación y Registros Oficiales de Plaguici"
+    ],
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-10",
+      "Artículo 10. Inclusión de una sustancia activa en los a"
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title2",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "idoneamente": [
@@ -9103,6 +9721,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-57",
       "Artículo 57. Inscripción en el Registro del servicio de"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
     ]
   ],
   "identifica": [
@@ -9147,6 +9771,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-80",
       "Artículo 80. Forma de presentación de la documentación."
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title5",
+      "art-126",
+      "Artículo 126. Servicios auxiliares."
     ]
   ],
   "identificandose": [
@@ -9243,6 +9879,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title8",
       "art-135",
       "Artículo 135. Oficinas o unidades de supervisión de pro"
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title2",
+      "art-18",
+      "Artículo 18. Prestación económica para cuidados en el e"
+    ],
+    [
+      "BOE-A-2011-5834",
+      "title3",
+      "art-8",
+      "Artículo 8. Consulta e intercambio de información entre"
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title6",
+      "art-140",
+      "Artículo 140."
     ]
   ],
   "ideales": [
@@ -9307,6 +9961,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-1999-16218",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos de cobertura."
     ]
   ],
   "identification": [
@@ -9321,6 +9981,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-15",
       "Artículo 15. Traslado de valores y regla de la prorrata"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title1",
+      "art-15",
+      "Artículo 15. Traslado de valores negociables y regla de"
     ]
   ],
   "identificarla": [
@@ -9373,6 +10039,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-85",
       "Artículo 85. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title10",
+      "art-50",
+      "Artículo 50. Infracciones en materia de seguridad alime"
     ]
   ],
   "idi": [
@@ -9397,6 +10069,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-12",
       "Artículo 12. Garantía de acceso a la interrupción volun"
+    ],
+    [
+      "BOE-A-1985-12978",
+      "title2",
+      "articulo-dieciocho",
+      "Artículo dieciocho."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title2",
+      "art-16",
+      "Artículo 16"
     ]
   ],
   "ideologia": [
@@ -9417,6 +10107,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "articulo-veinte",
       "Artículo veinte"
+    ],
+    [
+      "BOE-A-2002-12756",
+      "title2",
+      "art-9",
+      "Artículo 9. Actividad."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title2",
+      "art-16",
+      "Artículo 16"
     ]
   ],
   "identificarlas": [
@@ -9493,6 +10195,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-24",
       "Artículo 24. Procedimiento para el reconocimiento de la"
+    ],
+    [
+      "BOE-A-1985-12978",
+      "title2",
+      "articulo-trece",
+      "Artículo trece."
     ]
   ],
   "idem": [
@@ -9515,6 +10223,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-335",
       "Artículo 335 (1)."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title2",
+      "art-27",
+      "Artículo 27. Derecho en el ámbito cultural."
     ]
   ],
   "identificadoras": [
@@ -9537,6 +10251,14 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-54",
       "Artículo 54. Mandato-marco."
+    ]
+  ],
+  "ideologicos": [
+    [
+      "BOE-A-1978-31229",
+      "title2",
+      "art-19",
+      "Artículo 19"
     ]
   ]
 };

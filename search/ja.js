@@ -307,6 +307,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title3",
       "art-37",
       "Artículo 37. Grupos y subgrupos de clasificación en los"
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-98",
+      "Artículo 98. Actuaciones subvencionables."
     ]
   ],
   "jazz": [
@@ -423,6 +429,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title3",
       "art-25",
       "Artículo 25. Grupos y subgrupos en la clasificación de "
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-90",
+      "Artículo 90. Actuaciones subvencionables."
     ]
   ],
   "jaen": [
@@ -591,6 +603,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title4",
       "art-201",
       "Artículo 201 (1). Puertos francos de las islas Canarias"
+    ],
+    [
+      "BOE-A-2025-7659",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "jabon": [
@@ -623,6 +641,14 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title6",
       "art-99",
       "Artículo 99. Hecho imponible y cuantías."
+    ]
+  ],
+  "jarras": [
+    [
+      "BOE-A-2025-7659",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas para favorecer el acceso al agua de"
     ]
   ]
 };

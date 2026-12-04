@@ -38,5 +38,13 @@ window.BOE_SEARCH_SHARDS["sp"] = {
       "art-5",
       "Artículo 5. Esfuerzo pesquero."
     ]
+  ],
+  "spas": [
+    [
+      "BOE-A-2013-10580",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
   ]
 };

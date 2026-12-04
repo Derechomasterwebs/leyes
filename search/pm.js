@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["pm"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title4",
+      "art-99",
+      "Artículo 99."
     ]
   ],
   "pm10": [
@@ -79,6 +85,14 @@ window.BOE_SEARCH_SHARDS["pm"] = {
       "title6",
       "art-78",
       "Artículo 78. Importes."
+    ]
+  ],
+  "pmt": [
+    [
+      "BOE-A-2026-23267",
+      "title3",
+      "art-13",
+      "Artículo 13. Registro de transacciones de biocidas."
     ]
   ]
 };

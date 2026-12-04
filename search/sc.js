@@ -326,5 +326,29 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "art-2",
       "Artículo 2. Definiciones."
     ]
+  ],
+  "sco": [
+    [
+      "BOE-A-2018-11841",
+      "title1",
+      "art-5",
+      "Artículo 5. La Delegación del Gobierno para el Plan Nac"
+    ]
+  ],
+  "scb": [
+    [
+      "BOE-A-2026-23384",
+      "title4",
+      "art-88",
+      "Artículo 88. Servicios sociales y programas para person"
+    ]
+  ],
+  "screening": [
+    [
+      "BOE-A-2011-11604",
+      "title11",
+      "art-58",
+      "Artículo 58. Cuantías."
+    ]
   ]
 };

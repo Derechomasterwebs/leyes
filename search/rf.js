@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["rf"] = {
       "art-146",
       "Artículo 146. Catálogo de acontecimientos de interés ge"
     ]
+  ],
+  "rfig": [
+    [
+      "BOE-A-2014-7656",
+      "title3",
+      "art-21",
+      "Artículo 21. Obligaciones de los administradores de la "
+    ]
   ]
 };

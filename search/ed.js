@@ -895,6 +895,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-23",
       "Artículo 23. Obras del arrendatario."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title6",
+      "art-158",
+      "Artículo 158. Urbanismo."
     ]
   ],
   "edad": [
@@ -1979,6 +1985,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-24",
       "Artículo 24. Anuncios de cobranza."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title5",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title5",
+      "art-73",
+      "Artículo 73."
     ]
   ],
   "edicto": [
@@ -5681,6 +5699,48 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-7-bis",
       "Artículo 7 bis. Principios generales para la publicidad"
+    ],
+    [
+      "BOE-A-1985-12978",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
+    ],
+    [
+      "BOE-A-1985-12978",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-1985-12978",
+      "title1",
+      "articulo-octavo",
+      "Artículo octavo."
+    ],
+    [
+      "BOE-A-1985-12978",
+      "title3",
+      "articulo-treinta-y-uno",
+      "Artículo treinta y uno."
+    ],
+    [
+      "BOE-A-1985-12978",
+      "title5",
+      "articulo-cincuenta-y-siete",
+      "Artículo cincuenta y siete."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title2",
+      "art-21",
+      "Artículo 21. Derechos en el ámbito de la educación."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title6",
+      "art-133",
+      "Artículo 133. Educación."
     ]
   ],
   "education": [
@@ -7475,6 +7535,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-29",
       "Artículo 29. Acceso con animales de compañía a medios d"
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title5",
+      "art-88",
+      "Artículo 88. Medios materiales."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title6",
+      "art-143",
+      "Artículo 143. Vivienda."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, régimen jurídico y ámbito territori"
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuaciones objeto de subvención y líneas d"
     ]
   ],
   "edades": [
@@ -7561,6 +7645,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title11",
       "art-158",
       "Artículo 158. Infracciones graves."
+    ],
+    [
+      "BOE-A-1985-12978",
+      "title2",
+      "articulo-veinticuatro",
+      "Artículo veinticuatro."
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos sobre técnicas culinarias aplica"
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title8",
+      "art-38",
+      "Artículo 38. Observatorio de la Nutrición y de Estudio "
     ]
   ],
   "edificio": [
@@ -7815,6 +7917,102 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-24",
       "Artículo 24. Arrendatarios con discapacidad."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title2",
+      "art-23",
+      "Artículo 23. Objeto de la ayuda."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title2",
+      "art-24",
+      "Artículo 24. Requisitos de las viviendas."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title2",
+      "art-30",
+      "Artículo 30. Pago de la ayuda."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title2",
+      "art-57",
+      "Artículo 57. Pago de la ayuda."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title2",
+      "art-67",
+      "Artículo 67. Pago de la ayuda."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-97",
+      "Artículo 97. Requisitos de los edificios, incluidas viv"
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-98",
+      "Artículo 98. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-99",
+      "Artículo 99. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-107",
+      "Artículo 107. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-108",
+      "Artículo 108. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-113",
+      "Artículo 113. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-114",
+      "Artículo 114. Régimen jurídico y carácter adicional de "
+    ],
+    [
+      "BOE-A-2011-5834",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-5834",
+      "title3",
+      "art-5",
+      "Artículo 5. Obligaciones y facultades de los operadores"
+    ],
+    [
+      "BOE-A-2011-5834",
+      "title3",
+      "art-6",
+      "Artículo 6. Adaptación de instalaciones existentes y re"
+    ],
+    [
+      "BOE-A-2011-5834",
+      "title3",
+      "art-10",
+      "Artículo 10. Ejecución del proyecto técnico."
     ]
   ],
   "edificados": [
@@ -8035,6 +8233,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-190",
       "Artículo 190."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title2",
+      "art-83",
+      "Artículo 83. Cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title4",
+      "art-141",
+      "Artículo 141. Personas beneficiarias."
     ]
   ],
   "edificaciones": [
@@ -8607,6 +8817,60 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-25",
       "Artículo 25. Grupos y subgrupos en la clasificación de "
+    ],
+    [
+      "BOE-A-1984-1791",
+      "title1",
+      "art-6",
+      "Art. 6.º Requisitos de los establecimientos de fabricac"
+    ],
+    [
+      "BOE-A-2011-5834",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-regulador-de-las-in",
+      "Artículo único. Aprobación del Reglamento regulador de "
+    ],
+    [
+      "BOE-A-2011-5834",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-5834",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-5834",
+      "title3",
+      "art-4",
+      "Artículo 4. Normativa técnica aplicable."
+    ],
+    [
+      "BOE-A-2011-5834",
+      "title3",
+      "art-8",
+      "Artículo 8. Consulta e intercambio de información entre"
+    ],
+    [
+      "BOE-A-2011-5834",
+      "title3",
+      "art-9",
+      "Artículo 9. Proyecto técnico."
+    ],
+    [
+      "BOE-A-2011-5834",
+      "title3",
+      "art-13",
+      "Artículo 13. Conservación de la ICT e inspección técnic"
+    ],
+    [
+      "BOE-A-2011-5834",
+      "title3",
+      "art-14",
+      "Artículo 14. Hogar digital."
     ]
   ],
   "edificables": [
@@ -8711,6 +8975,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-212",
       "Artículo 212."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title2",
+      "art-83",
+      "Artículo 83. Cuantía de la ayuda."
     ]
   ],
   "editores": [
@@ -8889,6 +9159,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-137",
       "Artículo 137. Límite cuantitativo a la emisión de comun"
+    ],
+    [
+      "BOE-A-2018-11841",
+      "title1",
+      "art-12",
+      "Artículo 12. Secretaría General Técnica."
     ]
   ],
   "editor": [
@@ -8991,6 +9267,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-73",
       "Artículo 73. Prestación del servicio público de comunic"
+    ],
+    [
+      "BOE-A-1996-2468",
+      "title3",
+      "art-11",
+      "Artículo 11. Obligaciones."
+    ],
+    [
+      "BOE-A-2018-11841",
+      "title1",
+      "art-12",
+      "Artículo 12. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2026-23606",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del CIDEAD."
     ]
   ],
   "ediciones": [
@@ -9023,6 +9317,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-27",
       "Artículo 27. Devolución de gastos y concesión de ayudas"
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title5",
+      "art-95",
+      "Artículo 95. Estrategia de información y asesoramiento."
     ]
   ],
   "edictal": [
@@ -9117,6 +9417,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-80",
       "Artículo 80."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title2",
+      "art-83",
+      "Artículo 83. Cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-87",
+      "Artículo 87. Delimitación de las áreas de regeneración "
     ]
   ],
   "editoras": [
@@ -9327,6 +9639,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-5",
       "Artículo 5. Información previa al consentimiento en los"
+    ],
+    [
+      "BOE-A-1996-2468",
+      "title3",
+      "art-11",
+      "Artículo 11. Obligaciones."
     ]
   ],
   "edafologicas": [
@@ -9361,6 +9679,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-119",
       "Artículo 119."
+    ],
+    [
+      "BOE-A-1996-2468",
+      "title3",
+      "art-11",
+      "Artículo 11. Obligaciones."
     ]
   ],
   "educador": [
@@ -9401,6 +9725,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-10",
       "Artículo 10. Alfabetización mediática."
+    ],
+    [
+      "BOE-A-1979-23708",
+      "title4",
+      "articulo-sesenta-y-dos",
+      "Artículo sesenta y dos"
+    ],
+    [
+      "BOE-A-1979-23708",
+      "title4",
+      "articulo-sesenta-y-nueve",
+      "Artículo sesenta y nueve"
     ]
   ],
   "ede": [
@@ -9417,6 +9753,48 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-41",
       "Artículo 41. Exención por reinversión en vivienda habit"
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, régimen jurídico y ámbito territori"
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos del Plan."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuaciones objeto de subvención y líneas d"
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title1",
+      "art-7",
+      "Artículo 7. Distribución de la financiación entre las l"
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title1",
+      "art-10",
+      "Artículo 10. Agentes y gestores de la rehabilitación."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-95",
+      "Artículo 95. Objeto de la ayuda."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title6",
+      "art-157",
+      "Artículo 157. Documentación justificativa de las actuac"
     ]
   ],
   "editen": [
@@ -9711,6 +10089,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-87",
       "Artículo 87."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-102",
+      "Artículo 102. Abono de la ayuda."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-111",
+      "Artículo 111. Abono de las ayudas."
     ]
   ],
   "educar": [
@@ -9731,6 +10121,26 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-24",
       "Artículo 24. Obligaciones generales con respecto a los "
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title2",
+      "art-17",
+      "Artículo 17. Derecho a la igualdad entre mujeres y homb"
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title2",
+      "art-21",
+      "Artículo 21. Derechos en el ámbito de la educación."
+    ]
+  ],
+  "edu": [
+    [
+      "BOE-A-2026-23606",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ]
 };

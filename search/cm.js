@@ -13,6 +13,12 @@ window.BOE_SEARCH_SHARDS["cm"] = {
       "title2",
       "art-8",
       "Artículo 8. Estudios adicionales sobre aditivos."
+    ],
+    [
+      "BOE-A-2026-23267",
+      "title3",
+      "art-13",
+      "Artículo 13. Registro de transacciones de biocidas."
     ]
   ],
   "cmh": [
@@ -49,6 +55,14 @@ window.BOE_SEARCH_SHARDS["cm"] = {
       "title2",
       "art-8",
       "Artículo 8. Medidas de control y erradicación."
+    ]
+  ],
+  "cmt": [
+    [
+      "BOE-A-2021-4630",
+      "title4",
+      "art-15",
+      "Artículo 15. Régimen de recursos humanos."
     ]
   ]
 };

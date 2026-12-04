@@ -66,5 +66,29 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "art-157",
       "Artículo 157. Infracciones muy graves."
     ]
+  ],
+  "xenofobas": [
+    [
+      "BOE-A-2018-15138",
+      "title2",
+      "art-37",
+      "Artículo 37. Principios rectores."
+    ]
+  ],
+  "xerostomia": [
+    [
+      "BOE-A-2026-23265",
+      "title3",
+      "art-18",
+      "Artículo 18. Menús especiales y necesidades nutricional"
+    ]
+  ],
+  "xerigrafiadas": [
+    [
+      "BOE-A-1988-8678",
+      "title5",
+      "art-66",
+      "Artículo 66."
+    ]
   ]
 };

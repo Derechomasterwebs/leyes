@@ -73,6 +73,12 @@ window.BOE_SEARCH_SHARDS["oy"] = {
       "title2",
       "articulo-veintisiete",
       "Artículo veintisiete"
+    ],
+    [
+      "BOE-A-1988-8678",
+      "title5",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "oyente": [

@@ -1,9 +1,9 @@
 // Notificaciones de cambios normativos (últimos 30 días y vacatio legis próxima).
 window.BOE_NOVEDADES_30D = {
-  "generado": "2026-12-04T22:47:31.383990+00:00",
+  "generado": "2026-12-04T23:21:55.563237+00:00",
   "desde": "2026-11-04",
   "hasta": "2026-12-04",
-  "total": 72,
+  "total": 77,
   "items": [
     {
       "idBoe": "BOE-A-2026-24928",
@@ -292,6 +292,18 @@ window.BOE_NOVEDADES_30D = {
       "modificados": 0,
       "cambios": [],
       "indiceScript": "leyes/BOE-A-2006-20764/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2006-17498",
+      "titulo": "Real Decreto 1146/2006, de 6 de octubre, por el que se regula la relación laboral especial de residencia para la formación de especialistas en Ciencias de la Salud.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-01",
+      "totalArticulos": 17,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2006-17498/indice.js"
     },
     {
       "idBoe": "BOE-A-2005-6970",
@@ -2382,6 +2394,79 @@ window.BOE_NOVEDADES_30D = {
       "indiceScript": "leyes/BOE-A-2026-23759/indice.js"
     },
     {
+      "idBoe": "BOE-A-2026-23606",
+      "titulo": "Real Decreto 956/2026, de 4 de noviembre, por el que se regula la estructura y funcionamiento del Centro para la Innovación y el Desarrollo de la Educación a Distancia.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-11",
+      "totalArticulos": 11,
+      "modificados": 11,
+      "cambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-23606 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-23606 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones del CIDEAD.",
+          "nota": "Ref. BOE-A-2026-23606 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Dirección del CIDEAD.",
+          "nota": "Ref. BOE-A-2026-23606 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Oferta y formación impartida en el CIDEAD.",
+          "nota": "Ref. BOE-A-2026-23606 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Centro Integrado de Enseñanzas Regladas a Distancia.",
+          "nota": "Ref. BOE-A-2026-23606 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Órganos unipersonales en el CIERD.",
+          "nota": "Ref. BOE-A-2026-23606 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Órganos colegiados en el CIERD.",
+          "nota": "Ref. BOE-A-2026-23606 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. La enseñanza de idiomas a distancia.",
+          "nota": "Ref. BOE-A-2026-23606 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Entorno virtual de aprendizaje.",
+          "nota": "Ref. BOE-A-2026-23606 (vigencia 2026-11-12)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-23606/indice.js"
+    },
+    {
       "idBoe": "BOE-A-2026-23604",
       "titulo": "Real Decreto-ley 35/2026, de 10 de noviembre, de medidas urgentes para el reconocimiento y protección a las familias monoparentales y otras medidas de apoyo a familias.",
       "rango": "Real Decreto-ley",
@@ -2466,6 +2551,225 @@ window.BOE_NOVEDADES_30D = {
         }
       ],
       "indiceScript": "leyes/BOE-A-2026-23603/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-23384",
+      "titulo": "Real Decreto 954/2026, de 4 de noviembre, por el que se aprueba el Reglamento de desarrollo de la Ley 40/2006, de 14 de diciembre, del Estatuto de la ciudadanía española en el exterior.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-09",
+      "totalArticulos": 106,
+      "modificados": 106,
+      "cambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento-de-desarrollo-de-la",
+          "titulo": "Artículo único. Aprobación del Reglamento de desarrollo de la Ley 40/2006, de 14 de diciembre, del Estatuto de la ciudadanía española en el exterior.",
+          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y finalidad.",
+          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito subjetivo.",
+          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Igualdad de género y respeto a la diversidad.",
+          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Actuaciones a favor de las víctimas españolas de violencia contra las mujeres residentes en el exterior y en el retorno.",
+          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Concepto de retorno.",
+          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Definición de persona española retornada.",
+          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Acreditación de la condición de persona española retornada.",
+          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Contenido del certificado de persona española retornada.",
+          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Procedimiento para la expedición del certificado de persona española retornada.",
+          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-23384/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-23267",
+      "titulo": "Real Decreto 952/2026, de 4 de noviembre, por el que se regula el registro y las condiciones de autorización, fabricación, comercialización y uso de biocidas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-06",
+      "totalArticulos": 27,
+      "modificados": 27,
+      "cambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-23267 (vigencia 2027-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2026-23267 (vigencia 2027-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Autoridades competentes.",
+          "nota": "Ref. BOE-A-2026-23267 (vigencia 2027-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Registro Oficial de Biocidas.",
+          "nota": "Ref. BOE-A-2026-23267 (vigencia 2027-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Comunicaciones en materia de registro.",
+          "nota": "Ref. BOE-A-2026-23267 (vigencia 2027-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Comercialización y uso de biocidas.",
+          "nota": "Ref. BOE-A-2026-23267 (vigencia 2027-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Registro Oficial de Establecimientos y Servicios Biocidas (ROESB).",
+          "nota": "Ref. BOE-A-2026-23267 (vigencia 2027-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Condiciones para la fabricación y el almacenamiento de biocidas.",
+          "nota": "Ref. BOE-A-2026-23267 (vigencia 2027-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Condiciones para la comercialización de biocidas.",
+          "nota": "Ref. BOE-A-2026-23267 (vigencia 2027-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Etiquetado.",
+          "nota": "Ref. BOE-A-2026-23267 (vigencia 2027-07-01)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-23267/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-23265",
+      "titulo": "Real Decreto 950/2026, de 4 de noviembre, por el que se establecen criterios para el fomento de una alimentación saludable y sostenible en centros de titularidad pública y en centros para personas en situación de dependencia o personas con necesidades especiales de titularidad privada.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-06",
+      "totalArticulos": 23,
+      "modificados": 23,
+      "cambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-23265 (vigencia 2027-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-23265 (vigencia 2027-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2026-23265 (vigencia 2027-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Requisitos de calidad nutricional y de sostenibilidad para la contratación, adquisición y oferta de alimentos y bebidas.",
+          "nota": "Ref. BOE-A-2026-23265 (vigencia 2027-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Requisitos y criterios generales de calidad nutricional para la oferta de alimentos y bebidas en cafeterías y comedores para profesionales, personas visitantes o población general.",
+          "nota": "Ref. BOE-A-2026-23265 (vigencia 2027-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Requisitos de los menús infantiles.",
+          "nota": "Ref. BOE-A-2026-23265 (vigencia 2027-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Requisitos de programación para los establecimientos que ofrezcan una única comida principal.",
+          "nota": "Ref. BOE-A-2026-23265 (vigencia 2027-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Requisitos de programación de los menús para los establecimientos que ofrezcan régimen de pensión completa.",
+          "nota": "Ref. BOE-A-2026-23265 (vigencia 2027-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Requisitos sobre técnicas culinarias aplicadas a la oferta alimentaria.",
+          "nota": "Ref. BOE-A-2026-23265 (vigencia 2027-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Medidas sobre instalaciones y organización del servicio de restauración.",
+          "nota": "Ref. BOE-A-2026-23265 (vigencia 2027-11-06)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-23265/indice.js"
     },
     {
       "idBoe": "BOE-A-2026-23177",

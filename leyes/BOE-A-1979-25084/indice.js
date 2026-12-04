@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-1979-25084 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-1979-25084"] = {
+  "idBoe": "BOE-A-1979-25084",
+  "titulo": "Ley 27/1979, de 19 de octubre, por la que se regula la composición de la Comisión Provincial de Urbanismo de Barcelona.",
+  "rango": "Ley",
+  "ambito": "Estatal",
+  "fechaDisposicion": "19791019",
+  "fechaPublicacion": "19791024",
+  "fechaVigencia": "19791025",
+  "fechaActualizacionBoe": "20261112T091831Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/l/1979/10/19/27",
+  "actualizadoLocal": "2026-12-04",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "articulo-primero",
+      "titulo": "Artículo primero.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-1979-25084/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-segundo",
+      "titulo": "Artículo segundo.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-1979-25084/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-tercero",
+      "titulo": "Artículo tercero.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-1979-25084/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-cuarto",
+      "titulo": "Artículo cuarto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-1979-25084/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-quinto",
+      "titulo": "Artículo quinto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-1979-25084/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-sexto",
+      "titulo": "Artículo sexto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-1979-25084/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

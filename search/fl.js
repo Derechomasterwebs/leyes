@@ -385,6 +385,30 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-119",
       "Artículo 119."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-29",
+      "Artículo 29. Funciones del sistema de mantenimiento de "
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title5",
+      "art-52",
+      "Artículo 52. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2022-22689",
+      "title3",
+      "art-12",
+      "Artículo 12. Sistema de monitorización y seguimiento."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-setenta-y-cuatro",
+      "Artículo setenta y cuatro"
     ]
   ],
   "flotante": [
@@ -655,6 +679,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title6",
       "art-398",
       "Artículo 398."
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title9",
+      "art-46",
+      "Artículo 46. Restricciones a la navegación en las aguas"
     ]
   ],
   "flote": [
@@ -1037,6 +1073,36 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "articulo-diecinueve",
       "Artículo diecinueve"
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos y criterios de actuación."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title2",
+      "art-6",
+      "Artículo 6. Planificación."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title2",
+      "art-22",
+      "Artículo 22. Recursos del FEDES, F.C.P.J."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title3",
+      "art-30",
+      "Artículo 30. La Conferencia Sectorial de Cooperación pa"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-72",
+      "Artículo 72. Régimen de seguridad aplicable a la presta"
     ]
   ],
   "flexibilizar": [
@@ -1305,6 +1371,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-85",
       "Artículo 85. De la administración del dominio público r"
+    ],
+    [
+      "BOE-A-1986-10499",
+      "title2",
+      "articulo-siete",
+      "Artículo siete"
     ]
   ],
   "flexible": [
@@ -1523,6 +1595,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-33",
       "Artículo 33. Sistema de formación en el trabajo."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title2",
+      "art-10",
+      "Artículo 10. Instrumentos y modalidades."
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "flora": [
@@ -1645,6 +1729,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-32",
       "Artículo 32. Condiciones específicas."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title6",
+      "art-153",
+      "Artículo 153. Medio ambiente."
     ]
   ],
   "flagrante": [
@@ -1743,6 +1833,42 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "articulo-cincuenta-y-seis",
       "Artículo cincuenta y seis"
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title3",
+      "art-40",
+      "Artículo 40. Estatuto de los diputados."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title3",
+      "art-51",
+      "Artículo 51. Composición."
+    ],
+    [
+      "BOE-A-1982-634",
+      "title3",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-noventa",
+      "Artículo noventa"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title2",
+      "art-18",
+      "Artículo 18"
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title4",
+      "art-71",
+      "Artículo 71"
     ]
   ],
   "fluvial": [
@@ -1841,6 +1967,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-1982-634",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1978-31229",
+      "title9",
+      "art-148",
+      "Artículo 148"
     ]
   ],
   "flujo": [
@@ -1987,6 +2125,30 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-17",
       "Artículo 17. La Comisión Intersectorial."
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-45",
+      "Artículo 45. Requisitos de organización y funcionamient"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title6",
+      "art-182",
+      "Artículo 182. Clases de proveedores de suministro de da"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title6",
+      "art-185",
+      "Artículo 185. Requisitos de difusión, comunicación y tr"
+    ],
+    [
+      "BOE-A-1987-17803",
+      "title4",
+      "art-99",
+      "Artículo 99."
     ]
   ],
   "fluviales": [
@@ -2043,6 +2205,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-9",
       "Artículo 9. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1982-634",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "fletamento": [
@@ -2131,6 +2305,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-16",
       "Artículo 16. Requisitos técnicos de las instalaciones q"
+    ],
+    [
+      "BOE-A-2011-11604",
+      "title11",
+      "art-58",
+      "Artículo 58. Cuantías."
+    ],
+    [
+      "BOE-A-1982-634",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "fletamiento": [
@@ -2167,6 +2353,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title7",
       "art-86",
       "Artículo 86. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2023-7410",
+      "title9",
+      "art-43",
+      "Artículo 43. Fondeo e interrupción de la navegación de "
     ]
   ],
   "flete": [
@@ -2493,6 +2685,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title6",
       "art-70",
       "Artículo 70. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2026-8872",
+      "title3",
+      "art-97",
+      "Artículo 97. Requisitos de los edificios, incluidas viv"
+    ],
+    [
+      "BOE-A-2006-21990",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-23384",
+      "title5",
+      "art-102",
+      "Artículo 102. Atracción del talento científico, técnico"
     ]
   ],
   "fluye": [
@@ -2565,6 +2775,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-33",
       "Artículo 33. Carriles reservados a determinados vehícul"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title2",
+      "art-44",
+      "Artículo 44. Realización de las pruebas analíticas para"
     ]
   ],
   "flexibilizarse": [
@@ -2847,6 +3063,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-96",
       "Artículo 96. Deber general de información al tomador de"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title9",
+      "art-261",
+      "Artículo 261. Directrices sobre fondos propios adiciona"
     ]
   ],
   "fluctuacion": [
@@ -2867,6 +3089,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-11",
       "Artículo 11. Servicio de acceso a internet de banda anc"
+    ],
+    [
+      "BOE-A-2023-7053",
+      "title4",
+      "art-48",
+      "Artículo 48. Mecanismos de gestión de volatilidad."
     ]
   ],
   "flexibilizaciones": [
@@ -3145,6 +3373,28 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-5",
       "Artículo 5. Deber de inscripción."
+    ]
+  ],
+  "fletador": [
+    [
+      "BOE-A-2023-7410",
+      "title3",
+      "art-15",
+      "Artículo 15. Régimen de despacho simplificado."
+    ]
+  ],
+  "fluidificantes": [
+    [
+      "BOE-A-1984-1791",
+      "title1",
+      "art-2",
+      "Art. 2.º Definiciones."
+    ],
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

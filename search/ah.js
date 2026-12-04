@@ -1149,6 +1149,12 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title2",
       "art-21",
       "Artículo 21. Comprobación y control."
+    ],
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-ciento-veinticuatro",
+      "Artículo ciento veinticuatro"
     ]
   ],
   "ahorradores": [
@@ -1179,6 +1185,18 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title3",
       "art-3",
       "Artículo 3. Formas de presentación, conservación y prep"
+    ],
+    [
+      "BOE-A-2025-7659",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-23265",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ahogo": [
@@ -1187,6 +1205,14 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title3",
       "art-27",
       "Artículo 27. Prohibiciones específicas respecto de los "
+    ]
+  ],
+  "ahogamientos": [
+    [
+      "BOE-A-2013-10580",
+      "title1",
+      "art-14",
+      "Artículo 14. Información al público."
     ]
   ]
 };

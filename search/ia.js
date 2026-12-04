@@ -44,5 +44,19 @@ window.BOE_SEARCH_SHARDS["ia"] = {
       "art-12",
       "Artículo 12. Tarifa autonómica del IRPF: Determinación "
     ]
+  ],
+  "iat": [
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-80",
+      "Artículo 80. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-88",
+      "Artículo 88. Cesión de rendimientos recaudatorios del I"
+    ]
   ]
 };

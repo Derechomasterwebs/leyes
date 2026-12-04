@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["iu"] = {
       "art-124",
       "Artículo 124. Normas de organización, funcionamiento y "
     ]
+  ],
+  "iupac": [
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-8",
+      "Artículo 8. Requisitos para la autorización y registro."
+    ]
   ]
 };

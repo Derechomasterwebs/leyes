@@ -28,5 +28,13 @@ window.BOE_SEARCH_SHARDS["tf"] = {
       "art-42",
       "Artículo 42. Sanciones y contramedidas financieras inte"
     ]
+  ],
+  "tfts": [
+    [
+      "BOE-A-2006-22865",
+      "title6",
+      "art-70",
+      "Artículo 70. Cuantificación de la tasa por reserva del "
+    ]
   ]
 };

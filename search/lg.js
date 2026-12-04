@@ -73,6 +73,12 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title1",
       "art-19",
       "Artículo 19. Ministerio de Igualdad."
+    ],
+    [
+      "BOE-A-2023-4512",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos y criterios de actuación."
     ]
   ],
   "lgtbifobia": [

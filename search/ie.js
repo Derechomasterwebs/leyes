@@ -37,6 +37,24 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title5",
       "art-24",
       "Artículo 24. El control interno de las entidades de ges"
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title3",
+      "art-97",
+      "Artículo 97. Solicitud de notificación."
+    ],
+    [
+      "BOE-A-2020-13115",
+      "title3",
+      "art-104",
+      "Artículo 104. Organismos designados."
+    ],
+    [
+      "BOE-A-2013-10580",
+      "title1",
+      "art-9",
+      "Artículo 9. Laboratorios y métodos de análisis."
     ]
   ],
   "iet": [

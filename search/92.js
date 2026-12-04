@@ -41,6 +41,12 @@ window.BOE_SEARCH_SHARDS["92"] = {
       "title5",
       "art-58",
       "Artículo 58. Adquisición de acciones y participaciones "
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title5",
+      "art-58",
+      "Artículo 58. Fondo de Ayuda al Desarrollo."
     ]
   ],
   "921p": [

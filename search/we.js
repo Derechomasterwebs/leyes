@@ -916,5 +916,13 @@ window.BOE_SEARCH_SHARDS["we"] = {
       "art-3",
       "Artículo 3. Ámbito de aplicación."
     ]
+  ],
+  "western": [
+    [
+      "BOE-A-2011-11604",
+      "title11",
+      "art-58",
+      "Artículo 58. Cuantías."
+    ]
   ]
 };

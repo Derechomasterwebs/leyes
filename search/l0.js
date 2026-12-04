@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["l0"] = {
       "articulo-octavo-creacion-de-la-entidad-publica-empresarial-e",
       "Artículo octavo. Creación de la entidad pública empresa"
     ]
+  ],
+  "l00": [
+    [
+      "BOE-A-1985-11672",
+      "title2",
+      "articulo-sesenta-y-cuatro",
+      "Artículo sesenta y cuatro"
+    ]
   ]
 };

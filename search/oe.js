@@ -39,6 +39,18 @@ window.BOE_SEARCH_SHARDS["oe"] = {
       "title2",
       "art-10",
       "Artículo 10. Censos por caladero y modalidad."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito espacial."
+    ],
+    [
+      "BOE-A-2018-15138",
+      "title4",
+      "art-65",
+      "Artículo 65. Islas y territorios insulares."
     ]
   ],
   "oepm": [
@@ -53,6 +65,14 @@ window.BOE_SEARCH_SHARDS["oe"] = {
       "title1",
       "art-9",
       "Artículo 9. Subsecretaría de Industria y Turismo."
+    ]
+  ],
+  "oece": [
+    [
+      "BOE-A-2023-4512",
+      "title2",
+      "art-8",
+      "Artículo 8. Evaluación."
     ]
   ]
 };

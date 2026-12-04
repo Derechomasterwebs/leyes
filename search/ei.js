@@ -408,5 +408,21 @@ window.BOE_SEARCH_SHARDS["ei"] = {
       "art-7",
       "Artículo 7. Ampliación de la plantilla orgánica del Min"
     ]
+  ],
+  "einecs": [
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-8",
+      "Artículo 8. Requisitos para la autorización y registro."
+    ]
+  ],
+  "eidas": [
+    [
+      "BOE-A-2021-5032",
+      "title4",
+      "art-34",
+      "Artículo 34. Acreditación de la representación mediante"
+    ]
   ]
 };

@@ -101,6 +101,18 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title3",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-1982-634",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1982-634",
+      "title5",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "overa": [
@@ -136,6 +148,20 @@ window.BOE_SEARCH_SHARDS["ov"] = {
   "ovocitos": [
     [
       "BOE-A-2003-8510",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "ovoproductos": [
+    [
+      "BOE-A-2002-19923",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-23265",
       "title1",
       "art-3",
       "Artículo 3. Definiciones."

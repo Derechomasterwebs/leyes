@@ -43,6 +43,12 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title1",
       "art-2",
       "Artículo 2. Actualización de las entregas a cuenta de l"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-86",
+      "Artículo 86. Participación de los municipios en los tri"
     ]
   ],
   "942n": [
@@ -63,6 +69,12 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title2",
       "art-32",
       "Artículo 32. Subvención directa a favor de la ciudad de"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-106",
+      "Artículo 106. Financiación de instituciones del Municip"
     ]
   ],
   "941m": [
@@ -83,6 +95,38 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title1",
       "art-1",
       "Artículo 1. Actualización de entregas a cuenta de Comun"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-108",
+      "Artículo 108. Entregas a cuenta del Fondo de Suficienci"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-109",
+      "Artículo 109. Liquidación definitiva del Fondo de Sufic"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-110",
+      "Artículo 110. Garantía de financiación de los servicios"
+    ]
+  ],
+  "941o": [
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-113",
+      "Artículo 113. Dotación Complementaria para la Financiac"
+    ],
+    [
+      "BOE-A-2006-22865",
+      "title7",
+      "art-114",
+      "Artículo 114. Dotación de Compensación de Insularidad."
     ]
   ]
 };
