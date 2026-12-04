@@ -2,12 +2,12 @@
 """
 Paso 1: Sincronizador por lotes (máx. 50 normas por ejecución) de TODO el texto
 consolidado del BOE salvo normas con > 10 años derogadas.
+Genera cada índice de norma en leyes/{idBoe}/indice.js (cero JSON).
 """
 
 from __future__ import annotations
 
 import argparse
-import json
 import sys
 import time
 from pathlib import Path
@@ -19,7 +19,6 @@ LOTE_MAXIMO = 50
 
 
 def normalizar_item_catalogo_boe(item: dict) -> dict | None:
-    """Extrae campos normalizados de un elemento del listado de la API del BOE."""
     id_boe = (
         item.get("identificador")
         or item.get("id")
@@ -53,11 +52,9 @@ def normalizar_item_catalogo_boe(item: dict) -> dict | None:
 
 
 def es_excluida_por_derogacion_antigua(meta: dict, ref_dt) -> bool:
-    """True si lleva más de 10 años derogada."""
     f_der = meta.get("fechaDerogacion", "")
     if f_der and core.hace_mas_de_10_anos(f_der, ref_dt):
         return True
-    # Si está derogada/agotada y no hay fecha_derogacion explícita, usamos fecha_actualizacion
     if meta.get("estatusDerogacion") == "S" or meta.get("vigenciaAgotada") == "S":
         f_act = meta.get("fechaActualizacionBoe", "")
         if f_act and core.hace_mas_de_10_anos(f_act, ref_dt):
@@ -74,20 +71,20 @@ def procesar_norma(meta_remota: dict, prev_local: dict | None, fecha_hoy: str, h
     articulos, proxima_vigencia = core.parsear_norma_xml_completa(xml_str, hoy_aaaammdd)
 
     if not articulos:
-        # Algunas disposiciones consolidadas no tienen artículos numerados (ej. órdenes/anexos)
-        # Guardamos igualmente metadato para no reintentarlas en bucle infinito
         registro = dict(meta_remota)
         registro.update({
             "actualizadoLocal": fecha_hoy,
             "totalArticulos": 0,
             "sinArticulado": True,
             "historialCompleto": True,
+            "remisionesPendientes": False,
         })
         return registro
 
     indice_articulos: list[dict] = []
     modificados = 0
     con_historial = 0
+    detalles_cambios: list[dict] = []
 
     for art in articulos:
         nombre_md = f"{art['slug']}.md"
@@ -101,6 +98,13 @@ def procesar_norma(meta_remota: dict, prev_local: dict | None, fecha_hoy: str, h
         )
         if cambio:
             modificados += 1
+            if len(detalles_cambios) < 25:
+                detalles_cambios.append({
+                    "slug": art["slug"],
+                    "titulo": art["titulo"],
+                    "nota": art["notaMod"],
+                    "derogado": art["derogado"],
+                })
         if tiene_hist:
             con_historial += 1
 
@@ -116,7 +120,6 @@ def procesar_norma(meta_remota: dict, prev_local: dict | None, fecha_hoy: str, h
             "derogado": art["derogado"],
         })
 
-    # Marcar como derogados los artículos que existían en disco y desaparecieron del XML
     slugs_actuales = {a["slug"] for a in articulos}
     for ruta_md in sorted(carpeta_norma.glob("*.md")):
         slug = ruta_md.stem
@@ -162,27 +165,33 @@ def procesar_norma(meta_remota: dict, prev_local: dict | None, fecha_hoy: str, h
         "proximaVigenciaBoe": proxima_vigencia,
         "articulos": indice_articulos,
     }
-    (carpeta_norma / "indice.json").write_text(
-        json.dumps(indice_norma, ensure_ascii=False, indent=2) + "\n",
-        encoding="utf-8",
+    core.escribir_js_global(
+        carpeta_norma / "indice.js",
+        f'window.BOE_INDICES["{id_boe}"]',
+        indice_norma,
+        f"Índice de artículos de {id_boe}.",
     )
 
     registro = dict(meta_remota)
     registro.update({
+        "indiceScript": f"leyes/{id_boe}/indice.js",
         "actualizadoLocal": fecha_hoy,
+        "esNuevaAlta": prev_local is None,
         "totalArticulos": len(indice_articulos),
         "articulosConHistorial": con_historial,
         "modificadosUltimaPasada": modificados,
+        "ultimosCambios": detalles_cambios,
         "proximaVigenciaBoe": proxima_vigencia,
         "historialCompleto": True,
+        "remisionesPendientes": True,
     })
     return registro
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Sincronizador por lotes de legislación BOE")
-    parser.add_argument("--limite", type=int, default=LOTE_MAXIMO, help="Máximo de normas por ejecución")
-    parser.add_argument("--solo-comprobar", action="store_true", help="Solo comprueba si hay pendientes")
+    parser.add_argument("--limite", type=int, default=LOTE_MAXIMO)
+    parser.add_argument("--solo-comprobar", action="store_true")
     args = parser.parse_args()
 
     ahora = core.ahora_utc()
@@ -214,19 +223,17 @@ def main() -> int:
             pendientes.append(meta)
             continue
 
-        # Actualizamos metadatos ligeros del catálogo aunque no cambie el texto
         prev["estatusDerogacion"] = meta["estatusDerogacion"]
         prev["fechaDerogacion"] = meta["fechaDerogacion"]
         prev["vigenciaAgotada"] = meta["vigenciaAgotada"]
 
         vence_vacatio = bool(prev.get("proximaVigenciaBoe") and prev["proximaVigenciaBoe"] <= hoy_aaaammdd)
         cambio_boe = prev.get("fechaActualizacionBoe") != meta["fechaActualizacionBoe"]
-        falta_indice = not prev.get("sinArticulado") and not (core.LEYES_DIR / id_boe / "indice.json").exists()
+        falta_indice = not prev.get("sinArticulado") and not (core.LEYES_DIR / id_boe / "indice.js").exists()
 
         if cambio_boe or vence_vacatio or falta_indice:
             pendientes.append(meta)
 
-    # Priorizamos: 1) normas ya descargadas que se han modificado hoy, 2) normas nuevas más recientes
     pendientes.sort(
         key=lambda m: (
             0 if m["idBoe"] in catalogo_local else 1,
