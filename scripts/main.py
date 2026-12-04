@@ -41,6 +41,9 @@ def main() -> int:
     # 5. Actualizar grafo de remisiones y concordancias entre artículos/leyes
     lanzar_script("05_remisiones.py")
 
+    # 6. Actualizar robots.txt, sitemap.xml, prerender SEO y shards de búsqueda
+    lanzar_script("06_seo_y_buscador.py")
+
     print("\nPipeline finalizado correctamente.")
     return 0
 
