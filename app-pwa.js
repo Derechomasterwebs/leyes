@@ -27,6 +27,21 @@
           sizes: '512x512',
           type: 'image/png',
           purpose: 'any maskable'
+        },
+        {
+          src: origin + '/icons/windows/Square150x150Logo.scale-100.png',
+          sizes: '150x150',
+          type: 'image/png'
+        },
+        {
+          src: origin + '/icons/windows/Square44x44Logo.targetsize-256.png',
+          sizes: '256x256',
+          type: 'image/png'
+        },
+        {
+          src: origin + '/icons/ios/1024.png',
+          sizes: '1024x1024',
+          type: 'image/png'
         }
       ]
     };
@@ -148,8 +163,6 @@
   }
 
   function buildAllShardPaths() {
-    // Genera las rutas search/aa.js .. search/zz.js posibles para precachear el buscador
-    // sw.js ignorará automáticamente con status != 200 los prefijos que no existan
     const letters = 'abcdefghijklmnñopqrstuvwxyz0123456789';
     const paths = [];
     for (let i = 0; i < letters.length; i++) {
@@ -163,7 +176,6 @@
   async function triggerSelectiveSync(force = false) {
     if (!isStandalone || !navigator.onLine) return;
     const favs = Object.values(getFavoritesMap());
-    // Refrescamos fechas de actualización desde window.BOE_CATALOGO si ya está cargado
     const catNormas = (window.BOE_CATALOGO && window.BOE_CATALOGO.normas) || {};
     const enrichedFavs = favs.map((f) => ({
       idBoe: f.idBoe,
@@ -255,7 +267,7 @@
 
     const btn = document.createElement('button');
     btn.type = 'button';
-    btn.textContent = isWindows ? '⬇ Instalar App' : '⬇ Instalar App';
+    btn.textContent = '⬇ Instalar App';
     Object.assign(btn.style, {
       position: 'fixed',
       bottom: '14px',
