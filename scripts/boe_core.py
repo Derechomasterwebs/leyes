@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Núcleo compartido para la API de Legislación Consolidada del BOE.
-100% librería estándar de Python y salida estática en .js + .md (cero JSON).
+100% librería estándar de Python y salida estática en .js + .md agrupados por Título.
 """
 
 from __future__ import annotations
@@ -30,6 +30,7 @@ API_ID_BASE = "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id"
 
 MARCADOR_HISTORIAL = "<!-- HISTORIAL_BOE -->"
 CABECERA_HISTORIAL = "## 📜 Historial de redacciones anteriores"
+RX_MARCADOR_ART = re.compile(r"(?m)^<!--\s*ART:([a-zA-Z0-9_-]+)\s*-->\s*$")
 
 HEADERS_BASE = {
     "User-Agent": "Mozilla/5.0 (compatible; BCloudLegislacion/2.0; +https://github.com)"
@@ -60,12 +61,6 @@ PALABRAS_NOTA_MOD = (
 
 
 def escribir_js_global(ruta_js: Path, expresion_destino: str, datos: object, comentario: str = "") -> None:
-    """
-    Escribe un archivo .js asignando un payload serializado a una variable global.
-    Ejemplo:
-      window.BOE_CATALOGO = { ... };
-      window.BOE_INDICES["BOE-A-1889-4763"] = { ... };
-    """
     ruta_js.parent.mkdir(parents=True, exist_ok=True)
     cabecera = f"// {comentario}\n" if comentario else "// Generado automáticamente. No editar a mano.\n"
     prefijo = ""
@@ -78,7 +73,6 @@ def escribir_js_global(ruta_js: Path, expresion_destino: str, datos: object, com
 
 
 def leer_js_global(ruta_js: Path, por_defecto: object = None) -> object:
-    """Extrae el objeto/array asignado tras el primer '=' en un archivo .js generado."""
     if not ruta_js.exists():
         return por_defecto
     try:
@@ -564,30 +558,99 @@ def parsear_norma_xml_completa(xml_str: str, hoy_aaaammdd: str) -> tuple[list[di
 
 
 # ---------------------------------------------------------------------------
-# Persistencia en Markdown y Catálogo JS
+# Agrupación por Título/Bloque y lectura/escritura compacta en titleN.md
 # ---------------------------------------------------------------------------
 
 
-def guardar_articulo_md(
-    ruta_md: Path,
+def agrupar_articulos_por_titulo(articulos: list[dict]) -> list[dict]:
+    """Agrupa los artículos en bloques lógicos (title1, title2...) para compartir un único .md."""
+    grupos: list[dict] = []
+    mapa: dict[str, dict] = {}
+
+    tiene_titulos = any(a.get("tituloNorma") for a in articulos)
+    tiene_libros = any(a.get("libro") for a in articulos)
+    tiene_capitulos = any(a.get("capitulo") for a in articulos)
+
+    for art in articulos:
+        if tiene_titulos:
+            etiqueta = art.get("tituloNorma") or art.get("libro") or "Disposiciones preliminares / finales"
+        elif tiene_libros:
+            etiqueta = art.get("libro") or "Disposiciones generales"
+        elif tiene_capitulos:
+            etiqueta = art.get("capitulo") or "Disposiciones generales"
+        else:
+            etiqueta = "Articulado"
+
+        if etiqueta not in mapa:
+            bloque = {
+                "slug": f"title{len(grupos) + 1}",
+                "nombre": etiqueta,
+                "articulos": [],
+            }
+            mapa[etiqueta] = bloque
+            grupos.append(bloque)
+        mapa[etiqueta]["articulos"].append(art)
+
+    return grupos
+
+
+def parsear_bloque_md(contenido_md: str) -> dict[str, str]:
+    """Divide un titleN.md con marcadores <!-- ART:slug --> en {slug: markdown_completo}."""
+    matches = list(RX_MARCADOR_ART.finditer(contenido_md))
+    if not matches:
+        return {}
+    resultado: dict[str, str] = {}
+    for i, m in enumerate(matches):
+        slug = m.group(1)
+        ini = m.end()
+        fin = matches[i + 1].start() if i + 1 < len(matches) else len(contenido_md)
+        resultado[slug] = contenido_md[ini:fin].strip()
+    return resultado
+
+
+def leer_articulos_norma_md(carpeta_norma: Path) -> dict[str, str]:
+    """
+    Carga todos los artículos de una norma desde sus titleN.md agrupados
+    (y soporta archivos individuales art-*.md heredados si aún existieran).
+    """
+    articulos_md: dict[str, str] = {}
+    if not carpeta_norma.exists():
+        return articulos_md
+
+    for ruta_title in sorted(carpeta_norma.glob("title*.md")):
+        parsed = parsear_bloque_md(ruta_title.read_text(encoding="utf-8"))
+        articulos_md.update(parsed)
+
+    for ruta_art in sorted(carpeta_norma.glob("*.md")):
+        if ruta_art.name.startswith("title"):
+            continue
+        slug = ruta_art.stem
+        if slug not in articulos_md:
+            articulos_md[slug] = ruta_art.read_text(encoding="utf-8").strip()
+
+    return articulos_md
+
+
+def construir_contenido_articulo_md(
+    contenido_previo_art: str,
     nuevo_md: str,
     entradas_hist_xml: list[str],
     fecha_hoy: str,
     nota_mod: str = "",
-) -> tuple[bool, bool]:
+) -> tuple[str, bool, bool]:
+    """Genera el bloque Markdown de un artículo individual (vigente + <!-- HISTORIAL_BOE -->)."""
     vigente_anterior = ""
     historial_previo = ""
 
-    if ruta_md.exists():
-        contenido_actual = ruta_md.read_text(encoding="utf-8")
-        if MARCADOR_HISTORIAL in contenido_actual:
-            vigente_anterior, historial_previo = contenido_actual.split(MARCADOR_HISTORIAL, 1)
+    if contenido_previo_art:
+        if MARCADOR_HISTORIAL in contenido_previo_art:
+            vigente_anterior, historial_previo = contenido_previo_art.split(MARCADOR_HISTORIAL, 1)
             vigente_anterior = vigente_anterior.strip()
             historial_previo = historial_previo.strip()
             if historial_previo.startswith(CABECERA_HISTORIAL):
                 historial_previo = historial_previo[len(CABECERA_HISTORIAL):].strip()
         else:
-            vigente_anterior = contenido_actual.strip()
+            vigente_anterior = contenido_previo_art.strip()
 
     cambio_vigente = not vigente_anterior or (
         normalizar_hash(vigente_anterior) != normalizar_hash(nuevo_md)
@@ -609,15 +672,23 @@ def guardar_articulo_md(
     tiene_hist = bool(bloques_historial)
     if tiene_hist:
         cuerpo_hist = "\n\n---\n\n".join(bloques_historial)
-        final_md = f"{nuevo_md}\n\n{MARCADOR_HISTORIAL}\n\n{CABECERA_HISTORIAL}\n\n{cuerpo_hist}\n"
+        final_art = f"{nuevo_md.strip()}\n\n{MARCADOR_HISTORIAL}\n\n{CABECERA_HISTORIAL}\n\n{cuerpo_hist}"
     else:
-        final_md = f"{nuevo_md}\n"
+        final_art = nuevo_md.strip()
 
-    if ruta_md.exists() and ruta_md.read_text(encoding="utf-8") == final_md:
-        return False, tiene_hist
+    hubo_cambio = contenido_previo_art.strip() != final_art.strip()
+    return final_art, hubo_cambio, tiene_hist
 
-    ruta_md.write_text(final_md, encoding="utf-8")
-    return True, tiene_hist
+
+def guardar_bloque_title_md(ruta_title: Path, entradas_articulos: list[tuple[str, str]]) -> bool:
+    """Escribe un archivo titleN.md con todos sus artículos delimitados por <!-- ART:slug -->."""
+    secciones = [f"<!-- ART:{slug} -->\n{contenido.strip()}" for slug, contenido in entradas_articulos]
+    final_md = "\n\n".join(secciones).strip() + "\n"
+    if ruta_title.exists() and ruta_title.read_text(encoding="utf-8") == final_md:
+        return False
+    ruta_title.parent.mkdir(parents=True, exist_ok=True)
+    ruta_title.write_text(final_md, encoding="utf-8")
+    return True
 
 
 def cargar_catalogo() -> dict[str, dict]:
