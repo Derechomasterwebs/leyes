@@ -37,6 +37,18 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-13",
+      "Artículo 13. Parte II: Medidas previstas para la rehabi"
     ]
   ],
   "eolicidad": [
@@ -67,6 +79,18 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title2",
       "art-5",
       "Artículo 5. Instalaciones existentes."
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento de determinación de afección "
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "eolicas": [

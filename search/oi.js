@@ -589,6 +589,66 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title7",
       "art-124",
       "Artículo 124"
+    ],
+    [
+      "BOE-A-2019-315",
+      "title1",
+      "art-1",
+      "Artículo 1. Orientaciones de política energética."
+    ],
+    [
+      "BOE-A-2019-315",
+      "title1",
+      "art-2",
+      "Artículo 2. Comisión de Cooperación entre el Ministerio"
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title4",
+      "art-30",
+      "Artículo 30. Haberes reguladores."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title3",
+      "art-48",
+      "Artículo 48. Vigilancia y seguimiento."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title6",
+      "art-52",
+      "Artículo 52. Constitución de los Juzgados."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title6",
+      "art-70",
+      "Artículo 70. Funciones del Fiscal contra la Violencia s"
+    ],
+    [
+      "BOE-A-1972-927",
+      "title10",
+      "art-41",
+      "Art. 41."
+    ],
+    [
+      "BOE-A-1972-927",
+      "title11",
+      "art-44",
+      "Art. 44."
+    ],
+    [
+      "BOE-A-1972-927",
+      "title12",
+      "art-47",
+      "Art. 47."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title4",
+      "art-106",
+      "Artículo 106. Actuaciones en caso de solidaridad en el "
     ]
   ],
   "oida": [
@@ -861,6 +921,30 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title1",
       "art-4",
       "Art. 4.º Homologación y Registros Oficiales de Plaguici"
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title3",
+      "art-7",
+      "Artículo 7. Derechos de participación, de representació"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title3",
+      "art-46",
+      "Artículo 46. Medidas de conservación de la Red Natura 2"
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title2",
+      "art-3",
+      "Artículo 3. Planes de sensibilización."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title6",
+      "art-72",
+      "Artículo 72. Delegados de la Jefatura de la Fiscalía."
     ]
   ],
   "oidos": [
@@ -1157,6 +1241,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title2",
       "articulo-veinticuatro",
       "Artículo veinticuatro"
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title10",
+      "art-32",
+      "Artículo 32. Derechos de los y las representantes estud"
     ]
   ],
   "oidas": [
@@ -1519,6 +1609,24 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title2",
       "art-10",
       "Artículo 10. Actuaciones de las Administraciones públic"
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title2",
+      "art-7",
+      "Artículo 7. Plan estratégico de las carreteras del Esta"
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title3",
+      "art-24",
+      "Artículo 24. Planes estatales en materia de vivienda y "
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title6",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "oicvm": [

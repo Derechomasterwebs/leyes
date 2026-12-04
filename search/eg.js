@@ -7,6 +7,18 @@ window.BOE_SEARCH_SHARDS["eg"] = {
       "title14",
       "art-334",
       "Artículo 334."
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title6",
+      "art-19",
+      "Artículo 19. Orientación y tutoría académica de materia"
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title18",
+      "art-64",
+      "Artículo 64. Organización de asociaciones de antiguos e"
     ]
   ],
   "egbcj": [
@@ -23,6 +35,22 @@ window.BOE_SEARCH_SHARDS["eg"] = {
       "title7",
       "art-48-bis",
       "Artículo 48 bis. Cooperación internacional."
+    ]
+  ],
+  "egresadas": [
+    [
+      "BOE-A-2026-21955",
+      "title18",
+      "art-64",
+      "Artículo 64. Organización de asociaciones de antiguos e"
+    ]
+  ],
+  "eguia": [
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-41",
+      "Artículo 41. Supresión de títulos nobiliarios."
     ]
   ]
 };

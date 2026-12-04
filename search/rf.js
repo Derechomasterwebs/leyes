@@ -24,5 +24,13 @@ window.BOE_SEARCH_SHARDS["rf"] = {
       "art-21",
       "Artículo 21. Obligaciones de los administradores de la "
     ]
+  ],
+  "rfin": [
+    [
+      "BOE-A-2008-4144",
+      "title1",
+      "art-3",
+      "Artículo 3. Retribución de las actividades de transport"
+    ]
   ]
 };

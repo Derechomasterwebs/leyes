@@ -313,6 +313,30 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios relativos a los bienes y derecho"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title6",
+      "art-114",
+      "Artículo 114. Tasaciones periciales e informes técnicos"
+    ],
+    [
+      "BOE-A-2010-12621",
+      "title1",
+      "art-3",
+      "Artículo 3. Títulos oficiales."
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de concesión, financiación y cuantí"
     ]
   ],
   "otorgado": [
@@ -1113,6 +1137,108 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-8",
       "Artículo 8. Carpeta Ciudadana del sector público estata"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title1",
+      "art-8",
+      "Artículo 8. Liberación de capacidad en los nudos reserv"
+    ],
+    [
+      "BOE-A-2019-315",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 24/2013, de 26 de di"
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title4",
+      "art-38",
+      "Artículo 38. Condiciones del derecho a la pensión."
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title4",
+      "art-41",
+      "Artículo 41. Condiciones del derecho a la pensión."
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title2",
+      "art-17",
+      "Artículo 17. Práctica de las inscripciones voluntarias."
+    ],
+    [
+      "BOE-A-2022-17040",
+      "title4",
+      "art-17",
+      "Artículo 17. Utilización temporal de la capacidad reser"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title5",
+      "art-71",
+      "Artículo 71. Acceso y utilización de los recursos genét"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title3",
+      "art-63",
+      "Artículo 63. Notificación de determinados actos y contr"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title5",
+      "art-84",
+      "Artículo 84. Necesidad de título habilitante."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title5",
+      "art-101",
+      "Artículo 101. Destino de las obras a la extinción del t"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title9",
+      "art-191",
+      "Artículo 191. Régimen urbanístico de los inmuebles desa"
+    ],
+    [
+      "BOE-A-1972-927",
+      "title6",
+      "art-24",
+      "Art. 24."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-57",
+      "Artículo 57. Procedimiento para realizar determinados r"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title4",
+      "art-112",
+      "Artículo 112. Disposiciones comunes a la representación"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title5",
+      "art-146",
+      "Artículo 146. Rectificación de oficio de la situación c"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-176",
+      "Artículo 176. Actas de inspección."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-197-quater",
+      "Artículo 197 quater. Reglas generales de la tramitación"
     ]
   ],
   "otorgar": [
@@ -3695,6 +3821,144 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title9",
       "art-251",
       "Artículo 251. Designación de la CNMV como autoridad com"
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title3",
+      "art-28",
+      "Artículo 28. Zonas de protección de la carretera: dispo"
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title3",
+      "art-41",
+      "Artículo 41. Infracciones."
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title1",
+      "art-4",
+      "Artículo 4. Revisión de oficio de clasificaciones por c"
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title2",
+      "art-16",
+      "Artículo 16. Circunstancias de las inscripciones volunt"
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title3",
+      "art-17",
+      "Artículo 17. Retribución a la inversión de una instalac"
+    ],
+    [
+      "BOE-A-2008-14855",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title5",
+      "art-91",
+      "Artículo 91. Condiciones de las autorizaciones y conces"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title5",
+      "art-102",
+      "Artículo 102. Liquidación de concesiones y autorizacion"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title5",
+      "art-103",
+      "Artículo 103. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2015-5794",
+      "title4",
+      "art-13",
+      "Artículo 13. Plan Nacional de Salvaguardia del Patrimon"
+    ],
+    [
+      "BOE-A-1999-18663",
+      "title2",
+      "art-7",
+      "Artículo 7. Autorización de las entidades colaboradoras"
+    ],
+    [
+      "BOE-A-1987-17800",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1987-17800",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title2",
+      "art-9",
+      "Artículo 9. Adhesión y acreditación de puntos de venta "
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title5",
+      "art-43",
+      "Artículo 43. Ampliación de plazos para ejecutar inversi"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title5",
+      "art-44",
+      "Artículo 44. Modificación de proyectos seleccionados de"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-45",
+      "Artículo 45. Concesión directa de subvenciones para est"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-46",
+      "Artículo 46. Concesión directa de subvenciones para est"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-48",
+      "Artículo 48. Concesión directa de subvenciones para ent"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-50",
+      "Artículo 50. Régimen de ayudas a entidades deportivas i"
+    ],
+    [
+      "BOE-A-2007-13022",
+      "title1",
+      "art-2",
+      "Artículo 2. Recursos económicos."
+    ],
+    [
+      "BOE-A-2007-13022",
+      "title2",
+      "art-3",
+      "Artículo 3. Subvenciones."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "otorgarle": [
@@ -4197,6 +4461,84 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-33",
       "Artículo 33. Registro Electrónico de Apoderamientos de "
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title2",
+      "art-2",
+      "Artículo 2. Objetivos y fines."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title2",
+      "art-25",
+      "Artículo 25. Otros sistemas de gestión indirecta."
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title5",
+      "art-30",
+      "Artículo 30. Parámetro de seguridad individual del cons"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title3",
+      "art-29",
+      "Artículo 29. Aprobación de una línea de avales para la "
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title3",
+      "art-30",
+      "Artículo 30. Régimen de cobranza."
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title2",
+      "art-16",
+      "Artículo 16. Circunstancias de las inscripciones volunt"
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title2",
+      "art-17",
+      "Artículo 17. Práctica de las inscripciones voluntarias."
+    ],
+    [
+      "BOE-A-2022-17040",
+      "title4",
+      "art-17",
+      "Artículo 17. Utilización temporal de la capacidad reser"
+    ],
+    [
+      "BOE-A-1972-927",
+      "title4",
+      "art-8",
+      "Art. 8.º"
+    ],
+    [
+      "BOE-A-1972-927",
+      "title14",
+      "art-54",
+      "Art. 54."
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-4",
+      "Artículo 4. Solicitud de autorización del plan de resta"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title5",
+      "art-36",
+      "Artículo 36. Moratoria del pago de los préstamos de pro"
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-64",
+      "Artículo 64."
     ]
   ],
   "otorgada": [
@@ -5179,6 +5521,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-43",
       "Artículo 43. Infracciones."
+    ],
+    [
+      "BOE-A-2022-17040",
+      "title1",
+      "art-10",
+      "Artículo 10. Aplicación temporal del bono social de ele"
+    ],
+    [
+      "BOE-A-1972-927",
+      "title9",
+      "art-37",
+      "Art. 37."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-50",
+      "Artículo 50."
     ]
   ],
   "otorgue": [
@@ -5679,6 +6039,30 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "articulo-ciento-cincuenta-y-nueve",
       "Artículo ciento cincuenta y nueve"
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title3",
+      "art-17",
+      "Artículo 17. Vivienda asequible incentivada."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title1",
+      "art-5",
+      "Artículo 5. Bienes y derechos de dominio público o dema"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title4",
+      "art-111",
+      "Artículo 111. La representación voluntaria."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-64",
+      "Artículo 64."
     ]
   ],
   "otorgarse": [
@@ -6071,6 +6455,84 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-82",
       "Artículo 82"
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title2",
+      "art-19",
+      "Artículo 19. Financiación."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title3",
+      "art-38",
+      "Artículo 38. Limitaciones a la circulación."
+    ],
+    [
+      "BOE-A-2022-17040",
+      "title4",
+      "art-17",
+      "Artículo 17. Utilización temporal de la capacidad reser"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title5",
+      "art-92",
+      "Artículo 92. Autorizaciones."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title5",
+      "art-93",
+      "Artículo 93. Concesiones demaniales."
+    ],
+    [
+      "BOE-A-2015-5794",
+      "title3",
+      "art-12",
+      "Artículo 12. Declaración de Manifestación Representativ"
+    ],
+    [
+      "BOE-A-2021-6624",
+      "title8",
+      "art-21",
+      "Artículo 21. Responsabilidad de las empresas CAP."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title4",
+      "art-91",
+      "Articulo 91. Ampliación y aplazamiento de los plazos de"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-184",
+      "Artículo 184. Duración del procedimiento inspector."
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-64",
+      "Artículo 64. Incentivos por contratación de personas pa"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-4",
+      "Artículo 4. Solicitud de autorización del plan de resta"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-5",
+      "Artículo 5. Autorización del plan de restauración."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-64",
+      "Artículo 64."
     ]
   ],
   "otorgase": [
@@ -6097,6 +6559,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-99",
       "Artículo 99"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-186",
+      "Artículo 186. Tramitación de las actas con acuerdo."
     ]
   ],
   "otorgara": [
@@ -6705,6 +7173,78 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "articulo-cuarenta-y-seis",
       "Artículo cuarenta y seis"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title3",
+      "art-29",
+      "Artículo 29. Aprobación de una línea de avales para la "
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title2",
+      "art-21",
+      "Artículo 21. Corredores ecológicos y Áreas de montaña."
+    ],
+    [
+      "BOE-A-2021-6624",
+      "title4",
+      "art-9",
+      "Artículo 9. Otorgamiento de la autorización."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title5",
+      "art-133",
+      "Artículo 133. Procedimiento iniciado mediante declaraci"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-197-quater",
+      "Artículo 197 quater. Reglas generales de la tramitación"
+    ],
+    [
+      "BOE-A-2008-15464",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido de los asientos registrales relat"
+    ],
+    [
+      "BOE-A-2008-15464",
+      "title3",
+      "art-12",
+      "Artículo 12. Contenido de los asientos registrales rela"
+    ],
+    [
+      "BOE-A-2008-15464",
+      "title4",
+      "art-15",
+      "Artículo 15. Contenido de los asientos registrales rela"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title2",
+      "art-3",
+      "Artículo 3. Características, compatibilidad y concurren"
+    ],
+    [
+      "BOE-A-2007-13022",
+      "title2",
+      "art-3",
+      "Artículo 3. Subvenciones."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-75",
+      "Artículo 75."
     ]
   ],
   "otorgo": [
@@ -6779,6 +7319,36 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-137",
       "Artículo 137. Incumplimiento de requisitos esenciales p"
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title1",
+      "art-2",
+      "Artículo 2. Justificación del mantenimiento de la solve"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title5",
+      "art-100",
+      "Artículo 100. Extinción de las autorizaciones y concesi"
+    ],
+    [
+      "BOE-A-2021-6624",
+      "title8",
+      "art-21",
+      "Artículo 21. Responsabilidad de las empresas CAP."
+    ],
+    [
+      "BOE-A-2021-12613",
+      "title4",
+      "art-17",
+      "Artículo 17. Efectos de la obtención de la autorización"
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-65",
+      "Artículo 65."
     ]
   ],
   "otorgaron": [
@@ -6879,6 +7449,54 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-5-bis",
       "Artículo 5 bis. Actos de atribución de Servicios de Int"
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-17-ter",
+      "Artículo 17 ter."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-61",
+      "Artículo 61."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-64",
+      "Artículo 64."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-67",
+      "Artículo 67."
     ]
   ],
   "otorgandole": [
@@ -6937,6 +7555,60 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title9",
+      "art-190",
+      "Artículo 190. Ejecución del planeamiento."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-24",
+      "Artículo 24. Asignación del número de identificación fi"
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-17-bis",
+      "Artículo 17 bis."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-81",
+      "Artículo 81."
     ]
   ],
   "otorgaran": [
@@ -7167,6 +7839,30 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimiento de concesión y pago de las ay"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title5",
+      "art-90",
+      "Artículo 90. Autorizaciones especiales de uso sobre bie"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title5",
+      "art-92",
+      "Artículo 92. Autorizaciones."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title5",
+      "art-93",
+      "Artículo 93. Concesiones demaniales."
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title2",
+      "art-3",
+      "Artículo 3. Características, compatibilidad y concurren"
     ]
   ],
   "otorgarlos": [
@@ -7483,6 +8179,54 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-8",
       "Artículo 8. Aspectos financieros."
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title3",
+      "art-33",
+      "Artículo 33. Ayudas a sectores agrarios en virtud del R"
+    ],
+    [
+      "BOE-A-2019-315",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 24/2013, de 26 de di"
+    ],
+    [
+      "BOE-A-2022-17040",
+      "title1",
+      "art-2",
+      "Artículo 2. Nueva tarifa de último recurso de gas natur"
+    ],
+    [
+      "BOE-A-2022-17040",
+      "title1",
+      "art-7",
+      "Artículo 7. Flexibilización temporal de los contratos d"
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title5",
+      "art-97",
+      "Artículo 97. Derechos reales sobre obras en dominio púb"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title8",
+      "art-176",
+      "Artículo 176. Ministerio de tutela."
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title2",
+      "art-20",
+      "Artículo 20. Autorización y aprobación por razón de la "
     ]
   ],
   "otorgable": [
@@ -7551,6 +8295,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title9",
+      "art-191",
+      "Artículo 191. Régimen urbanístico de los inmuebles desa"
     ]
   ],
   "otorgasen": [
@@ -7669,6 +8419,36 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-13",
       "Artículo 13. La acción humanitaria."
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title3",
+      "art-32",
+      "Artículo 32. Ayudas de Estado a empresas armadoras de b"
+    ],
+    [
+      "BOE-A-2022-7191",
+      "title3",
+      "art-20",
+      "Artículo 20. Mínimo privilegio."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-64",
+      "Artículo 64. Catálogo Español de Especies Exóticas Inva"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-24",
+      "Artículo 24. Asignación del número de identificación fi"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-197-quater",
+      "Artículo 197 quater. Reglas generales de la tramitación"
     ]
   ],
   "otorgaren": [
@@ -7847,6 +8627,22 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-15",
       "Artículo 15. Instrucción y resolución del procedimiento"
+    ]
+  ],
+  "otorgaba": [
+    [
+      "BOE-A-2003-20254",
+      "title3",
+      "art-59",
+      "Artículo 59. Ejercicio de la potestad de desahucio."
+    ]
+  ],
+  "otor": [
+    [
+      "BOE-A-2003-20254",
+      "title5",
+      "art-95",
+      "Artículo 95. Competencia para el otorgamiento de autori"
     ]
   ]
 };

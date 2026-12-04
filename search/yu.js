@@ -30,5 +30,21 @@ window.BOE_SEARCH_SHARDS["yu"] = {
       "art-298",
       "Artículo 298."
     ]
+  ],
+  "yugo": [
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-41",
+      "Artículo 41. Supresión de títulos nobiliarios."
+    ]
+  ],
+  "yuca": [
+    [
+      "BOE-A-2022-8121",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
   ]
 };

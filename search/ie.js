@@ -55,6 +55,12 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title1",
       "art-9",
       "Artículo 9. Laboratorios y métodos de análisis."
+    ],
+    [
+      "BOE-A-2026-20910",
+      "title1",
+      "art-5",
+      "Artículo 5. Laboratorios participantes y acreditación."
     ]
   ],
   "iet": [
@@ -93,6 +99,18 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title2",
       "art-18",
       "Artículo 18. Recursos."
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title1",
+      "art-5",
+      "Artículo 5. Actualización de los parámetros retributivo"
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title1",
+      "art-3",
+      "Artículo 3. Limitación del precio máximo de venta de lo"
     ]
   ],
   "ie2004": [
@@ -219,6 +237,14 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title2",
       "art-16",
       "Artículo 16. Cesión parcial de la recaudación líquida p"
+    ]
+  ],
+  "iec17": [
+    [
+      "BOE-A-2014-2110",
+      "title3",
+      "art-12",
+      "Artículo 12. Organismos de control y estaciones ITV."
     ]
   ]
 };

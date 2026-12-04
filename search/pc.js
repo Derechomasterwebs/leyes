@@ -120,5 +120,13 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "art-58",
       "Artículo 58. Cuantías."
     ]
+  ],
+  "pcm": [
+    [
+      "BOE-A-2022-4972",
+      "title4",
+      "art-49",
+      "Artículo 49. Procedimiento especial para la protección "
+    ]
   ]
 };

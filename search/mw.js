@@ -109,6 +109,24 @@ window.BOE_SEARCH_SHARDS["mw"] = {
       "title1",
       "art-8",
       "Artículo 8. Determinación de los costes subvencionables"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title1",
+      "art-5",
+      "Artículo 5. Actualización de los parámetros retributivo"
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title2",
+      "art-20",
+      "Artículo 20. Tipo impositivo del Impuesto Especial sobr"
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title2",
+      "art-21",
+      "Artículo 21. Tipo impositivo del Impuesto Especial sobr"
     ]
   ],
   "mw2": [

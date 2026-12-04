@@ -373,6 +373,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "pieza": [
@@ -815,6 +821,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title11",
       "art-67",
       "Artículo 67. Gestión."
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title3",
+      "art-31",
+      "Artículo 31. Ayudas de Estado por el incremento de los "
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title3",
+      "art-35",
+      "Artículo 35. Medidas de financiación de los costes adic"
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pienso": [
@@ -859,6 +883,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title10",
       "art-51",
       "Artículo 51. Graduación de las infracciones."
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title3",
+      "art-35",
+      "Artículo 35. Medidas de financiación de los costes adic"
     ]
   ],
   "pierda": [
@@ -981,6 +1011,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-43",
       "Artículo 43. Aviso de puesta a disposición de la notifi"
+    ],
+    [
+      "BOE-A-1972-927",
+      "title4",
+      "art-9",
+      "Art. 9.º"
     ]
   ],
   "pierdan": [
@@ -1055,6 +1091,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "articulo-cuarenta-y-cuatro",
       "Artículo cuarenta y cuatro"
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title13",
+      "art-51",
+      "Artículo 51. Composición de la Comisión Permanente."
+    ],
+    [
+      "BOE-A-2004-5404",
+      "title1",
+      "art-4",
+      "Artículo 4. Inclusión y exclusión."
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title2",
+      "art-8",
+      "Artículo 8. Financiación mediante subvenciones. Cuestio"
     ]
   ],
   "piden": [
@@ -1101,6 +1155,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-44",
       "Artículo 44. Ámbito de cobertura y prestaciones de las "
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-67",
+      "Artículo 67. Inventario Español de Caza y Pesca."
     ]
   ],
   "pisos": [
@@ -1517,6 +1577,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-82",
       "Artículo 82. Armonización de la normativa del Impuesto "
+    ],
+    [
+      "BOE-A-2023-18911",
+      "title4",
+      "art-25",
+      "Artículo 25. La Subdirección de Informes e Infraestruct"
     ]
   ],
   "piedras": [
@@ -1753,6 +1819,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-31",
       "Artículo 31. Garantías del proceso."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-56",
+      "Artículo 56."
     ]
   ],
   "pidieren": [
@@ -1915,6 +1993,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-50",
       "Artículo 50. Usos comunes."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-64-ter",
+      "Artículo 64 ter. Especies catalogadas como exóticas inv"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-65",
+      "Artículo 65. Especies objeto de caza y pesca."
     ]
   ],
   "piedra": [
@@ -1935,6 +2025,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-153",
       "Artículo 153. Puesta en valor de las actuaciones del Pl"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-3",
+      "Artículo 3. Plan de restauración: requisitos generales "
     ]
   ],
   "piezometros": [
@@ -2437,6 +2533,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-88",
+      "Artículo 88. Orientación, emprendimiento, acompañamient"
     ]
   ],
   "pie": [
@@ -2583,6 +2685,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "articulo-setenta-y-ocho",
       "Artículo setenta y ocho"
+    ],
+    [
+      "BOE-A-1972-927",
+      "title6",
+      "art-24",
+      "Art. 24."
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficiarios."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-17-bis",
+      "Artículo 17 bis."
     ]
   ],
   "pilas": [
@@ -2621,6 +2741,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-63",
       "Artículo 63. Diseño y protección de los pasos superiore"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-16",
+      "Artículo 16. Alcance."
     ]
   ],
   "pidan": [
@@ -2677,6 +2803,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-83",
       "Artículo 83. Apertura de las proposiciones."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title4",
+      "art-103",
+      "Artículo 103. Períodos de interrupción justificada."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "pide": [
@@ -3065,6 +3203,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-21",
       "Artículo 21. Obligaciones del productor inicial u otro "
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "pictograma": [
@@ -3165,6 +3309,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-37",
       "Artículo 37. Grupos y subgrupos de clasificación en los"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-13",
+      "Artículo 13. Parte II: Medidas previstas para la rehabi"
     ]
   ],
   "pignorado": [
@@ -3399,6 +3549,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-1972-927",
+      "title4",
+      "art-11",
+      "Art. 11."
     ]
   ],
   "pidiesen": [
@@ -3529,6 +3685,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-10",
       "Artículo 10. Etiquetado, presentación y publicidad."
+    ],
+    [
+      "BOE-A-1997-11145",
+      "title2",
+      "art-3",
+      "Artículo 3. Identificación y evaluación de riesgos."
     ]
   ],
   "picadas": [
@@ -3823,6 +3985,30 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "picassent": [
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-51",
+      "Artículo 51. Habilitación al Real Patronato sobre Disca"
+    ]
+  ],
+  "pinedo": [
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-51",
+      "Artículo 51. Habilitación al Real Patronato sobre Disca"
+    ]
+  ],
+  "picanya": [
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-51",
+      "Artículo 51. Habilitación al Real Patronato sobre Disca"
     ]
   ]
 };

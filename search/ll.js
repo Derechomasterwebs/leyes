@@ -277,6 +277,36 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2004-5404",
+      "title1",
+      "art-5",
+      "Artículo 5. Efectos de la inclusión y exclusión."
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title2",
+      "art-5",
+      "Artículo 5. Criterios en materia de producción sostenib"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title3",
+      "art-40",
+      "Artículo 40. Utilidad pública y derecho de tanteo y ret"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title3",
+      "art-37",
+      "Artículo 37. Título inscribible."
     ]
   ],
   "llevara": [
@@ -2695,6 +2725,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title4",
+      "art-114",
+      "Artículo 114. Notificación."
     ]
   ],
   "llevaran": [
@@ -6005,6 +6041,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-57",
       "Artículo 57"
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-56",
+      "Artículo 56."
     ]
   ],
   "llevando": [
@@ -6205,6 +6247,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-140",
       "Artículo 140."
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title4",
+      "art-28",
+      "Artículo 28. Criterios orientadores en la gestión de lo"
     ]
   ],
   "llevan": [
@@ -6441,6 +6489,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-102",
       "Artículo 102."
+    ],
+    [
+      "BOE-A-1995-7241",
+      "title2",
+      "art-6",
+      "Artículo 6. Creación, ampliación y restablecimiento."
     ]
   ],
   "llamamiento": [
@@ -6641,6 +6695,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-57",
       "Artículo 57"
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title5",
+      "art-61",
+      "Artículo 61. Igualdad jurídica."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title2",
+      "art-20-bis",
+      "Artículo 20 bis. Procedimiento para la declaración de l"
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title6",
+      "art-36",
+      "Artículo 36. Prohibición del despido."
     ]
   ],
   "llegue": [
@@ -7311,6 +7383,42 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title3",
+      "art-41",
+      "Artículo 41. Infracciones."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-23",
+      "Artículo 23. Creación del Banco Estatal de ADN de Vícti"
+    ],
+    [
+      "BOE-A-2023-18911",
+      "title4",
+      "art-21",
+      "Artículo 21. Funciones de la Comisión de Control."
+    ],
+    [
+      "BOE-A-2023-18911",
+      "title4",
+      "art-26",
+      "Artículo 26. La Subdirección de Certificación, Evaluaci"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-37",
+      "Artículo 37. Política de prevención de accidentes grave"
+    ],
+    [
+      "BOE-A-2004-15457",
+      "title2",
+      "art-38",
+      "Artículo 38. Desarrollo de la inspección."
     ]
   ],
   "llevado": [
@@ -7667,6 +7775,36 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-12",
       "Artículo 12. Efectos de la disolución judicial."
+    ],
+    [
+      "BOE-A-2021-6624",
+      "title5",
+      "art-14",
+      "Artículo 14. Cómputo de otras formaciones del alumno en"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-54-ter",
+      "Artículo 54 ter. Obligación de información de determina"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title5",
+      "art-139",
+      "Artículo 139. Deudas y créditos objeto de anotación en "
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-185",
+      "Artículo 185. Formalización de las actas."
+    ],
+    [
+      "BOE-A-1999-18663",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipos de reconocimientos."
     ]
   ],
   "llevarla": [
@@ -7801,6 +7939,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-140",
       "Artículo 140."
+    ],
+    [
+      "BOE-A-2023-18911",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencias."
+    ],
+    [
+      "BOE-A-2004-15457",
+      "title3",
+      "art-12-2",
+      "Artículo 12. Funciones de la Junta Directiva."
     ]
   ],
   "llegasen": [
@@ -8357,6 +8507,48 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title3",
+      "art-33",
+      "Artículo 33. Estructura y organización del Inventario G"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-9",
+      "Artículo 9. Declaración de alta en el Censo de Empresar"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-10",
+      "Artículo 10. Declaración de modificación en el Censo de"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-29",
+      "Artículo 29. Obligación de llevar y conservar los libro"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title4",
+      "art-104",
+      "Artículo 104. Dilaciones por causa no imputable a la Ad"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-193",
+      "Artículo 193. Estimación indirecta de bases o cuotas."
+    ],
+    [
+      "BOE-A-2004-15457",
+      "title2",
+      "art-28",
+      "Artículo 28. Contabilidad y auditoría."
     ]
   ],
   "llega": [
@@ -8655,6 +8847,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones de los operadores económicos."
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title4",
+      "art-39",
+      "Artículo 39. Cálculo de la misma."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-64",
+      "Artículo 64. Catálogo Español de Especies Exóticas Inva"
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title3",
+      "art-21",
+      "Artículo 21. Retribución anual por extensión de vida út"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title5",
+      "art-140",
+      "Artículo 140. Procedimiento para la inclusión en el sis"
     ]
   ],
   "llevaron": [
@@ -8893,6 +9109,36 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "articulo-setenta-y-cinco-ejercicio-del-voto-por-personas-que",
       "Artículo setenta y cinco. Ejercicio del voto por person"
+    ],
+    [
+      "BOE-A-2022-7191",
+      "title2",
+      "art-8",
+      "Artículo 8. Prevención, detección, respuesta y conserva"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title3",
+      "art-44",
+      "Artículo 44. Zonas de Especial Protección para las Aves"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title6",
+      "art-137",
+      "Artículo 137. Formas de enajenación."
+    ],
+    [
+      "BOE-A-1972-927",
+      "title8",
+      "art-34",
+      "Art. 34."
+    ],
+    [
+      "BOE-A-2004-15457",
+      "title1",
+      "art-1-bis",
+      "Artículo 1 bis. Definiciones."
     ]
   ],
   "llegaren": [
@@ -9311,6 +9557,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-48",
       "Artículo 48. Impuesto sobre actividades de juego."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title2",
+      "art-20",
+      "Artículo 20. Normas especiales para las adquisiciones h"
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-56",
+      "Artículo 56."
     ]
   ],
   "llamamientos": [
@@ -9367,6 +9625,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title21",
       "art-451",
       "Artículo 451."
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title5",
+      "art-61",
+      "Artículo 61. Igualdad jurídica."
     ]
   ],
   "llevados": [
@@ -9647,6 +9911,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "articulo-sexto",
       "Artículo sexto"
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-67",
+      "Artículo 67."
     ]
   ],
   "llamando": [
@@ -9661,6 +9931,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-22",
       "Artículo 22 (1)."
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title4",
+      "art-20",
+      "Artículo 20. Actuación y comunicación."
     ]
   ],
   "llamara": [
@@ -9887,6 +10163,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "articulo-cincuenta-y-cinco",
       "Artículo cincuenta y cinco"
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-55",
+      "Artículo 55. Panteón de España."
     ]
   ],
   "llamaran": [
@@ -9959,6 +10241,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title6",
+      "art-35",
+      "Artículo 35. Documentación."
+    ],
+    [
+      "BOE-A-1999-18663",
+      "title2",
+      "art-5",
+      "Artículo 5. Cometido de las entidades colaboradoras de "
     ]
   ],
   "llevare": [
@@ -10087,6 +10381,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-140",
       "Artículo 140."
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title6",
+      "art-41",
+      "Artículo 41. Instalaciones de carga o descarga de ciste"
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title6",
+      "art-43",
+      "Artículo 43. Grado de llenado de cisternas."
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title6",
+      "art-44",
+      "Artículo 44. Procedimiento de carga y descarga."
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title6",
+      "art-45",
+      "Artículo 45. Control final."
     ]
   ],
   "llull": [
@@ -10189,6 +10507,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-29",
       "Artículo 29. Acceso con animales de compañía a medios d"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title1",
+      "art-21",
+      "Artículo 21. Prestación patrimonial de carácter público"
+    ],
+    [
+      "BOE-A-2023-18911",
+      "title7",
+      "art-43",
+      "Artículo 43. Gestión, liquidación y recaudación."
     ]
   ],
   "llenadores": [
@@ -10267,6 +10597,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-14",
       "Artículo 14. Garantías exigibles a los operadores."
+    ],
+    [
+      "BOE-A-2019-315",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 24/2013, de 26 de di"
+    ],
+    [
+      "BOE-A-2019-315",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 18/2014, de 15 de oc"
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
     ]
   ],
   "llano": [
@@ -10275,6 +10623,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-23",
       "Artículo 23. Componentes de la retribución por costes f"
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-41",
+      "Artículo 41. Supresión de títulos nobiliarios."
     ]
   ],
   "llevaria": [
@@ -10455,6 +10809,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "articulo-ciento-ochenta-y-dos",
       "Artículo ciento ochenta y dos"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title6",
+      "art-150",
+      "Artículo 150. Resolución."
     ]
   ],
   "llegarse": [
@@ -10763,6 +11123,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-3",
       "Artículo 3. Creación y constitución de Secciones de Vio"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-51",
+      "Artículo 51. Habilitación al Real Patronato sobre Disca"
     ]
   ],
   "lluvia": [
@@ -10771,6 +11137,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-28",
       "Artículo 28. Animales de compañía en espacios abiertos."
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-24",
+      "Artículo 24. Estudio hidrológico del emplazamiento de u"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-34",
+      "Artículo 34. Proyecto de cierre y clausura de una insta"
     ]
   ],
   "llevandolas": [
@@ -10779,6 +11157,68 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-142",
       "Artículo 142."
+    ]
+  ],
+  "llanos": [
+    [
+      "BOE-A-2015-10439",
+      "title3",
+      "art-29",
+      "Artículo 29. Zona de dominio público."
+    ]
+  ],
+  "llenador": [
+    [
+      "BOE-A-2014-2110",
+      "title6",
+      "art-43",
+      "Artículo 43. Grado de llenado de cisternas."
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title6",
+      "art-47",
+      "Artículo 47. Señalización."
+    ]
+  ],
+  "llegando": [
+    [
+      "BOE-A-2022-4972",
+      "title1",
+      "art-15",
+      "Artículo 15. Objeto y ámbito de aplicación."
+    ]
+  ],
+  "llevaba": [
+    [
+      "BOE-A-2022-17040",
+      "title1",
+      "art-2",
+      "Artículo 2. Nueva tarifa de último recurso de gas natur"
+    ]
+  ],
+  "llombai": [
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-51",
+      "Artículo 51. Habilitación al Real Patronato sobre Disca"
+    ]
+  ],
+  "llocnou": [
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-51",
+      "Artículo 51. Habilitación al Real Patronato sobre Disca"
+    ]
+  ],
+  "llauri": [
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-51",
+      "Artículo 51. Habilitación al Real Patronato sobre Disca"
     ]
   ]
 };

@@ -3349,6 +3349,84 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title11",
       "art-344",
       "Artículo 344. Estructura de la Cuenta de Ahorro e Inver"
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title4",
+      "art-46",
+      "Artículo 46. Travesías."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title4",
+      "art-47",
+      "Artículo 47. Tramos urbanos."
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title1",
+      "art-1",
+      "Artículo 1. Mecanismo de apoyo para garantizar la compe"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title2",
+      "art-24",
+      "Artículo 24. Medidas respecto de la actividad o tráfico"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title3",
+      "art-38",
+      "Artículo 38. Exención de la tasa de la pesca fresca."
+    ],
+    [
+      "BOE-A-2019-315",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 24/2013, de 26 de di"
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title4",
+      "art-27",
+      "Artículo 27. Revalorización de pensiones, complementos "
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title3",
+      "art-22",
+      "Artículo 22. Retribución por mejoras de productividad."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title4",
+      "art-74",
+      "Artículo 74. Requisitos de la certificación de encontra"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-3",
+      "Artículo 3. Plan de restauración: requisitos generales "
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-17",
+      "Artículo 17. Objetivos del plan de gestión de residuos "
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-35",
+      "Artículo 35. Mantenimiento y control posterior a la cla"
     ]
   ],
   "necesaria": [
@@ -4463,6 +4541,36 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-26",
       "Artículo 26. Protección de la maternidad."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title3",
+      "art-36",
+      "Artículo 36. Limitación de accesos."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-65",
+      "Artículo 65. Especies objeto de caza y pesca."
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-3",
+      "Artículo 3. Plan de restauración: requisitos generales "
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-17",
+      "Artículo 17. Objetivos del plan de gestión de residuos "
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-18",
+      "Artículo 18. Contenido del plan de gestión de residuos "
     ]
   ],
   "necesario": [
@@ -8565,6 +8673,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title3",
+      "art-41",
+      "Artículo 41. Infracciones."
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title2",
+      "art-14",
+      "Artículo 14. Efectos de la inscripción de las prohibici"
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribución de instalaciones de almacenami"
     ]
   ],
   "negativa": [
@@ -10251,6 +10377,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-179",
       "Artículo 179. Acceso electrónico directo."
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title4",
+      "art-34",
+      "Artículo 34. Plazo del deber de solicitud de concurso."
     ]
   ],
   "necrofaga": [
@@ -10865,6 +10997,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title8",
       "art-231",
       "Artículo 231. Obligaciones para los SMN y los SOC en re"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title1",
+      "art-5",
+      "Artículo 5. Actualización de los parámetros retributivo"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title8",
+      "art-166",
+      "Artículo 166. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-39",
+      "Artículo 39. Obligación de informar acerca de valores, "
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-44",
+      "Artículo 44. Régimen de información respecto de determi"
     ]
   ],
   "negociadora": [
@@ -13083,6 +13239,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-41",
       "Artículo 41. Requisitos de los organismos de control."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-58",
+      "Artículo 58. Transmisión de datos con trascendencia tri"
     ]
   ],
   "negociar": [
@@ -13493,6 +13655,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title9",
       "art-323",
       "Artículo 323. Régimen aplicable a los incumplimientos d"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title4",
+      "art-46",
+      "Artículo 46. Limitación extraordinaria de la actualizac"
     ]
   ],
   "neonato": [
@@ -14741,6 +14909,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-2",
       "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-17-ter",
+      "Artículo 17 ter."
     ]
   ],
   "negociarse": [
@@ -15737,6 +15911,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title9",
       "art-288",
       "Artículo 288. Infracciones por incumplimientos del Regl"
+    ],
+    [
+      "BOE-A-2019-315",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title3",
+      "art-21",
+      "Artículo 21. Composición de las mesas de contratación."
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title3",
+      "art-22",
+      "Artículo 22. Funciones de las mesas de contratación."
     ]
   ],
   "negociaran": [
@@ -16109,6 +16301,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-185",
+      "Artículo 185. Formalización de las actas."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-69",
+      "Artículo 69."
     ]
   ],
   "necesitados": [
@@ -16637,6 +16841,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-123",
       "Artículo 123. Supuestos de no aplicación y otras excepc"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-42",
+      "Artículo 42. Obligación de informar sobre determinadas "
     ]
   ],
   "neta": [
@@ -17011,6 +17221,36 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-77",
       "Artículo 77. Límites a las posiciones y controles de la"
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title2",
+      "art-17",
+      "Artículo 17. Eficiencia energética en instalaciones de "
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title2",
+      "art-18",
+      "Artículo 18. Verificación de la eficiencia energética e"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-61",
+      "Artículo 61. Excepciones."
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-24",
+      "Artículo 24. Estudio hidrológico del emplazamiento de u"
     ]
   ],
   "necesiten": [
@@ -17247,6 +17487,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-35",
       "Artículo 35. Acreditación y verificación de las represe"
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title3",
+      "art-13",
+      "Artículo 13. Compromiso por la accesibilidad universal "
     ]
   ],
   "netos": [
@@ -17633,6 +17879,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title10",
       "art-338",
       "Artículo 338. Exención del Impuesto sobre el Valor Añad"
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title3",
+      "art-19",
+      "Artículo 19. Retribución por costes de operación y mant"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title4",
+      "art-113",
+      "Artículo 113. El domicilio fiscal de las personas físic"
     ]
   ],
   "negativos": [
@@ -17947,6 +18211,42 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-10",
       "Artículo 10. Funciones de la Dirección."
+    ],
+    [
+      "BOE-A-2019-315",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 3/2013, de 4 de juni"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-64",
+      "Artículo 64. Catálogo Español de Especies Exóticas Inva"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-3",
+      "Artículo 3. Plan de restauración: requisitos generales "
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-4",
+      "Artículo 4. Solicitud de autorización del plan de resta"
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-56",
+      "Artículo 56."
     ]
   ],
   "necesitadas": [
@@ -18011,6 +18311,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title4",
+      "art-99",
+      "Artículo 99. Tramitación de las diligencias."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-185",
+      "Artículo 185. Formalización de las actas."
     ]
   ],
   "negada": [
@@ -18359,6 +18671,48 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "articulo-veinticuatro",
       "Artículo veinticuatro"
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title3",
+      "art-17",
+      "Artículo 17. Documentación de las inspecciones."
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title2",
+      "art-4",
+      "Artículo 4. Criterios de sostenibilidad aplicables a la"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title3",
+      "art-46",
+      "Artículo 46. Medidas de conservación de la Red Natura 2"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-57",
+      "Artículo 57. Prohibiciones y garantía de conservación p"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-59",
+      "Artículo 59. Efectos de la inclusión en el Catálogo Esp"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title4",
+      "art-72",
+      "Artículo 72. Contenido de los certificados tributarios."
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-37",
+      "Artículo 37. Política de prevención de accidentes grave"
     ]
   ],
   "negare": [
@@ -18409,6 +18763,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "articulo-vigesimo-octavo-acceso-telematico-a-los-registros",
       "Artículo vigésimo octavo. Acceso telemático a los Regis"
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-75",
+      "Artículo 75."
     ]
   ],
   "negocial": [
@@ -18749,6 +19115,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title8",
       "art-218",
       "Artículo 218. Obligaciones relativas a la gestión y eje"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-39",
+      "Artículo 39. Obligación de informar acerca de valores, "
     ]
   ],
   "neutralizacion": [
@@ -19089,6 +19461,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-50",
       "Artículo 50. Mecanismos de colaboración entre el Minist"
+    ],
+    [
+      "BOE-A-2019-315",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 24/2013, de 26 de di"
     ]
   ],
   "neutro": [
@@ -19205,6 +19583,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title8",
       "art-37",
       "Artículo 37. Prohibición de discriminación."
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title1",
+      "art-6",
+      "Artículo 6. Principio de igualdad y no discriminación e"
     ]
   ],
   "neonatal": [
@@ -19493,6 +19877,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-77",
       "Artículo 77. Límites a las posiciones y controles de la"
+    ],
+    [
+      "BOE-A-2022-17040",
+      "title8",
+      "art-23",
+      "Artículo 23. Incremento retributivo adicional del perso"
+    ],
+    [
+      "BOE-A-2004-15457",
+      "title1",
+      "art-1-bis",
+      "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-2004-15457",
+      "title1",
+      "art-9",
+      "Artículo 9. Productos petrolíferos sujetos a la obligac"
+    ],
+    [
+      "BOE-A-2004-15457",
+      "title1",
+      "art-10",
+      "Artículo 10. Contabilización de existencias mínimas de "
     ]
   ],
   "necesitase": [
@@ -19803,6 +20211,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title11",
       "art-58",
       "Artículo 58. Cuantías."
+    ]
+  ],
+  "negligentemente": [
+    [
+      "BOE-A-2022-17099",
+      "title5",
+      "art-61",
+      "Artículo 61. Responsables de la infracción."
+    ]
+  ],
+  "neea": [
+    [
+      "BOE-A-2022-8121",
+      "title2",
+      "art-17",
+      "Artículo 17. Eficiencia energética en instalaciones de "
+    ]
+  ],
+  "next": [
+    [
+      "BOE-A-2024-24840",
+      "title2",
+      "art-17",
+      "Artículo 17. Publicidad."
     ]
   ]
 };

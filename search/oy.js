@@ -79,6 +79,24 @@ window.BOE_SEARCH_SHARDS["oy"] = {
       "title5",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-1972-927",
+      "title10",
+      "art-41",
+      "Art. 41."
+    ],
+    [
+      "BOE-A-1972-927",
+      "title11",
+      "art-44",
+      "Art. 44."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "oyente": [
@@ -95,6 +113,14 @@ window.BOE_SEARCH_SHARDS["oy"] = {
       "title5",
       "art-83",
       "Artículo 83. Protección de los menores en el servicio d"
+    ]
+  ],
+  "oyeron": [
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-65",
+      "Artículo 65."
     ]
   ]
 };

@@ -289,6 +289,78 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos y criterios de actuación."
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title3",
+      "art-14",
+      "Artículo 14. Situaciones de especial vulnerabilidad."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-55",
+      "Artículo 55. Reintroducción de especies silvestres autó"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-64",
+      "Artículo 64. Catálogo Español de Especies Exóticas Inva"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-64-ter",
+      "Artículo 64 ter. Especies catalogadas como exóticas inv"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-65",
+      "Artículo 65. Especies objeto de caza y pesca."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title2",
+      "art-13",
+      "Artículo 13. Medios de comunicación."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title2",
+      "art-16",
+      "Artículo 16. Consejo Interterritorial del Sistema Nacio"
+    ],
+    [
+      "BOE-A-2008-14855",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2024-4616",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización general del departamento."
+    ],
+    [
+      "BOE-A-2024-4616",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Igualdad y para la "
+    ],
+    [
+      "BOE-A-2024-4616",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General para la Igualdad de Trato"
+    ],
+    [
+      "BOE-A-2024-4616",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General para la Igualdad real y e"
     ]
   ],
   "errores": [
@@ -849,6 +921,54 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title5",
       "art-83",
       "Artículo 83."
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title8",
+      "art-26",
+      "Artículo 26. Revisión ante el profesorado o, en su caso"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title3",
+      "art-31",
+      "Artículo 31. Ayudas de Estado por el incremento de los "
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title3",
+      "art-32",
+      "Artículo 32. Ayudas de Estado a empresas armadoras de b"
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title4",
+      "art-27",
+      "Artículo 27. Apertura de los sobres."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title5",
+      "art-125",
+      "Artículo 125. Terminación del procedimiento de devoluci"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title5",
+      "art-163",
+      "Artículo 163. Iniciación del procedimiento de comprobac"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-186",
+      "Artículo 186. Tramitación de las actas con acuerdo."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-187",
+      "Artículo 187. Tramitación de las actas de conformidad."
     ]
   ],
   "error": [
@@ -1499,6 +1619,54 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title7",
       "art-121",
       "Artículo 121"
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title5",
+      "art-30",
+      "Artículo 30. Principios básicos de los derechos, facult"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title5",
+      "art-124",
+      "Artículo 124. Tramitación del procedimiento de devoluci"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title5",
+      "art-132",
+      "Artículo 132. Pago o compensación de las devoluciones t"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-187",
+      "Artículo 187. Tramitación de las actas de conformidad."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-188",
+      "Artículo 188. Tramitación de las actas de disconformida"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-197-quater",
+      "Artículo 197 quater. Reglas generales de la tramitación"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title8",
+      "art-208",
+      "Artículo 208. Procedimiento de recuperación en supuesto"
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "erosion": [
@@ -1567,6 +1735,36 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-53",
       "Artículo 53. Control de requisitos adicionales sobre el"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-13",
+      "Artículo 13. Parte II: Medidas previstas para la rehabi"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-25",
+      "Artículo 25. Diseño y construcción de una instalación d"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-27",
+      "Artículo 27. Estudios de estabilidad geotécnica."
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-29",
+      "Artículo 29. Proyecto constructivo de instalaciones de "
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-34",
+      "Artículo 34. Proyecto de cierre y clausura de una insta"
     ]
   ],
   "erradicar": [
@@ -1689,6 +1887,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-21",
       "Artículo 21. Servicio de prevención de las situaciones "
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "eran": [
@@ -1745,6 +1949,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-109",
       "Artículo 109. Comunicación previa a la Agencia Estatal "
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title4",
+      "art-38",
+      "Artículo 38. Condiciones del derecho a la pensión."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title5",
+      "art-102",
+      "Artículo 102. Liquidación de concesiones y autorizacion"
     ]
   ],
   "erupciones": [
@@ -1795,6 +2011,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title5",
       "art-61",
       "Artículo 61. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2024-5481",
+      "title1",
+      "art-11",
+      "Artículo 11. Comisionado especial para la Reconstrucció"
     ]
   ],
   "erario": [
@@ -1847,6 +2069,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title5",
       "art-178",
       "Artículo 178. Negociación algorítmica."
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title6",
+      "art-43",
+      "Artículo 43. Grado de llenado de cisternas."
     ]
   ],
   "erronea": [
@@ -1891,6 +2119,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-21",
       "Artículo 21. Revocación del derecho."
+    ],
+    [
+      "BOE-A-1990-31086",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "eruptivos": [
@@ -1967,6 +2201,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-18",
       "Artículo 18. Confidencialidad."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "erasmus": [
@@ -2157,6 +2397,24 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "articulo-sesenta",
       "Artículo sesenta."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-38",
+      "Artículo 38. Actos públicos contrarios a la memoria dem"
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-52",
+      "Artículo 52. Protección de los lugares de memoria democ"
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title5",
+      "art-62",
+      "Artículo 62. Infracciones."
     ]
   ],
   "erizos": [
@@ -2217,6 +2475,22 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-7",
       "Artículo 7. Supuestos de autorización expresa para el d"
+    ]
+  ],
+  "erradicarla": [
+    [
+      "BOE-A-2024-4616",
+      "title1",
+      "art-3",
+      "Artículo 3. Delegación del Gobierno contra la Violencia"
+    ]
+  ],
+  "erosionabilidad": [
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-22",
+      "Artículo 22. Estudio geológico-geotécnico del emplazami"
     ]
   ]
 };

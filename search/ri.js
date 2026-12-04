@@ -49,6 +49,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-72",
       "Artículo 72. Usos y actividades permitidas en el domini"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-51",
+      "Artículo 51. Habilitación al Real Patronato sobre Disca"
     ]
   ],
   "rias": [
@@ -2269,6 +2275,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "articulo-cincuenta-y-seis",
       "Artículo cincuenta y seis"
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title15",
+      "art-60",
+      "Artículo 60. Principios generales."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title5",
+      "art-69",
+      "Artículo 69. Objetivos de la Red española de Reservas d"
     ]
   ],
   "ritmo": [
@@ -2379,6 +2397,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title8",
       "art-142",
       "Artículo 142. Incidencias en la ejecución y autorizacio"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "rigen": [
@@ -2897,6 +2921,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "articulo-cuarenta-y-cuatro",
       "Artículo cuarenta y cuatro"
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title7",
+      "art-21",
+      "Artículo 21. Prácticas académicas externas y formación "
+    ],
+    [
+      "BOE-A-2022-7191",
+      "title3",
+      "art-12",
+      "Artículo 12. Política de seguridad y requisitos mínimos"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title5",
+      "art-92",
+      "Artículo 92. Autorizaciones."
     ]
   ],
   "rige": [
@@ -3307,6 +3349,48 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza del Cuerpo de Inspectores de Edu"
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title7",
+      "art-21",
+      "Artículo 21. Prácticas académicas externas y formación "
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-27",
+      "Artículo 27. Derecho de acceso y consulta de los docume"
+    ],
+    [
+      "BOE-A-2015-5794",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios generales de las actuaciones de "
+    ],
+    [
+      "BOE-A-1983-28126",
+      "title1",
+      "articulo-primero-naturaleza-y-regimen-juridico",
+      "Artículo primero. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2023-18911",
+      "title2",
+      "art-3",
+      "Artículo 3. Régimen jurídico."
+    ],
+    [
+      "BOE-A-1999-18663",
+      "title2",
+      "art-7",
+      "Artículo 7. Autorización de las entidades colaboradoras"
+    ],
+    [
+      "BOE-A-2004-15457",
+      "title2",
+      "art-22",
+      "Artículo 22. Naturaleza y régimen jurídico."
     ]
   ],
   "rijan": [
@@ -3507,6 +3591,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-5",
       "Artículo 5. Entidades de la economía social."
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title2",
+      "art-17",
+      "Artículo 17. Práctica de las inscripciones voluntarias."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title5",
+      "art-100",
+      "Artículo 100. Extinción de las autorizaciones y concesi"
     ]
   ],
   "riego": [
@@ -3653,6 +3749,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-59",
       "Artículo 59."
+    ],
+    [
+      "BOE-A-2002-8129",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales."
+    ],
+    [
+      "BOE-A-2002-8129",
+      "title1",
+      "art-3",
+      "Artículo 3. Programas de actuación."
+    ],
+    [
+      "BOE-A-2002-8129",
+      "title1",
+      "art-11",
+      "Artículo 11. Ayudas a las explotaciones agrarias para i"
     ]
   ],
   "rinde": [
@@ -3813,6 +3927,36 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-55",
       "Artículo 55."
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title3",
+      "art-22",
+      "Artículo 22. Funciones de las mesas de contratación."
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title3",
+      "art-23",
+      "Artículo 23. Mesa de diálogo competitivo."
+    ],
+    [
+      "BOE-A-1972-927",
+      "title6",
+      "art-27",
+      "Art. 27."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-45",
+      "Artículo 45. Obligación de información de determinados "
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-49-ter",
+      "Artículo 49 ter. Obligación de información de determina"
     ]
   ],
   "rite": [
@@ -3859,6 +4003,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-9",
       "Artículo 9. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title2",
+      "art-20",
+      "Artículo 20. Tipo impositivo del Impuesto Especial sobr"
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title2",
+      "art-21",
+      "Artículo 21. Tipo impositivo del Impuesto Especial sobr"
     ]
   ],
   "rigiendo": [
@@ -3893,6 +4049,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2022-7191",
+      "title3",
+      "art-24",
+      "Artículo 24. Registro de actividad y detección de códig"
     ]
   ],
   "riqueza": [
@@ -4081,6 +4243,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title8",
       "art-131",
       "Artículo 131"
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title2",
+      "art-4",
+      "Artículo 4. Criterios de sostenibilidad aplicables a la"
+    ],
+    [
+      "BOE-A-2015-5794",
+      "title2",
+      "art-10",
+      "Artículo 10. Comunicación cultural entre Administracion"
     ]
   ],
   "riadas": [
@@ -4135,6 +4309,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y régimen jurídico."
+    ],
+    [
+      "BOE-A-1997-11145",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "riberas": [
@@ -4239,6 +4419,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-45",
       "Artículo 45. Del voluntariado en la cooperación para el"
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title1",
+      "art-2",
+      "Artículo 2. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-61",
+      "Artículo 61. Excepciones."
     ]
   ],
   "rieles": [
@@ -4281,6 +4473,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-35",
       "Artículo 35. Artes menores de trampa."
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title3",
+      "art-8",
+      "Artículo 8. Envases, embalajes, grandes recipientes par"
     ]
   ],
   "rin": [
@@ -4295,6 +4493,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-27",
       "Artículo 27. Retribución financiera de la inversión."
+    ],
+    [
+      "BOE-A-2008-4144",
+      "title1",
+      "art-3",
+      "Artículo 3. Retribución de las actividades de transport"
     ]
   ],
   "riguroso": [
@@ -4389,6 +4593,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-25",
+      "Artículo 25. Diseño y construcción de una instalación d"
     ]
   ],
   "rindan": [
@@ -4553,6 +4763,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-147",
       "Artículo 147. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-1997-11145",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas de higiene personal y de protección"
     ]
   ],
   "rina": [
@@ -4561,6 +4777,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-12",
       "Artículo 12. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title5",
+      "art-41",
+      "Artículo 41. Protección contra las vejaciones leves."
     ]
   ],
   "rioja": [
@@ -4665,6 +4887,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Artículo 3. Condiciones de cría en las explotaciones de"
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title2",
+      "art-4",
+      "Artículo 4. Criterios de sostenibilidad aplicables a la"
     ]
   ],
   "rigurosidad": [
@@ -4715,6 +4949,62 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-76",
       "Artículo 76."
+    ]
+  ],
+  "rid": [
+    [
+      "BOE-A-2014-2110",
+      "title3",
+      "art-19",
+      "Artículo 19. Importación de cisternas, vehículos baterí"
+    ]
+  ],
+  "rivera": [
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-41",
+      "Artículo 41. Supresión de títulos nobiliarios."
+    ]
+  ],
+  "rica": [
+    [
+      "BOE-A-2022-8121",
+      "title2",
+      "art-4",
+      "Artículo 4. Criterios de sostenibilidad aplicables a la"
+    ]
+  ],
+  "ricas": [
+    [
+      "BOE-A-2022-8121",
+      "title2",
+      "art-4",
+      "Artículo 4. Criterios de sostenibilidad aplicables a la"
+    ]
+  ],
+  "rituales": [
+    [
+      "BOE-A-2015-5794",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de patrimonio cultural inmaterial."
+    ]
+  ],
+  "riola": [
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-51",
+      "Artículo 51. Habilitación al Real Patronato sobre Disca"
+    ]
+  ],
+  "riba": [
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-51",
+      "Artículo 51. Habilitación al Real Patronato sobre Disca"
     ]
   ]
 };

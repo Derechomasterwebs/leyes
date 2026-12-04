@@ -3445,6 +3445,54 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-152",
       "Artículo 152. Participaciones significativas."
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title4",
+      "art-23",
+      "Artículo 23. Cuota de derechos pasivos."
+    ],
+    [
+      "BOE-A-2021-16477",
+      "title1",
+      "articulo-decimoprimero",
+      "Artículo decimoprimero."
+    ],
+    [
+      "BOE-A-2022-7191",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-54-ter",
+      "Artículo 54 ter. Obligación de información de determina"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title5",
+      "art-147",
+      "Artículo 147. Revocación del número de identificación f"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-45",
+      "Artículo 45. Concesión directa de subvenciones para est"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-46",
+      "Artículo 46. Concesión directa de subvenciones para est"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-51",
+      "Artículo 51. Habilitación al Real Patronato sobre Disca"
     ]
   ],
   "queden": [
@@ -4101,6 +4149,54 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-8",
       "Artículo 8. Consulta e intercambio de información entre"
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title2",
+      "art-26",
+      "Artículo 26. Áreas de servicio, áreas de descanso y apa"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-65",
+      "Artículo 65. Especies objeto de caza y pesca."
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title4",
+      "art-72",
+      "Artículo 72. Procedimiento para la mutación demanial."
+    ],
+    [
+      "BOE-A-2024-4616",
+      "title1",
+      "art-7",
+      "Artículo 7. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-34",
+      "Artículo 34. Cumplimentación de la declaración anual de"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-50",
+      "Artículo 50. Régimen de ayudas a entidades deportivas i"
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-59",
+      "Artículo 59."
     ]
   ],
   "queda": [
@@ -8077,6 +8173,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "articulo-veintitres",
       "Artículo veintitrés"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-24",
+      "Artículo 24. Estudio hidrológico del emplazamiento de u"
     ]
   ],
   "quorum": [
@@ -8265,6 +8367,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2023-18911",
+      "title4",
+      "art-17",
+      "Artículo 17. Convocatoria y quórum del Consejo Rector."
     ]
   ],
   "quejas": [
@@ -8675,6 +8783,48 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-11",
       "Artículo 11. Contenido y servicios de las sedes electró"
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title10",
+      "art-32",
+      "Artículo 32. Derechos de los y las representantes estud"
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title10",
+      "art-33",
+      "Artículo 33. Responsabilidades de los y las representan"
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title13",
+      "art-48",
+      "Artículo 48. Funciones."
+    ],
+    [
+      "BOE-A-2024-5482",
+      "title1",
+      "art-8",
+      "Artículo 8. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2024-5481",
+      "title1",
+      "art-9",
+      "Artículo 9. Subsecretaría de Política Territorial y Mem"
+    ],
+    [
+      "BOE-A-1983-28126",
+      "title1",
+      "articulo-tercero-funciones",
+      "Artículo tercero. Funciones."
+    ],
+    [
+      "BOE-A-2024-4616",
+      "title1",
+      "art-7",
+      "Artículo 7. Secretaría General Técnica."
     ]
   ],
   "quater": [
@@ -9535,6 +9685,48 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-35-quater",
       "Artículo 35 quater."
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title4",
+      "art-37-quater",
+      "Artículo 37 quáter. Abono de las pensiones en favor de "
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-64-quater",
+      "Artículo 64 quáter. Uso de las especies exóticas y las "
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title6",
+      "art-70",
+      "Artículo 70. Funciones del Fiscal contra la Violencia s"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title2",
+      "art-20-quater",
+      "Artículo 20 quáter. Liquidación del caudal hereditario."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-39-quater",
+      "Artículo 39 quater. Obligación de informar sobre Cuenta"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-42-quater",
+      "Artículo 42 quater. Obligación de informar acerca de la"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-197-quater",
+      "Artículo 197 quater. Reglas generales de la tramitación"
     ]
   ],
   "quinquies": [
@@ -10107,6 +10299,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-12-bis",
       "Artículo 12 bis. Declaración judicial de extinción de u"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-197-quinquies",
+      "Artículo 197 quinquies. Cálculo y tramitación de la liq"
     ]
   ],
   "quimicas": [
@@ -10361,6 +10559,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-41",
       "Artículo 41. Obligaciones de los fabricantes, importado"
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title3",
+      "art-8",
+      "Artículo 8. Envases, embalajes, grandes recipientes par"
     ]
   ],
   "quioscos": [
@@ -11233,6 +11437,60 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-23",
       "Artículo 23. Superación de las fases de oposición y con"
+    ],
+    [
+      "BOE-A-2021-16477",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2021-16477",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2021-16477",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-64",
+      "Artículo 64. Catálogo Español de Especies Exóticas Inva"
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title3",
+      "art-24",
+      "Artículo 24. Penalización por insuficiente prudencia fi"
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title6",
+      "art-58",
+      "Artículo 58. Competencias en el orden penal."
+    ],
+    [
+      "BOE-A-1983-28126",
+      "title1",
+      "articulo-quinto-financiacion",
+      "Artículo quinto. Financiación."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-3",
+      "Artículo 3. Formación de los censos tributarios en el á"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-34",
+      "Artículo 34. Cumplimentación de la declaración anual de"
     ]
   ],
   "quinquenalmente": [
@@ -11253,6 +11511,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title9",
       "art-107",
       "Artículo 107. Transferencias, mecanismos de nivelación "
+    ],
+    [
+      "BOE-A-2021-6624",
+      "title4",
+      "art-10",
+      "Artículo 10. Constatación periódica del cumplimiento de"
     ]
   ],
   "quinquenal": [
@@ -11333,6 +11597,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-36",
       "Artículo 36. Estrategia de la nutrición, actividad físi"
+    ],
+    [
+      "BOE-A-2021-6624",
+      "title4",
+      "art-10",
+      "Artículo 10. Constatación periódica del cumplimiento de"
     ]
   ],
   "quintos": [
@@ -11703,6 +11973,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4-bis",
       "Artículo 4 bis. Derechos de las personas cuidadoras no "
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title2",
+      "art-17",
+      "Artículo 17. Práctica de las inscripciones voluntarias."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title6",
+      "art-57",
+      "Artículo 57. Pérdida de la competencia objetiva cuando "
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-65",
+      "Artículo 65. Objeto y desarrollo."
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-67",
+      "Artículo 67. Subvenciones por retorno del talento."
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title3",
+      "art-23",
+      "Artículo 23. Mecanismo de financiación para las pymes a"
     ]
   ],
   "quebrantos": [
@@ -12383,6 +12683,42 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-146",
       "Artículo 146."
+    ],
+    [
+      "BOE-A-1972-927",
+      "title6",
+      "art-23",
+      "Art. 23."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-181",
+      "Artículo 181. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-197-bis",
+      "Artículo 197 bis. Actuaciones a seguir en caso de exist"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-45",
+      "Artículo 45. Concesión directa de subvenciones para est"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-46",
+      "Artículo 46. Concesión directa de subvenciones para est"
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-75",
+      "Artículo 75."
     ]
   ],
   "quincuagesima": [
@@ -12469,6 +12805,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-17040",
+      "title7",
+      "art-21",
+      "Artículo 21. Deducción en el Impuesto sobre la Renta de"
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title3",
+      "art-24",
+      "Artículo 24. Modificación de la Ley 31/2022, de 23 de d"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title3",
+      "art-24",
+      "Artículo 24. Mecanismo para financiación de empresas af"
     ]
   ],
   "quedo": [
@@ -12507,6 +12861,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-62",
       "Artículo 62. Efectos de la retirada de la proposición, "
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-60",
+      "Artículo 60."
     ]
   ],
   "quirofano": [
@@ -12559,6 +12919,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-3",
+      "Artículo 3. Plan de restauración: requisitos generales "
     ]
   ],
   "quimicos": [
@@ -12855,6 +13221,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-25",
       "Artículo 25. Protección de trabajadores especialmente s"
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title6",
+      "art-44",
+      "Artículo 44. Procedimiento de carga y descarga."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipificación y clasificación de las infrac"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-197",
+      "Artículo 197. Otras actuaciones inspectoras."
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-3",
+      "Artículo 3. Plan de restauración: requisitos generales "
     ]
   ],
   "quesos": [
@@ -13199,6 +13589,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-137",
       "Artículo 137."
+    ],
+    [
+      "BOE-A-1972-927",
+      "title10",
+      "art-42",
+      "Art. 42."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-197-quinquies",
+      "Artículo 197 quinquies. Cálculo y tramitación de la liq"
     ]
   ],
   "quaterdecies": [
@@ -13407,6 +13809,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-14",
       "Artículo 14. Prestaciones de promoción de la autonomía "
+    ],
+    [
+      "BOE-A-2004-15457",
+      "title1",
+      "art-21",
+      "Artículo 21. Diversificación del suministro."
     ]
   ],
   "quisiera": [
@@ -13427,6 +13835,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-81",
       "Artículo 81 (1)."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-75",
+      "Artículo 75."
     ]
   ],
   "querella": [
@@ -13555,6 +13969,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-124-bis",
       "Artículo 124 bis. Especialidades en materia de declarac"
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title6",
+      "art-57",
+      "Artículo 57. Pérdida de la competencia objetiva cuando "
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-197-ter",
+      "Artículo 197 ter. Excepciones a la práctica de liquidac"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-197-quater",
+      "Artículo 197 quater. Reglas generales de la tramitación"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-197-sexies",
+      "Artículo 197 sexies. Efectos de la resolución judicial "
     ]
   ],
   "quebrantamiento": [
@@ -13683,6 +14121,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-140",
       "Artículo 140."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title5",
+      "art-40",
+      "Artículo 40. Quebrantamiento de condena."
     ]
   ],
   "quebrantado": [
@@ -13997,6 +14441,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-10",
       "Artículo 10. Inclusión de una sustancia activa en los a"
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title3",
+      "art-8",
+      "Artículo 8. Envases, embalajes, grandes recipientes par"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-3",
+      "Artículo 3. Plan de restauración: requisitos generales "
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-34",
+      "Artículo 34. Proyecto de cierre y clausura de una insta"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-35",
+      "Artículo 35. Mantenimiento y control posterior a la cla"
     ]
   ],
   "quimico": [
@@ -14101,6 +14569,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-6",
       "Artículo 6. Tratamiento del agua."
+    ],
+    [
+      "BOE-A-1997-11145",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "quiebra": [
@@ -14235,6 +14709,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-111",
       "Artículo 111. Pérdida de la garantía en caso de quiebra"
+    ],
+    [
+      "BOE-A-2004-15457",
+      "title1",
+      "art-10",
+      "Artículo 10. Contabilización de existencias mínimas de "
     ]
   ],
   "quieres": [
@@ -14373,6 +14853,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title9",
       "art-324",
       "Artículo 324. Régimen aplicable a los incumplimientos d"
+    ],
+    [
+      "BOE-A-2007-13022",
+      "title6",
+      "art-17-bis",
+      "Artículo 17 bis. Sanciones."
     ]
   ],
   "quincena": [
@@ -14545,6 +15031,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-38",
       "Artículo 38. Tipos impositivos del Impuesto sobre Hidro"
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title2",
+      "art-13",
+      "Artículo 13. Tipos de gravamen del Impuesto sobre Hidro"
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title2",
+      "art-14",
+      "Artículo 14. Tipos de gravamen del Impuesto sobre Hidro"
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title2",
+      "art-15",
+      "Artículo 15. Tipos de gravamen del Impuesto sobre Hidro"
+    ],
+    [
+      "BOE-A-2004-15457",
+      "title1",
+      "art-10",
+      "Artículo 10. Contabilización de existencias mínimas de "
     ]
   ],
   "querosenos": [
@@ -14553,6 +15063,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-50",
       "Artículo 50. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2004-15457",
+      "title1",
+      "art-9",
+      "Artículo 9. Productos petrolíferos sujetos a la obligac"
     ]
   ],
   "quad": [
@@ -14821,6 +15337,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-9",
       "Artículo 9. Restricciones a la circulación de vegetales"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title1",
+      "art-11",
+      "Artículo 11. Obligación de reducción de la intensidad d"
     ]
   ],
   "quieren": [
@@ -15189,6 +15711,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-16",
       "Artículo 16. Análisis de los mercados de referencia."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-197-bis",
+      "Artículo 197 bis. Actuaciones a seguir en caso de exist"
     ]
   ],
   "quo": [
@@ -15205,6 +15733,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-120",
       "Artículo 120. Tramitación y resolución de la tercería."
+    ],
+    [
+      "BOE-A-1990-31086",
+      "title3",
+      "art-14",
+      "Artículo 14. Modificaciones del orden del escalafón."
     ]
   ],
   "quehaceres": [
@@ -15229,6 +15763,90 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "articulo-cuarenta-y-dos",
       "Artículo cuarenta y dos"
+    ]
+  ],
+  "quincenas": [
+    [
+      "BOE-A-1987-12158",
+      "title3",
+      "art-9",
+      "Art. 9. Control."
+    ]
+  ],
+  "queipo": [
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-41",
+      "Artículo 41. Supresión de títulos nobiliarios."
+    ]
+  ],
+  "quebrantando": [
+    [
+      "BOE-A-2004-21760",
+      "title5",
+      "art-37",
+      "Artículo 37. Protección contra los malos tratos."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title5",
+      "art-38",
+      "Artículo 38. Protección contra las amenazas."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title5",
+      "art-39",
+      "Artículo 39. Protección contra las coacciones."
+    ]
+  ],
+  "quebrantaren": [
+    [
+      "BOE-A-2004-21760",
+      "title5",
+      "art-40",
+      "Artículo 40. Quebrantamiento de condena."
+    ]
+  ],
+  "quedados": [
+    [
+      "BOE-A-1972-927",
+      "title6",
+      "art-28",
+      "Art. 28."
+    ]
+  ],
+  "quitarse": [
+    [
+      "BOE-A-1999-18663",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ]
+  ],
+  "quart": [
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-51",
+      "Artículo 51. Habilitación al Real Patronato sobre Disca"
+    ]
+  ],
+  "queria": [
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-65",
+      "Artículo 65."
+    ]
+  ],
+  "quebrado": [
+    [
+      "BOE-A-2004-15457",
+      "title1",
+      "art-10",
+      "Artículo 10. Contabilización de existencias mínimas de "
     ]
   ]
 };

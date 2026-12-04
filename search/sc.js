@@ -350,5 +350,13 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "art-58",
       "Artículo 58. Cuantías."
     ]
+  ],
+  "science": [
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-76-bis",
+      "Artículo 76 bis. Mejora de la empleabilidad e inserción"
+    ]
   ]
 };

@@ -751,6 +751,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title9",
       "art-149",
       "Artículo 149"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-173",
+      "Artículo 173. Obligación de atender a los órganos de in"
     ]
   ],
   "aerea": [
@@ -1485,6 +1491,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-73",
       "Artículo 73. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-61",
+      "Artículo 61. Excepciones."
+    ],
+    [
+      "BOE-A-2008-14855",
+      "title1",
+      "art-5",
+      "Artículo 5. Comités especializados."
     ]
   ],
   "aeroportuario": [
@@ -1873,6 +1891,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-29",
       "Artículo 29. Acceso con animales de compañía a medios d"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento de determinación de afección "
+    ],
+    [
+      "BOE-A-2008-14855",
+      "title1",
+      "art-5",
+      "Artículo 5. Comités especializados."
     ]
   ],
   "aeronaves": [
@@ -2783,6 +2813,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-91",
       "Artículo 91."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title1",
+      "art-4",
+      "Artículo 4. Carreteras y Red de Carreteras del Estado."
     ]
   ],
   "aeroportuarios": [
@@ -3871,6 +3907,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title9",
       "art-149",
       "Artículo 149"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title1",
+      "art-13",
+      "Artículo 13. Combustibles y energía suministrados en el"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title2",
+      "art-13",
+      "Artículo 13. Elaboración y aprobación del Plan Estratég"
     ]
   ],
   "aeroportuaria": [
@@ -4579,6 +4627,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title9",
       "art-149",
       "Artículo 149"
+    ],
+    [
+      "BOE-A-2008-14855",
+      "title1",
+      "art-5",
+      "Artículo 5. Comités especializados."
     ]
   ],
   "aeronautica": [
@@ -6079,6 +6133,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title5",
       "art-17",
       "Artículo 17. Posibilidad de remisión de información por"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title3",
+      "art-32",
+      "Artículo 32. Ayudas de Estado a empresas armadoras de b"
     ]
   ],
   "aeronauticos": [
@@ -6189,6 +6249,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-1990-31086",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Escalas a integrar."
+    ],
+    [
+      "BOE-A-1990-31086",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Escalas a integrar."
+    ],
+    [
+      "BOE-A-1990-31086",
+      "title2",
+      "art-5",
+      "Artículo 5. Escalas a integrar."
     ]
   ],
   "aeronautico": [
@@ -6459,6 +6537,14 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title8",
       "art-40",
       "Artículo 40. Prevención de descargas contaminantes en l"
+    ]
+  ],
+  "aesia": [
+    [
+      "BOE-A-2023-18911",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica de la Agencia Española "
     ]
   ]
 };

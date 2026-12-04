@@ -1077,6 +1077,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-64",
       "Artículo 64. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title3",
+      "art-29",
+      "Artículo 29. Zona de dominio público."
     ]
   ],
   "oceanografia": [
@@ -1615,6 +1621,72 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-84",
       "Artículo 84."
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title2",
+      "art-25",
+      "Artículo 25. Línea de ayudas directas a empresas y prof"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title2",
+      "art-27",
+      "Artículo 27. Línea de ayudas directas a empresas ferrov"
+    ],
+    [
+      "BOE-A-2024-5481",
+      "title1",
+      "art-11",
+      "Artículo 11. Comisionado especial para la Reconstrucció"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-54",
+      "Artículo 54. Garantía de conservación de especies autóc"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title7",
+      "art-81",
+      "Artículo 81. Clasificación de las sanciones."
+    ],
+    [
+      "BOE-A-1995-7241",
+      "title5",
+      "art-20",
+      "Artículo 20. Reparación de daños."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title4",
+      "art-32",
+      "Artículo 32. Planes de colaboración."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title2",
+      "art-20-ter",
+      "Artículo 20 ter. Efectos de la declaración de heredero "
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title5",
+      "art-33",
+      "Artículo 33. Línea de ayudas directas a empresas ferrov"
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-52",
+      "Artículo 52. Desarrollo."
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-3",
+      "Artículo 3. Plan de restauración: requisitos generales "
     ]
   ],
   "ocasionado": [
@@ -1851,6 +1923,42 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title9",
       "art-329",
       "Artículo 329. Criterios determinantes de las sanciones."
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas de apoyo a la industria gas intensi"
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title3",
+      "art-16",
+      "Artículo 16. Conceptos retributivos."
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title3",
+      "art-27",
+      "Artículo 27. Criterios de admisibilidad de costes."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title3",
+      "art-56",
+      "Artículo 56. Ejercicio de la potestad de recuperación."
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title5",
+      "art-28",
+      "Artículo 28. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title5",
+      "art-30",
+      "Artículo 30. Ayuda extraordinaria y temporal para sufra"
     ]
   ],
   "octubre": [
@@ -2905,6 +3013,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-114",
       "Artículo 114. Honorarios y gastos de depósito y adminis"
+    ],
+    [
+      "BOE-A-1999-18663",
+      "title4",
+      "art-12",
+      "Artículo 12. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-18663",
+      "title4",
+      "art-13",
+      "Artículo 13. Infracciones muy graves."
     ]
   ],
   "ocasion": [
@@ -4285,6 +4405,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-47",
       "Artículo 47. Rentas o ingresos computables."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-64-ter",
+      "Artículo 64 ter. Especies catalogadas como exóticas inv"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title5",
+      "art-98",
+      "Artículo 98. Transmisión de derechos reales."
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-77",
+      "Artículo 77. Objeto."
     ]
   ],
   "ocasione": [
@@ -4563,6 +4701,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-105",
       "Artículo 105."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title3",
+      "art-59",
+      "Artículo 59. Ejercicio de la potestad de desahucio."
     ]
   ],
   "ocupabilidad": [
@@ -4595,6 +4745,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-28",
       "Artículo 28. Fomento del empleo."
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title1",
+      "art-4",
+      "Artículo 4. Preselección o selección de los participant"
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-23",
+      "Artículo 23. Colaboración público-privada o público-púb"
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-24",
+      "Artículo 24. Objeto."
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-36",
+      "Artículo 36. Finalidad."
     ]
   ],
   "ocupacional": [
@@ -4669,6 +4843,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-21",
       "Artículo 21. Acciones de información socio-laboral y or"
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-17",
+      "Artículo 17. Objeto."
     ]
   ],
   "ocupaciones": [
@@ -4911,6 +5091,48 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-167",
       "Artículo 167. Criterios de interpretación de los requis"
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title2",
+      "art-17",
+      "Artículo 17. Expropiación y afección de bienes y derech"
+    ],
+    [
+      "BOE-A-1995-7241",
+      "title2",
+      "art-8",
+      "Artículo 8. Deslinde."
+    ],
+    [
+      "BOE-A-1995-7241",
+      "title2",
+      "art-14",
+      "Artículo 14. Ocupaciones temporales."
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-29",
+      "Artículo 29. Programas públicos mixtos de empleo-formac"
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-63",
+      "Artículo 63. Subvenciones por asistencia técnica en emp"
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-71",
+      "Artículo 71. Incentivos a la contratación indefinida de"
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-76-bis",
+      "Artículo 76 bis. Mejora de la empleabilidad e inserción"
     ]
   ],
   "ocupadas": [
@@ -5159,6 +5381,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "articulo-sesenta-y-nueve",
       "Artículo sesenta y nueve"
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición y ámbito de aplicación de los pr"
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas destinatarias finales de los progr"
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-47",
+      "Artículo 47. Objeto y desarrollo."
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-59",
+      "Artículo 59. Personas destinatarias."
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-82",
+      "Artículo 82. Objeto."
     ]
   ],
   "octies": [
@@ -5529,6 +5781,42 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-13",
       "Artículo 13. Requisitos específicos."
+    ],
+    [
+      "BOE-A-2024-5482",
+      "title1",
+      "art-5",
+      "Artículo 5. Secretaría General de Formación Profesional"
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title3",
+      "art-29",
+      "Artículo 29. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title3",
+      "art-56",
+      "Artículo 56. Ejercicio de la potestad de recuperación."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title3",
+      "art-59",
+      "Artículo 59. Ejercicio de la potestad de desahucio."
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-60",
+      "Artículo 60. Desarrollo."
     ]
   ],
   "ocasional": [
@@ -6233,6 +6521,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title9",
       "art-309-bis",
       "Artículo 309 bis. Infracciones por incumplimiento de la"
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title4",
+      "art-33",
+      "Artículo 33. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title6",
+      "art-70",
+      "Artículo 70. Funciones del Fiscal contra la Violencia s"
+    ],
+    [
+      "BOE-A-2021-6624",
+      "title1",
+      "art-2",
+      "Artículo 2. Exenciones."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-3",
+      "Artículo 3. Formación de los censos tributarios en el á"
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-70",
+      "Artículo 70."
     ]
   ],
   "ocupara": [
@@ -6313,6 +6631,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-19",
       "Artículo 19. Vicepresidencia del Consejo General."
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title6",
+      "art-47",
+      "Artículo 47. Señalización."
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title5",
+      "art-61",
+      "Artículo 61. Igualdad jurídica."
     ]
   ],
   "ocupe": [
@@ -6795,6 +7125,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-143",
       "Artículo 143."
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title13",
+      "art-50",
+      "Artículo 50. El Pleno."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-54",
+      "Artículo 54. Valle de los Caídos."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title6",
+      "art-122",
+      "Artículo 122. Arrendamiento de inmuebles por la Adminis"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title6",
+      "art-127",
+      "Artículo 127. Resolución anticipada del contrato."
+    ],
+    [
+      "BOE-A-1972-927",
+      "title10",
+      "art-42",
+      "Art. 42."
     ]
   ],
   "ocasionales": [
@@ -6893,6 +7253,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-141",
       "Artículo 141."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-33",
+      "Artículo 33. Contenido de la declaración anual de opera"
     ]
   ],
   "ochenta": [
@@ -7615,6 +7981,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "articulo-ciento-ochenta-y-nueve",
       "Artículo ciento ochenta y nueve"
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title5",
+      "art-37",
+      "Artículo 37. Protección contra los malos tratos."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title5",
+      "art-38",
+      "Artículo 38. Protección contra las amenazas."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title5",
+      "art-39",
+      "Artículo 39. Protección contra las coacciones."
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title2",
+      "art-12",
+      "Artículo 12. Instrucción del procedimiento, resolución "
     ]
   ],
   "ocupan": [
@@ -7671,6 +8061,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-54",
+      "Artículo 54. Subvención del coste salarial."
     ]
   ],
   "ocurra": [
@@ -7727,6 +8123,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-57",
       "Artículo 57"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-37",
+      "Artículo 37. Política de prevención de accidentes grave"
     ]
   ],
   "octavo": [
@@ -7957,6 +8359,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "articulo-ciento-siete",
       "Artículo ciento siete"
+    ],
+    [
+      "BOE-A-2021-16477",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2021-16477",
+      "title1",
+      "articulo-octavo",
+      "Artículo octavo."
     ]
   ],
   "ocupen": [
@@ -8463,6 +8877,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-99",
       "Artículo 99."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title5",
+      "art-84",
+      "Artículo 84. Necesidad de título habilitante."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title7",
+      "art-163",
+      "Artículo 163. Potestades de la Dirección General del Pa"
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-50",
+      "Artículo 50."
     ]
   ],
   "ocupar": [
@@ -8921,6 +9353,48 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-33",
       "Artículo 33. Comisiones de servicio."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title2",
+      "art-12",
+      "Artículo 12. Aprobación de estudios y proyectos."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title5",
+      "art-84",
+      "Artículo 84. Necesidad de título habilitante."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title6",
+      "art-127",
+      "Artículo 127. Resolución anticipada del contrato."
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-43",
+      "Artículo 43. Requisitos de las obras y servicios."
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-20",
+      "Artículo 20. Elección del emplazamiento para una instal"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-21",
+      "Artículo 21. Estudios del área elegida para la ubicació"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-22",
+      "Artículo 22. Estudio geológico-geotécnico del emplazami"
     ]
   ],
   "ocupaban": [
@@ -9123,6 +9597,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-7",
       "Art. 7.º Características de los plaguicidas."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title3",
+      "art-29",
+      "Artículo 29. Zona de dominio público."
+    ],
+    [
+      "BOE-A-1997-11145",
+      "title2",
+      "art-5",
+      "Artículo 5. Prevención y reducción de la exposición."
     ]
   ],
   "ocurridas": [
@@ -9137,6 +9623,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-297",
       "Artículo 297 (1)."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-15",
+      "Artículo 15. Derecho de las víctimas a la verdad."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-29",
+      "Artículo 29. Derecho a la investigación."
     ]
   ],
   "ocasiono": [
@@ -9239,6 +9737,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-43",
       "Artículo 43. Régimen jurídico del personal de la Agenci"
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1990-31086",
+      "title3",
+      "art-10",
+      "Artículo 10. Ordenación e integración de conjuntos."
+    ],
+    [
+      "BOE-A-1990-31086",
+      "title3",
+      "art-11",
+      "Artículo 11. Proceso de integración opcional."
     ]
   ],
   "ocupando": [
@@ -9387,6 +9903,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-141",
       "Artículo 141."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-193",
+      "Artículo 193. Estimación indirecta de bases o cuotas."
     ]
   ],
   "ocultarlos": [
@@ -9691,6 +10213,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title9",
       "art-148",
       "Artículo 148"
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title3",
+      "art-6",
+      "Artículo 6. Derechos del estudiantado universitario."
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-44",
+      "Artículo 44. Criterios de selección de las obras y serv"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-13",
+      "Artículo 13. Parte II: Medidas previstas para la rehabi"
     ]
   ],
   "octava": [
@@ -10011,6 +10551,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-13",
       "Artículo 13. Actuación administrativa automatizada."
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias del Real Patronato."
+    ],
+    [
+      "BOE-A-1983-28126",
+      "title1",
+      "articulo-primero-naturaleza-y-regimen-juridico",
+      "Artículo primero. Naturaleza y régimen jurídico."
     ]
   ],
   "ochocientos": [
@@ -10063,6 +10615,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-11",
       "Artículo 11. Arán."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento general."
     ]
   ],
   "ocupacionales": [
@@ -10153,6 +10711,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title3",
+      "art-29",
+      "Artículo 29. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title3",
+      "art-56",
+      "Artículo 56. Ejercicio de la potestad de recuperación."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title6",
+      "art-122",
+      "Artículo 122. Arrendamiento de inmuebles por la Adminis"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title6",
+      "art-137",
+      "Artículo 137. Formas de enajenación."
     ]
   ],
   "ocde": [
@@ -10263,6 +10845,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-39",
       "Artículo 39. Sector privado empresarial y economía soci"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-44",
+      "Artículo 44. Régimen de información respecto de determi"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-54-ter",
+      "Artículo 54 ter. Obligación de información de determina"
     ]
   ],
   "ocurrencia": [
@@ -10277,6 +10871,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-19",
       "Artículo 19. Consideración del cambio climático en la p"
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title3",
+      "art-17",
+      "Artículo 17. Interdicción de declaraciones preventivas."
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-27",
+      "Artículo 27. Estudios de estabilidad geotécnica."
     ]
   ],
   "ocultas": [
@@ -10577,6 +11183,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-1997-11145",
+      "title2",
+      "art-8",
+      "Artículo 8. Vigilancia de la salud de las personas trab"
     ]
   ],
   "ocasionan": [
@@ -10681,6 +11293,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "articulo-octavo",
       "Artículo octavo"
+    ],
+    [
+      "BOE-A-1990-31086",
+      "title3",
+      "art-14",
+      "Artículo 14. Modificaciones del orden del escalafón."
     ]
   ],
   "ocuparen": [
@@ -10829,6 +11447,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-20",
+      "Artículo 20. Acceso a los terrenos afectados por trabaj"
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines de las políticas públicas de vivienda"
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title4",
+      "art-29",
+      "Artículo 29. Destino de los parques públicos de viviend"
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-74",
+      "Artículo 74."
     ]
   ],
   "ocasionadas": [
@@ -10941,6 +11583,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-21",
       "Artículo 21. Revisión del Fondo de Suficiencia Global."
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title4",
+      "art-49",
+      "Artículo 49. Procedimiento especial para la protección "
     ]
   ],
   "ocultando": [
@@ -11081,6 +11729,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-17",
       "Artículo 17. Aprobación de una línea de avales para la "
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title3",
+      "art-18",
+      "Artículo 18. Remisión de documentación."
     ]
   ],
   "ocean": [
@@ -11221,6 +11875,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-42",
       "Artículo 42. Práctica de las notificaciones a través de"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-3",
+      "Artículo 3. Plan de restauración: requisitos generales "
     ]
   ],
   "octanaje": [
@@ -11235,6 +11895,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-38",
       "Artículo 38. Tipos impositivos del Impuesto sobre Hidro"
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title2",
+      "art-13",
+      "Artículo 13. Tipos de gravamen del Impuesto sobre Hidro"
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title2",
+      "art-14",
+      "Artículo 14. Tipos de gravamen del Impuesto sobre Hidro"
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title2",
+      "art-15",
+      "Artículo 15. Tipos de gravamen del Impuesto sobre Hidro"
     ]
   ],
   "ocultar": [
@@ -11389,6 +12067,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-233",
       "Artículo 233. Inicio del expediente de reconstrucción d"
+    ],
+    [
+      "BOE-A-1972-927",
+      "title7",
+      "art-30",
+      "Art. 30."
+    ],
+    [
+      "BOE-A-1972-927",
+      "title8",
+      "art-34",
+      "Art. 34."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-56",
+      "Artículo 56."
     ]
   ],
   "ocultase": [
@@ -11547,6 +12243,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title10",
       "art-126-bis",
       "Artículo 126 bis. Resolución del contrato por modificac"
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title4",
+      "art-22",
+      "Artículo 22. Percepciones anejas a las pensiones de Cla"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title2",
+      "art-3",
+      "Artículo 3. Características, compatibilidad y concurren"
     ]
   ],
   "oceania": [
@@ -11627,6 +12335,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-15",
       "Artículo 15. Fondos mínimos."
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ocaso": [
@@ -11783,6 +12497,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-124",
       "Artículo 124 (1)."
+    ],
+    [
+      "BOE-A-2008-4144",
+      "title1",
+      "art-4",
+      "Artículo 4. Reconocimiento de inversiones."
     ]
   ],
   "ocana": [
@@ -11853,6 +12573,38 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-47",
       "Artículo 47."
+    ]
+  ],
+  "ocma": [
+    [
+      "BOE-A-2022-4972",
+      "title3",
+      "art-40",
+      "Artículo 40. Partidas presupuestarias en materia agrari"
+    ]
+  ],
+  "ocurrieron": [
+    [
+      "BOE-A-2022-17099",
+      "title2",
+      "art-9",
+      "Artículo 9. Registro y Censo Estatal de Víctimas."
+    ]
+  ],
+  "octogesima": [
+    [
+      "BOE-A-2022-17040",
+      "title8",
+      "art-23",
+      "Artículo 23. Incremento retributivo adicional del perso"
+    ]
+  ],
+  "oceanicas": [
+    [
+      "BOE-A-2007-21490",
+      "title2",
+      "art-15",
+      "Artículo 15. Del Marco estratégico de la Infraestructur"
     ]
   ]
 };

@@ -115,6 +115,18 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title8",
       "art-42",
       "Artículo 42. Medidas aplicables."
+    ],
+    [
+      "BOE-A-1972-927",
+      "title4",
+      "art-12",
+      "Art. 12."
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title4",
+      "art-29",
+      "Artículo 29. Procedimientos de tramitación preferente."
     ]
   ],
   "xiv": [
@@ -281,6 +293,24 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title4",
       "art-115",
       "Artículo 115. Reparación de los subsistemas estructural"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title4",
+      "art-47",
+      "Artículo 47. Acreditación de la condición de víctima de"
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title6",
+      "art-50",
+      "Artículo 50. Planta de los Juzgados de Violencia sobre "
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title6",
+      "art-52",
+      "Artículo 52. Constitución de los Juzgados."
     ]
   ],
   "xiphias": [
@@ -309,6 +339,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title4",
       "articulo-setenta-y-dos",
       "Artículo setenta y dos"
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title2",
+      "art-3",
+      "Artículo 3. La colección."
     ]
   ],
   "xinzo": [
@@ -323,6 +359,14 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title1",
       "art-6",
       "Artículo 6. Determinación de agrupación de partidos jud"
+    ]
+  ],
+  "xirivella": [
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-51",
+      "Artículo 51. Habilitación al Real Patronato sobre Disca"
     ]
   ]
 };

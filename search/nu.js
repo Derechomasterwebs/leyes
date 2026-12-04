@@ -5167,6 +5167,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-134",
       "Artículo 134. Numeración y registro de vehículos."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "nucleos": [
@@ -5475,6 +5481,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-72",
       "Artículo 72."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title1",
+      "art-4",
+      "Artículo 4. Carreteras y Red de Carreteras del Estado."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title3",
+      "art-36",
+      "Artículo 36. Limitación de accesos."
     ]
   ],
   "numericos": [
@@ -5961,6 +5979,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "articulo-ciento-noventa-y-siete-bis",
       "Artículo ciento noventa y siete bis"
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title2",
+      "art-16",
+      "Artículo 16. Ordenación del territorio y ordenación urb"
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento general."
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title6",
+      "art-36",
+      "Artículo 36. Prohibición del despido."
     ]
   ],
   "nula": [
@@ -6313,6 +6349,30 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "articulo-noventa-y-nueve",
       "Artículo noventa y nueve"
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title2",
+      "art-16",
+      "Artículo 16. Ordenación del territorio y ordenación urb"
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title3",
+      "art-28",
+      "Artículo 28. Zonas de protección de la carretera: dispo"
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title2",
+      "art-5",
+      "Artículo 5. Declaración de ilegalidad e ilegitimidad de"
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "nulos": [
@@ -6657,6 +6717,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title7",
       "articulo-doscientos-veintitres",
       "Artículo doscientos veintitrés."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "numerosa": [
@@ -7069,6 +7135,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "articulo-sexto",
       "Artículo sexto"
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title3",
+      "art-8",
+      "Artículo 8. Envases, embalajes, grandes recipientes par"
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title3",
+      "art-13",
+      "Artículo 13. Contraseñas."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title4",
+      "art-74",
+      "Artículo 74. Requisitos de la certificación de encontra"
     ]
   ],
   "nuevamente": [
@@ -7437,6 +7521,36 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title7",
       "art-9",
       "Artículo 9. Envasado."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title5",
+      "art-162",
+      "Artículo 162. Terminación del procedimiento de tasación"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-190",
+      "Artículo 190. Clases de liquidaciones derivadas de las "
+    ],
+    [
+      "BOE-A-1999-18663",
+      "title3",
+      "art-10",
+      "Artículo 10. Resultados de los reconocimientos."
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title4",
+      "art-31",
+      "Artículo 31. Medidas en el ámbito de las subastas judic"
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "numerosas": [
@@ -7861,6 +7975,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-18",
       "Artículo 18. Prestación económica para cuidados en el e"
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title3",
+      "art-13",
+      "Artículo 13. Compromiso por la accesibilidad universal "
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title5",
+      "art-70",
+      "Artículo 70. Características de las Reservas de la Bios"
     ]
   ],
   "numerados": [
@@ -8025,6 +8151,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-413",
       "Artículo 413."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title5",
+      "art-38",
+      "Artículo 38. Protección contra las amenazas."
     ]
   ],
   "numismatico": [
@@ -8435,6 +8567,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-82",
       "Artículo 82. Armonización de la normativa del Impuesto "
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-197-quinquies",
+      "Artículo 197 quinquies. Cálculo y tramitación de la liq"
     ]
   ],
   "numeradas": [
@@ -8569,6 +8707,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-290",
       "Artículo 290."
+    ],
+    [
+      "BOE-A-2010-12621",
+      "title5",
+      "art-16",
+      "Artículo 16. Soporte documental o físico y requisitos."
     ]
   ],
   "numericas": [
@@ -8633,6 +8777,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-220",
       "Artículo 220. Pensión de viudedad en supuestos de separ"
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title4",
+      "art-38",
+      "Artículo 38. Condiciones del derecho a la pensión."
+    ],
+    [
+      "BOE-A-1972-927",
+      "title6",
+      "art-23",
+      "Art. 23."
+    ],
+    [
+      "BOE-A-1972-927",
+      "title6",
+      "art-24",
+      "Art. 24."
     ]
   ],
   "nuestro": [
@@ -8779,6 +8941,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-68",
       "Artículo 68. Personas beneficiarias de la prestación ec"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title4",
+      "art-49",
+      "Artículo 49. Procedimiento especial para la protección "
+    ],
+    [
+      "BOE-A-2004-15457",
+      "title1",
+      "art-21",
+      "Artículo 21. Diversificación del suministro."
     ]
   ],
   "nucleares": [
@@ -8889,6 +9063,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-10",
       "Artículo 10. Funciones de la Dirección."
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title17",
+      "art-62",
+      "Artículo 62. Servicios de atención al estudiantado."
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title3",
+      "art-8",
+      "Artículo 8. Envases, embalajes, grandes recipientes par"
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title3",
+      "art-13",
+      "Artículo 13. Contraseñas."
     ]
   ],
   "numerico": [
@@ -9221,6 +9413,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-19",
       "Artículo 19. Promoción de la Protección Animal y dotaci"
+    ],
+    [
+      "BOE-A-2018-10939",
+      "title1",
+      "art-3",
+      "Artículo 3. Censo de instalaciones y operadores oleícol"
     ]
   ],
   "nuda": [
@@ -9241,6 +9439,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title19",
       "art-662",
       "Artículo 662. Tercer poseedor."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-54-bis",
+      "Artículo 54 bis. Obligación de informar sobre bienes in"
     ]
   ],
   "nudo": [
@@ -9423,6 +9627,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-10",
       "Artículo 10. Definiciones."
+    ],
+    [
+      "BOE-A-2019-315",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 24/2013, de 26 de di"
+    ],
+    [
+      "BOE-A-2022-17040",
+      "title4",
+      "art-17",
+      "Artículo 17. Utilización temporal de la capacidad reser"
     ]
   ],
   "numeral": [
@@ -9511,6 +9727,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 1/2000, de 7 de ene"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title2",
+      "art-11",
+      "Artículo 11. Formalización y presentación de solicitude"
     ]
   ],
   "nudos": [
@@ -9633,6 +9855,48 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-10",
       "Artículo 10. Definiciones."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title2",
+      "art-20",
+      "Artículo 20. Contribuciones especiales."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title3",
+      "art-28",
+      "Artículo 28. Zonas de protección de la carretera: dispo"
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title3",
+      "art-33",
+      "Artículo 33. Zona de limitación a la edificabilidad."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title3",
+      "art-36",
+      "Artículo 36. Limitación de accesos."
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title1",
+      "art-8",
+      "Artículo 8. Liberación de capacidad en los nudos reserv"
+    ],
+    [
+      "BOE-A-2019-315",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 24/2013, de 26 de di"
+    ],
+    [
+      "BOE-A-2022-17040",
+      "title4",
+      "art-17",
+      "Artículo 17. Utilización temporal de la capacidad reser"
     ]
   ],
   "numericamente": [
@@ -9715,6 +9979,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-9",
       "Artículo 9. Requisitos y criterios para la programación"
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-25",
+      "Artículo 25. Centro Documental de la Memoria Histórica."
     ]
   ],
   "nube": [
@@ -9729,6 +9999,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title8",
       "art-131",
       "Artículo 131. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-7191",
+      "title3",
+      "art-30",
+      "Artículo 30. Perfiles de cumplimiento específicos y acr"
     ]
   ],
   "nutritiva": [
@@ -9995,6 +10271,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-duodecimo-modificacion-de-los-articulos-93-y-94-de-",
       "Artículo duodécimo. Modificación de los artículos 93 y "
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title5",
+      "art-39",
+      "Artículo 39. Protección contra las coacciones."
     ]
   ],
   "numeraran": [
@@ -10069,6 +10351,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-octavo-creacion-de-la-entidad-publica-empresarial-e",
       "Artículo octavo. Creación de la entidad pública empresa"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title4",
+      "art-74",
+      "Artículo 74. Requisitos de la certificación de encontra"
     ]
   ],
   "nutricionales": [
@@ -10249,6 +10537,14 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title9",
       "art-142",
       "Artículo 142"
+    ]
+  ],
+  "nuts": [
+    [
+      "BOE-A-2022-8121",
+      "title2",
+      "art-10",
+      "Artículo 10. Cálculo del efecto de los biocarburantes, "
     ]
   ]
 };

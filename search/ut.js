@@ -5503,6 +5503,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title10",
       "art-192",
       "Artículo 192. Contenido de las proposiciones."
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title1",
+      "art-15",
+      "Artículo 15. Objeto y ámbito de aplicación."
     ]
   ],
   "utiles": [
@@ -5841,6 +5847,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-41",
       "Artículo 41. Obligaciones de los fabricantes, importado"
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title3",
+      "art-24",
+      "Artículo 24. Planes estatales en materia de vivienda y "
     ]
   ],
   "utilizaran": [
@@ -6335,6 +6347,66 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-4",
       "Artículo 4"
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title3",
+      "art-10",
+      "Artículo 10. Efectividad y garantía de los derechos."
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias del Real Patronato."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title2",
+      "art-11",
+      "Artículo 11. Estudios de carreteras."
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title1",
+      "art-5",
+      "Artículo 5. Actualización de los parámetros retributivo"
+    ],
+    [
+      "BOE-A-2022-7191",
+      "title3",
+      "art-19",
+      "Artículo 19. Adquisición de productos de seguridad y co"
+    ],
+    [
+      "BOE-A-2022-7191",
+      "title4",
+      "art-31",
+      "Artículo 31. Auditoría de la seguridad."
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title2",
+      "art-10",
+      "Artículo 10. Procedimiento de cálculo de los cargos uni"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title5",
+      "art-88",
+      "Artículo 88. Bienes destinados a otros servicios públic"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-193",
+      "Artículo 193. Estimación indirecta de bases o cuotas."
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title2",
+      "art-17",
+      "Artículo 17. Publicidad."
     ]
   ],
   "utilizarse": [
@@ -7511,6 +7583,42 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-27",
       "Artículo 27. Atributos mínimos de los certificados elec"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title3",
+      "art-34",
+      "Artículo 34. Medidas de financiación de los costes adic"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title3",
+      "art-35",
+      "Artículo 35. Medidas de financiación de los costes adic"
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title2",
+      "art-3",
+      "Artículo 3. Finalidad de la verificación de la sostenib"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-25",
+      "Artículo 25. Especialidades del número de identificació"
+    ],
+    [
+      "BOE-A-1997-11145",
+      "title2",
+      "art-10",
+      "Artículo 10. Información a las autoridades competentes."
     ]
   ],
   "utilicen": [
@@ -9063,6 +9171,60 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-22",
       "Artículo 22. Sistemas de firma electrónica del personal"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title3",
+      "art-37",
+      "Artículo 37. Declaración y gestión de los Espacios Natu"
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title2",
+      "art-10",
+      "Artículo 10. Publicidad ilícita."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title5",
+      "art-158",
+      "Artículo 158. Medios de comprobación de valores."
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title2",
+      "art-13",
+      "Artículo 13. Tipos de gravamen del Impuesto sobre Hidro"
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title2",
+      "art-14",
+      "Artículo 14. Tipos de gravamen del Impuesto sobre Hidro"
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title2",
+      "art-15",
+      "Artículo 15. Tipos de gravamen del Impuesto sobre Hidro"
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title2",
+      "art-20",
+      "Artículo 20. Tipo impositivo del Impuesto Especial sobr"
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title2",
+      "art-21",
+      "Artículo 21. Tipo impositivo del Impuesto Especial sobr"
+    ],
+    [
+      "BOE-A-1997-11145",
+      "title2",
+      "art-5",
+      "Artículo 5. Prevención y reducción de la exposición."
     ]
   ],
   "utilizasen": [
@@ -9829,6 +9991,48 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-50",
       "Artículo 50. Referencia temporal de los documentos admi"
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title3",
+      "art-29",
+      "Artículo 29. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title6",
+      "art-43",
+      "Artículo 43. Grado de llenado de cisternas."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento general."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title2",
+      "art-5",
+      "Artículo 5. Declaración de ilegalidad e ilegitimidad de"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title5",
+      "art-158",
+      "Artículo 158. Medios de comprobación de valores."
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-37",
+      "Artículo 37. Desarrollo."
+    ],
+    [
+      "BOE-A-2004-15457",
+      "title1",
+      "art-9",
+      "Artículo 9. Productos petrolíferos sujetos a la obligac"
     ]
   ],
   "utilizarlo": [
@@ -10691,6 +10895,42 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-140",
       "Artículo 140."
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-315",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 3/2013, de 4 de juni"
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-79",
+      "Artículo 79. Concesión y justificación de subvenciones "
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-19",
+      "Artículo 19. Definición, contenido y estructura del pro"
+    ],
+    [
+      "BOE-A-1997-11145",
+      "title2",
+      "art-10",
+      "Artículo 10. Información a las autoridades competentes."
+    ],
+    [
+      "BOE-A-2004-15457",
+      "title1",
+      "art-14",
+      "Artículo 14. Existencias estratégicas de hidrocarburos "
     ]
   ],
   "util": [
@@ -11359,6 +11599,150 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-104",
       "Artículo 104."
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title1",
+      "art-5",
+      "Artículo 5. Actualización de los parámetros retributivo"
+    ],
+    [
+      "BOE-A-2019-315",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 3/2013, de 4 de juni"
+    ],
+    [
+      "BOE-A-2019-315",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 24/2013, de 26 de di"
+    ],
+    [
+      "BOE-A-2019-315",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title5",
+      "art-31",
+      "Artículo 31. Información mínima en las operaciones de c"
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title3",
+      "art-14",
+      "Artículo 14. Principios generales."
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title3",
+      "art-15",
+      "Artículo 15. Retribución anual."
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title3",
+      "art-16",
+      "Artículo 16. Conceptos retributivos."
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title3",
+      "art-17",
+      "Artículo 17. Retribución a la inversión de una instalac"
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title3",
+      "art-18",
+      "Artículo 18. Retribución a la inversión en gas colchón."
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title3",
+      "art-20",
+      "Artículo 20. Costes de operación y mantenimiento activa"
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title3",
+      "art-21",
+      "Artículo 21. Retribución anual por extensión de vida út"
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title3",
+      "art-21-bis",
+      "Artículo 21 bis. Retribución por incentivo a la fiabili"
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title3",
+      "art-26",
+      "Artículo 26. Censo de instalaciones con retribución ind"
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title3",
+      "art-27",
+      "Artículo 27. Criterios de admisibilidad de costes."
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title3",
+      "art-28",
+      "Artículo 28. Procedimiento de inclusión en el régimen r"
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribución de instalaciones de almacenami"
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title4",
+      "art-35",
+      "Artículo 35. Procedimiento de cálculo de los cánones."
+    ],
+    [
+      "BOE-A-2008-4144",
+      "title1",
+      "art-3",
+      "Artículo 3. Retribución de las actividades de transport"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title7",
+      "art-201",
+      "Artículo 201. Formas de intercambio de información."
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title2",
+      "art-13",
+      "Artículo 13. Tipos de gravamen del Impuesto sobre Hidro"
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title2",
+      "art-14",
+      "Artículo 14. Tipos de gravamen del Impuesto sobre Hidro"
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title2",
+      "art-15",
+      "Artículo 15. Tipos de gravamen del Impuesto sobre Hidro"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-16",
+      "Artículo 16. Alcance."
     ]
   ],
   "utilizara": [
@@ -11853,6 +12237,60 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-96",
       "Artículo 96"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title1",
+      "art-5",
+      "Artículo 5. Actualización de los parámetros retributivo"
+    ],
+    [
+      "BOE-A-2018-10939",
+      "title1",
+      "art-14",
+      "Artículo 14. Deber de comunicación a la Comisión Europe"
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title2",
+      "art-9",
+      "Artículo 9. Sistema de balance de masa y transformación"
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title2",
+      "art-10",
+      "Artículo 10. Procedimiento de cálculo de los cargos uni"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title4",
+      "art-68",
+      "Artículo 68. Procedimiento para la afectación de bienes"
+    ],
+    [
+      "BOE-A-2021-6624",
+      "title9",
+      "art-23",
+      "Artículo 23. Utilización del sistema de aula virtual pa"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-170",
+      "Artículo 170. Planes de inspección."
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title5",
+      "art-35",
+      "Artículo 35. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-34",
+      "Artículo 34. Personal formador, directivo y de apoyo."
     ]
   ],
   "utilizables": [
@@ -11969,6 +12407,30 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-67",
       "Artículo 67."
+    ],
+    [
+      "BOE-A-1995-7241",
+      "title5",
+      "art-21",
+      "Artículo 21. Clasificación de infracciones."
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title2",
+      "art-13",
+      "Artículo 13. Tipos de gravamen del Impuesto sobre Hidro"
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title2",
+      "art-14",
+      "Artículo 14. Tipos de gravamen del Impuesto sobre Hidro"
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title2",
+      "art-15",
+      "Artículo 15. Tipos de gravamen del Impuesto sobre Hidro"
     ]
   ],
   "utensilios": [
@@ -12119,6 +12581,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-17",
       "Artículo 17. Equipos de trabajo y medios de protección."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title5",
+      "art-84",
+      "Artículo 84. Necesidad de título habilitante."
+    ],
+    [
+      "BOE-A-2021-12613",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones y requisitos para la creación y"
     ]
   ],
   "utiliza": [
@@ -12313,6 +12787,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-179",
       "Artículo 179. Acceso electrónico directo."
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "utilizandolas": [
@@ -12407,6 +12887,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title7",
       "art-124",
       "Artículo 124. Protección de los menores frente a las co"
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title2",
+      "art-5",
+      "Artículo 5. Normas de circulación."
     ]
   ],
   "utilidades": [
@@ -12719,6 +13205,30 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-7",
       "Artículo 7. Condiciones generales de las industrias."
+    ]
+  ],
+  "utilizaron": [
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-32",
+      "Artículo 32. Trabajos forzados."
+    ]
+  ],
+  "utcuts": [
+    [
+      "BOE-A-2022-8121",
+      "title2",
+      "art-6",
+      "Artículo 6. Criterios en materia de uso de la tierra, c"
+    ]
+  ],
+  "utiel": [
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-51",
+      "Artículo 51. Habilitación al Real Patronato sobre Disca"
     ]
   ]
 };

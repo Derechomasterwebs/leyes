@@ -349,6 +349,54 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "articulo-diez",
       "Artículo diez"
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title3",
+      "art-4",
+      "Artículo 4. No discriminación."
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title3",
+      "art-11",
+      "Artículo 11. Deberes del estudiantado universitario."
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title10",
+      "art-34",
+      "Artículo 34. Participación estudiantil y promoción de a"
+    ],
+    [
+      "BOE-A-2024-4616",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización general del departamento."
+    ],
+    [
+      "BOE-A-2024-4616",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Igualdad y para la "
+    ],
+    [
+      "BOE-A-2024-4616",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General para la Igualdad de Trato"
+    ],
+    [
+      "BOE-A-2023-18911",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencias."
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas destinatarias finales de los progr"
     ]
   ],
   "etiquetado": [
@@ -891,6 +939,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title10",
       "art-51",
       "Artículo 51. Graduación de las infracciones."
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title1",
+      "art-15",
+      "Artículo 15. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1997-11145",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "etapa": [
@@ -1175,6 +1235,30 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title3",
+      "art-5",
+      "Artículo 5. Formación universitaria de calidad."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-25",
+      "Artículo 25. Centro Documental de la Memoria Histórica."
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title2",
+      "art-10",
+      "Artículo 10. Cálculo del efecto de los biocarburantes, "
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-35",
+      "Artículo 35. Costes financiables y módulos económicos."
     ]
   ],
   "etiqueta": [
@@ -1923,6 +2007,30 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-15",
       "Artículo 15. Temarios para el acceso al Cuerpo de Inspe"
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title3",
+      "art-6",
+      "Artículo 6. Derechos del estudiantado universitario."
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title17",
+      "art-62",
+      "Artículo 62. Servicios de atención al estudiantado."
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines de las políticas públicas de vivienda"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-27",
+      "Artículo 27. Estudios de estabilidad geotécnica."
     ]
   ],
   "etiquetada": [
@@ -1931,6 +2039,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-12",
       "Articulo 12. Características del jamón, la paleta y la "
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title6",
+      "art-36",
+      "Artículo 36. Operaciones previas a la carga o la descar"
     ]
   ],
   "etc": [
@@ -2305,6 +2419,102 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title4",
+      "art-20",
+      "Artículo 20. Actuación y comunicación."
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title4",
+      "art-22",
+      "Artículo 22. Acuerdos de colaboración."
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title6",
+      "art-40",
+      "Artículo 40. Operaciones posteriores a la carga o desca"
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title6",
+      "art-41",
+      "Artículo 41. Instalaciones de carga o descarga de ciste"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title4",
+      "art-49",
+      "Artículo 49. Procedimiento especial para la protección "
+    ],
+    [
+      "BOE-A-2008-4144",
+      "title1",
+      "art-2",
+      "Artículo 2. Instalaciones de transporte incluidas en el"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-3",
+      "Artículo 3. Plan de restauración: requisitos generales "
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-5",
+      "Artículo 5. Autorización del plan de restauración."
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-12",
+      "Artículo 12. Parte I: Descripción detallada del entorno"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-14",
+      "Artículo 14. Parte III: Medidas previstas para la rehab"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-22",
+      "Artículo 22. Estudio geológico-geotécnico del emplazami"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-24",
+      "Artículo 24. Estudio hidrológico del emplazamiento de u"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-25",
+      "Artículo 25. Diseño y construcción de una instalación d"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-27",
+      "Artículo 27. Estudios de estabilidad geotécnica."
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-34",
+      "Artículo 34. Proyecto de cierre y clausura de una insta"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title2",
+      "art-9",
+      "Artículo 9. Adhesión y acreditación de puntos de venta "
     ]
   ],
   "eticas": [
@@ -2355,6 +2565,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-13",
       "Artículo 13. Cribado nutricional."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-22",
+      "Artículo 22. Resultado de las intervenciones."
     ]
   ],
   "etnologico": [
@@ -2503,6 +2719,30 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-18",
       "Artículo 18. Menús especiales y necesidades nutricional"
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title15",
+      "art-60",
+      "Artículo 60. Principios generales."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-23",
+      "Artículo 23. Creación del Banco Estatal de ADN de Vícti"
+    ],
+    [
+      "BOE-A-2026-20910",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-18911",
+      "title4",
+      "art-26",
+      "Artículo 26. La Subdirección de Certificación, Evaluaci"
     ]
   ],
   "etiquetas": [
@@ -2745,6 +2985,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-142",
       "Artículo 142."
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title6",
+      "art-35",
+      "Artículo 35. Documentación."
     ]
   ],
   "etico": [
@@ -2807,6 +3053,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2023-18911",
+      "title5",
+      "art-38",
+      "Artículo 38. Deber de secreto profesional."
     ]
   ],
   "etnicas": [
@@ -2845,6 +3097,24 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-15",
       "Artículo 15. Códigos de conducta de autorregulación y c"
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title2",
+      "art-3",
+      "Artículo 3. Víctimas."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento general."
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-59",
+      "Artículo 59. Personas destinatarias."
     ]
   ],
   "etilico": [
@@ -2909,6 +3179,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-27",
       "Artículo 27. Derecho en el ámbito cultural."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-53",
+      "Artículo 53. Difusión, interpretación y promoción ciuda"
     ]
   ],
   "etias": [
@@ -3057,6 +3333,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2023-18911",
+      "title3",
+      "art-8",
+      "Artículo 8. Principios de actuación de la Agencia."
+    ],
+    [
+      "BOE-A-2023-18911",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencias."
     ]
   ],
   "etiquetados": [
@@ -3119,6 +3407,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title10",
       "art-50",
       "Artículo 50. Infracciones en materia de seguridad alime"
+    ],
+    [
+      "BOE-A-1997-11145",
+      "title2",
+      "art-5",
+      "Artículo 5. Prevención y reducción de la exposición."
+    ],
+    [
+      "BOE-A-1997-11145",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas de higiene personal y de protección"
     ]
   ],
   "etnica": [
@@ -3133,6 +3433,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2024-4616",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General para la Igualdad de Trato"
     ]
   ],
   "etnicidad": [
@@ -3327,6 +3633,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-50",
       "Artículo 50. Colectivos de atención prioritaria para la"
+    ],
+    [
+      "BOE-A-2024-4616",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General para la Igualdad de Trato"
     ]
   ],
   "etarias": [
@@ -3501,6 +3813,22 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-19",
       "Artículo 19. Clasificación, envasado y etiquetado de bi"
+    ]
+  ],
+  "etu": [
+    [
+      "BOE-A-2022-17040",
+      "title1",
+      "art-10",
+      "Artículo 10. Aplicación temporal del bono social de ele"
+    ]
+  ],
+  "etnobotanicos": [
+    [
+      "BOE-A-2007-21490",
+      "title5",
+      "art-74",
+      "Artículo 74. Promoción de los conocimientos tradicional"
     ]
   ]
 };

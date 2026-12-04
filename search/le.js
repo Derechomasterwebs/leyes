@@ -171,6 +171,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "les": [
@@ -2175,6 +2181,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-7",
       "Artículo 7. Atribuciones de los inspectores e inspector"
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title13",
+      "art-55",
+      "Artículo 55. Funciones del Secretario o de la Secretari"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-181",
+      "Artículo 181. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2004-15457",
+      "title3",
+      "art-9-2",
+      "Artículo 9. La Asamblea General."
     ]
   ],
   "legales": [
@@ -6523,6 +6547,72 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-124",
       "Artículo 124"
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title15",
+      "art-60",
+      "Artículo 60. Principios generales."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title2",
+      "art-5",
+      "Artículo 5. Declaración de ilegalidad e ilegitimidad de"
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-29",
+      "Artículo 29. Derecho a la investigación."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title5",
+      "art-63",
+      "Artículo 63. Sanciones y medidas de restablecimiento de"
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title3",
+      "art-5",
+      "Artículo 5. Legalidad en la materia."
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title2",
+      "art-5",
+      "Artículo 5. Criterios en materia de producción sostenib"
+    ],
+    [
+      "BOE-A-2023-18911",
+      "title3",
+      "art-8",
+      "Artículo 8. Principios de actuación de la Agencia."
+    ],
+    [
+      "BOE-A-2023-18911",
+      "title5",
+      "art-36",
+      "Artículo 36. Personal directivo."
+    ],
+    [
+      "BOE-A-2007-13022",
+      "title5",
+      "art-16",
+      "Artículo 16. Control externo."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-17-bis",
+      "Artículo 17 bis."
     ]
   ],
   "leves": [
@@ -7637,6 +7727,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-106",
       "Artículo 106"
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title4",
+      "art-19",
+      "Artículo 19. Clases de pensiones."
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title4",
+      "art-28",
+      "Artículo 28. Hecho causante de las pensiones."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title5",
+      "art-37",
+      "Artículo 37. Protección contra los malos tratos."
     ]
   ],
   "legislativo": [
@@ -9465,6 +9573,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-3",
       "Artículo 3. Denominación de venta."
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "legible": [
@@ -9665,6 +9779,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-136",
       "Artículo 136. Identificación y diferenciación de la com"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-30",
+      "Artículo 30. Obligaciones de información."
+    ],
+    [
+      "BOE-A-1997-11145",
+      "title2",
+      "art-5",
+      "Artículo 5. Prevención y reducción de la exposición."
     ]
   ],
   "legitimo": [
@@ -10087,6 +10213,90 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title10",
       "art-162",
       "Artículo 162"
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title2",
+      "art-3",
+      "Artículo 3. Víctimas."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-14",
+      "Artículo 14. Colaboración entre administraciones públic"
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-18",
+      "Artículo 18. Autorización de las actividades de localiz"
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title4",
+      "art-38",
+      "Artículo 38. Condiciones del derecho a la pensión."
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title2",
+      "art-19",
+      "Artículo 19. Efectos de la inscripción en el Registro."
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title1",
+      "art-5",
+      "Artículo 5. Acción pública."
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title1",
+      "art-6",
+      "Artículo 6. Principio de igualdad y no discriminación e"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-64",
+      "Artículo 64. Catálogo Español de Especies Exóticas Inva"
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-17-bis",
+      "Artículo 17 bis."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-55",
+      "Artículo 55."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-78",
+      "Artículo 78."
     ]
   ],
   "levante": [
@@ -10257,6 +10467,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-9",
       "Artículo 9. Inspección de Trabajo y Seguridad Social."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title5",
+      "art-134",
+      "Artículo 134. Especialidades del procedimiento iniciado"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title4",
+      "art-33",
+      "Artículo 33. Medidas extraordinarias aplicables a las p"
     ]
   ],
   "lenguaje": [
@@ -10511,6 +10733,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-8",
       "Artículo 8. Naturaleza y finalidad."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "lectivos": [
@@ -10847,6 +11075,42 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-11",
       "Artículo 11. Procedimiento."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title4",
+      "art-29",
+      "Artículo 29. La Delegación del Gobierno contra la Viole"
+    ],
+    [
+      "BOE-A-2024-4616",
+      "title1",
+      "art-3",
+      "Artículo 3. Delegación del Gobierno contra la Violencia"
+    ],
+    [
+      "BOE-A-1972-927",
+      "title4",
+      "art-7",
+      "Art. 7.º"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title4",
+      "art-111",
+      "Artículo 111. La representación voluntaria."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-73",
+      "Artículo 73."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "lesiona": [
@@ -10911,6 +11175,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-65",
       "Artículo 65. Especialidades en el inicio de oficio de l"
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title12",
+      "art-43",
+      "Artículo 43. Defensoría Universitaria."
     ]
   ],
   "legitimados": [
@@ -11441,6 +11711,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title10",
       "art-162",
       "Artículo 162"
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title1",
+      "art-5",
+      "Artículo 5. Acción pública."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title2",
+      "art-12",
+      "Artículo 12. Titulares de la acción de cesación y recti"
+    ],
+    [
+      "BOE-A-1972-927",
+      "title6",
+      "art-25",
+      "Art. 25."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-78",
+      "Artículo 78."
     ]
   ],
   "lectura": [
@@ -12073,6 +12367,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-21",
       "Artículo 21. Fase de oposición."
+    ],
+    [
+      "BOE-A-2022-17040",
+      "title1",
+      "art-2",
+      "Artículo 2. Nueva tarifa de último recurso de gas natur"
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-17-ter",
+      "Artículo 17 ter."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-59",
+      "Artículo 59."
     ]
   ],
   "levantara": [
@@ -12447,6 +12765,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2026-20910",
+      "title1",
+      "art-8",
+      "Artículo 8. Administración del Banco Estatal de ADN."
+    ],
+    [
+      "BOE-A-2021-6624",
+      "title8",
+      "art-21",
+      "Artículo 21. Responsabilidad de las empresas CAP."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-2004-15457",
+      "title2",
+      "art-38",
+      "Artículo 38. Desarrollo de la inspección."
     ]
   ],
   "legitimidad": [
@@ -12557,6 +12905,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-137",
       "Artículo 137."
+    ],
+    [
+      "BOE-A-1972-927",
+      "title14",
+      "art-53",
+      "Art. 53."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-73",
+      "Artículo 73."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-78",
+      "Artículo 78."
     ]
   ],
   "legitimacion": [
@@ -13261,6 +13627,66 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-71",
       "Artículo 71."
+    ],
+    [
+      "BOE-A-1972-927",
+      "title4",
+      "art-9",
+      "Art. 9.º"
+    ],
+    [
+      "BOE-A-1972-927",
+      "title6",
+      "art-25",
+      "Art. 25."
+    ],
+    [
+      "BOE-A-1972-927",
+      "title6",
+      "art-27",
+      "Art. 27."
+    ],
+    [
+      "BOE-A-1972-927",
+      "title8",
+      "art-35",
+      "Art. 35."
+    ],
+    [
+      "BOE-A-1972-927",
+      "title11",
+      "art-44",
+      "Art. 44."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title5",
+      "art-129",
+      "Artículo 129. Especialidades en el procedimiento de rec"
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-17-bis",
+      "Artículo 17 bis."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-17-ter",
+      "Artículo 17 ter."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-73",
+      "Artículo 73."
     ]
   ],
   "legitimadas": [
@@ -13491,6 +13917,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-70",
       "Artículo 70."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-20",
+      "Artículo 20. Acceso a los terrenos afectados por trabaj"
+    ],
+    [
+      "BOE-A-1972-927",
+      "title4",
+      "art-7",
+      "Art. 7.º"
     ]
   ],
   "legitima": [
@@ -13781,6 +14219,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "articulo-ciento-cuarenta-y-tres-delitos-por-abandono-o-incum",
       "Artículo ciento cuarenta y tres. Delitos por abandono o"
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title3",
+      "art-8",
+      "Artículo 8. Sucesión en el ejercicio."
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title1",
+      "art-6",
+      "Artículo 6. Principio de igualdad y no discriminación e"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title2",
+      "art-20",
+      "Artículo 20. Normas especiales para las adquisiciones h"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title10",
+      "art-192",
+      "Artículo 192. Infracciones."
     ]
   ],
   "lealtad": [
@@ -14077,6 +14539,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-111",
       "Artículo 111. Control de la sociedad."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title9",
+      "art-183",
+      "Artículo 183. Principios de las relaciones entre las Ad"
     ]
   ],
   "legislativas": [
@@ -14679,6 +15147,42 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-150",
       "Artículo 150"
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title13",
+      "art-56",
+      "Artículo 56. Funciones de la Comisión Permanente."
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title4",
+      "art-33",
+      "Artículo 33. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2015-5794",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencias."
+    ],
+    [
+      "BOE-A-2007-13022",
+      "title1",
+      "art-2",
+      "Artículo 2. Recursos económicos."
+    ],
+    [
+      "BOE-A-2007-13022",
+      "title2",
+      "art-3",
+      "Artículo 3. Subvenciones."
+    ],
+    [
+      "BOE-A-2007-13022",
+      "title4",
+      "art-14",
+      "Artículo 14. Obligaciones relativas a la contabilidad d"
     ]
   ],
   "legislativos": [
@@ -15147,6 +15651,48 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Importe de las ayudas."
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title4",
+      "art-22",
+      "Artículo 22. Acuerdos de colaboración."
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title4",
+      "art-52",
+      "Artículo 52. Régimen jurídico."
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title4",
+      "art-52-bis",
+      "Artículo 52 bis. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-61",
+      "Artículo 61. Excepciones."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title5",
+      "art-36",
+      "Artículo 36. Protección contra las lesiones."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title6",
+      "art-44",
+      "Artículo 44. Competencia."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title6",
+      "art-58",
+      "Artículo 58. Competencias en el orden penal."
     ]
   ],
   "lesividad": [
@@ -15257,6 +15803,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-108",
       "Artículo 108. Suspensión."
+    ],
+    [
+      "BOE-A-2024-5482",
+      "title1",
+      "art-8",
+      "Artículo 8. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2024-5481",
+      "title1",
+      "art-10",
+      "Artículo 10. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2024-4616",
+      "title1",
+      "art-7",
+      "Artículo 7. Secretaría General Técnica."
     ]
   ],
   "legados": [
@@ -15439,6 +16003,48 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-169",
       "Artículo 169. Los recursos de la hacienda autonómica ca"
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias del Real Patronato."
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title6",
+      "art-22",
+      "Artículo 22. Recursos económicos."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title2",
+      "art-21",
+      "Artículo 21. Adquisiciones a título gratuito."
+    ],
+    [
+      "BOE-A-1983-28126",
+      "title1",
+      "articulo-quinto-financiacion",
+      "Artículo quinto. Financiación."
+    ],
+    [
+      "BOE-A-2023-18911",
+      "title7",
+      "art-42",
+      "Artículo 42. Recursos económicos."
+    ],
+    [
+      "BOE-A-2007-13022",
+      "title1",
+      "art-2",
+      "Artículo 2. Recursos económicos."
+    ],
+    [
+      "BOE-A-2007-13022",
+      "title4",
+      "art-14",
+      "Artículo 14. Obligaciones relativas a la contabilidad d"
     ]
   ],
   "lesivas": [
@@ -15489,6 +16095,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title8",
+      "art-179",
+      "Artículo 179. Responsabilidad."
     ]
   ],
   "lenguas": [
@@ -17023,6 +17635,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-152",
       "Artículo 152"
+    ],
+    [
+      "BOE-A-1987-17800",
+      "title6",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "legislatura": [
@@ -17597,6 +18215,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-51",
       "Artículo 51"
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines de las políticas públicas de vivienda"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title2",
+      "art-20",
+      "Artículo 20. Normas especiales para las adquisiciones h"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title5",
+      "art-119",
+      "Artículo 119. Autoliquidaciones complementarias."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title5",
+      "art-130",
+      "Artículo 130. Especialidades del procedimiento para la "
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-78",
+      "Artículo 78."
     ]
   ],
   "levantan": [
@@ -18203,6 +18851,42 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-143",
       "Artículo 143."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipificación y clasificación de las infrac"
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title5",
+      "art-38",
+      "Artículo 38. Protección contra las amenazas."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title5",
+      "art-39",
+      "Artículo 39. Protección contra las coacciones."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title5",
+      "art-41",
+      "Artículo 41. Protección contra las vejaciones leves."
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title2",
+      "art-9",
+      "Artículo 9. Adhesión y acreditación de puntos de venta "
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title2",
+      "art-17",
+      "Artículo 17. Publicidad."
     ]
   ],
   "levantamiento": [
@@ -18499,6 +19183,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias del Real Patronato."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title5",
+      "art-145",
+      "Artículo 145. Procedimiento de rectificación censal."
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title4",
+      "art-28",
+      "Artículo 28. Levantamiento de la suspensión de los plaz"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title4",
+      "art-29",
+      "Artículo 29. Procedimientos de tramitación preferente."
     ]
   ],
   "legalizados": [
@@ -18549,6 +19257,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-11",
       "Artículo 11. Determinación de los criterios de selecció"
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title3",
+      "art-35",
+      "Artículo 35. Paralización de obras o suspensión de usos"
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title1",
+      "art-3",
+      "Artículo 3. Comprobación de los datos de solvencia econ"
+    ],
+    [
+      "BOE-A-1972-927",
+      "title4",
+      "art-8",
+      "Art. 8.º"
     ]
   ],
   "lege": [
@@ -18993,6 +19719,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-13",
       "Artículo 13. Legitimación registral y tracto sucesivo."
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title1",
+      "art-5",
+      "Artículo 5. Acción pública."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-78",
+      "Artículo 78."
     ]
   ],
   "leyendas": [
@@ -19013,6 +19751,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-10",
       "Artículo 10. Etiquetado, presentación y publicidad."
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title5",
+      "art-40",
+      "Artículo 40. Régimen especial de aplicación del artícul"
     ]
   ],
   "legumbres": [
@@ -19227,6 +19971,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-18",
       "Artículo 18. Menús especiales y necesidades nutricional"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title3",
+      "art-31",
+      "Artículo 31. Ayudas de Estado por el incremento de los "
     ]
   ],
   "legibilidad": [
@@ -19265,6 +20015,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-8",
       "Artículo 8. Requisitos de los sistemas informáticos de "
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "lectora": [
@@ -19317,6 +20073,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-76",
       "Artículo 76. Afección a captaciones anteriores."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title3",
+      "art-35",
+      "Artículo 35. Paralización de obras o suspensión de usos"
     ]
   ],
   "levantaran": [
@@ -20137,6 +20899,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "articulo-once",
       "Artículo once"
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title3",
+      "art-20",
+      "Artículo 20. Asistencia jurídica."
     ]
   ],
   "lejania": [
@@ -20201,6 +20969,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-5",
       "Artículo 5. Asistencia y protección de los españoles en"
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-53",
+      "Artículo 53. Difusión, interpretación y promoción ciuda"
     ]
   ],
   "letrado": [
@@ -22147,6 +22927,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-decimocuarto-modificacion-de-la-ley-29-1998-de-13-d",
       "Artículo decimocuarto. Modificación de la Ley 29/1998, "
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-59",
+      "Artículo 59."
     ]
   ],
   "legitimas": [
@@ -22203,6 +22989,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2015-5794",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios generales de las actuaciones de "
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-65",
+      "Artículo 65."
     ]
   ],
   "lesionen": [
@@ -22353,6 +23157,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-27",
       "Artículo 27. Derecho en el ámbito cultural."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title2",
+      "art-15",
+      "Artículo 15. Modos de adquirir."
     ]
   ],
   "lectivo": [
@@ -22397,6 +23207,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "articulo-veinticinco",
       "Artículo veinticinco."
+    ],
+    [
+      "BOE-A-2008-15464",
+      "title4",
+      "art-15",
+      "Artículo 15. Contenido de los asientos registrales rela"
     ]
   ],
   "lesionan": [
@@ -22583,6 +23399,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-30",
       "Artículo 30. Diferencias entre medidas."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "levantada": [
@@ -22657,6 +23479,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-7",
       "Artículo 7. Supuestos de autorización expresa para el d"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title4",
+      "art-70",
+      "Artículo 70. Procedimiento para la desafectación de los"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title4",
+      "art-79",
+      "Artículo 79. Recepción de los bienes."
     ]
   ],
   "legatarios": [
@@ -22725,6 +23559,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-127",
       "Artículo 127. Procedimiento de recaudación frente a los"
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "leasing": [
@@ -22833,6 +23685,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-50",
       "Artículo 50. Usos comunes."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title1",
+      "art-3",
+      "Artículo 3. Elementos funcionales."
     ]
   ],
   "levantarla": [
@@ -22921,6 +23779,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-84",
       "Artículo 84. Contenidos informativos."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title3",
+      "art-35",
+      "Artículo 35. Paralización de obras o suspensión de usos"
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title3",
+      "art-41",
+      "Artículo 41. Infracciones."
+    ],
+    [
+      "BOE-A-2024-5481",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Régimen Jurídico Auton"
+    ],
+    [
+      "BOE-A-1972-927",
+      "title14",
+      "art-54",
+      "Art. 54."
     ]
   ],
   "leon": [
@@ -23117,6 +23999,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-55",
       "Artículo 55."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title3",
+      "art-61",
+      "Artículo 61. Colaboración del personal al servicio de l"
     ]
   ],
   "lento": [
@@ -23217,6 +24105,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-15-quater",
       "Artículo 15 quater. Publicidad e intervención en proces"
+    ],
+    [
+      "BOE-A-2024-4616",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General para la Igualdad real y e"
     ]
   ],
   "legatario": [
@@ -23249,6 +24143,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-33",
       "Artículo 33. Muerte del arrendatario."
+    ],
+    [
+      "BOE-A-2007-13022",
+      "title4",
+      "art-14",
+      "Artículo 14. Obligaciones relativas a la contabilidad d"
     ]
   ],
   "leidas": [
@@ -23343,6 +24243,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-53",
       "Artículo 53. Contenido de las facturas."
+    ],
+    [
+      "BOE-A-2022-17040",
+      "title1",
+      "art-2",
+      "Artículo 2. Nueva tarifa de último recurso de gas natur"
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title1",
+      "art-1",
+      "Artículo 1. Limitación de la variación del valor del co"
     ]
   ],
   "leyenda": [
@@ -23399,6 +24311,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-17-bis",
       "Artículo 17 bis. Seguimiento de autorizaciones para las"
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title2",
+      "art-4",
+      "Artículo 4. Criterios de sostenibilidad aplicables a la"
     ]
   ],
   "lenosas": [
@@ -23533,6 +24457,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-43",
       "Artículo 43. Requisitos de los libros para su legalizac"
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "legalizado": [
@@ -23541,6 +24471,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-16",
       "Artículo 16. Libro de legalizaciones."
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title1",
+      "art-1",
+      "Artículo 1. Criterios técnicos de solvencia económica y"
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title1",
+      "art-2",
+      "Artículo 2. Justificación del mantenimiento de la solve"
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title2",
+      "art-16",
+      "Artículo 16. Circunstancias de las inscripciones volunt"
     ]
   ],
   "lex": [
@@ -23777,6 +24725,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-115",
       "Artículo 115 (1)."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-181",
+      "Artículo 181. Medidas cautelares."
     ]
   ],
   "leyendo": [
@@ -23797,6 +24751,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "articulo-ciento-cinco",
       "Artículo ciento cinco"
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-65",
+      "Artículo 65."
     ]
   ],
   "levanto": [
@@ -23813,6 +24773,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-42",
       "Artículo 42. Tipo impositivo aplicable del Impuesto sob"
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title2",
+      "art-18",
+      "Artículo 18. Tipo impositivo aplicable del Impuesto sob"
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title2",
+      "art-19",
+      "Artículo 19. Tipo impositivo aplicable del Impuesto sob"
     ]
   ],
   "ley38": [
@@ -24037,6 +25009,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-340",
       "Artículo 340."
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title3",
+      "art-8",
+      "Artículo 8. Envases, embalajes, grandes recipientes par"
     ]
   ],
   "legalizan": [
@@ -24159,6 +25137,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-10",
       "Art. 10º. Manipulaciones y prácticas de seguridad."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title3",
+      "art-41",
+      "Artículo 41. Infracciones."
     ]
   ],
   "legionella": [
@@ -24335,6 +25319,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-17",
       "Artículo 17. Intercambios intracomunitarios."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title2",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "legitimar": [
@@ -24359,6 +25349,100 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-112",
       "Artículo 112."
+    ]
+  ],
+  "leonardo": [
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-41",
+      "Artículo 41. Supresión de títulos nobiliarios."
+    ]
+  ],
+  "legas": [
+    [
+      "BOE-A-1987-12636",
+      "title2",
+      "art-3",
+      "Artículo 3. Legislación reguladora."
+    ]
+  ],
+  "lesionado": [
+    [
+      "BOE-A-2004-21760",
+      "title5",
+      "art-36",
+      "Artículo 36. Protección contra las lesiones."
+    ]
+  ],
+  "legitimaban": [
+    [
+      "BOE-A-2003-20254",
+      "title3",
+      "art-58",
+      "Artículo 58. Potestad de desahucio."
+    ]
+  ],
+  "legionaria": [
+    [
+      "BOE-A-1990-31086",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Escalas a integrar."
+    ],
+    [
+      "BOE-A-1990-31086",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Escalas a integrar."
+    ]
+  ],
+  "letur": [
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-51",
+      "Artículo 51. Habilitación al Real Patronato sobre Disca"
+    ]
+  ],
+  "legitimaciones": [
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-17",
+      "Artículo 17."
+    ]
+  ],
+  "leerlo": [
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-17-ter",
+      "Artículo 17 ter."
+    ]
+  ],
+  "lean": [
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ]
+  ],
+  "leerla": [
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ]
+  ],
+  "leyo": [
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-65",
+      "Artículo 65."
     ]
   ]
 };

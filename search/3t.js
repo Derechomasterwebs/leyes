@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["3t"] = {
       "title1",
       "art-5",
       "Artículo 5. Flexibilización temporal de los contratos d"
+    ],
+    [
+      "BOE-A-2022-17040",
+      "title1",
+      "art-7",
+      "Artículo 7. Flexibilización temporal de los contratos d"
     ]
   ]
 };

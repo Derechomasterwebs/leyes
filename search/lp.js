@@ -1,0 +1,48 @@
+// Fragmento de índice invertido (lp).
+window.BOE_SEARCH_SHARDS = window.BOE_SEARCH_SHARDS || {};
+window.BOE_SEARCH_SHARDS["lp"] = {
+  "lpemm": [
+    [
+      "BOE-A-1999-18663",
+      "title2",
+      "art-5",
+      "Artículo 5. Cometido de las entidades colaboradoras de "
+    ],
+    [
+      "BOE-A-1999-18663",
+      "title3",
+      "art-10",
+      "Artículo 10. Resultados de los reconocimientos."
+    ],
+    [
+      "BOE-A-1999-18663",
+      "title4",
+      "art-11",
+      "Artículo 11. Concepto y clasificación de las infraccion"
+    ],
+    [
+      "BOE-A-1999-18663",
+      "title4",
+      "art-12",
+      "Artículo 12. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-18663",
+      "title4",
+      "art-13",
+      "Artículo 13. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-18663",
+      "title4",
+      "art-14",
+      "Artículo 14. Responsables de las infracciones."
+    ],
+    [
+      "BOE-A-1999-18663",
+      "title4",
+      "art-15",
+      "Artículo 15. Sanciones."
+    ]
+  ]
+};

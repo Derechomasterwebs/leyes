@@ -1391,6 +1391,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title7",
       "art-124",
       "Artículo 124"
+    ],
+    [
+      "BOE-A-2022-7191",
+      "title3",
+      "art-13",
+      "Artículo 13. Organización e implantación del proceso de"
     ]
   ],
   "jerarquicamente": [
@@ -1537,6 +1543,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "articulo-treinta-y-dos",
       "Artículo treinta y dos"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title4",
+      "art-85",
+      "Artículo 85. Aprobación y difusión de aplicaciones."
     ]
   ],
   "jerarquico": [
@@ -1791,6 +1803,24 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-7",
       "Artículo 7. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title1",
+      "art-7",
+      "Artículo 7. Recursos."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-56",
+      "Artículo 56. Requerimientos a determinadas autoridades "
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title4",
+      "art-85",
+      "Artículo 85. Aprobación y difusión de aplicaciones."
     ]
   ],
   "jefatura": [
@@ -2303,6 +2333,42 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-19",
       "Artículo 19. Composición de los órganos de selección."
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title4",
+      "art-15",
+      "Artículo 15. Personal directivo."
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title2",
+      "art-5",
+      "Artículo 5. Normas de circulación."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title6",
+      "art-72",
+      "Artículo 72. Delegados de la Jefatura de la Fiscalía."
+    ],
+    [
+      "BOE-A-1990-31086",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Solicitud de integración."
+    ],
+    [
+      "BOE-A-2023-18911",
+      "title4",
+      "art-24",
+      "Artículo 24. Funciones de la Dirección."
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title5",
+      "art-30",
+      "Artículo 30. Ayuda extraordinaria y temporal para sufra"
     ]
   ],
   "jefes": [
@@ -2791,6 +2857,72 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "articulo-sexto",
       "Artículo sexto"
+    ],
+    [
+      "BOE-A-1987-12158",
+      "title1",
+      "art-1",
+      "Art. 1. Ámbito de aplicación y limitación de los pagos "
+    ],
+    [
+      "BOE-A-1987-12158",
+      "title1",
+      "art-4",
+      "Art. 4. Cajas pagadoras."
+    ],
+    [
+      "BOE-A-1987-12158",
+      "title3",
+      "art-9",
+      "Art. 9. Control."
+    ],
+    [
+      "BOE-A-1987-12158",
+      "title3",
+      "art-12",
+      "Art. 12. Cuentas."
+    ],
+    [
+      "BOE-A-1972-927",
+      "title4",
+      "art-11",
+      "Art. 11."
+    ],
+    [
+      "BOE-A-1972-927",
+      "title5",
+      "art-15",
+      "Art. 15."
+    ],
+    [
+      "BOE-A-1972-927",
+      "title6",
+      "art-29",
+      "Art. 29."
+    ],
+    [
+      "BOE-A-1972-927",
+      "title8",
+      "art-34",
+      "Art. 34."
+    ],
+    [
+      "BOE-A-1990-31086",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Escalas a integrar."
+    ],
+    [
+      "BOE-A-1990-31086",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Escalas a integrar."
+    ],
+    [
+      "BOE-A-1990-31086",
+      "title2",
+      "art-5",
+      "Artículo 5. Escalas a integrar."
     ]
   ],
   "jerarquicos": [
@@ -2937,6 +3069,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-16",
       "Artículo 16. Plan de prevención de riesgos laborales, e"
+    ],
+    [
+      "BOE-A-2022-7191",
+      "title2",
+      "art-6",
+      "Artículo 6. La seguridad como un proceso integral."
     ]
   ],
   "jefa": [
@@ -3091,6 +3229,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-10",
       "Artículo 10. Ejecución del proyecto técnico."
+    ],
+    [
+      "BOE-A-1990-31086",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "jerez": [
@@ -3205,6 +3349,14 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "jet": [
+    [
+      "BOE-A-1999-18663",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ]
 };

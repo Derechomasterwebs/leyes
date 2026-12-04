@@ -3447,6 +3447,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-65",
       "Artículo 65. Adhesión a las plataformas de la Administr"
+    ],
+    [
+      "BOE-A-2026-20910",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento para la integración de datos "
+    ],
+    [
+      "BOE-A-2015-5794",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios generales de las actuaciones de "
     ]
   ],
   "usar": [
@@ -3683,6 +3695,36 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-29",
       "Artículo 29. Obligaciones de los trabajadores en materi"
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title3",
+      "art-11",
+      "Artículo 11. Deberes del estudiantado universitario."
+    ],
+    [
+      "BOE-A-2022-17040",
+      "title1",
+      "art-2",
+      "Artículo 2. Nueva tarifa de último recurso de gas natur"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title5",
+      "art-96",
+      "Artículo 96. Otorgamiento de autorizaciones y concesion"
+    ],
+    [
+      "BOE-A-1972-927",
+      "title2",
+      "art-1",
+      "Art. 1.º"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title2",
+      "art-17",
+      "Artículo 17. Publicidad."
     ]
   ],
   "usadas": [
@@ -3751,6 +3793,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-70",
       "Artículo 70. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2022-7191",
+      "title3",
+      "art-30",
+      "Artículo 30. Perfiles de cumplimiento específicos y acr"
     ]
   ],
   "usados": [
@@ -4059,6 +4107,30 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "articulo-ciento-cuarenta-y-siete-delito-de-alteracion-del-or",
       "Artículo ciento cuarenta y siete. Delito de alteración "
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-9",
+      "Artículo 9. Declaración de alta en el Censo de Empresar"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-10",
+      "Artículo 10. Declaración de modificación en el Censo de"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-16",
+      "Artículo 16. Alcance."
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-35",
+      "Artículo 35. Mantenimiento y control posterior a la cla"
     ]
   ],
   "usuario": [
@@ -5017,6 +5089,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-178",
       "Artículo 178. Negociación algorítmica."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "usando": [
@@ -5061,6 +5139,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "articulo-ciento-cuarenta-y-nueve",
       "Artículo ciento cuarenta y nueve"
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title2",
+      "art-10",
+      "Artículo 10. Cálculo del efecto de los biocarburantes, "
     ]
   ],
   "usufructo": [
@@ -5153,6 +5237,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-47",
       "Artículo 47. Rentas o ingresos computables."
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title4",
+      "art-27",
+      "Artículo 27. Concepto, finalidad y financiación."
+    ],
+    [
+      "BOE-A-1972-927",
+      "title10",
+      "art-39",
+      "Art. 39."
     ]
   ],
   "usualmente": [
@@ -5597,6 +5693,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title5",
+      "art-92",
+      "Artículo 92. Autorizaciones."
     ]
   ],
   "usual": [
@@ -5623,6 +5725,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-84",
       "Artículo 84."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title6",
+      "art-134",
+      "Artículo 134. Aplazamiento de pago."
     ]
   ],
   "usura": [
@@ -5651,6 +5759,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-7",
       "Artículo 7. Legitimación para presentar oposición a la "
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-50",
+      "Artículo 50."
     ]
   ],
   "use": [
@@ -5691,6 +5805,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-54-ter",
+      "Artículo 54 ter. Obligación de información de determina"
     ]
   ],
   "usara": [
@@ -5777,6 +5897,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "articulo-ciento-noventa-y-siete-mocion-de-censura-del-alcald",
       "Artículo ciento noventa y siete. Moción de censura del "
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-3",
+      "Artículo 3. Plan de restauración: requisitos generales "
     ]
   ],
   "usb": [
@@ -5807,6 +5933,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "articulo-ochenta-y-cinco",
       "Artículo ochenta y cinco"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title3",
+      "art-56",
+      "Artículo 56. Ejercicio de la potestad de recuperación."
     ]
   ],
   "usarlas": [
@@ -5857,6 +5989,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-106",
       "Artículo 106. Requisitos de las viviendas objeto de la "
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title3",
+      "art-36",
+      "Artículo 36. Limitación de accesos."
     ]
   ],
   "usufructuarias": [
@@ -5893,6 +6031,48 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-21",
       "Artículo 21. Publicidad."
+    ]
+  ],
+  "usurpacion": [
+    [
+      "BOE-A-2003-20254",
+      "title3",
+      "art-50",
+      "Artículo 50. Potestad de deslinde."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title3",
+      "art-55",
+      "Artículo 55. Potestad de recuperación posesoria."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title3",
+      "art-56",
+      "Artículo 56. Ejercicio de la potestad de recuperación."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title10",
+      "art-192",
+      "Artículo 192. Infracciones."
+    ]
+  ],
+  "usurpados": [
+    [
+      "BOE-A-2003-20254",
+      "title3",
+      "art-56",
+      "Artículo 56. Ejercicio de la potestad de recuperación."
+    ]
+  ],
+  "usucapion": [
+    [
+      "BOE-A-2003-20254",
+      "title4",
+      "art-66",
+      "Artículo 66. Forma de la afectación."
     ]
   ]
 };

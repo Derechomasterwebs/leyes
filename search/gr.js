@@ -1359,6 +1359,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-116",
       "Artículo 116. Compraventas forzosas."
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title5",
+      "art-31",
+      "Artículo 31. Información mínima en las operaciones de c"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title5",
+      "art-101",
+      "Artículo 101. Destino de las obras a la extinción del t"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title6",
+      "art-136",
+      "Artículo 136. Trámites previos a la enajenación."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title6",
+      "art-152",
+      "Artículo 152. Imposición de cargas y gravámenes."
     ]
   ],
   "grave": [
@@ -5631,6 +5655,48 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-155",
       "Artículo 155"
+    ],
+    [
+      "BOE-A-2022-7191",
+      "title2",
+      "art-8",
+      "Artículo 8. Prevención, detección, respuesta y conserva"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-65",
+      "Artículo 65. Especies objeto de caza y pesca."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title10",
+      "art-192",
+      "Artículo 192. Infracciones."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-193",
+      "Artículo 193. Estimación indirecta de bases o cuotas."
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title3",
+      "art-23",
+      "Artículo 23. Mecanismo de financiación para las pymes a"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title3",
+      "art-24",
+      "Artículo 24. Mecanismo para financiación de empresas af"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title4",
+      "art-31",
+      "Artículo 31. Medidas en el ámbito de las subastas judic"
     ]
   ],
   "graduacion": [
@@ -6023,6 +6089,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title10",
       "art-52",
       "Artículo 52. Sanciones."
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-27",
+      "Artículo 27. Gestión mediante la concesión de subvencio"
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-53",
+      "Artículo 53. Subvención por inversión fija generadora d"
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-78",
+      "Artículo 78. Desarrollo y financiación."
     ]
   ],
   "gratuito": [
@@ -8121,6 +8205,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-20",
       "Artículo 20. Servicios Sociales para mayores y dependie"
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-16",
+      "Artículo 16. Búsqueda de personas desaparecidas."
     ]
   ],
   "grafica": [
@@ -8333,6 +8423,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3. Constitución, Estatutos y personalidad jurí"
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-53",
+      "Artículo 53. Difusión, interpretación y promoción ciuda"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title3",
+      "art-53",
+      "Artículo 53. Incorporación de la información geográfica"
     ]
   ],
   "grosor": [
@@ -8555,6 +8657,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-177",
       "Artículo 177. Registros."
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-48",
+      "Artículo 48. Concesión directa de subvenciones para ent"
     ]
   ],
   "graduado": [
@@ -8833,6 +8941,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "articulo-veintiseis",
       "Artículo veintiséis"
+    ],
+    [
+      "BOE-A-2010-12621",
+      "title1",
+      "art-3",
+      "Artículo 3. Títulos oficiales."
+    ],
+    [
+      "BOE-A-2010-12621",
+      "title2",
+      "art-5",
+      "Artículo 5. Títulos de Grado."
+    ],
+    [
+      "BOE-A-2010-12621",
+      "title2",
+      "art-6",
+      "Artículo 6. Expedición de Títulos Conjuntos de Grado ob"
+    ],
+    [
+      "BOE-A-2010-12621",
+      "title2",
+      "art-7",
+      "Artículo 7. Expedición de Títulos Conjuntos de Grado ob"
     ]
   ],
   "graduada": [
@@ -8925,6 +9057,36 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-40",
       "Artículo 40. Cuantía de las sanciones."
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-79",
+      "Artículo 79. Concesión y justificación de subvenciones "
+    ],
+    [
+      "BOE-A-2010-12621",
+      "title1",
+      "art-3",
+      "Artículo 3. Títulos oficiales."
+    ],
+    [
+      "BOE-A-2010-12621",
+      "title2",
+      "art-5",
+      "Artículo 5. Títulos de Grado."
+    ],
+    [
+      "BOE-A-2010-12621",
+      "title2",
+      "art-6",
+      "Artículo 6. Expedición de Títulos Conjuntos de Grado ob"
+    ],
+    [
+      "BOE-A-2010-12621",
+      "title2",
+      "art-7",
+      "Artículo 7. Expedición de Títulos Conjuntos de Grado ob"
     ]
   ],
   "grados": [
@@ -9847,6 +10009,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-28",
       "Artículo 28. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title2",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "gratificaciones": [
@@ -11875,6 +12043,66 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-18",
       "Artículo 18. Contenido mínimo del plan de asistencia a "
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title5",
+      "art-62",
+      "Artículo 62. Infracciones."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title5",
+      "art-63",
+      "Artículo 63. Sanciones y medidas de restablecimiento de"
+    ],
+    [
+      "BOE-A-2022-7191",
+      "title4",
+      "art-31",
+      "Artículo 31. Auditoría de la seguridad."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title7",
+      "art-81",
+      "Artículo 81. Clasificación de las sanciones."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title3",
+      "art-28-ter",
+      "Artículo 28 ter. Medidas para garantizar el derecho a l"
+    ],
+    [
+      "BOE-A-1999-18663",
+      "title3",
+      "art-10",
+      "Artículo 10. Resultados de los reconocimientos."
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-28",
+      "Artículo 28. Estudios sismológicos y sismorresistentes."
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-38",
+      "Artículo 38. Sistema de gestión de la seguridad."
+    ],
+    [
+      "BOE-A-1997-11145",
+      "title2",
+      "art-3",
+      "Artículo 3. Identificación y evaluación de riesgos."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-52",
+      "Artículo 52."
     ]
   ],
   "graduar": [
@@ -11895,6 +12123,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "articulo-doscientos-veintiocho",
       "Artículo doscientos veintiocho."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title10",
+      "art-193",
+      "Artículo 193. Sanciones."
     ]
   ],
   "graduaran": [
@@ -11969,6 +12203,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-143",
       "Artículo 143."
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-54",
+      "Artículo 54. Subvención del coste salarial."
     ]
   ],
   "grandes": [
@@ -12415,6 +12655,84 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title11",
+      "art-39",
+      "Artículo 39. Programas de becas y ayudas."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title2",
+      "art-9",
+      "Artículo 9. Principios generales."
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title3",
+      "art-8",
+      "Artículo 8. Envases, embalajes, grandes recipientes par"
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title3",
+      "art-13",
+      "Artículo 13. Contraseñas."
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title3",
+      "art-17",
+      "Artículo 17. Documentación de las inspecciones."
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title6",
+      "art-37",
+      "Artículo 37. Operación de carga o descarga."
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title2",
+      "art-5",
+      "Artículo 5. Criterios en materia de producción sostenib"
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title2",
+      "art-17",
+      "Artículo 17. Eficiencia energética en instalaciones de "
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title3",
+      "art-19",
+      "Artículo 19. Colaboración y suministro de información d"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-3",
+      "Artículo 3. Formación de los censos tributarios en el á"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-5",
+      "Artículo 5. Contenido del Censo de Empresarios, Profesi"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-10",
+      "Artículo 10. Declaración de modificación en el Censo de"
+    ],
+    [
+      "BOE-A-2004-15457",
+      "title1",
+      "art-10",
+      "Artículo 10. Contabilización de existencias mínimas de "
     ]
   ],
   "greuges": [
@@ -13673,6 +13991,66 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-140",
       "Artículo 140."
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title3",
+      "art-8",
+      "Artículo 8. Envases, embalajes, grandes recipientes par"
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title3",
+      "art-11",
+      "Artículo 11. Contenedores a granel (pulverulentos o gra"
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title3",
+      "art-13",
+      "Artículo 13. Contraseñas."
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title3",
+      "art-17",
+      "Artículo 17. Documentación de las inspecciones."
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title6",
+      "art-37",
+      "Artículo 37. Operación de carga o descarga."
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title6",
+      "art-44",
+      "Artículo 44. Procedimiento de carga y descarga."
+    ],
+    [
+      "BOE-A-2018-10939",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de las almazaras."
+    ],
+    [
+      "BOE-A-2018-10939",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligaciones de otros tenedores de aceite d"
+    ],
+    [
+      "BOE-A-2018-10939",
+      "title1",
+      "art-8",
+      "Artículo 8. Obligaciones de las empresas que operan en "
+    ],
+    [
+      "BOE-A-2018-10939",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligaciones de las industrias de transform"
     ]
   ],
   "gracia": [
@@ -13711,6 +14089,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-102",
       "Artículo 102"
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title5",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "grava": [
@@ -13943,6 +14333,36 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-11",
       "Artículo 11. Atención de las consultas."
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title3",
+      "art-19",
+      "Artículo 19. Retribución por costes de operación y mant"
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title3",
+      "art-20",
+      "Artículo 20. Asistencia jurídica."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title5",
+      "art-92",
+      "Artículo 92. Autorizaciones."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title5",
+      "art-93",
+      "Artículo 93. Concesiones demaniales."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title6",
+      "art-113",
+      "Artículo 113. Formalización."
     ]
   ],
   "graficos": [
@@ -14773,6 +15193,78 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "articulo-diecinueve",
       "Artículo diecinueve."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title2",
+      "art-20-bis",
+      "Artículo 20 bis. Procedimiento para la declaración de l"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title2",
+      "art-20-ter",
+      "Artículo 20 ter. Efectos de la declaración de heredero "
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title3",
+      "art-47",
+      "Artículo 47. Procedimiento de investigación."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title3",
+      "art-52",
+      "Artículo 52. Procedimiento de deslinde."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title5",
+      "art-101",
+      "Artículo 101. Destino de las obras a la extinción del t"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title6",
+      "art-138",
+      "Artículo 138. Procedimiento de enajenación."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title6",
+      "art-143",
+      "Artículo 143. Procedimiento."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title6",
+      "art-145",
+      "Artículo 145. Concepto."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title6",
+      "art-147",
+      "Artículo 147. Cesión de bienes de los organismos públic"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title10",
+      "art-192",
+      "Artículo 192. Infracciones."
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-37",
+      "Artículo 37. Política de prevención de accidentes grave"
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-17-ter",
+      "Artículo 17 ter."
     ]
   ],
   "grabados": [
@@ -15147,6 +15639,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-75",
       "Artículo 75. Armonización de la normativa del Impuesto "
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-3",
+      "Artículo 3. Plan de restauración: requisitos generales "
     ]
   ],
   "gravadas": [
@@ -15341,6 +15839,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-48",
       "Artículo 48. Impuesto sobre actividades de juego."
+    ],
+    [
+      "BOE-A-2019-315",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 24/2013, de 26 de di"
     ]
   ],
   "gravado": [
@@ -15621,6 +16125,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-173",
       "Artículo 173. Recargos."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title4",
+      "art-69",
+      "Artículo 69. Información con carácter previo a la adqui"
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "granalla": [
@@ -15817,6 +16345,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-48",
       "Artículo 48. Impuesto sobre actividades de juego."
+    ],
+    [
+      "BOE-A-2007-13022",
+      "title3",
+      "art-11",
+      "Artículo 11. Tipo de gravamen, rentas no sujetas a rete"
     ]
   ],
   "grandeza": [
@@ -15849,6 +16383,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-66",
       "Artículo 66. Escala por transmisiones y rehabilitacione"
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-41",
+      "Artículo 41. Supresión de títulos nobiliarios."
     ]
   ],
   "gravoso": [
@@ -15945,6 +16485,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-274",
       "Artículo 274. Canales de comunicación."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-64",
+      "Artículo 64."
     ]
   ],
   "graduara": [
@@ -16073,6 +16619,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-86",
+      "Artículo 86. Desarrollo y financiación."
     ]
   ],
   "grabado": [
@@ -16197,6 +16749,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-77",
       "Artículo 77."
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-23",
+      "Artículo 23. Colaboración público-privada o público-púb"
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-78",
+      "Artículo 78. Desarrollo y financiación."
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-83",
+      "Artículo 83. Desarrollo y financiación."
     ]
   ],
   "gravar": [
@@ -16373,6 +16943,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-66",
       "Artículo 66. Escala por transmisiones y rehabilitacione"
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-41",
+      "Artículo 41. Supresión de títulos nobiliarios."
     ]
   ],
   "gravaran": [
@@ -16543,6 +17119,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-5",
       "Artículo 5.º"
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title3",
+      "art-23",
+      "Artículo 23. Productos y servicios conexos."
     ]
   ],
   "gravosas": [
@@ -16601,6 +17183,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Art. 10º. Manipulaciones y prácticas de seguridad."
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title2",
+      "art-9",
+      "Artículo 9. Adhesión y acreditación de puntos de venta "
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title2",
+      "art-17",
+      "Artículo 17. Publicidad."
     ]
   ],
   "grande": [
@@ -16633,6 +17227,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-34",
       "Artículo 34. Elementos variables de la remuneración."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title3",
+      "art-33",
+      "Artículo 33. Zona de limitación a la edificabilidad."
     ]
   ],
   "graneles": [
@@ -16691,6 +17291,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-59",
       "Artículo 59."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title2",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "granada": [
@@ -16821,6 +17427,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title2",
+      "art-15",
+      "Artículo 15. Del Marco estratégico de la Infraestructur"
     ]
   ],
   "granallas": [
@@ -16843,6 +17455,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-177",
       "Artículo 177. Registros."
+    ],
+    [
+      "BOE-A-2018-10939",
+      "title1",
+      "art-15",
+      "Artículo 15. Funciones de la Agencia de Información y C"
     ]
   ],
   "gruas": [
@@ -16951,6 +17569,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-65",
       "Artículo 65. Islas y territorios insulares."
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title5",
+      "art-35",
+      "Artículo 35. Ayudas a los servicios de transporte marít"
     ]
   ],
   "graduando": [
@@ -17073,6 +17697,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-84",
       "Artículo 84."
+    ],
+    [
+      "BOE-A-2010-12621",
+      "title5",
+      "art-16",
+      "Artículo 16. Soporte documental o físico y requisitos."
     ]
   ],
   "gravosos": [
@@ -17095,6 +17725,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-312",
       "Artículo 312 (1)."
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "gramofonos": [
@@ -17297,6 +17933,70 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title11",
       "art-58",
       "Artículo 58. Cuantías."
+    ]
+  ],
+  "grg": [
+    [
+      "BOE-A-2014-2110",
+      "title3",
+      "art-8",
+      "Artículo 8. Envases, embalajes, grandes recipientes par"
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title3",
+      "art-13",
+      "Artículo 13. Contraseñas."
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title3",
+      "art-17",
+      "Artículo 17. Documentación de las inspecciones."
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title6",
+      "art-37",
+      "Artículo 37. Operación de carga o descarga."
+    ]
+  ],
+  "granulares": [
+    [
+      "BOE-A-2014-2110",
+      "title3",
+      "art-11",
+      "Artículo 11. Contenedores a granel (pulverulentos o gra"
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title3",
+      "art-13",
+      "Artículo 13. Contraseñas."
+    ]
+  ],
+  "gradientes": [
+    [
+      "BOE-A-2007-21490",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "graduarse": [
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-53",
+      "Artículo 53. Subvención por inversión fija generadora d"
+    ]
+  ],
+  "grabo": [
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-65",
+      "Artículo 65."
     ]
   ]
 };

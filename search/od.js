@@ -93,6 +93,24 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title11",
       "art-157",
       "Artículo 157. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2024-4616",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Igualdad y para la "
+    ],
+    [
+      "BOE-A-2024-4616",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General para la Igualdad de Trato"
+    ],
+    [
+      "BOE-A-2024-4616",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General para la Igualdad real y e"
     ]
   ],
   "odontologo": [
@@ -185,6 +203,12 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title3",
       "art-64",
       "Artículo 64. Odorización del gas natural."
+    ],
+    [
+      "BOE-A-2008-4144",
+      "title1",
+      "art-2",
+      "Artículo 2. Instalaciones de transporte incluidas en el"
     ]
   ],
   "odorizantes": [
@@ -201,6 +225,20 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title3",
       "art-64",
       "Artículo 64. Odorización del gas natural."
+    ]
+  ],
+  "odorizante": [
+    [
+      "BOE-A-2020-17279",
+      "title3",
+      "art-19",
+      "Artículo 19. Retribución por costes de operación y mant"
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title3",
+      "art-20-bis",
+      "Artículo 20 bis. Incentivo por la adquisición eficiente"
     ]
   ]
 };

@@ -1677,6 +1677,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title9",
       "art-156",
       "Artículo 156"
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-27",
+      "Artículo 27. Derecho de acceso y consulta de los docume"
+    ],
+    [
+      "BOE-A-2007-13022",
+      "title3",
+      "art-10",
+      "Artículo 10. Rentas exentas de tributación."
     ]
   ],
   "gobernanza": [
@@ -2045,6 +2057,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title9",
       "art-308",
       "Artículo 308. Infracciones por incumplimiento de las ob"
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title2",
+      "art-6",
+      "Artículo 6. Criterios en materia de uso de la tierra, c"
+    ],
+    [
+      "BOE-A-2023-18911",
+      "title4",
+      "art-27",
+      "Artículo 27. La Secretaría General de la Agencia Españo"
     ]
   ],
   "gozando": [
@@ -2101,6 +2125,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-237",
       "Artículo 237. Del tránsito, en relación con la zona fra"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title1",
+      "art-21",
+      "Artículo 21. Prestación patrimonial de carácter público"
+    ],
+    [
+      "BOE-A-2023-18911",
+      "title7",
+      "art-43",
+      "Artículo 43. Gestión, liquidación y recaudación."
     ]
   ],
   "gozar": [
@@ -2489,6 +2525,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title3",
+      "art-6",
+      "Artículo 6. Composición del Real Patronato del Museo Na"
+    ],
+    [
+      "BOE-A-1972-927",
+      "title4",
+      "art-13",
+      "Art. 13."
+    ],
+    [
+      "BOE-A-2007-13022",
+      "title2",
+      "art-7",
+      "Artículo 7. Aportaciones de personas extranjeras."
     ]
   ],
   "goce": [
@@ -2985,6 +3039,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title8",
       "art-135",
       "Artículo 135"
+    ],
+    [
+      "BOE-A-2010-12621",
+      "title5",
+      "art-14",
+      "Artículo 14. Solicitud."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-83",
+      "Artículo 83."
     ]
   ],
   "gozan": [
@@ -3275,6 +3341,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title9",
       "art-137",
       "Artículo 137"
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-17-bis",
+      "Artículo 17 bis."
     ]
   ],
   "goza": [
@@ -3761,6 +3833,48 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-18",
       "Artículo 18. Identificación de las sedes electrónicas y"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title1",
+      "art-15",
+      "Artículo 15. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title3",
+      "art-31",
+      "Artículo 31. Ayudas de Estado por el incremento de los "
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title3",
+      "art-32",
+      "Artículo 32. Ayudas de Estado a empresas armadoras de b"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title2",
+      "art-12",
+      "Artículo 12. Instrucción del procedimiento, resolución "
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title2",
+      "art-17",
+      "Artículo 17. Publicidad."
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-45",
+      "Artículo 45. Concesión directa de subvenciones para est"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-46",
+      "Artículo 46. Concesión directa de subvenciones para est"
     ]
   ],
   "goya": [
@@ -3945,6 +4059,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "articulo-sexto",
       "Artículo sexto"
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title4",
+      "art-28",
+      "Artículo 28. Hecho causante de las pensiones."
+    ],
+    [
+      "BOE-A-1972-927",
+      "title4",
+      "art-11",
+      "Art. 11."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "goma": [
@@ -3959,6 +4091,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-14",
       "Artículo 14. Sistemas diseñados para su empleo en fondo"
+    ],
+    [
+      "BOE-A-1999-18663",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "gomera": [
@@ -4069,6 +4207,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-69",
       "Artículo 69"
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title5",
+      "art-35",
+      "Artículo 35. Ayudas a los servicios de transporte marít"
     ]
   ],
   "gondola": [
@@ -4287,6 +4431,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title3",
+      "art-13",
+      "Artículo 13. Competencia para el reconocimiento de serv"
     ]
   ],
   "gorgojo": [
@@ -4323,6 +4473,78 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "articulo-veinte",
       "Artículo veinte"
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title2",
+      "art-3",
+      "Artículo 3. Víctimas."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title2",
+      "art-5",
+      "Artículo 5. Declaración de ilegalidad e ilegitimidad de"
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title2",
+      "art-7",
+      "Artículo 7. Día de recuerdo y homenaje a todas las víct"
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-25",
+      "Artículo 25. Centro Documental de la Memoria Histórica."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-26",
+      "Artículo 26. Adquisición, protección y difusión de los "
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-27",
+      "Artículo 27. Derecho de acceso y consulta de los docume"
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-28",
+      "Artículo 28. Fiscal de Sala de Derechos Humanos y Memor"
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-34",
+      "Artículo 34. Deber de memoria."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-38",
+      "Artículo 38. Actos públicos contrarios a la memoria dem"
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-49",
+      "Artículo 49. Lugares de memoria democrática."
+    ],
+    [
+      "BOE-A-2024-5481",
+      "title1",
+      "art-7",
+      "Artículo 7. Secretaría de Estado de Memoria Democrática"
     ]
   ],
   "gomero": [
@@ -4339,6 +4561,30 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-9",
       "Artículo 9. Actividad."
+    ]
+  ],
+  "goa": [
+    [
+      "BOE-A-2022-4972",
+      "title1",
+      "art-15",
+      "Artículo 15. Objeto y ámbito de aplicación."
+    ]
+  ],
+  "golpeare": [
+    [
+      "BOE-A-2004-21760",
+      "title5",
+      "art-37",
+      "Artículo 37. Protección contra los malos tratos."
+    ]
+  ],
+  "godelleta": [
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-51",
+      "Artículo 51. Habilitación al Real Patronato sobre Disca"
     ]
   ]
 };

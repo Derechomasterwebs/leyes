@@ -1451,6 +1451,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-89",
       "Artículo 89."
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title2",
+      "art-25",
+      "Artículo 25. Línea de ayudas directas a empresas y prof"
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title1",
+      "art-3",
+      "Artículo 3. Comprobación de los datos de solvencia econ"
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title2",
+      "art-4",
+      "Artículo 4. Criterios de sostenibilidad aplicables a la"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-40",
+      "Artículo 40. Plan de emergencia exterior."
     ]
   ],
   "clasificarse": [
@@ -2447,6 +2471,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-32",
       "Artículo 32. Teléfonos públicos de pago u otros puntos "
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title6",
+      "art-78",
+      "Artículo 78. El Fondo de restauración ecológica y resil"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-12",
+      "Artículo 12. Parte I: Descripción detallada del entorno"
     ]
   ],
   "clase": [
@@ -3861,6 +3897,108 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-10",
       "Artículo 10. Etiquetado, presentación y publicidad."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title1",
+      "art-4",
+      "Artículo 4. Carreteras y Red de Carreteras del Estado."
+    ],
+    [
+      "BOE-A-1987-12158",
+      "title3",
+      "art-8",
+      "Art. 8. Contabilidad."
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title1",
+      "art-1",
+      "Artículo 1. Criterios técnicos de solvencia económica y"
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title1",
+      "art-2",
+      "Artículo 2. Justificación del mantenimiento de la solve"
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title1",
+      "art-3",
+      "Artículo 3. Comprobación de los datos de solvencia econ"
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen organizativo."
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title2",
+      "art-10",
+      "Artículo 10. Inscripción de la clasificación."
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title2",
+      "art-11",
+      "Artículo 11. Práctica de la inscripción de la clasifica"
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title2",
+      "art-12",
+      "Artículo 12. Inscripción de las prohibiciones de contra"
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title2",
+      "art-13",
+      "Artículo 13. Práctica de la inscripción."
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title2",
+      "art-14",
+      "Artículo 14. Efectos de la inscripción de las prohibici"
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title2",
+      "art-15",
+      "Artículo 15. Actos inscribibles voluntariamente."
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title2",
+      "art-19",
+      "Artículo 19. Efectos de la inscripción en el Registro."
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title2",
+      "art-20",
+      "Artículo 20. Certificaciones relativas a las inscripcio"
+    ],
+    [
+      "BOE-A-2018-10939",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de las almazaras."
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title2",
+      "art-4",
+      "Artículo 4. Criterios de sostenibilidad aplicables a la"
     ]
   ],
   "clasifican": [
@@ -4247,6 +4385,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-139",
       "Artículo 139."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title3",
+      "art-41",
+      "Artículo 41. Infracciones."
+    ],
+    [
+      "BOE-A-1999-18663",
+      "title4",
+      "art-11",
+      "Artículo 11. Concepto y clasificación de las infraccion"
     ]
   ],
   "clandestino": [
@@ -6877,6 +7033,72 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title9",
       "art-233",
       "Artículo 233. Régimen de la información sobre supervisi"
+    ],
+    [
+      "BOE-A-2019-315",
+      "title1",
+      "art-1",
+      "Artículo 1. Orientaciones de política energética."
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title2",
+      "art-6",
+      "Artículo 6. Criterios en materia de uso de la tierra, c"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title1",
+      "art-5",
+      "Artículo 5. Deberes de los poderes públicos."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title2",
+      "art-15",
+      "Artículo 15. Del Marco estratégico de la Infraestructur"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title3",
+      "art-25",
+      "Artículo 25. El Catálogo Español de Hábitats en Peligro"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title3",
+      "art-27",
+      "Artículo 27. Estrategias y planes de conservación y res"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title3",
+      "art-47",
+      "Artículo 47. Coherencia y conectividad de la Red."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title6",
+      "art-77",
+      "Artículo 77. Incentivos a las externalidades positivas "
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title6",
+      "art-78",
+      "Artículo 78. El Fondo de restauración ecológica y resil"
+    ],
+    [
+      "BOE-A-2008-14855",
+      "title1",
+      "art-5",
+      "Artículo 5. Comités especializados."
     ]
   ],
   "clausula": [
@@ -7347,6 +7569,42 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-20",
       "Artículo 20"
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title3",
+      "art-29",
+      "Artículo 29. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title1",
+      "art-6",
+      "Artículo 6. Principio de igualdad y no discriminación e"
+    ],
+    [
+      "BOE-A-1972-927",
+      "title6",
+      "art-24",
+      "Art. 24."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-72",
+      "Artículo 72."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-76",
+      "Artículo 76."
+    ],
+    [
+      "BOE-A-2004-15457",
+      "title2",
+      "art-35",
+      "Artículo 35. Aseguramiento de las existencias estratégi"
     ]
   ],
   "claridad": [
@@ -7775,6 +8033,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title8",
       "art-220",
       "Artículo 220. Deber de informar sobre la política de ej"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title4",
+      "art-66",
+      "Artículo 66. Iniciación del procedimiento para la conte"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title4",
+      "art-69",
+      "Artículo 69. Información con carácter previo a la adqui"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-19",
+      "Artículo 19. Definición, contenido y estructura del pro"
     ]
   ],
   "clinica": [
@@ -8517,6 +8793,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title8",
       "art-192",
       "Artículo 192. Clases de clientes."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title3",
+      "art-30",
+      "Artículo 30. Clasificación de los espacios naturales pr"
+    ],
+    [
+      "BOE-A-1995-7241",
+      "title5",
+      "art-21",
+      "Artículo 21. Clasificación de infracciones."
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-5",
+      "Artículo 5. Autorización del plan de restauración."
     ]
   ],
   "clases": [
@@ -9703,6 +9997,72 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title10",
       "art-52",
       "Artículo 52. Sanciones."
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-17",
+      "Artículo 17. Objetivos del plan de gestión de residuos "
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-18",
+      "Artículo 18. Contenido del plan de gestión de residuos "
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-19",
+      "Artículo 19. Definición, contenido y estructura del pro"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-23",
+      "Artículo 23. Estudio hidrogeológico del emplazamiento d"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-30",
+      "Artículo 30. Explotación u operación de una instalación"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-33",
+      "Artículo 33. Cierre y clausura de una instalación de re"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-34",
+      "Artículo 34. Proyecto de cierre y clausura de una insta"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-35",
+      "Artículo 35. Mantenimiento y control posterior a la cla"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-36",
+      "Artículo 36. Reutilización o eliminación de los residuo"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-37",
+      "Artículo 37. Política de prevención de accidentes grave"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title3",
+      "art-43",
+      "Artículo 43. Garantía financiera o equivalente para el "
     ]
   ],
   "clandestinamente": [
@@ -9887,6 +10247,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-49",
       "Artículo 49. Colaboración del sector."
+    ],
+    [
+      "BOE-A-1999-18663",
+      "title3",
+      "art-9",
+      "Artículo 9. Solicitud de reconocimiento."
     ]
   ],
   "clara": [
@@ -11015,6 +11381,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-5",
       "Artículo 5. Prioridades geográficas y temáticas."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title6",
+      "art-78",
+      "Artículo 78. El Fondo de restauración ecológica y resil"
     ]
   ],
   "claramente": [
@@ -11791,6 +12163,60 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "articulo-setenta-y-cinco-ejercicio-del-voto-por-personas-que",
       "Artículo setenta y cinco. Ejercicio del voto por person"
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title2",
+      "art-7",
+      "Artículo 7. Permisos excepcionales y especiales."
+    ],
+    [
+      "BOE-A-2022-17040",
+      "title1",
+      "art-9",
+      "Artículo 9. Información sobre el consumo medio de energ"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-57",
+      "Artículo 57. Prohibiciones y garantía de conservación p"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-8",
+      "Artículo 8. Información censal complementaria respecto "
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-22",
+      "Artículo 22. El número de identificación fiscal de las "
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-4",
+      "Artículo 4. Solicitud de autorización del plan de resta"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-5",
+      "Artículo 5. Autorización del plan de restauración."
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title3",
+      "art-41",
+      "Artículo 41. Generalidades."
+    ],
+    [
+      "BOE-A-1997-11145",
+      "title2",
+      "art-5",
+      "Artículo 5. Prevención y reducción de la exposición."
     ]
   ],
   "claves": [
@@ -11883,6 +12309,48 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-28",
       "Artículo 28. Sistemas de clave concertada y otros siste"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-18",
+      "Artículo 18. Obligación de disponer de un número de ide"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-39-bis",
+      "Artículo 39 bis. Obligación de informar sobre saldos en"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-39-ter",
+      "Artículo 39 ter. Obligación de informar sobre operacion"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-42-quater",
+      "Artículo 42 quater. Obligación de informar acerca de la"
+    ],
+    [
+      "BOE-A-2010-12621",
+      "title5",
+      "art-16",
+      "Artículo 16. Soporte documental o físico y requisitos."
+    ],
+    [
+      "BOE-A-2010-12621",
+      "title5",
+      "art-17",
+      "Artículo 17. Personalización del título."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "clave": [
@@ -12227,6 +12695,42 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-27",
       "Artículo 27. Planes y actividades de formación."
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title1",
+      "art-4",
+      "Artículo 4. Servicios de interés general."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-60",
+      "Artículo 60. Estrategias de conservación de especies am"
+    ],
+    [
+      "BOE-A-2010-12621",
+      "title5",
+      "art-17",
+      "Artículo 17. Personalización del título."
+    ],
+    [
+      "BOE-A-2008-15464",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido de los asientos registrales relat"
+    ],
+    [
+      "BOE-A-2008-15464",
+      "title3",
+      "art-12",
+      "Artículo 12. Contenido de los asientos registrales rela"
+    ],
+    [
+      "BOE-A-2008-15464",
+      "title4",
+      "art-15",
+      "Artículo 15. Contenido de los asientos registrales rela"
     ]
   ],
   "clausulado": [
@@ -12271,6 +12775,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title10",
       "art-190",
       "Artículo 190. Determinados supuestos de contratación."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title5",
+      "art-92",
+      "Artículo 92. Autorizaciones."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title5",
+      "art-93",
+      "Artículo 93. Concesiones demaniales."
     ]
   ],
   "claras": [
@@ -12557,6 +13073,42 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-9",
       "Artículo 9. Envasado."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title2",
+      "art-16",
+      "Artículo 16. Ordenación del territorio y ordenación urb"
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title1",
+      "art-2",
+      "Artículo 2. Justificación del mantenimiento de la solve"
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title1",
+      "art-4",
+      "Artículo 4. Revisión de oficio de clasificaciones por c"
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title1",
+      "art-5",
+      "Artículo 5. Expedientes de revisión de clasificaciones "
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title1",
+      "art-6",
+      "Artículo 6. Informes y propuestas de resolución."
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title2",
+      "art-10",
+      "Artículo 10. Inscripción de la clasificación."
     ]
   ],
   "clemencia": [
@@ -12741,6 +13293,66 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-23",
       "Artículo 23. Certificados electrónicos de empleado públ"
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title1",
+      "art-2",
+      "Artículo 2. Justificación del mantenimiento de la solve"
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title1",
+      "art-4",
+      "Artículo 4. Revisión de oficio de clasificaciones por c"
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title1",
+      "art-5",
+      "Artículo 5. Expedientes de revisión de clasificaciones "
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title2",
+      "art-10",
+      "Artículo 10. Inscripción de la clasificación."
+    ],
+    [
+      "BOE-A-2022-7191",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title2",
+      "art-10",
+      "Artículo 10. Cálculo del efecto de los biocarburantes, "
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-4",
+      "Artículo 4. Solicitud de autorización del plan de resta"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-24",
+      "Artículo 24. Estudio hidrológico del emplazamiento de u"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-31",
+      "Artículo 31. Dirección facultativa."
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-40",
+      "Artículo 40. Plan de emergencia exterior."
     ]
   ],
   "clasificado": [
@@ -13043,6 +13655,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-5",
       "Artículo 5. Condiciones para la concesión de una autori"
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title4",
+      "art-47",
+      "Artículo 47. Tramos urbanos."
     ]
   ],
   "clasificadoras": [
@@ -13149,6 +13767,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-26",
       "Artículo 26. Grados de dependencia."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title1",
+      "art-4",
+      "Artículo 4. Carreteras y Red de Carreteras del Estado."
+    ],
+    [
+      "BOE-A-1972-927",
+      "title5",
+      "art-17",
+      "Art. 17."
     ]
   ],
   "claros": [
@@ -13349,6 +13979,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-180",
       "Artículo 180. Empresas de servicios de inversión que ac"
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title2",
+      "art-4",
+      "Artículo 4. Criterios de sostenibilidad aplicables a la"
     ]
   ],
   "claro": [
@@ -13543,6 +14179,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Establecimiento y requisitos de la norma de"
+    ],
+    [
+      "BOE-A-2023-18911",
+      "title4",
+      "art-21",
+      "Artículo 21. Funciones de la Comisión de Control."
     ]
   ],
   "clinicos": [
@@ -14589,6 +15231,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-9",
       "Artículo 9. Actividad."
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title2",
+      "art-6",
+      "Artículo 6. Criterios en materia de uso de la tierra, c"
     ]
   ],
   "clientela": [
@@ -15167,6 +15815,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "articulo-diecinueve",
       "Artículo diecinueve."
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-13",
+      "Artículo 13. Parte II: Medidas previstas para la rehabi"
     ]
   ],
   "climaticamente": [
@@ -16051,6 +16705,50 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "clandestinas": [
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-27",
+      "Artículo 27. Derecho de acceso y consulta de los docume"
+    ]
+  ],
+  "clasificandolas": [
+    [
+      "BOE-A-2009-8053",
+      "title3",
+      "art-22",
+      "Artículo 22. Funciones de las mesas de contratación."
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title3",
+      "art-23",
+      "Artículo 23. Mesa de diálogo competitivo."
+    ]
+  ],
+  "climas": [
+    [
+      "BOE-A-2007-21490",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "clausurada": [
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-33",
+      "Artículo 33. Cierre y clausura de una instalación de re"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-36",
+      "Artículo 36. Reutilización o eliminación de los residuo"
     ]
   ]
 };

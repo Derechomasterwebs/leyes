@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["lc"] = {
       "title6",
       "art-150",
       "Artículo 150. Clasificación de las ofertas y adjudicaci"
+    ],
+    [
+      "BOE-A-2023-18911",
+      "title2",
+      "art-5",
+      "Artículo 5. Cooperación, coordinación administrativa y "
     ]
   ]
 };

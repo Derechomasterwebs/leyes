@@ -265,6 +265,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-411",
       "Artículo 411."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-173",
+      "Artículo 173. Obligación de atender a los órganos de in"
     ]
   ],
   "municipal": [
@@ -2707,6 +2713,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-9",
       "Artículo 9. Procedimiento para el reconocimiento del de"
+    ],
+    [
+      "BOE-A-1999-18663",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones para el reconocimiento como ent"
     ]
   ],
   "multa": [
@@ -7771,6 +7783,48 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title11",
       "art-58",
       "Artículo 58. Cuantías."
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title3",
+      "art-8",
+      "Artículo 8. Envases, embalajes, grandes recipientes par"
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title6",
+      "art-44",
+      "Artículo 44. Procedimiento de carga y descarga."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-23",
+      "Artículo 23. Creación del Banco Estatal de ADN de Vícti"
+    ],
+    [
+      "BOE-A-2026-20910",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2026-20910",
+      "title1",
+      "art-9",
+      "Artículo 9. Uso, cesión, privacidad y seguridad de los "
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-173",
+      "Artículo 173. Obligación de atender a los órganos de in"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-21",
+      "Artículo 21. Estudios del área elegida para la ubicació"
     ]
   ],
   "muertos": [
@@ -7821,6 +7875,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-17",
       "Artículo 17. Actuaciones inmediatas en caso de sospecha"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-54",
+      "Artículo 54. Garantía de conservación de especies autóc"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-57",
+      "Artículo 57. Prohibiciones y garantía de conservación p"
     ]
   ],
   "muladares": [
@@ -8115,6 +8181,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-37",
       "Artículo 37."
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title3",
+      "art-8",
+      "Artículo 8. Envases, embalajes, grandes recipientes par"
+    ],
+    [
+      "BOE-A-1987-12158",
+      "title3",
+      "art-12",
+      "Art. 12. Cuentas."
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title2",
+      "art-8",
+      "Artículo 8. Verificación del cumplimiento de los criter"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-45",
+      "Artículo 45. Concesión directa de subvenciones para est"
     ]
   ],
   "muestre": [
@@ -8243,6 +8333,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-129",
       "Artículo 129. Emplazamiento de producto."
+    ],
+    [
+      "BOE-A-2023-18911",
+      "title7",
+      "art-48",
+      "Artículo 48. Régimen contable y de información económic"
     ]
   ],
   "multidisciplinar": [
@@ -8383,6 +8479,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-15",
       "Artículo 15. Enfoque multidisciplinar en la atención nu"
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title3",
+      "art-19",
+      "Artículo 19. Derecho a la atención integral."
+    ],
+    [
+      "BOE-A-2010-12621",
+      "title3",
+      "art-8",
+      "Artículo 8. Títulos de Máster Universitario."
     ]
   ],
   "multilingues": [
@@ -8787,6 +8895,54 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-99",
       "Artículo 99."
+    ],
+    [
+      "BOE-A-2024-5482",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Evaluación y Cooperaci"
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-27",
+      "Artículo 27. Derecho de acceso y consulta de los docume"
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-35",
+      "Artículo 35. Símbolos y elementos contrarios a la memor"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title3",
+      "art-50",
+      "Artículo 50. Áreas protegidas por instrumentos internac"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title5",
+      "art-68",
+      "Artículo 68. La Red de Reservas de la Biosfera."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title5",
+      "art-71",
+      "Artículo 71. Acceso y utilización de los recursos genét"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title5",
+      "art-73",
+      "Artículo 73. Comercio internacional de especies silvest"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title5",
+      "art-74",
+      "Artículo 74. Promoción de los conocimientos tradicional"
     ]
   ],
   "musicales": [
@@ -8903,6 +9059,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-136",
       "Artículo 136. Cultura."
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title4",
+      "art-33",
+      "Artículo 33. Incompatibilidades."
     ]
   ],
   "mutuo": [
@@ -9535,6 +9697,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-84",
       "Artículo 84."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title1",
+      "art-4",
+      "Artículo 4. Carreteras y Red de Carreteras del Estado."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title5",
+      "art-100",
+      "Artículo 100. Extinción de las autorizaciones y concesi"
+    ],
+    [
+      "BOE-A-2015-5794",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios generales de las actuaciones de "
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-80",
+      "Artículo 80."
     ]
   ],
   "multiplicar": [
@@ -10089,6 +10281,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "articulo-doscientos-veintisiete-subvencion-de-gastos-elector",
       "Artículo doscientos veintisiete. Subvención de gastos e"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title3",
+      "art-34",
+      "Artículo 34. Medidas de financiación de los costes adic"
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title2",
+      "art-11",
+      "Artículo 11. Facturación de los cargos unitarios."
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title3",
+      "art-21",
+      "Artículo 21. Retribución anual por extensión de vida út"
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title3",
+      "art-21-bis",
+      "Artículo 21 bis. Retribución por incentivo a la fiabili"
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title5",
+      "art-30",
+      "Artículo 30. Ayuda extraordinaria y temporal para sufra"
     ]
   ],
   "multiples": [
@@ -10463,6 +10685,48 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-20",
       "Artículo 20. Aprobación de los planes de asistencia a l"
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title3",
+      "art-13",
+      "Artículo 13. Contraseñas."
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title6",
+      "art-41",
+      "Artículo 41. Instalaciones de carga o descarga de ciste"
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title6",
+      "art-42",
+      "Artículo 42. Limpieza de las cisternas."
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title6",
+      "art-45",
+      "Artículo 45. Control final."
+    ],
+    [
+      "BOE-A-2022-17040",
+      "title1",
+      "art-10",
+      "Artículo 10. Aplicación temporal del bono social de ele"
+    ],
+    [
+      "BOE-A-2022-7191",
+      "title2",
+      "art-9",
+      "Artículo 9. Existencia de líneas de defensa."
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-72",
+      "Artículo 72. Ayudas a la conciliación y corresponsabili"
     ]
   ],
   "multiple": [
@@ -10645,6 +10909,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-22",
       "Artículo 22. Enrolamientos múltiples y simultáneos."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-45",
+      "Artículo 45. Obligación de información de determinados "
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title3",
+      "art-41",
+      "Artículo 41. Generalidades."
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title4",
+      "art-33",
+      "Artículo 33. Medidas extraordinarias aplicables a las p"
     ]
   ],
   "muerte": [
@@ -11439,6 +11721,102 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-15",
       "Artículo 15"
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-29",
+      "Artículo 29. Derecho a la investigación."
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title2",
+      "art-1",
+      "Artículo 1. Régimen de Clases Pasivas del Estado."
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title4",
+      "art-19",
+      "Artículo 19. Clases de pensiones."
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title4",
+      "art-20",
+      "Artículo 20. Devengo de las pensiones."
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title4",
+      "art-38",
+      "Artículo 38. Condiciones del derecho a la pensión."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-54",
+      "Artículo 54. Garantía de conservación de especies autóc"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-57",
+      "Artículo 57. Prohibiciones y garantía de conservación p"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-65",
+      "Artículo 65. Especies objeto de caza y pesca."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipificación y clasificación de las infrac"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title2",
+      "art-20",
+      "Artículo 20. Normas especiales para las adquisiciones h"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title5",
+      "art-98",
+      "Artículo 98. Transmisión de derechos reales."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title5",
+      "art-100",
+      "Artículo 100. Extinción de las autorizaciones y concesi"
+    ],
+    [
+      "BOE-A-1972-927",
+      "title8",
+      "art-34",
+      "Art. 34."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title5",
+      "art-143",
+      "Artículo 143. Finalización del sistema de cuenta corrie"
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-52",
+      "Artículo 52."
     ]
   ],
   "mutualistas": [
@@ -11633,6 +12011,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-195",
       "Artículo 195. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-53",
+      "Artículo 53. Obligación de informar acerca de las aport"
     ]
   ],
   "mujer": [
@@ -12445,6 +12829,96 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-57",
       "Artículo 57"
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title4",
+      "art-36",
+      "Artículo 36. Igualdad jurídica."
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title4",
+      "art-41",
+      "Artículo 41. Condiciones del derecho a la pensión."
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title4",
+      "art-42",
+      "Artículo 42. Cálculo de la misma."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title2",
+      "art-7",
+      "Artículo 7. Formación inicial y permanente del profesor"
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title2",
+      "art-8",
+      "Artículo 8. Participación en los Consejos Escolares."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title2",
+      "art-10",
+      "Artículo 10. Publicidad ilícita."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title2",
+      "art-12",
+      "Artículo 12. Titulares de la acción de cesación y recti"
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title2",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title2",
+      "art-15",
+      "Artículo 15. Sensibilización y formación."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title2",
+      "art-16",
+      "Artículo 16. Consejo Interterritorial del Sistema Nacio"
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title3",
+      "art-19",
+      "Artículo 19. Derecho a la atención integral."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title3",
+      "art-25",
+      "Artículo 25. Justificación de las faltas de asistencia."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title3",
+      "art-27",
+      "Artículo 27. Ayudas sociales."
     ]
   ],
   "municipales": [
@@ -13949,6 +14423,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-313",
       "Artículo 313. Sanciones por infracciones graves."
+    ],
+    [
+      "BOE-A-2024-5482",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Educación."
+    ],
+    [
+      "BOE-A-2024-5481",
+      "title1",
+      "art-4",
+      "Artículo 4. La Dirección General de Cooperación Autonóm"
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title3",
+      "art-21",
+      "Artículo 21. Órganos de Cooperación en materia de vivie"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-49-ter",
+      "Artículo 49 ter. Obligación de información de determina"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-54-ter",
+      "Artículo 54 ter. Obligación de información de determina"
     ]
   ],
   "multimodal": [
@@ -14835,6 +15339,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-149",
       "Artículo 149"
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title2",
+      "art-2",
+      "Artículo 2. Objetivos y fines."
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias del Real Patronato."
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title3",
+      "art-9",
+      "Artículo 9. El Director del Museo Nacional del Museo Na"
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title3",
+      "art-11",
+      "Artículo 11. La Subdirección Artística."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-25",
+      "Artículo 25. Centro Documental de la Memoria Histórica."
     ]
   ],
   "muros": [
@@ -14903,6 +15437,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-6",
       "Artículo 6. Determinación de agrupación de partidos jud"
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title3",
+      "art-29",
+      "Artículo 29. Zona de dominio público."
     ]
   ],
   "multilaterales": [
@@ -15649,6 +16189,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title11",
       "art-356",
       "Artículo 356. Requisito de inversión en renta variable."
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title1",
+      "art-2",
+      "Artículo 2. Disposiciones generales."
     ]
   ],
   "mutualidades": [
@@ -16113,6 +16659,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Entidades de la economía social."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-53",
+      "Artículo 53. Obligación de informar acerca de las aport"
     ]
   ],
   "mutuamente": [
@@ -16277,6 +16829,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-62",
       "Artículo 62. Miembros de los mercados regulados."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title1",
+      "art-7",
+      "Artículo 7. Mecanismos de cooperación."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title5",
+      "art-71",
+      "Artículo 71. Acceso y utilización de los recursos genét"
+    ],
+    [
+      "BOE-A-2021-12613",
+      "title4",
+      "art-17",
+      "Artículo 17. Efectos de la obtención de la autorización"
     ]
   ],
   "mutua": [
@@ -17059,6 +17629,114 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-9",
       "Artículo 9. Procedimiento para el reconocimiento del de"
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title4",
+      "art-22",
+      "Artículo 22. Acuerdos de colaboración."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title5",
+      "art-69",
+      "Artículo 69. Objetivos de la Red española de Reservas d"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title9",
+      "art-183",
+      "Artículo 183. Principios de las relaciones entre las Ad"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-30",
+      "Artículo 30. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-37-bis",
+      "Artículo 37 bis. Obligación de informar acerca de cuent"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-47",
+      "Artículo 47. Señas distintivas."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title4",
+      "art-66",
+      "Artículo 66. Iniciación del procedimiento para la conte"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title4",
+      "art-103",
+      "Artículo 103. Períodos de interrupción justificada."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title4",
+      "art-114",
+      "Artículo 114. Notificación."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title7",
+      "art-198",
+      "Artículo 198. Finalidades de la asistencia mutua."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title7",
+      "art-199",
+      "Artículo 199. Funciones derivadas de la asistencia mutu"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title7",
+      "art-200",
+      "Artículo 200. Solicitudes de asistencia mutua efectuada"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title7",
+      "art-201",
+      "Artículo 201. Formas de intercambio de información."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title7",
+      "art-202",
+      "Artículo 202. Formato de la documentación."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title7",
+      "art-203",
+      "Artículo 203. Cesión de datos procedentes de otros Esta"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title7",
+      "art-204",
+      "Artículo 204. Tramitación de solicitudes de asistencia "
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title7",
+      "art-205",
+      "Artículo 205. Tramitación de información en el intercam"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title7",
+      "art-206",
+      "Artículo 206. Tramitación de información en el intercam"
     ]
   ],
   "musica": [
@@ -17343,6 +18021,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-148",
       "Artículo 148"
+    ],
+    [
+      "BOE-A-2015-5794",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de patrimonio cultural inmaterial."
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-48",
+      "Artículo 48. Concesión directa de subvenciones para ent"
     ]
   ],
   "multilateralidad": [
@@ -17623,6 +18313,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-21",
       "Artículo 21. Acciones de información socio-laboral y or"
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title6",
+      "art-18",
+      "Artículo 18. Orientación y tutoría académica de la titu"
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title3",
+      "art-9",
+      "Artículo 9. El Director del Museo Nacional del Museo Na"
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title4",
+      "art-57",
+      "Artículo 57. Consejo de la Memoria Democrática."
     ]
   ],
   "multiplex": [
@@ -17699,6 +18407,48 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-38",
       "Artículo 38. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title4",
+      "art-30",
+      "Artículo 30. Haberes reguladores."
+    ],
+    [
+      "BOE-A-2022-17040",
+      "title1",
+      "art-10",
+      "Artículo 10. Aplicación temporal del bono social de ele"
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title1",
+      "art-3",
+      "Artículo 3. Capacidad contratada prevista equivalente."
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title4",
+      "art-36",
+      "Artículo 36. Multiplicadores aplicables a contratos de "
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title4",
+      "art-37",
+      "Artículo 37. Multiplicador aplicable a la inyección y e"
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title4",
+      "art-38",
+      "Artículo 38. Compensación por interrumpibilidad."
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title4",
+      "art-39",
+      "Artículo 39. Facturación."
     ]
   ],
   "mutual": [
@@ -18201,6 +18951,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title3",
+      "art-13",
+      "Artículo 13. Competencia para el reconocimiento de serv"
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title4",
+      "art-32",
+      "Artículo 32. Servicios efectivos al Estado."
     ]
   ],
   "multiadscripcion": [
@@ -18343,6 +19105,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-84",
       "Artículo 84. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2022-17040",
+      "title1",
+      "art-2",
+      "Artículo 2. Nueva tarifa de último recurso de gas natur"
     ]
   ],
   "multiplo": [
@@ -18407,6 +19175,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-39",
       "Artículo 39. Archivos multimedia."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "murales": [
@@ -18579,6 +19353,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-110",
       "Artículo 110. Garantía de financiación de los servicios"
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title3",
+      "art-17",
+      "Artículo 17. Retribución a la inversión de una instalac"
+    ],
+    [
+      "BOE-A-2004-15457",
+      "title1",
+      "art-10",
+      "Artículo 10. Contabilización de existencias mínimas de "
+    ],
+    [
+      "BOE-A-2004-15457",
+      "title1",
+      "art-14",
+      "Artículo 14. Existencias estratégicas de hidrocarburos "
     ]
   ],
   "mutilacion": [
@@ -19081,6 +19873,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-15",
       "Artículo 15. Modalidad semipresencial, virtual y dual."
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title4",
+      "art-33",
+      "Artículo 33. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-48",
+      "Artículo 48. Concesión directa de subvenciones para ent"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-49",
+      "Artículo 49. Concesión directa de subvenciones a entida"
     ]
   ],
   "municipalizacion": [
@@ -19541,6 +20351,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "articulo-sesenta-y-nueve",
       "Artículo sesenta y nueve"
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title6",
+      "art-44",
+      "Artículo 44. Procedimiento de carga y descarga."
+    ],
+    [
+      "BOE-A-2026-20910",
+      "title1",
+      "art-9",
+      "Artículo 9. Uso, cesión, privacidad y seguridad de los "
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-193",
+      "Artículo 193. Estimación indirecta de bases o cuotas."
+    ],
+    [
+      "BOE-A-2010-12621",
+      "title5",
+      "art-16",
+      "Artículo 16. Soporte documental o físico y requisitos."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title4",
+      "art-37",
+      "Artículo 37."
     ]
   ],
   "multimodalidad": [
@@ -19589,6 +20429,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-21",
       "Artículo 21. Méritos y competencias evaluables y criter"
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title3",
+      "art-19",
+      "Artículo 19. Derecho a la atención integral."
     ]
   ],
   "museisticas": [
@@ -19669,6 +20515,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-53",
       "Artículo 53. Objetivos."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-25",
+      "Artículo 25. Centro Documental de la Memoria Histórica."
+    ],
+    [
+      "BOE-A-2015-5794",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencias."
     ]
   ],
   "mueble": [
@@ -19791,6 +20649,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-47",
       "Artículo 47. Rentas o ingresos computables."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-181",
+      "Artículo 181. Medidas cautelares."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-73",
+      "Artículo 73."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-74",
+      "Artículo 74."
     ]
   ],
   "mutualista": [
@@ -20077,6 +20953,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-86",
       "Artículo 86. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title2",
+      "art-11",
+      "Artículo 11. Facturación de los cargos unitarios."
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title3",
+      "art-17",
+      "Artículo 17. Retribución a la inversión de una instalac"
     ]
   ],
   "mueran": [
@@ -20105,6 +20993,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-8",
       "Artículo 8. Correlación horaria."
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas de apoyo a la industria gas intensi"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-197-quinquies",
+      "Artículo 197 quinquies. Cálculo y tramitación de la liq"
     ]
   ],
   "multiplicadores": [
@@ -20143,6 +21043,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-38",
       "Artículo 38. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2022-17040",
+      "title1",
+      "art-10",
+      "Artículo 10. Aplicación temporal del bono social de ele"
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title4",
+      "art-34",
+      "Artículo 34. Estructura de los cánones."
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title4",
+      "art-36",
+      "Artículo 36. Multiplicadores aplicables a contratos de "
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title5",
+      "art-158",
+      "Artículo 158. Medios de comprobación de valores."
     ]
   ],
   "multigrupo": [
@@ -20887,6 +21811,174 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de los Presupuestos Generales del Es"
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title1",
+      "articulo-unico-aprobacion-del-estatuto-del-museo-nacional-ce",
+      "Artículo único. Aprobación del Estatuto del Museo Nacio"
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title2",
+      "art-2",
+      "Artículo 2. Objetivos y fines."
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title2",
+      "art-3",
+      "Artículo 3. La colección."
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title3",
+      "art-4",
+      "Artículo 4. Órganos rectores."
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title3",
+      "art-5",
+      "Artículo 5. El Presidente del Museo Nacional Centro de "
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title3",
+      "art-6",
+      "Artículo 6. Composición del Real Patronato del Museo Na"
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias del Real Patronato."
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title3",
+      "art-8",
+      "Artículo 8. Régimen de funcionamiento del Real Patronat"
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title3",
+      "art-9",
+      "Artículo 9. El Director del Museo Nacional del Museo Na"
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title3",
+      "art-10",
+      "Artículo 10. Estructura orgánica."
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title3",
+      "art-11",
+      "Artículo 11. La Subdirección Artística."
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title3",
+      "art-12",
+      "Artículo 12. La Subdirección de Gerencia."
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title3",
+      "art-13",
+      "Artículo 13. Otras unidades orgánicas."
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title4",
+      "art-14",
+      "Artículo 14. Personal del Museo Nacional Centro de Arte"
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title4",
+      "art-15",
+      "Artículo 15. Personal directivo."
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title4",
+      "art-17",
+      "Artículo 17. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title5",
+      "art-18",
+      "Artículo 18. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title5",
+      "art-19",
+      "Artículo 19. Bienes propios."
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title5",
+      "art-20",
+      "Artículo 20. Bienes adscritos."
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title6",
+      "art-21",
+      "Artículo 21. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title6",
+      "art-22",
+      "Artículo 22. Recursos económicos."
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title6",
+      "art-23",
+      "Artículo 23. Ingresos por acceso a las colecciones y ce"
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title6",
+      "art-24",
+      "Artículo 24. Participación en sociedades y fundaciones."
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario."
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title6",
+      "art-26",
+      "Artículo 26. Variaciones del presupuesto."
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title6",
+      "art-28",
+      "Artículo 28. Contabilidad."
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title6",
+      "art-29",
+      "Artículo 29. Asistencia jurídica."
     ]
   ],
   "museografia": [
@@ -20895,6 +21987,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title2",
+      "art-2",
+      "Artículo 2. Objetivos y fines."
     ]
   ],
   "museologico": [
@@ -21003,6 +22101,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-53",
       "Artículo 53. Objetivos."
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title2",
+      "art-2",
+      "Artículo 2. Objetivos y fines."
     ]
   ],
   "museal": [
@@ -21095,6 +22199,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-55",
       "Artículo 55. El Consejo de Cooperación Museística."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-25",
+      "Artículo 25. Centro Documental de la Memoria Histórica."
     ]
   ],
   "museistico": [
@@ -21137,6 +22247,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-124",
       "Artículo 124 (1)."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento general."
     ]
   ],
   "multiculturales": [
@@ -21499,6 +22615,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-50",
       "Artículo 50. Fase de la Unión del procedimiento de canc"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-13",
+      "Artículo 13. Parte II: Medidas previstas para la rehabi"
     ]
   ],
   "mutandis": [
@@ -21705,6 +22827,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-50",
       "Artículo 50. Fase de la Unión del procedimiento de canc"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-13",
+      "Artículo 13. Parte II: Medidas previstas para la rehabi"
     ]
   ],
   "muestrear": [
@@ -21727,6 +22855,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-112",
       "Artículo 112. Controles específicos relativos a las int"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-65",
+      "Artículo 65. Especies objeto de caza y pesca."
     ]
   ],
   "multidivisa": [
@@ -21749,6 +22883,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-13",
       "Artículo 13. Sistemas de gestión de la seguridad."
+    ],
+    [
+      "BOE-A-2015-5794",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios generales de las actuaciones de "
     ]
   ],
   "multidonantes": [
@@ -21849,6 +22989,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-102",
       "Artículo 102. Atracción del talento científico, técnico"
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title5",
+      "art-30",
+      "Artículo 30. Ayuda extraordinaria y temporal para sufra"
     ]
   ],
   "multimodales": [
@@ -22245,6 +23391,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-32",
       "Artículo 32. Artistas en espectáculos públicos."
+    ],
+    [
+      "BOE-A-1990-31086",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Escalas a integrar."
     ]
   ],
   "muestreos": [
@@ -22265,6 +23417,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-11",
       "Artículo 11. Control de la calidad."
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title3",
+      "art-8",
+      "Artículo 8. Envases, embalajes, grandes recipientes par"
     ]
   ],
   "mudas": [
@@ -22281,6 +23439,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-140",
       "Artículo 140."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title6",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "mular": [
@@ -22313,6 +23477,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-12",
       "Artículo 12. Actualizaciones de la Red Nacional."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title2",
+      "art-17",
+      "Artículo 17. Expropiación y afección de bienes y derech"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title2",
+      "art-24",
+      "Artículo 24. Adquisiciones derivadas del ejercicio de l"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title4",
+      "art-71",
+      "Artículo 71. Mutaciones demaniales."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title4",
+      "art-72",
+      "Artículo 72. Procedimiento para la mutación demanial."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title4",
+      "art-82",
+      "Artículo 82. Constancia en el inventario."
     ]
   ],
   "mutilado": [
@@ -22329,6 +23523,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-80",
       "Artículo 80. Armonización y adaptación de la normativa "
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-65",
+      "Artículo 65. Especies objeto de caza y pesca."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipificación y clasificación de las infrac"
     ]
   ],
   "multipunto": [
@@ -22367,6 +23573,66 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y régimen jurídico."
+    ],
+    [
+      "BOE-A-1997-11145",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1997-11145",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1997-11145",
+      "title2",
+      "art-3",
+      "Artículo 3. Identificación y evaluación de riesgos."
+    ],
+    [
+      "BOE-A-1997-11145",
+      "title2",
+      "art-4",
+      "Artículo 4. Sustitución de agentes cancerígenos, mutáge"
+    ],
+    [
+      "BOE-A-1997-11145",
+      "title2",
+      "art-5",
+      "Artículo 5. Prevención y reducción de la exposición."
+    ],
+    [
+      "BOE-A-1997-11145",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas de higiene personal y de protección"
+    ],
+    [
+      "BOE-A-1997-11145",
+      "title2",
+      "art-8",
+      "Artículo 8. Vigilancia de la salud de las personas trab"
+    ],
+    [
+      "BOE-A-1997-11145",
+      "title2",
+      "art-9",
+      "Artículo 9. Documentación."
+    ],
+    [
+      "BOE-A-1997-11145",
+      "title2",
+      "art-10",
+      "Artículo 10. Información a las autoridades competentes."
+    ],
+    [
+      "BOE-A-1997-11145",
+      "title2",
+      "art-11",
+      "Artículo 11. Información y formación de los trabajadore"
     ]
   ],
   "murcianos": [
@@ -22427,6 +23693,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones de los particulares."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-57",
+      "Artículo 57. Prohibiciones y garantía de conservación p"
     ]
   ],
   "muere": [
@@ -22521,6 +23793,168 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos de cobertura."
+    ]
+  ],
+  "multicarril": [
+    [
+      "BOE-A-2015-10439",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title3",
+      "art-29",
+      "Artículo 29. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title3",
+      "art-31",
+      "Artículo 31. Zona de servidumbre."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title3",
+      "art-32",
+      "Artículo 32. Zona de afección."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title3",
+      "art-33",
+      "Artículo 33. Zona de limitación a la edificabilidad."
+    ]
+  ],
+  "multicriterio": [
+    [
+      "BOE-A-2015-10439",
+      "title2",
+      "art-9",
+      "Artículo 9. Principios generales."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title2",
+      "art-15",
+      "Artículo 15. Evaluación coste-beneficio, análisis multi"
+    ]
+  ],
+  "murieron": [
+    [
+      "BOE-A-2022-17099",
+      "title2",
+      "art-9",
+      "Artículo 9. Registro y Censo Estatal de Víctimas."
+    ]
+  ],
+  "muerta": [
+    [
+      "BOE-A-2022-8121",
+      "title2",
+      "art-5",
+      "Artículo 5. Criterios en materia de producción sostenib"
+    ]
+  ],
+  "muda": [
+    [
+      "BOE-A-2007-21490",
+      "title3",
+      "art-44",
+      "Artículo 44. Zonas de Especial Protección para las Aves"
+    ]
+  ],
+  "mutilarlas": [
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-57",
+      "Artículo 57. Prohibiciones y garantía de conservación p"
+    ]
+  ],
+  "mutaciones": [
+    [
+      "BOE-A-2003-20254",
+      "title4",
+      "art-71",
+      "Artículo 71. Mutaciones demaniales."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title4",
+      "art-72",
+      "Artículo 72. Procedimiento para la mutación demanial."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title7",
+      "art-158",
+      "Artículo 158. Comisión de Coordinación financiera de Ac"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title9",
+      "art-185",
+      "Artículo 185. Iniciativa de las Administraciones para l"
+    ]
+  ],
+  "musicas": [
+    [
+      "BOE-A-1990-31086",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Escalas a integrar."
+    ]
+  ],
+  "multipropiedad": [
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-54-bis",
+      "Artículo 54 bis. Obligación de informar sobre bienes in"
+    ]
+  ],
+  "mutageno": [
+    [
+      "BOE-A-1997-11145",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1997-11145",
+      "title2",
+      "art-5",
+      "Artículo 5. Prevención y reducción de la exposición."
+    ],
+    [
+      "BOE-A-1997-11145",
+      "title2",
+      "art-8",
+      "Artículo 8. Vigilancia de la salud de las personas trab"
+    ],
+    [
+      "BOE-A-1997-11145",
+      "title2",
+      "art-10",
+      "Artículo 10. Información a las autoridades competentes."
+    ]
+  ],
+  "multarlos": [
+    [
+      "BOE-A-1862-4073",
+      "title5",
+      "art-43",
+      "Artículo 43."
+    ]
+  ],
+  "multar": [
+    [
+      "BOE-A-1862-4073",
+      "title5",
+      "art-43",
+      "Artículo 43."
     ]
   ]
 };

@@ -1925,6 +1925,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-15",
       "Artículo 15. Régimen de despacho simplificado."
+    ],
+    [
+      "BOE-A-1999-18663",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipos de reconocimientos."
     ]
   ],
   "nacional": [
@@ -2993,6 +2999,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-9",
       "Artículo 9. Supuestos de autorización expresa para el d"
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title5",
+      "art-35",
+      "Artículo 35. Ayudas a los servicios de transporte marít"
     ]
   ],
   "navegaciones": [
@@ -3109,6 +3121,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-16",
       "Artículo 16. Presentación de documentación del régimen "
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title5",
+      "art-35",
+      "Artículo 35. Ayudas a los servicios de transporte marít"
     ]
   ],
   "nacionales": [
@@ -4477,6 +4495,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-22",
       "Artículo 22. Enrolamientos múltiples y simultáneos."
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title2",
+      "art-22",
+      "Artículo 22. Prolongación voluntaria de los contratos t"
     ]
   ],
   "navales": [
@@ -4551,6 +4575,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-40",
       "Artículo 40. Prevención de descargas contaminantes en l"
+    ],
+    [
+      "BOE-A-1990-31086",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Escalas a integrar."
     ]
   ],
   "naturaleza": [
@@ -6707,6 +6737,42 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-124",
       "Artículo 124. Cotización a derechos pasivos."
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito personal de cobertura."
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title4",
+      "art-23",
+      "Artículo 23. Cuota de derechos pasivos."
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title4",
+      "art-52-bis",
+      "Artículo 52 bis. Régimen jurídico."
+    ],
+    [
+      "BOE-A-1990-31086",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Escalas a integrar."
+    ],
+    [
+      "BOE-A-1990-31086",
+      "title2",
+      "art-5",
+      "Artículo 5. Escalas a integrar."
+    ],
+    [
+      "BOE-A-1990-31086",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen del personal de las Escalas de Comp"
     ]
   ],
   "navieros": [
@@ -6781,6 +6847,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title9",
       "art-44",
       "Artículo 44. Autorización de fondeo de buques tanque u "
+    ],
+    [
+      "BOE-A-1999-18663",
+      "title4",
+      "art-14",
+      "Artículo 14. Responsables de las infracciones."
     ]
   ],
   "nacida": [
@@ -6825,6 +6897,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title5",
+      "art-134",
+      "Artículo 134. Especialidades del procedimiento iniciado"
     ]
   ],
   "naufragados": [
@@ -7035,6 +7113,36 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title9",
       "art-43",
       "Artículo 43. Fondeo e interrupción de la navegación de "
+    ],
+    [
+      "BOE-A-1999-18663",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipos de reconocimientos."
+    ],
+    [
+      "BOE-A-1999-18663",
+      "title1",
+      "art-4",
+      "Artículo 4. Certificado de navegabilidad."
+    ],
+    [
+      "BOE-A-1999-18663",
+      "title3",
+      "art-10",
+      "Artículo 10. Resultados de los reconocimientos."
+    ],
+    [
+      "BOE-A-1999-18663",
+      "title4",
+      "art-12",
+      "Artículo 12. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-18663",
+      "title4",
+      "art-13",
+      "Artículo 13. Infracciones muy graves."
     ]
   ],
   "nacimiento": [
@@ -8895,6 +9003,102 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-42",
       "Artículo 42. Prohibiciones."
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento de determinación de afección "
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title2",
+      "art-4",
+      "Artículo 4. Criterios de sostenibilidad aplicables a la"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title2",
+      "art-9",
+      "Artículo 9. Objetivos y contenido del Inventario Españo"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title2",
+      "art-21",
+      "Artículo 21. Corredores ecológicos y Áreas de montaña."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title3",
+      "art-42",
+      "Artículo 42. Red Natura 2000."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title3",
+      "art-43",
+      "Artículo 43. Lugares de Importancia Comunitaria y Zonas"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title3",
+      "art-46",
+      "Artículo 46. Medidas de conservación de la Red Natura 2"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title3",
+      "art-47",
+      "Artículo 47. Coherencia y conectividad de la Red."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title3",
+      "art-49",
+      "Artículo 49. Cambio de categoría."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title3",
+      "art-51",
+      "Artículo 51. Inventario Español de Espacios Naturales P"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title3",
+      "art-52",
+      "Artículo 52. Alteración de la delimitación de los espac"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title3",
+      "art-53",
+      "Artículo 53. Incorporación de la información geográfica"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-59",
+      "Artículo 59. Efectos de la inclusión en el Catálogo Esp"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-65",
+      "Artículo 65. Especies objeto de caza y pesca."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title5",
+      "art-70",
+      "Artículo 70. Características de las Reservas de la Bios"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipificación y clasificación de las infrac"
     ]
   ],
   "nacera": [
@@ -9035,6 +9239,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-230",
       "Artículo 230. Operaciones realizadas por personas con r"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-46",
+      "Artículo 46. Contenido y nacimiento de la declaración d"
     ]
   ],
   "navidad": [
@@ -9729,6 +9939,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2"
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito personal de cobertura."
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title2",
+      "art-3",
+      "Artículo 3. Legislación reguladora."
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title3",
+      "art-13",
+      "Artículo 13. Competencia para el reconocimiento de serv"
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title4",
+      "art-51",
+      "Artículo 51. Régimen jurídico."
     ]
   ],
   "natos": [
@@ -9839,6 +10073,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-24",
       "Artículo 24. El Consejo de la CNMV."
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title13",
+      "art-45",
+      "Artículo 45. Composición."
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title13",
+      "art-47",
+      "Artículo 47. Mandato de los miembros del Consejo de Est"
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title3",
+      "art-6",
+      "Artículo 6. Composición del Real Patronato del Museo Na"
     ]
   ],
   "nauticos": [
@@ -10203,6 +10455,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-56",
       "Artículo 56"
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title2",
+      "art-6",
+      "Artículo 6. Criterios en materia de uso de la tierra, c"
     ]
   ],
   "navarra": [
@@ -10817,6 +11075,36 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-99",
       "Artículo 99. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title1",
+      "art-17",
+      "Artículo 17. Devolución de las bonificaciones y anticip"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title1",
+      "art-20",
+      "Artículo 20. Regulación de la bonificación extraordinar"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title4",
+      "art-103",
+      "Artículo 103. Períodos de interrupción justificada."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title5",
+      "art-152",
+      "Artículo 152. Especialidades del procedimiento de compr"
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title5",
+      "art-31",
+      "Artículo 31. Administración competente para la tramitac"
     ]
   ],
   "navarros": [
@@ -10863,6 +11151,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-56",
       "Artículo 56."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-41",
+      "Artículo 41. Supresión de títulos nobiliarios."
     ]
   ],
   "nacionalidades": [
@@ -11181,6 +11475,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-67",
       "Artículo 67"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title2",
+      "art-17",
+      "Artículo 17. Inmuebles vacantes."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title5",
+      "art-84",
+      "Artículo 84. Necesidad de título habilitante."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-56",
+      "Artículo 56."
     ]
   ],
   "nace": [
@@ -11343,6 +11655,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-105",
       "Artículo 105. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title10",
+      "art-193",
+      "Artículo 193. Sanciones."
     ]
   ],
   "nave": [
@@ -11533,6 +11851,42 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-25",
       "Artículo 25. Pensión asistencial por ancianidad para es"
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title2",
+      "art-3",
+      "Artículo 3. La colección."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-23",
+      "Artículo 23. Creación del Banco Estatal de ADN de Vícti"
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title4",
+      "art-34",
+      "Artículo 34. Hecho causante de las pensiones."
+    ],
+    [
+      "BOE-A-2026-20910",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2026-20910",
+      "title1",
+      "art-6",
+      "Artículo 6. Estructura de la base de datos."
+    ],
+    [
+      "BOE-A-2026-20910",
+      "title1",
+      "art-9",
+      "Artículo 9. Uso, cesión, privacidad y seguridad de los "
     ]
   ],
   "nacionalizado": [
@@ -11697,6 +12051,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-295",
       "Artículo 295 (1)."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title4",
+      "art-71",
+      "Artículo 71. Mutaciones demaniales."
+    ],
+    [
+      "BOE-A-1972-927",
+      "title4",
+      "art-8",
+      "Art. 8.º"
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-72",
+      "Artículo 72."
     ]
   ],
   "narraran": [
@@ -11793,6 +12165,36 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-51",
       "Artículo 51. Acceso a los recursos genéticos que tengan"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title5",
+      "art-71",
+      "Artículo 71. Acceso y utilización de los recursos genét"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title5",
+      "art-72",
+      "Artículo 72. Control de la utilización de los recursos "
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title5",
+      "art-74",
+      "Artículo 74. Promoción de los conocimientos tradicional"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipificación y clasificación de las infrac"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title7",
+      "art-81",
+      "Artículo 81. Clasificación de las sanciones."
     ]
   ],
   "nacen": [
@@ -11815,6 +12217,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-94",
       "Artículo 94. Nacimiento de la obligación de retener y d"
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title4",
+      "art-34",
+      "Artículo 34. Hecho causante de las pensiones."
     ]
   ],
   "name": [
@@ -11823,6 +12231,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-131",
       "Artículo 131. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "navegada": [
@@ -11837,6 +12251,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-61",
       "Artículo 61. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title5",
+      "art-35",
+      "Artículo 35. Ayudas a los servicios de transporte marít"
     ]
   ],
   "naos": [
@@ -11883,6 +12303,48 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-60",
       "Artículo 60. Crédito extraordinario en el Ministerio de"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas de apoyo a la industria gas intensi"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title1",
+      "art-17",
+      "Artículo 17. Devolución de las bonificaciones y anticip"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title1",
+      "art-20",
+      "Artículo 20. Regulación de la bonificación extraordinar"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title2",
+      "art-25",
+      "Artículo 25. Línea de ayudas directas a empresas y prof"
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title4",
+      "art-26",
+      "Artículo 26. Suplemento de crédito en el Ministerio de "
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title5",
+      "art-29",
+      "Artículo 29. Suplemento de crédito en el Ministerio de "
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title5",
+      "art-32",
+      "Artículo 32. Suplemento de crédito en el Ministerio de "
     ]
   ],
   "nafo": [
@@ -11911,6 +12373,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-26",
       "Artículo 26. Obligaciones específicas con respecto a lo"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipificación y clasificación de las infrac"
     ]
   ],
   "navegantes": [
@@ -12045,6 +12513,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-52",
       "Artículo 52 (1)."
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-14",
+      "Artículo 14. Parte III: Medidas previstas para la rehab"
     ]
   ],
   "nazantini": [
@@ -12325,6 +12799,96 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-11",
       "Artículo 11"
+    ]
+  ],
+  "nazis": [
+    [
+      "BOE-A-2022-17099",
+      "title2",
+      "art-3",
+      "Artículo 3. Víctimas."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-46",
+      "Artículo 46. Investigación sobre el exilio y la memoria"
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-48",
+      "Artículo 48. Acciones de divulgación, reconocimiento y "
+    ]
+  ],
+  "nativas": [
+    [
+      "BOE-A-2022-8121",
+      "title2",
+      "art-4",
+      "Artículo 4. Criterios de sostenibilidad aplicables a la"
+    ]
+  ],
+  "nativa": [
+    [
+      "BOE-A-2007-21490",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "naturalizada": [
+    [
+      "BOE-A-2007-21490",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-64",
+      "Artículo 64. Catálogo Español de Especies Exóticas Inva"
+    ]
+  ],
+  "naturalizar": [
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-57",
+      "Artículo 57. Prohibiciones y garantía de conservación p"
+    ]
+  ],
+  "naturalizadas": [
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-64",
+      "Artículo 64. Catálogo Español de Especies Exóticas Inva"
+    ]
+  ],
+  "naturalezas": [
+    [
+      "BOE-A-2008-4144",
+      "title1",
+      "art-5",
+      "Artículo 5. Inclusión de nuevas instalaciones de transp"
+    ]
+  ],
+  "naftas": [
+    [
+      "BOE-A-2004-15457",
+      "title1",
+      "art-9",
+      "Artículo 9. Productos petrolíferos sujetos a la obligac"
+    ]
+  ],
+  "nafta": [
+    [
+      "BOE-A-2004-15457",
+      "title1",
+      "art-10",
+      "Artículo 10. Contabilización de existencias mínimas de "
     ]
   ]
 };

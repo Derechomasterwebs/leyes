@@ -4655,6 +4655,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-8",
       "Artículo 8. Carpeta Ciudadana del sector público estata"
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "oficialidad": [
@@ -5705,6 +5711,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-47-bis",
       "Artículo 47 bis. Publicación de información relativa a "
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title2",
+      "art-24",
+      "Artículo 24. Adquisiciones derivadas del ejercicio de l"
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-69",
+      "Artículo 69."
     ]
   ],
   "oficiales": [
@@ -7215,6 +7233,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-96",
       "Artículo 96"
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title13",
+      "art-45",
+      "Artículo 45. Composición."
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title2",
+      "art-16",
+      "Artículo 16. Circunstancias de las inscripciones volunt"
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title5",
+      "art-31",
+      "Artículo 31. Información mínima en las operaciones de c"
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title3",
+      "art-27",
+      "Artículo 27. Ayudas sociales."
     ]
   ],
   "ofrezcan": [
@@ -7895,6 +7937,60 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title8",
       "art-199",
       "Artículo 199. Diseño y comercialización de productos fi"
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title7",
+      "art-21",
+      "Artículo 21. Prácticas académicas externas y formación "
+    ],
+    [
+      "BOE-A-2024-5482",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Evaluación y Cooperaci"
+    ],
+    [
+      "BOE-A-1972-927",
+      "title10",
+      "art-42",
+      "Art. 42."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-38-bis",
+      "Artículo 38 bis. Obligación de informar acerca de los c"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-38-ter",
+      "Artículo 38 ter. Obligación de informar acerca de las o"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-39-bis",
+      "Artículo 39 bis. Obligación de informar sobre saldos en"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-39-ter",
+      "Artículo 39 ter. Obligación de informar sobre operacion"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-42-quater",
+      "Artículo 42 quater. Obligación de informar acerca de la"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title4",
+      "art-60",
+      "Artículo 60. Derechos y deberes del personal al servici"
     ]
   ],
   "ofrece": [
@@ -8239,6 +8335,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-10",
       "Artículo 10. Ejecución del proyecto técnico."
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-79",
+      "Artículo 79. Concesión y justificación de subvenciones "
     ]
   ],
   "ofertados": [
@@ -8409,6 +8511,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title9",
       "art-283",
       "Artículo 283. Infracciones de las obligaciones de publi"
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-21",
+      "Artículo 21. Objeto."
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-76-bis",
+      "Artículo 76 bis. Mejora de la empleabilidad e inserción"
+    ],
+    [
+      "BOE-A-2021-12613",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones y requisitos para la creación y"
     ]
   ],
   "oficina": [
@@ -9571,6 +9691,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title8",
       "art-209",
       "Artículo 209. Comercialización a minoristas de determin"
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title8",
+      "art-175",
+      "Artículo 175. Procedimiento para la enajenación de títu"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title4",
+      "art-78",
+      "Artículo 78. Programas informáticos y uso de medios tel"
+    ],
+    [
+      "BOE-A-2023-18911",
+      "title4",
+      "art-27",
+      "Artículo 27. La Secretaría General de la Agencia Españo"
     ]
   ],
   "ofertan": [
@@ -9641,6 +9785,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-14",
       "Artículo 14. Prestaciones de promoción de la autonomía "
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title3",
+      "art-18",
+      "Artículo 18. Derecho a la información."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title4",
+      "art-63",
+      "Artículo 63. Actuaciones de información."
+    ],
+    [
+      "BOE-A-1997-11145",
+      "title2",
+      "art-8",
+      "Artículo 8. Vigilancia de la salud de las personas trab"
     ]
   ],
   "ofertadas": [
@@ -9939,6 +10101,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-9-ter",
       "Artículo 9 ter. Requisitos para la programación de desa"
+    ],
+    [
+      "BOE-A-2019-315",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 24/2013, de 26 de di"
     ]
   ],
   "ofertar": [
@@ -10073,6 +10241,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-20",
       "Artículo 20. Oferta de Empleo Público, contratos y nomb"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-57",
+      "Artículo 57. Prohibiciones y garantía de conservación p"
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title4",
+      "art-33",
+      "Artículo 33. Principios generales."
     ]
   ],
   "ofrecido": [
@@ -10429,6 +10609,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title8",
       "art-211",
       "Artículo 211. Servicios de inversión como parte de un p"
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-75",
+      "Artículo 75."
     ]
   ],
   "ofensas": [
@@ -10937,6 +11123,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-13",
       "Artículo 13. Transporte y alojamiento de los familiares"
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title6",
+      "art-17",
+      "Artículo 17. Orientación y tutoría académica de los est"
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title3",
+      "art-38",
+      "Artículo 38. Limitaciones a la circulación."
+    ],
+    [
+      "BOE-A-2022-7191",
+      "title4",
+      "art-34",
+      "Artículo 34. Prestación de servicios de respuesta a inc"
+    ],
+    [
+      "BOE-A-1972-927",
+      "title12",
+      "art-48",
+      "Art. 48."
     ]
   ],
   "ofrecida": [
@@ -11155,6 +11365,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-113",
       "Artículo 113. Otras disposiciones."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title2",
+      "art-12",
+      "Artículo 12. Aprobación de estudios y proyectos."
     ]
   ],
   "ofrecen": [
@@ -11409,6 +11625,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title8",
       "art-199",
       "Artículo 199. Diseño y comercialización de productos fi"
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title3",
+      "art-9",
+      "Artículo 9. Derechos específicos del estudiantado de fo"
     ]
   ],
   "oferentes": [
@@ -11635,6 +11857,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-9",
       "Artículo 9. Requisitos y criterios para la programación"
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-36",
+      "Artículo 36. Finalidad."
     ]
   ],
   "ofertado": [
@@ -11793,6 +12021,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-110",
       "Artículo 110."
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-34",
+      "Artículo 34. Personal formador, directivo y de apoyo."
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-45",
+      "Artículo 45. Preselección o selección de las personas p"
     ]
   ],
   "ofreceran": [
@@ -11897,6 +12137,36 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-18",
       "Artículo 18. Menús especiales y necesidades nutricional"
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title17",
+      "art-62",
+      "Artículo 62. Servicios de atención al estudiantado."
+    ],
+    [
+      "BOE-A-2022-7191",
+      "title4",
+      "art-34",
+      "Artículo 34. Prestación de servicios de respuesta a inc"
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title5",
+      "art-34",
+      "Artículo 34. Caracterización del parque de vivienda. Vi"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title4",
+      "art-78",
+      "Artículo 78. Programas informáticos y uso de medios tel"
+    ],
+    [
+      "BOE-A-2004-15457",
+      "title3",
+      "art-39",
+      "Artículo 39. Aplicación de las existencias mínimas de s"
     ]
   ],
   "ofreciera": [
@@ -12185,6 +12455,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-75",
       "Artículo 75."
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title3",
+      "art-9",
+      "Artículo 9. Derechos específicos del estudiantado de fo"
     ]
   ],
   "oficinales": [
@@ -12251,6 +12527,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-89-bis",
       "Artículo 89 bis."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title5",
+      "art-37",
+      "Artículo 37. Protección contra los malos tratos."
     ]
   ],
   "ofertaran": [
@@ -12315,6 +12597,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title5",
+      "art-40",
+      "Artículo 40. Quebrantamiento de condena."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title5",
+      "art-41",
+      "Artículo 41. Protección contra las vejaciones leves."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title6",
+      "art-58",
+      "Artículo 58. Competencias en el orden penal."
     ]
   ],
   "ofensivas": [
@@ -12501,6 +12801,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-11",
       "Artículo 11. Planes de trabajo."
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title12",
+      "art-43",
+      "Artículo 43. Defensoría Universitaria."
+    ],
+    [
+      "BOE-A-2015-5794",
+      "title2",
+      "art-6",
+      "Artículo 6. Transmisión, difusión y promoción."
     ]
   ],
   "ofimaticos": [
@@ -12553,6 +12865,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-11",
       "Artículo 11. Subsecretaría de Sanidad, Consumo y Bienes"
+    ],
+    [
+      "BOE-A-2024-5482",
+      "title1",
+      "art-7",
+      "Artículo 7. Subsecretaría de Educación, Formación Profe"
+    ],
+    [
+      "BOE-A-2024-5481",
+      "title1",
+      "art-9",
+      "Artículo 9. Subsecretaría de Política Territorial y Mem"
     ]
   ],
   "oferente": [
@@ -12807,6 +13131,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-16",
       "Artículo 16. Muerte del arrendatario."
+    ],
+    [
+      "BOE-A-2024-5482",
+      "title1",
+      "art-5",
+      "Artículo 5. Secretaría General de Formación Profesional"
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ofrecerla": [
@@ -12973,6 +13309,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-36-quinquies",
       "Artículo 36 quinquies. Mecanismos de evaluación de las "
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title2",
+      "art-9",
+      "Artículo 9. Adhesión y acreditación de puntos de venta "
     ]
   ],
   "ofertantes": [
@@ -13095,6 +13437,14 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-15",
       "Artículo 15. Régimen de recursos humanos."
+    ]
+  ],
+  "oficiante": [
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-52",
+      "Artículo 52."
     ]
   ]
 };

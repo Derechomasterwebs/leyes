@@ -349,6 +349,54 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-8",
       "Artículo 8. Requerimientos de las Zonas de Bajas Emisio"
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title1",
+      "art-3",
+      "Artículo 3. Elementos funcionales."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title3",
+      "art-29",
+      "Artículo 29. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title2",
+      "art-4",
+      "Artículo 4. Criterios de sostenibilidad aplicables a la"
+    ],
+    [
+      "BOE-A-2002-8129",
+      "title1",
+      "art-3",
+      "Artículo 3. Programas de actuación."
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-3",
+      "Artículo 3. Plan de restauración: requisitos generales "
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-20",
+      "Artículo 20. Elección del emplazamiento para una instal"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-22",
+      "Artículo 22. Estudio geológico-geotécnico del emplazami"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-34",
+      "Artículo 34. Proyecto de cierre y clausura de una insta"
     ]
   ],
   "dragados": [
@@ -413,6 +461,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-249-quater",
       "Artículo 249 quater. Compatibilidad de la pensión de ju"
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title4",
+      "art-33",
+      "Artículo 33. Incompatibilidades."
     ]
   ],
   "dramatico": [
@@ -465,6 +519,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "articulo-veinticuatro",
       "Artículo veinticuatro."
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-25",
+      "Artículo 25. Diseño y construcción de una instalación d"
     ]
   ],
   "drogodependencias": [
@@ -499,6 +559,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "articulo-diecinueve",
       "Artículo diecinueve"
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-59",
+      "Artículo 59. Personas destinatarias."
     ]
   ],
   "droga": [
@@ -537,6 +603,22 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title7",
       "art-31",
       "Artículo 31. Concepto de operaciones fuera de límites."
+    ]
+  ],
+  "drenados": [
+    [
+      "BOE-A-2022-8121",
+      "title2",
+      "art-4",
+      "Artículo 4. Criterios de sostenibilidad aplicables a la"
+    ]
+  ],
+  "drastico": [
+    [
+      "BOE-A-2007-21490",
+      "title3",
+      "art-25",
+      "Artículo 25. El Catálogo Español de Hábitats en Peligro"
     ]
   ]
 };

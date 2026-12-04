@@ -239,6 +239,54 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-14",
       "Artículo 14. Asistencia psicológica."
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title3",
+      "art-6",
+      "Artículo 6. Derechos del estudiantado universitario."
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title3",
+      "art-10",
+      "Artículo 10. Efectividad y garantía de los derechos."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title3",
+      "art-17",
+      "Artículo 17. Garantía de los derechos de las víctimas."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title3",
+      "art-19",
+      "Artículo 19. Derecho a la atención integral."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title3",
+      "art-19-bis",
+      "Artículo 19 bis. Derecho a la atención sanitaria."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title3",
+      "art-21",
+      "Artículo 21. Derechos laborales y de Seguridad Social."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title3",
+      "art-25",
+      "Artículo 25. Justificación de las faltas de asistencia."
     ]
   ],
   "psiquiatricos": [
@@ -405,6 +453,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-25",
       "Artículo 25. Protección de trabajadores especialmente s"
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title3",
+      "art-28-bis",
+      "Artículo 28 bis. Alcance y garantía del derecho."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title3",
+      "art-28-ter",
+      "Artículo 28 ter. Medidas para garantizar el derecho a l"
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title5",
+      "art-36",
+      "Artículo 36. Protección contra las lesiones."
     ]
   ],
   "psicologos": [
@@ -419,6 +485,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title22",
       "art-479",
       "Artículo 479."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title3",
+      "art-19-bis",
+      "Artículo 19 bis. Derecho a la atención sanitaria."
     ]
   ],
   "psicologico": [
@@ -523,6 +595,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-14",
       "Artículo 14. Asistencia psicológica."
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title17",
+      "art-62",
+      "Artículo 62. Servicios de atención al estudiantado."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title2",
+      "art-3",
+      "Artículo 3. Víctimas."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title3",
+      "art-28-ter",
+      "Artículo 28 ter. Medidas para garantizar el derecho a l"
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title5",
+      "art-35",
+      "Artículo 35. Sustitución de penas."
     ]
   ],
   "psiquico": [
@@ -609,6 +705,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-43",
       "Artículo 43. Prestación económica por incapacidad absol"
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title4",
+      "art-28",
+      "Artículo 28. Hecho causante de las pensiones."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title5",
+      "art-37",
+      "Artículo 37. Protección contra los malos tratos."
     ]
   ],
   "psiquicamente": [
@@ -687,6 +795,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-59",
       "Artículo 59. Procedimiento de reconocimiento del derech"
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title3",
+      "art-19-bis",
+      "Artículo 19 bis. Derecho a la atención sanitaria."
     ]
   ],
   "psiquicos": [
@@ -767,6 +881,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title3",
+      "art-19",
+      "Artículo 19. Derecho a la atención integral."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title4",
+      "art-32",
+      "Artículo 32. Planes de colaboración."
     ]
   ],
   "psicotecnicas": [
@@ -1003,6 +1129,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-6",
       "Artículo 6. Intensidad del servicio de promoción de la "
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title4",
+      "art-49",
+      "Artículo 49. Procedimiento especial para la protección "
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title3",
+      "art-17",
+      "Artículo 17. Garantía de los derechos de las víctimas."
     ]
   ],
   "psicofisico": [
@@ -1125,6 +1263,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-25",
       "Artículo 25. Departamento de Ciencia, Innovación y Cali"
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title3",
+      "art-19",
+      "Artículo 19. Derecho a la atención integral."
     ]
   ],
   "psicofarmacos": [
@@ -1161,6 +1305,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "articulo-veinte",
       "Artículo veinte"
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title3",
+      "art-19-bis",
+      "Artículo 19 bis. Derecho a la atención sanitaria."
     ]
   ],
   "psiquiatria": [
@@ -1207,6 +1357,14 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "articulo-veinte",
       "Artículo veinte"
+    ]
+  ],
+  "psics": [
+    [
+      "BOE-A-2014-2110",
+      "title5",
+      "art-30",
+      "Artículo 30. Parámetro de seguridad individual del cons"
     ]
   ]
 };

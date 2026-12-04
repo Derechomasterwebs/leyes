@@ -13,6 +13,12 @@ window.BOE_SEARCH_SHARDS["44"] = {
       "title5",
       "art-61",
       "Artículo 61. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title5",
+      "art-35",
+      "Artículo 35. Ayudas a los servicios de transporte marít"
     ]
   ],
   "441m": [
@@ -21,6 +27,18 @@ window.BOE_SEARCH_SHARDS["44"] = {
       "title13",
       "art-162",
       "Artículo 162. Suplementos de créditos."
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title2",
+      "art-27",
+      "Artículo 27. Línea de ayudas directas a empresas ferrov"
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title5",
+      "art-34",
+      "Artículo 34. Suplementos de crédito en el Ministerio de"
     ]
   ]
 };

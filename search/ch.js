@@ -115,6 +115,36 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title3",
       "art-35",
       "Artículo 35. Pago mediante cheque."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title6",
+      "art-137",
+      "Artículo 137. Formas de enajenación."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title5",
+      "art-125",
+      "Artículo 125. Terminación del procedimiento de devoluci"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title5",
+      "art-126",
+      "Artículo 126. Iniciación del procedimiento de rectifica"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title5",
+      "art-132",
+      "Artículo 132. Pago o compensación de las devoluciones t"
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "cheques": [
@@ -207,6 +237,36 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title3",
       "art-35",
       "Artículo 35. Pago mediante cheque."
+    ],
+    [
+      "BOE-A-1987-12158",
+      "title2",
+      "art-6",
+      "Artículo 6. Disposición de fondos."
+    ],
+    [
+      "BOE-A-1987-12158",
+      "title2",
+      "art-7",
+      "Art. 7. Pagos."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-28",
+      "Artículo 28. Utilización del número de identificación f"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-41",
+      "Artículo 41. Obligación de informar acerca del libramie"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-57",
+      "Artículo 57. Procedimiento para realizar determinados r"
     ]
   ],
   "chipre": [
@@ -615,6 +675,18 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title4",
       "art-136",
       "Artículo 136. Compatibilidad de la ayuda."
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines de las políticas públicas de vivienda"
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title3",
+      "art-24",
+      "Artículo 24. Planes estatales en materia de vivienda y "
     ]
   ],
   "chabolas": [
@@ -655,6 +727,38 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title6",
       "art-140",
       "Artículo 140."
+    ]
+  ],
+  "choque": [
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-22",
+      "Artículo 22. Desarrollo."
+    ]
+  ],
+  "chera": [
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-51",
+      "Artículo 51. Habilitación al Real Patronato sobre Disca"
+    ]
+  ],
+  "cheste": [
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-51",
+      "Artículo 51. Habilitación al Real Patronato sobre Disca"
+    ]
+  ],
+  "chiva": [
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-51",
+      "Artículo 51. Habilitación al Real Patronato sobre Disca"
     ]
   ]
 };

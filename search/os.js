@@ -505,6 +505,54 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-67",
       "Artículo 67"
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title13",
+      "art-48",
+      "Artículo 48. Funciones."
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title1",
+      "art-5",
+      "Artículo 5. Acción pública."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title3",
+      "art-61",
+      "Artículo 61. Colaboración del personal al servicio de l"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title8",
+      "art-168",
+      "Artículo 168. Reestructuración del sector público empre"
+    ],
+    [
+      "BOE-A-1972-927",
+      "title4",
+      "art-9",
+      "Art. 9.º"
+    ],
+    [
+      "BOE-A-2023-18911",
+      "title4",
+      "art-13",
+      "Artículo 13. Funciones de la Presidencia."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2004-15457",
+      "title3",
+      "art-8-2",
+      "Artículo 8. Funciones del Presidente."
     ]
   ],
   "ostenten": [
@@ -2621,6 +2669,54 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-20",
       "Artículo 20. Secretaría del Consejo General."
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title3",
+      "art-6",
+      "Artículo 6. Composición del Real Patronato del Museo Na"
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-13",
+      "Artículo 13. Consejo Territorial de Memoria Democrática"
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title5",
+      "art-59",
+      "Artículo 59. Extinción de pensiones."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title6",
+      "art-113",
+      "Artículo 113. Formalización."
+    ],
+    [
+      "BOE-A-1972-927",
+      "title14",
+      "art-52",
+      "Art. 52."
+    ],
+    [
+      "BOE-A-2023-18911",
+      "title4",
+      "art-12",
+      "Artículo 12. La Presidencia de la Agencia Española de S"
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-88",
+      "Artículo 88. Orientación, emprendimiento, acompañamient"
     ]
   ],
   "oscilaciones": [
@@ -3295,6 +3391,42 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title13",
+      "art-52",
+      "Artículo 52. La Presidencia del Consejo de Estudiantes "
+    ],
+    [
+      "BOE-A-2024-5482",
+      "title1",
+      "art-7",
+      "Artículo 7. Subsecretaría de Educación, Formación Profe"
+    ],
+    [
+      "BOE-A-2013-3669",
+      "title3",
+      "art-6",
+      "Artículo 6. Composición del Real Patronato del Museo Na"
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title1",
+      "art-4",
+      "Artículo 4. Revisión de oficio de clasificaciones por c"
+    ],
+    [
+      "BOE-A-1972-927",
+      "title4",
+      "art-7",
+      "Art. 7.º"
+    ],
+    [
+      "BOE-A-2023-18911",
+      "title4",
+      "art-13",
+      "Artículo 13. Funciones de la Presidencia."
     ]
   ],
   "ostentan": [
@@ -3495,6 +3627,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title9",
       "art-268",
       "Artículo 268. Cuestiones generales."
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title4",
+      "art-47",
+      "Artículo 47. Acreditación de la condición de víctima de"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title5",
+      "art-147",
+      "Artículo 147. Revocación del número de identificación f"
     ]
   ],
   "ostentando": [
@@ -3661,6 +3805,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-52",
       "Artículo 52. Régimen de la acumulación de las clasifica"
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title1",
+      "art-2",
+      "Artículo 2. Justificación del mantenimiento de la solve"
     ]
   ],
   "ostentado": [
@@ -3939,6 +4089,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-9",
       "Artículo 9. Dirección General de la Costa y el Mar."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title3",
+      "art-50",
+      "Artículo 50. Áreas protegidas por instrumentos internac"
     ]
   ],
   "ostensible": [
@@ -3995,6 +4151,20 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-38",
       "Artículo 38. Organizaciones No Gubernamentales para el "
+    ]
+  ],
+  "oseos": [
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-22",
+      "Artículo 22. Resultado de las intervenciones."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-23",
+      "Artículo 23. Creación del Banco Estatal de ADN de Vícti"
     ]
   ]
 };

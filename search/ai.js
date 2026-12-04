@@ -885,6 +885,114 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-8",
       "Artículo 8"
+    ],
+    [
+      "BOE-A-2019-315",
+      "title1",
+      "art-1",
+      "Artículo 1. Orientaciones de política energética."
+    ],
+    [
+      "BOE-A-2019-315",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 18/2014, de 15 de oc"
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title2",
+      "art-7",
+      "Artículo 7. Costes regulados a cubrir por los cargos."
+    ],
+    [
+      "BOE-A-2008-14855",
+      "title1",
+      "art-5",
+      "Artículo 5. Comités especializados."
+    ],
+    [
+      "BOE-A-1972-927",
+      "title4",
+      "art-11",
+      "Art. 11."
+    ],
+    [
+      "BOE-A-1972-927",
+      "title4",
+      "art-13",
+      "Art. 13."
+    ],
+    [
+      "BOE-A-1972-927",
+      "title7",
+      "art-31",
+      "Art. 31."
+    ],
+    [
+      "BOE-A-1972-927",
+      "title12",
+      "art-47",
+      "Art. 47."
+    ],
+    [
+      "BOE-A-1990-31086",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1990-31086",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Escalas a integrar."
+    ],
+    [
+      "BOE-A-1990-31086",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Escalas a integrar."
+    ],
+    [
+      "BOE-A-1990-31086",
+      "title2",
+      "art-5",
+      "Artículo 5. Escalas a integrar."
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-17",
+      "Artículo 17. Objetivos del plan de gestión de residuos "
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-18",
+      "Artículo 18. Contenido del plan de gestión de residuos "
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-25",
+      "Artículo 25. Diseño y construcción de una instalación d"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-29",
+      "Artículo 29. Proyecto constructivo de instalaciones de "
+    ],
+    [
+      "BOE-A-1997-11145",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "aislado": [
@@ -1465,6 +1573,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title4",
       "art-82",
       "Artículo 82. Compatibilidad de las subvenciones."
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title4",
+      "art-31",
+      "Artículo 31. Cálculo de pensiones."
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title2",
+      "art-8",
+      "Artículo 8. Financiación mediante subvenciones. Cuestio"
     ]
   ],
   "aislada": [
@@ -1719,6 +1839,120 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title4",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title2",
+      "art-2",
+      "Artículo 2. Objeto, secciones, y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficiarios."
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title3",
+      "art-25",
+      "Artículo 25. Línea extraordinaria Fondo Financiero del "
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title4",
+      "art-29",
+      "Artículo 29. Procedimientos de tramitación preferente."
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title4",
+      "art-30",
+      "Artículo 30. Inembargabilidad de las ayudas a los efect"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title5",
+      "art-35",
+      "Artículo 35. Ámbito de aplicación de determinadas medid"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title5",
+      "art-36",
+      "Artículo 36. Moratoria del pago de los préstamos de pro"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title5",
+      "art-37",
+      "Artículo 37. Ampliación del plazo de ejecución de los p"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title5",
+      "art-38",
+      "Artículo 38. Plazo extraordinario para la presentación "
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title5",
+      "art-39",
+      "Artículo 39. Régimen especial de aplicación del artícul"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title5",
+      "art-40",
+      "Artículo 40. Régimen especial de aplicación del artícul"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title5",
+      "art-41",
+      "Artículo 41. Régimen especial de aplicación del artícul"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title5",
+      "art-42",
+      "Artículo 42. Especialidades en los plazos de reintegro."
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title5",
+      "art-43",
+      "Artículo 43. Ampliación de plazos para ejecutar inversi"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-47",
+      "Artículo 47. Exención del pago de tasas por la publicac"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-51",
+      "Artículo 51. Habilitación al Real Patronato sobre Disca"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-52",
+      "Artículo 52. Exclusión de las ayudas por daños del cómp"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-53",
+      "Artículo 53. Funcionarios habilitados."
     ]
   ],
   "aisladas": [
@@ -2171,6 +2405,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title4",
       "art-25",
       "Artículo 25. Retribución por amortización de la inversi"
+    ],
+    [
+      "BOE-A-2008-4144",
+      "title1",
+      "art-3",
+      "Artículo 3. Retribución de las actividades de transport"
     ]
   ],
   "aix": [
@@ -2253,6 +2493,14 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title7",
       "art-38",
       "Artículo 38. Suspensión y desistimiento de la operación"
+    ]
+  ],
+  "aida": [
+    [
+      "BOE-A-2023-18911",
+      "title4",
+      "art-13",
+      "Artículo 13. Funciones de la Presidencia."
     ]
   ]
 };

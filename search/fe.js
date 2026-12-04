@@ -2461,6 +2461,42 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "articulo-septimo",
       "Artículo séptimo"
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title2",
+      "art-17",
+      "Artículo 17. Práctica de las inscripciones voluntarias."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title3",
+      "art-40",
+      "Artículo 40. Utilidad pública y derecho de tanteo y ret"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title5",
+      "art-103",
+      "Artículo 103. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-24",
+      "Artículo 24. Asignación del número de identificación fi"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-45",
+      "Artículo 45. Obligación de información de determinados "
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title4",
+      "art-111",
+      "Artículo 111. La representación voluntaria."
     ]
   ],
   "fecha": [
@@ -3425,6 +3461,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-86",
       "Artículo 86. Información del Retorno dentro del Portal "
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title3",
+      "art-14",
+      "Artículo 14. Situaciones de especial vulnerabilidad."
     ]
   ],
   "fermentacion": [
@@ -5419,6 +5461,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos de programación para los estable"
+    ],
+    [
+      "BOE-A-2015-5794",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de patrimonio cultural inmaterial."
     ]
   ],
   "fenomenos": [
@@ -5529,6 +5577,42 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-5",
       "Artículo 5. Manipulaciones permitidas y prohibidas."
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines de las políticas públicas de vivienda"
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title3",
+      "art-17",
+      "Artículo 17. Vivienda asequible incentivada."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title1",
+      "art-4",
+      "Artículo 4. Función social y pública del patrimonio nat"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title3",
+      "art-46",
+      "Artículo 46. Medidas de conservación de la Red Natura 2"
+    ],
+    [
+      "BOE-A-2021-6624",
+      "title9",
+      "art-25",
+      "Artículo 25. Utilización del sistema de aula virtual en"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-28",
+      "Artículo 28. Estudios sismológicos y sismorresistentes."
     ]
   ],
   "fechadas": [
@@ -6363,6 +6447,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title9",
       "art-145",
       "Artículo 145"
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-13",
+      "Artículo 13. Consejo Territorial de Memoria Democrática"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-49",
+      "Artículo 49. Concesión directa de subvenciones a entida"
+    ],
+    [
+      "BOE-A-2007-13022",
+      "title2",
+      "art-4",
+      "Artículo 4. Aportaciones, donaciones, operaciones asimi"
     ]
   ],
   "federaciones": [
@@ -8083,6 +8185,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-13",
       "Artículo 13. Transporte y alojamiento de los familiares"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title2",
+      "art-27",
+      "Artículo 27. Línea de ayudas directas a empresas ferrov"
+    ],
+    [
+      "BOE-A-2019-315",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 3/2013, de 4 de juni"
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title5",
+      "art-33",
+      "Artículo 33. Línea de ayudas directas a empresas ferrov"
     ]
   ],
   "fehacientemente": [
@@ -8415,6 +8535,36 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "articulo-ciento-treinta-y-tres",
       "Artículo ciento treinta y tres"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title3",
+      "art-40",
+      "Artículo 40. Utilidad pública y derecho de tanteo y ret"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-64",
+      "Artículo 64. Catálogo Español de Especies Exóticas Inva"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title9",
+      "art-190",
+      "Artículo 190. Ejecución del planeamiento."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title5",
+      "art-129",
+      "Artículo 129. Especialidades en el procedimiento de rec"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-186",
+      "Artículo 186. Tramitación de las actas con acuerdo."
     ]
   ],
   "ferias": [
@@ -8729,6 +8879,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title9",
       "art-148",
       "Artículo 148"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title3",
+      "art-26",
+      "Artículo 26. Exención de cuotas para la participación e"
     ]
   ],
   "ferrocarriles": [
@@ -9093,6 +9249,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "articulo-octavo-creacion-de-la-entidad-publica-empresarial-e",
       "Artículo octavo. Creación de la entidad pública empresa"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-42",
+      "Artículo 42. Obligación de informar sobre determinadas "
     ]
   ],
   "ferial": [
@@ -9687,6 +9849,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-21",
       "Artículo 21. Obligaciones de los administradores de la "
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title2",
+      "art-27",
+      "Artículo 27. Línea de ayudas directas a empresas ferrov"
     ]
   ],
   "ferrocarril": [
@@ -10295,6 +10463,78 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-15",
       "Artículo 15. Información sobre asistencia financiera."
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title4",
+      "art-20",
+      "Artículo 20. Actuación y comunicación."
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title4",
+      "art-21",
+      "Artículo 21. Planes de actuación."
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title1",
+      "art-13",
+      "Artículo 13. Combustibles y energía suministrados en el"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title2",
+      "art-27",
+      "Artículo 27. Línea de ayudas directas a empresas ferrov"
+    ],
+    [
+      "BOE-A-2021-6624",
+      "title9",
+      "art-25",
+      "Artículo 25. Utilización del sistema de aula virtual en"
+    ],
+    [
+      "BOE-A-2008-4144",
+      "title1",
+      "art-2",
+      "Artículo 2. Instalaciones de transporte incluidas en el"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-173",
+      "Artículo 173. Obligación de atender a los órganos de in"
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title2",
+      "art-20",
+      "Artículo 20. Tipo impositivo del Impuesto Especial sobr"
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title2",
+      "art-21",
+      "Artículo 21. Tipo impositivo del Impuesto Especial sobr"
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title5",
+      "art-30",
+      "Artículo 30. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title5",
+      "art-33",
+      "Artículo 33. Línea de ayudas directas a empresas ferrov"
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title5",
+      "art-34",
+      "Artículo 34. Suplementos de crédito en el Ministerio de"
     ]
   ],
   "fese": [
@@ -10401,6 +10641,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title8",
       "art-146",
       "Artículo 146. Catálogo de acontecimientos de interés ge"
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title3",
+      "art-28-ter",
+      "Artículo 28 ter. Medidas para garantizar el derecho a l"
     ]
   ],
   "fedatario": [
@@ -10553,6 +10799,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-27",
       "Artículo 27. Candidaturas y proclamación."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-42",
+      "Artículo 42. Obligación de informar sobre determinadas "
     ]
   ],
   "federal": [
@@ -10931,6 +11183,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-26",
       "Artículo 26. Protección de la maternidad."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title6",
+      "art-44",
+      "Artículo 44. Competencia."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title6",
+      "art-58",
+      "Artículo 58. Competencias en el orden penal."
     ]
   ],
   "felicitaciones": [
@@ -11019,6 +11283,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-15",
       "Artículo 15. Derecho de asociación."
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title13",
+      "art-45",
+      "Artículo 45. Composición."
     ]
   ],
   "fes": [
@@ -11251,6 +11521,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "articulo-cuarenta-y-cuatro",
       "Artículo cuarenta y cuatro"
+    ],
+    [
+      "BOE-A-2007-13022",
+      "title4",
+      "art-14",
+      "Artículo 14. Obligaciones relativas a la contabilidad d"
     ]
   ],
   "federatario": [
@@ -11351,6 +11627,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-51",
       "Artículo 51. La perspectiva de género en las políticas "
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title4",
+      "art-32",
+      "Artículo 32. Servicios efectivos al Estado."
+    ],
+    [
+      "BOE-A-2024-4616",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Igualdad y para la "
     ]
   ],
   "fehacientes": [
@@ -11425,6 +11713,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title6",
+      "art-138",
+      "Artículo 138. Procedimiento de enajenación."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-24",
+      "Artículo 24. Asignación del número de identificación fi"
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-70",
+      "Artículo 70."
     ]
   ],
   "festivo": [
@@ -11585,6 +11891,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-67",
       "Artículo 67. Obras y actividades ilegales."
+    ],
+    [
+      "BOE-A-1995-7241",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificaciones por la realización de obras"
     ]
   ],
   "ferrea": [
@@ -11735,6 +12047,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-34",
       "Artículo 34. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-41",
+      "Artículo 41. Supresión de títulos nobiliarios."
     ]
   ],
   "feminista": [
@@ -11755,6 +12073,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento general."
     ]
   ],
   "fetales": [
@@ -12115,6 +12439,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-84",
       "Artículo 84. Controles."
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title3",
+      "art-31",
+      "Artículo 31. Ayudas de Estado por el incremento de los "
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title3",
+      "art-33",
+      "Artículo 33. Ayudas a sectores agrarios en virtud del R"
     ]
   ],
   "fempa": [
@@ -12539,6 +12875,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-25",
       "Artículo 25. Protección de trabajadores especialmente s"
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1997-11145",
+      "title2",
+      "art-10",
+      "Artículo 10. Información a las autoridades competentes."
     ]
   ],
   "fechara": [
@@ -12911,6 +13259,52 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "articulo-sesenta-y-cuatro",
       "Artículo sesenta y cuatro"
+    ]
+  ],
+  "feministas": [
+    [
+      "BOE-A-2022-17099",
+      "title2",
+      "art-3",
+      "Artículo 3. Víctimas."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-27",
+      "Artículo 27. Derecho de acceso y consulta de los docume"
+    ]
+  ],
+  "fenosa": [
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-41",
+      "Artículo 41. Supresión de títulos nobiliarios."
+    ]
+  ],
+  "feoga": [
+    [
+      "BOE-A-2002-8129",
+      "title1",
+      "art-6",
+      "Artículo 6. Financiación de las inversiones públicas."
+    ]
+  ],
+  "fepyme": [
+    [
+      "BOE-A-2024-24840",
+      "title3",
+      "art-23",
+      "Artículo 23. Mecanismo de financiación para las pymes a"
+    ]
+  ],
+  "fevim": [
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-49",
+      "Artículo 49. Concesión directa de subvenciones a entida"
     ]
   ]
 };

@@ -68,5 +68,55 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "art-59",
       "Artículo 59. Procedimiento para la determinación de la "
     ]
+  ],
+  "ccn": [
+    [
+      "BOE-A-2022-7191",
+      "title3",
+      "art-19",
+      "Artículo 19. Adquisición de productos de seguridad y co"
+    ],
+    [
+      "BOE-A-2022-7191",
+      "title3",
+      "art-28",
+      "Artículo 28. Cumplimiento de los requisitos mínimos."
+    ],
+    [
+      "BOE-A-2022-7191",
+      "title3",
+      "art-30",
+      "Artículo 30. Perfiles de cumplimiento específicos y acr"
+    ],
+    [
+      "BOE-A-2022-7191",
+      "title4",
+      "art-31",
+      "Artículo 31. Auditoría de la seguridad."
+    ],
+    [
+      "BOE-A-2022-7191",
+      "title4",
+      "art-32",
+      "Artículo 32. Informe del estado de la seguridad."
+    ],
+    [
+      "BOE-A-2022-7191",
+      "title4",
+      "art-33",
+      "Artículo 33. Capacidad de respuesta a incidentes de seg"
+    ],
+    [
+      "BOE-A-2022-7191",
+      "title4",
+      "art-34",
+      "Artículo 34. Prestación de servicios de respuesta a inc"
+    ],
+    [
+      "BOE-A-2022-7191",
+      "title5",
+      "art-35",
+      "Artículo 35. Administración digital."
+    ]
   ]
 };

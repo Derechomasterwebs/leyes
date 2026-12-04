@@ -259,6 +259,18 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title1",
       "art-11",
       "Artículo 11. Procedimiento de inclusión de una sustanci"
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title2",
+      "art-15",
+      "Artículo 15. Evaluación coste-beneficio, análisis multi"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-4",
+      "Artículo 4. Contenido del Censo de Obligados Tributario"
     ]
   ],
   "ive": [

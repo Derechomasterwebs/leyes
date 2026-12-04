@@ -159,6 +159,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-80",
       "Artículo 80. Armonización y adaptación de la normativa "
+    ],
+    [
+      "BOE-A-2004-15457",
+      "title1",
+      "art-10",
+      "Artículo 10. Contabilización de existencias mínimas de "
     ]
   ],
   "avales": [
@@ -677,6 +683,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title3",
+      "art-29",
+      "Artículo 29. Aprobación de una línea de avales para la "
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title3",
+      "art-30",
+      "Artículo 30. Régimen de cobranza."
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title3",
+      "art-41",
+      "Artículo 41. Generalidades."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "aval": [
@@ -1231,6 +1261,36 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-84",
       "Artículo 84."
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title3",
+      "art-29",
+      "Artículo 29. Aprobación de una línea de avales para la "
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title5",
+      "art-92",
+      "Artículo 92. Autorizaciones."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title6",
+      "art-134",
+      "Artículo 134. Aplazamiento de pago."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-186",
+      "Artículo 186. Tramitación de las actas con acuerdo."
+    ],
+    [
+      "BOE-A-1999-18663",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de las entidades colaboradoras"
     ]
   ],
   "avanzada": [
@@ -1407,6 +1467,42 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-29",
       "Artículo 29. Sistemas de firma electrónica de las perso"
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title3",
+      "art-13",
+      "Artículo 13. Compromiso por la accesibilidad universal "
+    ],
+    [
+      "BOE-A-2010-12621",
+      "title3",
+      "art-8",
+      "Artículo 8. Títulos de Máster Universitario."
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title2",
+      "art-10",
+      "Artículo 10. Formalización y presentación de solicitude"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title2",
+      "art-14",
+      "Artículo 14. Justificación."
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-46",
+      "Artículo 46. Concesión directa de subvenciones para est"
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-17-bis",
+      "Artículo 17 bis."
     ]
   ],
   "aviso": [
@@ -1943,6 +2039,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-43",
       "Artículo 43. Aviso de puesta a disposición de la notifi"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title4",
+      "art-114",
+      "Artículo 114. Notificación."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-70",
+      "Artículo 70."
     ]
   ],
   "avalen": [
@@ -2001,6 +2109,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-63",
       "Artículo 63. Competencias de los ministros."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title1",
+      "art-11",
+      "Artículo 11. Desconcentración y avocación de competenci"
     ]
   ],
   "avocado": [
@@ -2035,6 +2149,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title1",
+      "art-11",
+      "Artículo 11. Desconcentración y avocación de competenci"
+    ],
+    [
+      "BOE-A-2023-18911",
+      "title4",
+      "art-24",
+      "Artículo 24. Funciones de la Dirección."
     ]
   ],
   "avalada": [
@@ -2133,6 +2259,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-140",
       "Artículo 140. Objeto de la ayuda."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title1",
+      "art-6",
+      "Artículo 6. Competencias de las Administraciones Públic"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title3",
+      "art-27",
+      "Artículo 27. Estrategias y planes de conservación y res"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title3",
+      "art-37",
+      "Artículo 37. Declaración y gestión de los Espacios Natu"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-59",
+      "Artículo 59. Efectos de la inclusión en el Catálogo Esp"
     ]
   ],
   "avalados": [
@@ -2191,6 +2341,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-72",
       "Artículo 72. Especificaciones de los planes de pensione"
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title3",
+      "art-25",
+      "Artículo 25. Colaboración público-privada y fondo de vi"
     ]
   ],
   "avaladas": [
@@ -2455,6 +2611,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-22",
       "Artículo 22. Servicio de teleasistencia."
+    ],
+    [
+      "BOE-A-2024-5482",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General de Planificación, Innovac"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-3",
+      "Artículo 3. Plan de restauración: requisitos generales "
     ]
   ],
   "avalista": [
@@ -2971,6 +3139,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-17",
       "Artículo 17. Comunicación de modificaciones en el régim"
+    ],
+    [
+      "BOE-A-1999-18663",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipos de reconocimientos."
     ]
   ],
   "aviones": [
@@ -3063,6 +3237,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-80",
       "Artículo 80. Armonización y adaptación de la normativa "
+    ],
+    [
+      "BOE-A-2004-15457",
+      "title1",
+      "art-10",
+      "Artículo 10. Contabilización de existencias mínimas de "
     ]
   ],
   "avion": [
@@ -3131,6 +3311,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-142",
       "Artículo 142."
+    ],
+    [
+      "BOE-A-1990-31086",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Escalas a integrar."
     ]
   ],
   "aviacion": [
@@ -3709,6 +3895,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-1990-31086",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Escalas a integrar."
+    ],
+    [
+      "BOE-A-2004-15457",
+      "title1",
+      "art-9",
+      "Artículo 9. Productos petrolíferos sujetos a la obligac"
+    ],
+    [
+      "BOE-A-2004-15457",
+      "title1",
+      "art-10",
+      "Artículo 10. Contabilización de existencias mínimas de "
     ]
   ],
   "avanzado": [
@@ -3941,6 +4145,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-102",
       "Artículo 102. Atracción del talento científico, técnico"
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title3",
+      "art-14",
+      "Artículo 14. Situaciones de especial vulnerabilidad."
     ]
   ],
   "averiguacion": [
@@ -4129,6 +4339,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-126",
       "Artículo 126"
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "avenidas": [
@@ -4409,6 +4625,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-12",
       "Artículo 12. Colaboración con la Administración."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-11",
+      "Artículo 11. Reconocimiento de la memoria democrática d"
+    ],
+    [
+      "BOE-A-2022-7191",
+      "title6",
+      "art-39",
+      "Artículo 39. Actualización permanente."
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-45",
+      "Artículo 45. Concesión directa de subvenciones para est"
     ]
   ],
   "avanzados": [
@@ -4513,6 +4747,36 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-13",
       "Artículo 13. Cribado nutricional."
+    ],
+    [
+      "BOE-A-2024-5482",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General de Planificación, Innovac"
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title2",
+      "art-7",
+      "Artículo 7. Plan estratégico de las carreteras del Esta"
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "avisar": [
@@ -4565,6 +4829,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-decimo-modificacion-de-la-ley-de-procedimiento-labo",
       "Artículo décimo. Modificación de la Ley de Procedimient"
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-82",
+      "Artículo 82."
     ]
   ],
   "avenamiento": [
@@ -4761,6 +5031,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-56",
+      "Artículo 56."
     ]
   ],
   "avalistas": [
@@ -5071,6 +5347,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-43",
       "Artículo 43. Aviso de puesta a disposición de la notifi"
+    ],
+    [
+      "BOE-A-2022-7191",
+      "title4",
+      "art-34",
+      "Artículo 34. Prestación de servicios de respuesta a inc"
     ]
   ],
   "avisado": [
@@ -5237,6 +5519,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-99",
       "Artículo 99."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title3",
+      "art-40",
+      "Artículo 40. Daños a la carretera."
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title4",
+      "art-20",
+      "Artículo 20. Actuación y comunicación."
     ]
   ],
   "avanzaran": [
@@ -5493,6 +5787,60 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-7",
       "Artículo 7. Condiciones generales de las industrias."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title3",
+      "art-42",
+      "Artículo 42. Red Natura 2000."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title3",
+      "art-44",
+      "Artículo 44. Zonas de Especial Protección para las Aves"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title3",
+      "art-45",
+      "Artículo 45. Declaración de las Zonas Especiales de Con"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title3",
+      "art-48",
+      "Artículo 48. Vigilancia y seguimiento."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title3",
+      "art-50",
+      "Artículo 50. Áreas protegidas por instrumentos internac"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-61",
+      "Artículo 61. Excepciones."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-65",
+      "Artículo 65. Especies objeto de caza y pesca."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipificación y clasificación de las infrac"
     ]
   ],
   "avocarlas": [
@@ -5691,6 +6039,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-117",
       "Artículo 117."
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-24",
+      "Artículo 24. Estudio hidrológico del emplazamiento de u"
     ]
   ],
   "averiados": [

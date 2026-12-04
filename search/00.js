@@ -43,6 +43,24 @@ window.BOE_SEARCH_SHARDS["00"] = {
       "title2",
       "art-27",
       "Artículo 27. Suplementos de crédito en el presupuesto d"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title1",
+      "art-2",
+      "Artículo 2. Concesión de un crédito extraordinario dest"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title3",
+      "art-40",
+      "Artículo 40. Partidas presupuestarias en materia agrari"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title4",
+      "art-45-bis",
+      "Artículo 45 bis. Incremento extraordinario de las pensi"
     ]
   ]
 };

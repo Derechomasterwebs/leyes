@@ -49,6 +49,18 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "title2",
       "art-27",
       "Artículo 27. Acción Exterior en materia de deporte."
+    ],
+    [
+      "BOE-A-2024-4616",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Igualdad y para la "
+    ],
+    [
+      "BOE-A-2024-4616",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General para la Igualdad de Trato"
     ]
   ],
   "xenofobos": [

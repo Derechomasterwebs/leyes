@@ -39,6 +39,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title6",
       "art-99",
       "Artículo 99. Hecho imponible y cuantías."
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title3",
+      "art-31",
+      "Artículo 31. Ayudas de Estado por el incremento de los "
     ]
   ],
   "ovalos": [
@@ -69,6 +75,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title4",
       "art-24",
       "Artículo 24. Régimen sancionador en determinados ámbito"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title3",
+      "art-31",
+      "Artículo 31. Ayudas de Estado por el incremento de los "
     ]
   ],
   "ovoide": [

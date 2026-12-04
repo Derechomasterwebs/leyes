@@ -3927,6 +3927,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-16",
       "Artículo 16"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title6",
+      "art-137",
+      "Artículo 137. Formas de enajenación."
+    ],
+    [
+      "BOE-A-2008-15464",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido de los asientos registrales relat"
     ]
   ],
   "ignorancia": [
@@ -3941,6 +3953,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "articulo-sesenta-y-dos",
       "Artículo sesenta y dos"
+    ],
+    [
+      "BOE-A-2022-7191",
+      "title2",
+      "art-6",
+      "Artículo 6. La seguridad como un proceso integral."
     ]
   ],
   "igualitaria": [
@@ -4129,6 +4147,30 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-56",
+      "Artículo 56."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-62",
+      "Artículo 62."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-67",
+      "Artículo 67."
     ]
   ],
   "ignore": [
@@ -4167,6 +4209,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-61",
       "Artículo 61. Concepto de deudor fallido y de crédito in"
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-16",
+      "Artículo 16. Búsqueda de personas desaparecidas."
+    ],
+    [
+      "BOE-A-1972-927",
+      "title4",
+      "art-13",
+      "Art. 13."
     ]
   ],
   "ignorarse": [
@@ -4579,6 +4633,14 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ]
+  ],
+  "ignoren": [
+    [
+      "BOE-A-1862-4073",
+      "title3",
+      "art-18",
+      "Artículo 18."
     ]
   ]
 };

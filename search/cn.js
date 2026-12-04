@@ -121,6 +121,42 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title3",
       "art-27",
       "Artículo 27. Formalización y presentación de solicitude"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas de apoyo a la industria gas intensi"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title2",
+      "art-25",
+      "Artículo 25. Línea de ayudas directas a empresas y prof"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title2",
+      "art-28",
+      "Artículo 28. Aplazamiento en el pago de cuotas de la Se"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title3",
+      "art-32",
+      "Artículo 32. Ayudas de Estado a empresas armadoras de b"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-5",
+      "Artículo 5. Contenido del Censo de Empresarios, Profesi"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-48",
+      "Artículo 48. Concesión directa de subvenciones para ent"
     ]
   ],
   "cnig": [
@@ -1127,6 +1163,36 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title4",
       "art-37",
       "Artículo 37. Procedimiento de control y seguimiento de "
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title1",
+      "art-2",
+      "Artículo 2. Concesión de un crédito extraordinario dest"
+    ],
+    [
+      "BOE-A-2022-17040",
+      "title1",
+      "art-2",
+      "Artículo 2. Nueva tarifa de último recurso de gas natur"
+    ],
+    [
+      "BOE-A-2022-17040",
+      "title1",
+      "art-7",
+      "Artículo 7. Flexibilización temporal de los contratos d"
+    ],
+    [
+      "BOE-A-2022-17040",
+      "title1",
+      "art-9",
+      "Artículo 9. Información sobre el consumo medio de energ"
+    ],
+    [
+      "BOE-A-2022-17040",
+      "title2",
+      "art-14",
+      "Artículo 14. Despliegue de contadores inteligentes de g"
     ]
   ],
   "cnvm": [
@@ -1179,6 +1245,34 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title7",
       "art-109",
       "Artículo 109. Centros de referencia para la accesibilid"
+    ]
+  ],
+  "cnae2009": [
+    [
+      "BOE-A-2022-4972",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas de apoyo a la industria gas intensi"
+    ]
+  ],
+  "cnufadn": [
+    [
+      "BOE-A-2026-20910",
+      "title1",
+      "art-5",
+      "Artículo 5. Laboratorios participantes y acreditación."
+    ],
+    [
+      "BOE-A-2026-20910",
+      "title1",
+      "art-8",
+      "Artículo 8. Administración del Banco Estatal de ADN."
+    ],
+    [
+      "BOE-A-2026-20910",
+      "title1",
+      "art-9",
+      "Artículo 9. Uso, cesión, privacidad y seguridad de los "
     ]
   ]
 };

@@ -88,5 +88,13 @@ window.BOE_SEARCH_SHARDS["pn"] = {
       "art-137",
       "Artículo 137. Colaboración entre Administraciones Públi"
     ]
+  ],
+  "pnr": [
+    [
+      "BOE-A-2002-8129",
+      "title1",
+      "art-6",
+      "Artículo 6. Financiación de las inversiones públicas."
+    ]
   ]
 };

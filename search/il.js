@@ -449,6 +449,30 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "articulo-ciento-ocho",
       "Artículo ciento ocho"
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento general."
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title1",
+      "art-6",
+      "Artículo 6. Principio de igualdad y no discriminación e"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-55",
+      "Artículo 55. Reintroducción de especies silvestres autó"
     ]
   ],
   "ilegibilidad": [
@@ -615,6 +639,30 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-10",
       "Artículo 10. Disolución o suspensión judicial."
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title2",
+      "art-14",
+      "Artículo 14. Efectos de la inscripción de las prohibici"
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title2",
+      "art-10",
+      "Artículo 10. Publicidad ilícita."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title2",
+      "art-12",
+      "Artículo 12. Titulares de la acción de cesación y recti"
+    ],
+    [
+      "BOE-A-2024-4616",
+      "title1",
+      "art-3",
+      "Artículo 3. Delegación del Gobierno contra la Violencia"
     ]
   ],
   "ilicito": [
@@ -887,6 +935,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-140",
       "Artículo 140."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-197-quinquies",
+      "Artículo 197 quinquies. Cálculo y tramitación de la liq"
     ]
   ],
   "ilegalidad": [
@@ -961,6 +1015,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "articulo-cuarenta-y-nueve",
       "Artículo cuarenta y nueve"
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title2",
+      "art-5",
+      "Artículo 5. Declaración de ilegalidad e ilegitimidad de"
     ]
   ],
   "ilimitada": [
@@ -1027,6 +1087,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-17",
       "Artículo 17"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title7",
+      "art-81",
+      "Artículo 81. Clasificación de las sanciones."
     ]
   ],
   "ilicitos": [
@@ -1945,6 +2011,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title7",
       "art-114",
       "Artículo 114. Dotación de Compensación de Insularidad."
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title5",
+      "art-35",
+      "Artículo 35. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title2",
+      "art-10",
+      "Artículo 10. Financiación de costes salariales."
     ]
   ],
   "ilegales": [
@@ -2163,6 +2241,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-22",
       "Artículo 22"
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title2",
+      "art-14",
+      "Artículo 14. Efectos de la inscripción de las prohibici"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-55",
+      "Artículo 55. Reintroducción de especies silvestres autó"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-65",
+      "Artículo 65. Especies objeto de caza y pesca."
     ]
   ],
   "ilegitimamente": [
@@ -2257,6 +2353,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-5",
       "Artículo 5. Examen de los requisitos para la inscripció"
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "ilegitimos": [
@@ -2327,6 +2429,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-143",
       "Artículo 143."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title7",
+      "art-81",
+      "Artículo 81. Clasificación de las sanciones."
     ]
   ],
   "ilustrada": [
@@ -2499,6 +2607,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "articulo-ciento-veintisiete",
       "Artículo ciento veintisiete"
+    ],
+    [
+      "BOE-A-2007-13022",
+      "title2",
+      "art-3",
+      "Artículo 3. Subvenciones."
     ]
   ],
   "ilegalizado": [
@@ -2543,6 +2657,30 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title7",
       "articulo-doscientos-once",
       "Artículo doscientos once."
+    ]
+  ],
+  "ilegitimas": [
+    [
+      "BOE-A-2022-17099",
+      "title2",
+      "art-5",
+      "Artículo 5. Declaración de ilegalidad e ilegitimidad de"
+    ]
+  ],
+  "ilegitimidad": [
+    [
+      "BOE-A-2022-17099",
+      "title2",
+      "art-5",
+      "Artículo 5. Declaración de ilegalidad e ilegitimidad de"
+    ]
+  ],
+  "ilustres": [
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-55",
+      "Artículo 55. Panteón de España."
     ]
   ]
 };

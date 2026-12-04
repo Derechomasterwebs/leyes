@@ -1,7 +1,7 @@
 // Tablón cronológico de cambios normativos consolidados.
 window.BOE_TABLON_CAMBIOS = {
-  "generado": "2026-12-04T23:21:55.563237+00:00",
-  "total": 49,
+  "generado": "2026-12-04T23:50:04.367242+00:00",
+  "total": 52,
   "entradas": [
     {
       "fecha": "2026-11-28",
@@ -4678,6 +4678,168 @@ window.BOE_TABLON_CAMBIOS = {
       "indiceScript": "leyes/BOE-A-2026-22079/indice.js"
     },
     {
+      "fecha": "2026-10-22",
+      "idBoe": "BOE-A-2026-21955",
+      "titulo": "Real Decreto 855/2026, de 21 de octubre, por el que se aprueba el Estatuto del Estudiantado Universitario.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "articulo-unico-aprobacion-del-estatuto-del-estudiantado-univ",
+          "titulo": "Artículo único. Aprobación del Estatuto del Estudiantado Universitario.",
+          "nota": "Ref. BOE-A-2026-21955 (vigencia 2026-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-21955 (vigencia 2026-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Igualdad de derechos y deberes.",
+          "nota": "Ref. BOE-A-2026-21955 (vigencia 2026-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Marco normativo para el ejercicio de derechos y deberes.",
+          "nota": "Ref. BOE-A-2026-21955 (vigencia 2026-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. No discriminación.",
+          "nota": "Ref. BOE-A-2026-21955 (vigencia 2026-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Formación universitaria de calidad.",
+          "nota": "Ref. BOE-A-2026-21955 (vigencia 2026-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Derechos del estudiantado universitario.",
+          "nota": "Ref. BOE-A-2026-21955 (vigencia 2026-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Derechos de participación, de representación y de paro académico.",
+          "nota": "Ref. BOE-A-2026-21955 (vigencia 2026-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Derechos específicos del estudiantado de Doctorado.",
+          "nota": "Ref. BOE-A-2026-21955 (vigencia 2026-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Derechos específicos del estudiantado de formación permanente y otras enseñanzas propias ofrecidas por las universidades.",
+          "nota": "Ref. BOE-A-2026-21955 (vigencia 2026-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Efectividad y garantía de los derechos.",
+          "nota": "Ref. BOE-A-2026-21955 (vigencia 2026-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Deberes del estudiantado universitario.",
+          "nota": "Ref. BOE-A-2026-21955 (vigencia 2026-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Acceso y admisión a las enseñanzas universitarias.",
+          "nota": "Ref. BOE-A-2026-21955 (vigencia 2026-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Acceso y admisión de estudiantes con discapacidad.",
+          "nota": "Ref. BOE-A-2026-21955 (vigencia 2026-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Programas de movilidad.",
+          "nota": "Ref. BOE-A-2026-21955 (vigencia 2026-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Reconocimiento académico de la movilidad.",
+          "nota": "Ref. BOE-A-2026-21955 (vigencia 2026-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Movilidad nacional e internacional de estudiantes con discapacidad.",
+          "nota": "Ref. BOE-A-2026-21955 (vigencia 2026-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Orientación y tutoría académica de los estudios universitarios.",
+          "nota": "Ref. BOE-A-2026-21955 (vigencia 2026-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Orientación y tutoría académica de la titulación.",
+          "nota": "Ref. BOE-A-2026-21955 (vigencia 2026-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Orientación y tutoría académica de materias y asignaturas.",
+          "nota": "Ref. BOE-A-2026-21955 (vigencia 2026-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Programación docente de las enseñanzas universitarias que conducen a la obtención de un título oficial.",
+          "nota": "Ref. BOE-A-2026-21955 (vigencia 2026-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Prácticas académicas externas y formación dual.",
+          "nota": "Ref. BOE-A-2026-21955 (vigencia 2026-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Evaluación de los aprendizajes del estudiantado.",
+          "nota": "Ref. BOE-A-2026-21955 (vigencia 2026-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Trabajos y memorias de evaluación.",
+          "nota": "Ref. BOE-A-2026-21955 (vigencia 2026-10-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Tribunales de evaluación.",
+          "nota": "Ref. BOE-A-2026-21955 (vigencia 2026-10-23)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-21955/indice.js"
+    },
+    {
       "fecha": "2026-10-21",
       "idBoe": "BOE-A-2026-21872",
       "titulo": "Real Decreto-ley 31/2026, de 20 de octubre, para la mejora de la acción protectora de la Seguridad Social y de otras normas sociales.",
@@ -4748,6 +4910,72 @@ window.BOE_TABLON_CAMBIOS = {
         }
       ],
       "indiceScript": "leyes/BOE-A-2026-21872/indice.js"
+    },
+    {
+      "fecha": "2026-10-08",
+      "idBoe": "BOE-A-2026-20910",
+      "titulo": "Real Decreto 807/2026, de 7 de octubre, por el que se regula el Banco Estatal de ADN de Víctimas de la Guerra y la Dictadura.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "2027-04-08",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-20910 (vigencia 2027-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza y ámbito de actuación.",
+          "nota": "Ref. BOE-A-2026-20910 (vigencia 2027-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones.",
+          "nota": "Ref. BOE-A-2026-20910 (vigencia 2027-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Tipo de perfiles genéticos y de datos asociados.",
+          "nota": "Ref. BOE-A-2026-20910 (vigencia 2027-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Laboratorios participantes y acreditación.",
+          "nota": "Ref. BOE-A-2026-20910 (vigencia 2027-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Estructura de la base de datos.",
+          "nota": "Ref. BOE-A-2026-20910 (vigencia 2027-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Procedimiento para la integración de datos y el acceso para su uso.",
+          "nota": "Ref. BOE-A-2026-20910 (vigencia 2027-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Administración del Banco Estatal de ADN.",
+          "nota": "Ref. BOE-A-2026-20910 (vigencia 2027-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Uso, cesión, privacidad y seguridad de los datos.",
+          "nota": "Ref. BOE-A-2026-20910 (vigencia 2027-04-08)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-20910/indice.js"
     },
     {
       "fecha": "2026-10-07",
@@ -4910,6 +5138,168 @@ window.BOE_TABLON_CAMBIOS = {
         }
       ],
       "indiceScript": "leyes/BOE-A-2026-20528/indice.js"
+    },
+    {
+      "fecha": "2026-09-30",
+      "idBoe": "BOE-A-2026-20265",
+      "titulo": "Real Decreto-ley 25/2026, de 29 de septiembre, por el que se adoptan y se prorrogan determinadas medidas en el marco del Plan Integral de Respuesta a la Crisis en Oriente Medio.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Limitación de la variación del valor del coste de la materia prima en la tarifa de último recurso de gas natural.",
+          "nota": "Ref. BOE-A-2026-20265 (vigencia 2026-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Obligación extraordinaria de almacenamiento de gas natural licuado durante el período invernal.",
+          "nota": "Ref. BOE-A-2026-20265 (vigencia 2026-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Limitación del precio máximo de venta de los gases licuados del petróleo envasados.",
+          "nota": "Ref. BOE-A-2026-20265 (vigencia 2026-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Aportaciones para la financiación de actuaciones dirigidas a la promoción del ahorro y la eficiencia energética en el ámbito de los departamentos ministeriales.",
+          "nota": "Ref. BOE-A-2026-20265 (vigencia 2026-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Autorización de aportaciones financieras del Fondo Nacional de Eficiencia Energética para la financiación de actuaciones dirigidas a la promoción del ahorro y la eficiencia energética en las Ciudades Autónomas de Ceuta y Melilla.",
+          "nota": "Ref. BOE-A-2026-20265 (vigencia 2026-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Modificación de la Ley 34/1998, de 7 de octubre, del sector de hidrocarburos.",
+          "nota": "«1. Las infracciones tipificadas en los artículos anteriores serán sancionadas:",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Modificación de la Ley 13/2003, de 23 de mayo, reguladora del contrato de concesión de obras públicas.",
+          "nota": "«La aportación prevista en el párrafo anterior tendrá la consideración de prestación patrimonial de carácter público no tributario, conforme a la disposición adicional primera de la Ley 58/2003, de 17 de diciembre, General Tributaria. La falta de acreditación del pago ante el órgano sustantivo que emitió la autorización administrativa de construcción impedirá el inicio de las obras de construcción y determinará la suspensión de cualquier actuación material vinculada a la ejecución del proyecto hasta que se produzca su íntegro cumplimiento. Las discrepancias sobre la determinación de la cuantía no suspenderán la obligación de ingreso, sin perjuicio de las regularizaciones que procedan una vez resueltas.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Modificación del Real Decreto 1716/2004, de 23 de julio, por el que se regula la obligación de mantenimiento de existencias mínimas de seguridad, la diversificación de abastecimiento de gas natural y la corporación de reservas estratégicas de productos petrolíferos, para la ordenación de la liberación de reservas.",
+          "nota": "«El Consejo de Ministros, mediante acuerdo, en situación de escasez de suministro de productos petrolíferos, incluida una decisión internacional efectiva de movilización de reservas, podrá ordenar el sometimiento de las existencias mínimas de seguridad, incluidas las estratégicas, a un régimen de intervención bajo control directo de la Corporación de Reservas Estratégicas de Productos Petrolíferos, con objeto de inducir la más adecuada utilización de los recursos disponibles, tal como dispone el artículo 49 de la Ley 34/1998, de 7 de octubre, pudiendo establecer el uso o destino final de las existencias mínimas de seguridad, incluidas las estratégicas, dispuestas para consumo o transformación, siempre que esto sea necesario para asegurar el abastecimiento a centros de consumo que se consideren prioritarios. En particular, durante el tiempo en que esté vigente la liberación de existencias mínimas de seguridad, el Acuerdo del Consejo de Ministros podrá autorizar a la Corporación de Reservas Estratégicas de Productos Petrolíferos para que dicte a los sujetos obligados a los que se refiere el artículo 51 de la Ley 34/1998, de 7 de octubre, las instrucciones necesarias para ordenar la localización geográfica y los lugares de almacenamiento en los que debe realizarse la liberación de dichas existencias, de modo que quede garantizado el suministro de estos productos a todos los centros de consumo.»",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Modificación del Real Decreto 413/2014, de 6 de junio, por el que se regula la actividad de producción de energía eléctrica a partir de fuentes de energía renovables, cogeneración y residuos.",
+          "nota": "El resto de las instalaciones deberán tener capacidad para mantenerse dentro del rango de factor de potencia que se indica en el anexo III, o valor que lo sustituya de acuerdo con lo indicado en los epígrafes siguientes. Dicho rango podrá ser modificado, con carácter anual, por resolución de la Secretaría de Estado de Energía, a propuesta del operador del sistema, debiendo encontrarse, en todo caso entre los valores extremos de factor de potencia: 0,98 capacitivo y 0,98 inductivo. El citado rango podrá ser diferente en función de las zonas geográficas, de acuerdo con las necesidades del sistema. Dicha resolución será objeto de publicación en el “Boletín Oficial del Estado”.",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Modificación de la Ley 18/2014, de 15 de octubre, de aprobación de medidas urgentes para el crecimiento, la competitividad y la eficiencia.",
+          "nota": "«h) Omitir la comunicación al Coordinador Nacional del Sistema de CAE de cualquier modificación de los datos societarios, de contacto, o de los requisitos jurídicos, técnicos o económicos que sirvieron para la acreditación como Sujeto Delegado, dentro del plazo reglamentario.",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Modificación del Real Decreto 36/2023, de 24 de enero, por el que se establece un sistema de Certificados de Ahorro Energético.",
+          "nota": "«Disposición transitoria primera. Liquidación de Certificados de Ahorro Energético.",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Modificación del Real Decreto 611/2026, de 22 de julio, de impulso a la descarbonización del sector del transporte y fomento de los combustibles renovables, y por el que se modifican diversos reales decretos en la materia.",
+          "nota": "«Disposición final séptima. Entrada en vigor y producción de efectos.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Tipos de gravamen del Impuesto sobre Hidrocarburos aplicables en el mes de octubre de 2026.",
+          "nota": "Ref. BOE-A-2026-20265 (vigencia 2026-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Tipos de gravamen del Impuesto sobre Hidrocarburos aplicables en el mes de noviembre de 2026.",
+          "nota": "Ref. BOE-A-2026-20265 (vigencia 2026-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Tipos de gravamen del Impuesto sobre Hidrocarburos aplicables en el mes de diciembre de 2026.",
+          "nota": "Ref. BOE-A-2026-20265 (vigencia 2026-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Devolución parcial del Impuesto sobre Hidrocarburos por el gasóleo de uso profesional.",
+          "nota": "Ref. BOE-A-2026-20265 (vigencia 2026-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Devolución parcial del Impuesto sobre Hidrocarburos por el gasóleo empleado en la agricultura y ganadería.",
+          "nota": "Ref. BOE-A-2026-20265 (vigencia 2026-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Tipo impositivo aplicable del Impuesto sobre el Valor Añadido a determinadas entregas, importaciones y adquisiciones intracomunitarias de productos energéticos aplicable durante el mes de noviembre de 2026.",
+          "nota": "Ref. BOE-A-2026-20265 (vigencia 2026-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Tipo impositivo aplicable del Impuesto sobre el Valor Añadido a determinadas entregas, importaciones y adquisiciones intracomunitarias de productos energéticos aplicable durante el mes de diciembre de 2026.",
+          "nota": "Ref. BOE-A-2026-20265 (vigencia 2026-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Tipo impositivo del Impuesto Especial sobre la Electricidad durante el mes de noviembre de 2026.",
+          "nota": "Ref. BOE-A-2026-20265 (vigencia 2026-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Tipo impositivo del Impuesto Especial sobre la Electricidad durante el mes de diciembre de 2026.",
+          "nota": "Ref. BOE-A-2026-20265 (vigencia 2026-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Modificación de la Ley 15/2012, de 27 de diciembre, de medidas fiscales para la sostenibilidad energética.",
+          "nota": "«6. Los contribuyentes no deberán autoliquidar el impuesto ni realizar pagos fraccionados cuando el tipo impositivo aplicable sea del 0 por ciento.»",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Modificación de la Ley 11/2010, de 28 de junio, de reforma del sistema de apoyo financiero a la internacionalización de la empresa española.",
+          "nota": "«1. Las entidades beneficiarias de financiación con cargo al Fondo podrán ser Estados, administraciones públicas regionales, provinciales y locales extranjeras, instituciones públicas extranjeras, así como empresas, agrupaciones o consorcios de empresas extranjeras u otras entidades, tanto públicas como privadas.",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Modificación de la Ley 31/2022, de 23 de diciembre, de Presupuestos Generales del Estado para el año 2023.",
+          "nota": "«Disposición adicional quincuagésima cuarta. Dotación de los fondos de fomento a la inversión española con interés español en el exterior.",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Ampliación temporal de la ayuda extraordinaria y temporal para sufragar el precio del gasóleo consumido por los productores agrarios prevista en el artículo 46 del Real Decreto-ley 7/2026, de 20 de marzo, por el que se aprueba el Plan Integral de Respuesta a la Crisis en Oriente Medio.",
+          "nota": "Ref. BOE-A-2026-20265 (vigencia 2026-10-01)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-20265/indice.js"
     },
     {
       "fecha": "2026-09-15",

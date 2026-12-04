@@ -109,6 +109,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-11",
       "Artículo 11. Requisitos para el suministro de alimentos"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title3",
+      "art-38",
+      "Artículo 38. Exención de la tasa de la pesca fresca."
     ]
   ],
   "frecuencias": [
@@ -1381,6 +1387,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-53",
       "Artículo 53. Personas demandantes de servicios de emple"
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title3",
+      "art-29",
+      "Artículo 29. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title3",
+      "art-33",
+      "Artículo 33. Zona de limitación a la edificabilidad."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title3",
+      "art-41",
+      "Artículo 41. Infracciones."
     ]
   ],
   "fresco": [
@@ -1963,6 +1993,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "articulo-doscientos-uno",
       "Artículo doscientos uno"
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title2",
+      "art-20",
+      "Artículo 20. Contribuciones especiales."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title4",
+      "art-48",
+      "Artículo 48. Estudios de delimitación de tramos urbanos"
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title6",
+      "art-197-quinquies",
+      "Artículo 197 quinquies. Cálculo y tramitación de la liq"
     ]
   ],
   "frescos": [
@@ -2573,6 +2627,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-10",
       "Artículo 10. Inspecciones en frontera."
+    ],
+    [
+      "BOE-A-1987-17800",
+      "title3",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2004-15457",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligación de diversificación de suministro"
     ]
   ],
   "fraude": [
@@ -3265,6 +3331,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-12",
       "Artículo 12. Efectos de la disolución judicial."
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title2",
+      "art-8",
+      "Artículo 8. Verificación del cumplimiento de los criter"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title4",
+      "art-60",
+      "Artículo 60. Derechos y deberes del personal al servici"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title4",
+      "art-109",
+      "Artículo 109. Actuaciones relativas a obligados tributa"
     ]
   ],
   "fracciones": [
@@ -3429,6 +3513,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "articulo-doscientos-cinco",
       "Artículo doscientos cinco"
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title4",
+      "art-31",
+      "Artículo 31. Cálculo de pensiones."
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title4",
+      "art-33",
+      "Artículo 33. Incompatibilidades."
     ]
   ],
   "fraccionada": [
@@ -3485,6 +3581,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-52",
       "Artículo 52. Resolución de solicitudes de aplazamientos"
+    ],
+    [
+      "BOE-A-2007-13022",
+      "title6",
+      "art-18",
+      "Artículo 18. Procedimiento sancionador."
     ]
   ],
   "fraccionaria": [
@@ -3887,6 +3989,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title9",
       "art-295",
       "Artículo 295. Infracciones relativas al incumplimiento "
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title3",
+      "art-11",
+      "Artículo 11. Deberes del estudiantado universitario."
     ]
   ],
   "francas": [
@@ -4173,6 +4281,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-15",
       "Artículo 15. Plan Nacional de Control Oficial de la Cad"
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title1",
+      "art-4",
+      "Artículo 4. Carreteras y Red de Carreteras del Estado."
     ]
   ],
   "fraudulentas": [
@@ -4327,6 +4441,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-130",
       "Artículo 130. Agricultura, ganadería, aprovechamientos "
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title2",
+      "art-14",
+      "Artículo 14. Efectos de la inscripción de las prohibici"
     ]
   ],
   "frecuencia": [
@@ -4923,6 +5043,54 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-74",
       "Artículo 74."
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title1",
+      "art-17",
+      "Artículo 17. Devolución de las bonificaciones y anticip"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title1",
+      "art-21",
+      "Artículo 21. Prestación patrimonial de carácter público"
+    ],
+    [
+      "BOE-A-2019-315",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 3/2013, de 4 de juni"
+    ],
+    [
+      "BOE-A-2019-315",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 24/2013, de 26 de di"
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title2",
+      "art-8",
+      "Artículo 8. Verificación del cumplimiento de los criter"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-32",
+      "Artículo 32. Seguimiento e inspecciones periódicas de u"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-35",
+      "Artículo 35. Mantenimiento y control posterior a la cla"
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "frecuente": [
@@ -5035,6 +5203,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-50",
       "Artículo 50. Dispensa de garantías en aplazamientos y f"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title4",
+      "art-74",
+      "Artículo 74. Requisitos de la certificación de encontra"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title5",
+      "art-138",
+      "Artículo 138. Obligados tributarios que pueden acogerse"
     ]
   ],
   "fraccionarse": [
@@ -5595,6 +5775,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title11",
       "art-58",
       "Artículo 58. Cuantías."
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title3",
+      "art-23",
+      "Artículo 23. Productos y servicios conexos."
     ]
   ],
   "fronteriza": [
@@ -6243,6 +6435,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1995-7241",
+      "title2",
+      "art-15",
+      "Artículo 15. Aprovechamientos sobrantes."
+    ],
+    [
+      "BOE-A-1995-7241",
+      "title5",
+      "art-21",
+      "Artículo 21. Clasificación de infracciones."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title5",
+      "art-108",
+      "Artículo 108. Frutos y rentas patrimoniales."
+    ],
+    [
+      "BOE-A-1972-927",
+      "title10",
+      "art-39",
+      "Art. 39."
     ]
   ],
   "fragmentacion": [
@@ -6299,6 +6515,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-177",
       "Artículo 177. Asignaciones complementarias."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title4",
+      "art-57",
+      "Artículo 57. Consejo de la Memoria Democrática."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title1",
+      "art-5",
+      "Artículo 5. Deberes de los poderes públicos."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title3",
+      "art-46",
+      "Artículo 46. Medidas de conservación de la Red Natura 2"
     ]
   ],
   "frutas": [
@@ -6605,6 +6839,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-instalaciones-",
       "Artículo único. Modificación del Reglamento de Instalac"
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title6",
+      "art-64",
+      "Artículo 64. De las medidas de salida del domicilio, al"
     ]
   ],
   "frascos": [
@@ -6845,6 +7085,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-410",
       "Artículo 410."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-41",
+      "Artículo 41. Supresión de títulos nobiliarios."
     ]
   ],
   "frances": [
@@ -7239,6 +7485,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-141",
       "Artículo 141."
+    ],
+    [
+      "BOE-A-2004-15457",
+      "title1",
+      "art-10",
+      "Artículo 10. Contabilización de existencias mínimas de "
     ]
   ],
   "fronterizo": [
@@ -7569,6 +7821,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-10",
       "Artículo 10. Inspecciones en frontera."
+    ],
+    [
+      "BOE-A-1987-17800",
+      "title6",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "fraudulenta": [
@@ -8051,6 +8309,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-141",
       "Artículo 141."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-9",
+      "Artículo 9. Declaración de alta en el Censo de Empresar"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-10",
+      "Artículo 10. Declaración de modificación en el Censo de"
     ]
   ],
   "franjas": [
@@ -8185,6 +8455,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-4",
       "Artículo 4"
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title3",
+      "art-31",
+      "Artículo 31. Zona de servidumbre."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title3",
+      "art-32",
+      "Artículo 32. Zona de afección."
     ]
   ],
   "frustrar": [
@@ -8555,6 +8837,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-128",
       "Artículo 128. Exacción de la responsabilidad civil y mu"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title4",
+      "art-112",
+      "Artículo 112. Disposiciones comunes a la representación"
     ]
   ],
   "francisco": [
@@ -8597,6 +8885,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-44",
       "Artículo 44. Aplazamiento y fraccionamiento del pago."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title2",
+      "art-20",
+      "Artículo 20. Contribuciones especiales."
     ]
   ],
   "fraccionar": [
@@ -8903,6 +9197,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-97",
       "Artículo 97. Cánones de acceso mínimo a las líneas ferr"
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title1",
+      "art-3",
+      "Artículo 3. Elementos funcionales."
     ]
   ],
   "frontales": [
@@ -8943,6 +9243,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-11",
       "Artículo 11. Rotulación."
+    ],
+    [
+      "BOE-A-1999-18663",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipos de reconocimientos."
     ]
   ],
   "frenar": [
@@ -8957,6 +9263,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-19",
       "Artículo 19. Consideración del cambio climático en la p"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title3",
+      "art-26",
+      "Artículo 26. Efectos."
     ]
   ],
   "frutales": [
@@ -9071,6 +9383,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-9",
       "Artículo 9. Régimen jurídico de las actividades."
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-22",
+      "Artículo 22. Estudio geológico-geotécnico del emplazami"
     ]
   ],
   "frer": [
@@ -9079,6 +9397,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-5",
       "Artículo 5. Secretaría de Estado de Medio Ambiente."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title6",
+      "art-78",
+      "Artículo 78. El Fondo de restauración ecológica y resil"
     ]
   ],
   "fraccionarias": [
@@ -9317,6 +9641,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-5",
       "Artículo 5. Prioridades geográficas y temáticas."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title3",
+      "art-32",
+      "Artículo 32. Las Reservas Naturales."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title3",
+      "art-33",
+      "Artículo 33. Áreas Marinas Protegidas."
     ]
   ],
   "franquicias": [
@@ -9373,6 +9709,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "articulo-ciento-treinta",
       "Artículo ciento treinta"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-33",
+      "Artículo 33. Contenido de la declaración anual de opera"
     ]
   ],
   "fregeneda": [
@@ -9601,6 +9943,96 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-12",
       "Artículo 12. Criterios de adjudicación."
+    ]
+  ],
+  "franquista": [
+    [
+      "BOE-A-2022-17099",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title2",
+      "art-3",
+      "Artículo 3. Víctimas."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento general."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-27",
+      "Artículo 27. Derecho de acceso y consulta de los docume"
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-35",
+      "Artículo 35. Símbolos y elementos contrarios a la memor"
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-40",
+      "Artículo 40. Revisión de reconocimientos, honores y dis"
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-42",
+      "Artículo 42. Revisión y revocación de condecoraciones y"
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title5",
+      "art-62",
+      "Artículo 62. Infracciones."
+    ]
+  ],
+  "franquistas": [
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-31",
+      "Artículo 31. Incautaciones de bienes y sanciones económ"
+    ]
+  ],
+  "franquismo": [
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-48",
+      "Artículo 48. Acciones de divulgación, reconocimiento y "
+    ]
+  ],
+  "fragiles": [
+    [
+      "BOE-A-2007-21490",
+      "title3",
+      "art-28",
+      "Artículo 28. Definición de espacios naturales protegido"
+    ]
+  ],
+  "fragmentarios": [
+    [
+      "BOE-A-1987-17800",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ]
+  ],
+  "freaticos": [
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-34",
+      "Artículo 34. Proyecto de cierre y clausura de una insta"
     ]
   ]
 };

@@ -1993,6 +1993,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-43",
       "Artículo 43"
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title4",
+      "art-37-quater",
+      "Artículo 37 quáter. Abono de las pensiones en favor de "
+    ],
+    [
+      "BOE-A-2015-5794",
+      "title3",
+      "art-11",
+      "Artículo 11. Competencias."
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-63",
+      "Artículo 63. Subvenciones por asistencia técnica en emp"
     ]
   ],
   "tuviere": [
@@ -2531,6 +2549,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-140",
       "Artículo 140."
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title3",
+      "art-23",
+      "Artículo 23. Mecanismo de financiación para las pymes a"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title3",
+      "art-25",
+      "Artículo 25. Línea extraordinaria Fondo Financiero del "
     ]
   ],
   "tuvieran": [
@@ -3349,6 +3379,90 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title3",
+      "art-28",
+      "Artículo 28. Zonas de protección de la carretera: dispo"
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title3",
+      "art-33",
+      "Artículo 33. Zona de limitación a la edificabilidad."
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title2",
+      "art-28",
+      "Artículo 28. Aplazamiento en el pago de cuotas de la Se"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title3",
+      "art-37",
+      "Artículo 37. Aplazamiento en el pago de cuotas de la Se"
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-27",
+      "Artículo 27. Derecho de acceso y consulta de los docume"
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title4",
+      "art-30",
+      "Artículo 30. Haberes reguladores."
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title4",
+      "art-49",
+      "Artículo 49. Cuantía de las pensiones y cálculo de las "
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title1",
+      "art-14",
+      "Artículo 14. Colaboración."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title4",
+      "art-70",
+      "Artículo 70. Procedimiento para la desafectación de los"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title5",
+      "art-90",
+      "Artículo 90. Autorizaciones especiales de uso sobre bie"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title9",
+      "art-188",
+      "Artículo 188. Competencia."
+    ],
+    [
+      "BOE-A-2021-6624",
+      "title8",
+      "art-21",
+      "Artículo 21. Responsabilidad de las empresas CAP."
+    ],
+    [
+      "BOE-A-1990-31086",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen del personal de las Escalas de Comp"
+    ],
+    [
+      "BOE-A-1990-31086",
+      "title3",
+      "art-9",
+      "Artículo 9. Constitución de conjuntos."
     ]
   ],
   "tutorizacion": [
@@ -3435,6 +3549,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-56",
       "Artículo 56. Catálogo de servicios garantizados a perso"
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title3",
+      "art-6",
+      "Artículo 6. Derechos del estudiantado universitario."
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-17",
+      "Artículo 17. Objeto."
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-37",
+      "Artículo 37. Desarrollo."
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-39",
+      "Artículo 39. Gestión mediante la concesión de subvencio"
     ]
   ],
   "tutorizado": [
@@ -3655,6 +3793,36 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-28",
       "Artículo 28. Reconocimiento de la formación y tutoría."
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title6",
+      "art-17",
+      "Artículo 17. Orientación y tutoría académica de los est"
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title6",
+      "art-18",
+      "Artículo 18. Orientación y tutoría académica de la titu"
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title6",
+      "art-19",
+      "Artículo 19. Orientación y tutoría académica de materia"
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title7",
+      "art-21",
+      "Artículo 21. Prácticas académicas externas y formación "
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-76-bis",
+      "Artículo 76 bis. Mejora de la empleabilidad e inserción"
     ]
   ],
   "tutora": [
@@ -3861,6 +4029,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-24",
       "Artículo 24. Fase de prácticas."
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title3",
+      "art-8",
+      "Artículo 8. Derechos específicos del estudiantado de Do"
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title5",
+      "art-15",
+      "Artículo 15. Reconocimiento académico de la movilidad."
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title7",
+      "art-21",
+      "Artículo 21. Prácticas académicas externas y formación "
     ]
   ],
   "tutor": [
@@ -4175,6 +4361,36 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-60",
       "Artículo 60"
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title3",
+      "art-8",
+      "Artículo 8. Derechos específicos del estudiantado de Do"
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title5",
+      "art-15",
+      "Artículo 15. Reconocimiento académico de la movilidad."
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title6",
+      "art-17",
+      "Artículo 17. Orientación y tutoría académica de los est"
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title7",
+      "art-21",
+      "Artículo 21. Prácticas académicas externas y formación "
+    ],
+    [
+      "BOE-A-1972-927",
+      "title14",
+      "art-52",
+      "Art. 52."
     ]
   ],
   "tutores": [
@@ -4447,6 +4663,36 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-27",
       "Artículo 27. Protección de los menores."
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title3",
+      "art-6",
+      "Artículo 6. Derechos del estudiantado universitario."
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title6",
+      "art-18",
+      "Artículo 18. Orientación y tutoría académica de la titu"
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title7",
+      "art-20",
+      "Artículo 20. Programación docente de las enseñanzas uni"
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title17",
+      "art-62",
+      "Artículo 62. Servicios de atención al estudiantado."
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title4",
+      "art-49",
+      "Artículo 49. Procedimiento especial para la protección "
     ]
   ],
   "tuviera": [
@@ -5561,6 +5807,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-26",
       "Artículo 26. Protección de la maternidad."
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title5",
+      "art-30",
+      "Artículo 30. Parámetro de seguridad individual del cons"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-54-bis",
+      "Artículo 54 bis. Obligación de informar sobre bienes in"
     ]
   ],
   "tuviese": [
@@ -5791,6 +6049,60 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "articulo-noventa-y-cinco",
       "Artículo noventa y cinco"
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title6",
+      "art-57",
+      "Artículo 57. Pérdida de la competencia objetiva cuando "
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title4",
+      "art-66",
+      "Artículo 66. Forma de la afectación."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title5",
+      "art-90",
+      "Artículo 90. Autorizaciones especiales de uso sobre bie"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title6",
+      "art-142",
+      "Artículo 142. Competencia."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title6",
+      "art-144",
+      "Artículo 144. Enajenación de derechos de propiedad inco"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title6",
+      "art-151",
+      "Artículo 151. Publicidad de la cesión."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title7",
+      "art-158",
+      "Artículo 158. Comisión de Coordinación financiera de Ac"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-42-bis",
+      "Artículo 42 bis. Obligación de informar acerca de cuent"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-42-quater",
+      "Artículo 42 quater. Obligación de informar acerca de la"
     ]
   ],
   "turno": [
@@ -6243,6 +6555,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-17",
       "Artículo 17. Contenido de las convocatorias."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title3",
+      "art-20",
+      "Artículo 20. Asistencia jurídica."
     ]
   ],
   "tuvieren": [
@@ -6491,6 +6809,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "articulo-treinta-y-ocho",
       "Artículo treinta y ocho"
+    ],
+    [
+      "BOE-A-2009-8053",
+      "title1",
+      "art-4",
+      "Artículo 4. Revisión de oficio de clasificaciones por c"
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title2",
+      "art-21",
+      "Artículo 21. Adquisiciones a título gratuito."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title3",
+      "art-39",
+      "Artículo 39. Promoción de la inscripción."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-54",
+      "Artículo 54."
     ]
   ],
   "tuvo": [
@@ -6661,6 +7003,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-185",
       "Artículo 185. Requisitos de difusión, comunicación y tr"
+    ],
+    [
+      "BOE-A-1972-927",
+      "title6",
+      "art-27",
+      "Art. 27."
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-65",
+      "Artículo 65."
     ]
   ],
   "tuviesen": [
@@ -6927,6 +7281,36 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title4",
+      "art-71",
+      "Artículo 71. Mutaciones demaniales."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title4",
+      "art-83",
+      "Artículo 83. Régimen de publicidad registral."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title6",
+      "art-147",
+      "Artículo 147. Cesión de bienes de los organismos públic"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title5",
+      "art-43",
+      "Artículo 43. Ampliación de plazos para ejecutar inversi"
+    ],
+    [
+      "BOE-A-1862-4073",
+      "title7",
+      "art-65",
+      "Artículo 65."
     ]
   ],
   "tutelado": [
@@ -7071,6 +7455,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-8",
       "Artículo 8. Dirección General de Cartera Básica de Serv"
+    ],
+    [
+      "BOE-A-2023-12203",
+      "title3",
+      "art-14",
+      "Artículo 14. Situaciones de especial vulnerabilidad."
+    ],
+    [
+      "BOE-A-2004-21760",
+      "title4",
+      "art-29",
+      "Artículo 29. La Delegación del Gobierno contra la Viole"
+    ],
+    [
+      "BOE-A-2024-4616",
+      "title1",
+      "art-3",
+      "Artículo 3. Delegación del Gobierno contra la Violencia"
     ]
   ],
   "turistico": [
@@ -7259,6 +7661,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-110",
       "Artículo 110."
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title3",
+      "art-25",
+      "Artículo 25. Línea extraordinaria Fondo Financiero del "
     ]
   ],
   "tumultuosos": [
@@ -7341,6 +7749,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-7",
       "Artículo 7. Actuaciones de las Administraciones pública"
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title3",
+      "art-29",
+      "Artículo 29. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title3",
+      "art-32",
+      "Artículo 32. Zona de afección."
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title5",
+      "art-30",
+      "Artículo 30. Ayuda extraordinaria y temporal para sufra"
     ]
   ],
   "turisticas": [
@@ -7415,6 +7841,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-168",
       "Artículo 168. Principio de solidaridad interterritorial"
+    ],
+    [
+      "BOE-A-2015-5794",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios generales de las actuaciones de "
     ]
   ],
   "tumbas": [
@@ -7467,6 +7899,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-12",
       "Artículo 12. Protocolo de Higiene."
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tunel": [
@@ -7635,6 +8073,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-4",
       "Artículo 4. El comité ejecutivo."
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title7",
+      "art-21",
+      "Artículo 21. Prácticas académicas externas y formación "
     ]
   ],
   "tutelando": [
@@ -7825,6 +8269,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-110",
       "Artículo 110."
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title3",
+      "art-25",
+      "Artículo 25. Línea extraordinaria Fondo Financiero del "
     ]
   ],
   "tuberia": [
@@ -7949,6 +8399,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-18",
       "Art. 18. Otras faltas y sanciones."
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title3",
+      "art-6",
+      "Artículo 6. Derechos del estudiantado universitario."
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title6",
+      "art-19",
+      "Artículo 19. Orientación y tutoría académica de materia"
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-76-ter",
+      "Artículo 76 ter. Beneficiarios."
     ]
   ],
   "turbinado": [
@@ -7995,6 +8463,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title9",
       "art-208",
       "Artículo 208. Cuota íntegra."
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficiarios."
     ]
   ],
   "turba": [
@@ -8003,6 +8477,36 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-46",
       "Artículo 46. Ambito objetivo."
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-3",
+      "Artículo 3. Plan de restauración: requisitos generales "
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-32",
+      "Artículo 32. Seguimiento e inspecciones periódicas de u"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-33",
+      "Artículo 33. Cierre y clausura de una instalación de re"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-35",
+      "Artículo 35. Mantenimiento y control posterior a la cla"
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title3",
+      "art-43",
+      "Artículo 43. Garantía financiera o equivalente para el "
     ]
   ],
   "turnados": [
@@ -8081,6 +8585,48 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-75",
       "Artículo 75."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-28",
+      "Artículo 28. Fiscal de Sala de Derechos Humanos y Memor"
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title5",
+      "art-62",
+      "Artículo 62. Infracciones."
+    ],
+    [
+      "BOE-A-1987-12636",
+      "title3",
+      "art-14",
+      "Artículo 14. Revisión de actos administrativos por vía "
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title4",
+      "art-38",
+      "Artículo 38. Compensación por interrumpibilidad."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title6",
+      "art-143",
+      "Artículo 143. Procedimiento."
+    ],
+    [
+      "BOE-A-1972-927",
+      "title6",
+      "art-28",
+      "Art. 28."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title4",
+      "art-110",
+      "Artículo 110. La representación legal."
     ]
   ],
   "tutelante": [
@@ -8365,6 +8911,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title9",
       "art-40",
       "Artículo 40. Tutoría y orientación."
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title6",
+      "art-17",
+      "Artículo 17. Orientación y tutoría académica de los est"
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title6",
+      "art-19",
+      "Artículo 19. Orientación y tutoría académica de materia"
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title17",
+      "art-62",
+      "Artículo 62. Servicios de atención al estudiantado."
     ]
   ],
   "tutoras": [
@@ -8397,6 +8961,36 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-8",
       "Artículo 8. Órganos colegiados en el CIERD."
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title3",
+      "art-6",
+      "Artículo 6. Derechos del estudiantado universitario."
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title6",
+      "art-18",
+      "Artículo 18. Orientación y tutoría académica de la titu"
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title7",
+      "art-20",
+      "Artículo 20. Programación docente de las enseñanzas uni"
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title17",
+      "art-62",
+      "Artículo 62. Servicios de atención al estudiantado."
+    ],
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-76-ter",
+      "Artículo 76 ter. Beneficiarios."
     ]
   ],
   "turbinacion": [
@@ -8447,6 +9041,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-43",
       "Artículo 43. Sistema de intercambio de información para"
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title1",
+      "art-1",
+      "Artículo 1. Limitación de la variación del valor del co"
     ]
   ],
   "tue": [
@@ -8691,6 +9291,60 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-53",
       "Artículo 53"
+    ]
+  ],
+  "tupinambo": [
+    [
+      "BOE-A-2022-8121",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "turberas": [
+    [
+      "BOE-A-2022-8121",
+      "title2",
+      "art-4",
+      "Artículo 4. Criterios de sostenibilidad aplicables a la"
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title2",
+      "art-5",
+      "Artículo 5. Criterios en materia de producción sostenib"
+    ]
+  ],
+  "turbar": [
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-65",
+      "Artículo 65. Especies objeto de caza y pesca."
+    ]
+  ],
+  "turista": [
+    [
+      "BOE-A-2021-15771",
+      "title5",
+      "art-66",
+      "Artículo 66. Subvenciones de apoyo al desplazamiento."
+    ]
+  ],
+  "turia": [
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-51",
+      "Artículo 51. Habilitación al Real Patronato sobre Disca"
+    ]
+  ],
+  "turis": [
+    [
+      "BOE-A-2024-24840",
+      "title6",
+      "art-51",
+      "Artículo 51. Habilitación al Real Patronato sobre Disca"
     ]
   ]
 };

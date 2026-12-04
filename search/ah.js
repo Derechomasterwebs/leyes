@@ -1155,6 +1155,18 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title2",
       "articulo-ciento-veinticuatro",
       "Artículo ciento veinticuatro"
+    ],
+    [
+      "BOE-A-2020-17279",
+      "title3",
+      "art-14",
+      "Artículo 14. Principios generales."
+    ],
+    [
+      "BOE-A-2003-20254",
+      "title7",
+      "art-162",
+      "Artículo 162. Planes de optimización."
     ]
   ],
   "ahorradores": [
@@ -1169,6 +1181,12 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title2",
       "art-30",
       "Artículo 30. Mercados de seguros y fondos de pensiones."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-53",
+      "Artículo 53. Obligación de informar acerca de las aport"
     ]
   ],
   "ahorrado": [

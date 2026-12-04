@@ -1,9 +1,9 @@
 // Notificaciones de cambios normativos (últimos 30 días y vacatio legis próxima).
 window.BOE_NOVEDADES_30D = {
-  "generado": "2026-12-04T23:21:55.563237+00:00",
+  "generado": "2026-12-04T23:50:04.367242+00:00",
   "desde": "2026-11-04",
   "hasta": "2026-12-04",
-  "total": 77,
+  "total": 78,
   "items": [
     {
       "idBoe": "BOE-A-2026-24928",
@@ -220,6 +220,18 @@ window.BOE_NOVEDADES_30D = {
       "modificados": 0,
       "cambios": [],
       "indiceScript": "leyes/BOE-A-2026-23604/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2022-4972",
+      "titulo": "Real Decreto-ley 6/2022, de 29 de marzo, por el que se adoptan medidas urgentes en el marco del Plan Nacional de respuesta a las consecuencias económicas y sociales de la guerra en Ucrania.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-01",
+      "totalArticulos": 52,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2022-4972/indice.js"
     },
     {
       "idBoe": "BOE-A-2022-23047",

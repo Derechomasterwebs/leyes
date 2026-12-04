@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["gt"] = {
       "art-15-bis",
       "Artículo 15 bis. Planificación, despliegue e instalació"
     ]
+  ],
+  "gts": [
+    [
+      "BOE-A-2026-20265",
+      "title1",
+      "art-2",
+      "Artículo 2. Obligación extraordinaria de almacenamiento"
+    ]
   ]
 };

@@ -19,6 +19,24 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title3",
+      "art-8",
+      "Artículo 8. Envases, embalajes, grandes recipientes par"
+    ],
+    [
+      "BOE-A-2014-2110",
+      "title3",
+      "art-13",
+      "Artículo 13. Contraseñas."
+    ],
+    [
+      "BOE-A-1997-11145",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "ion": [
@@ -59,6 +77,18 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "title6",
       "art-406",
       "Artículo 406."
+    ],
+    [
+      "BOE-A-1972-927",
+      "title2",
+      "art-3",
+      "Art. 3.º"
+    ],
+    [
+      "BOE-A-1972-927",
+      "title8",
+      "art-34",
+      "Art. 34."
     ]
   ]
 };

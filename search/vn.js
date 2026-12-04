@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["vn"] = {
       "title4",
       "art-27",
       "Artículo 27. Retribución financiera de la inversión."
+    ],
+    [
+      "BOE-A-2008-4144",
+      "title1",
+      "art-3",
+      "Artículo 3. Retribución de las actividades de transport"
     ]
   ],
   "vnaj": [

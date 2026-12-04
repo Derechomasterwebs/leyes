@@ -15,6 +15,12 @@ window.BOE_SEARCH_SHARDS["fn"] = {
       "title3",
       "art-20",
       "Artículo 20. Costes subvencionables e importe máximo de"
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title1",
+      "art-4",
+      "Artículo 4. Aportaciones para la financiación de actuac"
     ]
   ]
 };

@@ -64,5 +64,29 @@ window.BOE_SEARCH_SHARDS["cm"] = {
       "art-15",
       "Artículo 15. Régimen de recursos humanos."
     ]
+  ],
+  "cmm": [
+    [
+      "BOE-A-2020-17279",
+      "title4",
+      "art-36",
+      "Artículo 36. Multiplicadores aplicables a contratos de "
+    ]
+  ],
+  "cmim": [
+    [
+      "BOE-A-2020-17279",
+      "title4",
+      "art-38",
+      "Artículo 38. Compensación por interrumpibilidad."
+    ]
+  ],
+  "cms": [
+    [
+      "BOE-A-2024-24840",
+      "title2",
+      "art-9",
+      "Artículo 9. Adhesión y acreditación de puntos de venta "
+    ]
   ]
 };

@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["wi"] = {
       "art-6",
       "Artículo 6. Coordinación internacional."
     ]
+  ],
+  "wifi": [
+    [
+      "BOE-A-2021-12613",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones y requisitos para la creación y"
+    ]
   ]
 };

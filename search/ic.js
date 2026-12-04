@@ -179,6 +179,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title5",
       "art-58",
       "Artículo 58. Fondo de Ayuda al Desarrollo."
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title3",
+      "art-25",
+      "Artículo 25. Línea extraordinaria Fondo Financiero del "
     ]
   ],
   "icom": [
@@ -243,6 +249,18 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de los Presupuestos Generales del Es"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title3",
+      "art-26",
+      "Artículo 26. Exención de cuotas para la participación e"
+    ],
+    [
+      "BOE-A-2024-24840",
+      "title3",
+      "art-27",
+      "Artículo 27. Programa ICEX Internacionalización para em"
     ]
   ],
   "icts": [

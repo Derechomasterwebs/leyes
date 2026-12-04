@@ -40,5 +40,13 @@ window.BOE_SEARCH_SHARDS["ui"] = {
       "art-4",
       "Artículo 4. La Secretaría General de Universidades."
     ]
+  ],
+  "uicn": [
+    [
+      "BOE-A-2007-21490",
+      "title3",
+      "art-51",
+      "Artículo 51. Inventario Español de Espacios Naturales P"
+    ]
   ]
 };

@@ -2877,6 +2877,36 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-14",
       "Artículo 14. Asistencia psicológica."
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title3",
+      "art-46",
+      "Artículo 46. Contenido y nacimiento de la declaración d"
+    ],
+    [
+      "BOE-A-2007-15984",
+      "title4",
+      "art-79",
+      "Artículo 79. Sujetos de la colaboración social en la ap"
+    ],
+    [
+      "BOE-A-2023-18911",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencias."
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-39",
+      "Artículo 39. Plan de emergencia interior."
+    ],
+    [
+      "BOE-A-2009-9841",
+      "title2",
+      "art-40",
+      "Artículo 40. Plan de emergencia exterior."
     ]
   ],
   "ayuntamiento": [
@@ -3859,6 +3889,24 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title8",
       "art-115",
       "Artículo 115. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-1990-31086",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Escalas a integrar."
+    ],
+    [
+      "BOE-A-1990-31086",
+      "title2",
+      "art-5",
+      "Artículo 5. Escalas a integrar."
+    ],
+    [
+      "BOE-A-1990-31086",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones para la integración."
     ]
   ],
   "ayudarse": [
@@ -3933,6 +3981,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-25",
       "Artículo 25. Departamento de Ciencia, Innovación y Cali"
+    ],
+    [
+      "BOE-A-2026-21955",
+      "title4",
+      "art-12",
+      "Artículo 12. Acceso y admisión a las enseñanzas univers"
     ]
   ],
   "ayude": [
@@ -3995,6 +4049,20 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-27",
       "Artículo 27"
+    ]
+  ],
+  "ayudantia": [
+    [
+      "BOE-A-1972-927",
+      "title10",
+      "art-39",
+      "Art. 39."
+    ],
+    [
+      "BOE-A-1972-927",
+      "title11",
+      "art-44",
+      "Art. 44."
     ]
   ]
 };

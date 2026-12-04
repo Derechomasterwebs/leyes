@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2008-4144 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2008-4144"] = {
+  "idBoe": "BOE-A-2008-4144",
+  "titulo": "Real Decreto 326/2008, de 29 de febrero, por el que se establece la retribución de la actividad de transporte de gas natural para instalaciones con puesta en servicio a partir del 1 de enero de 2008.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20080229",
+  "fechaPublicacion": "20080304",
+  "fechaVigencia": "20080305",
+  "fechaActualizacionBoe": "20261028T085259Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2008/02/29/326",
+  "actualizadoLocal": "2026-12-04",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-4144/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Instalaciones de transporte incluidas en el régimen retributivo.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-4144/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Retribución de las actividades de transporte para instalaciones con puesta en servicio a partir del 1 de enero de 2008.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-4144/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Reconocimiento de inversiones.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-4144/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Inclusión de nuevas instalaciones de transporte en el régimen retributivo.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-4144/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Cómputo y cobro de la retribución.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-4144/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

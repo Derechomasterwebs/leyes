@@ -1,0 +1,12 @@
+// Fragmento de índice invertido (rm).
+window.BOE_SEARCH_SHARDS = window.BOE_SEARCH_SHARDS || {};
+window.BOE_SEARCH_SHARDS["rm"] = {
+  "rmpea": [
+    [
+      "BOE-A-2020-17279",
+      "title3",
+      "art-22",
+      "Artículo 22. Retribución por mejoras de productividad."
+    ]
+  ]
+};

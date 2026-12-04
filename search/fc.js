@@ -87,6 +87,12 @@ window.BOE_SEARCH_SHARDS["fc"] = {
       "title5",
       "art-61",
       "Artículo 61. Subvenciones para proyectos de inversión p"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title6",
+      "art-78",
+      "Artículo 78. El Fondo de restauración ecológica y resil"
     ]
   ],
   "fcr": [
@@ -217,6 +223,12 @@ window.BOE_SEARCH_SHARDS["fc"] = {
       "title4",
       "art-99",
       "Artículo 99."
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title5",
+      "art-30",
+      "Artículo 30. Ayuda extraordinaria y temporal para sufra"
     ]
   ],
   "fcfinvigencia": [

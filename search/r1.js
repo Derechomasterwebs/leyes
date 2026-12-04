@@ -22,5 +22,13 @@ window.BOE_SEARCH_SHARDS["r1"] = {
       "art-93",
       "Artículo 93. Cuota íntegra."
     ]
+  ],
+  "r1c1": [
+    [
+      "BOE-A-1987-12636",
+      "title4",
+      "art-31",
+      "Artículo 31. Cálculo de pensiones."
+    ]
   ]
 };

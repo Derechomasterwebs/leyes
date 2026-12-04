@@ -28,5 +28,13 @@ window.BOE_SEARCH_SHARDS["oa"] = {
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
+  ],
+  "oamr": [
+    [
+      "BOE-A-2024-5482",
+      "title1",
+      "art-8",
+      "Artículo 8. Secretaría General Técnica."
+    ]
   ]
 };

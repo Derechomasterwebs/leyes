@@ -36,5 +36,21 @@ window.BOE_SEARCH_SHARDS["cs"] = {
       "art-20",
       "Artículo 20. Costes subvencionables e importe máximo de"
     ]
+  ],
+  "csirt": [
+    [
+      "BOE-A-2022-7191",
+      "title4",
+      "art-33",
+      "Artículo 33. Capacidad de respuesta a incidentes de seg"
+    ]
+  ],
+  "csv": [
+    [
+      "BOE-A-2024-24840",
+      "title2",
+      "art-10",
+      "Artículo 10. Formalización y presentación de solicitude"
+    ]
   ]
 };

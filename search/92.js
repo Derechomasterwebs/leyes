@@ -25,6 +25,12 @@ window.BOE_SEARCH_SHARDS["92"] = {
       "title1",
       "art-17",
       "Artículo 17. Aprobación de una línea de avales para la "
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title3",
+      "art-29",
+      "Artículo 29. Aprobación de una línea de avales para la "
     ]
   ],
   "923m": [
@@ -33,6 +39,18 @@ window.BOE_SEARCH_SHARDS["92"] = {
       "title1",
       "art-10",
       "Artículo 10. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas de apoyo a la industria gas intensi"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title2",
+      "art-25",
+      "Artículo 25. Línea de ayudas directas a empresas y prof"
     ]
   ],
   "923p": [
@@ -55,6 +73,14 @@ window.BOE_SEARCH_SHARDS["92"] = {
       "title2",
       "art-25",
       "Artículo 25. Suplementos de crédito en el presupuesto d"
+    ]
+  ],
+  "923a": [
+    [
+      "BOE-A-2003-20254",
+      "title3",
+      "art-30",
+      "Artículo 30. Régimen de disponibilidad de los bienes y "
     ]
   ]
 };

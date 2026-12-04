@@ -313,6 +313,18 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title3",
       "art-98",
       "Artículo 98. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2015-10439",
+      "title4",
+      "art-46",
+      "Artículo 46. Travesías."
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title4",
+      "art-62",
+      "Artículo 62. Propagación de Especies Silvestres Amenaza"
     ]
   ],
   "jazz": [
@@ -379,6 +391,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title3",
       "articulo-quince",
       "Artículo quince"
+    ],
+    [
+      "BOE-A-2007-21490",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "jardineria": [
@@ -563,6 +581,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title5",
       "art-61",
       "Artículo 61. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2026-20265",
+      "title5",
+      "art-35",
+      "Artículo 35. Ayudas a los servicios de transporte marít"
     ]
   ],
   "japonicus": [
@@ -649,6 +673,14 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title2",
       "art-8",
       "Artículo 8. Medidas para favorecer el acceso al agua de"
+    ]
+  ],
+  "jarama": [
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-41",
+      "Artículo 41. Supresión de títulos nobiliarios."
     ]
   ]
 };

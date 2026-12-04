@@ -2,6 +2,8 @@ User-agent: *
 Allow: /
 Allow: /l/
 Allow: /llms.txt
+Allow: /openapi.json
+Disallow: /api/
 Disallow: /scripts/
 Disallow: /search/
 Disallow: /leyes/*.md
@@ -10,4 +12,4 @@ Disallow: /leyes/*.js
 Disallow: /leyes/*/*.js
 Disallow: /l/*/completa
 
-Sitemap: /sitemap.xml
+Sitemap: https://bcloud.es.eu.org/sitemap.xml

@@ -13,6 +13,12 @@ window.BOE_SEARCH_SHARDS["23"] = {
       "title2",
       "art-20",
       "Artículo 20. Suplemento de crédito en el presupuesto de"
+    ],
+    [
+      "BOE-A-2022-4972",
+      "title4",
+      "art-51",
+      "Artículo 51. Suplemento de crédito en el presupuesto de"
     ]
   ],
   "231a": [

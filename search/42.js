@@ -19,6 +19,12 @@ window.BOE_SEARCH_SHARDS["42"] = {
       "title1",
       "art-8",
       "Artículo 8. Asignación extraordinaria de capacidad anua"
+    ],
+    [
+      "BOE-A-2022-17040",
+      "title1",
+      "art-4",
+      "Artículo 4. Refuerzo presupuestario para el Bono Social"
     ]
   ],
   "422b": [

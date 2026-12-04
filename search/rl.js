@@ -61,6 +61,12 @@ window.BOE_SEARCH_SHARDS["rl"] = {
       "title1",
       "art-6",
       "Artículo 6. Flexibilización de contratos de suministro "
+    ],
+    [
+      "BOE-A-2022-17040",
+      "title1",
+      "art-2",
+      "Artículo 2. Nueva tarifa de último recurso de gas natur"
     ]
   ],
   "rlan": [
@@ -99,6 +105,14 @@ window.BOE_SEARCH_SHARDS["rl"] = {
       "title5",
       "art-91",
       "Artículo 91. Condiciones asociadas a los títulos habili"
+    ]
+  ],
+  "rl8": [
+    [
+      "BOE-A-2022-17040",
+      "title1",
+      "art-2",
+      "Artículo 2. Nueva tarifa de último recurso de gas natur"
     ]
   ]
 };

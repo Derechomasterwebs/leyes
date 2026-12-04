@@ -8,5 +8,21 @@ window.BOE_SEARCH_SHARDS["ct"] = {
       "art-12",
       "Artículo 12. Resolución de conflictos."
     ]
+  ],
+  "cts": [
+    [
+      "BOE-A-2022-17040",
+      "title1",
+      "art-2",
+      "Artículo 2. Nueva tarifa de último recurso de gas natur"
+    ]
+  ],
+  "ct0": [
+    [
+      "BOE-A-2020-17279",
+      "title4",
+      "art-36",
+      "Artículo 36. Multiplicadores aplicables a contratos de "
+    ]
   ]
 };

@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2019-315 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2019-315"] = {
+  "idBoe": "BOE-A-2019-315",
+  "titulo": "Real Decreto-ley 1/2019, de 11 de enero, de medidas urgentes para adecuar las competencias de la Comisión Nacional de los Mercados y la Competencia a las exigencias derivadas del derecho comunitario en relación a las Directivas 2009/72/CE y 2009/73/CE del Parlamento Europeo y del Consejo, de 13 de julio de 2009, sobre normas comunes para el mercado interior de la electricidad y del gas natural.",
+  "rango": "Real Decreto-ley",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20190111",
+  "fechaPublicacion": "20190112",
+  "fechaVigencia": "20190113",
+  "fechaActualizacionBoe": "20261103T085153Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rdl/2019/01/11/1",
+  "actualizadoLocal": "2026-12-04",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 2,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Orientaciones de política energética.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2019-315/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TÍTULO I — Orientaciones de política energética y mecanismos de cooperación",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Comisión de Cooperación entre el Ministerio para la Transición Ecológica y la Comisión Nacional de los Mercados y la Competencia.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2019-315/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TÍTULO I — Orientaciones de política energética y mecanismos de cooperación",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Modificación de la Ley 3/2013, de 4 de junio, de creación de la Comisión Nacional de los Mercados y la Competencia.",
+      "bloque": "title2",
+      "archivo": "leyes/BOE-A-2019-315/title2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TÍTULO II — Funciones de la Comisión Nacional de los Mercados y la Competencia",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Modificación de la Ley 24/2013, de 26 de diciembre, del Sector Eléctrico.",
+      "bloque": "title2",
+      "archivo": "leyes/BOE-A-2019-315/title2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TÍTULO II — Funciones de la Comisión Nacional de los Mercados y la Competencia",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Modificación de la Ley 34/1998, de 7 de octubre, del sector de hidrocarburos.",
+      "bloque": "title2",
+      "archivo": "leyes/BOE-A-2019-315/title2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TÍTULO II — Funciones de la Comisión Nacional de los Mercados y la Competencia",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Modificación de la Ley 18/2014, de 15 de octubre, de aprobación de medidas urgentes para el crecimiento, la competitividad y la eficiencia.",
+      "bloque": "title2",
+      "archivo": "leyes/BOE-A-2019-315/title2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TÍTULO II — Funciones de la Comisión Nacional de los Mercados y la Competencia",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

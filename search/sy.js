@@ -38,5 +38,13 @@ window.BOE_SEARCH_SHARDS["sy"] = {
       "art-68",
       "Artículo 68. Modificación de la Ley 22/1973, de 21 de j"
     ]
+  ],
+  "symbols": [
+    [
+      "BOE-A-2024-24840",
+      "title2",
+      "art-17",
+      "Artículo 17. Publicidad."
+    ]
   ]
 };

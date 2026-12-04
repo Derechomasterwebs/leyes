@@ -1,0 +1,287 @@
+<!-- ART:art-1 -->
+# Artículo 1. Objeto.
+
+En cumplimiento de lo que establece el artículo 7 de la Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y la Biodiversidad, este real decreto tiene por objeto determinar la composición y las funciones de la Comisión Estatal para el Patrimonio Natural y la Biodiversidad, como órgano consultivo y de cooperación entre la Administración General del Estado y las comunidades autónomas y Ciudades de Ceuta y Melilla y establecer las normas que regulan su funcionamiento.
+
+<!-- ART:art-2 -->
+# Artículo 2. Funciones.
+
+Las funciones de la Comisión Estatal para el Patrimonio Natural y la Biodiversidad son las siguientes:
+
+A. Funciones de carácter general.
+
+1. Impulsar la cooperación entre la Administración General del Estado y las comunidades autónomas y Ciudades de Ceuta y Melilla para la elaboración de normas, planes y programas, y la realización de actuaciones para la protección, conservación, restauración y mejora del patrimonio natural y la biodiversidad, incluyendo la política forestal.
+
+2. Impulsar la cooperación entre la Administración General del Estado y las comunidades autónomas y Ciudades de Ceuta y Melilla para la elaboración y actualización del Inventario español del Patrimonio Natural y de la Biodiversidad y del Sistema de Indicadores diseñado para expresar de forma sintética sus resultados.
+
+3. Preparar la participación española en organismos, conferencias y reuniones internacionales relacionadas con la conservación del patrimonio natural y la biodiversidad y contribuir al cumplimiento de las obligaciones derivadas de los mismos.
+
+4. Contribuir al desarrollo de programas internacionales relacionados con la conservación del patrimonio natural y la biodiversidad derivados de los acuerdos y convenios en los que España sea parte.
+
+5. Examinar las propuestas que sus Comités especializados les presenten.
+
+6. Proponer la creación, modificación y supresión de los Comités especializados que considere necesarios para el desarrollo de sus funciones.
+
+7. Aprobar sus propias normas de funcionamiento.
+
+B. Funciones específicas atribuidas por distintos artículos de la Ley 42/2007, de 13 de diciembre.
+
+8. Conocer, antes de su publicación, el informe anual sobre el estado del Patrimonio natural y de la Biodiversidad elaborado por el Ministerio de Medio Ambiente y Medio Rural y Marino. (Artículo 11).
+
+9. Participar en la elaboración del Plan Estratégico Estatal del Patrimonio Natural y la Biodiversidad y elevarlo para su aprobación a la Conferencia Sectorial de Medio Ambiente. (Artículo 13.1).
+
+10. Proponer al Ministerio de Medio Ambiente, y Medio Rural y Marino la inclusión o exclusión de hábitats en el Catálogo Español de Hábitats en Peligro de Desaparición, cuya conservación o, en su caso, restauración exijan medidas específicas de protección y conservación. (Artículo 24.2).
+
+11. Proponer para su aprobación a la Conferencia Sectorial de Medio Ambiente las estrategias de conservación y restauración de los hábitats en peligro de desaparición. (Artículo 26).
+
+12. Proponer al Ministerio de Medio Ambiente, y Medio Rural y Marino la inclusión, cambio de categoría o exclusión de un taxón o población del Listado de especies silvestres en régimen de protección especial. (Artículo 53.2).
+
+13. Proponer al Ministerio de Medio Ambiente la catalogación, descatalogación o cambio de categoría de un taxón o población en el Catálogo Español de Especies Amenazadas. (Artículo 55.2).
+
+14. Proponer para su aprobación a la Conferencia Sectorial de Medio Ambiente las estrategias de conservación de especies amenazadas. (Artículo 57).
+
+15. Impulsar el desarrollo de programas de cría o propagación fuera de su habitat natural de especies incluidas en el Catálogo Español de Especies Amenazadas, y acordar la designación y condiciones de referencia de los respectivos centros de conservación ex situ. (Artículo 59)
+
+16. Promover la existencia de una red de bancos de material biológico y genético. (Artículo 60).
+
+17. Conocer los programas de reintroducción de taxones extinguidos en el caso de especies susceptibles de extenderse por el territorio de varias comunidades autónomas. (Artículo 52.4).
+
+18. Establecer los mecanismos necesarios para garantizar, en el caso de autorizaciones excepcionales otorgadas en virtud del artículo 58.1 e) de la Ley 42/2007, que el nivel máximo nacional de capturas se ajusta al concepto de «pequeñas cantidades». (Artículo 58.2).
+
+19. Proponer al Ministerio de Medio Ambiente, y Medio Rural y Marino la inclusión o exclusión de especies en el Catálogo Español de Especies Exóticas Invasoras. (Artículo 61.2).
+
+20. Proponer para su aprobación a la Conferencia Sectorial de Medio Ambiente las estrategias de gestión, control y posible erradicación de las especies exóticas invasoras. (Artículo 61.5).
+
+21. Elaborar informes que puedan ser utilizados por las comunidades autónomas para la determinación de moratorias temporales o prohibiciones especiales en relación con las especies objeto de caza o pesca, cuando existan razones de orden biológico o sanitario que así lo aconsejen. [Artículo 62.3 d)].
+
+C. Funciones específicas atribuidas por la Ley 43/2003, de 21 de noviembre, de Montes.
+
+22. Asistir a la Conferencia Sectorial en la coordinación entre la Administración General del Estado y las comunidades autónomas para la preparación, estudio y desarrollo de las cuestiones propias de la política forestal española. (Artículo 10.1).
+
+23. Proponer al Ministerio de Medio Ambiente, y Medio Rural y Marino la inclusión de operaciones estadísticas en la Estadística forestal española. (Artículo 28.1).
+
+24. Informar la Estrategia Forestal española y proponer su revisión. (Artículo 29.2).
+
+25. Informar el Plan Forestal español y proponer su revisión. (Artículo 30.2).
+
+26. Informar las directrices básicas comunes para la ordenación y el aprovechamiento de los montes. (Artículo 32.2).
+
+27. Proponer directrices comunes para la formación, preparación y equipamiento del personal y para la normalización de los medios materiales en la lucha contra los incendios forestales. (Artículo 46.1)
+
+<!-- ART:art-3 -->
+# Artículo 3. Composición.
+
+La Comisión Estatal para el Patrimonio Natural y la Biodiversidad estará integrada por un representante del Ministerio de Asuntos Exteriores y Cooperación, un representante de cada comunidad autónoma y de las Ciudades de Ceuta y de Melilla, y por el Director General de Medio Natural y Política Forestal, del Ministerio de Medio Ambiente, y Medio Rural y Marino, que ejercerá su presidencia.
+
+<!-- ART:art-4 -->
+# Artículo 4. Secretaría de la Comisión.
+
+La secretaría de la Comisión será desempeñada por un funcionario de la Dirección General de Medio Natural y Política Forestal.
+
+<!-- ART:art-5 -->
+# Artículo 5. Comités especializados.
+
+1. Adscritos a la Comisión Estatal para el Patrimonio Natural y la Biodiversidad funcionarán los siguientes Comités especializados:
+
+a) Comité de Espacios Naturales Protegidos, que tendrá por finalidad favorecer la cooperación entre los órganos de representación y gestión de los diferentes espacios naturales protegidos.
+
+b) Comité de Humedales, que coordinará las actuaciones en materia de conservación de estos ecosistemas.
+
+c) Comité de Flora y Fauna Silvestres, que coordinará todas las actuaciones en esta materia y, en particular, las derivadas del cumplimiento de convenios internacionales y de la normativa comunitaria.
+
+d) Comité Forestal Español que se encargará de la preparación y estudio de las cuestiones propias de la política forestal española.
+
+e) Comité para la mejora y conservación de recursos genéticos forestales, que tendrá como finalidad llevar a cabo la necesaria coordinación para el desarrollo, ejecución y seguimiento de la conservación y el uso de los recursos genéticos forestales, la determinación de las regiones de procedencia de los materiales forestales de reproducción, la autorización de los materiales de base y el mantenimiento del Registro y el Catálogo Nacional de Materiales de Base.
+
+f) Comité de Lucha contra los Incendios Forestales, que tratará la coordinación de los medios de auxilio, de comunicación y aéreos en las operaciones de prevención contra dichos incendios y de extinción de los mismos, sin perjuicio de las competencias que corresponden a las comunidades autónomas y a las ciudades de Ceuta y de Melilla.
+
+g) Comité del Inventario Español del Patrimonio Natural y de la Biodiversidad, que tendrá como finalidad la coordinación entre administraciones para, entre otras actuaciones, establecer los procedimientos para el desarrollo y funcionamiento del Inventario, especialmente las normas técnicas que regularán cada componente así como analizar técnicamente y elevar a la Comisión Estatal para el Patrimonio Natural y la Biodiversidad las propuestas sobre las materias que temáticamente le correspondan.
+
+h) Comité sobre acceso y utilización de los recursos genéticos y conocimientos tradicionales asociados a los recursos genéticos en España, que se encargará de la cooperación y colaboración entre las administraciones públicas competentes para la aplicación y seguimiento del Real Decreto 124/2017, de 24 de febrero, relativo al acceso a los recursos genéticos procedentes de taxones silvestres y al control de la utilización.
+
+i) Comité de Lucha contra la Desertificación, que se encargará de la cooperación, la consulta y la colaboración entre las administraciones públicas para la aplicación coherente en el territorio nacional de las políticas de lucha contra la desertificación y la degradación de las tierras, así como del intercambio de buenas prácticas en la implementación de políticas y acciones sobre estas materias.
+
+j) Comité de Vías Pecuarias: que coordinará las cuestiones en materia de vías pecuarias, con especial atención a las incluidas en la Red Nacional de Vías Pecuarias.
+
+2. Los Comités especializados analizarán técnicamente y elevarán a la Comisión Estatal propuestas de acuerdo sobre las materias que temáticamente les correspondan o les sean específicamente asignadas por aquélla.
+
+3. Cada uno de los Comités especializados estará compuesto por una persona representante de cada comunidad autónoma y de las ciudades de Ceuta y de Melilla, y al menos una persona representante del Ministerio para la Transición Ecológica y el Reto Demográfico, designada por la persona titular de la Dirección General de Biodiversidad, Bosques y Desertificación, que ejercerá su Presidencia.
+
+No obstante, deberá atenderse a las excepciones y particularidades en la composición de los siguientes comités:
+
+a) Del Comité para la mejora y conservación de recursos genéticos forestales formarán parte, además de los representantes a los que se hace referencia en el primer párrafo de este apartado, un segundo representante del Ministerio para la Transición Ecológica y el Reto Demográfico, en cuestiones de flora silvestre protegida, designado por la persona titular de la Dirección General de Biodiversidad, Bosques y Desertificación, un representante del Ministerio de Ciencia e Innovación y un representante del Ministerio de Agricultura, Pesca y Alimentación.
+
+b) Del Comité de Lucha contra los Incendios Forestales formarán parte, además de los representantes a los que se hace referencia en el primer párrafo de este apartado, un representante de la Dirección General de Protección Civil y Emergencias, un representante del SEPRONA de la Guardia Civil, por el Ministerio del Interior, un representante del 43 Grupo de Fuerzas Aéreas del Ejército del Aire y un representante de la UME, por el Ministerio de Defensa, un representante de la Agencia Estatal de Seguridad Aérea, por el Ministerio de Transportes, Movilidad y Agenda Urbana y un representante de la Agencia Estatal de Meteorología, por el Ministerio para la Transición Ecológica y el Reto Demográfico.
+
+c) Del Comité del Inventario Español del Patrimonio Natural y de la Biodiversidad formarán parte los representantes determinados en el Real Decreto 556/2011, de 20 de abril, para el desarrollo del Inventario Español del Patrimonio Natural y la Biodiversidad, que serán designados como queda explicitado en dicho texto normativo.
+
+d) Del Comité sobre acceso y utilización de los recursos genéticos y conocimientos tradicionales asociados a los recursos genéticos en España formarán parte los representantes determinados por el Real Decreto 124/2017, de 24 de febrero, relativo al acceso a los recursos genéticos procedentes de taxones silvestres y al control de la utilización.
+
+e) Del Comité de Lucha contra la Desertificación formarán parte, además de los representantes a los que se hace referencia en el primer párrafo de este apartado, tres representantes adicionales del Ministerio para la Transición Ecológica y el Reto Demográfico, procedentes de la Dirección General del Agua, la Dirección General de Políticas contra la Despoblación y la Oficina Española de Cambio Climático; tres representantes del Ministerio de Agricultura, Pesca y Alimentación, procedentes de la Dirección General de Desarrollo Rural, Innovación y Formación Agroalimentaria la Dirección General de Producciones y Mercados Agrarios y la Subdirección General de Planificación de Políticas Agrarias; y un representante del Ministerio de Vivienda y Agenda Urbana.
+
+f) Del Comité de Vías Pecuarias formarán parte, además de los representantes a los que se hace referencia en el primer párrafo de este apartado, dos representantes del Ministerio de Agricultura, Pesca y Alimentación, entre funcionarios de carrera del subgrupo A1 de nivel 26 o superior.
+
+4. La Secretaría de los Comités especializados será desempeñada por un funcionario del Ministerio de Medio Ambiente y Medio Rural y Marino, designado por el Director General de Medio Natural y Política Forestal.
+
+5. El Presidente del Consejo Estatal para el Patrimonio Natural y la Biodiversidad, regulado en el Real Decreto 948/2009, de 5 de junio, procederá a solicitud del Presidente de la Comisión a la designación de aquellos representantes invitados a participar en los comités especializados.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2026-11-18 — en vigor desde 2025-03-13 | redacción BOE-A-2025-4822 | Se añaden las letras i) al apartado 1 y e) al apartado 3 por el art. 1 del Real Decreto 105/2025, de 18 de febrero. Ref. BOE-A-2025-4822)
+
+# Artículo 5. Comités especializados.
+
+1. Adscritos a la Comisión Estatal para el Patrimonio Natural y la Biodiversidad funcionarán los siguientes Comités especializados:
+
+a) Comité de Espacios Naturales Protegidos, que tendrá por finalidad favorecer la cooperación entre los órganos de representación y gestión de los diferentes espacios naturales protegidos.
+
+b) Comité de Humedales, que coordinará las actuaciones en materia de conservación de estos ecosistemas.
+
+c) Comité de Flora y Fauna Silvestres, que coordinará todas las actuaciones en esta materia y, en particular, las derivadas del cumplimiento de convenios internacionales y de la normativa comunitaria.
+
+d) Comité Forestal Español que se encargará de la preparación y estudio de las cuestiones propias de la política forestal española.
+
+e) Comité para la mejora y conservación de recursos genéticos forestales, que tendrá como finalidad llevar a cabo la necesaria coordinación para el desarrollo, ejecución y seguimiento de la conservación y el uso de los recursos genéticos forestales, la determinación de las regiones de procedencia de los materiales forestales de reproducción, la autorización de los materiales de base y el mantenimiento del Registro y el Catálogo Nacional de Materiales de Base.
+
+f) Comité de Lucha contra los Incendios Forestales, que tratará la coordinación de los medios de auxilio, de comunicación y aéreos en las operaciones de prevención contra dichos incendios y de extinción de los mismos, sin perjuicio de las competencias que corresponden a las comunidades autónomas y a las ciudades de Ceuta y de Melilla.
+
+g) Comité del Inventario Español del Patrimonio Natural y de la Biodiversidad, que tendrá como finalidad la coordinación entre administraciones para, entre otras actuaciones, establecer los procedimientos para el desarrollo y funcionamiento del Inventario, especialmente las normas técnicas que regularán cada componente así como analizar técnicamente y elevar a la Comisión Estatal para el Patrimonio Natural y la Biodiversidad las propuestas sobre las materias que temáticamente le correspondan.
+
+h) Comité sobre acceso y utilización de los recursos genéticos y conocimientos tradicionales asociados a los recursos genéticos en España, que se encargará de la cooperación y colaboración entre las administraciones públicas competentes para la aplicación y seguimiento del Real Decreto 124/2017, de 24 de febrero, relativo al acceso a los recursos genéticos procedentes de taxones silvestres y al control de la utilización.
+
+i) Comité de Lucha contra la Desertificación, que se encargará de la cooperación, la consulta y la colaboración entre las administraciones públicas para la aplicación coherente en el territorio nacional de las políticas de lucha contra la desertificación y la degradación de las tierras, así como del intercambio de buenas prácticas en la implementación de políticas y acciones sobre estas materias.
+
+2. Los Comités especializados analizarán técnicamente y elevarán a la Comisión Estatal propuestas de acuerdo sobre las materias que temáticamente les correspondan o les sean específicamente asignadas por aquélla.
+
+3. Cada uno de los Comités especializados estará compuesto por una persona representante de cada comunidad autónoma y de las ciudades de Ceuta y de Melilla, y al menos una persona representante del Ministerio para la Transición Ecológica y el Reto Demográfico, designada por la persona titular de la Dirección General de Biodiversidad, Bosques y Desertificación, que ejercerá su Presidencia.
+
+No obstante, deberá atenderse a las excepciones y particularidades en la composición de los siguientes comités:
+
+a) Del Comité para la mejora y conservación de recursos genéticos forestales formarán parte, además de los representantes a los que se hace referencia en el primer párrafo de este apartado, un segundo representante del Ministerio para la Transición Ecológica y el Reto Demográfico, en cuestiones de flora silvestre protegida, designado por la persona titular de la Dirección General de Biodiversidad, Bosques y Desertificación, un representante del Ministerio de Ciencia e Innovación y un representante del Ministerio de Agricultura, Pesca y Alimentación.
+
+b) Del Comité de Lucha contra los Incendios Forestales formarán parte, además de los representantes a los que se hace referencia en el primer párrafo de este apartado, un representante de la Dirección General de Protección Civil y Emergencias, un representante del SEPRONA de la Guardia Civil, por el Ministerio del Interior, un representante del 43 Grupo de Fuerzas Aéreas del Ejército del Aire y un representante de la UME, por el Ministerio de Defensa, un representante de la Agencia Estatal de Seguridad Aérea, por el Ministerio de Transportes, Movilidad y Agenda Urbana y un representante de la Agencia Estatal de Meteorología, por el Ministerio para la Transición Ecológica y el Reto Demográfico.
+
+c) Del Comité del Inventario Español del Patrimonio Natural y de la Biodiversidad formarán parte los representantes determinados en el Real Decreto 556/2011, de 20 de abril, para el desarrollo del Inventario Español del Patrimonio Natural y la Biodiversidad, que serán designados como queda explicitado en dicho texto normativo.
+
+d) Del Comité sobre acceso y utilización de los recursos genéticos y conocimientos tradicionales asociados a los recursos genéticos en España formarán parte los representantes determinados por el Real Decreto 124/2017, de 24 de febrero, relativo al acceso a los recursos genéticos procedentes de taxones silvestres y al control de la utilización.
+
+e) Del Comité de Lucha contra la Desertificación formarán parte, además de los representantes a los que se hace referencia en el primer párrafo de este apartado, tres representantes adicionales del Ministerio para la Transición Ecológica y el Reto Demográfico, procedentes de la Dirección General del Agua, la Dirección General de Políticas contra la Despoblación y la Oficina Española de Cambio Climático; tres representantes del Ministerio de Agricultura, Pesca y Alimentación, procedentes de la Dirección General de Desarrollo Rural, Innovación y Formación Agroalimentaria la Dirección General de Producciones y Mercados Agrarios y la Subdirección General de Planificación de Políticas Agrarias; y un representante del Ministerio de Vivienda y Agenda Urbana.
+
+4. La Secretaría de los Comités especializados será desempeñada por un funcionario del Ministerio de Medio Ambiente y Medio Rural y Marino, designado por el Director General de Medio Natural y Política Forestal.
+
+5. El Presidente del Consejo Estatal para el Patrimonio Natural y la Biodiversidad, regulado en el Real Decreto 948/2009, de 5 de junio, procederá a solicitud del Presidente de la Comisión a la designación de aquellos representantes invitados a participar en los comités especializados.
+
+---
+
+### Anterior (vigente hasta el 2025-03-13 — en vigor desde 2022-03-30 | redacción BOE-A-2022-3717 | Se modifican los apartados 1 y 3 por la disposición final 1 del Real Decreto 159/2022, de 1 de marzo. Ref. BOE-A-2022-3717#df)
+
+# Artículo 5. Comités especializados.
+
+1. Adscritos a la Comisión Estatal para el Patrimonio Natural y la Biodiversidad funcionarán los siguientes Comités especializados:
+
+a) Comité de Espacios Naturales Protegidos, que tendrá por finalidad favorecer la cooperación entre los órganos de representación y gestión de los diferentes espacios naturales protegidos.
+
+b) Comité de Humedales, que coordinará las actuaciones en materia de conservación de estos ecosistemas.
+
+c) Comité de Flora y Fauna Silvestres, que coordinará todas las actuaciones en esta materia y, en particular, las derivadas del cumplimiento de convenios internacionales y de la normativa comunitaria.
+
+d) Comité Forestal Español que se encargará de la preparación y estudio de las cuestiones propias de la política forestal española.
+
+e) Comité para la mejora y conservación de recursos genéticos forestales, que tendrá como finalidad llevar a cabo la necesaria coordinación para el desarrollo, ejecución y seguimiento de la conservación y el uso de los recursos genéticos forestales, la determinación de las regiones de procedencia de los materiales forestales de reproducción, la autorización de los materiales de base y el mantenimiento del Registro y el Catálogo Nacional de Materiales de Base.
+
+f) Comité de Lucha contra los Incendios Forestales, que tratará la coordinación de los medios de auxilio, de comunicación y aéreos en las operaciones de prevención contra dichos incendios y de extinción de los mismos, sin perjuicio de las competencias que corresponden a las comunidades autónomas y a las ciudades de Ceuta y de Melilla.
+
+g) Comité del Inventario Español del Patrimonio Natural y de la Biodiversidad, que tendrá como finalidad la coordinación entre administraciones para, entre otras actuaciones, establecer los procedimientos para el desarrollo y funcionamiento del Inventario, especialmente las normas técnicas que regularán cada componente así como analizar técnicamente y elevar a la Comisión Estatal para el Patrimonio Natural y la Biodiversidad las propuestas sobre las materias que temáticamente le correspondan.
+
+h) Comité sobre acceso y utilización de los recursos genéticos y conocimientos tradicionales asociados a los recursos genéticos en España, que se encargará de la cooperación y colaboración entre las administraciones públicas competentes para la aplicación y seguimiento del Real Decreto 124/2017, de 24 de febrero, relativo al acceso a los recursos genéticos procedentes de taxones silvestres y al control de la utilización.
+
+2. Los Comités especializados analizarán técnicamente y elevarán a la Comisión Estatal propuestas de acuerdo sobre las materias que temáticamente les correspondan o les sean específicamente asignadas por aquélla.
+
+3. Cada uno de los Comités especializados estará compuesto por una persona representante de cada comunidad autónoma y de las ciudades de Ceuta y de Melilla, y al menos una persona representante del Ministerio para la Transición Ecológica y el Reto Demográfico, designada por la persona titular de la Dirección General de Biodiversidad, Bosques y Desertificación, que ejercerá su Presidencia.
+
+No obstante, deberá atenderse a las excepciones y particularidades en la composición de los siguientes comités:
+
+a) Del Comité para la mejora y conservación de recursos genéticos forestales formarán parte, además de los representantes a los que se hace referencia en el primer párrafo de este apartado, un segundo representante del Ministerio para la Transición Ecológica y el Reto Demográfico, en cuestiones de flora silvestre protegida, designado por la persona titular de la Dirección General de Biodiversidad, Bosques y Desertificación, un representante del Ministerio de Ciencia e Innovación y un representante del Ministerio de Agricultura, Pesca y Alimentación.
+
+b) Del Comité de Lucha contra los Incendios Forestales formarán parte, además de los representantes a los que se hace referencia en el primer párrafo de este apartado, un representante de la Dirección General de Protección Civil y Emergencias, un representante del SEPRONA de la Guardia Civil, por el Ministerio del Interior, un representante del 43 Grupo de Fuerzas Aéreas del Ejército del Aire y un representante de la UME, por el Ministerio de Defensa, un representante de la Agencia Estatal de Seguridad Aérea, por el Ministerio de Transportes, Movilidad y Agenda Urbana y un representante de la Agencia Estatal de Meteorología, por el Ministerio para la Transición Ecológica y el Reto Demográfico.
+
+c) Del Comité del Inventario Español del Patrimonio Natural y de la Biodiversidad formarán parte los representantes determinados en el Real Decreto 556/2011, de 20 de abril, para el desarrollo del Inventario Español del Patrimonio Natural y la Biodiversidad, que serán designados como queda explicitado en dicho texto normativo.
+
+d) Del Comité sobre acceso y utilización de los recursos genéticos y conocimientos tradicionales asociados a los recursos genéticos en España formarán parte los representantes determinados por el Real Decreto 124/2017, de 24 de febrero, relativo al acceso a los recursos genéticos procedentes de taxones silvestres y al control de la utilización.
+
+4. La Secretaría de los Comités especializados será desempeñada por un funcionario del Ministerio de Medio Ambiente y Medio Rural y Marino, designado por el Director General de Medio Natural y Política Forestal.
+
+5. El Presidente del Consejo Estatal para el Patrimonio Natural y la Biodiversidad, regulado en el Real Decreto 948/2009, de 5 de junio, procederá a solicitud del Presidente de la Comisión a la designación de aquellos representantes invitados a participar en los comités especializados.
+
+---
+
+### Anterior (vigente hasta el 2022-03-30 — en vigor desde 2009-06-21 | redacción BOE-A-2009-10221 | Se añade el apartado 5 por la disposición adicional 1 del Real Decreto 948/2009, de 5 de junio. Ref. BOE-A-2009-10221)
+
+# Artículo 5. Comités especializados.
+
+1. Adscritos a la Comisión Estatal para el Patrimonio Natural y la Biodiversidad funcionarán los siguientes Comités especializados:(*)
+
+a) Comité de Espacios Naturales Protegidos, que tendrá por finalidad favorecer la cooperación entre los órganos de representación y gestión de los diferentes espacios naturales protegidos.
+
+b) Comité de Humedales, que coordinará las actuaciones en materia de conservación de estos ecosistemas.
+
+c) Comité de Flora y Fauna Silvestres, que coordinará todas las actuaciones en esta materia y, en particular, las derivadas del cumplimiento de convenios internacionales y de la normativa comunitaria.
+
+d) Comité Forestal Español que se encargará de la preparación y estudio de las cuestiones propias de la política forestal española.
+
+e) Comité para la mejora y conservación de recursos genéticos forestales, que tendrá como finalidad llevar a cabo la necesaria coordinación para el desarrollo, ejecución y seguimiento de la producción y comercialización de materiales forestales de reproducción.
+
+f) Comité de Lucha contra los Incendios Forestales, que tratará la coordinación de los medios de auxilio, de comunicación y aéreos en las operaciones de prevención contra dichos incendios y de extinción de los mismos, sin perjuicio de las competencias que corresponden a las comunidades autónomas y a las de Ciudades de Ceuta y de Melilla.
+
+2. Los Comités especializados analizarán técnicamente y elevarán a la Comisión Estatal propuestas de acuerdo sobre las materias que temáticamente les correspondan o les sean específicamente asignadas por aquélla.
+
+3. Cada uno de los Comités especializados estará compuesto por un representante de cada comunidad autónoma y de las Ciudades de Ceuta y de Melilla, y un representante del Ministerio de Medio Ambiente, y Medio Rural y Marino, designado por el Director General de Medio Natural y Política Forestal, que ejercerá su Presidencia. Del Comité de Flora y Fauna Silvestre formará parte, además, un representante del Ministerio de Asuntos Exteriores y Cooperación, un representante de la Secretaría General de Comercio Exterior, del Ministerio de Industria, Turismo y Comercio y del Comité para la mejora y conservación de recursos genéticos forestales, un representante del Ministerio de Ciencia e Innovación y del Comité de Lucha contra los Incendios Forestales, un representante de la Dirección General de Protección Civil y Emergencias.
+
+4. La Secretaría de los Comités especializados será desempeñada por un funcionario del Ministerio de Medio Ambiente y Medio Rural y Marino, designado por el Director General de Medio Natural y Política Forestal.
+
+5. El Presidente del Consejo Estatal para el Patrimonio Natural y la Biodiversidad, regulado en el Real Decreto 948/2009, de 5 de junio, procederá a solicitud del Presidente de la Comisión a la designación de aquellos representantes invitados a participar en los comités especializados.
+
+(*) Véase la disposición adicional primera del Real Decreto 556/2011, de 20 de abril, por la que se crea el Comité del Inventario Español del Patrimonio Natural y de la Biodiversidad, adscrito a la Comisión Estatal para el Patrimonio Natural y la Biodiversidad. Ref. BOE-A-2011-8228
+
+---
+
+### Anterior (vigente hasta el 2009-06-21 — en vigor desde 2008-09-13 | redacción BOE-A-2008-14855)
+
+# Artículo 5. Comités especializados.
+
+1. Adscritos a la Comisión Estatal para el Patrimonio Natural y la Biodiversidad funcionarán los siguientes Comités especializados:
+
+a) Comité de Espacios Naturales Protegidos, que tendrá por finalidad favorecer la cooperación entre los órganos de representación y gestión de los diferentes espacios naturales protegidos.
+
+b) Comité de Humedales, que coordinará las actuaciones en materia de conservación de estos ecosistemas.
+
+c) Comité de Flora y Fauna Silvestres, que coordinará todas las actuaciones en esta materia y, en particular, las derivadas del cumplimiento de convenios internacionales y de la normativa comunitaria.
+
+d) Comité Forestal Español que se encargará de la preparación y estudio de las cuestiones propias de la política forestal española.
+
+e) Comité para la mejora y conservación de recursos genéticos forestales, que tendrá como finalidad llevar a cabo la necesaria coordinación para el desarrollo, ejecución y seguimiento de la producción y comercialización de materiales forestales de reproducción.
+
+f) Comité de Lucha contra los Incendios Forestales, que tratará la coordinación de los medios de auxilio, de comunicación y aéreos en las operaciones de prevención contra dichos incendios y de extinción de los mismos, sin perjuicio de las competencias que corresponden a las comunidades autónomas y a las de Ciudades de Ceuta y de Melilla.
+
+2. Los Comités especializados analizarán técnicamente y elevarán a la Comisión Estatal propuestas de acuerdo sobre las materias que temáticamente les correspondan o les sean específicamente asignadas por aquélla.
+
+3. Cada uno de los Comités especializados estará compuesto por un representante de cada comunidad autónoma y de las Ciudades de Ceuta y de Melilla, y un representante del Ministerio de Medio Ambiente, y Medio Rural y Marino, designado por el Director General de Medio Natural y Política Forestal, que ejercerá su Presidencia. Del Comité de Flora y Fauna Silvestre formará parte, además, un representante del Ministerio de Asuntos Exteriores y Cooperación, un representante de la Secretaría General de Comercio Exterior, del Ministerio de Industria, Turismo y Comercio y del Comité para la mejora y conservación de recursos genéticos forestales, un representante del Ministerio de Ciencia e Innovación y del Comité de Lucha contra los Incendios Forestales, un representante de la Dirección General de Protección Civil y Emergencias.
+
+4. La Secretaría de los Comités especializados será desempeñada por un funcionario del Ministerio de Medio Ambiente y Medio Rural y Marino, designado por el Director General de Medio Natural y Política Forestal.
+
+<!-- ART:art-6 -->
+# Artículo 6. Régimen de funcionamiento.
+
+1. La Comisión Estatal para el Patrimonio Natural y la Biodiversidad establecerá sus propias normas de funcionamiento, en las que se determinará el régimen de adopción de acuerdos.
+
+2. Sin perjuicio de las peculiaridades previstas en este real decreto, tanto la Comisión como los comités especializados adscritos a la misma ajustarán su funcionamiento a lo dispuesto en el capítulo II del Título II de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común.
+
+3. La Comisión Estatal para el Patrimonio Natural y la Biodiversidad se reunirá, al menos, una vez al año.
+
+4. El Presidente convocará las reuniones de la Comisión y fijará el orden del día, a iniciativa propia o a solicitud de, al menos, la mitad más uno de los miembros. La convocatoria de las reuniones se efectuará con, al menos, quince días de antelación a su fecha de celebración, pudiendo reducirse dicho plazo, a juicio del Presidente, en caso de urgencia.
+
+5. Cuando el objeto de la reunión lo requiera, el Presidente, previa consulta a los miembros de la Comisión, convocará a expertos que la asistan en materias de su competencia.
+
+6. La Comisión Estatal para el Patrimonio Natural y la Biodiversidad podrá recabar de los órganos de las Administraciones Públicas y de las entidades de Derecho público vinculadas o dependientes de ellas, cuantos datos e informes considere necesarios para el mejor desarrollo de sus funciones.

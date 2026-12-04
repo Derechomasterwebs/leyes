@@ -46,5 +46,13 @@ window.BOE_SEARCH_SHARDS["sp"] = {
       "art-2",
       "Artículo 2. Definiciones."
     ]
+  ],
+  "spots": [
+    [
+      "BOE-A-2024-24840",
+      "title2",
+      "art-9",
+      "Artículo 9. Adhesión y acreditación de puntos de venta "
+    ]
   ]
 };

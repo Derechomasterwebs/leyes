@@ -275,6 +275,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title6",
       "art-69",
       "Artículo 69. Tasas."
+    ],
+    [
+      "BOE-A-2022-17099",
+      "title3",
+      "art-21",
+      "Artículo 21. Hallazgo casual de restos humanos."
     ]
   ],
   "azucares": [
@@ -385,6 +391,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title8",
       "art-40",
       "Artículo 40. Medidas especiales dirigidas al ámbito esc"
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "azul": [
@@ -585,6 +597,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title4",
       "art-12",
       "Artículo 12. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2004-15457",
+      "title1",
+      "art-10",
+      "Artículo 10. Contabilización de existencias mínimas de "
     ]
   ],
   "azulejos": [
@@ -629,6 +647,22 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title7",
       "art-74",
       "Artículo 74. Infracciones graves."
+    ]
+  ],
+  "azucareros": [
+    [
+      "BOE-A-2022-8121",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "azagadores": [
+    [
+      "BOE-A-1995-7241",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipos de vías pecuarias."
     ]
   ]
 };

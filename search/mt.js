@@ -49,6 +49,12 @@ window.BOE_SEARCH_SHARDS["mt"] = {
       "title4",
       "art-26",
       "Artículo 26. Revisión de la autorización ambiental inte"
+    ],
+    [
+      "BOE-A-2022-8121",
+      "title2",
+      "art-17",
+      "Artículo 17. Eficiencia energética en instalaciones de "
     ]
   ],
   "mtds": [

@@ -1,0 +1,118 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "API Estática de Legislación Española Consolidada (BOE)",
+    "version": "1.0.0",
+    "description": "API estática de solo lectura con legislación consolidada del BOE en JSON y Markdown agrupado por Títulos, con historial de redacciones anteriores."
+  },
+  "servers": [
+    {
+      "url": "https://bcloud.es.eu.org"
+    }
+  ],
+  "paths": {
+    "/api/v1/catalogo.json": {
+      "get": {
+        "operationId": "getCatalogo",
+        "summary": "Lista todas las normas consolidadas indexadas y sus metadatos.",
+        "responses": {
+          "200": {
+            "description": "Catálogo completo de normas.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/novedades.json": {
+      "get": {
+        "operationId": "getNovedades",
+        "summary": "Devuelve las novedades normativas de los últimos 30 días y vacatio legis.",
+        "responses": {
+          "200": {
+            "description": "Listado de novedades recientes.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/normas/{idBoe}.json": {
+      "get": {
+        "operationId": "getIndiceNorma",
+        "summary": "Devuelve la estructura por Títulos y artículos de una norma concreta.",
+        "parameters": [
+          {
+            "name": "idBoe",
+            "in": "path",
+            "required": true,
+            "description": "Identificador oficial BOE (ej. BOE-A-1889-4763).",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Índice estructurado de la norma.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/leyes/{idBoe}/{bloque}.md": {
+      "get": {
+        "operationId": "getBloqueMarkdown",
+        "summary": "Devuelve el texto consolidado en Markdown (con historial) de un Título/bloque.",
+        "parameters": [
+          {
+            "name": "idBoe",
+            "in": "path",
+            "required": true,
+            "description": "Identificador oficial BOE (ej. BOE-A-1889-4763).",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "bloque",
+            "in": "path",
+            "required": true,
+            "description": "Slug del bloque/Título (ej. title1, title2).",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Texto consolidado en formato Markdown.",
+            "content": {
+              "text/markdown": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
