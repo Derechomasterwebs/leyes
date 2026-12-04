@@ -33,6 +33,7 @@ jobs:
             . \
             ':(exclude)leyes/**' \
             ':(exclude)search/**' \
+            ':(exclude)l/**' \
             ':(exclude)BOE-*/**' \
             ':(exclude)sitemap.xml' \
             ':(exclude)robots.txt' \
@@ -44,6 +45,7 @@ jobs:
             . \
             ':(exclude)leyes/**' \
             ':(exclude)search/**' \
+            ':(exclude)l/**' \
             ':(exclude)BOE-*/**' \
             ':(exclude)sitemap.xml' \
             ':(exclude)robots.txt' \
@@ -66,7 +68,7 @@ jobs:
             - **Frontend (`index.html`, `404.html`, `styles.css`, `app.js`, `app-pwa.js`, `app-personalizer.js`, `sw.js`):** Visor jurídico, máquina del tiempo, buscador fragmentado y PWA offline selectiva.
             - **Automatización (`.github/workflows/`):** Workflows de sincronización, generación de iconos y releases.
 
-            > *Nota: Los archivos `codigo-juridico-core-*` excluyen las carpetas autogeneradas (`leyes/`, `search/`, `BOE-*/`, `sitemap.xml`, `robots.txt`, `llms.txt`).*
+            > *Nota: Los archivos `codigo-juridico-core-*` excluyen las carpetas y ficheros autogenerados (`leyes/`, `search/`, `l/`, `BOE-*/`, `sitemap.xml`, `robots.txt`, `llms.txt`).*
           files: |
             codigo-juridico-core-${{ inputs.version }}.zip
             codigo-juridico-core-${{ inputs.version }}.tar.gz
