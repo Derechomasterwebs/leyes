@@ -9,9 +9,10 @@
     tablon: null,
     loadedScripts: new Set(),
     activeObserver: null,
-    mdCache: new Map(),
-    caseDate: "", // "YYYY-MM-DD" o "" (vigente hoy)
-    ambitoFilter: "all", // "all" | "estatal" | "autonomico" | "europeo"
+    fileCache: new Map(),      // rutaArchivo -> texto crudo del titleN.md
+    parsedBlockCache: new Map(), // rutaArchivo -> Map<artSlug, rawArtMd>
+    caseDate: "",              // "YYYY-MM-DD" o "" (vigente hoy)
+    ambitoFilter: "all",       // "all" | "estatal" | "autonomico" | "europeo"
   };
 
   const CODIGOS_DESTACADOS = [
@@ -26,7 +27,7 @@
   ];
 
   // -------------------------------------------------------------------------
-  // Carga dinámica de scripts .js estáticos
+  // Carga dinámica de scripts y bloques Markdown agrupados (titleN.md)
   // -------------------------------------------------------------------------
 
   function loadScriptOnce(src) {
@@ -44,17 +45,51 @@
     });
   }
 
-  async function fetchArticuloMd(rutaRelativa) {
-    if (STATE.mdCache.has(rutaRelativa)) return STATE.mdCache.get(rutaRelativa);
-    try {
-      const r = await fetch(rutaRelativa);
-      const txt = await r.text();
-      if (txt === "__OFFLINE_NOT_CACHED__" || !r.ok) return "__OFFLINE_NOT_CACHED__";
-      STATE.mdCache.set(rutaRelativa, txt);
-      return txt;
-    } catch {
+  function parsearBloqueTitleMd(rawFileTxt) {
+    const map = new Map();
+    const rx = /^<!--\s*ART:([a-zA-Z0-9_-]+)\s*-->\s*$/gm;
+    const matches = [...rawFileTxt.matchAll(rx)];
+    if (!matches.length) return map;
+
+    for (let i = 0; i < matches.length; i++) {
+      const slug = matches[i][1];
+      const ini = matches[i].index + matches[i][0].length;
+      const fin = i + 1 < matches.length ? matches[i + 1].index : rawFileTxt.length;
+      map.set(slug, rawFileTxt.slice(ini, fin).trim());
+    }
+    return map;
+  }
+
+  async function fetchArticuloFromBloque(rutaArchivo, artSlug) {
+    if (!STATE.fileCache.has(rutaArchivo)) {
+      try {
+        const r = await fetch(rutaArchivo);
+        const txt = await r.text();
+        if (txt === "__OFFLINE_NOT_CACHED__" || !r.ok) {
+          STATE.fileCache.set(rutaArchivo, "__OFFLINE_NOT_CACHED__");
+        } else {
+          STATE.fileCache.set(rutaArchivo, txt);
+          const parsed = parsearBloqueTitleMd(txt);
+          if (parsed.size > 0) {
+            STATE.parsedBlockCache.set(rutaArchivo, parsed);
+          }
+        }
+      } catch {
+        STATE.fileCache.set(rutaArchivo, "__OFFLINE_NOT_CACHED__");
+      }
+    }
+
+    const cachedRaw = STATE.fileCache.get(rutaArchivo);
+    if (!cachedRaw || cachedRaw === "__OFFLINE_NOT_CACHED__") {
       return "__OFFLINE_NOT_CACHED__";
     }
+
+    const blockMap = STATE.parsedBlockCache.get(rutaArchivo);
+    if (blockMap) {
+      return blockMap.get(artSlug) || "";
+    }
+    // Fallback por compatibilidad si fuera un archivo individual art-*.md
+    return cachedRaw;
   }
 
   async function ensureCatalogo() {
@@ -110,7 +145,7 @@
   }
 
   // -------------------------------------------------------------------------
-  // Máquina del Tiempo: resolución de redacción vigente a fecha del caso
+  // Sistema claro de Fechas y Máquina del Tiempo
   // -------------------------------------------------------------------------
 
   function normalizarFechaIso(str) {
@@ -119,6 +154,13 @@
     if (/^\d{4}-\d{2}-\d{2}$/.test(clean)) return clean;
     if (/^\d{8}$/.test(clean)) return `${clean.slice(0, 4)}-${clean.slice(4, 6)}-${clean.slice(6, 8)}`;
     return "";
+  }
+
+  function formatearFechaHumana(iso) {
+    const norm = normalizarFechaIso(iso);
+    if (!norm) return "";
+    const [y, m, d] = norm.split("-");
+    return `${d}/${m}/${y}`;
   }
 
   function obtenerFechaDerogacionNorma(meta) {
@@ -146,7 +188,7 @@
       return {
         vigenteMd: "",
         historialPrevioMd: "",
-        etiquetaVigencia: `Norma publicada el ${fechaPubNormaIso} (posterior a la fecha del caso)`,
+        etiquetaVigencia: `Aún no publicada en ${formatearFechaHumana(caseDate)} (publicada el ${formatearFechaHumana(fechaPubNormaIso)})`,
         noExistiaEnFecha: true,
       };
     }
@@ -156,11 +198,13 @@
       : "";
 
     if (!cuerpoHist) {
-      const finNorma = fechaDerogNormaIso ? ` (vigente hasta ${fechaDerogNormaIso})` : " (vigente actualmente)";
+      const finNorma = fechaDerogNormaIso
+        ? `Vigente hasta ${formatearFechaHumana(fechaDerogNormaIso)}`
+        : "Vigente actualmente (redacción originaria)";
       return {
         vigenteMd: vigenteHoy,
         historialPrevioMd: "",
-        etiquetaVigencia: `Redacción originaria${finNorma}`,
+        etiquetaVigencia: finNorma,
         noExistiaEnFecha: false,
       };
     }
@@ -210,7 +254,7 @@
         return {
           vigenteMd: "",
           historialPrevioMd: "",
-          etiquetaVigencia: `Precepto aún no vigente en ${caseDate} (introducido el ${masAntigua.desde})`,
+          etiquetaVigencia: `Precepto no vigente en ${formatearFechaHumana(caseDate)} (introducido el ${formatearFechaHumana(masAntigua.desde)})`,
           noExistiaEnFecha: true,
         };
       }
@@ -224,8 +268,8 @@
       .join("\n\n---\n\n");
 
     const infoRango = elegida.hasta === "9999-12-31"
-      ? `Vigente desde ${elegida.desde} (vigente actualmente)`
-      : `Vigente hasta ${elegida.hasta} (en vigor desde ${elegida.desde})`;
+      ? `Vigente desde ${formatearFechaHumana(elegida.desde)} — Vigente actualmente`
+      : `Vigente hasta ${formatearFechaHumana(elegida.hasta)} (desde ${formatearFechaHumana(elegida.desde)})`;
 
     return {
       vigenteMd: elegida.body,
@@ -435,7 +479,7 @@
   }
 
   // -------------------------------------------------------------------------
-  // Enrutador (soporta /l/BOE-A-.../title1 y compatibilidad con /BOE-A-...)
+  // Enrutador
   // -------------------------------------------------------------------------
 
   function parseRoute() {
@@ -510,17 +554,17 @@
 
     if (STATE.caseDate) {
       if (derogada && fDerog && fDerog <= STATE.caseDate) {
-        return { texto: `Derogada desde ${fDerog}`, clase: "derogada" };
+        return { texto: `Derogada desde ${formatearFechaHumana(fDerog)}`, clase: "derogada" };
       }
       if (derogada && fDerog && STATE.caseDate < fDerog) {
-        return { texto: `Vigente hasta ${fDerog}`, clase: "vigente" };
+        return { texto: `Vigente hasta ${formatearFechaHumana(fDerog)}`, clase: "vigente" };
       }
-      return { texto: `Vigente en ${STATE.caseDate}`, clase: "vigente" };
+      return { texto: `Vigente en ${formatearFechaHumana(STATE.caseDate)}`, clase: "vigente" };
     }
 
     if (derogada) {
       return {
-        texto: fDerog ? `Derogada (${fDerog})` : "Derogada",
+        texto: fDerog ? `Derogada (${formatearFechaHumana(fDerog)})` : "Derogada",
         clase: "derogada",
       };
     }
@@ -550,8 +594,8 @@
       <a href="/tablon" class="toc-link" data-link>Tablón de cambios normativos</a>
       <div class="sidebar-section-title">Estado del índice</div>
       <p style="font-size:0.82rem;color:var(--text-muted);margin:6px 0;">
-        <strong>${total}</strong> normas indexadas en local.<br>
-        Actualizado: ${(cat.actualizado || "").slice(0, 10) || "pendiente"}
+        <strong>${total}</strong> normas indexadas.<br>
+        Actualizado: ${formatearFechaHumana((cat.actualizado || "").slice(0, 10)) || "pendiente"}
       </p>
     `;
 
@@ -659,6 +703,8 @@
     const estado = construirEtiquetaEstadoNorma(n);
     const isPwa = Boolean(window.LEX_PWA && window.LEX_PWA.isStandalone);
     const esFav = isPwa && window.LEX_PWA.isFavorite(n.idBoe);
+    const fPub = formatearFechaHumana(n.fechaPublicacion);
+    const fAct = formatearFechaHumana(n.fechaActualizacionBoe);
     return `
       <a href="/l/${n.idBoe}/title1" class="law-card" data-link>
         <div>
@@ -672,7 +718,7 @@
           <h3>${escapeHtml(n.titulo || n.idBoe)}</h3>
         </div>
         <div style="font-size:0.8rem;color:var(--text-muted);">
-          ${n.totalArticulos || 0} artículos · Pub: ${escapeHtml(normalizarFechaIso(n.fechaPublicacion) || "-")}
+          ${n.totalArticulos || 0} arts. · Pub: ${escapeHtml(fPub || "-")} · Act: ${escapeHtml(fAct || "-")}
         </div>
       </a>
     `;
@@ -784,6 +830,7 @@
 
     const isPwa = Boolean(window.LEX_PWA && window.LEX_PWA.isStandalone);
     const isFavInitial = isPwa && window.LEX_PWA.isFavorite(idBoe);
+    const fActHumana = formatearFechaHumana(indice.fechaActualizacionBoe);
 
     reader.innerHTML = `
       <header class="norma-header">
@@ -792,18 +839,19 @@
           ${indice.ambito ? `<span class="tag">${escapeHtml(indice.ambito)}</span>` : ""}
           ${indice.rango ? `<span class="tag">${escapeHtml(indice.rango)}</span>` : ""}
           <span class="tag ${estadoNorma.clase}">${escapeHtml(estadoNorma.texto)}</span>
-          ${fechaPubIso ? `<span class="tag">Publicada: ${escapeHtml(fechaPubIso)}</span>` : ""}
-          ${indice.proximaVigenciaBoe && !STATE.caseDate ? `<span class="tag vacatio">Vacatio legis: ${escapeHtml(indice.proximaVigenciaBoe)}</span>` : ""}
+          ${fechaPubIso ? `<span class="tag">Publicada: ${escapeHtml(formatearFechaHumana(fechaPubIso))}</span>` : ""}
+          ${fActHumana ? `<span class="tag">Últ. actualización BOE: ${escapeHtml(fActHumana)}</span>` : ""}
+          ${indice.proximaVigenciaBoe && !STATE.caseDate ? `<span class="tag vacatio">Vacatio legis: ${escapeHtml(formatearFechaHumana(indice.proximaVigenciaBoe))}</span>` : ""}
         </div>
         <h1 class="norma-title">${escapeHtml(indice.titulo)}</h1>
         ${noExistiaNormaEnFecha ? `
           <div style="padding:12px;border-radius:8px;background:var(--danger-soft);color:var(--danger);font-weight:600;margin-bottom:12px;">
-            ⚠️ Esta norma se publicó el ${escapeHtml(fechaPubIso)}, por lo que NO existía ni era aplicable en la fecha seleccionada del caso (${escapeHtml(STATE.caseDate)}).
+            ⚠️ Esta norma se publicó el ${escapeHtml(formatearFechaHumana(fechaPubIso))}, por lo que NO existía ni era aplicable en la fecha seleccionada del caso (${escapeHtml(formatearFechaHumana(STATE.caseDate))}).
           </div>
         ` : ""}
         ${yaDerogadaEnFecha ? `
           <div style="padding:12px;border-radius:8px;background:var(--danger-soft);color:var(--danger);font-weight:600;margin-bottom:12px;">
-            ⚠️ Esta norma fue derogada el ${escapeHtml(fechaDerogIso)}, por lo que ya NO estaba vigente en la fecha seleccionada del caso (${escapeHtml(STATE.caseDate)}).
+            ⚠️ Esta norma fue derogada el ${escapeHtml(formatearFechaHumana(fechaDerogIso))}, por lo que ya NO estaba vigente en la fecha seleccionada del caso (${escapeHtml(formatearFechaHumana(STATE.caseDate))}).
           </div>
         ` : ""}
         <div class="norma-toolbar">
@@ -856,7 +904,7 @@
 
       const slice = articulosVista.slice(renderedCount, targetEnd);
       const texts = await Promise.all(
-        slice.map((art) => fetchArticuloMd(art.archivo))
+        slice.map((art) => fetchArticuloFromBloque(art.archivo, art.id))
       );
 
       const frag = document.createDocumentFragment();
@@ -885,7 +933,7 @@
               <h2 class="articulo-titulo">${escapeHtml(art.titulo)}</h2>
             </div>
             <div class="articulo-body" style="font-family:var(--font-sans);font-size:0.9rem;color:var(--text-muted);">
-              📴 <strong>No disponible sin conexión.</strong> Esta norma no está guardada en tus favoritas offline. Pulsa <em>"☆ Guardar offline"</em> arriba cuando recuperes conexión para descargarla completa.
+              📴 <strong>No disponible sin conexión.</strong> Esta norma no está guardada en tus favoritas offline.
             </div>
           `;
           frag.appendChild(card);
@@ -926,7 +974,7 @@
           <div class="articulo-body">${cuerpoHtml}</div>
           ${versionResuelta.historialPrevioMd ? `
             <details class="historial-details">
-              <summary>📜 Ver redacciones anteriores ${STATE.caseDate ? `(previas a ${escapeHtml(STATE.caseDate)})` : "(Historial BOE)"}</summary>
+              <summary>📜 Ver redacciones anteriores ${STATE.caseDate ? `(previas a ${escapeHtml(formatearFechaHumana(STATE.caseDate))})` : "(Historial BOE)"}</summary>
               <div class="historial-content">${renderMarkdown(versionResuelta.historialPrevioMd)}</div>
             </details>
           ` : ""}
@@ -976,7 +1024,7 @@
         const text = (card.dataset.titulo + " " + rawVig).toLowerCase();
         const visible = (!hideDer || !isDer) && (!q || text.includes(q));
         card.style.display = visible ? "" : "none";
-        if (visible && rawVig && !rawVig.startsWith("Precepto aún no") && !rawVig.startsWith("Norma publicada")) {
+        if (visible && rawVig && !rawVig.startsWith("Precepto no vigente") && !rawVig.startsWith("Aún no publicada")) {
           card.querySelector(".articulo-body").innerHTML = renderMarkdown(rawVig, q ? [q] : initialTerms);
         }
       });
@@ -991,7 +1039,7 @@
         const artId = btnCopy.dataset.art;
         const card = document.getElementById(artId);
         const cuerpoLimpio = limpiarTextoPlanoParaCita(card.dataset.rawVigente);
-        const notaFecha = STATE.caseDate ? ` [Redacción vigente a ${STATE.caseDate}]` : "";
+        const notaFecha = STATE.caseDate ? ` [Redacción vigente a ${formatearFechaHumana(STATE.caseDate)}]` : "";
         const textoCita = `${card.dataset.titulo} — ${indice.titulo} (${idBoe})${notaFecha}:\n\n«${cuerpoLimpio}»`;
         navigator.clipboard.writeText(textoCita);
         if (window.LEX_PERSONALIZER) {
@@ -1089,12 +1137,12 @@
     reader.innerHTML = `
       <header class="norma-header">
         <h1 class="norma-title">Novedades Normativas (Últimos 30 días y Vacatio Legis)</h1>
-        <p style="margin:0;color:var(--text-muted);">Periodo: ${escapeHtml(nov.desde || "")} a ${escapeHtml(nov.hasta || "")} (${items.length} alertas)</p>
+        <p style="margin:0;color:var(--text-muted);">Periodo: ${escapeHtml(formatearFechaHumana(nov.desde))} a ${escapeHtml(formatearFechaHumana(nov.hasta))} (${items.length} alertas)</p>
       </header>
       ${items.length ? items.map((it) => `
         <article class="articulo-card">
           <div class="norma-meta-tags">
-            <span class="tag">${escapeHtml(it.fecha)}</span>
+            <span class="tag">${escapeHtml(formatearFechaHumana(it.fecha))}</span>
             <span class="tag ${it.tipo === "derogacion" ? "derogada" : "vigente"}">${escapeHtml(it.tipo.replace(/_/g, " "))}</span>
             <span class="tag">${escapeHtml(it.idBoe)}</span>
             ${it.ambito ? `<span class="tag">${escapeHtml(it.ambito)}</span>` : ""}
@@ -1128,7 +1176,7 @@
       ${entradas.length ? entradas.map((e) => `
         <article class="articulo-card">
           <div class="norma-meta-tags">
-            <span class="tag">${escapeHtml(e.fecha)}</span>
+            <span class="tag">${escapeHtml(formatearFechaHumana(e.fecha))}</span>
             <span class="tag ${e.estado === "Derogada" ? "derogada" : "vigente"}">${escapeHtml(e.estado)}</span>
             <span class="tag">${escapeHtml(e.idBoe)}</span>
             ${e.ambito ? `<span class="tag">${escapeHtml(e.ambito)}</span>` : ""}
@@ -1326,8 +1374,9 @@
   async function enriquecerConSnippets(refs, effectiveTerms, normasMap, containerEl) {
     const loteInicial = refs.slice(0, 12);
     await Promise.all(
-      loteInicial.map(async ([idBoe, , artSlug]) => {
-        const md = await fetchArticuloMd(`leyes/${idBoe}/${artSlug}.md`);
+      loteInicial.map(async ([idBoe, bloqueSlug, artSlug]) => {
+        const rutaBloque = `leyes/${idBoe}/${bloqueSlug || "title1"}.md`;
+        const md = await fetchArticuloFromBloque(rutaBloque, artSlug);
         const slot = containerEl.querySelector(`[data-snippet="${idBoe}::${artSlug}"]`);
         if (!slot) return;
         const metaNorma = normasMap[idBoe];
@@ -1460,7 +1509,7 @@
     if (STATE.caseDate) {
       banner.hidden = false;
       btnClear.hidden = false;
-      banner.innerHTML = `⏱ Modo Máquina del Tiempo activo: mostrando redacciones <strong>vigentes hasta</strong> o aplicables en <strong>${escapeHtml(STATE.caseDate)}</strong> (reformas posteriores ocultas).`;
+      banner.innerHTML = `⏱ Modo Máquina del Tiempo activo — Fecha del caso: <strong>${escapeHtml(formatearFechaHumana(STATE.caseDate))}</strong> (mostrando redacciones vigentes en esa fecha; reformas posteriores ocultas).`;
     } else {
       banner.hidden = true;
       btnClear.hidden = true;
