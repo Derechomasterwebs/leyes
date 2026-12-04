@@ -1,14 +1,12 @@
 #!/usr/bin/env python3
 """
-Paso 6: Generador de SEO estático (prerender HTTP 200 por Título, sitemap.xml,
-robots.txt), manifiesto para agentes IA (llms.txt) e índice invertido
-fragmentado por prefijos en .js (cero servidor).
+Paso 6: Generador de SEO estático (sitemap.xml, robots.txt), manifiesto para
+agentes IA (llms.txt) e índice invertido fragmentado por prefijos en .js.
 """
 
 from __future__ import annotations
 
 import html
-import json
 import os
 import re
 import shutil
@@ -21,12 +19,11 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import boe_core as core
 
 SEARCH_DIR = core.BASE_DIR / "search"
-INDEX_HTML_TEMPLATE = core.BASE_DIR / "index.html"
 SITEMAP_FILE = core.BASE_DIR / "sitemap.xml"
 ROBOTS_FILE = core.BASE_DIR / "robots.txt"
 LLMS_FILE = core.BASE_DIR / "llms.txt"
 
-SITE_URL = os.environ.get("SITE_URL", "https://tudominio.es").rstrip("/")
+SITE_URL = os.environ.get("SITE_URL", "https://bcloud.es.eu.org").rstrip("/")
 
 STOPWORDS_ES = {
     "los", "las", "del", "por", "para", "con", "sin", "sobre", "entre", "hasta",
@@ -104,11 +101,6 @@ def agrupar_articulos_en_bloques(articulos: list[dict]) -> list[dict]:
     return grupos
 
 
-# ---------------------------------------------------------------------------
-# 1. Generación de robots.txt y llms.txt (Conector para Agentes de IA)
-# ---------------------------------------------------------------------------
-
-
 def generar_robots_txt() -> None:
     contenido = "\n".join([
         "User-agent: *",
@@ -129,11 +121,6 @@ def generar_robots_txt() -> None:
 
 
 def generar_llms_txt(catalogo: dict[str, dict]) -> None:
-    """
-    Genera /llms.txt siguiendo la especificación estándar para agentes de IA.
-    Instruye a los LLM sobre cómo navegar y citar la legislación consolidada
-    y prohíbe explícitamente entregar rutas internas (.md / .js) al usuario final.
-    """
     hoy = core.ahora_utc().strftime("%Y-%m-%d")
     total_normas = len(catalogo)
 
@@ -179,55 +166,22 @@ def generar_llms_txt(catalogo: dict[str, dict]) -> None:
     LLMS_FILE.write_text("\n".join(lineas), encoding="utf-8")
 
 
-# ---------------------------------------------------------------------------
-# 2. Prerender HTML por Título y sitemap.xml
-# ---------------------------------------------------------------------------
+def limpiar_carpetas_raiz_boe() -> int:
+    """Elimina cualquier carpeta BOE-* en la raíz para mantener el repositorio limpio."""
+    borradas = 0
+    for item in core.BASE_DIR.iterdir():
+        if item.is_dir() and item.name.startswith("BOE-"):
+            shutil.rmtree(item, ignore_errors=True)
+            borradas += 1
+    return borradas
 
 
-def inyectar_meta_en_plantilla(
-    plantilla_html: str,
-    title: str,
-    description: str,
-    canonical_url: str,
-    json_ld: dict,
-) -> str:
-    t_esc = html.escape(title)
-    d_esc = html.escape(description)
-    c_esc = html.escape(canonical_url)
-    ld_str = json.dumps(json_ld, ensure_ascii=False)
-
-    out = re.sub(r"<title>.*?</title>", f"<title>{t_esc}</title>", plantilla_html, count=1, flags=re.S)
-    out = re.sub(
-        r'<meta\s+name="description"\s+content="[^"]*"\s*/?>',
-        f'<meta name="description" content="{d_esc}">',
-        out,
-        count=1,
-    )
-    out = re.sub(
-        r'<link\s+rel="canonical"\s+href="[^"]*"\s*/?>',
-        f'<link rel="canonical" href="{c_esc}">',
-        out,
-        count=1,
-    )
-    script_ld = f'  <script id="seo-jsonld" type="application/ld+json">{ld_str}</script>\n</head>'
-    out = out.replace("</head>", script_ld, 1)
-    return out
-
-
-def generar_seo_estatico(catalogo: dict[str, dict]) -> int:
-    plantilla = INDEX_HTML_TEMPLATE.read_text(encoding="utf-8") if INDEX_HTML_TEMPLATE.exists() else ""
+def generar_sitemap_xml(catalogo: dict[str, dict]) -> int:
     urls_sitemap: list[tuple[str, str, str]] = [
         (f"{SITE_URL}/", core.ahora_utc().strftime("%Y-%m-%d"), "1.0"),
         (f"{SITE_URL}/novedades", core.ahora_utc().strftime("%Y-%m-%d"), "0.8"),
         (f"{SITE_URL}/tablon", core.ahora_utc().strftime("%Y-%m-%d"), "0.8"),
     ]
-
-    paginas_prerender = 0
-    ids_validos = set(catalogo.keys())
-
-    for item in core.BASE_DIR.iterdir():
-        if item.is_dir() and item.name.startswith("BOE-") and item.name not in ids_validos:
-            shutil.rmtree(item)
 
     for id_boe, meta in sorted(catalogo.items()):
         if meta.get("sinArticulado"):
@@ -247,33 +201,8 @@ def generar_seo_estatico(catalogo: dict[str, dict]) -> int:
         prioridad = "0.4" if es_derogada else "0.7"
 
         for bloque in bloques:
-            ruta_rel = f"{id_boe}/{bloque['slug']}"
-            url_canonica = f"{SITE_URL}/{ruta_rel}"
+            url_canonica = f"{SITE_URL}/{id_boe}/{bloque['slug']}"
             urls_sitemap.append((url_canonica, lastmod, prioridad))
-
-            destino_html = core.BASE_DIR / id_boe / bloque["slug"] / "index.html"
-            if plantilla and (meta.get("seoPendiente", True) or not destino_html.exists()):
-                titulo_pag = f"{bloque['nombre']} — {meta.get('titulo', id_boe)}"
-                desc_pag = (
-                    f"{meta.get('titulo', id_boe)}. {bloque['nombre']} ({id_boe}). "
-                    f"Texto consolidado vigente, redacciones anteriores y concordancias."
-                )[:160]
-                json_ld = {
-                    "@context": "https://schema.org",
-                    "@type": "Legislation",
-                    "name": meta.get("titulo", id_boe),
-                    "legislationIdentifier": id_boe,
-                    "legislationPart": bloque["nombre"],
-                    "url": url_canonica,
-                    "dateModified": lastmod,
-                    "inLanguage": "es",
-                }
-                destino_html.parent.mkdir(parents=True, exist_ok=True)
-                destino_html.write_text(
-                    inyectar_meta_en_plantilla(plantilla, titulo_pag, desc_pag, url_canonica, json_ld),
-                    encoding="utf-8",
-                )
-                paginas_prerender += 1
 
         meta["seoPendiente"] = False
 
@@ -288,12 +217,7 @@ def generar_seo_estatico(catalogo: dict[str, dict]) -> int:
     lineas_xml.append("</urlset>\n")
     SITEMAP_FILE.write_text("\n".join(lineas_xml), encoding="utf-8")
 
-    return paginas_prerender
-
-
-# ---------------------------------------------------------------------------
-# 3. Índice Invertido Fragmentado por Prefijos (search/xx.js)
-# ---------------------------------------------------------------------------
+    return len(urls_sitemap)
 
 
 def actualizar_indice_busqueda(catalogo: dict[str, dict], lote_max: int = 80) -> int:
@@ -369,6 +293,7 @@ def actualizar_indice_busqueda(catalogo: dict[str, dict], lote_max: int = 80) ->
 
 def main() -> int:
     catalogo = core.cargar_catalogo()
+    borradas = limpiar_carpetas_raiz_boe()
     generar_robots_txt()
     generar_llms_txt(catalogo)
 
@@ -376,13 +301,13 @@ def main() -> int:
         print("SEO/Buscador/IA: catálogo vacío, robots.txt y llms.txt generados.")
         return 0
 
-    prerendered = generar_seo_estatico(catalogo)
+    total_urls = generar_sitemap_xml(catalogo)
     indexadas_busq = actualizar_indice_busqueda(catalogo, lote_max=80)
     core.guardar_catalogo(catalogo)
 
     print(
-        f"SEO, IA y Buscador: robots.txt + llms.txt + sitemap.xml actualizados | "
-        f"{prerendered} páginas HTML prerenderizadas | "
+        f"SEO, IA y Buscador: {borradas} carpetas BOE-* limpiadas de raíz | "
+        f"{total_urls} URLs en sitemap.xml | "
         f"{indexadas_busq} normas añadidas al índice de búsqueda fragmentado."
     )
     return 0
