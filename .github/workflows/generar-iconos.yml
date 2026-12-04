@@ -1,0 +1,40 @@
+name: Generar Iconos PWA y Favicon
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "temp/**"
+
+permissions:
+  contents: write
+
+jobs:
+  build-icons:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar Pillow
+        run: pip install --quiet pillow
+
+      - name: Generar iconos y limpiar temp/
+        run: python3 scripts/generar_iconos.py
+
+      - name: Guardar iconos y favicon en el repositorio
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A icons/ favicon.ico temp/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(pwa): generar iconos y favicon desde temp/"
+            git push
+          else
+            echo "Sin cambios en iconos."
+          fi
