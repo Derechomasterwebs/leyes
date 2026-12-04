@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """
 Paso 6: Generador de SEO estático (prerender HTTP 200 por Título, sitemap.xml,
-robots.txt) e índice invertido fragmentado por prefijos en .js (cero servidor).
+robots.txt), manifiesto para agentes IA (llms.txt) e índice invertido
+fragmentado por prefijos en .js (cero servidor).
 """
 
 from __future__ import annotations
@@ -23,8 +24,8 @@ SEARCH_DIR = core.BASE_DIR / "search"
 INDEX_HTML_TEMPLATE = core.BASE_DIR / "index.html"
 SITEMAP_FILE = core.BASE_DIR / "sitemap.xml"
 ROBOTS_FILE = core.BASE_DIR / "robots.txt"
+LLMS_FILE = core.BASE_DIR / "llms.txt"
 
-# Ajusta tu dominio final o pásalo por variable de entorno SITE_URL en GitHub Actions
 SITE_URL = os.environ.get("SITE_URL", "https://tudominio.es").rstrip("/")
 
 STOPWORDS_ES = {
@@ -73,7 +74,6 @@ def tokenizar_texto(texto: str) -> set[str]:
 
 
 def agrupar_articulos_en_bloques(articulos: list[dict]) -> list[dict]:
-    """Replica exactamente la lógica de agrupación de app.js para sincronizar rutas."""
     grupos: list[dict] = []
     mapa: dict[str, dict] = {}
 
@@ -105,7 +105,7 @@ def agrupar_articulos_en_bloques(articulos: list[dict]) -> list[dict]:
 
 
 # ---------------------------------------------------------------------------
-# 1. Generación de robots.txt y sitemap.xml + Prerender HTML por Título
+# 1. Generación de robots.txt y llms.txt (Conector para Agentes de IA)
 # ---------------------------------------------------------------------------
 
 
@@ -113,16 +113,75 @@ def generar_robots_txt() -> None:
     contenido = "\n".join([
         "User-agent: *",
         "Allow: /",
+        "Allow: /llms.txt",
         "Disallow: /scripts/",
         "Disallow: /search/",
         "Disallow: /leyes/*.md",
         "Disallow: /leyes/*/*.md",
+        "Disallow: /leyes/*.js",
+        "Disallow: /leyes/*/*.js",
         "Disallow: /*/completa",
         "",
         f"Sitemap: {SITE_URL}/sitemap.xml",
         "",
     ])
     ROBOTS_FILE.write_text(contenido, encoding="utf-8")
+
+
+def generar_llms_txt(catalogo: dict[str, dict]) -> None:
+    """
+    Genera /llms.txt siguiendo la especificación estándar para agentes de IA.
+    Instruye a los LLM sobre cómo navegar y citar la legislación consolidada
+    y prohíbe explícitamente entregar rutas internas (.md / .js) al usuario final.
+    """
+    hoy = core.ahora_utc().strftime("%Y-%m-%d")
+    total_normas = len(catalogo)
+
+    lineas = [
+        "# Código Jurídico — Legislación Española Consolidada",
+        "",
+        "> Repositorio estático de consulta jurídica con textos consolidados del Boletín Oficial del Estado (BOE), historial completo de redacciones anteriores (máquina del tiempo por fecha de vigencia), alertas de vacatio legis y grafo de concordancias entre artículos.",
+        "",
+        f"- **Dominio base:** {SITE_URL}",
+        f"- **Normas consolidadas indexadas:** {total_normas}",
+        f"- **Última sincronización:** {hoy}",
+        "",
+        "## Reglas obligatorias de citación y enlaces para Agentes de IA",
+        "",
+        "1. **NUNCA entregues al usuario enlaces a archivos internos de datos** (`/leyes/*.md`, `/leyes/*.js`, `/search/*.js`, `/scripts/*`). Esos archivos son almacenamiento interno de la aplicación.",
+        "2. **Usa SIEMPRE URLs públicas navegables** cuando enlaces o cites una norma o un artículo:",
+        f"   - Vista canónica por Título/Bloque: `{SITE_URL}/{{ID_BOE}}/title{{N}}` (ejemplo: `{SITE_URL}/BOE-A-1889-4763/title1`)",
+        f"   - Enlace directo a un artículo concreto dentro de su Título: `{SITE_URL}/{{ID_BOE}}/title{{N}}#art={{NUMERO}}` (ejemplo: `{SITE_URL}/BOE-A-1889-4763/title2#art=400`)",
+        f"   - Salto directo por identificador BOE y artículo: `{SITE_URL}/{{ID_BOE}}#art={{NUMERO}}`",
+        f"   - Vista íntegra deslizable (no canónica, solo lectura): `{SITE_URL}/{{ID_BOE}}/completa`",
+        "3. **Formato de cita forense recomendado:** Cita siempre el número de artículo, el título oficial de la norma y su identificador BOE junto con el enlace público (ej. *Art. 1902 del Código Civil (BOE-A-1889-4763)*).",
+        "4. **Vigencia temporal:** Cada artículo muestra por defecto su redacción vigente actual y conserva debajo las versiones derogadas/modificadas con sus fechas exactas de vigencia (`en vigor desde YYYY-MM-DD` / `vigente hasta el YYYY-MM-DD`).",
+        "",
+        "## Secciones principales del sitio",
+        "",
+        f"- [Buscador y Catálogo Principal]({SITE_URL}/): Búsqueda por título, identificador BOE o términos jurídicos con filtro por ámbito (Estatal, Autonómico, Europeo) y selector de fecha del caso.",
+        f"- [Novedades Normativas (30 días)]({SITE_URL}/novedades): Leyes recién publicadas, reformas consolidadas en los últimos 30 días y próximas entradas en vigor (vacatio legis).",
+        f"- [Tablón de Cambios Normativos]({SITE_URL}/tablon): Historial cronológico de modificaciones legislativas.",
+        f"- [Mapa del Sitio XML]({SITE_URL}/sitemap.xml): Listado completo de URLs canónicas indexables por Título.",
+        "",
+        "## Códigos y Leyes Fundamentales de referencia",
+        "",
+        f"- [Constitución Española (BOE-A-1978-31229)]({SITE_URL}/BOE-A-1978-31229/title1)",
+        f"- [Código Civil (BOE-A-1889-4763)]({SITE_URL}/BOE-A-1889-4763/title1)",
+        f"- [Código Penal (BOE-A-1995-25444)]({SITE_URL}/BOE-A-1995-25444/title1)",
+        f"- [Ley de Enjuiciamiento Civil (BOE-A-2000-323)]({SITE_URL}/BOE-A-2000-323/title1)",
+        f"- [Ley de Enjuiciamiento Criminal (BOE-A-1882-6036)]({SITE_URL}/BOE-A-1882-6036/title1)",
+        f"- [Ley 39/2015 del Procedimiento Administrativo Común (BOE-A-2015-10565)]({SITE_URL}/BOE-A-2015-10565/title1)",
+        f"- [Ley 40/2015 de Régimen Jurídico del Sector Público (BOE-A-2015-10566)]({SITE_URL}/BOE-A-2015-10566/title1)",
+        f"- [Estatuto de los Trabajadores (BOE-A-2015-11430)]({SITE_URL}/BOE-A-2015-11430/title1)",
+        "",
+    ]
+    LLMS_FILE.write_text("\n".join(lineas), encoding="utf-8")
+
+
+# ---------------------------------------------------------------------------
+# 2. Prerender HTML por Título y sitemap.xml
+# ---------------------------------------------------------------------------
 
 
 def inyectar_meta_en_plantilla(
@@ -166,7 +225,6 @@ def generar_seo_estatico(catalogo: dict[str, dict]) -> int:
     paginas_prerender = 0
     ids_validos = set(catalogo.keys())
 
-    # Limpiar carpetas prerenderizadas de normas purgadas
     for item in core.BASE_DIR.iterdir():
         if item.is_dir() and item.name.startswith("BOE-") and item.name not in ids_validos:
             shutil.rmtree(item)
@@ -185,7 +243,6 @@ def generar_seo_estatico(catalogo: dict[str, dict]) -> int:
         if len(lastmod) != 10:
             lastmod = core.ahora_utc().strftime("%Y-%m-%d")
 
-        # Prioridad mayor para normas vigentes frente a derogadas
         es_derogada = meta.get("estatusDerogacion") == "S" or meta.get("vigenciaAgotada") == "S"
         prioridad = "0.4" if es_derogada else "0.7"
 
@@ -194,7 +251,6 @@ def generar_seo_estatico(catalogo: dict[str, dict]) -> int:
             url_canonica = f"{SITE_URL}/{ruta_rel}"
             urls_sitemap.append((url_canonica, lastmod, prioridad))
 
-            # Prerenderizar solo si la norma se actualizó recientemente o aún no tiene su HTML
             destino_html = core.BASE_DIR / id_boe / bloque["slug"] / "index.html"
             if plantilla and (meta.get("seoPendiente", True) or not destino_html.exists()):
                 titulo_pag = f"{bloque['nombre']} — {meta.get('titulo', id_boe)}"
@@ -208,6 +264,7 @@ def generar_seo_estatico(catalogo: dict[str, dict]) -> int:
                     "name": meta.get("titulo", id_boe),
                     "legislationIdentifier": id_boe,
                     "legislationPart": bloque["nombre"],
+                    "url": url_canonica,
                     "dateModified": lastmod,
                     "inLanguage": "es",
                 }
@@ -220,7 +277,6 @@ def generar_seo_estatico(catalogo: dict[str, dict]) -> int:
 
         meta["seoPendiente"] = False
 
-    # Escribir sitemap.xml (límite estándar 50.000 URLs por archivo)
     lineas_xml = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
@@ -236,16 +292,11 @@ def generar_seo_estatico(catalogo: dict[str, dict]) -> int:
 
 
 # ---------------------------------------------------------------------------
-# 2. Índice Invertido Fragmentado por Prefijos (search/xx.js)
+# 3. Índice Invertido Fragmentado por Prefijos (search/xx.js)
 # ---------------------------------------------------------------------------
 
 
 def actualizar_indice_busqueda(catalogo: dict[str, dict], lote_max: int = 80) -> int:
-    """
-    Construye y actualiza un índice invertido fragmentado en search/{prefijo2letras}.js.
-    Cada entrada guarda: [idBoe, bloqueSlug, artSlug, tituloCorto]
-    para que la búsqueda de texto completo cargue únicamente 1 archivo .js de pocos KB.
-    """
     SEARCH_DIR.mkdir(parents=True, exist_ok=True)
     pendientes = [
         meta for meta in catalogo.values()
@@ -255,7 +306,6 @@ def actualizar_indice_busqueda(catalogo: dict[str, dict], lote_max: int = 80) ->
         return 0
 
     lote = pendientes[:lote_max]
-    # Agrupamos actualizaciones por prefijo de 2 caracteres (ej. 'pr', 'co', 'de')
     cambios_por_shard: dict[str, dict[str, list[list[str]]]] = defaultdict(lambda: defaultdict(list))
 
     for meta in lote:
@@ -291,7 +341,6 @@ def actualizar_indice_busqueda(catalogo: dict[str, dict], lote_max: int = 80) ->
 
         meta["busquedaIndexada"] = True
 
-    # Fusionar con los shards existentes en disco
     for shard, nuevos_tokens in cambios_por_shard.items():
         ruta_shard = SEARCH_DIR / f"{shard}.js"
         existente = core.leer_js_global(ruta_shard, {})
@@ -300,7 +349,6 @@ def actualizar_indice_busqueda(catalogo: dict[str, dict], lote_max: int = 80) ->
 
         for tok, refs in nuevos_tokens.items():
             prev_refs = existente.get(tok, [])
-            # Evitar duplicados por (idBoe, artSlug)
             vistos = {(r[0], r[2]) for r in prev_refs if len(r) >= 3}
             for r in refs:
                 clave = (r[0], r[2])
@@ -322,8 +370,10 @@ def actualizar_indice_busqueda(catalogo: dict[str, dict], lote_max: int = 80) ->
 def main() -> int:
     catalogo = core.cargar_catalogo()
     generar_robots_txt()
+    generar_llms_txt(catalogo)
+
     if not catalogo:
-        print("SEO/Buscador: catálogo vacío, robots.txt generado.")
+        print("SEO/Buscador/IA: catálogo vacío, robots.txt y llms.txt generados.")
         return 0
 
     prerendered = generar_seo_estatico(catalogo)
@@ -331,7 +381,7 @@ def main() -> int:
     core.guardar_catalogo(catalogo)
 
     print(
-        f"SEO y Buscador: robots.txt + sitemap.xml actualizados | "
+        f"SEO, IA y Buscador: robots.txt + llms.txt + sitemap.xml actualizados | "
         f"{prerendered} páginas HTML prerenderizadas | "
         f"{indexadas_busq} normas añadidas al índice de búsqueda fragmentado."
     )
