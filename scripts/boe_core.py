@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Núcleo compartido para la API de Legislación Consolidada del BOE.
-100% librería estándar de Python (sin dependencias externas).
+100% librería estándar de Python y salida estática en .js + .md (cero JSON).
 """
 
 from __future__ import annotations
@@ -14,15 +14,16 @@ import unicodedata
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timezone
 from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 LEYES_DIR = BASE_DIR / "leyes"
-CATALOGO_FILE = LEYES_DIR / "catalogo_boe.json"
-NOVEDADES_FILE = LEYES_DIR / "novedades_30d.json"
-TABLON_FILE = LEYES_DIR / "tablon_cambios.json"
-REMISIONES_FILE = LEYES_DIR / "remisiones.json"
+
+CATALOGO_FILE = LEYES_DIR / "catalogo_boe.js"
+NOVEDADES_FILE = LEYES_DIR / "novedades_30d.js"
+TABLON_FILE = LEYES_DIR / "tablon_cambios.js"
+REMISIONES_FILE = LEYES_DIR / "remisiones.js"
 
 API_LISTA = "https://www.boe.es/datosabiertos/api/legislacion-consolidada"
 API_ID_BASE = "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id"
@@ -54,6 +55,43 @@ PALABRAS_NOTA_MOD = (
 
 
 # ---------------------------------------------------------------------------
+# Utilidades de serialización JS estática (cero CORS en GitHub Pages)
+# ---------------------------------------------------------------------------
+
+
+def escribir_js_global(ruta_js: Path, expresion_destino: str, datos: object, comentario: str = "") -> None:
+    """
+    Escribe un archivo .js asignando un payload serializado a una variable global.
+    Ejemplo:
+      window.BOE_CATALOGO = { ... };
+      window.BOE_INDICES["BOE-A-1889-4763"] = { ... };
+    """
+    ruta_js.parent.mkdir(parents=True, exist_ok=True)
+    cabecera = f"// {comentario}\n" if comentario else "// Generado automáticamente. No editar a mano.\n"
+    prefijo = ""
+    if "[" in expresion_destino:
+        objeto_padre = expresion_destino.split("[", 1)[0]
+        prefijo = f"{objeto_padre} = {objeto_padre} || {{}};\n"
+
+    cuerpo = json.dumps(datos, ensure_ascii=False, indent=2)
+    ruta_js.write_text(f"{cabecera}{prefijo}{expresion_destino} = {cuerpo};\n", encoding="utf-8")
+
+
+def leer_js_global(ruta_js: Path, por_defecto: object = None) -> object:
+    """Extrae el objeto/array asignado tras el primer '=' en un archivo .js generado."""
+    if not ruta_js.exists():
+        return por_defecto
+    try:
+        txt = ruta_js.read_text(encoding="utf-8")
+        m = re.search(r"=\s*([\{\[].*[\}\]])\s*;?\s*$", txt, re.DOTALL)
+        if not m:
+            return por_defecto
+        return json.loads(m.group(1))
+    except Exception:
+        return por_defecto
+
+
+# ---------------------------------------------------------------------------
 # Utilidades de fechas, texto y slugs jurídicos
 # ---------------------------------------------------------------------------
 
@@ -69,13 +107,12 @@ def fmt_fecha(aaaammdd: str) -> str:
 
 
 def hace_mas_de_10_anos(fecha_aaaammdd: str, ref_dt: datetime | None = None) -> bool:
-    """Devuelve True si fecha_aaaammdd es anterior a (hoy - 10 años)."""
     if not fecha_aaaammdd or len(fecha_aaaammdd) != 8 or not fecha_aaaammdd.isdigit():
         return False
     ref = ref_dt or ahora_utc()
     try:
         limite = ref.replace(year=ref.year - 10)
-    except ValueError:  # 29 de febrero
+    except ValueError:
         limite = ref.replace(year=ref.year - 10, day=28)
     return fecha_aaaammdd < limite.strftime("%Y%m%d")
 
@@ -200,7 +237,6 @@ def http_get(url: str, accept: str = "application/json", timeout: int = 40, rein
 
 
 def obtener_catalogo_remoto_boe() -> list[dict]:
-    """Descarga el índice completo de legislación consolidada desde la API del BOE."""
     raw = http_get(f"{API_LISTA}?limit=-1", accept="application/json", timeout=60)
     payload = json.loads(raw)
     data = payload.get("data")
@@ -215,6 +251,18 @@ def obtener_catalogo_remoto_boe() -> list[dict]:
 
 def descargar_texto_xml(id_boe: str) -> str:
     return http_get(f"{API_ID_BASE}/{id_boe}/texto", accept="application/xml", timeout=45)
+
+
+def descargar_analisis_json(id_boe: str) -> dict:
+    try:
+        raw = http_get(f"{API_ID_BASE}/{id_boe}/analisis", accept="application/json", timeout=25)
+        payload = json.loads(raw)
+        data = payload.get("data") or {}
+        if isinstance(data, dict) and isinstance(data.get("analisis"), dict):
+            return data["analisis"]
+        return data if isinstance(data, dict) else {}
+    except Exception:
+        return {}
 
 
 # ---------------------------------------------------------------------------
@@ -331,7 +379,6 @@ def extraer_nota_mod_xml(version_el: ET.Element) -> str:
 
 
 def _renderizar_version_xml(version_el: ET.Element, titulo_fallback: str) -> tuple[str, str, str]:
-    """Extrae (titulo, cuerpo_sin_titulo, nota_mod) de una etiqueta <version>."""
     titulo_el = None
     for child in version_el:
         if tag_local(child) == "p" and re.search(r"\barticulo\b", child.attrib.get("class", ""), re.I):
@@ -380,12 +427,6 @@ def _renderizar_version_xml(version_el: ET.Element, titulo_fallback: str) -> tup
 
 
 def parsear_norma_xml_completa(xml_str: str, hoy_aaaammdd: str) -> tuple[list[dict], str]:
-    """
-    Parsea el XML completo de una norma consolidada del BOE en un único pase:
-    - Selecciona la versión vigente a día de hoy.
-    - Detecta la próxima fecha de entrada en vigor (vacatio legis).
-    - Reconstruye el historial de redacciones anteriores directamente del XML.
-    """
     root = ET.fromstring(xml_str)
     status_code = root.findtext("./status/code")
     if status_code and status_code.strip() != "200":
@@ -448,7 +489,6 @@ def parsear_norma_xml_completa(xml_str: str, hoy_aaaammdd: str) -> tuple[list[di
         if not titulo or not cuerpo:
             continue
 
-        # Reconstrucción de historial de redacciones anteriores
         entradas_hist: list[str] = []
         hashes_hist: set[str] = {normalizar_hash(f"# {titulo}\n\n{cuerpo}")}
 
@@ -480,7 +520,6 @@ def parsear_norma_xml_completa(xml_str: str, hoy_aaaammdd: str) -> tuple[list[di
                 f"### Anterior (vigente hasta el {cierre}{sufijo})\n\n{md_ant}"
             )
 
-        # Expansión de artículos agrupados (ej. "Artículos 617 a 639. (Derogados)")
         nums_agrupados = extraer_numeros_agrupados(titulo)
         if nums_agrupados:
             derogado = es_articulo_derogado(titulo, cuerpo)
@@ -512,7 +551,6 @@ def parsear_norma_xml_completa(xml_str: str, hoy_aaaammdd: str) -> tuple[list[di
                 "derogado": es_articulo_derogado(titulo, cuerpo),
             })
 
-    # Deduplicar slugs
     vistos: dict[str, int] = {}
     for art in articulos:
         base = art["slug"]
@@ -526,7 +564,7 @@ def parsear_norma_xml_completa(xml_str: str, hoy_aaaammdd: str) -> tuple[list[di
 
 
 # ---------------------------------------------------------------------------
-# Persistencia en Markdown e Índice JSON
+# Persistencia en Markdown y Catálogo JS
 # ---------------------------------------------------------------------------
 
 
@@ -537,11 +575,6 @@ def guardar_articulo_md(
     fecha_hoy: str,
     nota_mod: str = "",
 ) -> tuple[bool, bool]:
-    """
-    Guarda el artículo en .md fusionando el historial extraído del XML
-    con cualquier historial acumulado localmente en disco.
-    Devuelve (hubo_cambio, tiene_historial).
-    """
     vigente_anterior = ""
     historial_previo = ""
 
@@ -562,7 +595,6 @@ def guardar_articulo_md(
 
     bloques_historial: list[str] = []
 
-    # Si había una redacción local distinta que no está ya en el historial XML, la preservamos arriba
     if vigente_anterior and cambio_vigente:
         detalle = f" — Nota BOE: {nota_mod}" if nota_mod else ""
         bloques_historial.append(
@@ -589,24 +621,22 @@ def guardar_articulo_md(
 
 
 def cargar_catalogo() -> dict[str, dict]:
-    if not CATALOGO_FILE.exists():
-        return {}
-    try:
-        data = json.loads(CATALOGO_FILE.read_text(encoding="utf-8"))
+    data = leer_js_global(CATALOGO_FILE, {})
+    if isinstance(data, dict):
         return data.get("normas", {})
-    except Exception:
-        return {}
+    return {}
 
 
 def guardar_catalogo(normas: dict[str, dict], meta_extra: dict | None = None) -> None:
-    LEYES_DIR.mkdir(parents=True, exist_ok=True)
     payload = {
         "actualizado": ahora_utc().isoformat(),
         "totalNormas": len(normas),
         "meta": meta_extra or {},
         "normas": normas,
     }
-    CATALOGO_FILE.write_text(
-        json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
-        encoding="utf-8",
+    escribir_js_global(
+        CATALOGO_FILE,
+        "window.BOE_CATALOGO",
+        payload,
+        "Catálogo maestro de legislación consolidada BOE.",
     )
