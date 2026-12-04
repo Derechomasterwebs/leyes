@@ -2,8 +2,8 @@
 """
 Paso 4: Garbage Collector.
 Purga del repositorio aquellas normas descargadas que lleven más de 5 años
-derogadas o pertenezcan a rangos excluidos (Órdenes, Circulares, Resoluciones),
-borrando su carpeta leyes/{idBoe}/ y limpiando sus referencias.
+derogadas (verificando /analisis si falta fechaDerogacion) o pertenezcan a
+rangos excluidos, borrando su carpeta leyes/{idBoe}/ y limpiando referencias.
 """
 
 from __future__ import annotations
@@ -64,23 +64,29 @@ def main() -> int:
         return 0
 
     a_purgar: list[tuple[str, str]] = []
+    actualizado_catalogo = False
 
     for id_boe, meta in catalogo.items():
         if es_rango_excluido(meta):
             a_purgar.append((id_boe, f"rango excluido: {meta.get('rango')}"))
             continue
 
+        es_derogada = meta.get("estatusDerogacion") == "S" or meta.get("vigenciaAgotada") == "S"
         f_der = meta.get("fechaDerogacion", "")
-        if f_der and hace_mas_de_n_anos(f_der, ahora, ANOS_RETENCION_DEROGADAS):
-            a_purgar.append((id_boe, f">{ANOS_RETENCION_DEROGADAS} años derogada"))
-            continue
 
-        if meta.get("estatusDerogacion") == "S" or meta.get("vigenciaAgotada") == "S":
-            f_act = meta.get("fechaActualizacionBoe", "")
-            if f_act and hace_mas_de_n_anos(f_act, ahora, ANOS_RETENCION_DEROGADAS):
-                a_purgar.append((id_boe, f">{ANOS_RETENCION_DEROGADAS} años derogada"))
+        if es_derogada and not f_der:
+            analisis = core.descargar_analisis_json(id_boe)
+            f_der = str(analisis.get("fecha_derogacion") or analisis.get("fecha_vigencia_agotada") or "").strip()
+            if f_der:
+                meta["fechaDerogacion"] = f_der
+                actualizado_catalogo = True
+
+        if f_der and hace_mas_de_n_anos(f_der, ahora, ANOS_RETENCION_DEROGADAS):
+            a_purgar.append((id_boe, f"derogada el {core.fmt_fecha(f_der)} (>{ANOS_RETENCION_DEROGADAS} años)"))
 
     if not a_purgar:
+        if actualizado_catalogo:
+            core.guardar_catalogo(catalogo)
         print(f"Garbage Collector: 0 normas superan los {ANOS_RETENCION_DEROGADAS} años de derogación ni tienen rango excluido.")
         return 0
 
