@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """
-Paso 1: Sincronizador por lotes (máx. 50 normas por ejecución) de TODO el texto
-consolidado del BOE salvo normas con > 10 años derogadas.
-Prioriza normas estatales y europeas frente a autonómicas.
+Paso 1: Sincronizador por lotes (máx. 50 normas por ejecución) de legislación
+consolidada del BOE (Leyes, Leyes Orgánicas, Decretos, Reales Decretos y
+Reglamentos estatales y autonómicos), excluyendo Órdenes/Circulares/Resoluciones
+y normas derogadas hace más de 5 años.
 """
 
 from __future__ import annotations
@@ -10,12 +11,52 @@ from __future__ import annotations
 import argparse
 import sys
 import time
+import unicodedata
+from datetime import datetime
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import boe_core as core
 
 LOTE_MAXIMO = 50
+ANOS_RETENCION_DEROGADAS = 5
+
+# Prefijos de rango normativo de bajo nivel que se excluyen del catálogo
+RANGOS_EXCLUIDOS_PREFIJOS = (
+    "orden",
+    "resolucion",
+    "circular",
+    "instruccion",
+    "acuerdo",
+    "convenio",
+    "correccion",
+    "anuncio",
+)
+
+
+def _norm_str(texto: str) -> str:
+    sin_tildes = "".join(
+        c for c in unicodedata.normalize("NFKD", texto or "") if not unicodedata.combining(c)
+    )
+    return sin_tildes.strip().lower()
+
+
+def hace_mas_de_n_anos(fecha_str: str, ref_dt: datetime, anos: int = ANOS_RETENCION_DEROGADAS) -> bool:
+    limpia = "".join(ch for ch in (fecha_str or "") if ch.isdigit())
+    if len(limpia) < 8:
+        return False
+    try:
+        dt_fecha = datetime.strptime(limpia[:8], "%Y%m%d").replace(tzinfo=ref_dt.tzinfo)
+    except ValueError:
+        return False
+    return (ref_dt - dt_fecha).days > int(anos * 365.25)
+
+
+def es_rango_excluido(meta: dict) -> bool:
+    rango_norm = _norm_str(meta.get("rango", ""))
+    if not rango_norm:
+        return False
+    return any(rango_norm.startswith(pref) for pref in RANGOS_EXCLUIDOS_PREFIJOS)
 
 
 def normalizar_item_catalogo_boe(item: dict) -> dict | None:
@@ -51,19 +92,19 @@ def normalizar_item_catalogo_boe(item: dict) -> dict | None:
     }
 
 
-def es_excluida_por_derogacion_antigua(meta: dict, ref_dt) -> bool:
+def es_excluida_por_derogacion_antigua(meta: dict, ref_dt: datetime) -> bool:
     f_der = meta.get("fechaDerogacion", "")
-    if f_der and core.hace_mas_de_10_anos(f_der, ref_dt):
+    if f_der and hace_mas_de_n_anos(f_der, ref_dt, ANOS_RETENCION_DEROGADAS):
         return True
     if meta.get("estatusDerogacion") == "S" or meta.get("vigenciaAgotada") == "S":
         f_act = meta.get("fechaActualizacionBoe", "")
-        if f_act and core.hace_mas_de_10_anos(f_act, ref_dt):
+        if f_act and hace_mas_de_n_anos(f_act, ref_dt, ANOS_RETENCION_DEROGADAS):
             return True
     return False
 
 
 def prioridad_ambito(meta: dict) -> int:
-    """0 = Estatal/Europeo (máxima prioridad), 1 = Otros, 2 = Autonómico (al final)."""
+    """0 = Estatal/Europeo (máxima prioridad), 1 = Otros, 2 = Autonómico (después)."""
     amb = (meta.get("ambito") or "").lower()
     if "auton" in amb:
         return 2
@@ -220,14 +261,18 @@ def main() -> int:
 
     catalogo_local = core.cargar_catalogo()
     pendientes: list[dict] = []
-    excluidas_10y = 0
+    excluidas_derog = 0
+    excluidas_rango = 0
 
     for item_raw in lista_raw:
         meta = normalizar_item_catalogo_boe(item_raw)
         if not meta:
             continue
+        if es_rango_excluido(meta):
+            excluidas_rango += 1
+            continue
         if es_excluida_por_derogacion_antigua(meta, ahora):
-            excluidas_10y += 1
+            excluidas_derog += 1
             continue
 
         id_boe = meta["idBoe"]
@@ -248,10 +293,6 @@ def main() -> int:
         if cambio_boe or vence_vacatio or falta_indice:
             pendientes.append(meta)
 
-    # Orden de descarga:
-    # 1. Normas ya descargadas que tienen reforma hoy (estatal antes que autonómica)
-    # 2. Normas nuevas estatales/europeas (más recientes primero)
-    # 3. Normas nuevas autonómicas (las últimas de la cola)
     pendientes.sort(
         key=lambda m: (
             0 if m["idBoe"] in catalogo_local else 1,
@@ -262,7 +303,9 @@ def main() -> int:
 
     pend_autonomicas = sum(1 for m in pendientes if prioridad_ambito(m) == 2)
     print(
-        f"Catálogo BOE: {len(lista_raw)} totales | {excluidas_10y} excluidas (>10 años derogadas) | "
+        f"Catálogo BOE: {len(lista_raw)} totales | "
+        f"{excluidas_rango} excluidas por rango (Órdenes/Circulares/Resoluciones) | "
+        f"{excluidas_derog} excluidas (>{ANOS_RETENCION_DEROGADAS} años derogadas) | "
         f"{len(pendientes)} pendientes ({len(pendientes) - pend_autonomicas} estatales/otros, {pend_autonomicas} autonómicas)."
     )
 
@@ -271,14 +314,21 @@ def main() -> int:
 
     lote = pendientes[: args.limite]
     if not lote:
-        core.guardar_catalogo(catalogo_local, {"pendientesRestantes": 0, "excluidas10Anos": excluidas_10y})
+        core.guardar_catalogo(
+            catalogo_local,
+            {
+                "pendientesRestantes": 0,
+                "excluidasDerogadas": excluidas_derog,
+                "excluidasRango": excluidas_rango,
+            },
+        )
         print("Todo al día. 0 normas descargadas.")
         return 0
 
     procesadas = 0
     for idx, meta in enumerate(lote, start=1):
         id_boe = meta["idBoe"]
-        print(f"[{idx}/{len(lote)}] ({meta.get('ambito') or 'N/D'}) {id_boe} — {meta['titulo'][:75]}...")
+        print(f"[{idx}/{len(lote)}] ({meta.get('ambito') or 'N/D'} · {meta.get('rango') or 'Norma'}) {id_boe} — {meta['titulo'][:70]}...")
         try:
             reg = procesar_norma(meta, catalogo_local.get(id_boe), fecha_hoy, hoy_aaaammdd)
             if reg:
@@ -300,7 +350,8 @@ def main() -> int:
         catalogo_local,
         {
             "pendientesRestantes": restantes,
-            "excluidas10Anos": excluidas_10y,
+            "excluidasDerogadas": excluidas_derog,
+            "excluidasRango": excluidas_rango,
             "ultimaEjecucionLote": procesadas,
         },
     )
