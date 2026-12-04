@@ -2,7 +2,7 @@
 """
 Paso 1: Sincronizador por lotes (máx. 50 normas por ejecución) de legislación
 consolidada del BOE agrupada por Título (titleN.md), excluyendo Órdenes/Circulares
-y normas derogadas o anuladas hace más de 5 años (consultando /id/{id}/metadatos).
+y normas derogadas o anuladas hace más de 5 años.
 """
 
 from __future__ import annotations
@@ -93,11 +93,11 @@ def normalizar_item_catalogo_boe(item: dict) -> dict | None:
     }
 
 
-def completar_fechas_desde_metadatos(meta: dict) -> None:
+def completar_fechas_desde_metadatos(meta: dict) -> bool:
     """Consulta /id/{id}/metadatos para obtener estatus_derogacion, fecha_derogacion y fecha_vigencia."""
     md = core.descargar_metadatos_json(meta["idBoe"])
     if not md:
-        return
+        return False
     if md.get("estatus_derogacion"):
         meta["estatusDerogacion"] = str(md["estatus_derogacion"]).strip()
     if md.get("fecha_derogacion"):
@@ -108,6 +108,7 @@ def completar_fechas_desde_metadatos(meta: dict) -> None:
         meta["fechaAnulacion"] = str(md["fecha_anulacion"]).strip()
     if md.get("fecha_vigencia") and not meta.get("fechaVigencia"):
         meta["fechaVigencia"] = str(md["fecha_vigencia"]).strip()
+    return True
 
 
 def es_excluida_por_derogacion_antigua(meta: dict, ref_dt: datetime) -> bool:
@@ -145,6 +146,7 @@ def procesar_norma(meta_remota: dict, prev_local: dict | None, fecha_hoy: str, h
             "remisionesPendientes": False,
             "seoPendiente": False,
             "busquedaIndexada": True,
+            "metadatosAuditados": bool(meta_remota.get("metadatosAuditados")),
         })
         return registro
 
@@ -174,6 +176,7 @@ def procesar_norma(meta_remota: dict, prev_local: dict | None, fecha_hoy: str, h
             "seccion": "",
             "notaMod": "Suprimido del texto consolidado BOE",
             "derogado": True,
+            "proximaVigencia": "",
         })
 
     bloques = core.agrupar_articulos_por_titulo(articulos_completos)
@@ -222,6 +225,7 @@ def procesar_norma(meta_remota: dict, prev_local: dict | None, fecha_hoy: str, h
                 "capitulo": art["capitulo"],
                 "seccion": art["seccion"],
                 "derogado": art["derogado"],
+                "proximaVigencia": art.get("proximaVigencia", ""),
             })
 
         core.guardar_bloque_title_md(carpeta_norma / nombre_title_md, entradas_bloque)
@@ -272,6 +276,7 @@ def procesar_norma(meta_remota: dict, prev_local: dict | None, fecha_hoy: str, h
         "remisionesPendientes": True,
         "seoPendiente": True,
         "busquedaIndexada": False,
+        "metadatosAuditados": bool(meta_remota.get("metadatosAuditados")),
     })
     return registro
 
@@ -335,6 +340,7 @@ def main() -> int:
         falta_indice = not prev.get("sinArticulado") and not (core.LEYES_DIR / id_boe / "indice.js").exists()
 
         if cambio_boe or vence_vacatio or falta_indice:
+            meta["metadatosAuditados"] = False
             pendientes.append(meta)
 
     pendientes.sort(
@@ -377,14 +383,14 @@ def main() -> int:
         idx_cola += 1
         id_boe = meta["idBoe"]
 
-        # Si la lista API indica vigencia_agotada == "S" (o falta fechaVigencia), consultamos /metadatos
         agotada_flag = (
             meta.get("vigenciaAgotada") == "S"
             or meta.get("estatusDerogacion") == "S"
             or meta.get("estatusAnulacion") == "S"
         )
         if (agotada_flag and not meta.get("fechaDerogacion") and not meta.get("fechaAnulacion")) or not meta.get("fechaVigencia"):
-            completar_fechas_desde_metadatos(meta)
+            if completar_fechas_desde_metadatos(meta):
+                meta["metadatosAuditados"] = True
 
         if es_excluida_por_derogacion_antigua(meta, ahora):
             descartadas_metadatos += 1
