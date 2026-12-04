@@ -721,6 +721,186 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title10",
       "art-326",
       "Artículo 326. Mesas de contratación."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title2",
+      "art-39",
+      "Art. 39."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title3",
+      "art-54-bis",
+      "Art. 54 bis."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title3",
+      "art-57",
+      "Art. 57."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title3",
+      "art-16",
+      "Artículo 16. Derechos sociales."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title3",
+      "art-24",
+      "Artículo 24. Actividad turística y sector primario."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title4",
+      "art-30",
+      "Artículo 30. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title4",
+      "art-31",
+      "Artículo 31. Competencias de desarrollo legislativo y e"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title4",
+      "art-32",
+      "Artículo 32. Competencias ejecutivas."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-50",
+      "Artículo 50. Funciones."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-78",
+      "Artículo 78. Consejo Económico y Social."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title9",
+      "art-124",
+      "Artículo 124. Responsabilidad fiscal."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title9",
+      "art-126",
+      "Artículo 126. Funciones de la Comisión Mixta."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title9",
+      "art-134",
+      "Artículo 134. Revisión de reclamaciones."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title3",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title3",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title3",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title4",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-70-bis",
+      "Artículo 70 bis."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title6",
+      "art-85-bis",
+      "Artículo 85 bis."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title7",
+      "art-92-bis",
+      "Artículo 92 bis. Funcionarios de administración local c"
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title8",
+      "art-112",
+      "Artículo 112."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title8",
+      "art-116-bis",
+      "Artículo 116 bis. Contenido y seguimiento del plan econ"
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title9",
+      "art-123",
+      "Artículo 123. Atribuciones del Pleno."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title9",
+      "art-131",
+      "Artículo 131. El Consejo Social de la Ciudad."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title9",
+      "art-133",
+      "Artículo 133. Criterios de la gestión económico-financi"
     ]
   ],
   "economia": [
@@ -1251,6 +1431,378 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title8",
       "art-98",
       "Artículo 98. Procedimiento disciplinario y medidas prov"
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title3",
+      "art-60",
+      "Art. 60."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title3",
+      "art-84",
+      "Art. 84."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title4",
+      "art-30",
+      "Artículo 30. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-71",
+      "Artículo 71. Función ejecutiva de competencias."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title9",
+      "art-125",
+      "Artículo 125. Comisión Mixta de Economía y Hacienda."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title9",
+      "art-126",
+      "Artículo 126. Funciones de la Comisión Mixta."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title9",
+      "art-131",
+      "Artículo 131. Actualización de la financiación."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title9",
+      "art-133",
+      "Artículo 133. Agencia Tributaria."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title9",
+      "art-134",
+      "Artículo 134. Revisión de reclamaciones."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title3",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title7",
+      "art-90",
+      "Artículo 90."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title6",
+      "art-71",
+      "Artículo 71. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title9",
+      "art-99",
+      "Artículo 99. Marco de actuación."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title9",
+      "art-101",
+      "Artículo 101. Cooperación con la actividad económica de"
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title2",
+      "art-8",
+      "Artículo 8. Objeto y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title2",
+      "art-14",
+      "Artículo 14. Seguimiento de planes estratégicos de subv"
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title2",
+      "art-24",
+      "Artículo 24. Simplificación de la acreditación del cump"
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title2",
+      "art-29",
+      "Artículo 29. Registros de solicitantes de subvenciones."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title2",
+      "art-50",
+      "Artículo 50. Constitución de las garantías."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title3",
+      "art-67",
+      "Artículo 67. Subvenciones de concesión directa en que s"
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title4",
+      "art-81",
+      "Artículo 81. Empleo de medios electrónicos en la justif"
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title2",
+      "art-31",
+      "Artículo 31. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title1",
+      "art-2",
+      "Artículo 2. Economía sostenible."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title2",
+      "art-33",
+      "Artículo 33. Cooperación con otras Administraciones Púb"
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title2",
+      "art-34",
+      "Artículo 34. Plan de austeridad de la Administración Ge"
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title3",
+      "art-45",
+      "Artículo 45. Adaptación de la normativa tributaria a la"
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title3",
+      "art-52",
+      "Artículo 52. Inclusión, como parte integrante del servi"
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title3",
+      "art-61",
+      "Artículo 61. Formación universitaria y economía sosteni"
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title3",
+      "art-62",
+      "Artículo 62. Competitividad universitaria."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title3",
+      "art-67",
+      "Artículo 67. Incorporación de nuevas líneas directrices"
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title3",
+      "art-71",
+      "Artículo 71. Impulso de la red española de convenios pa"
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title3",
+      "art-74",
+      "Artículo 74. Participación de los interlocutores social"
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title4",
+      "art-91",
+      "Artículo 91. Constitución de un Fondo para la compra de"
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title5",
+      "art-112",
+      "Artículo 112. El Fondo de Economía Sostenible."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title5",
+      "art-114",
+      "Artículo 114. Informe del Gobierno sobre el desarrollo "
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-10",
+      "Artículo 10. Secretaría General de Movilidad Sostenible"
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-15",
+      "Artículo 15. Dirección General de Organización e Inspec"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title6",
+      "art-85",
+      "Artículo 85. Derechos de comercialización."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title6",
+      "art-91",
+      "Artículo 91. Competencia de las federaciones deportivas"
+    ],
+    [
+      "BOE-A-1991-30862",
+      "title7",
+      "art-29",
+      "Art. 29."
+    ],
+    [
+      "BOE-A-2015-3178",
+      "title2",
+      "art-6",
+      "Artículo 6. El Real Patronato de la Biblioteca Nacional"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title2",
+      "art-13",
+      "Artículo 13"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title2",
+      "art-14",
+      "Artículo 14"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title2",
+      "art-15",
+      "Artículo 15"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title2",
+      "art-17",
+      "Artículo 17"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title2",
+      "art-20",
+      "Artículo 20"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title2",
+      "art-23",
+      "Artículo 23"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title2",
+      "art-24",
+      "Artículo 24"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title3",
+      "art-27",
+      "Artículo 27. Contenido del folleto."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-31",
+      "Artículo 31"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-31-bis",
+      "Artículo 31 bis. Autorización y revocación."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-31-quater",
+      "Artículo 31 quáter. Nombramiento de consejeros y direct"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-36",
+      "Artículo 36"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-43",
+      "Artículo 43. Requisitos de transparencia."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-44",
+      "Artículo 44"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-44-bis",
+      "Artículo 44 bis. Los depositarios centrales de valores."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-44-ter",
+      "Artículo 44 ter."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-58",
+      "Artículo 58"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-59",
+      "Artículo 59. Mercados Secundarios Oficiales de Futuros "
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-59-bis",
+      "Artículo 59 bis. Comunicación de operaciones a la Comis"
     ]
   ],
   "economicamente": [
@@ -1295,6 +1847,114 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title13",
       "art-292",
       "Artículo 292."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title3",
+      "art-60",
+      "Art. 60."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title4",
+      "art-83",
+      "Artículo 83. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title3",
+      "art-43",
+      "Artículo 43. Modificación de la Ley 35/2006, de 28 de n"
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title4",
+      "art-80",
+      "Artículo 80. Planificación energética vinculante."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-60",
+      "Artículo 60. Código de Buen Gobierno."
+    ],
+    [
+      "BOE-A-2007-10868",
+      "title4",
+      "art-16",
+      "Artículo 16. Evaluación del marco normativo."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-92",
+      "Artículo 92. Patrimonio de la Seguridad Social adscrito"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-275",
+      "Artículo 275. Carencia de rentas y responsabilidades fa"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title5",
+      "art-305",
+      "Artículo 305. Extensión."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title5",
+      "art-316",
+      "Artículo 316. Cobertura de las contingencias profesiona"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title5",
+      "art-317",
+      "Artículo 317. Acción protectora de los trabajadores aut"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title6",
+      "art-332",
+      "Artículo 332. Acreditación de la situación legal de ces"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title6",
+      "art-333",
+      "Artículo 333. Trabajadores autónomos económicamente dep"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title6",
+      "art-337",
+      "Artículo 337. Solicitud y nacimiento del derecho a la p"
+    ],
+    [
+      "BOE-A-2015-11346",
+      "title2",
+      "art-4",
+      "Artículo 4. Trabajadores por cuenta propia."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title17",
+      "art-528",
+      "Artículo 528. Oposición a la ejecución provisional y a "
+    ],
+    [
+      "BOE-A-2000-323",
+      "title17",
+      "art-530",
+      "Artículo 530. Decisión sobre la oposición a la ejecució"
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-14",
+      "Artículo 14. Requisitos formativos complementarios en p"
     ]
   ],
   "economica": [
@@ -2017,6 +2677,186 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title2",
+      "art-4",
+      "Art. 4."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title2",
+      "art-5",
+      "Art. 5."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title2",
+      "art-27",
+      "Art. 27."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title2",
+      "art-49",
+      "Art. 49."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title3",
+      "art-60",
+      "Art. 60."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title2",
+      "art-12",
+      "Artículo 12. Principios rectores de la actividad públic"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title3",
+      "art-15",
+      "Artículo 15. Derechos de participación."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title3",
+      "art-16",
+      "Artículo 16. Derechos sociales."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title3",
+      "art-23",
+      "Artículo 23. Medio ambiente."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title3",
+      "art-24",
+      "Artículo 24. Actividad turística y sector primario."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title4",
+      "art-30",
+      "Artículo 30. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title4",
+      "art-31",
+      "Artículo 31. Competencias de desarrollo legislativo y e"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-69",
+      "Artículo 69. Cláusula de cierre."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-78",
+      "Artículo 78. Consejo Económico y Social."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-82",
+      "Artículo 82. Sindicatura de Cuentas."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title9",
+      "art-124",
+      "Artículo 124. Responsabilidad fiscal."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title3",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title3",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title3",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-60",
+      "Artículo 60."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-70-bis",
+      "Artículo 70 bis."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-73",
+      "Artículo 73."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-75",
+      "Artículo 75."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title6",
+      "art-85",
+      "Artículo 85."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title8",
+      "art-115",
+      "Artículo 115."
     ]
   ],
   "econ": [
@@ -2579,6 +3419,366 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-53",
       "Artículo 53. Principios éticos."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title2",
+      "art-14",
+      "Art. 14."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title2",
+      "art-15",
+      "Art. 15."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title3",
+      "art-56",
+      "Art. 56."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-75",
+      "Artículo 75. Los municipios."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title4",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-72",
+      "Artículo 72."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-75",
+      "Artículo 75."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title6",
+      "art-84-bis",
+      "Artículo 84 bis."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title6",
+      "art-86",
+      "Artículo 86."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title9",
+      "art-121",
+      "Artículo 121. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title9",
+      "art-131",
+      "Artículo 131. El Consejo Social de la Ciudad."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title9",
+      "art-141",
+      "Artículo 141. Límites de las sanciones económicas."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title2",
+      "art-19",
+      "Artículo 19. Derechos en relación con el agua."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title6",
+      "art-71",
+      "Artículo 71. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title4",
+      "art-76",
+      "Artículo 76. Ámbito de aplicación de los módulos."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title4",
+      "art-77",
+      "Artículo 77. Actualización y revisión de módulos."
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de subvención."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title3",
+      "art-43",
+      "Artículo 43. Modificación de la Ley 35/2006, de 28 de n"
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title4",
+      "art-95",
+      "Artículo 95. Servicios de transporte de interés público"
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección General de Estrategias de Movili"
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-12",
+      "Artículo 12. Subsecretaría de Transportes y Movilidad S"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title1",
+      "art-4",
+      "Artículo 4. Marco específico de promoción de la igualda"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title3",
+      "art-21",
+      "Artículo 21. Deportistas profesionales y no profesional"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-49",
+      "Artículo 49. Licencia deportiva."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-51",
+      "Artículo 51. Funciones propias de carácter privado de l"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-56",
+      "Artículo 56. Constitución y estructura."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-59",
+      "Artículo 59. Normas de gobernanza."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title7",
+      "art-95",
+      "Artículo 95. Competencias de las ligas profesionales."
+    ],
+    [
+      "BOE-A-1991-30862",
+      "title1",
+      "art-7",
+      "Art. 7."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title1",
+      "art-2",
+      "Artículo 2"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-40",
+      "Artículo 40"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title5",
+      "art-69",
+      "Artículo 69"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-86",
+      "Artículo 86. Obligaciones de información contable y de "
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title8",
+      "art-23",
+      "Artículo 23. Fomento de la internacionalización del sis"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title9",
+      "art-32",
+      "Artículo 32. Becas y ayudas al estudio."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-57",
+      "Artículo 57. Presupuesto."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-19",
+      "Artículo 19. El Consejo Nacional del Agua."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-55",
+      "Artículo 55. Facultades del organismo de cuenca en rela"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-70",
+      "Artículo 70. Instalaciones e infraestructuras hidráulic"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-90",
+      "Artículo 90. Comunidades de usuarios de vertidos."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title8",
+      "art-111-bis",
+      "Artículo 111 bis. Principios generales."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title10",
+      "art-132",
+      "Artículo 132. Régimen jurídico de las sociedades estata"
+    ],
+    [
+      "BOE-A-2002-25039",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos de las entidades sin fines lucra"
+    ],
+    [
+      "BOE-A-2002-25039",
+      "title2",
+      "art-6",
+      "Artículo 6. Rentas exentas."
+    ],
+    [
+      "BOE-A-2002-25039",
+      "title2",
+      "art-7",
+      "Artículo 7. Explotaciones económicas exentas."
+    ],
+    [
+      "BOE-A-2002-25039",
+      "title2",
+      "art-8",
+      "Artículo 8. Determinación de la base imponible."
+    ],
+    [
+      "BOE-A-2002-25039",
+      "title2",
+      "art-10",
+      "Artículo 10. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2002-25039",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones contables."
+    ],
+    [
+      "BOE-A-2002-25039",
+      "title2",
+      "art-15",
+      "Artículo 15. Tributos locales."
+    ],
+    [
+      "BOE-A-2002-25039",
+      "title3",
+      "art-25",
+      "Artículo 25. Convenios de colaboración empresarial en a"
+    ],
+    [
+      "BOE-A-2002-25039",
+      "title3",
+      "art-27",
+      "Artículo 27. Programas de apoyo a acontecimientos de ex"
+    ],
+    [
+      "BOE-A-2000-12139",
+      "title6",
+      "art-21",
+      "Artículo 21. Prestaciones económicas."
+    ],
+    [
+      "BOE-A-2000-11121",
+      "title5",
+      "art-9",
+      "Artículo 9. Prestaciones."
+    ],
+    [
+      "BOE-A-2000-11121",
+      "title6",
+      "art-24",
+      "Artículo 24. Prestaciones económicas."
+    ],
+    [
+      "BOE-A-2000-12140",
+      "title5",
+      "art-12",
+      "Artículo 12. Prestaciones."
+    ],
+    [
+      "BOE-A-2000-12140",
+      "title6",
+      "art-29",
+      "Artículo 29. Prestaciones económicas."
+    ],
+    [
+      "BOE-A-2000-12140",
+      "title7",
+      "art-34",
+      "Artículo 34. Recursos económicos."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-42",
+      "Artículo 42. Acción protectora del sistema de la Seguri"
     ]
   ],
   "economicos": [
@@ -3301,6 +4501,186 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title10",
       "art-148",
       "Artículo 148. Régimen especial del recargo de equivalen"
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title2",
+      "art-5",
+      "Art. 5."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title2",
+      "art-34",
+      "Art. 34."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title2",
+      "art-3",
+      "Artículo 3. Insularidad."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos, deberes y libertades reconocidos"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title3",
+      "art-15",
+      "Artículo 15. Derechos de participación."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title4",
+      "art-31",
+      "Artículo 31. Competencias de desarrollo legislativo y e"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title4",
+      "art-32",
+      "Artículo 32. Competencias ejecutivas."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-71",
+      "Artículo 71. Función ejecutiva de competencias."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-75",
+      "Artículo 75. Los municipios."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title7",
+      "art-98",
+      "Artículo 98. Administración de Justicia."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title8",
+      "art-103",
+      "Artículo 103. Cooperación con regiones de otros Estados"
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title4",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-73",
+      "Artículo 73."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-75",
+      "Artículo 75."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title6",
+      "art-84-bis",
+      "Artículo 84 bis."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title6",
+      "art-85-bis",
+      "Artículo 85 bis."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title8",
+      "art-116-bis",
+      "Artículo 116 bis. Contenido y seguimiento del plan econ"
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title9",
+      "art-126",
+      "Artículo 126. Organización de la Junta de Gobierno Loca"
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title2",
+      "art-20",
+      "Artículo 20. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title6",
+      "art-71",
+      "Artículo 71. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title8",
+      "art-98",
+      "Artículo 98. Ámbitos de cooperación exterior."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title9",
+      "art-100",
+      "Artículo 100. Planificación y fomento de la actividad e"
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title9",
+      "art-101",
+      "Artículo 101. Cooperación con la actividad económica de"
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title9",
+      "art-103",
+      "Artículo 103. Principios."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title4",
+      "art-83",
+      "Artículo 83. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de subvención."
     ]
   ],
   "ecologica": [
@@ -3405,6 +4785,120 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de Carreteras."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title5",
+      "art-41",
+      "Artículo 41. Elaboración de los planes hidrológicos de "
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-77",
+      "Artículo 77. Aprovechamiento de los cauces o bienes sit"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title8",
+      "art-112-bis",
+      "Artículo 112 bis. Canon por utilización de las aguas co"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title10",
+      "art-124",
+      "Artículo 124. Competencias para la ejecución, gestión y"
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title3",
+      "art-6",
+      "Artículo 6. Derechos del consumidor de energía eléctric"
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones del consumidor directo en mer"
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones del comercializador de energí"
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento para el traspaso de clientes"
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title3",
+      "art-18",
+      "Artículo 18. Cambio de comercializador de energía eléct"
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title3",
+      "art-22",
+      "Artículo 22. Obligaciones del agregador independiente."
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title4",
+      "art-28",
+      "Artículo 28. Condiciones generales de contratación de e"
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title4",
+      "art-34",
+      "Artículo 34. Condiciones generales del contrato de acce"
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title4",
+      "art-36",
+      "Artículo 36. Depósito de garantías."
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title5",
+      "art-56",
+      "Artículo 56. Defensor del cliente."
+    ],
+    [
+      "BOE-A-2007-19744",
+      "title5",
+      "art-25",
+      "Artículo 25. Fiscalidad ambiental."
+    ],
+    [
+      "BOE-A-2026-24437",
+      "title1",
+      "art-11",
+      "Artículo 11. Comisión Interministerial de Ciencia, Tecn"
+    ],
+    [
+      "BOE-A-2026-25027",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-25027",
+      "title4",
+      "art-13",
+      "Artículo 13. Información por parte de las comunidades a"
     ]
   ],
   "ects": [
@@ -3455,6 +4949,48 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title8",
       "art-37",
       "Artículo 37. La formación permanente."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title4",
+      "art-9",
+      "Artículo 9. Estructura de las enseñanzas oficiales."
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title2",
+      "art-13",
+      "Artículo 13. Documentación a adjuntar a la solicitud."
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title1",
+      "art-3",
+      "Artículo 3. Efectos de la homologación, de la declaraci"
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos específicos para la resolución d"
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido preceptivo de la solicitud."
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title3",
+      "art-22",
+      "Artículo 22. Estudios universitarios extranjeros objeto"
     ]
   ],
   "ecologia": [
@@ -3463,6 +4999,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-57",
       "Artículo 57."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title4",
+      "art-30",
+      "Artículo 30. Competencias exclusivas."
     ]
   ],
   "ecosistemas": [
@@ -3477,6 +5019,54 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-117",
       "Artículo 117. Agua y obras hidráulicas."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title2",
+      "art-19",
+      "Artículo 19. Derechos en relación con el agua."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title6",
+      "art-71",
+      "Artículo 71. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title6",
+      "art-72",
+      "Artículo 72. Aguas."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title3",
+      "art-63",
+      "Artículo 63. Agregaciones estratégicas en campus univer"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-56",
+      "Artículo 56. Masas de agua subterránea en riesgo de no "
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-68",
+      "Artículo 68. Formalización, autorización y registro del"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-92",
+      "Artículo 92. Objetivos de la protección."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-93",
+      "Artículo 93. Concepto de contaminación."
     ]
   ],
   "economias": [
@@ -3501,6 +5091,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title6",
       "art-127",
       "Artículo 127. Etiquetas."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title4",
+      "art-89",
+      "Artículo 89. Capacidad de absorción de los sumideros es"
     ]
   ],
   "ecologicos": [
@@ -3521,6 +5117,30 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title2",
+      "art-35",
+      "Artículo 35. Sostenibilidad en la gestión de las empres"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title5",
+      "art-42",
+      "Artículo 42. Contenido de los planes hidrológicos de cu"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-59",
+      "Artículo 59. Concesión administrativa."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-98",
+      "Artículo 98. Limitaciones medioambientales a las autori"
     ]
   ],
   "economatos": [
@@ -3537,6 +5157,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2007-19744",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "eclesiasticas": [
@@ -3551,6 +5177,158 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-89",
       "Artículo 89."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-136",
+      "Artículo 136. Extensión."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title12",
+      "art-437",
+      "Artículo 437. Forma de la demanda. Acumulación objetiva"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-748",
+      "Artículo 748. Ámbito de aplicación del presente título."
+    ]
+  ],
+  "eclesiastica": [
+    [
+      "BOE-A-1986-21944",
+      "title2",
+      "art-47",
+      "Art. 47."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-136",
+      "Artículo 136. Extensión."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-778",
+      "Artículo 778. Eficacia civil de resoluciones de los tri"
+    ]
+  ],
+  "ecologico": [
+    [
+      "BOE-A-2007-8444",
+      "title6",
+      "art-72",
+      "Artículo 72. Aguas."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title5",
+      "art-43",
+      "Artículo 43. Previsiones de los planes hidrológicos de "
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-92-bis",
+      "Artículo 92 bis. Objetivos medioambientales."
+    ]
+  ],
+  "ecah": [
+    [
+      "BOE-A-2024-22444",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-22444",
+      "title3",
+      "art-8",
+      "Artículo 8. Control y vigilancia de los retornos de reg"
+    ],
+    [
+      "BOE-A-2024-22444",
+      "title5",
+      "art-12",
+      "Artículo 12. Prescripciones comunes para todas las inst"
+    ],
+    [
+      "BOE-A-2024-22444",
+      "title5",
+      "art-13",
+      "Artículo 13. Obligaciones adicionales respecto a las in"
+    ],
+    [
+      "BOE-A-2024-22444",
+      "title7",
+      "art-15",
+      "Artículo 15. Control, comprobación, certificación e ins"
+    ]
+  ],
+  "economizando": [
+    [
+      "BOE-A-2001-14276",
+      "title5",
+      "art-40",
+      "Artículo 40. Objetivos y criterios de la planificación "
+    ]
+  ],
+  "ecorregiones": [
+    [
+      "BOE-A-2001-14276",
+      "title5",
+      "art-42",
+      "Artículo 42. Contenido de los planes hidrológicos de cu"
+    ]
+  ],
+  "eclipses": [
+    [
+      "BOE-A-2026-11397",
+      "title1",
+      "art-1",
+      "Artículo 1. Acontecimientos de excepcional interés públ"
+    ],
+    [
+      "BOE-A-2026-11397",
+      "title1",
+      "art-2",
+      "Artículo 2. Duración de los programas de apoyo."
+    ]
+  ],
+  "economicoadministrativa": [
+    [
+      "BOE-A-2003-23186",
+      "title5",
+      "art-249",
+      "Artículo 249. Recurso contencioso-administrativo."
+    ]
+  ],
+  "eclesiasticos": [
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-778",
+      "Artículo 778. Eficacia civil de resoluciones de los tri"
+    ]
+  ],
+  "economato": [
+    [
+      "BOE-A-2026-3212",
+      "title4",
+      "art-53",
+      "Artículo 53. Imposibilidad de corte a los suministros d"
+    ]
+  ],
+  "ecologistas": [
+    [
+      "BOE-A-2007-19744",
+      "title1",
+      "art-8",
+      "Artículo 8. Información al público."
     ]
   ]
 };

@@ -7,6 +7,60 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-107",
       "Artículo 107. Hundimiento de buques."
+    ],
+    [
+      "BOE-A-2025-23895",
+      "title3",
+      "art-7",
+      "Artículo 7. Canon por utilización de otras instalacione"
+    ],
+    [
+      "BOE-A-2025-23895",
+      "title3",
+      "art-8",
+      "Artículo 8. Canon por utilización de puntos de carga ti"
+    ],
+    [
+      "BOE-A-2025-23896",
+      "title3",
+      "art-7",
+      "Artículo 7. Canon por utilización de otras instalacione"
+    ],
+    [
+      "BOE-A-2025-23896",
+      "title3",
+      "art-8",
+      "Artículo 8. Canon por utilización de puntos de carga ti"
+    ],
+    [
+      "BOE-A-2026-25162",
+      "title3",
+      "art-8",
+      "Artículo 8. Canon por utilización de otras instalacione"
+    ],
+    [
+      "BOE-A-2026-25162",
+      "title3",
+      "art-9",
+      "Artículo 9. Canon por utilización de puntos de carga ti"
+    ],
+    [
+      "BOE-A-2026-25163",
+      "title3",
+      "art-8",
+      "Artículo 8. Canon por utilización de otras instalacione"
+    ],
+    [
+      "BOE-A-2026-25163",
+      "title3",
+      "art-9",
+      "Artículo 9. Canon por utilización de puntos de carga ti"
+    ],
+    [
+      "BOE-A-2010-4132",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de instalaciones comunes a todos"
     ]
   ],
   "ilicitas": [
@@ -15,6 +69,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-111",
       "Artículo 111. Prevención de actividades ilícitas y tráf"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title21",
+      "art-732",
+      "Artículo 732. Solicitud de las medidas cautelares."
     ]
   ],
   "ilegal": [
@@ -99,6 +159,42 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-71",
       "Artículo 71. Prohibiciones de contratar."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-94",
+      "Artículo 94"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-217",
+      "Artículo 217. Carga de la prueba."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-221",
+      "Artículo 221. Sentencias dictadas en procesos promovido"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-287",
+      "Artículo 287. Ilicitud de la prueba."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title21",
+      "art-727",
+      "Artículo 727. Medidas cautelares específicas."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-778-quinquies",
+      "Artículo 778 quinquies. Procedimiento."
     ]
   ],
   "ilicito": [
@@ -119,6 +215,42 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title5",
+      "art-60",
+      "Artículo 60. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title8",
+      "art-99",
+      "Artículo 99. Indicios de delito."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-107-quinquies",
+      "Artículo 107 quinquies. Infracciones del Reglamento (UE"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-778-quater",
+      "Artículo 778 quáter. Ámbito de aplicación. Normas gener"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-778-quinquies",
+      "Artículo 778 quinquies. Procedimiento."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-778-sexies",
+      "Artículo 778 sexies. Declaración de ilicitud de un tras"
     ]
   ],
   "ilegalidad": [
@@ -177,6 +309,690 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title21",
       "art-466",
       "Artículo 466."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title2",
+      "art-1",
+      "Artículo 1. Illes Balears."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title2",
+      "art-2",
+      "Artículo 2. El territorio."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title2",
+      "art-4",
+      "Artículo 4. La lengua propia."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title2",
+      "art-5",
+      "Artículo 5. Los territorios con vínculos lingüísticos y"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title2",
+      "art-6",
+      "Artículo 6. Los símbolos de las Illes Balears."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title2",
+      "art-7",
+      "Artículo 7. Capital de las Illes Balears."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title2",
+      "art-8",
+      "Artículo 8. La organización territorial."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title2",
+      "art-9",
+      "Artículo 9. La condición política de los isleños."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title2",
+      "art-10",
+      "Artículo 10. Las disposiciones de los poderes públicos "
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title2",
+      "art-11",
+      "Artículo 11. Comunidades isleñas fuera del territorio."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title2",
+      "art-12",
+      "Artículo 12. Principios rectores de la actividad públic"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos, deberes y libertades reconocidos"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title3",
+      "art-14",
+      "Artículo 14. Derechos en relación con las Administracio"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title3",
+      "art-15",
+      "Artículo 15. Derechos de participación."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title3",
+      "art-16",
+      "Artículo 16. Derechos sociales."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title3",
+      "art-18",
+      "Artículo 18. Derechos en el ámbito cultural y en relaci"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title3",
+      "art-19",
+      "Artículo 19. Derechos en relación con las personas depe"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title3",
+      "art-21",
+      "Artículo 21. Pobreza e inserción social."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title3",
+      "art-22",
+      "Artículo 22. Derecho de acceso a una vivienda digna."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title3",
+      "art-23",
+      "Artículo 23. Medio ambiente."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title3",
+      "art-24",
+      "Artículo 24. Actividad turística y sector primario."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title3",
+      "art-27",
+      "Artículo 27. Derechos relativos a la ocupación y al tra"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title3",
+      "art-29",
+      "Artículo 29. Nuevas tecnologías y sociedad de la inform"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title4",
+      "art-30",
+      "Artículo 30. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title4",
+      "art-31",
+      "Artículo 31. Competencias de desarrollo legislativo y e"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title4",
+      "art-32",
+      "Artículo 32. Competencias ejecutivas."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title4",
+      "art-33",
+      "Artículo 33. Policía de las Illes Balears."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title4",
+      "art-34",
+      "Artículo 34. Protección y fomento de la cultura."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title4",
+      "art-35",
+      "Artículo 35. Enseñanza de la lengua propia."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title4",
+      "art-36",
+      "Artículo 36. Enseñanza."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title4",
+      "art-38",
+      "Artículo 38. Competencias inherentes al pleno ejercicio"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-40",
+      "Artículo 40. Funciones y sede del Parlamento."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-42",
+      "Artículo 42. Elegibles."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-43",
+      "Artículo 43. Electores."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-44",
+      "Artículo 44. Estatuto de los Diputados."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-48",
+      "Artículo 48. Potestad legislativa."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-49",
+      "Artículo 49. Decretos leyes."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-50",
+      "Artículo 50. Funciones."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-51",
+      "Artículo 51. Sindicatura de Greuges."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-52",
+      "Artículo 52. Causas de finalización de la legislatura."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-54",
+      "Artículo 54. Elección del Presidente de las Illes Balea"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-55",
+      "Artículo 55. Disolución del Parlamento."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-56",
+      "Artículo 56. Funciones del Presidente o de la President"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-57",
+      "Artículo 57. El Gobierno y su sede."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-58",
+      "Artículo 58. Competencias del Gobierno."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-60",
+      "Artículo 60. Publicación de los actos del Gobierno."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-61",
+      "Artículo 61. Los Consejos Insulares."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-64",
+      "Artículo 64. Composición y régimen electoral."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-65",
+      "Artículo 65. El Pleno."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-68",
+      "Artículo 68. Funcionamiento y régimen jurídico."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-69",
+      "Artículo 69. Cláusula de cierre."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-73",
+      "Artículo 73. Actividad de fomento y fijación de polític"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-74",
+      "Artículo 74. Conferencia de Presidentes."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-75",
+      "Artículo 75. Los municipios."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-76",
+      "Artículo 76. El Consejo Consultivo de las Illes Balears"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-77",
+      "Artículo 77. Consejo Audiovisual de las Illes Balears."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-78",
+      "Artículo 78. Consejo Económico y Social."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-79",
+      "Artículo 79. La administración propia."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-80",
+      "Artículo 80. Ejecución de las funciones administrativas"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-81",
+      "Artículo 81. Control jurisdiccional."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-82",
+      "Artículo 82. Sindicatura de Cuentas."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-83",
+      "Artículo 83. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-84",
+      "Artículo 84. Potestad legislativa y función ejecutiva d"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-85",
+      "Artículo 85. Desarrollo legislativo y función ejecutiva"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-86",
+      "Artículo 86. Actividad de fomento."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-87",
+      "Artículo 87. Derecho propio."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title6",
+      "art-88",
+      "Artículo 88. Derecho a la información."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title6",
+      "art-89",
+      "Artículo 89. Publicidad institucional."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title6",
+      "art-90",
+      "Artículo 90. De los medios públicos de comunicación."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title6",
+      "art-91",
+      "Artículo 91. Del control parlamentario."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title6",
+      "art-92",
+      "Artículo 92. Protección de los derechos en los medios a"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title7",
+      "art-93",
+      "Artículo 93. El Tribunal Superior de Justicia de las Il"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title7",
+      "art-94",
+      "Artículo 94. Competencias."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title7",
+      "art-95",
+      "Artículo 95. El Presidente o la Presidenta del Tribunal"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title7",
+      "art-96",
+      "Artículo 96. El Consejo de Justicia de las Illes Balear"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title7",
+      "art-97",
+      "Artículo 97. Puestos vacantes y resolución de concursos"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title7",
+      "art-98",
+      "Artículo 98. Administración de Justicia."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title7",
+      "art-99",
+      "Artículo 99. Notarías y registros."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title7",
+      "art-100",
+      "Artículo 100. Nombramiento de magistrados del Tribunal "
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title8",
+      "art-101",
+      "Artículo 101. Proyección en el exterior."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title8",
+      "art-102",
+      "Artículo 102. Convenios internacionales y participación"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title8",
+      "art-105",
+      "Artículo 105. Poblaciones estructuralmente menos desarr"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title8",
+      "art-106",
+      "Artículo 106. Unión Europea."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title8",
+      "art-110",
+      "Artículo 110. Participación, negociación con la Unión E"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title8",
+      "art-111",
+      "Artículo 111. Participación en la delegación española d"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title8",
+      "art-112",
+      "Artículo 112. Control del principio de subsidiariedad."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title8",
+      "art-114",
+      "Artículo 114. Relaciones con el Estado y con otras Comu"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title8",
+      "art-116",
+      "Artículo 116. Principios de las relaciones Comunidad Au"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title8",
+      "art-117",
+      "Artículo 117. Instrumento de colaboración y de relación"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title8",
+      "art-119",
+      "Artículo 119. Protocolos de carácter cultural."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title9",
+      "art-120",
+      "Artículo 120. Principios."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title9",
+      "art-121",
+      "Artículo 121. Autonomía y suficiencia."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title9",
+      "art-122",
+      "Artículo 122. Lealtad institucional y modificación del "
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title9",
+      "art-123",
+      "Artículo 123. Solidaridad y suficiencia financiera."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title9",
+      "art-124",
+      "Artículo 124. Responsabilidad fiscal."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title9",
+      "art-125",
+      "Artículo 125. Comisión Mixta de Economía y Hacienda."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title9",
+      "art-126",
+      "Artículo 126. Funciones de la Comisión Mixta."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title9",
+      "art-127",
+      "Artículo 127. Competencia y patrimonio."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title9",
+      "art-128",
+      "Artículo 128. Recursos."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title9",
+      "art-129",
+      "Artículo 129. Competencias en materia tributaria."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title9",
+      "art-130",
+      "Artículo 130. Criterios y principios."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title9",
+      "art-131",
+      "Artículo 131. Actualización de la financiación."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title9",
+      "art-132",
+      "Artículo 132. Endeudamiento y deuda pública."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title9",
+      "art-133",
+      "Artículo 133. Agencia Tributaria."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title9",
+      "art-134",
+      "Artículo 134. Revisión de reclamaciones."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title9",
+      "art-135",
+      "Artículo 135. El presupuesto."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title9",
+      "art-136",
+      "Artículo 136. Estabilidad presupuestaria."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title9",
+      "art-137",
+      "Artículo 137. Principios rectores."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title9",
+      "art-138",
+      "Artículo 138. Recursos de los Consejos Insulares."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title10",
+      "art-139",
+      "Artículo 139. Iniciativa."
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-9",
+      "Artículo 9. Dirección General de la Marina Mercante."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title7",
+      "art-157",
+      "Artículo 157. Financiación."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title3",
+      "art-70",
+      "Artículo 70. Tipo impositivo."
     ]
   ],
   "ilicitos": [
@@ -185,6 +1001,36 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-60",
+      "Artículo 60. Código de Buen Gobierno."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title3",
+      "art-52",
+      "Artículo 52. Competencia territorial en casos especiale"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-778-quater",
+      "Artículo 778 quáter. Ámbito de aplicación. Normas gener"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-778-quinquies",
+      "Artículo 778 quinquies. Procedimiento."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-778-sexies",
+      "Artículo 778 sexies. Declaración de ilicitud de un tras"
     ]
   ],
   "ilustrisima": [
@@ -193,6 +1039,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title14",
       "art-324",
       "Artículo 324."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title9",
+      "art-125",
+      "Artículo 125. Los Tenientes de Alcalde."
     ]
   ],
   "ilegales": [
@@ -213,6 +1065,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title8",
       "art-95",
       "Artículo 95. Faltas disciplinarias."
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title1",
+      "art-13",
+      "Artículo 13. Requisitos para obtener la condición de be"
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title7",
+      "art-260",
+      "Artículo 260. Disposiciones generales."
     ]
   ],
   "ilegitimamente": [
@@ -221,6 +1085,66 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title25",
       "art-497",
       "Artículo 497."
+    ]
+  ],
+  "ilicitud": [
+    [
+      "BOE-A-2003-20977",
+      "title1",
+      "art-13",
+      "Artículo 13. Requisitos para obtener la condición de be"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-287",
+      "Artículo 287. Ilicitud de la prueba."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title18",
+      "art-569",
+      "Artículo 569. Suspensión por prejudicialidad penal."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-697",
+      "Artículo 697. Suspensión de la ejecución por prejudicia"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-778-quinquies",
+      "Artículo 778 quinquies. Procedimiento."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-778-sexies",
+      "Artículo 778 sexies. Declaración de ilicitud de un tras"
+    ]
+  ],
+  "ilegitimos": [
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-40",
+      "Artículo 40. Registro Estatal de Entidades Deportivas."
+    ]
+  ],
+  "ilustrado": [
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-363",
+      "Artículo 363. Limitación del número de testigos."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title11",
+      "art-433",
+      "Artículo 433. Desarrollo del acto del juicio."
     ]
   ]
 };

@@ -127,6 +127,12 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación de la Orden."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title4",
+      "art-98",
+      "Artículo 98. Base liquidable."
     ]
   ]
 };

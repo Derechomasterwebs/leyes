@@ -403,6 +403,438 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-11",
       "Artículo 11. Resolución del procedimiento de certificac"
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title2",
+      "art-13",
+      "Art. 13."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title2",
+      "art-30",
+      "Art. 30."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title2",
+      "art-44",
+      "Art. 44."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title3",
+      "art-82",
+      "Art. 82."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-48",
+      "Artículo 48. Potestad legislativa."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-70",
+      "Artículo 70."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-75",
+      "Artículo 75."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title7",
+      "art-97",
+      "Artículo 97."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title7",
+      "art-99",
+      "Artículo 99."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title7",
+      "art-103-bis",
+      "Artículo 103 bis. Masa salarial del personal laboral de"
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title7",
+      "art-104",
+      "Artículo 104."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title7",
+      "art-104-bis",
+      "Artículo 104 bis. Personal eventual de las Entidades Lo"
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title8",
+      "art-107",
+      "Artículo 107."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title8",
+      "art-112",
+      "Artículo 112."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title3",
+      "art-45",
+      "Artículo 45. Promulgación y publicación de las leyes."
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos para el otorgamiento de las subv"
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title1",
+      "art-17",
+      "Artículo 17. Bases reguladoras de la concesión de las s"
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title2",
+      "art-23",
+      "Artículo 23. Iniciación."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title3",
+      "art-45",
+      "Artículo 45. Adaptación de la normativa tributaria a la"
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-13",
+      "Artículo 13. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title3",
+      "art-20",
+      "Artículo 20. Deportistas de alto nivel y de alto rendim"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-45",
+      "Artículo 45. Estructura y funcionamiento de las federac"
+    ],
+    [
+      "BOE-A-1991-30862",
+      "title3",
+      "art-12",
+      "Art. 12."
+    ],
+    [
+      "BOE-A-2007-10868",
+      "title1",
+      "art-4",
+      "Artículo 4. Concepto de garantía de origen."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title1",
+      "art-6",
+      "Artículo 6. Documento de la emisión."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title2",
+      "art-15",
+      "Artículo 15"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-60-2",
+      "Artículo 60.bis. Obligaciones de los órganos de adminis"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title5",
+      "art-74",
+      "Artículo 74"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-98",
+      "Artículo 98"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-102",
+      "Artículo 102. Sanciones por infracciones muy graves."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-103",
+      "Artículo 103."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-105",
+      "Artículo 105"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-106",
+      "Artículo 106"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title4",
+      "art-8",
+      "Artículo 8. Los títulos universitarios oficiales."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-38",
+      "Artículo 38. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-72",
+      "Artículo 72. Concursos de movilidad del profesorado."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-91",
+      "Artículo 91. Acceso a plazas de personal técnico, de ge"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-81",
+      "Artículo 81. Constitución de las mutuas colaboradoras c"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-101",
+      "Artículo 101. Disolución y liquidación."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-132",
+      "Artículo 132. Notificaciones de actos administrativos p"
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title3",
+      "art-17",
+      "Artículo 17. Elaboración, publicación y publicidad de l"
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title3",
+      "art-19",
+      "Artículo 19. Recurso contencioso administrativo."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-69",
+      "Artículo 69. Valor base de la reducción."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title5",
+      "art-132",
+      "Artículo 132. Tasas."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title8",
+      "art-169",
+      "Artículo 169. Publicidad, aprobación definitiva y entra"
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title1",
+      "art-10",
+      "Artículo 10. Ámbito temporal de las normas tributarias."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title1",
+      "art-12",
+      "Artículo 12. Interpretación de las normas tributarias."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title3",
+      "art-84",
+      "Artículo 84. Competencia territorial en la aplicación d"
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title3",
+      "art-112",
+      "Artículo 112. Notificación por comparecencia."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title12",
+      "art-447-bis",
+      "Artículo 447 bis. Especialidades para la tramitación de"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title13",
+      "art-481",
+      "Artículo 481. Contenido del escrito de interposición de"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-644",
+      "Artículo 644. Convocatoria de la subasta."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-645",
+      "Artículo 645. Anuncio y publicidad de la subasta."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-646",
+      "Artículo 646. Contenido del anuncio y de la publicidad "
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-648",
+      "Artículo 648. Subasta electrónica."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-656",
+      "Artículo 656. Certificación de dominio y cargas."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-660",
+      "Artículo 660. Forma de practicarse las comunicaciones."
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title2",
+      "art-6",
+      "Artículo 6. Operador del sistema y gestor de la red de "
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title2",
+      "art-11",
+      "Artículo 11. Elaboración de las propuestas de desarroll"
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title2",
+      "art-14",
+      "Artículo 14. Programa anual de instalaciones de la red "
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title6",
+      "art-93",
+      "Artículo 93. Instalación de equipos de medida y control"
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title6",
+      "art-110-bis",
+      "Artículo 110 bis. Información al consumidor sobre el or"
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title7",
+      "art-125",
+      "Artículo 125. Información pública."
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title7",
+      "art-128",
+      "Artículo 128. Resolución."
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title7",
+      "art-138",
+      "Artículo 138. Resolución."
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title7",
+      "art-144",
+      "Artículo 144. Información pública."
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title7",
+      "art-148",
+      "Artículo 148. Resolución."
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title4",
+      "art-38",
+      "Artículo 38. Modificación del contrato de acceso de ter"
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title4",
+      "art-29",
+      "Artículo 29. Resolución, efectos, publicación e inscrip"
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title4",
+      "art-31",
+      "Artículo 31. Expedición de certificados."
+    ],
+    [
+      "BOE-A-2026-2553",
+      "title5",
+      "art-31",
+      "Artículo 31. Provisión de puestos de trabajo."
     ]
   ],
   "bordo": [
@@ -531,6 +963,96 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2015-11346",
+      "title2",
+      "art-3",
+      "Artículo 3. Trabajadores por cuenta ajena."
+    ],
+    [
+      "BOE-A-2015-11346",
+      "title2",
+      "art-4",
+      "Artículo 4. Trabajadores por cuenta propia."
+    ],
+    [
+      "BOE-A-2015-11346",
+      "title2",
+      "art-6",
+      "Artículo 6. Excepción al principio de territorialidad."
+    ],
+    [
+      "BOE-A-2015-11346",
+      "title2",
+      "art-10",
+      "Artículo 10. Clasificación de personas trabajadoras."
+    ],
+    [
+      "BOE-A-2015-11346",
+      "title2",
+      "art-14",
+      "Artículo 14. Prestaciones."
+    ],
+    [
+      "BOE-A-2015-11346",
+      "title2",
+      "art-21",
+      "Artículo 21. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2015-11346",
+      "title2",
+      "art-35",
+      "Artículo 35. Servicios sociales y asistencia social."
+    ],
+    [
+      "BOE-A-2015-11346",
+      "title3",
+      "art-39",
+      "Artículo 39. Sanidad marítima."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-4",
+      "Artículo 4. Conceptos y definiciones."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-9",
+      "Artículo 9. Exenciones."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title4",
+      "art-94",
+      "Artículo 94. Exenciones."
+    ],
+    [
+      "BOE-A-2025-23895",
+      "title3",
+      "art-7",
+      "Artículo 7. Canon por utilización de otras instalacione"
+    ],
+    [
+      "BOE-A-2025-23896",
+      "title3",
+      "art-7",
+      "Artículo 7. Canon por utilización de otras instalacione"
+    ],
+    [
+      "BOE-A-2026-25162",
+      "title3",
+      "art-8",
+      "Artículo 8. Canon por utilización de otras instalacione"
+    ],
+    [
+      "BOE-A-2026-25163",
+      "title3",
+      "art-8",
+      "Artículo 8. Canon por utilización de otras instalacione"
     ]
   ],
   "botadura": [
@@ -539,6 +1061,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-115",
       "Artículo 115. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-11397",
+      "title1",
+      "art-1",
+      "Artículo 1. Acontecimientos de excepcional interés públ"
+    ],
+    [
+      "BOE-A-2026-11397",
+      "title1",
+      "art-2",
+      "Artículo 2. Duración de los programas de apoyo."
     ]
   ],
   "bonificaciones": [
@@ -589,6 +1123,216 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-51",
       "Artículo 51."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title9",
+      "art-129",
+      "Artículo 129. Competencias en materia tributaria."
+    ],
+    [
+      "BOE-A-2012-14301",
+      "title1",
+      "art-10",
+      "Artículo 10. Bonificaciones derivadas de la utilización"
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title3",
+      "art-65",
+      "Artículo 65. Mejora de las deducciones en el Impuesto s"
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-7",
+      "Artículo 7. Secretaría General de Transportes Aéreo y M"
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-9",
+      "Artículo 9. Dirección General de la Marina Mercante."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title6",
+      "art-57-bis",
+      "Artículo 57 bis. Bonificación de la cuota en Ceuta y Me"
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title6",
+      "art-58",
+      "Artículo 58. Deducciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2002-25039",
+      "title3",
+      "art-20",
+      "Artículo 20. Deducción de la cuota del Impuesto sobre S"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-20",
+      "Artículo 20. Adquisición, mantenimiento, pérdida y rein"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-34",
+      "Artículo 34. Actas de liquidación de cuotas."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-214",
+      "Artículo 214. Pensión de jubilación activa."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-215",
+      "Artículo 215. Jubilación parcial."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title3",
+      "art-16",
+      "Artículo 16. Contenido de las ordenanzas fiscales."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-71",
+      "Artículo 71. Cuota íntegra y cuota líquida."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-73",
+      "Artículo 73. Bonificaciones obligatorias."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-74",
+      "Artículo 74. Bonificaciones potestativas."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-77",
+      "Artículo 77. Gestión tributaria del impuesto."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-84",
+      "Artículo 84. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-88",
+      "Artículo 88. Bonificaciones obligatorias y potestativas"
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-91",
+      "Artículo 91. Matrícula del impuesto."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-95",
+      "Artículo 95. Cuota."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-103",
+      "Artículo 103. Gestión tributaria del impuesto."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-108",
+      "Artículo 108. Tipo de gravamen. Cuota íntegra y cuota l"
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title1",
+      "art-8",
+      "Artículo 8. Reserva de ley tributaria."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title2",
+      "art-35",
+      "Artículo 35. Obligados tributarios."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title2",
+      "art-56",
+      "Artículo 56. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title4",
+      "art-197",
+      "Artículo 197. Infracción tributaria por imputar incorre"
+    ],
+    [
+      "BOE-A-2025-23895",
+      "title3",
+      "art-7",
+      "Artículo 7. Canon por utilización de otras instalacione"
+    ],
+    [
+      "BOE-A-2025-23896",
+      "title3",
+      "art-7",
+      "Artículo 7. Canon por utilización de otras instalacione"
+    ],
+    [
+      "BOE-A-2026-24437",
+      "title3",
+      "art-31",
+      "Artículo 31. Modificación del Real Decreto 475/2014, de"
+    ],
+    [
+      "BOE-A-2026-25162",
+      "title2",
+      "art-6",
+      "Artículo 6. Bonificación de cánones por la utilización "
+    ],
+    [
+      "BOE-A-2026-25162",
+      "title3",
+      "art-8",
+      "Artículo 8. Canon por utilización de otras instalacione"
+    ],
+    [
+      "BOE-A-2026-25163",
+      "title2",
+      "art-6",
+      "Artículo 6. Bonificación de cánones por la utilización "
+    ],
+    [
+      "BOE-A-2026-25163",
+      "title3",
+      "art-8",
+      "Artículo 8. Canon por utilización de otras instalacione"
     ]
   ],
   "bovina": [
@@ -725,6 +1469,54 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-36",
       "Artículo 36. Inversiones."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title1",
+      "art-2",
+      "Artículo 2"
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title5",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title5",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title5",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title5",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-682",
+      "Artículo 682. Ámbito del presente capítulo."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-685",
+      "Artículo 685. Demanda ejecutiva y documentos que han de"
     ]
   ],
   "borrador": [
@@ -787,6 +1579,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title39",
       "art-609",
       "Artículo 609."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-4",
+      "Artículo 4. Conceptos y definiciones."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-305",
+      "Artículo 305. Modo de responder al interrogatorio."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-370",
+      "Artículo 370. Examen del testigo sobre las preguntas ad"
+    ],
+    [
+      "BOE-A-2026-2553",
+      "title6",
+      "art-34",
+      "Artículo 34. Objeto, vigencia y aprobación del Contrato"
     ]
   ],
   "borrado": [
@@ -795,6 +1611,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-10",
       "Artículo 10. Presentación del modelo 190 en soporte dir"
+    ],
+    [
+      "BOE-A-2024-22444",
+      "title2",
+      "art-5",
+      "Artículo 5. Características de los sistemas de control "
     ]
   ],
   "boletines": [
@@ -857,6 +1679,36 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title29",
       "art-531",
       "Artículo 531."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title2",
+      "art-13",
+      "Art. 13."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title3",
+      "art-45",
+      "Artículo 45. Adaptación de la normativa tributaria a la"
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title3",
+      "art-7",
+      "Artículo 7. Delegación."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title14",
+      "art-501",
+      "Artículo 501. Rescisión de sentencia firme a instancias"
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title7",
+      "art-163",
+      "Artículo 163. Revisiones periódicas."
     ]
   ],
   "bolsa": [
@@ -877,6 +1729,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title21",
       "art-451",
       "Artículo 451."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-50",
+      "Artículo 50"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-52",
+      "Artículo 52"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-251",
+      "Artículo 251. Reglas de determinación de la cuantía."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-635",
+      "Artículo 635. Acciones y otras formas de participación "
     ]
   ],
   "bolsas": [
@@ -921,6 +1797,132 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-5",
       "Artículo 5. Reglas relativas al origen y transformación"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title4",
+      "art-30",
+      "Artículo 30. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-31",
+      "Artículo 31"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-32",
+      "Artículo 32"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-45",
+      "Artículo 45"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-46",
+      "Artículo 46"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-47",
+      "Artículo 47"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-48",
+      "Artículo 48"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-49",
+      "Artículo 49"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-50",
+      "Artículo 50"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-52",
+      "Artículo 52"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-84",
+      "Artículo 84. Ámbito de la supervisión, inspección y san"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-90",
+      "Artículo 90. Secreto profesional."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-80",
+      "Artículo 80. Profesoras y Profesores Sustitutas/os."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-4",
+      "Artículo 4. Conceptos y definiciones."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-15",
+      "Artículo 15. Fabricación, transformación y tenencia."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-64",
+      "Artículo 64. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-64-ter",
+      "Artículo 64 ter. No sujeción."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-64-sexies",
+      "Artículo 64 sexies. Base imponible."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-64-septies",
+      "Artículo 64 septies. Tipo impositivo."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-64-octies",
+      "Artículo 64 octies. Exenciones."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-64-2",
+      "Artículo 64 nonies. Devoluciones."
     ]
   ],
   "bonificacion": [
@@ -941,6 +1943,138 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "articulo-diez-regimen-fiscal-de-las-uniones-temporales-de-em",
       "Artículo diez. Régimen fiscal de las Uniones Temporales"
+    ],
+    [
+      "BOE-A-2012-14301",
+      "title1",
+      "art-10",
+      "Artículo 10. Bonificaciones derivadas de la utilización"
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title6",
+      "art-57-bis",
+      "Artículo 57 bis. Bonificación de la cuota en Ceuta y Me"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title9",
+      "art-32",
+      "Artículo 32. Becas y ayudas al estudio."
+    ],
+    [
+      "BOE-A-2002-25039",
+      "title3",
+      "art-27",
+      "Artículo 27. Programas de apoyo a acontecimientos de ex"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-127-bis",
+      "Artículo 127 bis. Mecanismo de Equidad Intergeneraciona"
+    ],
+    [
+      "BOE-A-2015-11346",
+      "title2",
+      "art-11",
+      "Artículo 11. Coeficientes correctores."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title3",
+      "art-9",
+      "Artículo 9. Beneficios fiscales, régimen y compensación"
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title3",
+      "art-24",
+      "Artículo 24. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-73",
+      "Artículo 73. Bonificaciones obligatorias."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-74",
+      "Artículo 74. Bonificaciones potestativas."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-88",
+      "Artículo 88. Bonificaciones obligatorias y potestativas"
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-95",
+      "Artículo 95. Cuota."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-103",
+      "Artículo 103. Gestión tributaria del impuesto."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-108",
+      "Artículo 108. Tipo de gravamen. Cuota íntegra y cuota l"
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title7",
+      "art-159",
+      "Artículo 159. Financiación."
+    ],
+    [
+      "BOE-A-2025-23895",
+      "title3",
+      "art-7",
+      "Artículo 7. Canon por utilización de otras instalacione"
+    ],
+    [
+      "BOE-A-2025-23896",
+      "title3",
+      "art-7",
+      "Artículo 7. Canon por utilización de otras instalacione"
+    ],
+    [
+      "BOE-A-2026-25162",
+      "title2",
+      "art-6",
+      "Artículo 6. Bonificación de cánones por la utilización "
+    ],
+    [
+      "BOE-A-2026-25162",
+      "title3",
+      "art-8",
+      "Artículo 8. Canon por utilización de otras instalacione"
+    ],
+    [
+      "BOE-A-2026-25163",
+      "title2",
+      "art-6",
+      "Artículo 6. Bonificación de cánones por la utilización "
+    ],
+    [
+      "BOE-A-2026-25163",
+      "title3",
+      "art-8",
+      "Artículo 8. Canon por utilización de otras instalacione"
     ]
   ],
   "bono": [
@@ -949,6 +2083,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-22",
       "Artículo 22. Extinción y prescripción."
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones del comercializador de energí"
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title4",
+      "art-31",
+      "Artículo 31. Traspaso y subrogación del contrato de sum"
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title4",
+      "art-46",
+      "Artículo 46. Procedimiento de suspensión del suministro"
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title4",
+      "art-53",
+      "Artículo 53. Imposibilidad de corte a los suministros d"
     ]
   ],
   "botanicos": [
@@ -965,6 +2123,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-36",
       "Artículo 36. Importaciones de pequeños envíos."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-21",
+      "Artículo 21. Exenciones."
     ]
   ],
   "bosques": [
@@ -973,6 +2137,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title8",
       "art-91",
       "Artículo 91. Tipos impositivos reducidos."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title4",
+      "art-89",
+      "Artículo 89. Capacidad de absorción de los sumideros es"
     ]
   ],
   "botanica": [
@@ -995,6 +2165,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-5",
       "Artículo 5. Reglas relativas al origen y transformación"
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-27",
+      "Artículo 27. Ambito objetivo."
     ]
   ],
   "borja": [
@@ -1031,6 +2207,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title14",
       "art-307",
       "Artículo 307."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title5",
+      "art-41",
+      "Artículo 41. Elaboración de los planes hidrológicos de "
     ]
   ],
   "borrara": [
@@ -1039,6 +2221,198 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title16",
       "art-427",
       "Artículo 427."
+    ]
+  ],
+  "bombeo": [
+    [
+      "BOE-A-2024-22444",
+      "title2",
+      "art-3",
+      "Artículo 3. Sistemas de control volumétrico y tipos de "
+    ],
+    [
+      "BOE-A-2007-10868",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-10868",
+      "title2",
+      "art-8",
+      "Artículo 8. Solicitud."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title8",
+      "art-112-bis",
+      "Artículo 112 bis. Canon por utilización de las aguas co"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title10",
+      "art-122",
+      "Artículo 122. Concepto de obra hidráulica."
+    ]
+  ],
+  "bomba": [
+    [
+      "BOE-A-2024-22444",
+      "title5",
+      "art-12",
+      "Artículo 12. Prescripciones comunes para todas las inst"
+    ]
+  ],
+  "bombeado": [
+    [
+      "BOE-A-2007-10868",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ]
+  ],
+  "bornas": [
+    [
+      "BOE-A-2007-10868",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "bonus": [
+    [
+      "BOE-A-2013-3212",
+      "title3",
+      "art-10",
+      "Artículo 10. Informe anual sobre remuneraciones de los "
+    ]
+  ],
+  "bonificara": [
+    [
+      "BOE-A-1993-25359",
+      "title6",
+      "art-57-bis",
+      "Artículo 57 bis. Bonificación de la cuota en Ceuta y Me"
+    ]
+  ],
+  "bonald": [
+    [
+      "BOE-A-2026-11397",
+      "title1",
+      "art-1",
+      "Artículo 1. Acontecimientos de excepcional interés públ"
+    ],
+    [
+      "BOE-A-2026-11397",
+      "title1",
+      "art-2",
+      "Artículo 2. Duración de los programas de apoyo."
+    ]
+  ],
+  "botiquines": [
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-77",
+      "Artículo 77. Reserva de datos."
+    ],
+    [
+      "BOE-A-2015-11346",
+      "title3",
+      "art-39",
+      "Artículo 39. Sanidad marítima."
+    ]
+  ],
+  "bocas": [
+    [
+      "BOE-A-2004-4214",
+      "title3",
+      "art-20",
+      "Artículo 20. Hecho imponible."
+    ]
+  ],
+  "bonificada": [
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-103",
+      "Artículo 103. Gestión tributaria del impuesto."
+    ]
+  ],
+  "bombones": [
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-22",
+      "Artículo 22. Devoluciones."
+    ]
+  ],
+  "boquilla": [
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-59",
+      "Artículo 59. Conceptos y definiciones."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-64",
+      "Artículo 64. Ámbito objetivo."
+    ]
+  ],
+  "bolsita": [
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-64",
+      "Artículo 64. Ámbito objetivo."
+    ]
+  ],
+  "bolsitas": [
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-64",
+      "Artículo 64. Ámbito objetivo."
+    ]
+  ],
+  "bornes": [
+    [
+      "BOE-A-1992-28741",
+      "title4",
+      "art-84",
+      "Artículo 84. Tipos impositivos."
+    ]
+  ],
+  "bonificados": [
+    [
+      "BOE-A-2003-23186",
+      "title2",
+      "art-55",
+      "Artículo 55. Tipo de gravamen."
+    ]
+  ],
+  "bomberos": [
+    [
+      "BOE-A-2026-3212",
+      "title4",
+      "art-53",
+      "Artículo 53. Imposibilidad de corte a los suministros d"
+    ]
+  ],
+  "bonificado": [
+    [
+      "BOE-A-2026-25162",
+      "title2",
+      "art-6",
+      "Artículo 6. Bonificación de cánones por la utilización "
+    ],
+    [
+      "BOE-A-2026-25163",
+      "title2",
+      "art-6",
+      "Artículo 6. Bonificación de cánones por la utilización "
     ]
   ]
 };

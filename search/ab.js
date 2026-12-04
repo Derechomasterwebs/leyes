@@ -45,6 +45,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-12-1995-de-",
       "Artículo primero. Modificación de la Ley Orgánica 12/19"
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-9",
+      "Artículo 9. Dirección General de la Marina Mercante."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title3",
+      "art-65",
+      "Artículo 65. Hecho imponible."
     ]
   ],
   "abril": [
@@ -401,6 +413,552 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-87",
       "Artículo 87. Servicios especiales."
+    ],
+    [
+      "BOE-A-2008-16487",
+      "title3",
+      "art-12",
+      "Artículo 12. Evaluación de las cantidades acreditadas y"
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title2",
+      "art-33",
+      "Art. 33."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title2",
+      "art-39",
+      "Art. 39."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title2",
+      "art-44",
+      "Art. 44."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title3",
+      "art-53",
+      "Art. 53."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title3",
+      "art-60",
+      "Art. 60."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title3",
+      "art-62",
+      "Art. 62."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title3",
+      "art-65",
+      "Art. 65."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title3",
+      "art-93",
+      "Art. 93."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title3",
+      "art-107",
+      "Art. 107."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-24-bis",
+      "Artículo 24 bis."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-75-bis",
+      "Artículo 75 bis. Régimen retributivo de los miembros de"
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title6",
+      "art-85",
+      "Artículo 85."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title6",
+      "art-85-bis",
+      "Artículo 85 bis."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title7",
+      "art-92",
+      "Artículo 92. Funcionarios al servicio de la Administrac"
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title8",
+      "art-116-bis",
+      "Artículo 116 bis. Contenido y seguimiento del plan econ"
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title1",
+      "art-3",
+      "Artículo 3. Símbolos y capitalidad."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title2",
+      "art-8",
+      "Artículo 8. Objeto y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title2",
+      "art-14",
+      "Artículo 14. Seguimiento de planes estratégicos de subv"
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de subvención."
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title1",
+      "art-12",
+      "Artículo 12. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title1",
+      "art-14",
+      "Artículo 14. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title1",
+      "art-20",
+      "Artículo 20. Base de Datos Nacional de Subvenciones (BD"
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title2",
+      "art-35",
+      "Artículo 35. Sostenibilidad en la gestión de las empres"
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title3",
+      "art-41",
+      "Artículo 41. Modificación de la Ley 7/1985, de 2 de abr"
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title3",
+      "art-60",
+      "Artículo 60. Objetivos en materia universitaria."
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-15",
+      "Artículo 15. Dirección General de Organización e Inspec"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title2",
+      "art-14",
+      "Artículo 14. Competencias del Consejo Superior de Depor"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-51",
+      "Artículo 51. Funciones propias de carácter privado de l"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-67",
+      "Artículo 67. Participaciones significativas."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title6",
+      "art-85",
+      "Artículo 85. Derechos de comercialización."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title9",
+      "art-116",
+      "Artículo 116. Actos de carácter administrativo."
+    ],
+    [
+      "BOE-A-2001-8436",
+      "title2",
+      "art-9",
+      "Artículo 9. Información y formación de los trabajadores"
+    ],
+    [
+      "BOE-A-2015-3178",
+      "title1",
+      "art-1",
+      "Artículo 1. Denominación y naturaleza."
+    ],
+    [
+      "BOE-A-2015-3178",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico y autonomía."
+    ],
+    [
+      "BOE-A-2015-3178",
+      "title3",
+      "art-11",
+      "Artículo 11. Personal de la Biblioteca Nacional de Espa"
+    ],
+    [
+      "BOE-A-2015-3178",
+      "title5",
+      "art-15",
+      "Artículo 15. Ingresos por actividades propias y cesión "
+    ],
+    [
+      "BOE-A-2024-22444",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-22444",
+      "title2",
+      "art-7",
+      "Artículo 7. Sistemas tecnológicos y frecuencias de enví"
+    ],
+    [
+      "BOE-A-2007-10868",
+      "title2",
+      "art-11",
+      "Artículo 11. Importación y exportación."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title2",
+      "art-14",
+      "Artículo 14"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-87-ter",
+      "Artículo 87 ter. Supervisión de las sociedades financie"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-91",
+      "Artículo 91. Cooperación de la Comisión Nacional del Me"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-91-bis",
+      "Artículo 91 bis. Intercambio de información de la Comis"
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title4",
+      "art-10",
+      "Artículo 10. Convalidación o adaptación de estudios, ho"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-70",
+      "Artículo 70. Personal de los cuerpos docentes universit"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-79",
+      "Artículo 79. Profesoras y Profesores Asociadas/os."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-22",
+      "Artículo 22. Naturaleza y régimen jurídico de los organ"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-29",
+      "Artículo 29. Nombramiento de los Presidentes de organis"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-109-ter",
+      "Artículo 109 ter. Régimen jurídico de la producción y s"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title10",
+      "art-127",
+      "Artículo 127. Prerrogativas de la obra hidráulica de in"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title10",
+      "art-128",
+      "Artículo 128. Coordinación de competencias concurrentes"
+    ],
+    [
+      "BOE-A-2000-12139",
+      "title3",
+      "art-5",
+      "Artículo 5. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2000-12139",
+      "title8",
+      "art-25",
+      "Artículo 25. Recursos y régimen jurisdiccional."
+    ],
+    [
+      "BOE-A-2000-11121",
+      "title2",
+      "art-3",
+      "Artículo 3. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2000-11121",
+      "title3",
+      "art-5",
+      "Artículo 5. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2000-12140",
+      "title3",
+      "art-5",
+      "Artículo 5. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2000-12140",
+      "title7",
+      "art-36",
+      "Artículo 36. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-68",
+      "Artículo 68. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-71",
+      "Artículo 71. Suministro de información a la Administrac"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-72",
+      "Artículo 72. Registro de Prestaciones Sociales Públicas"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-77",
+      "Artículo 77. Reserva de datos."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-78",
+      "Artículo 78. Régimen de personal."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-136",
+      "Artículo 136. Extensión."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-249-quater",
+      "Artículo 249 quater. Compatibilidad de la pensión de ju"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-287",
+      "Artículo 287. Protección por desempleo de los trabajado"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-288",
+      "Artículo 288. Protección por desempleo de los trabajado"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title5",
+      "art-308",
+      "Artículo 308. Cotización y recaudación."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title5",
+      "art-313-bis",
+      "Artículo 313 bis. Cotización de los artistas con bajos "
+    ],
+    [
+      "BOE-A-2015-11346",
+      "title3",
+      "art-39",
+      "Artículo 39. Sanidad marítima."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title3",
+      "art-6",
+      "Artículo 6. Principios de tributación local."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title3",
+      "art-7",
+      "Artículo 7. Delegación."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title3",
+      "art-8",
+      "Artículo 8. Colaboración."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title3",
+      "art-14",
+      "Artículo 14. Revisión de actos en vía administrativa."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title3",
+      "art-47",
+      "Artículo 47. Fijación."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-72",
+      "Artículo 72. Tipo de gravamen. Recargo por inmuebles ur"
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-77",
+      "Artículo 77. Gestión tributaria del impuesto."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-110",
+      "Artículo 110. Gestión tributaria del impuesto."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title5",
+      "art-147",
+      "Artículo 147. Subvenciones."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title8",
+      "art-168",
+      "Artículo 168. Procedimiento de elaboración y aprobación"
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title8",
+      "art-177",
+      "Artículo 177. Créditos extraordinarios y suplementos de"
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title8",
+      "art-185",
+      "Artículo 185. Competencias en materia de gestión de gas"
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title3",
+      "art-65",
+      "Artículo 65. Hecho imponible."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title4",
+      "art-94",
+      "Artículo 94. Exenciones."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title3",
+      "art-93",
+      "Artículo 93. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title3",
+      "art-95-bis",
+      "Artículo 95 bis. Publicidad de situaciones de incumplim"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title2",
+      "art-15-bis",
+      "Artículo 15 bis. Intervención en procesos de defensa de"
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title2",
+      "art-13",
+      "Artículo 13. Elaboración del plan de desarrollo."
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title7",
+      "art-132-quater",
+      "Artículo 132 quater. Autorización de explotación defini"
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "abonar": [
@@ -595,6 +1153,162 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-107",
       "Artículo 107. Derechos y garantías."
+    ],
+    [
+      "BOE-A-2008-16487",
+      "title3",
+      "art-12",
+      "Artículo 12. Evaluación de las cantidades acreditadas y"
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title4",
+      "art-88",
+      "Artículo 88. Pago de la subvención."
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title2",
+      "art-35",
+      "Artículo 35. Retención de pagos."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-36-quater",
+      "Artículo 36 quáter. Garantías orientadas a mitigar el r"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title8",
+      "art-113",
+      "Artículo 113. Canon de control de vertidos."
+    ],
+    [
+      "BOE-A-2000-12140",
+      "title5",
+      "art-12",
+      "Artículo 12. Prestaciones."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-282",
+      "Artículo 282. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-296",
+      "Artículo 296. Pago de las prestaciones."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-297",
+      "Artículo 297. Control de las prestaciones."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-298",
+      "Artículo 298. Obligaciones de los empresarios."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title5",
+      "art-313",
+      "Artículo 313. Cotización en supuestos de pluriactividad"
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title3",
+      "art-24",
+      "Artículo 24. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title1",
+      "art-8",
+      "Artículo 8. Reserva de ley tributaria."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title2",
+      "art-81",
+      "Artículo 81. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2025-23895",
+      "title3",
+      "art-7",
+      "Artículo 7. Canon por utilización de otras instalacione"
+    ],
+    [
+      "BOE-A-2025-23896",
+      "title3",
+      "art-7",
+      "Artículo 7. Canon por utilización de otras instalacione"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-342",
+      "Artículo 342. Llamamiento al perito designado, aceptaci"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title20",
+      "art-713",
+      "Artículo 713. Petición de liquidación y presentación de"
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title6",
+      "art-105",
+      "Artículo 105. Consecuencias del incumplimiento de la ca"
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title7",
+      "art-153",
+      "Artículo 153. Modificación de la servidumbre a instanci"
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones del consumidor directo en mer"
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title4",
+      "art-34",
+      "Artículo 34. Condiciones generales del contrato de acce"
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title4",
+      "art-52",
+      "Artículo 52. Gastos por desconexión y reconexión."
+    ],
+    [
+      "BOE-A-2007-19744",
+      "title7",
+      "art-36",
+      "Artículo 36. Obligación de reponer, multas coercitivas "
+    ],
+    [
+      "BOE-A-2026-25162",
+      "title3",
+      "art-8",
+      "Artículo 8. Canon por utilización de otras instalacione"
+    ],
+    [
+      "BOE-A-2026-25163",
+      "title3",
+      "art-8",
+      "Artículo 8. Canon por utilización de otras instalacione"
     ]
   ],
   "abogados": [
@@ -729,6 +1443,180 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title35",
       "art-553",
       "Artículo 553."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title7",
+      "art-98",
+      "Artículo 98. Administración de Justicia."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title2",
+      "art-26",
+      "Artículo 26. Aceptación del poder. Deberes del procurad"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title2",
+      "art-31",
+      "Artículo 31. Intervención de abogado."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title2",
+      "art-33",
+      "Artículo 33. Designación de procurador y de abogado."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title2",
+      "art-35",
+      "Artículo 35. Honorarios de los abogados."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title5",
+      "art-127",
+      "Artículo 127. Sustanciación y decisión del incidente de"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-134",
+      "Artículo 134. Improrrogabilidad de los plazos."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-142",
+      "Artículo 142. Lengua oficial."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-174",
+      "Artículo 174. Intervención de las partes."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-185",
+      "Artículo 185. Celebración de las vistas."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-209",
+      "Artículo 209. Reglas especiales sobre forma y contenido"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-234",
+      "Artículo 234. Citación a comparecencia de las partes. E"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title8",
+      "art-242",
+      "Artículo 242. Solicitud de tasación de costas."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title8",
+      "art-243",
+      "Artículo 243. Práctica de la tasación de costas."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title8",
+      "art-245",
+      "Artículo 245. Impugnación de la tasación de costas y so"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title8",
+      "art-246",
+      "Artículo 246. Tramitación y decisión de la impugnación."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-291",
+      "Artículo 291. Citación y posible intervención de las pa"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-306",
+      "Artículo 306. Facultades del tribunal e intervención de"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-311",
+      "Artículo 311. Interrogatorio domiciliario."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-343",
+      "Artículo 343. Tachas de los peritos. Tiempo y forma de "
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-354",
+      "Artículo 354. Realización del reconocimiento judicial e"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-364",
+      "Artículo 364. Declaración domiciliaria del testigo."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-367",
+      "Artículo 367. Preguntas generales al testigo."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-372",
+      "Artículo 372. Intervención de las partes en el interrog"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-394",
+      "Artículo 394. Condena en las costas de la primera insta"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title11",
+      "art-428",
+      "Artículo 428. Fijación de los hechos controvertidos y p"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title13",
+      "art-486",
+      "Artículo 486. Deliberación, votación y fallo. Eventual "
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-770",
+      "Artículo 770. Procedimiento."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title23",
+      "art-784",
+      "Artículo 784. Designación del contador y de los peritos"
     ]
   ],
   "abogado": [
@@ -809,6 +1697,258 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title34",
       "art-551",
       "Artículo 551."
+    ],
+    [
+      "BOE-A-2012-14301",
+      "title1",
+      "art-3",
+      "Artículo 3. Sujeto pasivo de la tasa."
+    ],
+    [
+      "BOE-A-1991-30862",
+      "title9",
+      "art-38",
+      "Art. 38."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title3",
+      "art-14",
+      "Artículo 14. Revisión de actos en vía administrativa."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title6",
+      "art-252",
+      "Artículo 252. Regularización voluntaria."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title2",
+      "art-23",
+      "Artículo 23. Intervención de procurador."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title2",
+      "art-26",
+      "Artículo 26. Aceptación del poder. Deberes del procurad"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title2",
+      "art-31",
+      "Artículo 31. Intervención de abogado."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title2",
+      "art-32",
+      "Artículo 32. Intervención no preceptiva de abogado y pr"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title2",
+      "art-33",
+      "Artículo 33. Designación de procurador y de abogado."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title2",
+      "art-34",
+      "Artículo 34. Cuenta del procurador."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title2",
+      "art-35",
+      "Artículo 35. Honorarios de los abogados."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title5",
+      "art-107",
+      "Artículo 107. Tiempo y forma de proponer la recusación."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title5",
+      "art-125",
+      "Artículo 125. Forma de proponer la recusación de los pe"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-183",
+      "Artículo 183. Solicitud de nuevo señalamiento de vista "
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-186",
+      "Artículo 186. Dirección de los debates."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-188",
+      "Artículo 188. Suspensión de las vistas u otros actos pr"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-210",
+      "Artículo 210. Resoluciones orales."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-225",
+      "Artículo 225. Nulidad de pleno derecho."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title8",
+      "art-243",
+      "Artículo 243. Práctica de la tasación de costas."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title8",
+      "art-245",
+      "Artículo 245. Impugnación de la tasación de costas y so"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title8",
+      "art-246",
+      "Artículo 246. Tramitación y decisión de la impugnación."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-254",
+      "Artículo 254. Control de oficio de la clase de juicio p"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-283-bis-2",
+      "Artículo 283 bis b). Reglas sobre confidencialidad."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-303",
+      "Artículo 303. Impugnación de las preguntas que se formu"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-306",
+      "Artículo 306. Facultades del tribunal e intervención de"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-336",
+      "Artículo 336. Aportación con la demanda y la contestaci"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-367",
+      "Artículo 367. Preguntas generales al testigo."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-372",
+      "Artículo 372. Intervención de las partes en el interrog"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-377",
+      "Artículo 377. Tachas de los testigos."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title11",
+      "art-399",
+      "Artículo 399. La demanda y su contenido."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title11",
+      "art-414",
+      "Artículo 414. Finalidad, momento procesal y sujetos int"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title11",
+      "art-432",
+      "Artículo 432. Comparecencia e incomparecencia de las pa"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title12",
+      "art-437",
+      "Artículo 437. Forma de la demanda. Acumulación objetiva"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title12",
+      "art-438",
+      "Artículo 438. Admisión de la demanda y contestación. Re"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title15",
+      "art-514",
+      "Artículo 514. Sustanciación."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title18",
+      "art-539",
+      "Artículo 539. Representación y defensa. Costas y gastos"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-750",
+      "Artículo 750. Representación y defensa de las partes."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-771",
+      "Artículo 771. Medidas provisionales previas a la demand"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-778-quater",
+      "Artículo 778 quáter. Ámbito de aplicación. Normas gener"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title23",
+      "art-793",
+      "Artículo 793. Primeras actuaciones y citación de los in"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title24",
+      "art-814",
+      "Artículo 814. Petición inicial del procedimiento monito"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title24",
+      "art-818",
+      "Artículo 818. Oposición del deudor."
     ]
   ],
   "absoluta": [
@@ -1093,6 +2233,306 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-67",
       "Artículo 67. Jubilación."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title2",
+      "art-10",
+      "Art. 10."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title2",
+      "art-26",
+      "Art. 26."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title2",
+      "art-33",
+      "Art. 33."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title2",
+      "art-37",
+      "Art. 37."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-45",
+      "Artículo 45. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-54",
+      "Artículo 54. Elección del Presidente de las Illes Balea"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-56",
+      "Artículo 56. Funciones del Presidente o de la President"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-57",
+      "Artículo 57. El Gobierno y su sede."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-66",
+      "Artículo 66. El Presidente."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-70",
+      "Artículo 70."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title9",
+      "art-123",
+      "Artículo 123. Atribuciones del Pleno."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title9",
+      "art-137",
+      "Artículo 137. Órgano para la resolución de las reclamac"
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title3",
+      "art-34",
+      "Artículo 34. Autonomía parlamentaria."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title3",
+      "art-37",
+      "Artículo 37. Régimen electoral."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title3",
+      "art-48",
+      "Artículo 48. Investidura."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title3",
+      "art-50",
+      "Artículo 50. Moción de censura."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title3",
+      "art-51",
+      "Artículo 51. Cese."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-44",
+      "Artículo 44. Modalidades y especialidades deportivas."
+    ],
+    [
+      "BOE-A-1991-30862",
+      "title4",
+      "art-17",
+      "Art. 17."
+    ],
+    [
+      "BOE-A-2000-12139",
+      "title5",
+      "art-12",
+      "Artículo 12. Prestaciones."
+    ],
+    [
+      "BOE-A-2000-11121",
+      "title6",
+      "art-22",
+      "Artículo 22. Contingencias protegidas y prestaciones."
+    ],
+    [
+      "BOE-A-2000-11121",
+      "title6",
+      "art-27",
+      "Artículo 27. Beneficiarios."
+    ],
+    [
+      "BOE-A-2000-12140",
+      "title5",
+      "art-12",
+      "Artículo 12. Prestaciones."
+    ],
+    [
+      "BOE-A-2000-12140",
+      "title6",
+      "art-23",
+      "Artículo 23. Concepto y grados de la incapacidad perman"
+    ],
+    [
+      "BOE-A-2000-12140",
+      "title6",
+      "art-25",
+      "Artículo 25. Efectos de la incapacidad permanente total"
+    ],
+    [
+      "BOE-A-2000-12140",
+      "title6",
+      "art-28",
+      "Artículo 28. Lesiones permanentes no invalidantes."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-76",
+      "Artículo 76. Exenciones tributarias y otros beneficios."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-174",
+      "Artículo 174. Extinción del derecho al subsidio."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-194",
+      "Artículo 194. Grados de incapacidad permanente."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-195",
+      "Artículo 195. Beneficiarios."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-196",
+      "Artículo 196. Prestaciones económicas."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-197",
+      "Artículo 197. Base reguladora de las pensiones de incap"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-198",
+      "Artículo 198. Compatibilidades en el percibo de prestac"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-216",
+      "Artículo 216. Prestaciones."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-217",
+      "Artículo 217. Sujetos causantes."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-233",
+      "Artículo 233. Incremento de las pensiones de orfandad y"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-272",
+      "Artículo 272. Extinción del derecho."
+    ],
+    [
+      "BOE-A-2015-11346",
+      "title2",
+      "art-29",
+      "Artículo 29. Incapacidad permanente."
+    ],
+    [
+      "BOE-A-2015-11346",
+      "title4",
+      "art-42",
+      "Artículo 42. Entidad competente."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title3",
+      "art-37",
+      "Artículo 37. Asociación administrativa de contribuyente"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-188",
+      "Artículo 188. Suspensión de las vistas u otros actos pr"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-201",
+      "Artículo 201. Mayoría de votos."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-281",
+      "Artículo 281. Objeto y necesidad de la prueba."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title11",
+      "art-408",
+      "Artículo 408. Tratamiento procesal de la alegación de c"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title17",
+      "art-530",
+      "Artículo 530. Decisión sobre la oposición a la ejecució"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title24",
+      "art-823",
+      "Artículo 823. Alzamiento del embargo."
+    ],
+    [
+      "BOE-A-2026-2553",
+      "title5",
+      "art-28",
+      "Artículo 28. Régimen de Personal."
     ]
   ],
   "abanderados": [
@@ -1157,6 +2597,162 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title6",
+      "art-86",
+      "Artículo 86."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title2",
+      "art-19",
+      "Artículo 19. Derechos en relación con el agua."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title6",
+      "art-75",
+      "Artículo 75. Competencias compartidas."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title5",
+      "art-40-bis",
+      "Artículo 40 bis. Definiciones."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title5",
+      "art-45",
+      "Artículo 45. Contenido del Plan Hidrológico Nacional."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title5",
+      "art-46",
+      "Artículo 46. Obras hidráulicas de interés general."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-53",
+      "Artículo 53. Extinción del derecho al uso privativo."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-55",
+      "Artículo 55. Facultades del organismo de cuenca en rela"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-59",
+      "Artículo 59. Concesión administrativa."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-60",
+      "Artículo 60. Orden de preferencia de usos."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-65",
+      "Artículo 65. Revisión de las concesiones."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-70",
+      "Artículo 70. Instalaciones e infraestructuras hidráulic"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-79",
+      "Artículo 79. Procedimiento para otorgar concesiones y a"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-89",
+      "Artículo 89. Requisitos para el abastecimiento a varias"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-92",
+      "Artículo 92. Objetivos de la protección."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-109",
+      "Artículo 109. La reutilización de las aguas."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title8",
+      "art-111-bis",
+      "Artículo 111 bis. Principios generales."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title8",
+      "art-114",
+      "Artículo 114. Canon de regulación y tarifa de utilizaci"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title10",
+      "art-122",
+      "Artículo 122. Concepto de obra hidráulica."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title3",
+      "art-20",
+      "Artículo 20. Hecho imponible."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title3",
+      "art-21",
+      "Artículo 21. Supuestos de no sujeción y de exención."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-9",
+      "Artículo 9. Exenciones."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title4",
+      "art-94",
+      "Artículo 94. Exenciones."
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title8",
+      "art-184",
+      "Artículo 184. Inscripción definitiva."
     ]
   ],
   "abandone": [
@@ -1177,6 +2773,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title15",
       "art-245",
       "Artículo 245. Ejecución de la resolución en el procedim"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-175",
+      "Artículo 175. Pérdida o suspensión del derecho al subsi"
     ]
   ],
   "abandonado": [
@@ -1203,6 +2805,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title15",
       "art-245",
       "Artículo 245. Ejecución de la resolución en el procedim"
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title3",
+      "art-72",
+      "Artículo 72. Objetivos en materia de formación profesio"
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title3",
+      "art-66",
+      "Artículo 66. Exenciones, devoluciones y reducciones."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title3",
+      "art-70",
+      "Artículo 70. Tipo impositivo."
     ]
   ],
   "abonase": [
@@ -1317,6 +2937,36 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "art-95",
       "Artículo 95. Faltas disciplinarias."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title2",
+      "art-24",
+      "Artículo 24. Protección personal y familiar."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-87-bis",
+      "Artículo 87 bis. Supervisión de la solvencia de las emp"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-87-octies",
+      "Artículo 87 octies. Medidas de supervisión prudencial."
+    ],
+    [
+      "BOE-A-2015-11346",
+      "title3",
+      "art-40",
+      "Artículo 40. Servicios asistenciales."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title3",
+      "art-65",
+      "Artículo 65. Hecho imponible."
     ]
   ],
   "abusiva": [
@@ -1337,6 +2987,48 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-219",
       "Artículo 219. Funcionalidad y límites."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title7",
+      "art-81",
+      "Artículo 81"
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title2",
+      "art-43",
+      "Artículo 43. Responsables subsidiarios."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title2",
+      "art-34",
+      "Artículo 34. Cuenta del procurador."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title2",
+      "art-35",
+      "Artículo 35. Honorarios de los abogados."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title18",
+      "art-552",
+      "Artículo 552. Denegación del despacho de la ejecución. "
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-695",
+      "Artículo 695. Oposición a la ejecución."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title24",
+      "art-815",
+      "Artículo 815. Admisión de la petición y requerimiento d"
     ]
   ],
   "abono": [
@@ -1687,6 +3379,252 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "art-98",
       "Artículo 98. Procedimiento disciplinario y medidas prov"
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-15",
+      "Artículo 15. Dirección General de Organización e Inspec"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-49",
+      "Artículo 49. Licencia deportiva."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-51",
+      "Artículo 51. Funciones propias de carácter privado de l"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title8",
+      "art-115",
+      "Artículo 115. Naturaleza económico-administrativa de la"
+    ],
+    [
+      "BOE-A-2000-12139",
+      "title6",
+      "art-21",
+      "Artículo 21. Prestaciones económicas."
+    ],
+    [
+      "BOE-A-2000-11121",
+      "title6",
+      "art-24",
+      "Artículo 24. Prestaciones económicas."
+    ],
+    [
+      "BOE-A-2000-12140",
+      "title6",
+      "art-29",
+      "Artículo 29. Prestaciones económicas."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-52",
+      "Artículo 52. Adopción de medidas cautelares."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-60",
+      "Artículo 60. Complemento de pensiones contributivas par"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-163",
+      "Artículo 163. Incompatibilidad de pensiones."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-232",
+      "Artículo 232. Suspensión cautelar del abono de las pres"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-233",
+      "Artículo 233. Incremento de las pensiones de orfandad y"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-234",
+      "Artículo 234. Abono de las pensiones de orfandad, en de"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-249-ter",
+      "Artículo 249 ter. Inactividad de artistas en espectácul"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-251",
+      "Artículo 251. Acción protectora."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-253",
+      "Artículo 253. Reglas de inclusión."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-265",
+      "Artículo 265. Acción protectora."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-268",
+      "Artículo 268. Solicitud, nacimiento y conservación del "
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-269",
+      "Artículo 269. Duración de la prestación por desempleo."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-271",
+      "Artículo 271. Suspensión del derecho."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-297",
+      "Artículo 297. Control de las prestaciones."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-303",
+      "Artículo 303. Impugnación de actos."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title5",
+      "art-314",
+      "Artículo 314. Alcance de la acción protectora."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title6",
+      "art-329",
+      "Artículo 329. Acción protectora."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title6",
+      "art-340",
+      "Artículo 340. Suspensión del derecho a la protección."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title6",
+      "art-343",
+      "Artículo 343. Cese de actividad, incapacidad temporal, "
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title7",
+      "art-356",
+      "Artículo 356. Devengo y abono."
+    ],
+    [
+      "BOE-A-2015-11346",
+      "title2",
+      "art-23",
+      "Artículo 23. Incapacidad temporal."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title2",
+      "art-34",
+      "Artículo 34. Derechos y garantías de los obligados trib"
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title3",
+      "art-171",
+      "Artículo 171. Embargo de bienes o derechos en entidades"
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title4",
+      "art-202",
+      "Artículo 202. Infracción tributaria por incumplir las o"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title2",
+      "art-26",
+      "Artículo 26. Aceptación del poder. Deberes del procurad"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-339",
+      "Artículo 339. Solicitud de designación de peritos por e"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title13",
+      "art-449",
+      "Artículo 449. Derecho a recurrir en casos especiales."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-573",
+      "Artículo 573. Documentos que han de acompañarse a la de"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-588",
+      "Artículo 588. Nulidad del embargo indeterminado. Embarg"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-638",
+      "Artículo 638. Nombramiento de perito tasador, recusació"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title20",
+      "art-703",
+      "Artículo 703. Entrega de bienes inmuebles."
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title4",
+      "art-48",
+      "Artículo 48. Procedimiento de suspensión del suministro"
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title4",
+      "art-50",
+      "Artículo 50. Procedimiento de suspensión del contrato d"
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligatoriedad del pago de la tasa establec"
     ]
   ],
   "abierta": [
@@ -1767,6 +3705,84 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "art-95",
       "Artículo 95. Faltas disciplinarias."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title3",
+      "art-59",
+      "Artículo 59. Convocatoria abierta."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title3",
+      "art-63",
+      "Artículo 63. Agregaciones estratégicas en campus univer"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title6",
+      "art-81",
+      "Artículo 81. Competiciones internacionales."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title6",
+      "art-91",
+      "Artículo 91. Competencia de las federaciones deportivas"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-84",
+      "Artículo 84. Ámbito de la supervisión, inspección y san"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title5",
+      "art-12",
+      "Artículo 12. Fomento de la Ciencia Abierta y Ciencia Ci"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-56",
+      "Artículo 56. Programación y sistema de financiación."
+    ],
+    [
+      "BOE-A-2000-11121",
+      "title5",
+      "art-9",
+      "Artículo 9. Prestaciones."
+    ],
+    [
+      "BOE-A-2000-12140",
+      "title5",
+      "art-12",
+      "Artículo 12. Prestaciones."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-96",
+      "Artículo 96. Excedentes."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title3",
+      "art-170",
+      "Artículo 170. Diligencia de embargo y anotación prevent"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-648",
+      "Artículo 648. Subasta electrónica."
+    ],
+    [
+      "BOE-A-2026-24437",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito subjetivo y objetivo."
     ]
   ],
   "abierto": [
@@ -2033,6 +4049,156 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-61",
       "Artículo 61. Sistemas selectivos."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title2",
+      "art-43",
+      "Art. 43."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title2",
+      "art-47",
+      "Art. 47."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title7",
+      "art-82",
+      "Artículo 82. El municipio."
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-15",
+      "Artículo 15. Dirección General de Organización e Inspec"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-34",
+      "Artículo 34. Exclusión de negociación."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title4",
+      "art-9",
+      "Artículo 9. Estructura de las enseñanzas oficiales."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title5",
+      "art-12",
+      "Artículo 12. Fomento de la Ciencia Abierta y Ciencia Ci"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-69",
+      "Artículo 69. Acreditación de los cuerpos docentes unive"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title6",
+      "art-331",
+      "Artículo 331. Situación legal de cese de actividad."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title6",
+      "art-335",
+      "Artículo 335. Socios trabajadores de cooperativas de tr"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title6",
+      "art-336",
+      "Artículo 336. Trabajadores autónomos que ejercen su act"
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title2",
+      "art-26",
+      "Artículo 26. Interés de demora."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title2",
+      "art-27",
+      "Artículo 27. Recargos por declaración extemporánea sin "
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title3",
+      "art-134",
+      "Artículo 134. Práctica de la comprobación de valores."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title3",
+      "art-161",
+      "Artículo 161. Recaudación en período ejecutivo."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title4",
+      "art-212",
+      "Artículo 212. Recursos contra sanciones."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title3",
+      "art-51",
+      "Artículo 51. Fuero general de las personas jurídicas y "
+    ],
+    [
+      "BOE-A-2000-323",
+      "title11",
+      "art-415",
+      "Artículo 415. Intento de solución extrajudicial de la c"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title12",
+      "art-443",
+      "Artículo 443. Desarrollo de la vista."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-777",
+      "Artículo 777. Separación o divorcio solicitados de mutu"
+    ],
+    [
+      "BOE-A-2026-24437",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas en materia de contratación."
     ]
   ],
   "abonan": [
@@ -2067,6 +4233,48 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-267",
       "Artículo 267. Retribución por la utilización de las obr"
+    ],
+    [
+      "BOE-A-2000-11121",
+      "title2",
+      "art-3",
+      "Artículo 3. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2000-12140",
+      "title4",
+      "art-8",
+      "Artículo 8. Baja, mantenimiento facultativo y suspensió"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-30",
+      "Artículo 30. Recargos por ingreso fuera de plazo."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-61",
+      "Artículo 61. Pensiones extraordinarias originadas por a"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-224",
+      "Artículo 224. Pensión de orfandad y prestación de orfan"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title7",
+      "art-363",
+      "Artículo 363. Beneficiarios."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title23",
+      "art-804",
+      "Artículo 804. Retribución del administrador."
     ]
   ],
   "abandonarla": [
@@ -2075,6 +4283,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-22",
       "Artículo 22. Mención Dual en las enseñanzas universitar"
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-73",
+      "Artículo 73."
     ]
   ],
   "abiertos": [
@@ -2383,6 +4597,42 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-1",
       "Artículo 1. Entrada por pasos fronterizos."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-44-ter",
+      "Artículo 44 ter."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title5",
+      "art-12",
+      "Artículo 12. Fomento de la Ciencia Abierta y Ciencia Ci"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-68",
+      "Artículo 68. Formalización, autorización y registro del"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-682",
+      "Artículo 682. Ámbito del presente capítulo."
+    ],
+    [
+      "BOE-A-2026-2553",
+      "title2",
+      "art-4",
+      "Artículo 4. Transparencia y publicidad."
     ]
   ],
   "abordaran": [
@@ -2405,6 +4655,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title15",
       "art-244",
       "Artículo 244. Contenido y efectos de la resolución del "
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-17",
+      "Artículo 17. Irregularidades en la circulación intracom"
     ]
   ],
   "absorcion": [
@@ -2431,6 +4687,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-9",
       "Artículo 9. Absorción de retribuciones anteriores."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title4",
+      "art-89",
+      "Artículo 89. Capacidad de absorción de los sumideros es"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-86",
+      "Artículo 86. La Junta General."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-101",
+      "Artículo 101. Disolución y liquidación."
     ]
   ],
   "abonados": [
@@ -2451,6 +4725,42 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-51",
       "Artículo 51. Importaciones de documentos de carácter tu"
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title2",
+      "art-31",
+      "Artículo 31. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title2",
+      "art-33",
+      "Artículo 33. Comprobación de valores."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-71",
+      "Artículo 71. Órgano de administración."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-147",
+      "Artículo 147. Base de cotización."
+    ],
+    [
+      "BOE-A-2015-11346",
+      "title2",
+      "art-9",
+      "Artículo 9. Bases de cotización."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title3",
+      "art-135",
+      "Artículo 135. Tasación pericial contradictoria."
     ]
   ],
   "abonaran": [
@@ -2465,6 +4775,54 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-187",
       "Artículo 187. Jurado y decisión del concurso."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-74",
+      "Artículo 74."
+    ],
+    [
+      "BOE-A-2000-12140",
+      "title6",
+      "art-21",
+      "Artículo 21. Prestación económica."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-232",
+      "Artículo 232. Suspensión cautelar del abono de las pres"
+    ],
+    [
+      "BOE-A-2025-23895",
+      "title3",
+      "art-7",
+      "Artículo 7. Canon por utilización de otras instalacione"
+    ],
+    [
+      "BOE-A-2025-23896",
+      "title3",
+      "art-7",
+      "Artículo 7. Canon por utilización de otras instalacione"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-577",
+      "Artículo 577. Deuda en moneda extranjera."
+    ],
+    [
+      "BOE-A-2026-25162",
+      "title3",
+      "art-8",
+      "Artículo 8. Canon por utilización de otras instalacione"
+    ],
+    [
+      "BOE-A-2026-25163",
+      "title3",
+      "art-8",
+      "Artículo 8. Canon por utilización de otras instalacione"
     ]
   ],
   "abonara": [
@@ -2533,6 +4891,150 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-295",
       "Artículo 295. Efectos de la resolución."
+    ],
+    [
+      "BOE-A-2000-12139",
+      "title4",
+      "art-10",
+      "Artículo 10. Cotización."
+    ],
+    [
+      "BOE-A-2000-11121",
+      "title4",
+      "art-7",
+      "Artículo 7. Cotización."
+    ],
+    [
+      "BOE-A-2000-11121",
+      "title6",
+      "art-14",
+      "Artículo 14. Forma de la prestación."
+    ],
+    [
+      "BOE-A-2000-11121",
+      "title6",
+      "art-23",
+      "Artículo 23. Régimen de las prestaciones."
+    ],
+    [
+      "BOE-A-2000-12140",
+      "title4",
+      "art-10",
+      "Artículo 10. Régimen de cotización de los mutualistas."
+    ],
+    [
+      "BOE-A-2000-12140",
+      "title6",
+      "art-17",
+      "Artículo 17. Forma de la prestación."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-60",
+      "Artículo 60. Complemento de pensiones contributivas par"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-171",
+      "Artículo 171. Prestación económica."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-173",
+      "Artículo 173. Nacimiento y duración del derecho al subs"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-210",
+      "Artículo 210. Cuantía de la pensión."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-224",
+      "Artículo 224. Pensión de orfandad y prestación de orfan"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-234",
+      "Artículo 234. Abono de las pensiones de orfandad, en de"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-243",
+      "Artículo 243. Normas específicas para enfermedades prof"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-248",
+      "Artículo 248. Cuantía de las prestaciones económicas."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-251",
+      "Artículo 251. Acción protectora."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-288",
+      "Artículo 288. Protección por desempleo de los trabajado"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-289",
+      "Artículo 289. Cotización durante la percepción de las p"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title6",
+      "art-329",
+      "Artículo 329. Acción protectora."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title2",
+      "art-31",
+      "Artículo 31. Devoluciones derivadas de la normativa de "
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title2",
+      "art-32",
+      "Artículo 32. Devolución de ingresos indebidos."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title2",
+      "art-33",
+      "Artículo 33. Reembolso de los costes de las garantías."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title3",
+      "art-120",
+      "Artículo 120. Autoliquidaciones."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-394",
+      "Artículo 394. Condena en las costas de la primera insta"
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title7",
+      "art-154",
+      "Artículo 154. Variación del tendido de la línea como co"
     ]
   ],
   "abonadas": [
@@ -2577,6 +5079,72 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-290",
       "Artículo 290. Modificación del contrato y mantenimiento"
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title2",
+      "art-47",
+      "Artículo 47. Extensión de las garantías."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title6",
+      "art-77",
+      "Artículo 77"
+    ],
+    [
+      "BOE-A-2000-11121",
+      "title5",
+      "art-9",
+      "Artículo 9. Prestaciones."
+    ],
+    [
+      "BOE-A-2000-12140",
+      "title5",
+      "art-12",
+      "Artículo 12. Prestaciones."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-29",
+      "Artículo 29. Cumplimiento de obligaciones en materia de"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-56",
+      "Artículo 56. Consideración como pensiones públicas."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-72",
+      "Artículo 72. Registro de Prestaciones Sociales Públicas"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-281",
+      "Artículo 281. Automaticidad del derecho a las prestacio"
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title4",
+      "art-202",
+      "Artículo 202. Infracción tributaria por incumplir las o"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-394",
+      "Artículo 394. Condena en las costas de la primera insta"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-693",
+      "Artículo 693. Reclamación limitada a parte del capital "
     ]
   ],
   "abrira": [
@@ -2621,6 +5189,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-34",
       "Artículo 34. Mesas de Negociación."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-648",
+      "Artículo 648. Subasta electrónica."
     ]
   ],
   "abonando": [
@@ -2697,6 +5271,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-82",
       "Artículo 82. Movilidad por razón de violencia de género"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-60",
+      "Artículo 60. Código de Buen Gobierno."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title2",
+      "art-30",
+      "Artículo 30. Cesación del procurador."
     ]
   ],
   "abuso": [
@@ -2759,6 +5345,96 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title30",
       "art-536",
       "Artículo 536."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title1",
+      "art-4",
+      "Artículo 4. Marco específico de promoción de la igualda"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title2",
+      "art-14",
+      "Artículo 14. Competencias del Consejo Superior de Depor"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title8",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-32-ter",
+      "Artículo 32 ter. Obligaciones en materia de abuso de me"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-100",
+      "Artículo 100."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title11",
+      "art-120",
+      "Artículo 120. Entidades rectoras y reglamento de funcio"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title11",
+      "art-122",
+      "Artículo 122. Supervisión del cumplimiento de las norma"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-50",
+      "Artículo 50. Usos comunes."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-54",
+      "Artículo 54. Usos privativos por disposición legal."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title2",
+      "art-32",
+      "Artículo 32. Intervención no preceptiva de abogado y pr"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title8",
+      "art-246",
+      "Artículo 246. Tramitación y decisión de la impugnación."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title9",
+      "art-247",
+      "Artículo 247. Respeto a las reglas de la buena fe proce"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-283-bis-5",
+      "Artículo 283 bis e). Momento para la solicitud de medid"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-394",
+      "Artículo 394. Condena en las costas de la primera insta"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-395",
+      "Artículo 395. Condena en costas en caso de allanamiento"
     ]
   ],
   "absentismo": [
@@ -2767,6 +5443,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-64",
       "Artículo 64. Derechos de información y consulta y compe"
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Transportes y Movil"
     ]
   ],
   "abarca": [
@@ -2781,6 +5463,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-232",
       "Artículo 232. Clasificación de las obras."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title2",
+      "art-17",
+      "Artículo 17. Delegación y desconcentración de competenc"
     ]
   ],
   "abstenerse": [
@@ -2837,6 +5525,72 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title41",
       "art-630",
       "Artículo 630."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-76",
+      "Artículo 76."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-59",
+      "Artículo 59. Normas de gobernanza."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title7",
+      "art-81",
+      "Artículo 81"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title7",
+      "art-83-ter",
+      "Artículo 83 ter."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title5",
+      "art-225",
+      "Artículo 225. Resolución del recurso de reposición."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title5",
+      "art-239",
+      "Artículo 239. Resolución."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title3",
+      "art-37",
+      "Artículo 37. Falta de jurisdicción. Abstención de los t"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title4",
+      "art-81",
+      "Artículo 81. Solicitud de la acumulación de procesos."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title5",
+      "art-105",
+      "Artículo 105. Abstención de los peritos."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title21",
+      "art-727",
+      "Artículo 727. Medidas cautelares específicas."
     ]
   ],
   "abstencion": [
@@ -2947,6 +5701,102 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title37",
       "art-580",
       "Artículo 580."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-1991-30862",
+      "title9",
+      "art-37",
+      "Art. 37."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-27",
+      "Artículo 27. Transacciones sobre los derechos de la Seg"
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title3",
+      "art-164",
+      "Artículo 164. Concurrencia de procedimientos."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title5",
+      "art-215",
+      "Artículo 215. Motivación de las resoluciones."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title3",
+      "art-37",
+      "Artículo 37. Falta de jurisdicción. Abstención de los t"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title3",
+      "art-38",
+      "Artículo 38. Apreciación de oficio de la falta de compe"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title5",
+      "art-99",
+      "Artículo 99. Ámbito de aplicación de la Ley y principio"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title5",
+      "art-100",
+      "Artículo 100. Deber de abstención."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title5",
+      "art-102",
+      "Artículo 102. Abstención de Jueces y Magistrados."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title5",
+      "art-103",
+      "Artículo 103. Abstención de los Letrados de la Administ"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title5",
+      "art-104",
+      "Artículo 104. Abstención de los funcionarios pertenecie"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title5",
+      "art-105",
+      "Artículo 105. Abstención de los peritos."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title5",
+      "art-106",
+      "Artículo 106. Abstención de los miembros del Ministerio"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-639",
+      "Artículo 639. Actuación del perito designado e interven"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title21",
+      "art-725",
+      "Artículo 725. Examen de oficio de la competencia. Medid"
     ]
   ],
   "abstengan": [
@@ -2993,6 +5843,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-53",
       "Artículo 53. Principios éticos."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title3",
+      "art-36",
+      "Artículo 36. Extensión y límites del orden jurisdiccion"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title3",
+      "art-37",
+      "Artículo 37. Falta de jurisdicción. Abstención de los t"
     ]
   ],
   "abonada": [
@@ -3025,6 +5887,48 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title27",
       "art-518",
       "Artículo 518."
+    ],
+    [
+      "BOE-A-2012-14301",
+      "title1",
+      "art-7",
+      "Artículo 7. Determinación de la cuota tributaria."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title6",
+      "art-77",
+      "Artículo 77"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-256",
+      "Artículo 256. Acción protectora."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title6",
+      "art-333",
+      "Artículo 333. Trabajadores autónomos económicamente dep"
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title5",
+      "art-224",
+      "Artículo 224. Suspensión de la ejecución del acto recur"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title8",
+      "art-241",
+      "Artículo 241. Pago de las costas y gastos del proceso."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-607",
+      "Artículo 607. Embargo de sueldos y pensiones."
     ]
   ],
   "abogacia": [
@@ -3099,6 +6003,72 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title41",
       "art-641",
       "Artículo 641."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title4",
+      "art-91",
+      "Artículo 91. Constitución de un Fondo para la compra de"
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-12",
+      "Artículo 12. Subsecretaría de Transportes y Movilidad S"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-134",
+      "Artículo 134. Improrrogabilidad de los plazos."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-151",
+      "Artículo 151. Tiempo de la comunicación."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-152",
+      "Artículo 152. Forma de los actos de comunicación. Respu"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-179",
+      "Artículo 179. Impulso procesal y suspensión del proceso"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-189",
+      "Artículo 189. Nuevo señalamiento de las vistas suspendi"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title15",
+      "art-514",
+      "Artículo 514. Sustanciación."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title15",
+      "art-516",
+      "Artículo 516. Decisión."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-778-quater",
+      "Artículo 778 quáter. Ámbito de aplicación. Normas gener"
+    ],
+    [
+      "BOE-A-2026-2553",
+      "title9",
+      "art-46",
+      "Artículo 46. Asistencia jurídica."
     ]
   ],
   "abreviatura": [
@@ -3149,6 +6119,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-137",
       "Artículo 137. Creación y extinción."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-69",
+      "Artículo 69. Constitución de las sociedades anónimas de"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title5",
+      "art-64",
+      "Artículo 64. Clases de empresas de servicios de inversi"
     ]
   ],
   "absorbido": [
@@ -3157,6 +6139,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-94",
       "Artículo 94. Fusión de organismos públicos estatales."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title4",
+      "art-89",
+      "Artículo 89. Capacidad de absorción de los sumideros es"
     ]
   ],
   "absorbente": [
@@ -3183,6 +6171,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-144",
       "Artículo 144. Sucesión en el procedimiento."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-101",
+      "Artículo 101. Disolución y liquidación."
     ]
   ],
   "abiertas": [
@@ -3233,6 +6227,48 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-44",
       "Artículo 44. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2023-13800",
+      "title1",
+      "art-3",
+      "Artículo 3. Plazo de presentación del modelo 718 «Impue"
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title3",
+      "art-64",
+      "Artículo 64. Investigación y transferencia del conocimi"
+    ],
+    [
+      "BOE-A-1991-30862",
+      "title1",
+      "art-4",
+      "Art. 4."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title5",
+      "art-12",
+      "Artículo 12. Fomento de la Ciencia Abierta y Ciencia Ci"
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title3",
+      "art-169",
+      "Artículo 169. Práctica del embargo de bienes y derechos"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-588",
+      "Artículo 588. Nulidad del embargo indeterminado. Embarg"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-621",
+      "Artículo 621. Garantías del embargo de dinero, cuentas "
     ]
   ],
   "abreviada": [
@@ -3253,6 +6289,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Memoria abreviada."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title4",
+      "art-74",
+      "Artículo 74. Cuenta justificativa con aportación de inf"
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title1",
+      "art-13",
+      "Artículo 13. Requisitos para obtener la condición de be"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-69",
+      "Artículo 69. Acreditación de los cuerpos docentes unive"
     ]
   ],
   "abonado": [
@@ -3369,6 +6423,42 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "art-126",
       "Artículo 126. Requisitos generales."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-71",
+      "Artículo 71. Órgano de administración."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-31",
+      "Artículo 31. Interés de demora."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-60",
+      "Artículo 60. Complemento de pensiones contributivas par"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-249-ter",
+      "Artículo 249 ter. Inactividad de artistas en espectácul"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-253",
+      "Artículo 253. Reglas de inclusión."
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligatoriedad del pago de la tasa establec"
     ]
   ],
   "abiotica": [
@@ -3391,6 +6481,54 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-35",
       "Artículo 35. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title2",
+      "art-34",
+      "Artículo 34. Cuenta del procurador."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title2",
+      "art-35",
+      "Artículo 35. Honorarios de los abogados."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title12",
+      "art-439",
+      "Artículo 439. Inadmisión de la demanda en casos especia"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title12",
+      "art-439-bis",
+      "Artículo 439 bis. Reclamación previa relativa a la acti"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title16",
+      "art-521",
+      "Artículo 521. Sentencias meramente declarativas y sente"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title18",
+      "art-551",
+      "Artículo 551. Orden general de ejecución y despacho de "
+    ],
+    [
+      "BOE-A-2000-323",
+      "title18",
+      "art-557",
+      "Artículo 557. Oposición a la ejecución fundada en títul"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title18",
+      "art-561",
+      "Artículo 561. Auto resolutorio de la oposición por moti"
     ]
   ],
   "absolutos": [
@@ -3405,6 +6543,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-16",
       "Artículo 16. Clases de planes de pensiones."
+    ],
+    [
+      "BOE-A-2015-11346",
+      "title2",
+      "art-9",
+      "Artículo 9. Bases de cotización."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title3",
+      "art-135",
+      "Artículo 135. Tasación pericial contradictoria."
     ]
   ],
   "abarcar": [
@@ -3425,6 +6575,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-134",
       "Artículo 134. Anuncio de información previa."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title5",
+      "art-11",
+      "Artículo 11. Normas generales."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title8",
+      "art-184",
+      "Artículo 184. Fases del procedimiento de gestión de los"
     ]
   ],
   "abonarse": [
@@ -3457,6 +6619,60 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-252",
       "Artículo 252. Modalidades de ejecución de las obras."
+    ],
+    [
+      "BOE-A-2000-12139",
+      "title4",
+      "art-10",
+      "Artículo 10. Cotización."
+    ],
+    [
+      "BOE-A-2000-11121",
+      "title4",
+      "art-7",
+      "Artículo 7. Cotización."
+    ],
+    [
+      "BOE-A-2000-12140",
+      "title4",
+      "art-10",
+      "Artículo 10. Régimen de cotización de los mutualistas."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-234",
+      "Artículo 234. Abono de las pensiones de orfandad, en de"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title5",
+      "art-308",
+      "Artículo 308. Cotización y recaudación."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title2",
+      "art-62",
+      "Artículo 62. Plazos para el pago."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title8",
+      "art-241",
+      "Artículo 241. Pago de las costas y gastos del proceso."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title20",
+      "art-716",
+      "Artículo 716. Auto fijando la cantidad determinada."
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title4",
+      "art-50",
+      "Artículo 50. Procedimiento de suspensión del contrato d"
     ]
   ],
   "absoluto": [
@@ -3471,6 +6687,72 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-69-bis",
       "Artículo 69 bis. Publicidad relativa a la estrategia de"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-44-bis",
+      "Artículo 44 bis. Los depositarios centrales de valores."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-44-ter",
+      "Artículo 44 ter."
+    ],
+    [
+      "BOE-A-2013-3212",
+      "title3",
+      "art-10",
+      "Artículo 10. Informe anual sobre remuneraciones de los "
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title4",
+      "art-184",
+      "Artículo 184. Calificación de las infracciones tributar"
+    ],
+    [
+      "BOE-A-2025-23895",
+      "title2",
+      "art-3",
+      "Artículo 3. Canon por los servicios de acceso y gestión"
+    ],
+    [
+      "BOE-A-2025-23896",
+      "title2",
+      "art-3",
+      "Artículo 3. Canon por los servicios de acceso y gestión"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title11",
+      "art-424",
+      "Artículo 424. Actividad y resolución en caso de demanda"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title15",
+      "art-514",
+      "Artículo 514. Sustanciación."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-605",
+      "Artículo 605. Bienes absolutamente inembargables."
+    ],
+    [
+      "BOE-A-2026-25162",
+      "title2",
+      "art-3",
+      "Artículo 3. Canon por los servicios de acceso y gestión"
+    ],
+    [
+      "BOE-A-2026-25163",
+      "title2",
+      "art-3",
+      "Artículo 3. Canon por los servicios de acceso y gestión"
     ]
   ],
   "absorbidas": [
@@ -3517,6 +6799,42 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-39",
       "Artículo 39. Semillas, abonos y productos para el trata"
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title3",
+      "art-65",
+      "Artículo 65. Procedimiento de concesión de las subvenci"
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title1",
+      "art-17",
+      "Artículo 17. Bases reguladoras de la concesión de las s"
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title2",
+      "art-34",
+      "Artículo 34. Procedimiento de aprobación del gasto y pa"
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title4",
+      "art-200",
+      "Artículo 200. Infracción tributaria por incumplir oblig"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title8",
+      "art-241",
+      "Artículo 241. Pago de las costas y gastos del proceso."
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title3",
+      "art-22",
+      "Artículo 22. Obligaciones del agregador independiente."
     ]
   ],
   "abarcando": [
@@ -3557,6 +6875,48 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-59",
       "Artículo 59. Movilidad dentro de la Unión Europea."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title2",
+      "art-11",
+      "Artículo 11. Ámbito de los planes estratégicos."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title4",
+      "art-94",
+      "Artículo 94. Promoción de la competencia y clasificació"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-40",
+      "Artículo 40. Deber de información por parte de las pers"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title6",
+      "art-342",
+      "Artículo 342. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-89",
+      "Artículo 89. Período impositivo y devengo."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-10",
+      "Artículo 10. Devoluciones."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title3",
+      "art-93",
+      "Artículo 93. Obligaciones de información."
     ]
   ],
   "abran": [
@@ -3579,6 +6939,36 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-281",
       "Artículo 281. Nuevo proceso de adjudicación en concesió"
+    ],
+    [
+      "BOE-A-1991-30862",
+      "title1",
+      "art-7",
+      "Art. 7."
+    ],
+    [
+      "BOE-A-2000-11121",
+      "title6",
+      "art-23",
+      "Artículo 23. Régimen de las prestaciones."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title7",
+      "art-368",
+      "Artículo 368. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title12",
+      "art-438-bis",
+      "Artículo 438 bis. Procedimiento testigo."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-778-quinquies",
+      "Artículo 778 quinquies. Procedimiento."
     ]
   ],
   "abstractas": [
@@ -3633,6 +7023,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-11",
       "Artículo 11. Concepto de prestación de servicios."
+    ],
+    [
+      "BOE-A-1991-30862",
+      "title4",
+      "art-19",
+      "Art. 19."
     ]
   ],
   "abandonados": [
@@ -3641,6 +7037,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-49",
       "Artículo 49. Importaciones de bienes para ser objeto de"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title7",
+      "art-352",
+      "Artículo 352. Beneficiarios."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title20",
+      "art-703",
+      "Artículo 703. Entrega de bienes inmuebles."
     ]
   ],
   "abstractos": [
@@ -3657,6 +7065,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-83",
       "Artículo 83. Base imponible."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-73",
+      "Artículo 73."
     ]
   ],
   "abancalamiento": [
@@ -3733,6 +7147,36 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title26",
       "art-511",
       "Artículo 511."
+    ],
+    [
+      "BOE-A-2012-14301",
+      "title1",
+      "art-7",
+      "Artículo 7. Determinación de la cuota tributaria."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title9",
+      "art-117",
+      "Artículo 117. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title5",
+      "art-241-ter",
+      "Artículo 241 ter. Recurso contra la ejecución."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title5",
+      "art-245",
+      "Artículo 245. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-24437",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas en materia de contratación."
     ]
   ],
   "abusivo": [
@@ -3741,6 +7185,42 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-109",
       "Artículo 109. Alojamiento."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title2",
+      "art-34",
+      "Artículo 34. Cuenta del procurador."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title2",
+      "art-35",
+      "Artículo 35. Honorarios de los abogados."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title12",
+      "art-439",
+      "Artículo 439. Inadmisión de la demanda en casos especia"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title18",
+      "art-561",
+      "Artículo 561. Auto resolutorio de la oposición por moti"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-695",
+      "Artículo 695. Oposición a la ejecución."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title21",
+      "art-721",
+      "Artículo 721. Necesaria instancia de parte."
     ]
   ],
   "absolucion": [
@@ -3749,6 +7229,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "art-127",
       "Artículo 127. Requisitos específicos."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title6",
+      "art-258",
+      "Artículo 258. Responsables."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title11",
+      "art-406",
+      "Artículo 406. Contenido y forma de la reconvención. Ina"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title11",
+      "art-408",
+      "Artículo 408. Tratamiento procesal de la alegación de c"
     ]
   ],
   "abintestato": [
@@ -3757,6 +7255,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title23",
+      "art-791",
+      "Artículo 791. Intervención judicial de la herencia cuan"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title23",
+      "art-792",
+      "Artículo 792. Intervención judicial de la herencia dura"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title23",
+      "art-793",
+      "Artículo 793. Primeras actuaciones y citación de los in"
     ]
   ],
   "absuelto": [
@@ -3765,6 +7281,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title2",
+      "art-14",
+      "Artículo 14. Intervención provocada."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title21",
+      "art-744",
+      "Artículo 744. Alzamiento de la medida tras sentencia no"
     ]
   ],
   "abdicado": [
@@ -3795,6 +7323,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "art-174",
       "Artículo 174."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title1",
+      "art-4",
+      "Artículo 4. Marco específico de promoción de la igualda"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title8",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "abstendra": [
@@ -3803,6 +7343,72 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title10",
       "art-217",
       "Artículo 217."
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title5",
+      "art-55",
+      "Artículo 55. Concurrencia de actuaciones con el orden j"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title3",
+      "art-29",
+      "Artículo 29. Validez transfronteriza del folleto."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title9",
+      "art-120",
+      "Artículo 120. Infracciones constitutivas de delito o fa"
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title6",
+      "art-250",
+      "Artículo 250. Práctica de liquidaciones en caso de exis"
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title6",
+      "art-251",
+      "Artículo 251. Excepciones a la práctica de liquidacione"
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title6",
+      "art-259",
+      "Artículo 259. Especialidades en la liquidación de la de"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title4",
+      "art-91",
+      "Artículo 91. Resolución sobre el requerimiento de acumu"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title5",
+      "art-100",
+      "Artículo 100. Deber de abstención."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-257",
+      "Artículo 257. Competencia."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-283-bis-4",
+      "Artículo 283 bis d). Competencia."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-593",
+      "Artículo 593. Pertenencia al ejecutado. Prohibición de "
     ]
   ],
   "absolutoria": [
@@ -3817,6 +7423,30 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title15",
       "art-384",
       "Artículo 384."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title8",
+      "art-99",
+      "Artículo 99. Indicios de delito."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-232",
+      "Artículo 232. Suspensión cautelar del abono de las pres"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title18",
+      "art-566",
+      "Artículo 566. Suspensión, sobreseimiento y reanudación "
+    ],
+    [
+      "BOE-A-2000-323",
+      "title21",
+      "art-745",
+      "Artículo 745. Alzamiento de las medidas tras sentencia "
     ]
   ],
   "abstenido": [
@@ -3837,6 +7467,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title21",
       "art-446",
       "Artículo 446."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title6",
+      "art-259",
+      "Artículo 259. Especialidades en la liquidación de la de"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title5",
+      "art-102",
+      "Artículo 102. Abstención de Jueces y Magistrados."
     ]
   ],
   "abstenga": [
@@ -3845,6 +7487,30 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title10",
       "art-221",
       "Artículo 221."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title3",
+      "art-65",
+      "Artículo 65. Tramitación y decisión de la declinatoria."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title4",
+      "art-88",
+      "Artículo 88. Efecto no suspensivo de la solicitud o del"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title5",
+      "art-102",
+      "Artículo 102. Abstención de Jueces y Magistrados."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title20",
+      "art-710",
+      "Artículo 710. Condenas de no hacer."
     ]
   ],
   "absueltos": [
@@ -3867,6 +7533,42 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title15",
       "art-393",
       "Artículo 393."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title2",
+      "art-32",
+      "Artículo 32. Intervención no preceptiva de abogado y pr"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title2",
+      "art-35",
+      "Artículo 35. Honorarios de los abogados."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-183",
+      "Artículo 183. Solicitud de nuevo señalamiento de vista "
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-188",
+      "Artículo 188. Suspensión de las vistas u otros actos pr"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title8",
+      "art-245",
+      "Artículo 245. Impugnación de la tasación de costas y so"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title8",
+      "art-246",
+      "Artículo 246. Tramitación y decisión de la impugnación."
     ]
   ],
   "absteniendose": [
@@ -3875,6 +7577,42 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-53",
       "Artículo 53. Principios éticos."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title6",
+      "art-251",
+      "Artículo 251. Excepciones a la práctica de liquidacione"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title3",
+      "art-62",
+      "Artículo 62. Apreciación de oficio de la competencia pa"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title3",
+      "art-65",
+      "Artículo 65. Tramitación y decisión de la declinatoria."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title3",
+      "art-66",
+      "Artículo 66. Recursos en materia de competencia interna"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title18",
+      "art-546",
+      "Artículo 546. Examen de oficio de la competencia territ"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title21",
+      "art-725",
+      "Artículo 725. Examen de oficio de la competencia. Medid"
     ]
   ],
   "abstracta": [
@@ -3883,6 +7621,282 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-56",
       "Artículo 56. Requisitos generales."
+    ]
+  ],
+  "abastos": [
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title3",
+      "art-20",
+      "Artículo 20. Hecho imponible."
+    ]
+  ],
+  "abona": [
+    [
+      "BOE-A-2003-20977",
+      "title2",
+      "art-31",
+      "Artículo 31. Gastos subvencionables."
+    ]
+  ],
+  "abonandose": [
+    [
+      "BOE-A-2003-20977",
+      "title2",
+      "art-34",
+      "Artículo 34. Procedimiento de aprobación del gasto y pa"
+    ]
+  ],
+  "abarque": [
+    [
+      "BOE-A-2011-4117",
+      "title4",
+      "art-79",
+      "Artículo 79. Planificación energética indicativa."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-44-ter",
+      "Artículo 44 ter."
+    ]
+  ],
+  "abreviados": [
+    [
+      "BOE-A-2011-4117",
+      "title4",
+      "art-84",
+      "Artículo 84. Simplificación de procedimientos administr"
+    ]
+  ],
+  "absorbida": [
+    [
+      "BOE-A-2011-4117",
+      "title4",
+      "art-91",
+      "Artículo 91. Constitución de un Fondo para la compra de"
+    ]
+  ],
+  "abreviaturas": [
+    [
+      "BOE-A-1988-18764",
+      "title5",
+      "art-64",
+      "Artículo 64. Clases de empresas de servicios de inversi"
+    ]
+  ],
+  "abrevadero": [
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-48",
+      "Artículo 48. Régimen jurídico de la servidumbre de acue"
+    ]
+  ],
+  "abrevar": [
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-50",
+      "Artículo 50. Usos comunes."
+    ]
+  ],
+  "absolutamente": [
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-59",
+      "Artículo 59. Concesión administrativa."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title5",
+      "art-217",
+      "Artículo 217. Declaración de nulidad de pleno derecho."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-391",
+      "Artículo 391. Cuestiones de previo pronunciamiento. Cas"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title17",
+      "art-528",
+      "Artículo 528. Oposición a la ejecución provisional y a "
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-605",
+      "Artículo 605. Bienes absolutamente inembargables."
+    ]
+  ],
+  "abastezca": [
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-99-bis",
+      "Artículo 99 bis. Registro de Zonas Protegidas"
+    ]
+  ],
+  "abajo": [
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-100",
+      "Artículo 100. Concepto."
+    ]
+  ],
+  "abonasen": [
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-30",
+      "Artículo 30. Recargos por ingreso fuera de plazo."
+    ]
+  ],
+  "abuelos": [
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-229",
+      "Artículo 229. Límite de las cuantías de las pensiones."
+    ]
+  ],
+  "abuelas": [
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-229",
+      "Artículo 229. Límite de las cuantías de las pensiones."
+    ]
+  ],
+  "abastecimientos": [
+    [
+      "BOE-A-2004-4214",
+      "title3",
+      "art-20",
+      "Artículo 20. Hecho imponible."
+    ]
+  ],
+  "absolviendo": [
+    [
+      "BOE-A-2000-323",
+      "title2",
+      "art-20",
+      "Artículo 20. Renuncia y desistimiento."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-218",
+      "Artículo 218. Exhaustividad y congruencia de las senten"
+    ]
+  ],
+  "abarcaran": [
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-182",
+      "Artículo 182. Señalamiento de las vistas."
+    ]
+  ],
+  "abogadas": [
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-209",
+      "Artículo 209. Reglas especiales sobre forma y contenido"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title8",
+      "art-245",
+      "Artículo 245. Impugnación de la tasación de costas y so"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title8",
+      "art-246",
+      "Artículo 246. Tramitación y decisión de la impugnación."
+    ]
+  ],
+  "abandonadas": [
+    [
+      "BOE-A-2000-323",
+      "title7",
+      "art-237",
+      "Artículo 237. Caducidad de la instancia."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title13",
+      "art-450",
+      "Artículo 450. Del desistimiento de los recursos."
+    ]
+  ],
+  "abusividad": [
+    [
+      "BOE-A-2000-323",
+      "title12",
+      "art-439-bis",
+      "Artículo 439 bis. Reclamación previa relativa a la acti"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title18",
+      "art-551",
+      "Artículo 551. Orden general de ejecución y despacho de "
+    ],
+    [
+      "BOE-A-2000-323",
+      "title18",
+      "art-552",
+      "Artículo 552. Denegación del despacho de la ejecución. "
+    ],
+    [
+      "BOE-A-2000-323",
+      "title18",
+      "art-561",
+      "Artículo 561. Auto resolutorio de la oposición por moti"
+    ]
+  ],
+  "absorciones": [
+    [
+      "BOE-A-2000-24019",
+      "title8",
+      "art-173",
+      "Artículo 173. Actualización de datos."
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title8",
+      "art-186",
+      "Artículo 186. Actualización de datos."
+    ]
+  ],
+  "abastecidas": [
+    [
+      "BOE-A-2000-24019",
+      "title8",
+      "art-175",
+      "Artículo 175. Sección segunda: instalaciones de producc"
+    ]
+  ],
+  "abastecera": [
+    [
+      "BOE-A-2007-19744",
+      "title6",
+      "art-27",
+      "Artículo 27. Sistema español de información, vigilancia"
     ]
   ]
 };

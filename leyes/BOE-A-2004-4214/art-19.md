@@ -1,0 +1,5 @@
+# Artículo 19. Recurso contencioso administrativo.
+
+1. Las ordenanzas fiscales de las entidades locales a que se refiere el artículo 17.3 de esta ley regirán durante el plazo, determinado o indefinido, previsto en ellas, sin que quepa contra ellas otro recurso que el contencioso-administrativo que se podrá interponer, a partir de su publicación en el boletín oficial de la provincia, o, en su caso, de la comunidad autónoma uniprovincial, en la forma y plazos que establecen las normas reguladoras de dicha jurisdicción.
+
+2. Si por resolución judicial firme resultaren anulados o modificados los acuerdos locales o el texto de las ordenanzas fiscales, la entidad local vendrá obligada a adecuar a los términos de la sentencia todas las actuaciones que lleve a cabo con posterioridad a la fecha en que aquélla le sea notificada. Salvo que expresamente lo prohibiera la sentencia, se mantendrán los actos firmes o consentidos dictados al amparo de la ordenanza que posteriormente resulte anulada o modificada.

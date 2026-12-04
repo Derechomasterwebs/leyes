@@ -76,5 +76,29 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "art-201",
       "Artículo 201. Extinción de la autorización de residenci"
     ]
+  ],
+  "azud": [
+    [
+      "BOE-A-2024-22444",
+      "title2",
+      "art-6",
+      "Artículo 6. Características de los sistemas de control "
+    ]
+  ],
+  "azudes": [
+    [
+      "BOE-A-2001-14276",
+      "title10",
+      "art-122",
+      "Artículo 122. Concepto de obra hidráulica."
+    ]
+  ],
+  "azucarado": [
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-20",
+      "Artículo 20. Conceptos y definiciones."
+    ]
   ]
 };

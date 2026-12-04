@@ -1,0 +1,3 @@
+# Artículo 50. Cómputo de ingresos a efectos del reconocimiento o mantenimiento del derecho a prestaciones.
+
+Cuando se exija, legal o reglamentariamente, la no superación de un determinado límite de ingresos para el acceso o el mantenimiento del derecho a prestaciones comprendidas en el ámbito de la acción protectora de esta ley, distintas de las pensiones no contributivas y de las prestaciones por desempleo, se considerarán como tales ingresos los rendimientos del trabajo, del capital y de actividades económicas y las ganancias patrimoniales, en los mismos términos en que son computados en el artículo 59.1 para el reconocimiento de los complementos por mínimos de pensiones.

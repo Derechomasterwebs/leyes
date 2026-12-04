@@ -1,0 +1,7 @@
+# Artículo 87. Comunidades de usuarios de unidades hidrogeológicas y de acuíferos.
+
+1. Los usuarios de una misma unidad hidrogeológica o de un mismo acuífero estarán obligados, a requerimiento del Organismo de cuenca, a constituir una comunidad de usuarios, correspondiendo a dicho Organismo, a instancia de parte o de oficio, determinar sus límites y establecer el sistema de utilización conjunta de las aguas.
+
+2. En los acuíferos declarados sobreexplotados o en riesgo de estarlo en aplicación del apartado 1 del artículo 56 de esta Ley, será obligatoria la constitución de una comunidad de usuarios. Si transcurridos seis meses desde la fecha de la declaración de sobreexplotación no se hubiese constituido la comunidad de usuarios, el Organismo de cuenca la constituirá de oficio, o encomendará sus funciones con carácter temporal a un órgano representativo de los intereses concurrentes.
+
+3. Los Organismos de cuenca podrán celebrar convenios con las comunidades de usuarios de aguas subterráneas, al objeto de establecer la colaboración de éstas en las funciones de control efectivo del régimen de explotación y respeto a los derechos sobre las aguas. En estos convenios podrá preverse, entre otras cosas, la sustitución de las captaciones de aguas subterráneas preexistentes por captaciones comunitarias, así como el apoyo económico y técnico del Organismo de cuenca a la comunidad de usuarios para el cumplimiento de los términos del convenio.

@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title3",
       "art-57",
       "Artículo 57. Importaciones de carburantes y lubricantes"
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-47",
+      "Artículo 47. Supuestos de no sujeción."
     ]
   ]
 };

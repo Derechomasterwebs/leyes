@@ -61,6 +61,24 @@ window.BOE_SEARCH_SHARDS["eh"] = {
       "title1",
       "art-10",
       "Artículo 10. Procedimiento para la presentación electró"
+    ],
+    [
+      "BOE-A-2023-13800",
+      "title1",
+      "art-3",
+      "Artículo 3. Plazo de presentación del modelo 718 «Impue"
+    ],
+    [
+      "BOE-A-2013-3212",
+      "title2",
+      "art-5",
+      "Artículo 5. Informe anual de gobierno corporativo de la"
+    ],
+    [
+      "BOE-A-2013-3212",
+      "title2",
+      "art-6",
+      "Artículo 6. Informe anual de gobierno corporativo de la"
     ]
   ]
 };

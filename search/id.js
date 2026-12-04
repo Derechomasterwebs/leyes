@@ -211,6 +211,96 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-6",
       "Artículo 6. Obligaciones relativas al contenido de los "
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-51",
+      "Artículo 51. Funciones propias de carácter privado de l"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title8",
+      "art-113",
+      "Artículo 113. Determinación de la responsabilidad."
+    ],
+    [
+      "BOE-A-2015-3178",
+      "title2",
+      "art-9",
+      "Artículo 9. La Dirección de la Biblioteca Nacional de E"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-44-ter",
+      "Artículo 44 ter."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title5",
+      "art-66",
+      "Artículo 66. Autorización y registro."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title5",
+      "art-67",
+      "Artículo 67. Denegación de la autorización y requisitos"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title5",
+      "art-69",
+      "Artículo 69"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title5",
+      "art-70-ter",
+      "Artículo 70 ter. Normas de gobierno corporativo y requi"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title5",
+      "art-71",
+      "Artículo 71. Actuación transfronteriza de las empresas "
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-65",
+      "Artículo 65. Promoción de la equidad entre el personal "
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-70",
+      "Artículo 70. Instalaciones e infraestructuras hidráulic"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-361",
+      "Artículo 361. Idoneidad para ser testigos."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title21",
+      "art-737",
+      "Artículo 737. Prestación de caución."
+    ],
+    [
+      "BOE-A-2026-2553",
+      "title4",
+      "art-22",
+      "Artículo 22. La Dirección de la Agencia."
     ]
   ],
   "identificacion": [
@@ -933,6 +1023,186 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Presentación de las autoliquidaciones obten"
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title4",
+      "art-72",
+      "Artículo 72. Contenido de la cuenta justificativa."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title4",
+      "art-75",
+      "Artículo 75. Cuenta justificativa simplificada."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title4",
+      "art-84",
+      "Artículo 84. Comprobación de la adecuada justificación "
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title1",
+      "art-16",
+      "Artículo 16. Convenios y contratos con Entidades Colabo"
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title1",
+      "art-20",
+      "Artículo 20. Base de Datos Nacional de Subvenciones (BD"
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title5",
+      "art-64",
+      "Artículo 64. Desarrollo reglamentario del régimen de in"
+    ],
+    [
+      "BOE-A-2012-14301",
+      "title1",
+      "art-3",
+      "Artículo 3. Sujeto pasivo de la tasa."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-61",
+      "Artículo 61. Transparencia de la información."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-67",
+      "Artículo 67. Participaciones significativas."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title5",
+      "art-77",
+      "Artículo 77. Protección de sus elementos representativo"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title8",
+      "art-101",
+      "Artículo 101. Iniciación del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2007-10868",
+      "title1",
+      "art-4",
+      "Artículo 4. Concepto de garantía de origen."
+    ],
+    [
+      "BOE-A-2007-10868",
+      "title2",
+      "art-8",
+      "Artículo 8. Solicitud."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title1",
+      "art-6",
+      "Artículo 6. Documento de la emisión."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title1",
+      "art-7-bis",
+      "Artículo 7 bis. Sistema de registro y tenencia de valor"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title1",
+      "art-12-bis",
+      "Artículo 12 bis. Traslado de valores y regla de la pror"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title3",
+      "art-26",
+      "Artículo 26. Requisitos de información para la admisión"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title5",
+      "art-70-ter",
+      "Artículo 70 ter. Normas de gobierno corporativo y requi"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title5",
+      "art-70-quater",
+      "Artículo 70 quáter. Conflictos de interés."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title7",
+      "art-83-quater",
+      "Artículo 83 quáter. Comunicación de operaciones sospech"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-90",
+      "Artículo 90. Secreto profesional."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title9",
+      "art-109",
+      "Artículo 109"
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title5",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title5",
+      "art-42",
+      "Artículo 42. Contenido de los planes hidrológicos de cu"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-68",
+      "Artículo 68. Formalización, autorización y registro del"
+    ],
+    [
+      "BOE-A-2002-25039",
+      "title3",
+      "art-24",
+      "Artículo 24. Justificación de los donativos, donaciones"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-71",
+      "Artículo 71. Suministro de información a la Administrac"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-77",
+      "Artículo 77. Reserva de datos."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-129",
+      "Artículo 129. Normas de procedimiento, autenticación y "
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-206",
+      "Artículo 206. Jubilación anticipada por razón de la act"
     ]
   ],
   "identicos": [
@@ -1001,6 +1271,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-89",
       "Artículo 89. Excedencia."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title5",
+      "art-316",
+      "Artículo 316. Cobertura de las contingencias profesiona"
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title5",
+      "art-143",
+      "Artículo 143. Índice de evolución."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title2",
+      "art-27",
+      "Artículo 27. Recargos por declaración extemporánea sin "
     ]
   ],
   "identicas": [
@@ -1021,6 +1309,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-87",
       "Artículo 87."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-74",
+      "Artículo 74."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title5",
+      "art-230",
+      "Artículo 230. Acumulación de reclamaciones económico-ad"
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title4",
+      "art-31",
+      "Artículo 31. Traspaso y subrogación del contrato de sum"
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title4",
+      "art-39",
+      "Artículo 39. Traspaso y subrogación del contrato de acc"
     ]
   ],
   "identificara": [
@@ -1047,6 +1359,66 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title10",
       "art-163-9",
       "Artículo 163 septvicies. Obligaciones formales."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title5",
+      "art-94",
+      "Artículo 94. Reglas generales."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-109-ter",
+      "Artículo 109 ter. Régimen jurídico de la producción y s"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-38",
+      "Artículo 38. Providencia de apremio, otros actos del pr"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-169",
+      "Artículo 169. Concepto."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title3",
+      "art-158",
+      "Artículo 158. Aplicación del método de estimación indir"
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title3",
+      "art-167",
+      "Artículo 167. Iniciación del procedimiento de apremio."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title13",
+      "art-481",
+      "Artículo 481. Contenido del escrito de interposición de"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-648",
+      "Artículo 648. Subasta electrónica."
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title5",
+      "art-56",
+      "Artículo 56. Defensor del cliente."
+    ],
+    [
+      "BOE-A-2007-19744",
+      "title4",
+      "art-16",
+      "Artículo 16. Planes y programas para la protección de l"
     ]
   ],
   "identificados": [
@@ -1103,6 +1475,48 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-18",
       "Artículo 18. Emisión de bonos."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title2",
+      "art-20",
+      "Artículo 20. Residencia fiscal."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title3",
+      "art-62",
+      "Artículo 62. Contenido de la resolución."
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title1",
+      "art-8",
+      "Artículo 8. Principios generales."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-72",
+      "Artículo 72. Tipo de gravamen. Recargo por inmuebles ur"
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-93",
+      "Artículo 93. Exenciones."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title2",
+      "art-81",
+      "Artículo 81. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title8",
+      "art-166",
+      "Artículo 166. Tratamiento de los datos."
     ]
   ],
   "identificaran": [
@@ -1165,6 +1579,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title28",
       "art-521",
       "Artículo 521."
+    ],
+    [
+      "BOE-A-2007-10868",
+      "title1",
+      "art-4",
+      "Artículo 4. Concepto de garantía de origen."
+    ],
+    [
+      "BOE-A-2007-19744",
+      "title4",
+      "art-16",
+      "Artículo 16. Planes y programas para la protección de l"
     ]
   ],
   "identificar": [
@@ -1287,6 +1713,102 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title14",
       "art-209",
       "Artículo 209. La tarjeta de identidad de extranjero."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title2",
+      "art-12",
+      "Artículo 12. Contenido del plan estratégico."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title2",
+      "art-35",
+      "Artículo 35. Sostenibilidad en la gestión de las empres"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-44-ter",
+      "Artículo 44 ter."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-87-ter",
+      "Artículo 87 ter. Supervisión de las sociedades financie"
+    ],
+    [
+      "BOE-A-2002-25039",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones contables."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-71",
+      "Artículo 71. Suministro de información a la Administrac"
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title2",
+      "art-27",
+      "Artículo 27. Recargos por declaración extemporánea sin "
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title3",
+      "art-158",
+      "Artículo 158. Aplicación del método de estimación indir"
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title5",
+      "art-235",
+      "Artículo 235. Iniciación."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title5",
+      "art-246",
+      "Artículo 246. Iniciación."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-152",
+      "Artículo 152. Forma de los actos de comunicación. Respu"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-256",
+      "Artículo 256. Clases de diligencias preliminares y su s"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-309",
+      "Artículo 309. Interrogatorio de persona jurídica o de e"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-646",
+      "Artículo 646. Contenido del anuncio y de la publicidad "
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-657",
+      "Artículo 657. Información de cargas extinguidas o amino"
+    ],
+    [
+      "BOE-A-2026-2553",
+      "title4",
+      "art-27",
+      "Artículo 27. Departamento de Proyectos de Evaluación y "
     ]
   ],
   "identificado": [
@@ -1367,6 +1889,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-20",
       "Artículo 20. Habilitación y condiciones generales para "
+    ],
+    [
+      "BOE-A-2000-323",
+      "title12",
+      "art-438-bis",
+      "Artículo 438 bis. Procedimiento testigo."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title13",
+      "art-455",
+      "Artículo 455. Resoluciones recurribles en apelación. Co"
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title3",
+      "art-6",
+      "Artículo 6. Derechos del consumidor de energía eléctric"
     ]
   ],
   "identificadas": [
@@ -1411,6 +1951,42 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-91",
       "Artículo 91. Condiciones específicas del contrato de de"
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title2",
+      "art-12",
+      "Artículo 12. Contenido del plan estratégico."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title3",
+      "art-28",
+      "Artículo 28. Responsabilidad del folleto."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-87-decies",
+      "Artículo 87 decies. Supervisión de los requisitos de ho"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-90",
+      "Artículo 90. Secreto profesional."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-109-quater",
+      "Artículo 109 quater. Control del cumplimiento de la aut"
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title3",
+      "art-6",
+      "Artículo 6. Derechos del consumidor de energía eléctric"
     ]
   ],
   "identidad": [
@@ -2133,6 +2709,186 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title30",
       "art-534",
       "Artículo 534."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title3",
+      "art-57",
+      "Art. 57."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title3",
+      "art-59",
+      "Art. 59."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title3",
+      "art-63",
+      "Art. 63."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title3",
+      "art-94",
+      "Art. 94."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title3",
+      "art-18",
+      "Artículo 18. Derechos en el ámbito cultural y en relaci"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title3",
+      "art-24",
+      "Artículo 24. Actividad turística y sector primario."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-70-ter",
+      "Artículo 70 ter."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title1",
+      "art-1",
+      "Artículo 1. El autogobierno de Aragón."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title2",
+      "art-24",
+      "Artículo 24. Protección personal y familiar."
+    ],
+    [
+      "BOE-A-2012-14301",
+      "title2",
+      "art-12",
+      "Artículo 12. Tasa por el alta y la modificación de fich"
+    ],
+    [
+      "BOE-A-2012-14301",
+      "title2",
+      "art-13",
+      "Artículo 13. Hecho imponible."
+    ],
+    [
+      "BOE-A-2012-14301",
+      "title2",
+      "art-16",
+      "Artículo 16. Devengo de la tasa."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title1",
+      "art-7",
+      "Artículo 7. Práctica deportiva de las personas menores "
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title3",
+      "art-22",
+      "Artículo 22. Derechos de las personas deportistas."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-46",
+      "Artículo 46. Contenido mínimo de los estatutos de las f"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title6",
+      "art-86",
+      "Artículo 86. Responsabilidad de los organizadores de la"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title8",
+      "art-99",
+      "Artículo 99. Indicios de delito."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title8",
+      "art-101",
+      "Artículo 101. Iniciación del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-38",
+      "Artículo 38. Acceso remoto."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-59-bis",
+      "Artículo 59 bis. Comunicación de operaciones a la Comis"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title5",
+      "art-69-bis",
+      "Artículo 69 bis. Comunicación de estructura accionarial"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title5",
+      "art-71",
+      "Artículo 71. Actuación transfronteriza de las empresas "
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title5",
+      "art-71-bis",
+      "Artículo 71 bis. Empresas de servicios de inversión aut"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title7",
+      "art-83-quater",
+      "Artículo 83 quáter. Comunicación de operaciones sospech"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-90",
+      "Artículo 90. Secreto profesional."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-98",
+      "Artículo 98"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-105",
+      "Artículo 105"
     ]
   ],
   "identifiquen": [
@@ -2147,6 +2903,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title10",
       "art-334",
       "Artículo 334. Estrategia Nacional de Contratación Públi"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title1",
+      "art-4",
+      "Artículo 4. Marco específico de promoción de la igualda"
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title3",
+      "art-114",
+      "Artículo 114. Denuncia pública."
     ]
   ],
   "identificada": [
@@ -2179,6 +2947,42 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title8",
       "art-150",
       "Artículo 150. Periodo de restablecimiento y reflexión."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title3",
+      "art-62",
+      "Artículo 62. Contenido de la resolución."
+    ],
+    [
+      "BOE-A-2015-11346",
+      "title2",
+      "art-7",
+      "Artículo 7. Inscripción de empresas y afiliación de per"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-309",
+      "Artículo 309. Interrogatorio de persona jurídica o de e"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-667",
+      "Artículo 667. Convocatoria, anuncio y publicidad de la "
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title3",
+      "art-5",
+      "Artículo 5. El consumidor de energía eléctrica."
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title5",
+      "art-55",
+      "Artículo 55. Servicios de atención al consumidor."
     ]
   ],
   "identificativo": [
@@ -2253,6 +3057,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title11",
       "art-166-quinquies",
       "Artículo 166 quinquies. Ubicación del ordenante y benef"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-129",
+      "Artículo 129. Normas de procedimiento, autenticación y "
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-155",
+      "Artículo 155. Actos de comunicación con las partes aún "
     ]
   ],
   "identificativa": [
@@ -2401,6 +3217,36 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title21",
       "art-450",
       "Artículo 450."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title2",
+      "art-4",
+      "Artículo 4. La lengua propia."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-142",
+      "Artículo 142. Lengua oficial."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-143",
+      "Artículo 143. Intervención de intérpretes."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-144",
+      "Artículo 144. Documentos redactados en idioma no oficia"
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-17",
+      "Artículo 17. Documentación e información que debe acomp"
     ]
   ],
   "identico": [
@@ -2463,6 +3309,66 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title10",
       "art-212",
       "Artículo 212."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title2",
+      "art-30",
+      "Art. 30."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-73",
+      "Artículo 73."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-88",
+      "Artículo 88. Profesorado de la Unión Europea."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-144",
+      "Artículo 144. Duración de la obligación de cotizar."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title4",
+      "art-72",
+      "Artículo 72. Acumulación subjetiva de acciones."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-222",
+      "Artículo 222. Cosa juzgada material."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-252",
+      "Artículo 252. Reglas especiales en casos de procesos co"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-384",
+      "Artículo 384. De los instrumentos que permitan archivar"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title11",
+      "art-405",
+      "Artículo 405. Contestación y forma de la contestación a"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title11",
+      "art-421",
+      "Artículo 421. Resolución en casos de litispendencia o c"
     ]
   ],
   "identificativos": [
@@ -2513,6 +3419,36 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-22",
       "Artículo 22. Presentación de comunicaciones en papel im"
+    ],
+    [
+      "BOE-A-2007-10868",
+      "title1",
+      "art-6",
+      "Artículo 6. Sistema de anotaciones en cuenta de la gara"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-72",
+      "Artículo 72. Registro de Prestaciones Sociales Públicas"
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title3",
+      "art-93",
+      "Artículo 93. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-161",
+      "Artículo 161. Comunicación por medio de copia de la res"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-648",
+      "Artículo 648. Subasta electrónica."
     ]
   ],
   "ideas": [
@@ -2595,6 +3531,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-49",
       "Artículo 49. Prórroga de estancia de corta duración sin"
+    ],
+    [
+      "BOE-A-2002-25039",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos de las entidades sin fines lucra"
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title3",
+      "art-171",
+      "Artículo 171. Embargo de bienes o derechos en entidades"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-647",
+      "Artículo 647. Requisitos para pujar. Ejecutante licitad"
+    ],
+    [
+      "BOE-A-2026-24437",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito subjetivo y objetivo."
     ]
   ],
   "idoneos": [
@@ -2621,6 +3581,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title21",
       "art-465",
       "Artículo 465."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-31-bis",
+      "Artículo 31 bis. Autorización y revocación."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title5",
+      "art-69",
+      "Artículo 69"
     ]
   ],
   "identica": [
@@ -2707,6 +3679,66 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title39",
       "art-603",
       "Artículo 603."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title6",
+      "art-86",
+      "Artículo 86."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title7",
+      "art-93",
+      "Artículo 93."
+    ],
+    [
+      "BOE-A-2015-11346",
+      "title2",
+      "art-4",
+      "Artículo 4. Trabajadores por cuenta propia."
+    ],
+    [
+      "BOE-A-2015-11346",
+      "title2",
+      "art-21",
+      "Artículo 21. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title6",
+      "art-257",
+      "Artículo 257. Efectos de la resolución judicial sobre l"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-144",
+      "Artículo 144. Documentos redactados en idioma no oficia"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title16",
+      "art-519",
+      "Artículo 519. Acción ejecutiva de consumidores y usuari"
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones."
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "idoneo": [
@@ -2733,6 +3765,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title29",
       "art-527",
       "Artículo 527."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title3",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-90",
+      "Artículo 90. Comunidades de usuarios de vertidos."
     ]
   ],
   "identificativas": [
@@ -2753,6 +3797,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-22",
       "Artículo 22. Presentación de comunicaciones en papel im"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title18",
+      "art-549",
+      "Artículo 549. Demanda ejecutiva. Contenido."
     ]
   ],
   "identificador": [
@@ -2791,6 +3841,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title14",
       "art-205",
       "Artículo 205. Número de identidad de extranjero."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title3",
+      "art-14",
+      "Artículo 14. Revisión de actos en vía administrativa."
     ]
   ],
   "identifica": [
@@ -2811,6 +3867,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title11",
       "art-166-ter",
       "Artículo 166 ter. Definiciones."
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title6",
+      "art-100",
+      "Artículo 100. Definiciones."
     ]
   ],
   "ideologicas": [
@@ -2859,6 +3921,42 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title14",
       "art-335",
       "Artículo 335."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-37",
+      "Artículo 37. Miembros de los mercados secundarios ofici"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title20",
+      "art-709",
+      "Artículo 709. Condena de hacer personalísimo."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-759",
+      "Artículo 759. Pruebas preceptivas en primera y segunda "
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-770",
+      "Artículo 770. Procedimiento."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-778-quinquies",
+      "Artículo 778 quinquies. Procedimiento."
     ]
   ],
   "identifique": [
@@ -2909,6 +4007,36 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-75",
       "Artículo 75. Determinación de la situación nacional de "
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title7",
+      "art-79-sexies",
+      "Artículo 79 sexies. Obligaciones relativas a la gestión"
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-64-bis",
+      "Artículo 64 bis. Hecho imponible."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-256",
+      "Artículo 256. Clases de diligencias preliminares y su s"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title13",
+      "art-481",
+      "Artículo 481. Contenido del escrito de interposición de"
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title3",
+      "art-8",
+      "Artículo 8. Sistema de información de puntos de suminis"
     ]
   ],
   "identificable": [
@@ -2917,6 +4045,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-84-bis",
       "Artículo 84 bis. Gastos derivados de la gestión de fond"
+    ],
+    [
+      "BOE-A-2001-8436",
+      "title2",
+      "art-6",
+      "Artículo 6. Vigilancia de la salud."
     ]
   ],
   "idiomas": [
@@ -2949,6 +4083,42 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-55",
       "Artículo 55. Duración, prórroga y extinción de la autor"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title2",
+      "art-4",
+      "Artículo 4. La lengua propia."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title8",
+      "art-26",
+      "Artículo 26. Títulos y programas conjuntos."
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title2",
+      "art-13",
+      "Artículo 13. Documentación a adjuntar a la solicitud."
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido preceptivo de la solicitud."
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-17",
+      "Artículo 17. Documentación e información que debe acomp"
+    ],
+    [
+      "BOE-A-2010-4132",
+      "title4",
+      "art-17",
+      "Artículo 17. Profesionales que atienden la educación se"
     ]
   ],
   "idea": [
@@ -3005,6 +4175,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-78",
       "Artículo 78. Base imponible. Regla general."
+    ],
+    [
+      "BOE-A-2007-10868",
+      "title1",
+      "art-6",
+      "Artículo 6. Sistema de anotaciones en cuenta de la gara"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title7",
+      "art-79-bis",
+      "Artículo 79 bis. Obligaciones de información."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-107-bis",
+      "Artículo 107 bis."
     ]
   ],
   "ida": [
@@ -3065,6 +4253,48 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title10",
       "art-163-2",
       "Artículo 163 nonies. Obligaciones específicas en el rég"
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title3",
+      "art-44",
+      "Artículo 44. Simplificación de las obligaciones formale"
+    ],
+    [
+      "BOE-A-2013-3212",
+      "title2",
+      "art-5",
+      "Artículo 5. Informe anual de gobierno corporativo de la"
+    ],
+    [
+      "BOE-A-2013-3212",
+      "title2",
+      "art-9",
+      "Artículo 9. Publicidad."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title5",
+      "art-235",
+      "Artículo 235. Iniciación."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title18",
+      "art-549",
+      "Artículo 549. Demanda ejecutiva. Contenido."
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title4",
+      "art-58",
+      "Artículo 58. Contratos técnicos de acceso a la red de t"
+    ],
+    [
+      "BOE-A-2026-2553",
+      "title8",
+      "art-42",
+      "Artículo 42. Régimen presupuestario."
     ]
   ],
   "identificandose": [
@@ -3095,6 +4325,70 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title20",
       "art-439-quinquies",
       "Artículo 439 quinquies."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title21",
+      "art-727",
+      "Artículo 727. Medidas cautelares específicas."
+    ]
+  ],
+  "ideales": [
+    [
+      "BOE-A-2022-24430",
+      "title5",
+      "art-75",
+      "Artículo 75. Naturaleza y funciones del Comité Olímpico"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title5",
+      "art-76",
+      "Artículo 76. Naturaleza y funciones del Comité Paralímp"
+    ]
+  ],
+  "identifican": [
+    [
+      "BOE-A-1991-30862",
+      "title4",
+      "art-15",
+      "Art. 15."
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title2",
+      "art-11",
+      "Artículo 11. Criterios básicos y específicos para la re"
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos específicos para la resolución d"
+    ]
+  ],
+  "identification": [
+    [
+      "BOE-A-1988-18764",
+      "title1",
+      "art-12-bis",
+      "Artículo 12 bis. Traslado de valores y regla de la pror"
+    ]
+  ],
+  "identificarla": [
+    [
+      "BOE-A-2000-323",
+      "title16",
+      "art-519",
+      "Artículo 519. Acción ejecutiva de consumidores y usuari"
+    ]
+  ],
+  "idi": [
+    [
+      "BOE-A-2000-24019",
+      "title2",
+      "art-25",
+      "Artículo 25. Calidad individual por instalación."
     ]
   ]
 };

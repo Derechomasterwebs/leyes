@@ -127,6 +127,72 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-13",
       "Artículo 13. Eficacia."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title4",
+      "art-30",
+      "Artículo 30. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title4",
+      "art-32",
+      "Artículo 32. Competencias ejecutivas."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title6",
+      "art-71",
+      "Artículo 71. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title6",
+      "art-77",
+      "Artículo 77. Competencias ejecutivas."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title4",
+      "art-94",
+      "Artículo 94. Promoción de la competencia y clasificació"
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Transportes y Movil"
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General del Sector Ferroviario."
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-7",
+      "Artículo 7. Secretaría General de Transportes Aéreo y M"
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-8",
+      "Artículo 8. Dirección General de Aviación Civil."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title3",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-100",
+      "Artículo 100. Naturaleza y hecho imponible."
     ]
   ],
   "aerea": [
@@ -297,6 +363,78 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-21",
       "Artículo 21. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Transportes y Movil"
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-7",
+      "Artículo 7. Secretaría General de Transportes Aéreo y M"
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-8",
+      "Artículo 8. Dirección General de Aviación Civil."
+    ],
+    [
+      "BOE-A-2001-8436",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-4",
+      "Artículo 4. Conceptos y definiciones."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-9",
+      "Artículo 9. Exenciones."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-21",
+      "Artículo 21. Exenciones."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-51",
+      "Artículo 51. Exenciones."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-61",
+      "Artículo 61. Exenciones."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-64-octies",
+      "Artículo 64 octies. Exenciones."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title3",
+      "art-66",
+      "Artículo 66. Exenciones, devoluciones y reducciones."
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title7",
+      "art-156",
+      "Artículo 156. Determinación del justo precio y pago."
     ]
   ],
   "aeroportuario": [
@@ -335,6 +473,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-47",
       "Artículo 47. Enumeración de las situaciones."
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-8",
+      "Artículo 8. Dirección General de Aviación Civil."
     ]
   ],
   "aeat": [
@@ -417,6 +561,60 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-8",
+      "Artículo 8. Dirección General de Aviación Civil."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title6",
+      "art-57-bis",
+      "Artículo 57 bis. Bonificación de la cuota en Ceuta y Me"
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-9",
+      "Artículo 9. Exenciones."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-51",
+      "Artículo 51. Exenciones."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title3",
+      "art-65",
+      "Artículo 65. Hecho imponible."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title3",
+      "art-66",
+      "Artículo 66. Exenciones, devoluciones y reducciones."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title3",
+      "art-70",
+      "Artículo 70. Tipo impositivo."
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title3",
+      "art-6",
+      "Artículo 6. Derechos del consumidor de energía eléctric"
     ]
   ],
   "aereas": [
@@ -431,6 +629,30 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-17",
       "Artículo 17. Obligaciones de los transportistas de remi"
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-8",
+      "Artículo 8. Dirección General de Aviación Civil."
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title7",
+      "art-115",
+      "Artículo 115. Necesidad de autorización."
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title7",
+      "art-129",
+      "Artículo 129. Ocupación del dominio público marítimo-te"
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title7",
+      "art-162",
+      "Artículo 162. Relaciones civiles."
     ]
   ],
   "aeropuerto": [
@@ -487,6 +709,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-29",
       "Artículo 29. Definición, requisitos y procedimiento."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-4",
+      "Artículo 4. Conceptos y definiciones."
     ]
   ],
   "aeroportuarias": [
@@ -507,6 +735,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-6",
       "Artículo 6. Costes compensables, cálculo y límites."
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-8",
+      "Artículo 8. Dirección General de Aviación Civil."
     ]
   ],
   "aeroportuarios": [
@@ -657,6 +891,60 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-17",
       "Artículo 17. Control normativo continuado."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title6",
+      "art-77",
+      "Artículo 77. Competencias ejecutivas."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title4",
+      "art-94",
+      "Artículo 94. Promoción de la competencia y clasificació"
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title4",
+      "art-95",
+      "Artículo 95. Servicios de transporte de interés público"
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización general del Departamento."
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Transportes y Movil"
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-7",
+      "Artículo 7. Secretaría General de Transportes Aéreo y M"
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-8",
+      "Artículo 8. Dirección General de Aviación Civil."
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title7",
+      "art-158",
+      "Artículo 158. Servidumbre de paso aéreo de energía eléc"
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title4",
+      "art-53",
+      "Artículo 53. Imposibilidad de corte a los suministros d"
     ]
   ],
   "aeroportuaria": [
@@ -665,6 +953,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-21",
       "Artículo 21. Exenciones en las exportaciones de bienes."
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-8",
+      "Artículo 8. Dirección General de Aviación Civil."
     ]
   ],
   "aeronave": [
@@ -691,6 +985,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-4",
+      "Artículo 4. Conceptos y definiciones."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title3",
+      "art-66",
+      "Artículo 66. Exenciones, devoluciones y reducciones."
     ]
   ],
   "aereos": [
@@ -705,6 +1011,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title5",
       "art-87",
       "Artículo 87."
+    ],
+    [
+      "BOE-A-2024-22444",
+      "title6",
+      "art-14",
+      "Artículo 14. Sistemas alternativos de control."
     ]
   ],
   "aeronautica": [
@@ -737,6 +1049,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-19",
       "Artículo 19. Cambios que afecten a la seguridad."
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-8",
+      "Artículo 8. Dirección General de Aviación Civil."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title3",
+      "art-66",
+      "Artículo 66. Exenciones, devoluciones y reducciones."
     ]
   ],
   "aerodromo": [
@@ -745,6 +1069,84 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-19",
       "Artículo 19. Cambios que afecten a la seguridad."
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-8",
+      "Artículo 8. Dirección General de Aviación Civil."
+    ]
+  ],
+  "aerodromos": [
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Transportes y Movil"
+    ]
+  ],
+  "aesa": [
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-7",
+      "Artículo 7. Secretaría General de Transportes Aéreo y M"
+    ]
+  ],
+  "aeronauticas": [
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-8",
+      "Artículo 8. Dirección General de Aviación Civil."
+    ]
+  ],
+  "aeroespaciales": [
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-16",
+      "Artículo 16. Dirección General del Instituto Geográfico"
+    ]
+  ],
+  "aerotermica": [
+    [
+      "BOE-A-2007-10868",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "aerosoles": [
+    [
+      "BOE-A-2007-19744",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "aerodinamico": [
+    [
+      "BOE-A-2007-19744",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "aerobio": [
+    [
+      "BOE-A-2026-25027",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "aeepp": [
+    [
+      "BOE-A-2026-2553",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica, adscripción y denomina"
     ]
   ]
 };

@@ -70,5 +70,31 @@ window.BOE_SEARCH_SHARDS["cp"] = {
       "art-90",
       "Artículo 90. Solvencia técnica o profesional en los con"
     ]
+  ],
+  "cpavimento": [
+    [
+      "BOE-A-2025-23895",
+      "title3",
+      "art-8",
+      "Artículo 8. Canon por utilización de puntos de carga ti"
+    ],
+    [
+      "BOE-A-2025-23896",
+      "title3",
+      "art-8",
+      "Artículo 8. Canon por utilización de puntos de carga ti"
+    ],
+    [
+      "BOE-A-2026-25162",
+      "title3",
+      "art-9",
+      "Artículo 9. Canon por utilización de puntos de carga ti"
+    ],
+    [
+      "BOE-A-2026-25163",
+      "title3",
+      "art-9",
+      "Artículo 9. Canon por utilización de puntos de carga ti"
+    ]
   ]
 };

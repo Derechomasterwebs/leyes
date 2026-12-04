@@ -601,6 +601,306 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-17",
       "Artículo 17. Control normativo continuado."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title4",
+      "art-30",
+      "Artículo 30. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title4",
+      "art-32",
+      "Artículo 32. Competencias ejecutivas."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title4",
+      "art-35",
+      "Artículo 35. Enseñanza de la lengua propia."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title9",
+      "art-128",
+      "Artículo 128. Los distritos."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title9",
+      "art-135",
+      "Artículo 135. Órgano de Gestión Tributaria."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title2",
+      "art-19",
+      "Artículo 19. Derechos en relación con el agua."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title6",
+      "art-71",
+      "Artículo 71. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title6",
+      "art-77",
+      "Artículo 77. Competencias ejecutivas."
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title1",
+      "art-11",
+      "Artículo 11. Beneficiarios."
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title3",
+      "art-40",
+      "Artículo 40. Obligados al reintegro."
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title5",
+      "art-69",
+      "Artículo 69. Responsabilidades."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title4",
+      "art-92",
+      "Artículo 92. Incremento de la deducción por inversiones"
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-13",
+      "Artículo 13. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-15",
+      "Artículo 15. Dirección General de Organización e Inspec"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-67",
+      "Artículo 67. Participaciones significativas."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-71",
+      "Artículo 71. Órgano de administración."
+    ],
+    [
+      "BOE-A-1991-30862",
+      "title1",
+      "art-6",
+      "Art. 6."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-44-ter",
+      "Artículo 44 ter."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title5",
+      "art-70-ter",
+      "Artículo 70 ter. Normas de gobierno corporativo y requi"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title5",
+      "art-70-ter-4",
+      "Artículo 70 ter.Tres. Gestión del riesgo y comité de ri"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-86",
+      "Artículo 86. Obligaciones de información contable y de "
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-43",
+      "Artículo 43. Unidades básicas."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-46",
+      "Artículo 46. El Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-50",
+      "Artículo 50. El Rector o la Rectora y su Equipo de Gobi"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-14",
+      "Artículo 14. Principios rectores de la gestión en mater"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-16",
+      "Artículo 16. Definición de cuenca hidrográfica."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-16-bis",
+      "Artículo 16 bis. Demarcación hidrográfica"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-32",
+      "Artículo 32. Las Juntas de Explotación."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-36-bis",
+      "Artículo 36 bis. Comité de Autoridades Competentes."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-87",
+      "Artículo 87. Comunidades de usuarios de unidades hidrog"
+    ],
+    [
+      "BOE-A-2000-12139",
+      "title6",
+      "art-20",
+      "Artículo 20. Derechos económicos."
+    ],
+    [
+      "BOE-A-2000-12140",
+      "title6",
+      "art-20",
+      "Artículo 20. Duración y extinción."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-2",
+      "Artículo 2. Principios y fines de la Seguridad Social."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-10",
+      "Artículo 10. Regímenes especiales."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-66",
+      "Artículo 66. Enumeración."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-71",
+      "Artículo 71. Suministro de información a la Administrac"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-191",
+      "Artículo 191. Beneficiarios."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-210",
+      "Artículo 210. Cuantía de la pensión."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-233",
+      "Artículo 233. Incremento de las pensiones de orfandad y"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-271",
+      "Artículo 271. Suspensión del derecho."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-275",
+      "Artículo 275. Carencia de rentas y responsabilidades fa"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title5",
+      "art-324",
+      "Artículo 324. Reglas de inclusión."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title7",
+      "art-363",
+      "Artículo 363. Beneficiarios."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title7",
+      "art-364",
+      "Artículo 364. Cuantía de la pensión."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title7",
+      "art-368",
+      "Artículo 368. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title7",
+      "art-369",
+      "Artículo 369. Beneficiarios."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title3",
+      "art-35",
+      "Artículo 35. Gestión y recaudación."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-105",
+      "Artículo 105. Exenciones."
     ]
   ],
   "union": [
@@ -1323,6 +1623,186 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-5",
       "Artículo 5. Reglas relativas al origen y transformación"
+    ],
+    [
+      "BOE-A-2008-16487",
+      "title3",
+      "art-7",
+      "Artículo 7. Acreditación."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title2",
+      "art-18",
+      "Art. 18."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title3",
+      "art-54-bis",
+      "Art. 54 bis."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title3",
+      "art-57",
+      "Art. 57."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title3",
+      "art-59",
+      "Art. 59."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title3",
+      "art-83",
+      "Art. 83."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title3",
+      "art-86",
+      "Art. 86."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title3",
+      "art-97",
+      "Art. 97."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title3",
+      "art-99",
+      "Art. 99."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title3",
+      "art-100",
+      "Art. 100."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title3",
+      "art-101",
+      "Art. 101."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title3",
+      "art-102",
+      "Art. 102."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title2",
+      "art-12",
+      "Artículo 12. Principios rectores de la actividad públic"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos, deberes y libertades reconocidos"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title8",
+      "art-106",
+      "Artículo 106. Unión Europea."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title8",
+      "art-107",
+      "Artículo 107. Delegaciones u Oficinas ante la Unión Eur"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title8",
+      "art-110",
+      "Artículo 110. Participación, negociación con la Unión E"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title8",
+      "art-111",
+      "Artículo 111. Participación en la delegación española d"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title8",
+      "art-113",
+      "Artículo 113. Tribunal de Justicia de la Unión Europea."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title8",
+      "art-115",
+      "Artículo 115. Gestión de fondos europeos."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title9",
+      "art-128",
+      "Artículo 128. Recursos."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title9",
+      "art-129",
+      "Artículo 129. Competencias en materia tributaria."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title9",
+      "art-136",
+      "Artículo 136. Estabilidad presupuestaria."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title6",
+      "art-79",
+      "Artículo 79. Actividad de fomento."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title8",
+      "art-92",
+      "Artículo 92. Relaciones con la Unión Europea."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title8",
+      "art-93",
+      "Artículo 93. Participación en la formación y aplicación"
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title8",
+      "art-94",
+      "Artículo 94. Participación en instituciones y organismo"
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title8",
+      "art-95",
+      "Artículo 95. Acciones ante el Tribunal de Justicia."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title9",
+      "art-104",
+      "Artículo 104. Recursos de la Comunidad Autónoma."
     ]
   ],
   "unilateralmente": [
@@ -1379,6 +1859,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-7",
       "Artículo 7. Especialidades relativas a los contrato- ti"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title2",
+      "art-20",
+      "Artículo 20. Renuncia y desistimiento."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title24",
+      "art-812",
+      "Artículo 812. Casos en que procede el proceso monitorio"
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones del comercializador de energí"
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title3",
+      "art-22",
+      "Artículo 22. Obligaciones del agregador independiente."
     ]
   ],
   "uniformes": [
@@ -1399,6 +1903,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title21",
       "art-461",
       "Artículo 461."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title4",
+      "art-84",
+      "Artículo 84. Simplificación de procedimientos administr"
     ]
   ],
   "unicamente": [
@@ -1905,6 +2415,402 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-19",
       "Artículo 19. Cambios que afecten a la seguridad."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title2",
+      "art-17",
+      "Art. 17."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title3",
+      "art-54",
+      "Art. 54."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title3",
+      "art-96",
+      "Art. 96."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-81",
+      "Artículo 81. Control jurisdiccional."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title9",
+      "art-123",
+      "Artículo 123. Atribuciones del Pleno."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title2",
+      "art-32",
+      "Artículo 32. Aportación de financiación propia en las a"
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title2",
+      "art-49",
+      "Artículo 49. Garantías prestadas por terceros."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title5",
+      "art-97",
+      "Artículo 97. Trámite de alegaciones."
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title2",
+      "art-29",
+      "Artículo 29. Subcontratación de las actividades subvenc"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-50",
+      "Artículo 50. Funciones a desarrollar bajo la tutela del"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-61",
+      "Artículo 61. Transparencia de la información."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title6",
+      "art-83",
+      "Artículo 83. Competiciones profesionales."
+    ],
+    [
+      "BOE-A-2001-8436",
+      "title2",
+      "art-3",
+      "Artículo 3. Evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2001-8436",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas a adoptar frente a accidentes, inci"
+    ],
+    [
+      "BOE-A-2024-22444",
+      "title2",
+      "art-3",
+      "Artículo 3. Sistemas de control volumétrico y tipos de "
+    ],
+    [
+      "BOE-A-2007-10868",
+      "title2",
+      "art-8",
+      "Artículo 8. Solicitud."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-35",
+      "Artículo 35. Obligaciones de información periódica de l"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-44-ter",
+      "Artículo 44 ter."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title5",
+      "art-66",
+      "Artículo 66. Autorización y registro."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title5",
+      "art-67",
+      "Artículo 67. Denegación de la autorización y requisitos"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title5",
+      "art-67-bis",
+      "Artículo 67 bis. Régimen de incompatibilidades y limita"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title5",
+      "art-70",
+      "Artículo 70. Requisitos financieros."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title5",
+      "art-70-ter-2",
+      "Artículo 70 ter.Uno. Comité de nombramientos."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title5",
+      "art-70-ter-3",
+      "Artículo 70 ter.Dos. Obligaciones en materia de remuner"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title5",
+      "art-70-ter-4",
+      "Artículo 70 ter.Tres. Gestión del riesgo y comité de ri"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-84",
+      "Artículo 84. Ámbito de la supervisión, inspección y san"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-84-bis",
+      "Artículo 84 bis. Programa supervisor."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-85",
+      "Artículo 85. Facultades de la Comisión Nacional del Mer"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-87-ter",
+      "Artículo 87 ter. Supervisión de las sociedades financie"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-91-bis",
+      "Artículo 91 bis. Intercambio de información de la Comis"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title11",
+      "art-123",
+      "Artículo 123. Requisitos de transparencia anteriores a "
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title11",
+      "art-124",
+      "Artículo 124. Requisitos de transparencia posteriores a"
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title3",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-38",
+      "Artículo 38. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title3",
+      "art-5",
+      "Artículo 5. Cauces de dominio privado."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-61",
+      "Artículo 61. Condiciones generales de las concesiones."
+    ],
+    [
+      "BOE-A-2000-11121",
+      "title5",
+      "art-9",
+      "Artículo 9. Prestaciones."
+    ],
+    [
+      "BOE-A-2000-12140",
+      "title5",
+      "art-12",
+      "Artículo 12. Prestaciones."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-20",
+      "Artículo 20. Adquisición, mantenimiento, pérdida y rein"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-40",
+      "Artículo 40. Deber de información por parte de las pers"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-50-bis",
+      "Artículo 50 bis. Resolución provisional de pensiones re"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-60",
+      "Artículo 60. Complemento de pensiones contributivas par"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-71",
+      "Artículo 71. Suministro de información a la Administrac"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-77",
+      "Artículo 77. Reserva de datos."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-147",
+      "Artículo 147. Base de cotización."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-153",
+      "Artículo 153. Cotización en supuestos de compatibilidad"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-153-ter",
+      "Artículo 153 ter. Cotización de las personas pensionist"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-167",
+      "Artículo 167. Responsabilidad en orden a las prestacion"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-182",
+      "Artículo 182. Prestación económica"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-196",
+      "Artículo 196. Prestaciones económicas."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-221",
+      "Artículo 221. Pensión de viudedad de parejas de hecho."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-255",
+      "Artículo 255. Cotización."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-273",
+      "Artículo 273. Cotización durante la situación de desemp"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title5",
+      "art-310",
+      "Artículo 310. Cotización en supuestos de compatibilidad"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title5",
+      "art-310-bis",
+      "Artículo 310 bis. Cotización de los perceptores de pens"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title7",
+      "art-363",
+      "Artículo 363. Beneficiarios."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-67",
+      "Artículo 67. Reducción en base imponible."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title7",
+      "art-158",
+      "Artículo 158. Financiación."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title8",
+      "art-170",
+      "Artículo 170. Reclamación administrativa: legitimación "
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title8",
+      "art-218",
+      "Artículo 218. Informes sobre resolución de discrepancia"
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-16",
+      "Artículo 16. Circulación intracomunitaria."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title3",
+      "art-65",
+      "Artículo 65. Hecho imponible."
     ]
   ],
   "unico": [
@@ -2525,6 +3431,288 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-11",
       "Artículo 11. Resolución del procedimiento de certificac"
+    ],
+    [
+      "BOE-A-2008-16487",
+      "title3",
+      "art-11",
+      "Articulo 11. Pagos compensatorios."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title9",
+      "art-135",
+      "Artículo 135. El presupuesto."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title8",
+      "art-112",
+      "Artículo 112."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title9",
+      "art-111",
+      "Artículo 111. Presupuesto."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-de-la-ley-general-d",
+      "Artículo único. Aprobación del Reglamento de la Ley Gen"
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title1",
+      "art-11",
+      "Artículo 11. Beneficiarios."
+    ],
+    [
+      "BOE-A-2012-14301",
+      "title1",
+      "art-3",
+      "Artículo 3. Sujeto pasivo de la tasa."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-48",
+      "Artículo 48. Integración de las federaciones deportivas"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-49",
+      "Artículo 49. Licencia deportiva."
+    ],
+    [
+      "BOE-A-2001-8436",
+      "title2",
+      "art-8",
+      "Artículo 8. Prohibiciones."
+    ],
+    [
+      "BOE-A-2024-22444",
+      "title3",
+      "art-8",
+      "Artículo 8. Control y vigilancia de los retornos de reg"
+    ],
+    [
+      "BOE-A-2024-22444",
+      "title5",
+      "art-12",
+      "Artículo 12. Prescripciones comunes para todas las inst"
+    ],
+    [
+      "BOE-A-2007-10868",
+      "title1",
+      "art-4",
+      "Artículo 4. Concepto de garantía de origen."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title5",
+      "art-62",
+      "Artículo 62. Concepto de empresa de servicios de invers"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title5",
+      "art-67",
+      "Artículo 67. Denegación de la autorización y requisitos"
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-57",
+      "Artículo 57. Presupuesto."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title5",
+      "art-42",
+      "Artículo 42. Contenido de los planes hidrológicos de cu"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-55",
+      "Artículo 55. Facultades del organismo de cuenca en rela"
+    ],
+    [
+      "BOE-A-2000-12139",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2000-12139",
+      "title5",
+      "art-12",
+      "Artículo 12. Prestaciones."
+    ],
+    [
+      "BOE-A-2000-12139",
+      "title6",
+      "art-21",
+      "Artículo 21. Prestaciones económicas."
+    ],
+    [
+      "BOE-A-2000-11121",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2000-11121",
+      "title6",
+      "art-24",
+      "Artículo 24. Prestaciones económicas."
+    ],
+    [
+      "BOE-A-2000-12140",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2000-12140",
+      "title6",
+      "art-29",
+      "Artículo 29. Prestaciones económicas."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title1",
+      "articulo-unico-aprobacion-del-texto-refundido-de-la-ley-gene",
+      "Artículo único. Aprobación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-93",
+      "Artículo 93. Patrimonio histórico."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-102",
+      "Artículo 102. Colaboración de las empresas."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-103",
+      "Artículo 103. Patrimonio."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-104",
+      "Artículo 104. Titularidad, adscripción, administración "
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-110",
+      "Artículo 110. Sistema financiero."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-145",
+      "Artículo 145. Tipo de cotización."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-148",
+      "Artículo 148. Topes máximo y mínimo de la base de cotiz"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-170",
+      "Artículo 170. Competencias sobre los procesos de incapa"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-174",
+      "Artículo 174. Extinción del derecho al subsidio."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-182",
+      "Artículo 182. Prestación económica"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-303",
+      "Artículo 303. Impugnación de actos."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title5",
+      "art-305",
+      "Artículo 305. Extensión."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title7",
+      "art-351",
+      "Artículo 351. Enumeración."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title7",
+      "art-357",
+      "Artículo 357. Prestación y beneficiarios."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title7",
+      "art-358",
+      "Artículo 358. Cuantía de la prestación."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title1",
+      "articulo-unico-aprobacion-del-texto-refundido-de-la-ley-regu",
+      "Artículo único. Aprobación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-68",
+      "Artículo 68. Duración y cuantía de la reducción."
     ]
   ],
   "unificada": [
@@ -2533,6 +3721,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-13",
       "Artículo 13. Competencias."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title3",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title6",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "universal": [
@@ -2679,6 +3879,204 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title20",
       "art-434-ter",
       "Artículo 434 ter."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title3",
+      "art-16",
+      "Artículo 16. Derechos sociales."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title3",
+      "art-25",
+      "Artículo 25. Salud."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-41",
+      "Artículo 41. Composición y régimen electoral."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-64",
+      "Artículo 64. Composición y régimen electoral."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-75",
+      "Artículo 75. Los municipios."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-69",
+      "Artículo 69."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos y libertades."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title3",
+      "art-37",
+      "Artículo 37. Régimen electoral."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title2",
+      "art-39",
+      "Artículo 39. Promoción de la responsabilidad social de "
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title3",
+      "art-52",
+      "Artículo 52. Inclusión, como parte integrante del servi"
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-13",
+      "Artículo 13. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title2",
+      "art-14",
+      "Artículo 14. Competencias del Consejo Superior de Depor"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-54",
+      "Artículo 54. Programas de Desarrollo Deportivo."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title10",
+      "art-121",
+      "Artículo 121. Medios para el fomento de la construcción"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title10",
+      "art-124",
+      "Artículo 124. Instalaciones deportivas."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title9",
+      "art-33",
+      "Artículo 33. Derechos relativos a la formación académic"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-44",
+      "Artículo 44. Normas generales de gobernanza, representa"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-51",
+      "Artículo 51. La elección del Rector o la Rectora."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-52",
+      "Artículo 52. Otros órganos unipersonales."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-56",
+      "Artículo 56. Programación y sistema de financiación."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-109",
+      "Artículo 109. Recursos generales."
+    ],
+    [
+      "BOE-A-2015-11346",
+      "title4",
+      "art-48",
+      "Artículo 48. Recursos generales."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title2",
+      "art-43",
+      "Artículo 43. Responsables subsidiarios."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title4",
+      "art-98",
+      "Artículo 98. Casos en que corresponde la acumulación de"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-137-bis",
+      "Artículo 137 bis. Realización de actuaciones judiciales"
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title3",
+      "art-8",
+      "Artículo 8. Sistema de información de puntos de suminis"
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title4",
+      "art-30",
+      "Artículo 30. Contenido mínimo del contrato de suministr"
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title4",
+      "art-37",
+      "Artículo 37. Contenido mínimo del contrato de acceso de"
+    ],
+    [
+      "BOE-A-2026-24437",
+      "title2",
+      "art-19",
+      "Artículo 19. Subrogación de la Fundación en la posición"
+    ],
+    [
+      "BOE-A-2010-4132",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de instalaciones comunes a todos"
     ]
   ],
   "unica": [
@@ -3107,6 +4505,306 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-49",
       "Artículo 49. Permisos por motivos de conciliación de la"
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title3",
+      "art-83",
+      "Art. 83."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title3",
+      "art-93",
+      "Art. 93."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-70-bis",
+      "Artículo 70 bis."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title3",
+      "art-43",
+      "Artículo 43. Modificación de la Ley 35/2006, de 28 de n"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-44",
+      "Artículo 44. Modalidades y especialidades deportivas."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-69",
+      "Artículo 69. Constitución de las sociedades anónimas de"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title6",
+      "art-83",
+      "Artículo 83. Competiciones profesionales."
+    ],
+    [
+      "BOE-A-1991-30862",
+      "title7",
+      "art-29",
+      "Art. 29."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title1",
+      "art-7",
+      "Artículo 7. Entidades encargadas del registro contable."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-32",
+      "Artículo 32"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-44-ter",
+      "Artículo 44 ter."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-52",
+      "Artículo 52"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title5",
+      "art-69",
+      "Artículo 69"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title11",
+      "art-130",
+      "Artículo 130. Ejecución de órdenes."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-42",
+      "Artículo 42. Adscripción de centros."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title11",
+      "art-96",
+      "Artículo 96. Creación de universidades y centros univer"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-16",
+      "Artículo 16. Definición de cuenca hidrográfica."
+    ],
+    [
+      "BOE-A-2000-12139",
+      "title4",
+      "art-9",
+      "Artículo 9. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2000-11121",
+      "title2",
+      "art-3",
+      "Artículo 3. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2000-12140",
+      "title4",
+      "art-9",
+      "Artículo 9. Afiliación a más de un Régimen de la Seguri"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-15",
+      "Artículo 15. Obligatoriedad y alcance de la afiliación."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-21",
+      "Artículo 21. Competencia."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-72",
+      "Artículo 72. Registro de Prestaciones Sociales Públicas"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-74",
+      "Artículo 74. Tesorería General de la Seguridad Social."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-170",
+      "Artículo 170. Competencias sobre los procesos de incapa"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-204",
+      "Artículo 204. Concepto."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title6",
+      "art-329",
+      "Artículo 329. Acción protectora."
+    ],
+    [
+      "BOE-A-2015-11346",
+      "title2",
+      "art-30",
+      "Artículo 30. Jubilación."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza de los impuestos especiales."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title4",
+      "art-89",
+      "Artículo 89. Naturaleza."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title5",
+      "art-229",
+      "Artículo 229. Competencias de los órganos económico-adm"
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title5",
+      "art-234",
+      "Artículo 234. Normas generales."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title5",
+      "art-235",
+      "Artículo 235. Iniciación."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title5",
+      "art-242",
+      "Artículo 242. Recurso extraordinario de alzada para la "
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title5",
+      "art-245",
+      "Artículo 245. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title2",
+      "art-11-ter",
+      "Artículo 11 ter. Legitimación para la defensa del derec"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-160",
+      "Artículo 160. Remisión de las comunicaciones por correo"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title11",
+      "art-405",
+      "Artículo 405. Contestación y forma de la contestación a"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title11",
+      "art-429",
+      "Artículo 429. Proposición y admisión de la prueba. Seña"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title12",
+      "art-438",
+      "Artículo 438. Admisión de la demanda y contestación. Re"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title20",
+      "art-709",
+      "Artículo 709. Condena de hacer personalísimo."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title20",
+      "art-711",
+      "Artículo 711. Cuantía de las multas coercitivas."
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title2",
+      "art-13",
+      "Artículo 13. Elaboración del plan de desarrollo."
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title6",
+      "art-108",
+      "Artículo 108. Información sobre la calidad de servicio."
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title7",
+      "art-132-ter",
+      "Artículo 132 ter. Autorización de explotación provision"
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title8",
+      "art-184",
+      "Artículo 184. Inscripción definitiva."
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title3",
+      "art-5",
+      "Artículo 5. El consumidor de energía eléctrica."
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligatoriedad de relacionarse electrónicam"
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligatoriedad de relacionarse electrónicam"
+    ],
+    [
+      "BOE-A-2026-25027",
+      "title1",
+      "art-4",
+      "Artículo 4. Comunicación previa y declaración responsab"
     ]
   ],
   "une": [
@@ -3115,6 +4813,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-15",
       "Artículo 15. Entidades de Inspección y Certificación."
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title6",
+      "art-102",
+      "Artículo 102. Calidad del producto."
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title6",
+      "art-104",
+      "Artículo 104. Cumplimiento de la calidad de suministro "
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title6",
+      "art-108",
+      "Artículo 108. Información sobre la calidad de servicio."
     ]
   ],
   "unidades": [
@@ -3621,6 +5337,366 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-18",
       "Artículo 18. Programa de inspección de control normativ"
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title4",
+      "art-76",
+      "Artículo 76. Ámbito de aplicación de los módulos."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title4",
+      "art-78",
+      "Artículo 78. Justificación a través de módulos."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title4",
+      "art-89",
+      "Artículo 89. Capacidad de absorción de los sumideros es"
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Transportes y Movil"
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-3",
+      "Artículo 3. Secretaría General de Transporte Terrestre."
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-13",
+      "Artículo 13. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-15",
+      "Artículo 15. Dirección General de Organización e Inspec"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title10",
+      "art-122",
+      "Artículo 122. Red de Centros de Alto Rendimiento y de T"
+    ],
+    [
+      "BOE-A-1991-30862",
+      "title1",
+      "art-6",
+      "Art. 6."
+    ],
+    [
+      "BOE-A-2007-10868",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-10868",
+      "title4",
+      "art-16",
+      "Artículo 16. Evaluación del marco normativo."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title5",
+      "art-70-ter",
+      "Artículo 70 ter. Normas de gobierno corporativo y requi"
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title3",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title5",
+      "art-12",
+      "Artículo 12. Fomento de la Ciencia Abierta y Ciencia Ci"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title5",
+      "art-13",
+      "Artículo 13. Desarrollo de proyectos para la investigac"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-43",
+      "Artículo 43. Unidades básicas."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-62",
+      "Artículo 62. Consideración de los proyectos de investig"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-78",
+      "Artículo 78. Profesoras y Profesores Ayudantes Doctoras"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title11",
+      "art-97",
+      "Artículo 97. Centros y estructuras."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-30",
+      "Artículo 30. Funciones del Presidente del Organismo."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-87",
+      "Artículo 87. Comunidades de usuarios de unidades hidrog"
+    ],
+    [
+      "BOE-A-2000-12139",
+      "title6",
+      "art-21",
+      "Artículo 21. Prestaciones económicas."
+    ],
+    [
+      "BOE-A-2000-11121",
+      "title6",
+      "art-24",
+      "Artículo 24. Prestaciones económicas."
+    ],
+    [
+      "BOE-A-2000-12140",
+      "title6",
+      "art-19",
+      "Artículo 19. Situación de incapacidad temporal."
+    ],
+    [
+      "BOE-A-2000-12140",
+      "title6",
+      "art-20",
+      "Artículo 20. Duración y extinción."
+    ],
+    [
+      "BOE-A-2000-12140",
+      "title6",
+      "art-29",
+      "Artículo 29. Prestaciones económicas."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-59",
+      "Artículo 59. Complementos para pensiones inferiores a l"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-71",
+      "Artículo 71. Suministro de información a la Administrac"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-72",
+      "Artículo 72. Registro de Prestaciones Sociales Públicas"
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-15",
+      "Artículo 15. Fabricación, transformación y tenencia."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-48",
+      "Artículo 48. Base imponible."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-58",
+      "Artículo 58. Base imponible."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-60",
+      "Artículo 60. Tipos impositivos."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-64-octies",
+      "Artículo 64 octies. Exenciones."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title2",
+      "art-53",
+      "Artículo 53. Método de estimación indirecta."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title2",
+      "art-55",
+      "Artículo 55. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2025-23895",
+      "title3",
+      "art-7",
+      "Artículo 7. Canon por utilización de otras instalacione"
+    ],
+    [
+      "BOE-A-2025-23895",
+      "title3",
+      "art-8",
+      "Artículo 8. Canon por utilización de puntos de carga ti"
+    ],
+    [
+      "BOE-A-2025-23896",
+      "title3",
+      "art-7",
+      "Artículo 7. Canon por utilización de otras instalacione"
+    ],
+    [
+      "BOE-A-2025-23896",
+      "title3",
+      "art-8",
+      "Artículo 8. Canon por utilización de puntos de carga ti"
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title7",
+      "art-111",
+      "Artículo 111. Objeto."
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title8",
+      "art-169",
+      "Artículo 169. Sección primera: instalaciones de producc"
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title3",
+      "art-5",
+      "Artículo 5. El consumidor de energía eléctrica."
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title4",
+      "art-53",
+      "Artículo 53. Imposibilidad de corte a los suministros d"
+    ],
+    [
+      "BOE-A-2026-24437",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito subjetivo y objetivo."
+    ],
+    [
+      "BOE-A-2026-25162",
+      "title3",
+      "art-8",
+      "Artículo 8. Canon por utilización de otras instalacione"
+    ],
+    [
+      "BOE-A-2026-25162",
+      "title3",
+      "art-9",
+      "Artículo 9. Canon por utilización de puntos de carga ti"
+    ],
+    [
+      "BOE-A-2026-25163",
+      "title3",
+      "art-8",
+      "Artículo 8. Canon por utilización de otras instalacione"
+    ],
+    [
+      "BOE-A-2026-25163",
+      "title3",
+      "art-9",
+      "Artículo 9. Canon por utilización de puntos de carga ti"
+    ],
+    [
+      "BOE-A-2026-25027",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-4132",
+      "title1",
+      "art-4",
+      "Artículo 4. Puestos escolares."
+    ],
+    [
+      "BOE-A-2010-4132",
+      "title2",
+      "art-6",
+      "Artículo 6. Instalaciones y condiciones materiales de l"
+    ],
+    [
+      "BOE-A-2010-4132",
+      "title3",
+      "art-10",
+      "Artículo 10. Instalaciones y condiciones materiales de "
+    ],
+    [
+      "BOE-A-2010-4132",
+      "title4",
+      "art-14",
+      "Artículo 14. Instalaciones y condiciones materiales de "
+    ],
+    [
+      "BOE-A-2010-4132",
+      "title4",
+      "art-15",
+      "Artículo 15. Instalaciones y condiciones materiales de "
+    ],
+    [
+      "BOE-A-2010-4132",
+      "title4",
+      "art-20",
+      "Artículo 20. Flexibilización de los requisitos de insta"
+    ],
+    [
+      "BOE-A-2026-2553",
+      "title2",
+      "art-6",
+      "Artículo 6. Requerimientos de información."
+    ],
+    [
+      "BOE-A-2026-2553",
+      "title4",
+      "art-25",
+      "Artículo 25. La Secretaría General."
+    ],
+    [
+      "BOE-A-2026-2553",
+      "title4",
+      "art-26",
+      "Artículo 26. Departamento de Coordinación del Sistema P"
+    ],
+    [
+      "BOE-A-2026-2553",
+      "title4",
+      "art-27",
+      "Artículo 27. Departamento de Proyectos de Evaluación y "
     ]
   ],
   "universitarias": [
@@ -3839,6 +5915,186 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-53",
       "Artículo 53. Requisitos para la obtención y el mantenim"
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title3",
+      "art-62",
+      "Artículo 62. Competitividad universitaria."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title6",
+      "art-78",
+      "Artículo 78. Clasificación de las competiciones."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title2",
+      "art-3",
+      "Artículo 3. Autonomía de las universidades."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title3",
+      "art-5",
+      "Artículo 5. La calidad del sistema universitario."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title4",
+      "art-6",
+      "Artículo 6. La función docente."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title4",
+      "art-9",
+      "Artículo 9. Estructura de las enseñanzas oficiales."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title4",
+      "art-10",
+      "Artículo 10. Convalidación o adaptación de estudios, ho"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title5",
+      "art-12",
+      "Artículo 12. Fomento de la Ciencia Abierta y Ciencia Ci"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title7",
+      "art-19",
+      "Artículo 19. La cultura en la Universidad."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title7",
+      "art-20",
+      "Artículo 20. Universidad y diversidad lingüística."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title7",
+      "art-21",
+      "Artículo 21. El patrimonio histórico, artístico y cultu"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title9",
+      "art-31",
+      "Artículo 31. Derecho de acceso."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title9",
+      "art-32",
+      "Artículo 32. Becas y ayudas al estudio."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title9",
+      "art-33",
+      "Artículo 33. Derechos relativos a la formación académic"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title9",
+      "art-34",
+      "Artículo 34. Derechos de participación y representación"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title9",
+      "art-36",
+      "Artículo 36. Deberes del estudiantado."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title9",
+      "art-37",
+      "Artículo 37. Equidad y no discriminación."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-40",
+      "Artículo 40. Centros y estructuras."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-43",
+      "Artículo 43. Unidades básicas."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-47",
+      "Artículo 47. El Consejo Social."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-50",
+      "Artículo 50. El Rector o la Rectora y su Equipo de Gobi"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-80",
+      "Artículo 80. Profesoras y Profesores Sustitutas/os."
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title2",
+      "art-10",
+      "Artículo 10. Comisión de Análisis Técnico de Homologaci"
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title2",
+      "art-11",
+      "Artículo 11. Criterios básicos y específicos para la re"
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title2",
+      "art-16",
+      "Artículo 16. Excepciones a la necesidad de formulación "
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-12",
+      "Artículo 12. Instrucción del procedimiento."
     ]
   ],
   "universitarios": [
@@ -4117,6 +6373,456 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-58",
       "Artículo 58. Régimen especial de los estudios de especi"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title3",
+      "art-26",
+      "Artículo 26. Educación."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title3",
+      "art-61",
+      "Artículo 61. Formación universitaria y economía sosteni"
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title3",
+      "art-62",
+      "Artículo 62. Competitividad universitaria."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title3",
+      "art-63",
+      "Artículo 63. Agregaciones estratégicas en campus univer"
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title3",
+      "art-64",
+      "Artículo 64. Investigación y transferencia del conocimi"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title2",
+      "art-3",
+      "Artículo 3. Autonomía de las universidades."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title3",
+      "art-5",
+      "Artículo 5. La calidad del sistema universitario."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title4",
+      "art-7",
+      "Artículo 7. Los títulos universitarios."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title4",
+      "art-8",
+      "Artículo 8. Los títulos universitarios oficiales."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title4",
+      "art-10",
+      "Artículo 10. Convalidación o adaptación de estudios, ho"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title5",
+      "art-13",
+      "Artículo 13. Desarrollo de proyectos para la investigac"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title6",
+      "art-15",
+      "Artículo 15. La Conferencia General de Política Univers"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title6",
+      "art-17",
+      "Artículo 17. El Consejo de Estudiantes Universitario de"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title8",
+      "art-29",
+      "Artículo 29. Centros en el extranjero."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title9",
+      "art-31",
+      "Artículo 31. Derecho de acceso."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title9",
+      "art-32",
+      "Artículo 32. Becas y ayudas al estudio."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title9",
+      "art-33",
+      "Artículo 33. Derechos relativos a la formación académic"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title9",
+      "art-34",
+      "Artículo 34. Derechos de participación y representación"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title9",
+      "art-37",
+      "Artículo 37. Equidad y no discriminación."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-39",
+      "Artículo 39. Rendición de cuentas, transparencia e inte"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-40",
+      "Artículo 40. Centros y estructuras."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-42",
+      "Artículo 42. Adscripción de centros."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-43",
+      "Artículo 43. Unidades básicas."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-45",
+      "Artículo 45. El Claustro Universitario."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-46",
+      "Artículo 46. El Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-49",
+      "Artículo 49. Otros órganos colegiados."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-50",
+      "Artículo 50. El Rector o la Rectora y su Equipo de Gobi"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-51",
+      "Artículo 51. La elección del Rector o la Rectora."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-52",
+      "Artículo 52. Otros órganos unipersonales."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-56",
+      "Artículo 56. Programación y sistema de financiación."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-57",
+      "Artículo 57. Presupuesto."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-60",
+      "Artículo 60. Colaboración con otras entidades o persona"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-61",
+      "Artículo 61. Entidades o empresas basadas en el conocim"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-64",
+      "Artículo 64. Personal docente e investigador."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-68",
+      "Artículo 68. Cuerpos docentes universitarios."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-69",
+      "Artículo 69. Acreditación de los cuerpos docentes unive"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-70",
+      "Artículo 70. Personal de los cuerpos docentes universit"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-71",
+      "Artículo 71. Concursos para el acceso a plazas de los c"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-74",
+      "Artículo 74. Reingreso de excedentes al servicio activo"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-76",
+      "Artículo 76. Retribuciones del personal docente e inves"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-83",
+      "Artículo 83. Profesoras y Profesores Visitantes."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-85",
+      "Artículo 85. Acreditación."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-88",
+      "Artículo 88. Profesorado de la Unión Europea."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title11",
+      "art-96",
+      "Artículo 96. Creación de universidades y centros univer"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title11",
+      "art-99",
+      "Artículo 99. Personal docente e investigador."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-137",
+      "Artículo 137. Exclusiones."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-213",
+      "Artículo 213. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones."
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title1",
+      "art-5",
+      "Artículo 5. Efectos de la homologación, de la declaraci"
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones generales para la homologación "
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title2",
+      "art-10",
+      "Artículo 10. Comisión de Análisis Técnico de Homologaci"
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title2",
+      "art-11",
+      "Artículo 11. Criterios básicos y específicos para la re"
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title2",
+      "art-16",
+      "Artículo 16. Excepciones a la necesidad de formulación "
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title2",
+      "art-20",
+      "Artículo 20. Credenciales de homologación y certificado"
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title3",
+      "art-22",
+      "Artículo 22. Competencias en la convalidación."
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title3",
+      "art-24",
+      "Artículo 24. Estudios universitarios extranjeros objeto"
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title4",
+      "art-31",
+      "Artículo 31. Expedición de certificados."
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title1",
+      "art-3",
+      "Artículo 3. Efectos de la homologación, de la declaraci"
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos generales de los títulos univers"
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos específicos para la resolución d"
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-6",
+      "Artículo 6. Órganos competentes en los procedimientos d"
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-10",
+      "Artículo 10. Iniciación del procedimiento. Trámite habi"
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido preceptivo de la solicitud."
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-12",
+      "Artículo 12. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-14",
+      "Artículo 14. Requisitos formativos complementarios en p"
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-15",
+      "Artículo 15. Credenciales de homologación y certificado"
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-18",
+      "Artículo 18. Procedimiento de declaración de equivalenc"
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title3",
+      "art-20",
+      "Artículo 20. Objeto y competencias en la convalidación "
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title3",
+      "art-22",
+      "Artículo 22. Estudios universitarios extranjeros objeto"
     ]
   ],
   "universidades": [
@@ -4581,6 +7287,444 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title2",
+      "art-39",
+      "Art. 39."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title3",
+      "art-63",
+      "Art. 63."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title4",
+      "art-36",
+      "Artículo 36. Enseñanza."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title3",
+      "art-60",
+      "Artículo 60. Objetivos en materia universitaria."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title3",
+      "art-62",
+      "Artículo 62. Competitividad universitaria."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title3",
+      "art-63",
+      "Artículo 63. Agregaciones estratégicas en campus univer"
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title3",
+      "art-64",
+      "Artículo 64. Investigación y transferencia del conocimi"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title2",
+      "art-18",
+      "Artículo 18. Criterios generales de la ordenación depor"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title3",
+      "art-33",
+      "Artículo 33. Investigación asociada a la práctica depor"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title3",
+      "art-39",
+      "Artículo 39. Voluntariado deportivo."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title6",
+      "art-88",
+      "Artículo 88. Delimitación."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones del sistema universitario."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title2",
+      "art-3",
+      "Artículo 3. Autonomía de las universidades."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title3",
+      "art-4",
+      "Artículo 4. Creación y reconocimiento de las universida"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title3",
+      "art-5",
+      "Artículo 5. La calidad del sistema universitario."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title4",
+      "art-6",
+      "Artículo 6. La función docente."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title4",
+      "art-7",
+      "Artículo 7. Los títulos universitarios."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title4",
+      "art-8",
+      "Artículo 8. Los títulos universitarios oficiales."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title4",
+      "art-9",
+      "Artículo 9. Estructura de las enseñanzas oficiales."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title4",
+      "art-10",
+      "Artículo 10. Convalidación o adaptación de estudios, ho"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title5",
+      "art-11",
+      "Artículo 11. Normas generales."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title5",
+      "art-12",
+      "Artículo 12. Fomento de la Ciencia Abierta y Ciencia Ci"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title5",
+      "art-13",
+      "Artículo 13. Desarrollo de proyectos para la investigac"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title6",
+      "art-14",
+      "Artículo 14. Cooperación y coordinación en el sistema u"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title6",
+      "art-15",
+      "Artículo 15. La Conferencia General de Política Univers"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title6",
+      "art-16",
+      "Artículo 16. El Consejo de Universidades."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title6",
+      "art-17",
+      "Artículo 17. El Consejo de Estudiantes Universitario de"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title7",
+      "art-18",
+      "Artículo 18. Cohesión social y territorial."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title7",
+      "art-19",
+      "Artículo 19. La cultura en la Universidad."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title7",
+      "art-20",
+      "Artículo 20. Universidad y diversidad lingüística."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title7",
+      "art-21",
+      "Artículo 21. El patrimonio histórico, artístico y cultu"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title7",
+      "art-22",
+      "Artículo 22. El deporte y la actividad física en la Uni"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title8",
+      "art-23",
+      "Artículo 23. Fomento de la internacionalización del sis"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title8",
+      "art-24",
+      "Artículo 24. Estrategia de Internacionalización del Sis"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title8",
+      "art-25",
+      "Artículo 25. Alianzas interuniversitarias."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title8",
+      "art-26",
+      "Artículo 26. Títulos y programas conjuntos."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title8",
+      "art-27",
+      "Artículo 27. Movilidad internacional de la comunidad un"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title8",
+      "art-28",
+      "Artículo 28. Atracción de talento."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title8",
+      "art-29",
+      "Artículo 29. Centros en el extranjero."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title8",
+      "art-30",
+      "Artículo 30. Cooperación internacional universitaria pa"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title9",
+      "art-31",
+      "Artículo 31. Derecho de acceso."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title9",
+      "art-32",
+      "Artículo 32. Becas y ayudas al estudio."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title9",
+      "art-33",
+      "Artículo 33. Derechos relativos a la formación académic"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title9",
+      "art-34",
+      "Artículo 34. Derechos de participación y representación"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title9",
+      "art-35",
+      "Artículo 35. Eficacia y garantía de los derechos."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title9",
+      "art-37",
+      "Artículo 37. Equidad y no discriminación."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-38",
+      "Artículo 38. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-39",
+      "Artículo 39. Rendición de cuentas, transparencia e inte"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-40",
+      "Artículo 40. Centros y estructuras."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-42",
+      "Artículo 42. Adscripción de centros."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-43",
+      "Artículo 43. Unidades básicas."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-44",
+      "Artículo 44. Normas generales de gobernanza, representa"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-46",
+      "Artículo 46. El Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-47",
+      "Artículo 47. El Consejo Social."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-49",
+      "Artículo 49. Otros órganos colegiados."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-50",
+      "Artículo 50. El Rector o la Rectora y su Equipo de Gobi"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-52",
+      "Artículo 52. Otros órganos unipersonales."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-53",
+      "Artículo 53. Marco normativo."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-54",
+      "Artículo 54. Autonomía económica y financiera."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-55",
+      "Artículo 55. Suficiencia financiera."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-56",
+      "Artículo 56. Programación y sistema de financiación."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-57",
+      "Artículo 57. Presupuesto."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-58",
+      "Artículo 58. Patrimonio."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-59",
+      "Artículo 59. Transparencia y rendición de cuentas en la"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-60",
+      "Artículo 60. Colaboración con otras entidades o persona"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-61",
+      "Artículo 61. Entidades o empresas basadas en el conocim"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-62",
+      "Artículo 62. Consideración de los proyectos de investig"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-63",
+      "Artículo 63. Creación de fundaciones públicas y otras p"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-64",
+      "Artículo 64. Personal docente e investigador."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-65",
+      "Artículo 65. Promoción de la equidad entre el personal "
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-66",
+      "Artículo 66. Movilidad temporal del personal docente e "
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-67",
+      "Artículo 67. Formación."
     ]
   ],
   "universitario": [
@@ -4781,6 +7925,456 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-76",
       "Artículo 76. Grupos de clasificación profesional del pe"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title4",
+      "art-36",
+      "Artículo 36. Enseñanza."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title6",
+      "art-73",
+      "Artículo 73. Enseñanza."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title3",
+      "art-60",
+      "Artículo 60. Objetivos en materia universitaria."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title2",
+      "art-14",
+      "Artículo 14. Competencias del Consejo Superior de Depor"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title2",
+      "art-18",
+      "Artículo 18. Criterios generales de la ordenación depor"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title10",
+      "art-124",
+      "Artículo 124. Instalaciones deportivas."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones del sistema universitario."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title2",
+      "art-3",
+      "Artículo 3. Autonomía de las universidades."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title3",
+      "art-4",
+      "Artículo 4. Creación y reconocimiento de las universida"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title3",
+      "art-5",
+      "Artículo 5. La calidad del sistema universitario."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title4",
+      "art-6",
+      "Artículo 6. La función docente."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title4",
+      "art-8",
+      "Artículo 8. Los títulos universitarios oficiales."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title4",
+      "art-9",
+      "Artículo 9. Estructura de las enseñanzas oficiales."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title4",
+      "art-10",
+      "Artículo 10. Convalidación o adaptación de estudios, ho"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title5",
+      "art-12",
+      "Artículo 12. Fomento de la Ciencia Abierta y Ciencia Ci"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title5",
+      "art-13",
+      "Artículo 13. Desarrollo de proyectos para la investigac"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title6",
+      "art-14",
+      "Artículo 14. Cooperación y coordinación en el sistema u"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title6",
+      "art-15",
+      "Artículo 15. La Conferencia General de Política Univers"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title6",
+      "art-16",
+      "Artículo 16. El Consejo de Universidades."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title6",
+      "art-17",
+      "Artículo 17. El Consejo de Estudiantes Universitario de"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title7",
+      "art-18",
+      "Artículo 18. Cohesión social y territorial."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title7",
+      "art-21",
+      "Artículo 21. El patrimonio histórico, artístico y cultu"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title8",
+      "art-23",
+      "Artículo 23. Fomento de la internacionalización del sis"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title8",
+      "art-24",
+      "Artículo 24. Estrategia de Internacionalización del Sis"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title8",
+      "art-27",
+      "Artículo 27. Movilidad internacional de la comunidad un"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title8",
+      "art-28",
+      "Artículo 28. Atracción de talento."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title9",
+      "art-31",
+      "Artículo 31. Derecho de acceso."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title9",
+      "art-32",
+      "Artículo 32. Becas y ayudas al estudio."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title9",
+      "art-33",
+      "Artículo 33. Derechos relativos a la formación académic"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title9",
+      "art-34",
+      "Artículo 34. Derechos de participación y representación"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title9",
+      "art-35",
+      "Artículo 35. Eficacia y garantía de los derechos."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title9",
+      "art-36",
+      "Artículo 36. Deberes del estudiantado."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-38",
+      "Artículo 38. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-43",
+      "Artículo 43. Unidades básicas."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-44",
+      "Artículo 44. Normas generales de gobernanza, representa"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-45",
+      "Artículo 45. El Claustro Universitario."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-57",
+      "Artículo 57. Presupuesto."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-58",
+      "Artículo 58. Patrimonio."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-64",
+      "Artículo 64. Personal docente e investigador."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-68",
+      "Artículo 68. Cuerpos docentes universitarios."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-75",
+      "Artículo 75. Régimen de dedicación."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-76",
+      "Artículo 76. Retribuciones del personal docente e inves"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-77",
+      "Artículo 77. Normas generales."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-79",
+      "Artículo 79. Profesoras y Profesores Asociadas/os."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title11",
+      "art-99",
+      "Artículo 99. Personal docente e investigador."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title2",
+      "art-23",
+      "Artículo 23. Intervención de procurador."
+    ],
+    [
+      "BOE-A-2026-24437",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas para la constitución o participació"
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones."
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones generales para la homologación "
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos generales de los títulos extranj"
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title2",
+      "art-10",
+      "Artículo 10. Comisión de Análisis Técnico de Homologaci"
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title2",
+      "art-11",
+      "Artículo 11. Criterios básicos y específicos para la re"
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title2",
+      "art-15",
+      "Artículo 15. Propuesta de resolución de la Comisión de "
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title2",
+      "art-18",
+      "Artículo 18. Resolución."
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title2",
+      "art-19",
+      "Artículo 19. Requisitos formativos complementarios."
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title3",
+      "art-24",
+      "Artículo 24. Estudios universitarios extranjeros objeto"
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title1",
+      "art-3",
+      "Artículo 3. Efectos de la homologación, de la declaraci"
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos generales de los títulos univers"
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos específicos para la resolución d"
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-6",
+      "Artículo 6. Órganos competentes en los procedimientos d"
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-7",
+      "Artículo 7. Entidades competentes en el procedimiento d"
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligatoriedad del pago de la tasa establec"
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido preceptivo de la solicitud."
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-12",
+      "Artículo 12. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-13",
+      "Artículo 13. Resolución del procedimiento y notificació"
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-14",
+      "Artículo 14. Requisitos formativos complementarios en p"
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-15",
+      "Artículo 15. Credenciales de homologación y certificado"
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-18",
+      "Artículo 18. Procedimiento de declaración de equivalenc"
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title3",
+      "art-22",
+      "Artículo 22. Estudios universitarios extranjeros objeto"
     ]
   ],
   "universitaria": [
@@ -4927,6 +8521,318 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title22",
       "art-475",
       "Artículo 475."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title4",
+      "art-36",
+      "Artículo 36. Enseñanza."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title6",
+      "art-73",
+      "Artículo 73. Enseñanza."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title3",
+      "art-60",
+      "Artículo 60. Objetivos en materia universitaria."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title3",
+      "art-61",
+      "Artículo 61. Formación universitaria y economía sosteni"
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title3",
+      "art-62",
+      "Artículo 62. Competitividad universitaria."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title3",
+      "art-63",
+      "Artículo 63. Agregaciones estratégicas en campus univer"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title6",
+      "art-88",
+      "Artículo 88. Delimitación."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title9",
+      "art-117",
+      "Artículo 117. Actuaciones de carácter privado."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones del sistema universitario."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title2",
+      "art-3",
+      "Artículo 3. Autonomía de las universidades."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title3",
+      "art-4",
+      "Artículo 4. Creación y reconocimiento de las universida"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title3",
+      "art-5",
+      "Artículo 5. La calidad del sistema universitario."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title4",
+      "art-8",
+      "Artículo 8. Los títulos universitarios oficiales."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title5",
+      "art-11",
+      "Artículo 11. Normas generales."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title5",
+      "art-12",
+      "Artículo 12. Fomento de la Ciencia Abierta y Ciencia Ci"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title6",
+      "art-14",
+      "Artículo 14. Cooperación y coordinación en el sistema u"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title6",
+      "art-15",
+      "Artículo 15. La Conferencia General de Política Univers"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title6",
+      "art-16",
+      "Artículo 16. El Consejo de Universidades."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title6",
+      "art-17",
+      "Artículo 17. El Consejo de Estudiantes Universitario de"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title7",
+      "art-18",
+      "Artículo 18. Cohesión social y territorial."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title7",
+      "art-19",
+      "Artículo 19. La cultura en la Universidad."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title7",
+      "art-20",
+      "Artículo 20. Universidad y diversidad lingüística."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title8",
+      "art-27",
+      "Artículo 27. Movilidad internacional de la comunidad un"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title8",
+      "art-30",
+      "Artículo 30. Cooperación internacional universitaria pa"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title9",
+      "art-31",
+      "Artículo 31. Derecho de acceso."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title9",
+      "art-33",
+      "Artículo 33. Derechos relativos a la formación académic"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title9",
+      "art-34",
+      "Artículo 34. Derechos de participación y representación"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title9",
+      "art-36",
+      "Artículo 36. Deberes del estudiantado."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title9",
+      "art-37",
+      "Artículo 37. Equidad y no discriminación."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-43",
+      "Artículo 43. Unidades básicas."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-44",
+      "Artículo 44. Normas generales de gobernanza, representa"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-45",
+      "Artículo 45. El Claustro Universitario."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-46",
+      "Artículo 46. El Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-47",
+      "Artículo 47. El Consejo Social."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-48",
+      "Artículo 48. El Consejo de Estudiantes."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-50",
+      "Artículo 50. El Rector o la Rectora y su Equipo de Gobi"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-51",
+      "Artículo 51. La elección del Rector o la Rectora."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-55",
+      "Artículo 55. Suficiencia financiera."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-56",
+      "Artículo 56. Programación y sistema de financiación."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-61",
+      "Artículo 61. Entidades o empresas basadas en el conocim"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-67",
+      "Artículo 67. Formación."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-88",
+      "Artículo 88. Profesorado de la Unión Europea."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-89",
+      "Artículo 89. Personal técnico, de gestión y de administ"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-90",
+      "Artículo 90. Carrera profesional."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-94",
+      "Artículo 94. Formación y movilidad."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title11",
+      "art-95",
+      "Artículo 95. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title11",
+      "art-97",
+      "Artículo 97. Centros y estructuras."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-74",
+      "Artículo 74. Bonificaciones potestativas."
+    ],
+    [
+      "BOE-A-2026-24437",
+      "title2",
+      "art-21",
+      "Artículo 21. Integración del personal."
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-12",
+      "Artículo 12. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-14",
+      "Artículo 14. Requisitos formativos complementarios en p"
     ]
   ],
   "universidad": [
@@ -5307,6 +9213,528 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title14",
       "art-314",
       "Artículo 314."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title4",
+      "art-35",
+      "Artículo 35. Enseñanza de la lengua propia."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title6",
+      "art-71",
+      "Artículo 71. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title3",
+      "art-60",
+      "Artículo 60. Objetivos en materia universitaria."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title3",
+      "art-61",
+      "Artículo 61. Formación universitaria y economía sosteni"
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title3",
+      "art-62",
+      "Artículo 62. Competitividad universitaria."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title2",
+      "art-3",
+      "Artículo 3. Autonomía de las universidades."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title3",
+      "art-4",
+      "Artículo 4. Creación y reconocimiento de las universida"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title3",
+      "art-5",
+      "Artículo 5. La calidad del sistema universitario."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title4",
+      "art-6",
+      "Artículo 6. La función docente."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title4",
+      "art-8",
+      "Artículo 8. Los títulos universitarios oficiales."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title4",
+      "art-9",
+      "Artículo 9. Estructura de las enseñanzas oficiales."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title5",
+      "art-11",
+      "Artículo 11. Normas generales."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title7",
+      "art-19",
+      "Artículo 19. La cultura en la Universidad."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title7",
+      "art-20",
+      "Artículo 20. Universidad y diversidad lingüística."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title7",
+      "art-21",
+      "Artículo 21. El patrimonio histórico, artístico y cultu"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title7",
+      "art-22",
+      "Artículo 22. El deporte y la actividad física en la Uni"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title8",
+      "art-29",
+      "Artículo 29. Centros en el extranjero."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title9",
+      "art-31",
+      "Artículo 31. Derecho de acceso."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title9",
+      "art-32",
+      "Artículo 32. Becas y ayudas al estudio."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title9",
+      "art-33",
+      "Artículo 33. Derechos relativos a la formación académic"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title9",
+      "art-34",
+      "Artículo 34. Derechos de participación y representación"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title9",
+      "art-36",
+      "Artículo 36. Deberes del estudiantado."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-38",
+      "Artículo 38. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-39",
+      "Artículo 39. Rendición de cuentas, transparencia e inte"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-40",
+      "Artículo 40. Centros y estructuras."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-41",
+      "Artículo 41. Creación, modificación y supresión de cent"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-42",
+      "Artículo 42. Adscripción de centros."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-43",
+      "Artículo 43. Unidades básicas."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-44",
+      "Artículo 44. Normas generales de gobernanza, representa"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-45",
+      "Artículo 45. El Claustro Universitario."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-46",
+      "Artículo 46. El Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-47",
+      "Artículo 47. El Consejo Social."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-48",
+      "Artículo 48. El Consejo de Estudiantes."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-49",
+      "Artículo 49. Otros órganos colegiados."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-50",
+      "Artículo 50. El Rector o la Rectora y su Equipo de Gobi"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-51",
+      "Artículo 51. La elección del Rector o la Rectora."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-52",
+      "Artículo 52. Otros órganos unipersonales."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-57",
+      "Artículo 57. Presupuesto."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-58",
+      "Artículo 58. Patrimonio."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-59",
+      "Artículo 59. Transparencia y rendición de cuentas en la"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-60",
+      "Artículo 60. Colaboración con otras entidades o persona"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-61",
+      "Artículo 61. Entidades o empresas basadas en el conocim"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-63",
+      "Artículo 63. Creación de fundaciones públicas y otras p"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-64",
+      "Artículo 64. Personal docente e investigador."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-65",
+      "Artículo 65. Promoción de la equidad entre el personal "
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-66",
+      "Artículo 66. Movilidad temporal del personal docente e "
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-68",
+      "Artículo 68. Cuerpos docentes universitarios."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-71",
+      "Artículo 71. Concursos para el acceso a plazas de los c"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-72",
+      "Artículo 72. Concursos de movilidad del profesorado."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-75",
+      "Artículo 75. Régimen de dedicación."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-77",
+      "Artículo 77. Normas generales."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-78",
+      "Artículo 78. Profesoras y Profesores Ayudantes Doctoras"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-79",
+      "Artículo 79. Profesoras y Profesores Asociadas/os."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-80",
+      "Artículo 80. Profesoras y Profesores Sustitutas/os."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-81",
+      "Artículo 81. Profesoras y Profesores Eméritas/os."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-82",
+      "Artículo 82. Profesoras y Profesores Permanentes Labora"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-86",
+      "Artículo 86. Concursos para el acceso a plazas de perso"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-88",
+      "Artículo 88. Profesorado de la Unión Europea."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-89",
+      "Artículo 89. Personal técnico, de gestión y de administ"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-91",
+      "Artículo 91. Acceso a plazas de personal técnico, de ge"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-92",
+      "Artículo 92. Provisión de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title11",
+      "art-96",
+      "Artículo 96. Creación de universidades y centros univer"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title11",
+      "art-97",
+      "Artículo 97. Centros y estructuras."
+    ],
+    [
+      "BOE-A-2026-24437",
+      "title2",
+      "art-16",
+      "Artículo 16. Administraciones Públicas fundadoras, adsc"
+    ],
+    [
+      "BOE-A-2026-24437",
+      "title2",
+      "art-18",
+      "Artículo 18. Patronato de la Fundación."
+    ],
+    [
+      "BOE-A-2026-24437",
+      "title2",
+      "art-22",
+      "Artículo 22. Régimen de financiación."
+    ],
+    [
+      "BOE-A-2026-24437",
+      "title2",
+      "art-23",
+      "Artículo 23. Estatutos de la Fundación."
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones."
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title1",
+      "art-5",
+      "Artículo 5. Efectos de la homologación, de la declaraci"
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos generales de los títulos extranj"
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title2",
+      "art-10",
+      "Artículo 10. Comisión de Análisis Técnico de Homologaci"
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title2",
+      "art-16",
+      "Artículo 16. Excepciones a la necesidad de formulación "
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title3",
+      "art-22",
+      "Artículo 22. Competencias en la convalidación."
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title3",
+      "art-23",
+      "Artículo 23. Criterios y condiciones de la convalidació"
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title3",
+      "art-24",
+      "Artículo 24. Estudios universitarios extranjeros objeto"
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title1",
+      "art-3",
+      "Artículo 3. Efectos de la homologación, de la declaraci"
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos generales de los títulos univers"
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-6",
+      "Artículo 6. Órganos competentes en los procedimientos d"
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-7",
+      "Artículo 7. Entidades competentes en el procedimiento d"
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligatoriedad de relacionarse electrónicam"
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligatoriedad del pago de la tasa establec"
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido preceptivo de la solicitud."
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-14",
+      "Artículo 14. Requisitos formativos complementarios en p"
     ]
   ],
   "unicidad": [
@@ -5315,6 +9743,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-22",
       "Artículo 22. Mención Dual en las enseñanzas universitar"
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title2",
+      "art-43",
+      "Artículo 43. Responsables subsidiarios."
     ]
   ],
   "unilateral": [
@@ -5389,6 +9823,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-279",
       "Artículo 279. Causas de resolución."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title1",
+      "art-4",
+      "Artículo 4. Marco específico de promoción de la igualda"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title3",
+      "art-27",
+      "Artículo 27. Derechos de las personas deportistas profe"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-209",
+      "Artículo 209. Base reguladora de la pensión de jubilaci"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title6",
+      "art-335",
+      "Artículo 335. Socios trabajadores de cooperativas de tr"
     ]
   ],
   "unilaterales": [
@@ -5403,6 +9861,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-24",
       "Artículo 24. Contenido de la publicación."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title8",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "unitariamente": [
@@ -5525,6 +9989,36 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "articulo-once-licencia-fiscal-del-impuesto-industrial",
       "Artículo once. Licencia Fiscal del Impuesto Industrial"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-23",
+      "Artículo 23. Funciones."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-88",
+      "Artículo 88. Bonificaciones obligatorias y potestativas"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title2",
+      "art-11-quater",
+      "Artículo 11 quater. Legitimación para la defensa de los"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title18",
+      "art-543",
+      "Artículo 543. Asociaciones o entidades temporales."
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title7",
+      "art-121",
+      "Artículo 121. Capacidad del solicitante."
     ]
   ],
   "unanimemente": [
@@ -5601,6 +10095,42 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title21",
       "art-466",
       "Artículo 466."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title3",
+      "art-60",
+      "Art. 60."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title3",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-77",
+      "Artículo 77. Gestión tributaria del impuesto."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title5",
+      "art-134",
+      "Artículo 134. Recargo de las Provincias sobre el Impues"
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title5",
+      "art-135",
+      "Artículo 135. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title5",
+      "art-140",
+      "Artículo 140. Ámbito subjetivo."
     ]
   ],
   "universalmente": [
@@ -5615,6 +10145,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-97",
       "Artículo 97. Liquidación y extinción de organismos públ"
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title5",
+      "art-55",
+      "Artículo 55. Servicios de atención al consumidor."
     ]
   ],
   "unanimidad": [
@@ -5623,6 +10159,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-127",
       "Artículo 127. Disolución del consorcio."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "unidas": [
@@ -5679,6 +10221,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title11",
       "art-236-quinquies",
       "Artículo 236 quinquies."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title4",
+      "art-68",
+      "Artículo 68. Subcontratación de las actividades subvenc"
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title4",
+      "art-91",
+      "Artículo 91. Constitución de un Fondo para la compra de"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title7",
+      "art-363",
+      "Artículo 363. Beneficiarios."
     ]
   ],
   "univoca": [
@@ -5713,6 +10273,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-28-2005-de-26-de-dicie",
       "Artículo único. Modificación de la Ley 28/2005, de 26 d"
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title8",
+      "art-184",
+      "Artículo 184. Inscripción definitiva."
+    ],
+    [
+      "BOE-A-2026-24437",
+      "title1",
+      "art-9",
+      "Artículo 9. Medidas en materia de subvenciones y ayudas"
     ]
   ],
   "universalidad": [
@@ -5727,6 +10299,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-258",
       "Artículo 258. Obligaciones del concesionario."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho a la salud."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title4",
+      "art-95",
+      "Artículo 95. Servicios de transporte de interés público"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-2",
+      "Artículo 2. Principios y fines de la Seguridad Social."
     ]
   ],
   "unificacion": [
@@ -5765,6 +10355,60 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title11",
       "art-264",
       "Artículo 264."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title9",
+      "art-134",
+      "Artículo 134. Revisión de reclamaciones."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title9",
+      "art-106",
+      "Artículo 106. Aplicación y revisión en vía administrati"
+    ],
+    [
+      "BOE-A-2015-3178",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y funciones."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title5",
+      "art-228",
+      "Artículo 228. Órganos económico-administrativos."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title5",
+      "art-229",
+      "Artículo 229. Competencias de los órganos económico-adm"
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title5",
+      "art-242",
+      "Artículo 242. Recurso extraordinario de alzada para la "
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title5",
+      "art-243",
+      "Artículo 243. Recurso extraordinario para la unificació"
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title3",
+      "art-5",
+      "Artículo 5. El consumidor de energía eléctrica."
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title4",
+      "art-34",
+      "Artículo 34. Condiciones generales del contrato de acce"
     ]
   ],
   "unitario": [
@@ -5797,6 +10441,102 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-48",
       "Artículo 48. Importaciones de bienes con fines de promo"
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title7",
+      "art-92-bis",
+      "Artículo 92 bis. Funcionarios de administración local c"
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title7",
+      "art-99",
+      "Artículo 99."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title4",
+      "art-76",
+      "Artículo 76. Ámbito de aplicación de los módulos."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title3",
+      "art-27",
+      "Artículo 27. Contenido del folleto."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title3",
+      "art-30-bis",
+      "Artículo 30 bis. Oferta pública de venta o suscripción "
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-35",
+      "Artículo 35. Obligaciones de información periódica de l"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title8",
+      "art-113",
+      "Artículo 113. Canon de control de vertidos."
+    ],
+    [
+      "BOE-A-2025-23895",
+      "title3",
+      "art-7",
+      "Artículo 7. Canon por utilización de otras instalacione"
+    ],
+    [
+      "BOE-A-2025-23895",
+      "title3",
+      "art-8",
+      "Artículo 8. Canon por utilización de puntos de carga ti"
+    ],
+    [
+      "BOE-A-2025-23896",
+      "title3",
+      "art-7",
+      "Artículo 7. Canon por utilización de otras instalacione"
+    ],
+    [
+      "BOE-A-2025-23896",
+      "title3",
+      "art-8",
+      "Artículo 8. Canon por utilización de puntos de carga ti"
+    ],
+    [
+      "BOE-A-2026-25162",
+      "title3",
+      "art-8",
+      "Artículo 8. Canon por utilización de otras instalacione"
+    ],
+    [
+      "BOE-A-2026-25162",
+      "title3",
+      "art-9",
+      "Artículo 9. Canon por utilización de puntos de carga ti"
+    ],
+    [
+      "BOE-A-2026-25163",
+      "title3",
+      "art-8",
+      "Artículo 8. Canon por utilización de otras instalacione"
+    ],
+    [
+      "BOE-A-2026-25163",
+      "title3",
+      "art-9",
+      "Artículo 9. Canon por utilización de puntos de carga ti"
     ]
   ],
   "unesco": [
@@ -5863,6 +10603,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title23",
       "art-486",
       "Artículo 486."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-99",
+      "Artículo 99. Justificación del pago del impuesto."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-60",
+      "Artículo 60. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-603",
+      "Artículo 603. Resolución sobre la tercería."
+    ],
+    [
+      "BOE-A-2026-24437",
+      "title1",
+      "art-2",
+      "Artículo 2. Líneas de investigación vinculadas a la sob"
     ]
   ],
   "unitaria": [
@@ -5877,6 +10641,162 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-36",
       "Artículo 36. Mesas Generales de Negociación."
+    ],
+    [
+      "BOE-A-2000-12140",
+      "title3",
+      "art-4",
+      "Artículo 4. Competencia y adscripción."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-59",
+      "Artículo 59. Conceptos y definiciones."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title4",
+      "art-184",
+      "Artículo 184. Calificación de las infracciones tributar"
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title5",
+      "art-230",
+      "Artículo 230. Acumulación de reclamaciones económico-ad"
+    ],
+    [
+      "BOE-A-2025-23895",
+      "title2",
+      "art-3",
+      "Artículo 3. Canon por los servicios de acceso y gestión"
+    ],
+    [
+      "BOE-A-2025-23895",
+      "title2",
+      "art-4",
+      "Artículo 4. Canon por utilización de las líneas ferrovi"
+    ],
+    [
+      "BOE-A-2025-23895",
+      "title2",
+      "art-5",
+      "Artículo 5. Canon por utilización de las instalaciones "
+    ],
+    [
+      "BOE-A-2025-23895",
+      "title3",
+      "art-6",
+      "Artículo 6. Canon por utilización de estaciones de tran"
+    ],
+    [
+      "BOE-A-2025-23895",
+      "title3",
+      "art-7",
+      "Artículo 7. Canon por utilización de otras instalacione"
+    ],
+    [
+      "BOE-A-2025-23896",
+      "title2",
+      "art-3",
+      "Artículo 3. Canon por los servicios de acceso y gestión"
+    ],
+    [
+      "BOE-A-2025-23896",
+      "title2",
+      "art-4",
+      "Artículo 4. Canon por utilización de las líneas ferrovi"
+    ],
+    [
+      "BOE-A-2025-23896",
+      "title2",
+      "art-5",
+      "Artículo 5. Canon por utilización de las instalaciones "
+    ],
+    [
+      "BOE-A-2025-23896",
+      "title3",
+      "art-6",
+      "Artículo 6. Canon por utilización de estaciones de tran"
+    ],
+    [
+      "BOE-A-2025-23896",
+      "title3",
+      "art-7",
+      "Artículo 7. Canon por utilización de otras instalacione"
+    ],
+    [
+      "BOE-A-2026-25162",
+      "title2",
+      "art-3",
+      "Artículo 3. Canon por los servicios de acceso y gestión"
+    ],
+    [
+      "BOE-A-2026-25162",
+      "title2",
+      "art-4",
+      "Artículo 4. Canon por utilización de las líneas ferrovi"
+    ],
+    [
+      "BOE-A-2026-25162",
+      "title2",
+      "art-5",
+      "Artículo 5. Canon por utilización de las instalaciones "
+    ],
+    [
+      "BOE-A-2026-25162",
+      "title2",
+      "art-6",
+      "Artículo 6. Bonificación de cánones por la utilización "
+    ],
+    [
+      "BOE-A-2026-25162",
+      "title3",
+      "art-7",
+      "Artículo 7. Canon por utilización de estaciones de tran"
+    ],
+    [
+      "BOE-A-2026-25162",
+      "title3",
+      "art-8",
+      "Artículo 8. Canon por utilización de otras instalacione"
+    ],
+    [
+      "BOE-A-2026-25163",
+      "title2",
+      "art-3",
+      "Artículo 3. Canon por los servicios de acceso y gestión"
+    ],
+    [
+      "BOE-A-2026-25163",
+      "title2",
+      "art-4",
+      "Artículo 4. Canon por utilización de las líneas ferrovi"
+    ],
+    [
+      "BOE-A-2026-25163",
+      "title2",
+      "art-5",
+      "Artículo 5. Canon por utilización de las instalaciones "
+    ],
+    [
+      "BOE-A-2026-25163",
+      "title2",
+      "art-6",
+      "Artículo 6. Bonificación de cánones por la utilización "
+    ],
+    [
+      "BOE-A-2026-25163",
+      "title3",
+      "art-7",
+      "Artículo 7. Canon por utilización de estaciones de tran"
+    ],
+    [
+      "BOE-A-2026-25163",
+      "title3",
+      "art-8",
+      "Artículo 8. Canon por utilización de otras instalacione"
     ]
   ],
   "unida": [
@@ -5911,6 +10831,36 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title14",
       "art-373",
       "Artículo 373."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title2",
+      "art-8",
+      "Art. 8."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title5",
+      "art-305",
+      "Artículo 305. Extensión."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-179",
+      "Artículo 179. Impulso procesal y suspensión del proceso"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-183",
+      "Artículo 183. Solicitud de nuevo señalamiento de vista "
+    ],
+    [
+      "BOE-A-2000-323",
+      "title12",
+      "art-438-bis",
+      "Artículo 438 bis. Procedimiento testigo."
     ]
   ],
   "unipersonales": [
@@ -5925,6 +10875,90 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title15",
       "art-392",
       "Artículo 392"
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title6",
+      "art-85-bis",
+      "Artículo 85 bis."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title8",
+      "art-114",
+      "Artículo 114. Órganos competentes."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-44",
+      "Artículo 44. Normas generales de gobernanza, representa"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-52",
+      "Artículo 52. Otros órganos unipersonales."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-59",
+      "Artículo 59. Transparencia y rendición de cuentas en la"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-75",
+      "Artículo 75. Régimen de dedicación."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title11",
+      "art-98",
+      "Artículo 98. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title5",
+      "art-229",
+      "Artículo 229. Competencias de los órganos económico-adm"
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title5",
+      "art-231",
+      "Artículo 231. Funcionamiento de los Tribunales Económic"
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title5",
+      "art-238",
+      "Artículo 238. Terminación."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title5",
+      "art-239",
+      "Artículo 239. Resolución."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-182",
+      "Artículo 182. Señalamiento de las vistas."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-194",
+      "Artículo 194. Jueces y Magistrados a los que correspond"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-200",
+      "Artículo 200. Impedimento del Juez o del Letrado de la "
     ]
   ],
   "unspsc": [
@@ -6003,6 +11037,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-312",
       "Artículo 312. Especialidades de los contratos de servic"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-49",
+      "Artículo 49. Licencia deportiva."
+    ],
+    [
+      "BOE-A-1991-30862",
+      "title1",
+      "art-7",
+      "Art. 7."
     ]
   ],
   "undecimo": [
@@ -6039,6 +11085,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title22",
       "art-476",
       "Artículo 476."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-371",
+      "Artículo 371. Testigos con deber de guardar secreto."
     ]
   ],
   "undecies": [
@@ -6053,6 +11105,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title10",
       "art-163-ter-2",
       "Artículo 163 tervicies. Derecho a la deducción de las c"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-100",
+      "Artículo 100."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title3",
+      "art-177-undecies",
+      "Artículo 177 undecies. Motivos de oposición contra las "
     ]
   ],
   "unvicies": [
@@ -6103,6 +11167,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-55",
       "Artículo 55. Criterios de valoración para la adjudicaci"
+    ],
+    [
+      "BOE-A-2013-3212",
+      "title2",
+      "art-5",
+      "Artículo 5. Informe anual de gobierno corporativo de la"
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title3",
+      "art-12",
+      "Artículo 12. Derechos del comercializador de energía el"
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title4",
+      "art-42",
+      "Artículo 42. Contenido mínimo del contrato de agregació"
     ]
   ],
   "uned": [
@@ -6125,6 +11207,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title3",
+      "art-16",
+      "Artículo 16. Derechos sociales."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title3",
+      "art-164",
+      "Artículo 164. Concurrencia de procedimientos."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title2",
+      "art-23",
+      "Artículo 23. Intervención de procurador."
     ]
   ],
   "uniran": [
@@ -6139,6 +11239,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title41",
       "art-631",
       "Artículo 631."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title8",
+      "art-166",
+      "Artículo 166. Anexos al presupuesto general."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title8",
+      "art-209",
+      "Artículo 209. Contenido de la cuenta general de las ent"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-268",
+      "Artículo 268. Forma de presentación de los documentos p"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-296",
+      "Artículo 296. Custodia de los materiales de las actuaci"
     ]
   ],
   "uniforme": [
@@ -6153,6 +11277,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-31",
       "Artículo 31. Visados expedidos en las fronteras exterio"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-227",
+      "Artículo 227. Indemnización especial a tanto alzado."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title13",
+      "art-477",
+      "Artículo 477. Motivo del recurso de casación y resoluci"
     ]
   ],
   "unan": [
@@ -6161,6 +11297,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-93",
       "Artículo 93. Definición."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title4",
+      "art-84",
+      "Artículo 84. Efectos del auto que otorga la acumulación"
     ]
   ],
   "unicas": [
@@ -6187,6 +11329,36 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title23",
       "art-483",
       "Artículo 483."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-35",
+      "Artículo 35. Determinación de las deudas por cuotas."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-147",
+      "Artículo 147. Base de cotización."
+    ],
+    [
+      "BOE-A-2015-11346",
+      "title2",
+      "art-9",
+      "Artículo 9. Bases de cotización."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title7",
+      "art-158",
+      "Artículo 158. Financiación."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-750",
+      "Artículo 750. Representación y defensa de las partes."
     ]
   ],
   "unificar": [
@@ -6209,6 +11381,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title11",
       "art-257",
       "Artículo 257."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-160",
+      "Artículo 160. Remisión de las comunicaciones por correo"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-179",
+      "Artículo 179. Impulso procesal y suspensión del proceso"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-653",
+      "Artículo 653. Quiebra de la subasta."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-772",
+      "Artículo 772. Confirmación o modificación de las medida"
     ]
   ],
   "unidos": [
@@ -6217,6 +11413,206 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title15",
       "art-391",
       "Artículo 391"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-67",
+      "Artículo 67. Participaciones significativas."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title4",
+      "art-60",
+      "Artículo 60. Oferta pública de adquisición obligatoria."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-221",
+      "Artículo 221. Pensión de viudedad de parejas de hecho."
+    ],
+    [
+      "BOE-A-2026-3212",
+      "title3",
+      "art-5",
+      "Artículo 5. El consumidor de energía eléctrica."
+    ]
+  ],
+  "unificadas": [
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-27",
+      "Artículo 27."
+    ]
+  ],
+  "uniprovincial": [
+    [
+      "BOE-A-1985-5392",
+      "title7",
+      "art-103-bis",
+      "Artículo 103 bis. Masa salarial del personal laboral de"
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title7",
+      "art-104-bis",
+      "Artículo 104 bis. Personal eventual de las Entidades Lo"
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title8",
+      "art-107",
+      "Artículo 107."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title3",
+      "art-17",
+      "Artículo 17. Elaboración, publicación y publicidad de l"
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title3",
+      "art-19",
+      "Artículo 19. Recurso contencioso administrativo."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title8",
+      "art-169",
+      "Artículo 169. Publicidad, aprobación definitiva y entra"
+    ]
+  ],
+  "unicameral": [
+    [
+      "BOE-A-2007-8444",
+      "title3",
+      "art-37",
+      "Artículo 37. Régimen electoral."
+    ]
+  ],
+  "uniendo": [
+    [
+      "BOE-A-2006-13371",
+      "title2",
+      "art-34",
+      "Artículo 34. Exceso de financiación sobre el coste de l"
+    ]
+  ],
+  "unipersonal": [
+    [
+      "BOE-A-2022-24430",
+      "title8",
+      "art-115",
+      "Artículo 115. Requisitos para formar parte de los comit"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-43",
+      "Artículo 43. Unidades básicas."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-51",
+      "Artículo 51. La elección del Rector o la Rectora."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title5",
+      "art-231",
+      "Artículo 231. Funcionamiento de los Tribunales Económic"
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title5",
+      "art-236",
+      "Artículo 236. Tramitación."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title5",
+      "art-239",
+      "Artículo 239. Resolución."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title5",
+      "art-244",
+      "Artículo 244. Recurso extraordinario de revisión."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title5",
+      "art-245",
+      "Artículo 245. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title5",
+      "art-108",
+      "Artículo 108. Competencia para instruir los incidentes "
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-191",
+      "Artículo 191. Recusación posterior a la vista."
+    ]
+  ],
+  "unifican": [
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-74",
+      "Artículo 74. Tesorería General de la Seguridad Social."
+    ]
+  ],
+  "unirse": [
+    [
+      "BOE-A-2004-4214",
+      "title8",
+      "art-168",
+      "Artículo 168. Procedimiento de elaboración y aprobación"
+    ]
+  ],
+  "unificadora": [
+    [
+      "BOE-A-2003-23186",
+      "title5",
+      "art-228",
+      "Artículo 228. Órganos económico-administrativos."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title5",
+      "art-229",
+      "Artículo 229. Competencias de los órganos económico-adm"
+    ]
+  ],
+  "unitarias": [
+    [
+      "BOE-A-2025-23896",
+      "title3",
+      "art-6",
+      "Artículo 6. Canon por utilización de estaciones de tran"
+    ],
+    [
+      "BOE-A-2026-25163",
+      "title3",
+      "art-7",
+      "Artículo 7. Canon por utilización de estaciones de tran"
+    ]
+  ],
+  "unificarse": [
+    [
+      "BOE-A-2000-323",
+      "title4",
+      "art-77",
+      "Artículo 77. Procesos acumulables."
     ]
   ]
 };

@@ -37,6 +37,54 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-19",
       "Artículo 19. Sindicato de Tenedores de Bonos."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title3",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title3",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title5",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title6",
+      "art-57-bis",
+      "Artículo 57 bis. Bonificación de la cuota en Ceuta y Me"
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title3",
+      "art-53",
+      "Artículo 53. Operaciones de crédito a largo plazo: régi"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title8",
+      "art-241",
+      "Artículo 241. Pago de las costas y gastos del proceso."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-685",
+      "Artículo 685. Demanda ejecutiva y documentos que han de"
     ]
   ],
   "historico": [
@@ -153,6 +201,234 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title21",
       "art-458",
       "Artículo 458."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title2",
+      "art-27",
+      "Art. 27."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title3",
+      "art-18",
+      "Artículo 18. Derechos en el ámbito cultural y en relaci"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title4",
+      "art-30",
+      "Artículo 30. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title4",
+      "art-34",
+      "Artículo 34. Protección y fomento de la cultura."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-70",
+      "Artículo 70. Competencias propias."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title6",
+      "art-84-bis",
+      "Artículo 84 bis."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title1",
+      "art-2",
+      "Artículo 2. Territorio."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title1",
+      "art-7",
+      "Artículo 7. Lenguas y modalidades lingüísticas propias."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title2",
+      "art-22",
+      "Artículo 22. Patrimonio cultural."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title6",
+      "art-71",
+      "Artículo 71. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title3",
+      "art-41",
+      "Artículo 41. Modificación de la Ley 7/1985, de 2 de abr"
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Transportes y Movil"
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-14",
+      "Artículo 14. Dirección General de Programación Económic"
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-16",
+      "Artículo 16. Dirección General del Instituto Geográfico"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-48",
+      "Artículo 48. Integración de las federaciones deportivas"
+    ],
+    [
+      "BOE-A-2015-3178",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico y autonomía."
+    ],
+    [
+      "BOE-A-2015-3178",
+      "title4",
+      "art-12",
+      "Artículo 12. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2015-3178",
+      "title5",
+      "art-18",
+      "Artículo 18. Contabilidad."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title7",
+      "art-21",
+      "Artículo 21. El patrimonio histórico, artístico y cultu"
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title10",
+      "art-58",
+      "Artículo 58. Patrimonio."
+    ],
+    [
+      "BOE-A-2002-25039",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos de las entidades sin fines lucra"
+    ],
+    [
+      "BOE-A-2002-25039",
+      "title2",
+      "art-7",
+      "Artículo 7. Explotaciones económicas exentas."
+    ],
+    [
+      "BOE-A-2002-25039",
+      "title3",
+      "art-17",
+      "Artículo 17. Donativos, donaciones y aportaciones deduc"
+    ],
+    [
+      "BOE-A-2002-25039",
+      "title3",
+      "art-18",
+      "Artículo 18. Base de las deducciones por donativos, don"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-71",
+      "Artículo 71. Suministro de información a la Administrac"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-86",
+      "Artículo 86. La Junta General."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-93",
+      "Artículo 93. Patrimonio histórico."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-98",
+      "Artículo 98. Competencias del Ministerio de Empleo y Se"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-101",
+      "Artículo 101. Disolución y liquidación."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-267",
+      "Artículo 267. Situación legal de desempleo."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-62",
+      "Artículo 62. Exenciones."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-74",
+      "Artículo 74. Bonificaciones potestativas."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-88",
+      "Artículo 88. Bonificaciones obligatorias y potestativas"
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-103",
+      "Artículo 103. Gestión tributaria del impuesto."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-105",
+      "Artículo 105. Exenciones."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-108",
+      "Artículo 108. Tipo de gravamen. Cuota íntegra y cuota l"
     ]
   ],
   "hidrocarburos": [
@@ -209,6 +485,162 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-2008-16487",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-16487",
+      "title3",
+      "art-11",
+      "Articulo 11. Pagos compensatorios."
+    ],
+    [
+      "BOE-A-2008-16487",
+      "title4",
+      "art-16",
+      "Artículo 16. Régimen de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title4",
+      "art-30",
+      "Artículo 30. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title4",
+      "art-80",
+      "Artículo 80. Planificación energética vinculante."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-55",
+      "Artículo 55. Facultades del organismo de cuenca en rela"
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-112",
+      "Artículo 112. Objeto de la cesión."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-113",
+      "Artículo 113. Rendimientos sobre los que se aplicarán l"
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-117",
+      "Artículo 117. Alcance de la cesión y punto de conexión "
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-121",
+      "Artículo 121. Índice de evolución."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-125",
+      "Artículo 125. Municipios turísticos."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title5",
+      "art-136",
+      "Artículo 136. Objeto de la cesión."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title5",
+      "art-139",
+      "Artículo 139. Alcance de la cesión y punto de conexión "
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-2",
+      "Artículo 2. Los impuestos especiales de fabricación."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-4",
+      "Artículo 4. Conceptos y definiciones."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-7",
+      "Artículo 7. Devengo."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-15",
+      "Artículo 15. Fabricación, transformación y tenencia."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-46",
+      "Artículo 46. Ambito objetivo."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-47",
+      "Artículo 47. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-49",
+      "Artículo 49. Conceptos y definiciones."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-50",
+      "Artículo 50. Tipos impositivos."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-52-bis",
+      "Artículo 52 bis. Devolución parcial por el gasóleo de u"
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-52-ter",
+      "Artículo 52 ter. Devolución parcial por el gasóleo empl"
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-53",
+      "Artículo 53. Normas particulares de gestión."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-54",
+      "Artículo 54. Prohibiciones y limitaciones de uso."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-55",
+      "Artículo 55. Infracciones y sanciones."
     ]
   ],
   "hierba": [
@@ -243,6 +675,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-52",
       "Artículo 52. Definición."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title4",
+      "art-6",
+      "Artículo 6. La función docente."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title9",
+      "art-33",
+      "Artículo 33. Derechos relativos a la formación académic"
     ]
   ],
   "hibrido": [
@@ -251,6 +695,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-14",
       "Artículo 14. Directrices generales para el diseño de lo"
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title4",
+      "art-82",
+      "Artículo 82. Fomento de la investigación, el desarrollo"
     ]
   ],
   "higher": [
@@ -291,6 +741,96 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-21",
       "Artículo 21. Forma de efectuar la salida."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title5",
+      "art-69",
+      "Artículo 69"
+    ],
+    [
+      "BOE-A-2000-11121",
+      "title6",
+      "art-19",
+      "Artículo 19. Duración y extinción."
+    ],
+    [
+      "BOE-A-2000-12140",
+      "title6",
+      "art-20",
+      "Artículo 20. Duración y extinción."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-10",
+      "Artículo 10. Regímenes especiales."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-100",
+      "Artículo 100. Medidas cautelares y responsabilidad manc"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-174",
+      "Artículo 174. Extinción del derecho al subsidio."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title3",
+      "art-33",
+      "Artículo 33. Devengo."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title2",
+      "art-21",
+      "Artículo 21. Allanamiento."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title11",
+      "art-429",
+      "Artículo 429. Proposición y admisión de la prueba. Seña"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-644",
+      "Artículo 644. Convocatoria de la subasta."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-647",
+      "Artículo 647. Requisitos para pujar. Ejecutante licitad"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-775",
+      "Artículo 775. Modificación de las medidas definitivas."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-778-quinquies",
+      "Artículo 778 quinquies. Procedimiento."
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title2",
+      "art-14",
+      "Artículo 14. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-12",
+      "Artículo 12. Instrucción del procedimiento."
     ]
   ],
   "hipoteca": [
@@ -407,6 +947,156 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-41",
       "Artículo 41. Competencias de supervisión."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title2",
+      "art-54",
+      "Artículo 54. Garantías y otras medidas cautelares en cu"
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title3",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title3",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-38",
+      "Artículo 38. Providencia de apremio, otros actos del pr"
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-105",
+      "Artículo 105. Exenciones."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title2",
+      "art-77",
+      "Artículo 77. Derecho de prelación."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title2",
+      "art-78",
+      "Artículo 78. Hipoteca legal tácita."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title2",
+      "art-82",
+      "Artículo 82. Garantías para el aplazamiento y fracciona"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title12",
+      "art-439",
+      "Artículo 439. Inadmisión de la demanda en casos especia"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-670",
+      "Artículo 670. Aprobación del remate. Pago. Adjudicación"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-681",
+      "Artículo 681. Procedimiento para exigir el pago de deud"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-682",
+      "Artículo 682. Ámbito del presente capítulo."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-683",
+      "Artículo 683. Cambio del domicilio señalado para requer"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-684",
+      "Artículo 684. Competencia."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-685",
+      "Artículo 685. Demanda ejecutiva y documentos que han de"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-686",
+      "Artículo 686. Requerimiento de pago."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-687",
+      "Artículo 687. Depósito de los vehículos de motor hipote"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-688",
+      "Artículo 688. Certificación de dominio y cargas. Sobres"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-689",
+      "Artículo 689. Comunicación del procedimiento al titular"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-690",
+      "Artículo 690. Administración de la finca o bien hipotec"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-691",
+      "Artículo 691. Convocatoria de la subasta de bienes hipo"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-692",
+      "Artículo 692. Pago del crédito hipotecario y aplicación"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-693",
+      "Artículo 693. Reclamación limitada a parte del capital "
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-695",
+      "Artículo 695. Oposición a la ejecución."
     ]
   ],
   "hijas": [
@@ -547,6 +1237,54 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-47",
       "Artículo 47. Jornada de trabajo de los funcionarios púb"
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-60",
+      "Artículo 60. Complemento de pensiones contributivas par"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-191",
+      "Artículo 191. Beneficiarios."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-216",
+      "Artículo 216. Prestaciones."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-224",
+      "Artículo 224. Pensión de orfandad y prestación de orfan"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-233",
+      "Artículo 233. Incremento de las pensiones de orfandad y"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-275",
+      "Artículo 275. Carencia de rentas y responsabilidades fa"
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-104",
+      "Artículo 104. Naturaleza y hecho imponible. Supuestos d"
     ]
   ],
   "hijos": [
@@ -753,6 +1491,270 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-82",
       "Artículo 82. Movilidad por razón de violencia de género"
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title6",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-2000-12139",
+      "title4",
+      "art-9",
+      "Artículo 9. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2000-12139",
+      "title4",
+      "art-10",
+      "Artículo 10. Cotización."
+    ],
+    [
+      "BOE-A-2000-11121",
+      "title4",
+      "art-7",
+      "Artículo 7. Cotización."
+    ],
+    [
+      "BOE-A-2000-11121",
+      "title6",
+      "art-27",
+      "Artículo 27. Beneficiarios."
+    ],
+    [
+      "BOE-A-2000-12140",
+      "title4",
+      "art-10",
+      "Artículo 10. Régimen de cotización de los mutualistas."
+    ],
+    [
+      "BOE-A-2000-12140",
+      "title6",
+      "art-22",
+      "Artículo 22. Situación de riesgo durante el embarazo o "
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-12",
+      "Artículo 12. Familiares."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-44",
+      "Artículo 44. Caracteres de las prestaciones."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-60",
+      "Artículo 60. Complemento de pensiones contributivas par"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-64",
+      "Artículo 64. Concepto."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-88",
+      "Artículo 88. El Director Gerente y el resto de personal"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-191",
+      "Artículo 191. Beneficiarios."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-216",
+      "Artículo 216. Prestaciones."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-218",
+      "Artículo 218. Auxilio por defunción."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-219",
+      "Artículo 219. Pensión de viudedad del cónyuge supervivi"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-221",
+      "Artículo 221. Pensión de viudedad de parejas de hecho."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-222",
+      "Artículo 222. Prestación temporal de viudedad."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-224",
+      "Artículo 224. Pensión de orfandad y prestación de orfan"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-226",
+      "Artículo 226. Prestaciones en favor de familiares."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-229",
+      "Artículo 229. Límite de las cuantías de las pensiones."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-233",
+      "Artículo 233. Incremento de las pensiones de orfandad y"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-234",
+      "Artículo 234. Abono de las pensiones de orfandad, en de"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-236",
+      "Artículo 236. Beneficios por cuidado de hijos o menores"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-270",
+      "Artículo 270. Cuantía de la prestación por desempleo."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-275",
+      "Artículo 275. Carencia de rentas y responsabilidades fa"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title5",
+      "art-324",
+      "Artículo 324. Reglas de inclusión."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title6",
+      "art-339",
+      "Artículo 339. Cuantía de la prestación económica por ce"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title7",
+      "art-352",
+      "Artículo 352. Beneficiarios."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title7",
+      "art-357",
+      "Artículo 357. Prestación y beneficiarios."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title7",
+      "art-360",
+      "Artículo 360. Cuantía."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title7",
+      "art-363",
+      "Artículo 363. Beneficiarios."
+    ],
+    [
+      "BOE-A-2015-11346",
+      "title2",
+      "art-17",
+      "Artículo 17. Caracteres de las prestaciones."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-104",
+      "Artículo 104. Naturaleza y hecho imponible. Supuestos d"
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-115",
+      "Artículo 115. Alcance de la cesión y puntos de conexión"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-608",
+      "Artículo 608. Ejecución por condena a prestación alimen"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-748",
+      "Artículo 748. Ámbito de aplicación del presente título."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-769",
+      "Artículo 769. Competencia."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-770",
+      "Artículo 770. Procedimiento."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-771",
+      "Artículo 771. Medidas provisionales previas a la demand"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-774",
+      "Artículo 774. Medidas definitivas."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-775",
+      "Artículo 775. Modificación de las medidas definitivas."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-777",
+      "Artículo 777. Separación o divorcio solicitados de mutu"
     ]
   ],
   "hija": [
@@ -797,6 +1799,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-49",
       "Artículo 49. Permisos por motivos de conciliación de la"
+    ],
+    [
+      "BOE-A-2000-12140",
+      "title6",
+      "art-22",
+      "Artículo 22. Situación de riesgo durante el embarazo o "
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-60",
+      "Artículo 60. Complemento de pensiones contributivas par"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-182",
+      "Artículo 182. Prestación económica"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-192",
+      "Artículo 192. Prestación económica."
     ]
   ],
   "hijo": [
@@ -919,6 +1945,228 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title8",
       "art-98",
       "Artículo 98. Procedimiento disciplinario y medidas prov"
+    ],
+    [
+      "BOE-A-2000-12139",
+      "title5",
+      "art-12",
+      "Artículo 12. Prestaciones."
+    ],
+    [
+      "BOE-A-2000-12139",
+      "title6",
+      "art-20",
+      "Artículo 20. Derechos económicos."
+    ],
+    [
+      "BOE-A-2000-12139",
+      "title6",
+      "art-21",
+      "Artículo 21. Prestaciones económicas."
+    ],
+    [
+      "BOE-A-2000-11121",
+      "title5",
+      "art-9",
+      "Artículo 9. Prestaciones."
+    ],
+    [
+      "BOE-A-2000-11121",
+      "title6",
+      "art-20",
+      "Artículo 20. Prestación económica."
+    ],
+    [
+      "BOE-A-2000-11121",
+      "title6",
+      "art-24",
+      "Artículo 24. Prestaciones económicas."
+    ],
+    [
+      "BOE-A-2000-11121",
+      "title7",
+      "art-30",
+      "Artículo 30. Aportaciones y subvenciones estatales."
+    ],
+    [
+      "BOE-A-2000-12140",
+      "title5",
+      "art-12",
+      "Artículo 12. Prestaciones."
+    ],
+    [
+      "BOE-A-2000-12140",
+      "title6",
+      "art-18",
+      "Artículo 18. Contingencias protegidas."
+    ],
+    [
+      "BOE-A-2000-12140",
+      "title6",
+      "art-21",
+      "Artículo 21. Prestación económica."
+    ],
+    [
+      "BOE-A-2000-12140",
+      "title6",
+      "art-22",
+      "Artículo 22. Situación de riesgo durante el embarazo o "
+    ],
+    [
+      "BOE-A-2000-12140",
+      "title6",
+      "art-29",
+      "Artículo 29. Prestaciones económicas."
+    ],
+    [
+      "BOE-A-2000-12140",
+      "title7",
+      "art-35",
+      "Artículo 35. Aportaciones y subvenciones estatales."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-60",
+      "Artículo 60. Complemento de pensiones contributivas par"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-71",
+      "Artículo 71. Suministro de información a la Administrac"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-72",
+      "Artículo 72. Registro de Prestaciones Sociales Públicas"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-182",
+      "Artículo 182. Prestación económica"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-189",
+      "Artículo 189. Prestación económica."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-192",
+      "Artículo 192. Prestación económica."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-224",
+      "Artículo 224. Pensión de orfandad y prestación de orfan"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-235",
+      "Artículo 235. Periodos de cotización asimilados por par"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-236",
+      "Artículo 236. Beneficios por cuidado de hijos o menores"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-237",
+      "Artículo 237. Prestación familiar en su modalidad contr"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-249-ter",
+      "Artículo 249 ter. Inactividad de artistas en espectácul"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title7",
+      "art-351",
+      "Artículo 351. Enumeración."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title7",
+      "art-352",
+      "Artículo 352. Beneficiarios."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title7",
+      "art-353",
+      "Artículo 353. Cuantía de las asignaciones."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title7",
+      "art-354",
+      "Artículo 354. Determinación del grado de discapacidad y"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title7",
+      "art-356",
+      "Artículo 356. Devengo y abono."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title7",
+      "art-357",
+      "Artículo 357. Prestación y beneficiarios."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title7",
+      "art-358",
+      "Artículo 358. Cuantía de la prestación."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title7",
+      "art-361",
+      "Artículo 361. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2015-11346",
+      "title2",
+      "art-27",
+      "Artículo 27. Riesgo durante la lactancia natural."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title12",
+      "art-441",
+      "Artículo 441. Casos especiales en la tramitación inicia"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-765",
+      "Artículo 765.Ejercicio de las acciones que correspondan"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-766",
+      "Artículo 766. Legitimación pasiva."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-777",
+      "Artículo 777. Separación o divorcio solicitados de mutu"
     ]
   ],
   "historica": [
@@ -969,6 +2217,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title22",
       "art-481",
       "Artículo 481."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title2",
+      "art-1",
+      "Artículo 1. Illes Balears."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title1",
+      "art-1",
+      "Artículo 1. El autogobierno de Aragón."
     ]
   ],
   "historicos": [
@@ -1031,6 +2291,78 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title14",
       "art-356",
       "Artículo 356."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title8",
+      "art-91",
+      "Artículo 91. Colaboración con otras Comunidades Autónom"
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-16",
+      "Artículo 16. Dirección General del Instituto Geográfico"
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2002-25039",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-136",
+      "Artículo 136. Extensión."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-264",
+      "Artículo 264. Personas protegidas."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title3",
+      "art-20",
+      "Artículo 20. Hecho imponible."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-62",
+      "Artículo 62. Exenciones."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-95",
+      "Artículo 95. Cuota."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title3",
+      "art-65",
+      "Artículo 65. Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "historicas": [
@@ -1057,6 +2389,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-48",
       "Artículo 48. Adhesión e información a partícipes y bene"
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title9",
+      "art-121",
+      "Artículo 121. Ámbito de aplicación."
     ]
   ],
   "hidraulicos": [
@@ -1089,6 +2427,78 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title4",
+      "art-30",
+      "Artículo 30. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-71",
+      "Artículo 71. Función ejecutiva de competencias."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title6",
+      "art-72",
+      "Artículo 72. Aguas."
+    ],
+    [
+      "BOE-A-2024-22444",
+      "title2",
+      "art-6",
+      "Artículo 6. Características de los sistemas de control "
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title3",
+      "art-2",
+      "Artículo 2. Definición de dominio público hidráulico."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-14",
+      "Artículo 14. Principios rectores de la gestión en mater"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-36",
+      "Artículo 36. Composición."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title5",
+      "art-42",
+      "Artículo 42. Contenido de los planes hidrológicos de cu"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title5",
+      "art-45",
+      "Artículo 45. Contenido del Plan Hidrológico Nacional."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-81",
+      "Artículo 81. Obligación de constituir comunidades de us"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-110",
+      "Artículo 110. Ayudas del Estado para actividades que me"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title10",
+      "art-132",
+      "Artículo 132. Régimen jurídico de las sociedades estata"
     ]
   ],
   "hierbas": [
@@ -1129,6 +2539,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-109",
       "Artículo 109. Alojamiento."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title3",
+      "art-34",
+      "Artículo 34. Currículos formativos."
+    ],
+    [
+      "BOE-A-2001-8436",
+      "title2",
+      "art-3",
+      "Artículo 3. Evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title3",
+      "art-20",
+      "Artículo 20. Hecho imponible."
     ]
   ],
   "himno": [
@@ -1169,6 +2597,42 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-57",
       "Artículo 57. El Real Monasterio de Santa María de la Va"
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title2",
+      "art-28",
+      "Art. 28."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title3",
+      "art-25",
+      "Artículo 25. Salud."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title1",
+      "art-1",
+      "Artículo 1. El autogobierno de Aragón."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-71",
+      "Artículo 71. Suministro de información a la Administrac"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-82",
+      "Artículo 82. Particularidades de las prestaciones y ser"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-256",
+      "Artículo 256. Clases de diligencias preliminares y su s"
     ]
   ],
   "hidraulica": [
@@ -1183,6 +2647,150 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-19",
       "Artículo 19. Delimitación general."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title6",
+      "art-72",
+      "Artículo 72. Aguas."
+    ],
+    [
+      "BOE-A-2024-22444",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-22444",
+      "title3",
+      "art-8",
+      "Artículo 8. Control y vigilancia de los retornos de reg"
+    ],
+    [
+      "BOE-A-2024-22444",
+      "title4",
+      "art-10",
+      "Artículo 10. Requisitos técnicos de los sistemas de con"
+    ],
+    [
+      "BOE-A-2024-22444",
+      "title7",
+      "art-15",
+      "Artículo 15. Control, comprobación, certificación e ins"
+    ],
+    [
+      "BOE-A-2007-10868",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-18",
+      "Artículo 18. Régimen jurídico básico aplicable a las Co"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-23",
+      "Artículo 23. Funciones."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-25",
+      "Artículo 25. Colaboración con las Comunidades Autónomas"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title5",
+      "art-41",
+      "Artículo 41. Elaboración de los planes hidrológicos de "
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title5",
+      "art-46",
+      "Artículo 46. Obras hidráulicas de interés general."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-55",
+      "Artículo 55. Facultades del organismo de cuenca en rela"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-68",
+      "Artículo 68. Formalización, autorización y registro del"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-94",
+      "Artículo 94. Policía de aguas."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-99-bis",
+      "Artículo 99 bis. Registro de Zonas Protegidas"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-101",
+      "Artículo 101. Autorización de vertido."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-109-quater",
+      "Artículo 109 quater. Control del cumplimiento de la aut"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title8",
+      "art-114",
+      "Artículo 114. Canon de regulación y tarifa de utilizaci"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title10",
+      "art-122",
+      "Artículo 122. Concepto de obra hidráulica."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title10",
+      "art-123",
+      "Artículo 123. Régimen jurídico de la obra hidráulica."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title10",
+      "art-126",
+      "Artículo 126. Gastos de conservación y funcionamiento."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title10",
+      "art-127",
+      "Artículo 127. Prerrogativas de la obra hidráulica de in"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title10",
+      "art-130",
+      "Artículo 130. Declaración de utilidad pública y necesid"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title10",
+      "art-131",
+      "Artículo 131. Declaración de una obra hidráulica como d"
     ]
   ],
   "hidraulicas": [
@@ -1209,6 +2817,162 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-278",
       "Artículo 278. Prórroga del plazo de las concesiones y e"
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title6",
+      "art-72",
+      "Artículo 72. Aguas."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-17",
+      "Artículo 17. Funciones del Estado en relación con el do"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-23",
+      "Artículo 23. Funciones."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-31",
+      "Artículo 31. La Asamblea de Usuarios."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-32",
+      "Artículo 32. Las Juntas de Explotación."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-39",
+      "Artículo 39. Ingresos del organismo"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title5",
+      "art-40",
+      "Artículo 40. Objetivos y criterios de la planificación "
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title5",
+      "art-46",
+      "Artículo 46. Obras hidráulicas de interés general."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-70",
+      "Artículo 70. Instalaciones e infraestructuras hidráulic"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title8",
+      "art-114",
+      "Artículo 114. Canon de regulación y tarifa de utilizaci"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title9",
+      "art-116",
+      "Artículo 116. Acciones constitutivas de infracción."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title9",
+      "art-117",
+      "Artículo 117. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title10",
+      "art-122",
+      "Artículo 122. Concepto de obra hidráulica."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title10",
+      "art-123",
+      "Artículo 123. Régimen jurídico de la obra hidráulica."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title10",
+      "art-124",
+      "Artículo 124. Competencias para la ejecución, gestión y"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title10",
+      "art-125",
+      "Artículo 125. Encomienda de gestión. Concesiones sin co"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title10",
+      "art-127",
+      "Artículo 127. Prerrogativas de la obra hidráulica de in"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title10",
+      "art-128",
+      "Artículo 128. Coordinación de competencias concurrentes"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title10",
+      "art-129",
+      "Artículo 129. Evaluación de impacto ambiental."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title10",
+      "art-130",
+      "Artículo 130. Declaración de utilidad pública y necesid"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title10",
+      "art-131",
+      "Artículo 131. Declaración de una obra hidráulica como d"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title10",
+      "art-132",
+      "Artículo 132. Régimen jurídico de las sociedades estata"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title10",
+      "art-133",
+      "Artículo 133. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title10",
+      "art-134",
+      "Artículo 134. Plazos."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-85",
+      "Artículo 85. Tarifas del impuesto."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-100",
+      "Artículo 100. Naturaleza y hecho imponible."
     ]
   ],
   "hidrologica": [
@@ -1217,6 +2981,150 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-117",
       "Artículo 117. Agua y obras hidráulicas."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title6",
+      "art-72",
+      "Artículo 72. Aguas."
+    ],
+    [
+      "BOE-A-2024-22444",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-22444",
+      "title2",
+      "art-6",
+      "Artículo 6. Características de los sistemas de control "
+    ],
+    [
+      "BOE-A-2024-22444",
+      "title2",
+      "art-7",
+      "Artículo 7. Sistemas tecnológicos y frecuencias de enví"
+    ],
+    [
+      "BOE-A-2024-22444",
+      "title4",
+      "art-11",
+      "Artículo 11. Frecuencias de envío de información a los "
+    ],
+    [
+      "BOE-A-2024-22444",
+      "title7",
+      "art-15",
+      "Artículo 15. Control, comprobación, certificación e ins"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-17",
+      "Artículo 17. Funciones del Estado en relación con el do"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-18",
+      "Artículo 18. Régimen jurídico básico aplicable a las Co"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-20",
+      "Artículo 20. Materias sometidas a informe preceptivo de"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-24",
+      "Artículo 24. Otras atribuciones."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-30",
+      "Artículo 30. Funciones del Presidente del Organismo."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-35",
+      "Artículo 35. Consejo del Agua de la cuenca."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-36",
+      "Artículo 36. Composición."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title5",
+      "art-40",
+      "Artículo 40. Objetivos y criterios de la planificación "
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title5",
+      "art-40-bis",
+      "Artículo 40 bis. Definiciones."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-53",
+      "Artículo 53. Extinción del derecho al uso privativo."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-55",
+      "Artículo 55. Facultades del organismo de cuenca en rela"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-60",
+      "Artículo 60. Orden de preferencia de usos."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-68",
+      "Artículo 68. Formalización, autorización y registro del"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-98",
+      "Artículo 98. Limitaciones medioambientales a las autori"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-109",
+      "Artículo 109. La reutilización de las aguas."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-109-quinquies",
+      "Artículo 109 quinquies. Costes asociados a la reutiliza"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title10",
+      "art-127",
+      "Artículo 127. Prerrogativas de la obra hidráulica de in"
     ]
   ],
   "hidrograficas": [
@@ -1225,6 +3133,150 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-117",
       "Artículo 117. Agua y obras hidráulicas."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title2",
+      "art-19",
+      "Artículo 19. Derechos en relación con el agua."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title6",
+      "art-72",
+      "Artículo 72. Aguas."
+    ],
+    [
+      "BOE-A-2024-22444",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title3",
+      "art-6",
+      "Artículo 6. Definición de riberas."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title3",
+      "art-13",
+      "Artículo 13. De la desalación, concepto y requisitos."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-16-bis",
+      "Artículo 16 bis. Demarcación hidrográfica"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-17",
+      "Artículo 17. Funciones del Estado en relación con el do"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-18",
+      "Artículo 18. Régimen jurídico básico aplicable a las Co"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-21",
+      "Artículo 21. Los organismos de cuenca."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-22",
+      "Artículo 22. Naturaleza y régimen jurídico de los organ"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-25",
+      "Artículo 25. Colaboración con las Comunidades Autónomas"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-27",
+      "Artículo 27. Composición de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-35",
+      "Artículo 35. Consejo del Agua de la cuenca."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-36",
+      "Artículo 36. Composición."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-36-bis",
+      "Artículo 36 bis. Comité de Autoridades Competentes."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-38",
+      "Artículo 38. Patrimonio propio."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-55",
+      "Artículo 55. Facultades del organismo de cuenca en rela"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-65",
+      "Artículo 65. Revisión de las concesiones."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title8",
+      "art-112-bis",
+      "Artículo 112 bis. Canon por utilización de las aguas co"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title10",
+      "art-123",
+      "Artículo 123. Régimen jurídico de la obra hidráulica."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title10",
+      "art-124",
+      "Artículo 124. Competencias para la ejecución, gestión y"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title10",
+      "art-125",
+      "Artículo 125. Encomienda de gestión. Concesiones sin co"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title10",
+      "art-126",
+      "Artículo 126. Gastos de conservación y funcionamiento."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title10",
+      "art-128",
+      "Artículo 128. Coordinación de competencias concurrentes"
     ]
   ],
   "hidricos": [
@@ -1233,6 +3285,60 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-117",
       "Artículo 117. Agua y obras hidráulicas."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title6",
+      "art-72",
+      "Artículo 72. Aguas."
+    ],
+    [
+      "BOE-A-2024-22444",
+      "title7",
+      "art-15",
+      "Artículo 15. Control, comprobación, certificación e ins"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-20",
+      "Artículo 20. Materias sometidas a informe preceptivo de"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-25",
+      "Artículo 25. Colaboración con las Comunidades Autónomas"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-65",
+      "Artículo 65. Revisión de las concesiones."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-92",
+      "Artículo 92. Objetivos de la protección."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-99-bis",
+      "Artículo 99 bis. Registro de Zonas Protegidas"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-109-quinquies",
+      "Artículo 109 quinquies. Costes asociados a la reutiliza"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title10",
+      "art-132",
+      "Artículo 132. Régimen jurídico de las sociedades estata"
     ]
   ],
   "hidraulico": [
@@ -1241,6 +3347,312 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-117",
       "Artículo 117. Agua y obras hidráulicas."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title6",
+      "art-72",
+      "Artículo 72. Aguas."
+    ],
+    [
+      "BOE-A-2024-22444",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-22444",
+      "title2",
+      "art-3",
+      "Artículo 3. Sistemas de control volumétrico y tipos de "
+    ],
+    [
+      "BOE-A-2024-22444",
+      "title2",
+      "art-6",
+      "Artículo 6. Características de los sistemas de control "
+    ],
+    [
+      "BOE-A-2024-22444",
+      "title3",
+      "art-8",
+      "Artículo 8. Control y vigilancia de los retornos de reg"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title3",
+      "art-2",
+      "Artículo 2. Definición de dominio público hidráulico."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title3",
+      "art-13",
+      "Artículo 13. De la desalación, concepto y requisitos."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-17",
+      "Artículo 17. Funciones del Estado en relación con el do"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-18",
+      "Artículo 18. Régimen jurídico básico aplicable a las Co"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-20",
+      "Artículo 20. Materias sometidas a informe preceptivo de"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-23",
+      "Artículo 23. Funciones."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-24",
+      "Artículo 24. Otras atribuciones."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-25",
+      "Artículo 25. Colaboración con las Comunidades Autónomas"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-28",
+      "Artículo 28. Atribuciones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-30",
+      "Artículo 30. Funciones del Presidente del Organismo."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-35",
+      "Artículo 35. Consejo del Agua de la cuenca."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title5",
+      "art-40",
+      "Artículo 40. Objetivos y criterios de la planificación "
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title5",
+      "art-42",
+      "Artículo 42. Contenido de los planes hidrológicos de cu"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title5",
+      "art-46",
+      "Artículo 46. Obras hidráulicas de interés general."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-51",
+      "Artículo 51. Usos comunes especiales sujetos a declarac"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-52",
+      "Artículo 52. Formas de adquirir el derecho al uso priva"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-53",
+      "Artículo 53. Extinción del derecho al uso privativo."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-55",
+      "Artículo 55. Facultades del organismo de cuenca en rela"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-58",
+      "Artículo 58. Situaciones excepcionales."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-60",
+      "Artículo 60. Orden de preferencia de usos."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-77-bis",
+      "Artículo 77 bis. Instalación de plantas fotovoltaicas f"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-81",
+      "Artículo 81. Obligación de constituir comunidades de us"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-82",
+      "Artículo 82. Naturaleza y régimen jurídico de las comun"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-83",
+      "Artículo 83. Facultades de las comunidades de usuarios."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-92",
+      "Artículo 92. Objetivos de la protección."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-93",
+      "Artículo 93. Concepto de contaminación."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-94",
+      "Artículo 94. Policía de aguas."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-97",
+      "Artículo 97. Actuaciones contaminantes prohibidas."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-98",
+      "Artículo 98. Limitaciones medioambientales a las autori"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-100",
+      "Artículo 100. Concepto."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-105",
+      "Artículo 105. Vertidos no autorizados."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-109",
+      "Artículo 109. La reutilización de las aguas."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-109-bis",
+      "Artículo 109 bis. Régimen jurídico del uso de las aguas"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title8",
+      "art-112",
+      "Artículo 112. Canon de utilización de los bienes del do"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title8",
+      "art-112-bis",
+      "Artículo 112 bis. Canon por utilización de las aguas co"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title8",
+      "art-113",
+      "Artículo 113. Canon de control de vertidos."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title8",
+      "art-114",
+      "Artículo 114. Canon de regulación y tarifa de utilizaci"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title8",
+      "art-115",
+      "Artículo 115. Naturaleza económico-administrativa de la"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title9",
+      "art-116",
+      "Artículo 116. Acciones constitutivas de infracción."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title9",
+      "art-117",
+      "Artículo 117. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title9",
+      "art-118",
+      "Artículo 118. Indemnizaciones por daños y perjuicios al"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title10",
+      "art-122",
+      "Artículo 122. Concepto de obra hidráulica."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title10",
+      "art-123",
+      "Artículo 123. Régimen jurídico de la obra hidráulica."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title10",
+      "art-128",
+      "Artículo 128. Coordinación de competencias concurrentes"
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-61",
+      "Artículo 61. Hecho imponible y supuestos de no sujeción"
     ]
   ],
   "hipotecarios": [
@@ -1417,6 +3829,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-41",
       "Artículo 41. Competencias de supervisión."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title2",
+      "art-29",
+      "Artículo 29. Responsabilidad en el crédito y protección"
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-105",
+      "Artículo 105. Exenciones."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title8",
+      "art-241",
+      "Artículo 241. Pago de las costas y gastos del proceso."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-685",
+      "Artículo 685. Demanda ejecutiva y documentos que han de"
     ]
   ],
   "hidrologicos": [
@@ -1425,6 +3867,126 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-164",
       "Artículo 164. Seguridad pública."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title2",
+      "art-19",
+      "Artículo 19. Derechos en relación con el agua."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-20",
+      "Artículo 20. Materias sometidas a informe preceptivo de"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title5",
+      "art-40",
+      "Artículo 40. Objetivos y criterios de la planificación "
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title5",
+      "art-41",
+      "Artículo 41. Elaboración de los planes hidrológicos de "
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title5",
+      "art-42",
+      "Artículo 42. Contenido de los planes hidrológicos de cu"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title5",
+      "art-43",
+      "Artículo 43. Previsiones de los planes hidrológicos de "
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title5",
+      "art-44",
+      "Artículo 44. Declaración de utilidad pública."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title5",
+      "art-45",
+      "Artículo 45. Contenido del Plan Hidrológico Nacional."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title5",
+      "art-46",
+      "Artículo 46. Obras hidráulicas de interés general."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-59",
+      "Artículo 59. Concesión administrativa."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-60",
+      "Artículo 60. Orden de preferencia de usos."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-65",
+      "Artículo 65. Revisión de las concesiones."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-72",
+      "Artículo 72. Infraestructuras de conexión intercuencas."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-92-bis",
+      "Artículo 92 bis. Objetivos medioambientales."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-97",
+      "Artículo 97. Actuaciones contaminantes prohibidas."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-99",
+      "Artículo 99. Protección de las aguas subterráneas frent"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-100",
+      "Artículo 100. Concepto."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-104",
+      "Artículo 104. Revisión de las autorizaciones de vertido"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title8",
+      "art-114",
+      "Artículo 114. Canon de regulación y tarifa de utilizaci"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title10",
+      "art-128",
+      "Artículo 128. Coordinación de competencias concurrentes"
     ]
   ],
   "hicieron": [
@@ -1445,6 +4007,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-50",
       "Artículo 50. Movilización de derechos en un plan indivi"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-91",
+      "Artículo 91. Incompatibilidades y responsabilidades de "
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-162",
+      "Artículo 162. Actos de comunicación por medios electrón"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-692",
+      "Artículo 692. Pago del crédito hipotecario y aplicación"
     ]
   ],
   "hipotecaria": [
@@ -1549,6 +4129,114 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title3",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title3",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title5",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-95",
+      "Artículo 95. Apeo y deslinde de los cauces de dominio p"
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-105",
+      "Artículo 105. Exenciones."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title2",
+      "art-57",
+      "Artículo 57. Comprobación de valores."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-629",
+      "Artículo 629. Anotación preventiva de embargo."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-657",
+      "Artículo 657. Información de cargas extinguidas o amino"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-664",
+      "Artículo 664. No presentación o inexistencia de títulos"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-665",
+      "Artículo 665. Subasta sin suplencia de la falta de títu"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-670",
+      "Artículo 670. Aprobación del remate. Pago. Adjudicación"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-673",
+      "Artículo 673. Inscripción de la adquisición: título."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-674",
+      "Artículo 674. Cancelación de cargas."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-690",
+      "Artículo 690. Administración de la finca o bien hipotec"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-692",
+      "Artículo 692. Pago del crédito hipotecario y aplicación"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-693",
+      "Artículo 693. Reclamación limitada a parte del capital "
+    ],
+    [
+      "BOE-A-2000-323",
+      "title23",
+      "art-797",
+      "Artículo 797. Posesión del cargo de administrador de la"
     ]
   ],
   "hipotecario": [
@@ -1713,6 +4401,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-20",
       "Artículo 20. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title2",
+      "art-29",
+      "Artículo 29. Responsabilidad en el crédito y protección"
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title3",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-105",
+      "Artículo 105. Exenciones."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-692",
+      "Artículo 692. Pago del crédito hipotecario y aplicación"
     ]
   ],
   "hipotesis": [
@@ -1793,6 +4511,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-149",
       "Artículo 149. Ofertas anormalmente bajas."
+    ],
+    [
+      "BOE-A-2013-3212",
+      "title3",
+      "art-10",
+      "Artículo 10. Informe anual sobre remuneraciones de los "
     ]
   ],
   "hipotecados": [
@@ -1813,6 +4537,96 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-12",
       "Artículo 12. Préstamos y créditos excluidos o restringi"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title4",
+      "art-98",
+      "Artículo 98. Casos en que corresponde la acumulación de"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title18",
+      "art-545",
+      "Artículo 545. Tribunal competente. Forma de las resoluc"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title18",
+      "art-555",
+      "Artículo 555. Acumulación de ejecuciones."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title18",
+      "art-568",
+      "Artículo 568. Suspensión en caso de situaciones concurs"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-579",
+      "Artículo 579. Ejecución dineraria en casos de bienes es"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-640",
+      "Artículo 640. Convenio de realización aprobado por el l"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-681",
+      "Artículo 681. Procedimiento para exigir el pago de deud"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-682",
+      "Artículo 682. Ámbito del presente capítulo."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-683",
+      "Artículo 683. Cambio del domicilio señalado para requer"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-684",
+      "Artículo 684. Competencia."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-685",
+      "Artículo 685. Demanda ejecutiva y documentos que han de"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-687",
+      "Artículo 687. Depósito de los vehículos de motor hipote"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-688",
+      "Artículo 688. Certificación de dominio y cargas. Sobres"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-691",
+      "Artículo 691. Convocatoria de la subasta de bienes hipo"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-695",
+      "Artículo 695. Oposición a la ejecución."
     ]
   ],
   "historial": [
@@ -1869,6 +4683,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-7",
       "Artículo 7. Titularidad de los bienes."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-579",
+      "Artículo 579. Ejecución dineraria en casos de bienes es"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-662",
+      "Artículo 662. Tercer poseedor."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-691",
+      "Artículo 691. Convocatoria de la subasta de bienes hipo"
     ]
   ],
   "hiciere": [
@@ -1883,6 +4715,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title36",
       "art-561",
       "Artículo 561."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title4",
+      "art-267",
+      "Artículo 267. Situación legal de desempleo."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-190",
+      "Artículo 190. Cambios en el personal juzgador después d"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-648",
+      "Artículo 648. Subasta electrónica."
     ]
   ],
   "hipotecarias": [
@@ -2005,6 +4855,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title32",
       "art-543",
       "Artículo 543."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title1",
+      "art-2",
+      "Artículo 2"
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-105",
+      "Artículo 105. Exenciones."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title18",
+      "art-555",
+      "Artículo 555. Acumulación de ejecuciones."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-685",
+      "Artículo 685. Demanda ejecutiva y documentos que han de"
     ]
   ],
   "hipotecado": [
@@ -2025,6 +4905,42 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-12",
       "Artículo 12. Préstamos y créditos excluidos o restringi"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-682",
+      "Artículo 682. Ámbito del presente capítulo."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-684",
+      "Artículo 684. Competencia."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-690",
+      "Artículo 690. Administración de la finca o bien hipotec"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-691",
+      "Artículo 691. Convocatoria de la subasta de bienes hipo"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-692",
+      "Artículo 692. Pago del crédito hipotecario y aplicación"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-693",
+      "Artículo 693. Reclamación limitada a parte del capital "
     ]
   ],
   "hipotecante": [
@@ -2033,6 +4949,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-7",
       "Artículo 7. Titularidad de los bienes."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-683",
+      "Artículo 683. Cambio del domicilio señalado para requer"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-685",
+      "Artículo 685. Demanda ejecutiva y documentos que han de"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-686",
+      "Artículo 686. Requerimiento de pago."
     ]
   ],
   "hilo": [
@@ -2049,6 +4983,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title2",
+      "art-6",
+      "Artículo 6. Los símbolos de las Illes Balears."
     ]
   ],
   "hicieren": [
@@ -2057,6 +4997,48 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title15",
       "art-390",
       "Artículo 390."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-135",
+      "Artículo 135. Presentación de escritos, a efectos del r"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-191",
+      "Artículo 191. Recusación posterior a la vista."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-273",
+      "Artículo 273. Forma de presentación de los escritos y d"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title12",
+      "art-447-bis",
+      "Artículo 447 bis. Especialidades para la tramitación de"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-763",
+      "Artículo 763. Internamiento no voluntario por razón de "
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-778-bis",
+      "Artículo 778 bis. Ingreso de menores con problemas de c"
     ]
   ],
   "hicieran": [
@@ -2065,6 +5047,582 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title21",
       "art-446",
       "Artículo 446."
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title3",
+      "art-40",
+      "Artículo 40. Obligados al reintegro."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-311",
+      "Artículo 311. Interrogatorio domiciliario."
+    ]
+  ],
+  "hidrogeno": [
+    [
+      "BOE-A-2008-16487",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "hidrobiodiesel": [
+    [
+      "BOE-A-2008-16487",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "hitos": [
+    [
+      "BOE-A-1986-21944",
+      "title2",
+      "art-18",
+      "Art. 18."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title2",
+      "art-21",
+      "Art. 21."
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de Carreteras."
+    ]
+  ],
+  "hidroelectricos": [
+    [
+      "BOE-A-2007-8444",
+      "title6",
+      "art-75",
+      "Artículo 75. Competencias compartidas."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-79",
+      "Artículo 79. Procedimiento para otorgar concesiones y a"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title8",
+      "art-112-bis",
+      "Artículo 112 bis. Canon por utilización de las aguas co"
+    ]
+  ],
+  "hiciese": [
+    [
+      "BOE-A-2003-20977",
+      "title2",
+      "art-23",
+      "Artículo 23. Iniciación."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-594",
+      "Artículo 594. Posterior transmisión de bienes embargado"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-650",
+      "Artículo 650. Aprobación del remate. Pago. Adjudicación"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-670",
+      "Artículo 670. Aprobación del remate. Pago. Adjudicación"
+    ]
+  ],
+  "hipocarbonicos": [
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-9",
+      "Artículo 9. Dirección General de la Marina Mercante."
+    ]
+  ],
+  "hidrograficos": [
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-16",
+      "Artículo 16. Dirección General del Instituto Geográfico"
+    ]
+  ],
+  "hizo": [
+    [
+      "BOE-A-2001-8436",
+      "title2",
+      "art-3",
+      "Artículo 3. Evaluación de los riesgos."
+    ]
+  ],
+  "higienicas": [
+    [
+      "BOE-A-2001-8436",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios generales para la prevención de "
+    ]
+  ],
+  "hidrotermica": [
+    [
+      "BOE-A-2007-10868",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "hidrologico": [
+    [
+      "BOE-A-2001-14276",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title3",
+      "art-3",
+      "Artículo 3. Modificación de la fase atmosférica."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-14",
+      "Artículo 14. Principios rectores de la gestión en mater"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-16-bis",
+      "Artículo 16 bis. Demarcación hidrográfica"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-20",
+      "Artículo 20. Materias sometidas a informe preceptivo de"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-23",
+      "Artículo 23. Funciones."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-28",
+      "Artículo 28. Atribuciones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-35",
+      "Artículo 35. Consejo del Agua de la cuenca."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title5",
+      "art-40",
+      "Artículo 40. Objetivos y criterios de la planificación "
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title5",
+      "art-41",
+      "Artículo 41. Elaboración de los planes hidrológicos de "
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title5",
+      "art-42",
+      "Artículo 42. Contenido de los planes hidrológicos de cu"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title5",
+      "art-45",
+      "Artículo 45. Contenido del Plan Hidrológico Nacional."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title5",
+      "art-46",
+      "Artículo 46. Obras hidráulicas de interés general."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-55",
+      "Artículo 55. Facultades del organismo de cuenca en rela"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-59",
+      "Artículo 59. Concesión administrativa."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-60",
+      "Artículo 60. Orden de preferencia de usos."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-67",
+      "Artículo 67. Del contrato de cesión de derechos."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-69",
+      "Artículo 69. Objeto del contrato de cesión."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-76",
+      "Artículo 76. Afección a captaciones anteriores."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-99-bis",
+      "Artículo 99 bis. Registro de Zonas Protegidas"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-100",
+      "Artículo 100. Concepto."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-109",
+      "Artículo 109. La reutilización de las aguas."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-109-bis",
+      "Artículo 109 bis. Régimen jurídico del uso de las aguas"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title10",
+      "art-128",
+      "Artículo 128. Coordinación de competencias concurrentes"
+    ]
+  ],
+  "hidrografica": [
+    [
+      "BOE-A-2001-14276",
+      "title3",
+      "art-13",
+      "Artículo 13. De la desalación, concepto y requisitos."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-14",
+      "Artículo 14. Principios rectores de la gestión en mater"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-16",
+      "Artículo 16. Definición de cuenca hidrográfica."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-16-bis",
+      "Artículo 16 bis. Demarcación hidrográfica"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-25",
+      "Artículo 25. Colaboración con las Comunidades Autónomas"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-27",
+      "Artículo 27. Composición de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-28",
+      "Artículo 28. Atribuciones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-35",
+      "Artículo 35. Consejo del Agua de la cuenca."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-36",
+      "Artículo 36. Composición."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-36-bis",
+      "Artículo 36 bis. Comité de Autoridades Competentes."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title5",
+      "art-40",
+      "Artículo 40. Objetivos y criterios de la planificación "
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title5",
+      "art-42",
+      "Artículo 42. Contenido de los planes hidrológicos de cu"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title5",
+      "art-46",
+      "Artículo 46. Obras hidráulicas de interés general."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-60",
+      "Artículo 60. Orden de preferencia de usos."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-92-ter",
+      "Artículo 92 ter. Estados de las masas de agua."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-92-quater",
+      "Artículo 92 quáter. Programas de medidas."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-99-bis",
+      "Artículo 99 bis. Registro de Zonas Protegidas"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-109",
+      "Artículo 109. La reutilización de las aguas."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title8",
+      "art-113",
+      "Artículo 113. Canon de control de vertidos."
+    ]
+  ],
+  "hidrologia": [
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-24",
+      "Artículo 24. Otras atribuciones."
+    ]
+  ],
+  "hidrogeologica": [
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-32",
+      "Artículo 32. Las Juntas de Explotación."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-87",
+      "Artículo 87. Comunidades de usuarios de unidades hidrog"
+    ]
+  ],
+  "hidro": [
+    [
+      "BOE-A-2001-14276",
+      "title5",
+      "art-43",
+      "Artículo 43. Previsiones de los planes hidrológicos de "
+    ]
+  ],
+  "hidrico": [
+    [
+      "BOE-A-2001-14276",
+      "title5",
+      "art-46",
+      "Artículo 46. Obras hidráulicas de interés general."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title10",
+      "art-128",
+      "Artículo 128. Coordinación de competencias concurrentes"
+    ]
+  ],
+  "hidrogeologicas": [
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-87",
+      "Artículo 87. Comunidades de usuarios de unidades hidrog"
+    ]
+  ],
+  "hidrogeologico": [
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-102",
+      "Artículo 102. Autorización de vertido en acuíferos y ag"
+    ]
+  ],
+  "hidrologicas": [
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-104",
+      "Artículo 104. Revisión de las autorizaciones de vertido"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title8",
+      "art-111-bis",
+      "Artículo 111 bis. Principios generales."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title10",
+      "art-123",
+      "Artículo 123. Régimen jurídico de la obra hidráulica."
+    ]
+  ],
+  "hidroelectrico": [
+    [
+      "BOE-A-2001-14276",
+      "title8",
+      "art-112-bis",
+      "Artículo 112 bis. Canon por utilización de las aguas co"
+    ]
+  ],
+  "hidroelectricas": [
+    [
+      "BOE-A-2001-14276",
+      "title8",
+      "art-112-bis",
+      "Artículo 112 bis. Canon por utilización de las aguas co"
+    ]
+  ],
+  "hidroelectrica": [
+    [
+      "BOE-A-2001-14276",
+      "title8",
+      "art-112-bis",
+      "Artículo 112 bis. Canon por utilización de las aguas co"
+    ]
+  ],
+  "hilos": [
+    [
+      "BOE-A-2004-4214",
+      "title3",
+      "art-20",
+      "Artículo 20. Hecho imponible."
+    ]
+  ],
+  "hidrocarburo": [
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-49",
+      "Artículo 49. Conceptos y definiciones."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-54",
+      "Artículo 54. Prohibiciones y limitaciones de uso."
+    ]
+  ],
+  "hilado": [
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-59",
+      "Artículo 59. Conceptos y definiciones."
+    ]
+  ],
+  "hipotecadas": [
+    [
+      "BOE-A-2003-23186",
+      "title2",
+      "art-57",
+      "Artículo 57. Comprobación de valores."
+    ]
+  ],
+  "hiciesen": [
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-375",
+      "Artículo 375. Indemnizaciones a los testigos."
+    ]
+  ],
+  "hibridadas": [
+    [
+      "BOE-A-2000-24019",
+      "title7",
+      "art-115",
+      "Artículo 115. Necesidad de autorización."
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title8",
+      "art-168",
+      "Artículo 168. Registro Administrativo de Instalaciones "
+    ]
+  ],
+  "hipervinculo": [
+    [
+      "BOE-A-2026-3212",
+      "title4",
+      "art-30",
+      "Artículo 30. Contenido mínimo del contrato de suministr"
+    ]
+  ],
+  "higienico": [
+    [
+      "BOE-A-2010-4132",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de instalaciones comunes a todos"
     ]
   ]
 };

@@ -1,0 +1,3 @@
+# Artículo 29. Procedimiento de selección del personal laboral.
+
+El personal laboral al servicio de la Agencia será seleccionado mediante órganos de selección propios, en ejecución de la Oferta de Empleo Público, mediante convocatoria pública que, además de adecuarse a la relación de puestos de trabajo de la Agencia, se sujetará a los principios de igualdad, mérito, capacidad y publicidad previstos por el texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por el Real Decreto Legislativo 5/2015, de 30 de octubre, así como del acceso al empleo público de las personas con discapacidad. Corresponderá a la Agencia la celebración de los contratos de trabajo del personal laboral seleccionado.

@@ -13,6 +13,96 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-40",
       "Artículo 40. Causas de anulabilidad de derecho administ"
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title2",
+      "art-6",
+      "Artículo 6. Subvenciones y entregas dinerarias sin cont"
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title2",
+      "art-9",
+      "Artículo 9. Composición, funcionamiento y competencias."
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación subjetivo."
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones del ámbito de aplicación de la "
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen jurídico de las subvenciones."
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General de Transporte por Carrete"
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección General de Estrategias de Movili"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-98",
+      "Artículo 98. Limitaciones medioambientales a las autori"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-108",
+      "Artículo 108. Empresas de vertido."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-21",
+      "Artículo 21. Competencia."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-42",
+      "Artículo 42. Acción protectora del sistema de la Seguri"
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title3",
+      "art-142",
+      "Artículo 142. Facultades de la inspección de los tribut"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-319",
+      "Artículo 319. Fuerza probatoria de los documentos públi"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title23",
+      "art-795",
+      "Artículo 795. Resolución sobre la administración, custo"
     ]
   ],
   "otorgado": [
@@ -93,6 +183,108 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title11",
       "art-177",
       "Artículo 177. Procedimiento."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title2",
+      "art-33",
+      "Artículo 33. Comunicación de subvenciones concurrentes."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title3",
+      "art-61",
+      "Artículo 61. Determinación de la actividad a realizar p"
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title5",
+      "art-92",
+      "Artículo 92. Reintegro por incumplimiento de la obligac"
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title4",
+      "art-51",
+      "Artículo 51. Efectos de los informes de control financi"
+    ],
+    [
+      "BOE-A-2024-22444",
+      "title5",
+      "art-12",
+      "Artículo 12. Prescripciones comunes para todas las inst"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-90",
+      "Artículo 90. Secreto profesional."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-99",
+      "Artículo 99"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title8",
+      "art-101",
+      "Artículo 101"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-221",
+      "Artículo 221. Pensión de viudedad de parejas de hecho."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title2",
+      "art-14",
+      "Artículo 14. Intervención provocada."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title2",
+      "art-30",
+      "Artículo 30. Cesación del procurador."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-323",
+      "Artículo 323. Documentos públicos extranjeros."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title11",
+      "art-420",
+      "Artículo 420. Posible integración voluntaria de la liti"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title11",
+      "art-436",
+      "Artículo 436. Plazo para la práctica de las diligencias"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title12",
+      "art-438",
+      "Artículo 438. Admisión de la demanda y contestación. Re"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title23",
+      "art-805",
+      "Artículo 805. Administraciones subalternas."
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title6",
+      "art-110",
+      "Artículo 110. Perturbaciones provocadas e inducidas por"
     ]
   ],
   "otorgar": [
@@ -203,6 +395,132 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-61",
       "Artículo 61. Sistemas selectivos."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title3",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title8",
+      "art-106",
+      "Artículo 106."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title6",
+      "art-79",
+      "Artículo 79. Actividad de fomento."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title2",
+      "art-24",
+      "Artículo 24. Simplificación de la acreditación del cump"
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title3",
+      "art-59",
+      "Artículo 59. Convocatoria abierta."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title4",
+      "art-70",
+      "Artículo 70. Ampliación del plazo de justificación."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-50",
+      "Artículo 50. Funciones a desarrollar bajo la tutela del"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title6",
+      "art-79",
+      "Artículo 79. Competiciones oficiales."
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title3",
+      "art-30-ter",
+      "Artículo 30 ter. Exención de requisitos."
+    ],
+    [
+      "BOE-A-2023-7500",
+      "title3",
+      "art-4",
+      "Artículo 4. Creación y reconocimiento de las universida"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title3",
+      "art-13",
+      "Artículo 13. De la desalación, concepto y requisitos."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-23",
+      "Artículo 23. Funciones."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-30",
+      "Artículo 30. Funciones del Presidente del Organismo."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-61",
+      "Artículo 61. Condiciones generales de las concesiones."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-74",
+      "Artículo 74. Autorizaciones para investigación de aguas"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-79",
+      "Artículo 79. Procedimiento para otorgar concesiones y a"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-306",
+      "Artículo 306. Facultades del tribunal e intervención de"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title11",
+      "art-414",
+      "Artículo 414. Finalidad, momento procesal y sujetos int"
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title7",
+      "art-124",
+      "Artículo 124. Trámites de evaluación de impacto ambient"
+    ],
+    [
+      "BOE-A-2007-19744",
+      "title3",
+      "art-13",
+      "Artículo 13. Actividades potencialmente contaminadoras "
     ]
   ],
   "otorgaria": [
@@ -435,6 +753,342 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title29",
       "art-527",
       "Artículo 527."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-66",
+      "Artículo 66. El Presidente."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title6",
+      "art-75",
+      "Artículo 75. Competencias compartidas."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title6",
+      "art-79",
+      "Artículo 79. Actividad de fomento."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title3",
+      "art-59",
+      "Artículo 59. Convocatoria abierta."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title3",
+      "art-63",
+      "Artículo 63. Resolución."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title3",
+      "art-66",
+      "Artículo 66. Subvenciones de concesión directa impuesta"
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos para el otorgamiento de las subv"
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title1",
+      "art-11",
+      "Artículo 11. Beneficiarios."
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title1",
+      "art-15",
+      "Artículo 15. Obligaciones de las entidades colaboradora"
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title1",
+      "art-16",
+      "Artículo 16. Convenios y contratos con Entidades Colabo"
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title1",
+      "art-17",
+      "Artículo 17. Bases reguladoras de la concesión de las s"
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title2",
+      "art-22",
+      "Artículo 22. Procedimientos de concesión."
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title5",
+      "art-57",
+      "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title3",
+      "art-42",
+      "Artículo 42. Reforma del Texto Refundido de la Ley Regu"
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General de Transporte por Carrete"
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-15",
+      "Artículo 15. Dirección General de Organización e Inspec"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-49",
+      "Artículo 49. Licencia deportiva."
+    ],
+    [
+      "BOE-A-1991-30862",
+      "title2",
+      "art-8",
+      "Art. 8."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title3",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-17",
+      "Artículo 17. Funciones del Estado en relación con el do"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-24",
+      "Artículo 24. Otras atribuciones."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-56",
+      "Artículo 56. Masas de agua subterránea en riesgo de no "
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-59",
+      "Artículo 59. Concesión administrativa."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-60",
+      "Artículo 60. Orden de preferencia de usos."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-61",
+      "Artículo 61. Condiciones generales de las concesiones."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-65",
+      "Artículo 65. Revisión de las concesiones."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-73",
+      "Artículo 73. Preferencia para el otorgamiento de autori"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-74",
+      "Artículo 74. Autorizaciones para investigación de aguas"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-76",
+      "Artículo 76. Afección a captaciones anteriores."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-77",
+      "Artículo 77. Aprovechamiento de los cauces o bienes sit"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-77-bis",
+      "Artículo 77 bis. Instalación de plantas fotovoltaicas f"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-79",
+      "Artículo 79. Procedimiento para otorgar concesiones y a"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-89",
+      "Artículo 89. Requisitos para el abastecimiento a varias"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-101",
+      "Artículo 101. Autorización de vertido."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-104",
+      "Artículo 104. Revisión de las autorizaciones de vertido"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-109-ter",
+      "Artículo 109 ter. Régimen jurídico de la producción y s"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title8",
+      "art-112",
+      "Artículo 112. Canon de utilización de los bienes del do"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title8",
+      "art-112-bis",
+      "Artículo 112 bis. Canon por utilización de las aguas co"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-77",
+      "Artículo 77. Reserva de datos."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title6",
+      "art-332",
+      "Artículo 332. Acreditación de la situación legal de ces"
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title3",
+      "art-20",
+      "Artículo 20. Hecho imponible."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title3",
+      "art-23",
+      "Artículo 23. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title3",
+      "art-53",
+      "Artículo 53. Operaciones de crédito a largo plazo: régi"
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-73",
+      "Artículo 73. Bonificaciones obligatorias."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-103",
+      "Artículo 103. Gestión tributaria del impuesto."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title3",
+      "art-71",
+      "Artículo 71. Liquidación y pago del impuesto."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title2",
+      "art-24",
+      "Artículo 24. Apoderamiento del procurador."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-145",
+      "Artículo 145. Fe pública judicial."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-323",
+      "Artículo 323. Documentos públicos extranjeros."
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title7",
+      "art-111",
+      "Artículo 111. Objeto."
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title7",
+      "art-114",
+      "Artículo 114. Informe de la Dirección General de Políti"
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title7",
+      "art-128",
+      "Artículo 128. Resolución."
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title7",
+      "art-134",
+      "Artículo 134. Resolución."
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title7",
+      "art-138",
+      "Artículo 138. Resolución."
+    ],
+    [
+      "BOE-A-2026-2553",
+      "title4",
+      "art-23",
+      "Artículo 23. Funciones de la Dirección de la Agencia."
     ]
   ],
   "otorgadas": [
@@ -485,6 +1139,102 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-77",
       "Artículo 77. Procedimiento."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title6",
+      "art-84",
+      "Artículo 84."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title2",
+      "art-5",
+      "Artículo 5. Entregas dinerarias sin contraprestación ot"
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title2",
+      "art-6",
+      "Artículo 6. Subvenciones y entregas dinerarias sin cont"
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title2",
+      "art-24",
+      "Artículo 24. Simplificación de la acreditación del cump"
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación subjetivo."
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title1",
+      "art-20",
+      "Artículo 20. Base de Datos Nacional de Subvenciones (BD"
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title4",
+      "art-44",
+      "Artículo 44. Objeto y competencia para el ejercicio del"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title1",
+      "art-4",
+      "Artículo 4. Marco específico de promoción de la igualda"
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-53",
+      "Artículo 53. Extinción del derecho al uso privativo."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-61",
+      "Artículo 61. Condiciones generales de las concesiones."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-109-ter",
+      "Artículo 109 ter. Régimen jurídico de la producción y s"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-159",
+      "Artículo 159. Concepto de las restantes contingencias."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title3",
+      "art-40",
+      "Artículo 40. Subvenciones."
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title7",
+      "art-120",
+      "Artículo 120. Solicitudes de autorización."
     ]
   ],
   "otorgarle": [
@@ -537,6 +1287,36 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title6",
       "art-80",
       "Artículo 80. Modificación de la base imponible."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title4",
+      "art-39",
+      "Artículo 39. Ingresos del organismo"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-64",
+      "Artículo 64. Concepto."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title3",
+      "art-53",
+      "Artículo 53. Operaciones de crédito a largo plazo: régi"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-695",
+      "Artículo 695. Oposición a la ejecución."
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title7",
+      "art-123",
+      "Artículo 123. Contenido de la solicitud de autorización"
     ]
   ],
   "otorgada": [
@@ -695,6 +1475,120 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title11",
       "art-236-octies",
       "Artículo 236 octies."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-54",
+      "Artículo 54. Elección del Presidente de las Illes Balea"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-56",
+      "Artículo 56. Funciones del Presidente o de la President"
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title3",
+      "art-48",
+      "Artículo 48. Investidura."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title3",
+      "art-49",
+      "Artículo 49. Cuestión de confianza."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title2",
+      "art-33",
+      "Artículo 33. Comunicación de subvenciones concurrentes."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title2",
+      "art-34",
+      "Artículo 34. Exceso de financiación sobre el coste de l"
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title3",
+      "art-61",
+      "Artículo 61. Determinación de la actividad a realizar p"
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title3",
+      "art-63",
+      "Artículo 63. Resolución."
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title1",
+      "art-13",
+      "Artículo 13. Requisitos para obtener la condición de be"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title5",
+      "art-68",
+      "Artículo 68. Modificaciones estatutarias, alteración de"
+    ],
+    [
+      "BOE-A-1988-18764",
+      "title5",
+      "art-74",
+      "Artículo 74"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-109-quater",
+      "Artículo 109 quater. Control del cumplimiento de la aut"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-39",
+      "Artículo 39. Tercerías."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-155",
+      "Artículo 155. Alcance de la acción protectora."
+    ],
+    [
+      "BOE-A-2015-11346",
+      "title2",
+      "art-29",
+      "Artículo 29. Incapacidad permanente."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title2",
+      "art-46",
+      "Artículo 46. Representación voluntaria."
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title6",
+      "art-101",
+      "Artículo 101. Continuidad del suministro."
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title7",
+      "art-134",
+      "Artículo 134. Resolución."
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title7",
+      "art-137",
+      "Artículo 137. Informe previo."
     ]
   ],
   "otorgan": [
@@ -709,6 +1603,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-7",
       "Artículo 7. Competencias de las Comunidades Autónomas y"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-65",
+      "Artículo 65. El Pleno."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-341",
+      "Artículo 341. Procedimiento para la designación judicia"
     ]
   ],
   "otorgue": [
@@ -789,6 +1695,102 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title15",
       "art-241",
       "Artículo 241. Supuestos en que procede el procedimiento"
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title9",
+      "art-103",
+      "Artículo 103. Principios."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title3",
+      "art-58",
+      "Artículo 58. Aprobación del gasto por una cuantía máxim"
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title4",
+      "art-72",
+      "Artículo 72. Contenido de la cuenta justificativa."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title4",
+      "art-75",
+      "Artículo 75. Cuenta justificativa simplificada."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title4",
+      "art-84",
+      "Artículo 84. Comprobación de la adecuada justificación "
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-40",
+      "Artículo 40. Registro Estatal de Entidades Deportivas."
+    ],
+    [
+      "BOE-A-1991-30862",
+      "title9",
+      "art-35",
+      "Art. 35."
+    ],
+    [
+      "BOE-A-1991-30862",
+      "title11",
+      "art-44",
+      "Art. 44."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title5",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-100",
+      "Artículo 100. Concepto."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias del Ministerio de Empleo y Seg"
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title3",
+      "art-9",
+      "Artículo 9. Beneficios fiscales, régimen y compensación"
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title3",
+      "art-101",
+      "Artículo 101. Las liquidaciones tributarias: concepto y"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title2",
+      "art-24",
+      "Artículo 24. Apoderamiento del procurador."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-188",
+      "Artículo 188. Suspensión de las vistas u otros actos pr"
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido preceptivo de la solicitud."
     ]
   ],
   "otorgarse": [
@@ -821,6 +1823,120 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos generales y obligaciones de los "
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title2",
+      "art-22",
+      "Artículo 22. Procedimientos de concesión."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title4",
+      "art-95",
+      "Artículo 95. Servicios de transporte de interés público"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title3",
+      "art-13",
+      "Artículo 13. De la desalación, concepto y requisitos."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-55",
+      "Artículo 55. Facultades del organismo de cuenca en rela"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-62",
+      "Artículo 62. Concesiones para riego en régimen de servi"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-42",
+      "Artículo 42. Acción protectora del sistema de la Seguri"
+    ],
+    [
+      "BOE-A-2015-11346",
+      "title2",
+      "art-14",
+      "Artículo 14. Prestaciones."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title3",
+      "art-71",
+      "Artículo 71. Liquidación y pago del impuesto."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title3",
+      "art-64",
+      "Artículo 64. Momento procesal de proposición de la decl"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-283-bis-3",
+      "Artículo 283 bis c). Gastos y caución."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title18",
+      "art-566",
+      "Artículo 566. Suspensión, sobreseimiento y reanudación "
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-598",
+      "Artículo 598. Efectos de la admisión de la tercería."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title21",
+      "art-721",
+      "Artículo 721. Necesaria instancia de parte."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title21",
+      "art-726",
+      "Artículo 726. Características de las medidas cautelares"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title21",
+      "art-727",
+      "Artículo 727. Medidas cautelares específicas."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title21",
+      "art-728",
+      "Artículo 728. Peligro por la mora procesal. Apariencia "
+    ],
+    [
+      "BOE-A-2000-323",
+      "title21",
+      "art-747",
+      "Artículo 747. Solicitud de caución sustitutoria."
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title7",
+      "art-123",
+      "Artículo 123. Contenido de la solicitud de autorización"
+    ],
+    [
+      "BOE-A-2007-19744",
+      "title3",
+      "art-13",
+      "Artículo 13. Actividades potencialmente contaminadoras "
     ]
   ],
   "otorgase": [
@@ -829,6 +1945,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title7",
+      "art-132-quater",
+      "Artículo 132 quater. Autorización de explotación defini"
     ]
   ],
   "otorgara": [
@@ -879,6 +2001,96 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-95",
       "Artículo 95. Características de la autorización de resi"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-43",
+      "Artículo 43. Naturaleza de las federaciones deportivas "
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-59",
+      "Artículo 59. Concesión administrativa."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-65",
+      "Artículo 65. Revisión de las concesiones."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-12",
+      "Artículo 12. Familiares."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-236",
+      "Artículo 236. Beneficios por cuidado de hijos o menores"
+    ],
+    [
+      "BOE-A-2015-11346",
+      "title2",
+      "art-23",
+      "Artículo 23. Incapacidad temporal."
+    ],
+    [
+      "BOE-A-2015-11346",
+      "title2",
+      "art-24",
+      "Artículo 24. Nacimiento y cuidado de menor."
+    ],
+    [
+      "BOE-A-2015-11346",
+      "title2",
+      "art-25",
+      "Artículo 25. Corresponsabilidad en el cuidado del lacta"
+    ],
+    [
+      "BOE-A-2015-11346",
+      "title2",
+      "art-26",
+      "Artículo 26. Riesgo durante el embarazo."
+    ],
+    [
+      "BOE-A-2015-11346",
+      "title2",
+      "art-27",
+      "Artículo 27. Riesgo durante la lactancia natural."
+    ],
+    [
+      "BOE-A-2015-11346",
+      "title2",
+      "art-28",
+      "Artículo 28. Prestación económica por cuidado de menore"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title2",
+      "art-17",
+      "Artículo 17. Sucesión por transmisión del objeto litigi"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-295",
+      "Artículo 295. Práctica contradictoria de la prueba anti"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title12",
+      "art-441",
+      "Artículo 441. Casos especiales en la tramitación inicia"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-610",
+      "Artículo 610. Reembargo. Efectos."
     ]
   ],
   "otorgo": [
@@ -901,6 +2113,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-80",
       "Artículo 80. Acuerdos o decisiones de clasificación: co"
+    ],
+    [
+      "BOE-A-2013-3212",
+      "title3",
+      "art-10",
+      "Artículo 10. Informe anual sobre remuneraciones de los "
     ]
   ],
   "otorgante": [
@@ -909,6 +2127,36 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-98",
       "Artículo 98. Supuestos de sucesión del contratista."
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title1",
+      "art-8",
+      "Artículo 8. Principios generales."
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title2",
+      "art-25",
+      "Artículo 25. Resolución."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title5",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-64",
+      "Artículo 64. Modificación de las características de la "
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title3",
+      "art-40",
+      "Artículo 40. Subvenciones."
     ]
   ],
   "otorgandole": [
@@ -931,6 +2179,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "articulo-octavo-requisitos",
       "Artículo octavo. Requisitos"
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title3",
+      "art-40",
+      "Artículo 40. Subvenciones."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title2",
+      "art-30",
+      "Artículo 30. Cesación del procurador."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title22",
+      "art-777",
+      "Artículo 777. Separación o divorcio solicitados de mutu"
     ]
   ],
   "otorgaran": [
@@ -945,6 +2211,48 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title10",
       "art-216-bis-4",
       "Artículo 216 bis 4."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title2",
+      "art-6",
+      "Artículo 6. Subvenciones y entregas dinerarias sin cont"
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title4",
+      "art-95",
+      "Artículo 95. Servicios de transporte de interés público"
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title3",
+      "art-13",
+      "Artículo 13. De la desalación, concepto y requisitos."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title6",
+      "art-59",
+      "Artículo 59. Concesión administrativa."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-100",
+      "Artículo 100. Concepto."
+    ],
+    [
+      "BOE-A-2001-14276",
+      "title7",
+      "art-103",
+      "Artículo 103. Limitaciones a las actuaciones industrial"
+    ],
+    [
+      "BOE-A-2015-11346",
+      "title2",
+      "art-31",
+      "Artículo 31. Muerte y supervivencia."
     ]
   ],
   "otorgarlos": [
@@ -953,6 +2261,176 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title14",
       "art-377",
       "Artículo 377."
+    ]
+  ],
+  "otorga": [
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-54",
+      "Artículo 54. Elección del Presidente de las Illes Balea"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-43",
+      "Artículo 43. Naturaleza de las federaciones deportivas "
+    ],
+    [
+      "BOE-A-1991-30862",
+      "title1",
+      "art-1",
+      "Art. 1."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-27",
+      "Artículo 27. Transacciones sobre los derechos de la Seg"
+    ],
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-43",
+      "Artículo 43. Mejoras voluntarias."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title3",
+      "art-164",
+      "Artículo 164. Concurrencia de procedimientos."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title4",
+      "art-84",
+      "Artículo 84. Efectos del auto que otorga la acumulación"
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-249",
+      "Artículo 249. Ámbito del juicio ordinario."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title10",
+      "art-250",
+      "Artículo 250. Ámbito del juicio verbal."
+    ],
+    [
+      "BOE-A-2007-19744",
+      "title3",
+      "art-13",
+      "Artículo 13. Actividades potencialmente contaminadoras "
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title1",
+      "art-5",
+      "Artículo 5. Efectos de la homologación, de la declaraci"
+    ],
+    [
+      "BOE-A-2026-25029",
+      "title1",
+      "art-3",
+      "Artículo 3. Efectos de la homologación, de la declaraci"
+    ]
+  ],
+  "otorgable": [
+    [
+      "BOE-A-2003-20977",
+      "title2",
+      "art-27",
+      "Artículo 27. Reformulación de las solicitudes."
+    ]
+  ],
+  "otan": [
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Transportes y Movil"
+    ]
+  ],
+  "otpce": [
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-16",
+      "Artículo 16. Dirección General del Instituto Geográfico"
+    ]
+  ],
+  "otorgarles": [
+    [
+      "BOE-A-1988-18764",
+      "title5",
+      "art-65-bis",
+      "Artículo 65 bis. Agentes de empresas de servicios de in"
+    ]
+  ],
+  "otorgasen": [
+    [
+      "BOE-A-2004-4214",
+      "title3",
+      "art-31",
+      "Artículo 31. Base imponible."
+    ]
+  ],
+  "otorgando": [
+    [
+      "BOE-A-2004-4214",
+      "title5",
+      "art-149",
+      "Artículo 149. Otros recursos."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title4",
+      "art-83",
+      "Artículo 83. Sustanciación y decisión del incidente de "
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title7",
+      "art-132-quater",
+      "Artículo 132 quater. Autorización de explotación defini"
+    ],
+    [
+      "BOE-A-2022-17045",
+      "title2",
+      "art-14",
+      "Artículo 14. Instrucción del procedimiento."
+    ]
+  ],
+  "otorgaren": [
+    [
+      "BOE-A-2000-323",
+      "title11",
+      "art-414",
+      "Artículo 414. Finalidad, momento procesal y sujetos int"
+    ]
+  ],
+  "otorgarla": [
+    [
+      "BOE-A-2000-24019",
+      "title3",
+      "art-37",
+      "Artículo 37. Requisitos de los sujetos para el ejercici"
+    ]
+  ],
+  "otorgandose": [
+    [
+      "BOE-A-2026-25029",
+      "title2",
+      "art-18",
+      "Artículo 18. Procedimiento de declaración de equivalenc"
     ]
   ]
 };

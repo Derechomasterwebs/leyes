@@ -1,0 +1,7 @@
+# Artículo 52.
+
+Los órganos judiciales remitirán a las oficinas liquidadoras de su respectiva jurisdicción relación mensual de los fallos ejecutoriados o que tengan el carácter de sentencia firme por los que se transmitan o adjudiquen bienes o derechos de cualquier clase, excepto cantidades en metálico que constituyan precio de bienes, de servicios personales, de créditos o indemnizaciones.
+
+Los notarios están obligados a remitir a las oficinas liquidadoras del impuesto, dentro de la primera quincena de cada trimestre, relación o índice comprensivo de todos los documentos por ellos autorizados en el trimestre anterior, con excepción de los actos de última voluntad, reconocimiento de hijos y demás que determine el Reglamento. También están obligados a remitir, dentro del mismo plazo, relación de los documentos privados comprensivos de contratos sujetos al pago del impuesto que les hayan sido presentados para conocimiento o legitimación de firmas. Asimismo, consignarán en los documentos sujetos entre las advertencias legales y de forma expresa, el plazo dentro del cual están obligados los interesados a presentarlos a la liquidación, así como la afección de los bienes al pago del impuesto correspondiente a transmisiones que de ellos se hubiera realizado, y las responsabilidades en que incurran en el caso de no efectuar la presentación.
+
+Lo prevenido en este artículo se entiende sin perjuicio del deber general de colaboración establecido en la Ley General Tributaria.

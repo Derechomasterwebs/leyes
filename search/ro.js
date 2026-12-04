@@ -13,6 +13,30 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-1993-25359",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-62",
+      "Artículo 62. Exenciones."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-82",
+      "Artículo 82. Exenciones."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-105",
+      "Artículo 105. Exenciones."
     ]
   ],
   "rol": [
@@ -27,6 +51,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-127",
       "Artículo 127. Obligaciones de consignación de los hecho"
+    ],
+    [
+      "BOE-A-2015-11346",
+      "title2",
+      "art-3",
+      "Artículo 3. Trabajadores por cuenta ajena."
+    ],
+    [
+      "BOE-A-2015-11346",
+      "title2",
+      "art-4",
+      "Artículo 4. Trabajadores por cuenta propia."
     ]
   ],
   "rojo": [
@@ -91,6 +127,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title2",
+      "art-6",
+      "Artículo 6. Los símbolos de las Illes Balears."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title1",
+      "art-3",
+      "Artículo 3. Símbolos y capitalidad."
     ]
   ],
   "rotatoria": [
@@ -99,6 +147,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-210",
       "Artículo 210. La Comisión Mixta de Asuntos Económicos y"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title9",
+      "art-125",
+      "Artículo 125. Comisión Mixta de Economía y Hacienda."
     ]
   ],
   "robos": [
@@ -123,6 +177,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title10",
       "art-329",
       "Artículo 329. Comité de cooperación en materia de contr"
+    ],
+    [
+      "BOE-A-2015-3178",
+      "title2",
+      "art-6",
+      "Artículo 6. El Real Patronato de la Biblioteca Nacional"
     ]
   ],
   "robo": [
@@ -143,6 +203,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-5",
       "Artículo 5. Autorización de regreso."
+    ],
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-96",
+      "Artículo 96. Período impositivo y devengo."
     ]
   ],
   "rodio": [
@@ -177,6 +243,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-44",
       "Artículo 44. Importaciones de bienes destinados a organ"
+    ],
+    [
+      "BOE-A-2001-8436",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas a adoptar frente a accidentes, inci"
     ]
   ],
   "ropas": [
@@ -185,6 +257,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title9",
       "art-108",
       "Artículo 108. Concepto de bienes de inversión."
+    ],
+    [
+      "BOE-A-2000-323",
+      "title19",
+      "art-606",
+      "Artículo 606. Bienes inembargables del ejecutado."
     ]
   ],
   "ronda": [
@@ -225,6 +303,178 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title20",
       "art-434-ter",
       "Artículo 434 ter."
+    ]
+  ],
+  "rotulacion": [
+    [
+      "BOE-A-1986-21944",
+      "title3",
+      "art-75",
+      "Art. 75."
+    ]
+  ],
+  "robustos": [
+    [
+      "BOE-A-2024-22444",
+      "title6",
+      "art-14",
+      "Artículo 14. Sistemas alternativos de control."
+    ]
+  ],
+  "roca": [
+    [
+      "BOE-A-2001-14276",
+      "title5",
+      "art-40-bis",
+      "Artículo 40 bis. Definiciones."
+    ]
+  ],
+  "rotura": [
+    [
+      "BOE-A-2015-11724",
+      "title2",
+      "art-65",
+      "Artículo 65. Contenido de las ayudas asistenciales."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-45",
+      "Artículo 45. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2000-24019",
+      "title7",
+      "art-115",
+      "Artículo 115. Necesidad de autorización."
+    ]
+  ],
+  "rodaje": [
+    [
+      "BOE-A-2004-4214",
+      "title3",
+      "art-20",
+      "Artículo 20. Hecho imponible."
+    ]
+  ],
+  "rogado": [
+    [
+      "BOE-A-2004-4214",
+      "title4",
+      "art-82",
+      "Artículo 82. Exenciones."
+    ],
+    [
+      "BOE-A-2003-23186",
+      "title4",
+      "art-186",
+      "Artículo 186. Sanciones no pecuniarias por infracciones"
+    ]
+  ],
+  "rollos": [
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-59",
+      "Artículo 59. Conceptos y definiciones."
+    ]
+  ],
+  "rollo": [
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-59",
+      "Artículo 59. Conceptos y definiciones."
+    ]
+  ],
+  "rodillas": [
+    [
+      "BOE-A-1992-28741",
+      "title3",
+      "art-70",
+      "Artículo 70. Tipo impositivo."
+    ]
+  ],
+  "rosa": [
+    [
+      "BOE-A-2025-23895",
+      "title2",
+      "art-4",
+      "Artículo 4. Canon por utilización de las líneas ferrovi"
+    ],
+    [
+      "BOE-A-2025-23895",
+      "title4",
+      "art-9",
+      "Artículo 9. Determinación de las liquidaciones por subv"
+    ],
+    [
+      "BOE-A-2026-25162",
+      "title2",
+      "art-4",
+      "Artículo 4. Canon por utilización de las líneas ferrovi"
+    ],
+    [
+      "BOE-A-2026-25162",
+      "title4",
+      "art-10",
+      "Artículo 10. Determinación de las liquidaciones por sub"
+    ]
+  ],
+  "rodante": [
+    [
+      "BOE-A-2025-23895",
+      "title3",
+      "art-7",
+      "Artículo 7. Canon por utilización de otras instalacione"
+    ],
+    [
+      "BOE-A-2025-23896",
+      "title3",
+      "art-7",
+      "Artículo 7. Canon por utilización de otras instalacione"
+    ],
+    [
+      "BOE-A-2026-25162",
+      "title3",
+      "art-8",
+      "Artículo 8. Canon por utilización de otras instalacione"
+    ],
+    [
+      "BOE-A-2026-25163",
+      "title3",
+      "art-8",
+      "Artículo 8. Canon por utilización de otras instalacione"
+    ]
+  ],
+  "rogada": [
+    [
+      "BOE-A-2000-323",
+      "title6",
+      "art-216",
+      "Artículo 216. Principio de justicia rogada."
+    ]
+  ],
+  "robotica": [
+    [
+      "BOE-A-2026-24437",
+      "title1",
+      "art-2",
+      "Artículo 2. Líneas de investigación vinculadas a la sob"
+    ]
+  ],
+  "royalties": [
+    [
+      "BOE-A-2026-24437",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas para la constitución o participació"
+    ],
+    [
+      "BOE-A-2026-24437",
+      "title2",
+      "art-20",
+      "Artículo 20. Creación o participación en sociedades mer"
     ]
   ]
 };

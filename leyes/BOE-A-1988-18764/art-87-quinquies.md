@@ -1,0 +1,5 @@
+# Artículo 87 quinquies. Elaboración de guías en materia supervisora.
+
+1. La Comisión Nacional del Mercado de Valores podrá elaborar guías técnicas, dirigidas a las entidades y personas sometidas a su supervisión, indicando los criterios, prácticas o procedimientos que considera adecuados para el cumplimiento de la normativa de los mercados de valores. Dichas guías, que deberán hacerse públicas, podrán incluir los criterios que la propia Comisión Nacional del Mercado de Valores seguirá en el ejercicio de sus actividades de supervisión.
+
+2. A tal fin, la Comisión Nacional del Mercado de Valores podrá hacer suyas, y transmitir como tales, así como desarrollar las guías que, dirigidas a los sujetos sometidos a su supervisión, aprueben los organismos o comités internacionales activos, relativas a los criterios, prácticas o procedimientos convenientes para favorecer el mejor cumplimiento de las normas de ordenación y disciplina de los mercados de valores y la supervisión de su cumplimiento.

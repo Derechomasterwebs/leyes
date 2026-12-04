@@ -1,0 +1,13 @@
+# Artículo 93. Patrimonio histórico.
+
+1. Los bienes incorporados al patrimonio de las mutuas con anterioridad a 1 de enero de 1967 o durante el período comprendido entre esa fecha y el 31 de diciembre de 1975, siempre que en este último caso se trate de bienes que provengan del 20 por 100 del exceso de excedentes, así como los que procedan de recursos distintos de los que tengan su origen en las cuotas de Seguridad Social, constituyen el patrimonio histórico de las mutuas, cuya propiedad les corresponde en su calidad de asociación de empresarios, sin perjuicio de la tutela a que se refiere el artículo 98.1.
+
+Este patrimonio histórico se halla igualmente afectado estrictamente al fin social de la entidad, sin que de su dedicación al mismo puedan derivarse rendimientos o incrementos patrimoniales que, a su vez, constituyan gravamen para el patrimonio único de la Seguridad Social. Considerando la estricta afectación de este patrimonio a los fines de colaboración de las mutuas con la Seguridad Social, ni los bienes ni los rendimientos que, en su caso, produzcan pueden desviarse hacia la realización de actividades mercantiles.
+
+2. Sin perjuicio de lo establecido con carácter general en el apartado anterior, previa autorización del Ministerio de Empleo y Seguridad Social y en los términos y condiciones que se establezcan reglamentariamente, formarán parte del patrimonio histórico de las mutuas los ingresos a los que se refieren los apartados siguientes:
+
+a) Las mutuas que cuenten con bienes inmuebles integrantes de su patrimonio histórico, destinados a ubicar centros y servicios sanitarios o administrativos adscritos al desarrollo de las actividades propias de la colaboración con la Seguridad Social que tienen encomendada, podrán imputar en sus correspondientes cuentas de resultados un canon o coste de compensación por la utilización de tales inmuebles.
+
+b) Las mutuas que posean inmuebles vacíos que pertenezcan a su patrimonio histórico, que por las circunstancias concurrentes no puedan ser utilizados para la ubicación de centros y servicios sanitarios o administrativos para el desarrollo de actividades propias de la colaboración con la Seguridad Social y sean susceptibles de ser alquilados a terceros, podrán hacerlo a precios de mercado.
+
+c) Las mutuas podrán percibir de las empresas que contribuyan eficazmente a la reducción de las contingencias profesionales de la Seguridad Social parte de los incentivos contemplados en el artículo 97.2, previo acuerdo de las partes. Reglamentariamente se establecerá el límite máximo de participación de las mutuas en dichos incentivos.

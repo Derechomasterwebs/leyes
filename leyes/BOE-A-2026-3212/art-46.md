@@ -1,0 +1,5 @@
+# Artículo 46. Procedimiento de suspensión del suministro por impago a consumidores personas físicas en su vivienda habitual con potencia contratada igual o inferior a 10 kW.
+
+1. La suspensión del suministro de energía eléctrica por impago a consumidores personas físicas en su vivienda habitual con potencia contratada igual o inferior a 10 kW se regirá por lo dispuesto en el capítulo VI del Real Decreto 897/2017, de 6 de octubre, por el que se regula la figura del consumidor vulnerable, el bono social y otras medidas de protección para los consumidores domésticos de energía eléctrica.
+
+2. En el caso de que en un punto de suministro el consumidor tenga contratada su energía con varias comercializadoras, el distribuidor informará a las mismas de la solicitud de suspensión de suministro a la que se refiere el artículo 19.4 del Real Decreto 897/2017, de 6 de octubre, y comunicará la fecha a partir de la cual el suministro de electricidad será suspendido. Asimismo, en caso de que el consumidor hubiese suscrito un contrato de agregación, el distribuidor informará de lo anterior al agregador independiente correspondiente.

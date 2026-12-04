@@ -1,0 +1,3 @@
+# Artículo 90. Comunidades de usuarios de vertidos.
+
+Las entidades públicas, corporaciones o particulares que tengan necesidad de verter agua o productos residuales, podrán constituirse en comunidad para llevar a cabo el estudio, construcción, explotaciones y mejora de colectores, estaciones depuradoras y elementos comunes que les permitan efectuar el vertido en el lugar más idóneo y en las mejores condiciones técnicas y económicas, considerando la necesaria protección del entorno natural. El Organismo de cuenca podrá imponer justificadamente la constitución de esta clase de comunidades de usuarios.

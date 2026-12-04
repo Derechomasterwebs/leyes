@@ -1,0 +1,3 @@
+# Artículo 39
+
+Quien ostente la condición de miembro de un mercado secundario oficial vendrá obligado a ejecutar, por cuenta de sus clientes, las órdenes que reciba de los mismos para la negociación de valores en el correspondiente mercado. No obstante, podrá subordinar el cumplimiento de dicha obligación, tratándose de operaciones al cantado, a que se acredite por el ordenante la titularidad de los valores o a que el mismo haga entrega de los fondos destinados a pagar su importe. En las operaciones a plazo, podrá subordinar el cumplimiento de dicha obligación a la aportación por el ordenante de las garantías o coberturas que estime convenientes, que, como mínimo, habrán de ser las que, en su caso, se establezcan reglamentariamente.

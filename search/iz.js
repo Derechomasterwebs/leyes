@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["iz"] = {
       "art-6",
       "Artículo 6."
     ]
+  ],
+  "izquierda": [
+    [
+      "BOE-A-2007-4233",
+      "title2",
+      "art-6",
+      "Artículo 6. Los símbolos de las Illes Balears."
+    ]
   ]
 };

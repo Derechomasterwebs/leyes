@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
+Allow: /l/
 Allow: /llms.txt
 Disallow: /scripts/
 Disallow: /search/
@@ -7,6 +8,6 @@ Disallow: /leyes/*.md
 Disallow: /leyes/*/*.md
 Disallow: /leyes/*.js
 Disallow: /leyes/*/*.js
-Disallow: /*/completa
+Disallow: /l/*/completa
 
 Sitemap: /sitemap.xml

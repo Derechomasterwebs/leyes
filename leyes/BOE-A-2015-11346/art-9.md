@@ -1,0 +1,13 @@
+# Artículo 9. Bases de cotización.
+
+1. La cotización para todas las contingencias y situaciones protegidas en este Régimen Especial de la Seguridad Social de los Trabajadores del Mar se efectuará teniendo como base las remuneraciones efectivamente percibidas, computadas según las reglas establecidas para la cotización al Régimen General de la Seguridad Social y con sujeción a los límites absolutos, mínimo y máximo, y a los relativos de las bases mínimas y máximas aplicables a cada grupo de categorías profesionales, en los términos establecidos por la normativa reguladora, sin otras particularidades que las siguientes:
+
+a) Para la determinación de las bases de cotización para todas las contingencias y situaciones protegidas por este Régimen Especial, respecto de las personas trabajadoras incluidas en los grupos segundo y tercero de los grupos de cotización a que se refiere el artículo 10 de esta ley, se considerarán retribuciones efectivamente percibidas las determinadas anualmente por Orden del Ministerio de Empleo y Seguridad Social, a propuesta del Instituto Social de la Marina, oídas las organizaciones sindicales y empresariales representativas, las Cofradías de pescadores y las organizaciones de productores pesqueros.
+
+Esta determinación se efectuará por provincias, modalidades de pesca y categorías profesionales sobre la base de los valores medios de las remuneraciones percibidas en el año precedente y por el procedimiento que establezca el Ministerio de Empleo y Seguridad Social.
+
+b) Las bases de cotización determinadas conforme a lo dispuesto en el apartado anterior respecto de las personas trabajadoras incluidas en los grupos segundo y tercero a que se refiere el artículo 10, serán únicas. No obstante, dichas bases no podrán ser inferiores a las bases mínimas establecidas en cada ejercicio para las distintas categorías profesionales en el Régimen General de la Seguridad Social.
+
+c) En todo caso, para la determinación de las bases de cotización por contingencias comunes respecto de las empresas y personas trabajadoras incluidas en los grupos segundo y tercero de los grupos de cotización establecidos en el artículo 10, a las cantidades resultantes conforme a las normas establecidas en los párrafos precedentes del presente artículo, se aplicarán los coeficientes correctores establecidos en el artículo 11.
+
+2. Los empresarios del Régimen Especial de la Seguridad Social de los Trabajadores del Mar deberán comunicar a la Tesorería General de la Seguridad Social en cada periodo de liquidación, el importe de los conceptos retributivos abonados a sus personas trabajadoras, con independencia de su inclusión o no en la base de cotización a la Seguridad Social y aunque resulten de aplicación bases únicas.

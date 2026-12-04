@@ -1,0 +1,3 @@
+# Artículo 18. Patronato de la Fundación.
+
+El Patronato de la Fundación estará presidido por la persona titular del Ministerio de Ciencia, Innovación y Universidades e integrado por los representantes de la Administración General del Estado entre los que figurarán, al menos, los del Ministerio de Ciencia, Innovación y Universidades y del Ministerio para la Transformación Digital y de la Función Pública, los de la Generalitat de Catalunya que se establezcan en sus Estatutos y los de la Universidad Politécnica de Catalunya, de manera proporcional a su participación en la financiación, pudiendo formar parte del Patronato otras personas y entidades, públicas o privadas, que se acuerden en los respectivos Estatutos.

@@ -1,0 +1,3 @@
+# Artículo 11. Informe anual sobre remuneraciones de los miembros del consejo de administración y de la comisión de control de las cajas de ahorros que emitan valores admitidos a negociación en mercados oficiales de valores.
+
+Las cajas de ahorros que emitan valores admitidos a negociación en mercados oficiales de valores deberán elaborar un informe anual sobre remuneraciones de los miembros del consejo de administración y de la comisión de control que dará una información completa, clara y comprensible sobre la política de remuneraciones de la entidad, con el contenido y estructura prevista en el artículo 10 de esta orden, sin perjuicio de las adaptaciones indispensables que deban realizarse en atención a la naturaleza de estas entidades.

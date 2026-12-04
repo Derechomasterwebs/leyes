@@ -13,6 +13,18 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title10",
       "art-334",
       "Artículo 334. Estrategia Nacional de Contratación Públi"
+    ],
+    [
+      "BOE-A-2012-14301",
+      "title2",
+      "art-15",
+      "Artículo 15. Exenciones y reducciones."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title3",
+      "art-58",
+      "Artículo 58. Modificación de la cuantía de las tasas."
     ]
   ]
 };

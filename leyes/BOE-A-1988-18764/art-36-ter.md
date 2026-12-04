@@ -1,0 +1,7 @@
+# Artículo 36 ter. Liquidación de derechos u obligaciones de contenido económico asociados a los valores.
+
+1. La entidad emisora comunicará con antelación suficiente a la sociedad rectora de los mercados secundarios oficiales en los que, a su solicitud, estén admitidos a negociación sus valores, así como al depositario central de valores encargado del registro de los mismos, los derechos u obligaciones de contenido económico que los valores generen tan pronto se haya adoptado el acuerdo correspondiente.
+
+2. Teniendo en cuenta las normas aplicables a la contratación, compensación, liquidación y registro de las operaciones sobre los valores admitidos a negociación en dichos mercados, estas comunicaciones deberán especificar las fechas relevantes para el reconocimiento, ejercicio, cumplimiento y pago de los correspondientes derechos y obligaciones.
+
+3. Sin perjuicio de lo anterior, los beneficios, derechos u obligaciones inherentes a la titularidad de acciones y de valores equivalentes a acciones serán de cuenta y provecho del adquirente desde la fecha de la compra en el correspondiente mercado secundario oficial, mientras que lo serán desde la fecha de liquidación de la correspondiente operación de compra en el caso de los valores de renta fija y demás valores no equivalentes a acciones. En caso de retrasos u otras incidencias en el proceso de liquidación, podrán realizarse los ajustes oportunos sobre la liquidación de dichos derechos u obligaciones.

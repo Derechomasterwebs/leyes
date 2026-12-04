@@ -1,0 +1,3 @@
+# Artículo 51. Sindicatura de Greuges.
+
+El Parlamento, mediante ley, creará la institución de la Sindicatura de Greuges para la defensa de las libertades y de los derechos fundamentales de los ciudadanos, así como para supervisar e investigar las actividades de la Administración de la Comunidad Autónoma de las Illes Balears. El Síndico será elegido por el Parlamento, por la mayoría favorable de las tres quintas partes de los Diputados de la Cámara. El Síndico actuará como Alto Comisionado del Parlamento y le rendirá cuentas de su actividad. El Síndico coordinará su actuación con el Defensor del Pueblo.

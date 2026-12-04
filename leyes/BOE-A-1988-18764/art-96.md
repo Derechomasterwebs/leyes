@@ -1,0 +1,3 @@
+# Artículo 96
+
+El ejercicio de la potestad sancionadora a que se refiere la presente Ley será independiente de la eventual concurrencia de delitos o faltas de naturaleza penal. No obstante, cuando se esté tramitando un proceso penal por los mismos hechos o por otros cuya separación de los sancionables con arreglo a esta Ley sea racionalmente imposible, el procedimiento quedará suspendido respecto de los mismos hasta que recaiga pronunciamiento firme de la autoridad judicial. Reanudado el expediente, en su caso, la resolución que se dicte deberá respetar la apreciación de los hechos que contenga dicho pronunciamiento.

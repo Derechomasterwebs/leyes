@@ -1,0 +1,5 @@
+# Artículo 77. Consejo Audiovisual de las Illes Balears.
+
+El Consejo Audiovisual de las Illes Balears se configura como una entidad pública independiente, cuya misión es velar en los medios de comunicación social de titularidad pública por el cumplimiento de los principios rectores del modelo audiovisual, concretamente: promover las condiciones para garantizar la información veraz, objetiva y neutral, y promover la sociedad de la información; garantizar el acceso de los grupos políticos y sociales representativos a los medios de comunicación social; fomentar el pluralismo lingüístico en los medios de comunicación; que se cumplan los principios que inspiran el modelo lingüístico del Estatuto de Autonomía de las Illes Balears; garantizar y favorecer el acceso de las personas con discapacidad auditiva o visual a los medios de comunicación social y a las nuevas tecnologías.
+
+Los miembros del Consejo Audiovisual son nombrados por el Parlamento de las Illes Balears mediante el voto favorable de las tres quintas partes de sus miembros. La composición y las funciones concretas serán desarrolladas por una ley del Parlamento.

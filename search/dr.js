@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-21",
       "Artículo 21. Ampliación o modificación de puertos."
+    ],
+    [
+      "BOE-A-1992-28741",
+      "title2",
+      "art-51",
+      "Artículo 51. Exenciones."
     ]
   ],
   "drogas": [
@@ -65,6 +71,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title4",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title6",
+      "art-71",
+      "Artículo 71. Competencias exclusivas."
     ]
   ],
   "drenaje": [
@@ -87,6 +99,14 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title7",
       "art-243",
       "Artículo 243. Recepción y plazo de garantía."
+    ]
+  ],
+  "dramaticas": [
+    [
+      "BOE-A-2015-11724",
+      "title3",
+      "art-249-quater",
+      "Artículo 249 quater. Compatibilidad de la pensión de ju"
     ]
   ]
 };
