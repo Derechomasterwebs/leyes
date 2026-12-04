@@ -134,73 +134,98 @@ def procesar_norma(meta_remota: dict, prev_local: dict | None, fecha_hoy: str, h
         })
         return registro
 
+    articulos_previos = core.leer_articulos_norma_md(carpeta_norma)
+    indice_previo = core.leer_js_global(carpeta_norma / "indice.js", {})
+    archivos_previos = {
+        art["id"]: Path(art.get("archivo", "")).stem
+        for art in indice_previo.get("articulos", [])
+        if isinstance(art, dict) and art.get("id") and art.get("archivo")
+    } if isinstance(indice_previo, dict) else {}
+
     indice_articulos: list[dict] = []
+    articulos_por_bloque: dict[str, list[tuple[str, str]]] = {}
     modificados = 0
     con_historial = 0
     detalles_cambios: list[dict] = []
 
-    for art in articulos:
-        nombre_md = f"{art['slug']}.md"
-        ruta_md = carpeta_norma / nombre_md
-        cambio, tiene_hist = core.guardar_articulo_md(
-            ruta_md=ruta_md,
-            nuevo_md=art["markdown"],
-            entradas_hist_xml=art["historial_md"],
-            fecha_hoy=fecha_hoy,
-            nota_mod=art["notaMod"],
-        )
-        if cambio:
-            modificados += 1
-            if len(detalles_cambios) < 25:
-                detalles_cambios.append({
-                    "slug": art["slug"],
-                    "titulo": art["titulo"],
-                    "nota": art["notaMod"],
-                    "derogado": art["derogado"],
-                })
-        if tiene_hist:
-            con_historial += 1
+    for bloque in core.agrupar_articulos_por_titulo(articulos):
+        entradas_bloque: list[tuple[str, str]] = []
+        for art in bloque["articulos"]:
+            slug = art["slug"]
+            contenido, cambio, tiene_hist = core.construir_contenido_articulo_md(
+                articulos_previos.get(slug, ""),
+                art["markdown"],
+                art["historial_md"],
+                fecha_hoy,
+                art["notaMod"],
+            )
+            entradas_bloque.append((slug, contenido))
+            if cambio:
+                modificados += 1
+                if len(detalles_cambios) < 25:
+                    detalles_cambios.append({
+                        "slug": slug,
+                        "titulo": art["titulo"],
+                        "nota": art["notaMod"],
+                        "derogado": art["derogado"],
+                    })
+            if tiene_hist:
+                con_historial += 1
 
-        indice_articulos.append({
-            "id": art["slug"],
-            "titulo": art["titulo"],
-            "archivo": f"leyes/{id_boe}/{nombre_md}",
-            "historial": tiene_hist,
-            "libro": art["libro"],
-            "tituloNorma": art["tituloNorma"],
-            "capitulo": art["capitulo"],
-            "seccion": art["seccion"],
-            "derogado": art["derogado"],
-        })
+            indice_articulos.append({
+                "id": slug,
+                "titulo": art["titulo"],
+                "archivo": f"leyes/{id_boe}/{bloque['slug']}.md",
+                "historial": tiene_hist,
+                "libro": art["libro"],
+                "tituloNorma": art["tituloNorma"],
+                "capitulo": art["capitulo"],
+                "seccion": art["seccion"],
+                "derogado": art["derogado"],
+            })
+        articulos_por_bloque[bloque["slug"]] = entradas_bloque
 
-    slugs_actuales = {a["slug"] for a in articulos}
-    for ruta_md in sorted(carpeta_norma.glob("*.md")):
-        slug = ruta_md.stem
+    slugs_actuales = {art["slug"] for art in articulos}
+    indice_previo_por_slug = {
+        art["id"]: art
+        for art in indice_previo.get("articulos", [])
+        if isinstance(art, dict) and art.get("id")
+    } if isinstance(indice_previo, dict) else {}
+    for slug, contenido in sorted(articulos_previos.items()):
         if slug in slugs_actuales:
             continue
-        contenido = ruta_md.read_text(encoding="utf-8")
+
         vigente = contenido.split(core.MARCADOR_HISTORIAL, 1)[0].strip()
         primera_linea = vigente.splitlines()[0].strip() if vigente else f"# {slug}"
         if not core.PATRON_DEROGADO.search(vigente):
             nuevo_md = f"{primera_linea}\n\n(Derogado / suprimido del texto consolidado BOE)"
-            _, tiene_hist = core.guardar_articulo_md(
-                ruta_md, nuevo_md, [], fecha_hoy, "Suprimido del texto consolidado BOE"
+            contenido, cambio, tiene_hist = core.construir_contenido_articulo_md(
+                contenido, nuevo_md, [], fecha_hoy, "Suprimido del texto consolidado BOE"
             )
-            modificados += 1
+            if cambio:
+                modificados += 1
         else:
             tiene_hist = core.MARCADOR_HISTORIAL in contenido
 
+        art_previo = indice_previo_por_slug.get(slug, {})
+        bloque_previo = archivos_previos.get(slug, "")
+        if bloque_previo not in articulos_por_bloque:
+            bloque_previo = "title1"
+        articulos_por_bloque.setdefault(bloque_previo, []).append((slug, contenido))
         indice_articulos.append({
             "id": slug,
             "titulo": primera_linea.lstrip("#").strip(),
-            "archivo": f"leyes/{id_boe}/{ruta_md.name}",
+            "archivo": f"leyes/{id_boe}/{bloque_previo}.md",
             "historial": tiene_hist,
-            "libro": "",
-            "tituloNorma": "",
-            "capitulo": "",
-            "seccion": "",
+            "libro": art_previo.get("libro", ""),
+            "tituloNorma": art_previo.get("tituloNorma", ""),
+            "capitulo": art_previo.get("capitulo", ""),
+            "seccion": art_previo.get("seccion", ""),
             "derogado": True,
         })
+
+    for slug_bloque, entradas_bloque in articulos_por_bloque.items():
+        core.guardar_bloque_title_md(carpeta_norma / f"{slug_bloque}.md", entradas_bloque)
 
     indice_norma = {
         "idBoe": id_boe,
