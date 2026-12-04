@@ -1,0 +1,612 @@
+// Fragmento de índice invertido (je).
+window.BOE_SEARCH_SHARDS = window.BOE_SEARCH_SHARDS || {};
+window.BOE_SEARCH_SHARDS["je"] = {
+  "jefe": [
+    [
+      "BOE-A-1992-26146",
+      "title4",
+      "art-101",
+      "Artículo 101. Cuerpos de Marina Civil."
+    ],
+    [
+      "BOE-A-2015-11430",
+      "title2",
+      "art-10",
+      "Artículo 10. Trabajo en común y contrato de grupo."
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title4",
+      "art-96",
+      "Artículo 96. El Fiscal o la Fiscal Superior de Cataluña"
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title15",
+      "art-218",
+      "Artículo 218. Iniciación del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title15",
+      "art-254",
+      "Artículo 254. Infracciones y sanciones en el orden soci"
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title16",
+      "art-261",
+      "Artículo 261. Organización funcional de las Oficinas de"
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title16",
+      "art-262",
+      "Artículo 262. Personal."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title14",
+      "art-335",
+      "Artículo 335."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title14",
+      "art-348-bis",
+      "Artículo 348 bis."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title14",
+      "art-352",
+      "Artículo 352."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title15",
+      "art-392",
+      "Artículo 392"
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title16",
+      "art-423",
+      "Artículo 423."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title20",
+      "art-434-ter",
+      "Artículo 434 ter."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title36",
+      "art-560",
+      "Artículo 560."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title40",
+      "art-615",
+      "Artículo 615."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title40",
+      "art-622",
+      "Artículo 622."
+    ]
+  ],
+  "jerarquia": [
+    [
+      "BOE-A-2015-11430",
+      "title2",
+      "art-3",
+      "Artículo 3. Fuentes de la relación laboral."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title1",
+      "art-19",
+      "Artículo 19. Régimen de los órganos colegiados de la Ad"
+    ],
+    [
+      "BOE-A-2004-3453",
+      "title4",
+      "art-75",
+      "Artículo 75. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title5",
+      "art-88",
+      "Artículo 88. Excepciones a la autorización de trabajo."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title20",
+      "art-435",
+      "Artículo 435."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title20",
+      "art-439-sexies",
+      "Artículo 439 sexies."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title22",
+      "art-476",
+      "Artículo 476."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title22",
+      "art-477",
+      "Artículo 477."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title22",
+      "art-478",
+      "Artículo 478."
+    ],
+    [
+      "BOE-A-2015-11719",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ]
+  ],
+  "jerarquica": [
+    [
+      "BOE-A-2015-10566",
+      "title1",
+      "art-5",
+      "Artículo 5. Órganos administrativos."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title1",
+      "art-7",
+      "Artículo 7. Órganos consultivos."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title1",
+      "art-15",
+      "Artículo 15. Régimen."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title1",
+      "art-20",
+      "Artículo 20. Requisitos para constituir órganos colegia"
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title2",
+      "art-60",
+      "Artículo 60. Ordenación jerárquica de los órganos minis"
+    ],
+    [
+      "BOE-A-2004-3453",
+      "title5",
+      "art-85-quater",
+      "Artículo 85 quáter. Separación del depositario."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title20",
+      "art-439",
+      "Artículo 439."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title21",
+      "art-452",
+      "Artículo 452."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title21",
+      "art-463",
+      "Artículo 463."
+    ],
+    [
+      "BOE-A-2015-11719",
+      "title4",
+      "art-37",
+      "Artículo 37. Materias objeto de negociación."
+    ]
+  ],
+  "jerarquicamente": [
+    [
+      "BOE-A-2015-10566",
+      "title1",
+      "art-6",
+      "Artículo 6. Instrucciones y órdenes de servicio."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title1",
+      "art-8",
+      "Artículo 8. Competencia."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title1",
+      "art-9",
+      "Artículo 9. Delegación de competencias."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title1",
+      "art-10",
+      "Artículo 10. Avocación."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title1",
+      "art-14",
+      "Artículo 14. Decisiones sobre competencia."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title1",
+      "art-23",
+      "Artículo 23. Abstención."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title2",
+      "art-58",
+      "Artículo 58. Organización interna de los Ministerios."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title2",
+      "art-60",
+      "Artículo 60. Ordenación jerárquica de los órganos minis"
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title2",
+      "art-68",
+      "Artículo 68. Reglas generales sobre los servicios comun"
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title2",
+      "art-70",
+      "Artículo 70. Los Directores Insulares de la Administrac"
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title21",
+      "art-463",
+      "Artículo 463."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title22",
+      "art-480",
+      "Artículo 480."
+    ]
+  ],
+  "jerarquico": [
+    [
+      "BOE-A-2015-10566",
+      "title1",
+      "art-8",
+      "Artículo 8. Competencia."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title2",
+      "art-73",
+      "Artículo 73. Competencias de los Delegados del Gobierno"
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title1",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title14",
+      "art-350",
+      "Artículo 350."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title16",
+      "art-418",
+      "Artículo 418."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title16",
+      "art-419",
+      "Artículo 419."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title21",
+      "art-451",
+      "Artículo 451."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title21",
+      "art-463",
+      "Artículo 463."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title21",
+      "art-464",
+      "Artículo 464."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title22",
+      "art-477",
+      "Artículo 477."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title25",
+      "art-497",
+      "Artículo 497."
+    ]
+  ],
+  "jefatura": [
+    [
+      "BOE-A-2015-10566",
+      "title1",
+      "art-9",
+      "Artículo 9. Delegación de competencias."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title2",
+      "art-56",
+      "Artículo 56. Elementos organizativos básicos."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title2",
+      "art-63",
+      "Artículo 63. Los Subsecretarios."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title2",
+      "art-73",
+      "Artículo 73. Competencias de los Delegados del Gobierno"
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title4",
+      "art-49",
+      "Artículo 49. Prórroga de estancia de corta duración sin"
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title8",
+      "art-130",
+      "Artículo 130. Procedimiento."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title15",
+      "art-254",
+      "Artículo 254. Infracciones y sanciones en el orden soci"
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title20",
+      "art-439",
+      "Artículo 439."
+    ],
+    [
+      "BOE-A-2015-11719",
+      "title4",
+      "art-41",
+      "Artículo 41. Garantías de la función representativa del"
+    ]
+  ],
+  "jefes": [
+    [
+      "BOE-A-2015-10566",
+      "title2",
+      "art-56",
+      "Artículo 56. Elementos organizativos básicos."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title2",
+      "art-60",
+      "Artículo 60. Ordenación jerárquica de los órganos minis"
+    ],
+    [
+      "BOE-A-2014-12326",
+      "title2",
+      "art-10",
+      "Artículo 10. Plenos poderes."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title10",
+      "art-334",
+      "Artículo 334. Estrategia Nacional de Contratación Públi"
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title3",
+      "art-47",
+      "Artículo 47. Importaciones de bienes efectuadas en el m"
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title15",
+      "art-218",
+      "Artículo 218. Iniciación del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title25",
+      "art-495",
+      "Artículo 495."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title25",
+      "art-497",
+      "Artículo 497."
+    ]
+  ],
+  "jerarquicos": [
+    [
+      "BOE-A-2015-10566",
+      "title2",
+      "art-60",
+      "Artículo 60. Ordenación jerárquica de los órganos minis"
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title16",
+      "art-419",
+      "Artículo 419."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title20",
+      "art-436",
+      "Artículo 436."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title21",
+      "art-452",
+      "Artículo 452."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title21",
+      "art-468",
+      "Artículo 468."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title22",
+      "art-476",
+      "Artículo 476."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title22",
+      "art-477",
+      "Artículo 477."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title22",
+      "art-478",
+      "Artículo 478."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title25",
+      "art-497",
+      "Artículo 497."
+    ]
+  ],
+  "jefa": [
+    [
+      "BOE-A-2006-13087",
+      "title4",
+      "art-96",
+      "Artículo 96. El Fiscal o la Fiscal Superior de Cataluña"
+    ]
+  ],
+  "jergas": [
+    [
+      "BOE-A-2002-24252",
+      "title2",
+      "art-10-bis",
+      "Artículo 10 bis. Información que debe facilitarse a los"
+    ]
+  ],
+  "jerarquizada": [
+    [
+      "BOE-A-2017-12902",
+      "title2",
+      "art-35",
+      "Artículo 35. Contenido mínimo del contrato."
+    ]
+  ],
+  "jeep": [
+    [
+      "BOE-A-1992-28740",
+      "title9",
+      "art-95",
+      "Artículo 95. Limitaciones del derecho a deducir."
+    ]
+  ],
+  "jefaturas": [
+    [
+      "BOE-A-2024-24099",
+      "title15",
+      "art-254",
+      "Artículo 254. Infracciones y sanciones en el orden soci"
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title20",
+      "art-436",
+      "Artículo 436."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title22",
+      "art-476",
+      "Artículo 476."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title22",
+      "art-477",
+      "Artículo 477."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title22",
+      "art-478",
+      "Artículo 478."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title40",
+      "art-622",
+      "Artículo 622."
+    ]
+  ]
+};

@@ -1,0 +1,5 @@
+# Artículo 10. Requisitos sanitarios.
+
+Cuando así lo determine el Ministerio del Interior, de acuerdo con los Ministerios de Sanidad, Derechos Sociales, Consumo y Agenda 2030 y de Inclusión, Seguridad Social y Migraciones, las personas que pretendan entrar en territorio español deberán presentar en los pasos fronterizos un certificado sanitario expedido en el país de procedencia por los servicios médicos que designe la oficina consular española, o someterse a su llegada, en la frontera, a un reconocimiento médico por parte de los servicios sanitarios españoles competentes, para acreditar que no padecen ninguna de las enfermedades que pueden tener repercusiones de salud pública graves de conformidad con lo dispuesto en el Reglamento Sanitario Internacional de 2005, así como en los compromisos internacionales sobre la materia suscritos por España, sin perjuicio de lo que se disponga, al efecto, por el Derecho de la Unión Europea.
+
+Los reconocimientos médicos se realizarán en todo caso de acuerdo con lo establecido en el Reglamento Sanitario Internacional de 2005.

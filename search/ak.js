@@ -1,0 +1,12 @@
+// Fragmento de índice invertido (ak).
+window.BOE_SEARCH_SHARDS = window.BOE_SEARCH_SHARDS || {};
+window.BOE_SEARCH_SHARDS["ak"] = {
+  "akrotiri": [
+    [
+      "BOE-A-1992-28740",
+      "title1",
+      "art-3",
+      "Artículo 3. Territorialidad."
+    ]
+  ]
+};

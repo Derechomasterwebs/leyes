@@ -1,0 +1,272 @@
+// Índice de artículos de BOE-A-2013-12385.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2013-12385"] = {
+  "idBoe": "BOE-A-2013-12385",
+  "titulo": "Orden HAP/2194/2013, de 22 de noviembre, por la que se regulan los procedimientos y las condiciones generales para la presentación de determinadas autoliquidaciones y declaraciones informativas de naturaleza tributaria.",
+  "rango": "Orden",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20131122",
+  "fechaPublicacion": "20131126",
+  "fechaActualizacionBoe": "20261203T093600Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/o/2013/11/22/hap2194",
+  "actualizadoLocal": "2026-12-04",
+  "proximaVigenciaBoe": "",
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto y ámbito de aplicación de la Orden.",
+      "archivo": "leyes/BOE-A-2013-12385/art-1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Formas de presentación de las autoliquidaciones.",
+      "archivo": "leyes/BOE-A-2013-12385/art-2.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Autoliquidaciones de presentación electrónica obligatoria por Internet.",
+      "archivo": "leyes/BOE-A-2013-12385/art-3.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Presentación de las autoliquidaciones obtenidas en papel impreso del servicio de impresión de la Agencia Estatal de Administración Tributaria.",
+      "archivo": "leyes/BOE-A-2013-12385/art-4.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Presentación de las declaraciones del modelo 100 obtenidas en papel impreso a través del programa de ayuda.",
+      "archivo": "leyes/BOE-A-2013-12385/art-5.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": true
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Habilitación y condiciones generales para la presentación electrónica por Internet de las autoliquidaciones.",
+      "archivo": "leyes/BOE-A-2013-12385/art-6.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-7",
+      "titulo": "Artículo 7. Procedimiento general para la presentación electrónica por Internet de las autoliquidaciones con resultado a ingresar, cuando el pago no se realice mediante domiciliación bancaria.",
+      "archivo": "leyes/BOE-A-2013-12385/art-7.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-8",
+      "titulo": "Artículo 8. Procedimiento para la presentación electrónica de autoliquidaciones con resultado a ingresar cuando el pago se realice mediante domiciliación bancaria.",
+      "archivo": "leyes/BOE-A-2013-12385/art-8.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-9",
+      "titulo": "Artículo 9. Procedimiento para la presentación electrónica de autoliquidaciones con resultado a ingresar, con solicitud de aplazamiento o fraccionamiento, compensación o con reconocimiento de deuda.",
+      "archivo": "leyes/BOE-A-2013-12385/art-9.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-10",
+      "titulo": "Artículo 10. Procedimiento para la presentación electrónica de autoliquidaciones con resultado a ingresar, con solicitud de pago mediante entrega de bienes del Patrimonio Histórico Español.",
+      "archivo": "leyes/BOE-A-2013-12385/art-10.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-11",
+      "titulo": "Artículo 11. Procedimiento para la presentación electrónica de autoliquidaciones con resultado a devolver, a compensar o negativas.",
+      "archivo": "leyes/BOE-A-2013-12385/art-11.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-12",
+      "titulo": "Artículo 12. Formas de presentación de las declaraciones informativas.",
+      "archivo": "leyes/BOE-A-2013-12385/art-12.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-13",
+      "titulo": "Artículo 13. Declaraciones informativas de presentación electrónica obligatoria por Internet.",
+      "archivo": "leyes/BOE-A-2013-12385/art-13.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-14",
+      "titulo": "Artículo 14. Presentación de las declaraciones informativas por mensaje SMS.",
+      "archivo": "leyes/BOE-A-2013-12385/art-14.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": true
+    },
+    {
+      "id": "art-15",
+      "titulo": "Artículo 15. Presentación de las declaraciones informativas en soporte directamente legible por ordenador.",
+      "archivo": "leyes/BOE-A-2013-12385/art-15.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": true
+    },
+    {
+      "id": "art-16",
+      "titulo": "Artículo 16. Habilitación y condiciones generales para la presentación electrónica por Internet de las declaraciones informativas.",
+      "archivo": "leyes/BOE-A-2013-12385/art-16.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-17",
+      "titulo": "Artículo 17. Procedimiento para la presentación electrónica por Internet de las declaraciones informativas.",
+      "archivo": "leyes/BOE-A-2013-12385/art-17.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-18",
+      "titulo": "Artículo 18. Procedimiento para la presentación electrónica por Internet de documentación complementaria a las autoliquidaciones, declaraciones informativas, declaraciones censales, comunicaciones y solicitudes de devolución.",
+      "archivo": "leyes/BOE-A-2013-12385/art-18.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-19",
+      "titulo": "Artículo 19. Formas de presentación de las declaraciones censales, comunicaciones y solicitudes de devolución.",
+      "archivo": "leyes/BOE-A-2013-12385/art-19.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-20",
+      "titulo": "Artículo 20. Habilitación y condiciones generales para la presentación electrónica por Internet de las declaraciones censales, comunicaciones y solicitudes de devolución.",
+      "archivo": "leyes/BOE-A-2013-12385/art-20.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-21",
+      "titulo": "Artículo 21. Procedimiento para la presentación electrónica por Internet de las declaraciones censales, comunicaciones y solicitudes de devolución.",
+      "archivo": "leyes/BOE-A-2013-12385/art-21.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-22",
+      "titulo": "Artículo 22. Presentación de comunicaciones en papel impreso obtenido del servicio de impresión de la Agencia Estatal de Administración Tributaria.",
+      "archivo": "leyes/BOE-A-2013-12385/art-22.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-23",
+      "titulo": "Artículo 23. Solicitud de rectificación de la declaración del Impuesto sobre la Renta de las Personas Físicas.",
+      "archivo": "leyes/BOE-A-2013-12385/art-23.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false
+    }
+  ]
+};

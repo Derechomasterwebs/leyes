@@ -1,0 +1,272 @@
+// Índice de artículos de BOE-A-1982-13818.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-1982-13818"] = {
+  "idBoe": "BOE-A-1982-13818",
+  "titulo": "Ley 18/1982, de 26 de mayo, sobre régimen fiscal de agrupaciones y uniones temporales de Empresas y de las Sociedades de desarrollo industrial regional.",
+  "rango": "Ley",
+  "ambito": "Estatal",
+  "fechaDisposicion": "19820526",
+  "fechaPublicacion": "19820609",
+  "fechaActualizacionBoe": "20261203T132915Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/l/1982/05/26/18",
+  "actualizadoLocal": "2026-12-04",
+  "proximaVigenciaBoe": "",
+  "articulos": [
+    {
+      "id": "articulo-primero-regimen-juridico",
+      "titulo": "Artículo primero. Régimen jurídico",
+      "archivo": "leyes/BOE-A-1982-13818/articulo-primero-regimen-juridico.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "TITULO I — Normas generales",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "articulo-segundo-vigilancia",
+      "titulo": "Artículo segundo. Vigilancia",
+      "archivo": "leyes/BOE-A-1982-13818/articulo-segundo-vigilancia.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "TITULO I — Normas generales",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "articulo-tercero-aplicacion-del-regimen",
+      "titulo": "Artículo tercero. Aplicación del régimen",
+      "archivo": "leyes/BOE-A-1982-13818/articulo-tercero-aplicacion-del-regimen.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "TITULO I — Normas generales",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "articulo-cuarto-concepto",
+      "titulo": "Artículo cuarto. Concepto",
+      "archivo": "leyes/BOE-A-1982-13818/articulo-cuarto-concepto.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "TITULO II — De las Agrupaciones de Empresas",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": true
+    },
+    {
+      "id": "articulo-quinto-requisitos",
+      "titulo": "Artículo quinto. Requisitos",
+      "archivo": "leyes/BOE-A-1982-13818/articulo-quinto-requisitos.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "TITULO II — De las Agrupaciones de Empresas",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": true
+    },
+    {
+      "id": "articulo-sexto-regimen-fiscal-de-las-agrupaciones-de-empresa",
+      "titulo": "Artículo sexto. Régimen fiscal de las Agrupaciones de Empresas",
+      "archivo": "leyes/BOE-A-1982-13818/articulo-sexto-regimen-fiscal-de-las-agrupaciones-de-empresa.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "TITULO II — De las Agrupaciones de Empresas",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": true
+    },
+    {
+      "id": "articulo-septimo-concepto",
+      "titulo": "Artículo séptimo. Concepto",
+      "archivo": "leyes/BOE-A-1982-13818/articulo-septimo-concepto.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TITULO III — De las Uniones Temporales de Empresas",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "articulo-octavo-requisitos",
+      "titulo": "Artículo octavo. Requisitos",
+      "archivo": "leyes/BOE-A-1982-13818/articulo-octavo-requisitos.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "TITULO III — De las Uniones Temporales de Empresas",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "articulo-noveno-responsabilidad-frente-a-la-administracion-t",
+      "titulo": "Artículo noveno. Responsabilidad frente a la Administración Tributaria",
+      "archivo": "leyes/BOE-A-1982-13818/articulo-noveno-responsabilidad-frente-a-la-administracion-t.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TITULO III — De las Uniones Temporales de Empresas",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "articulo-diez-regimen-fiscal-de-las-uniones-temporales-de-em",
+      "titulo": "Artículo diez. Régimen fiscal de las Uniones Temporales de Empresas",
+      "archivo": "leyes/BOE-A-1982-13818/articulo-diez-regimen-fiscal-de-las-uniones-temporales-de-em.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "TITULO III — De las Uniones Temporales de Empresas",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "articulo-once-licencia-fiscal-del-impuesto-industrial",
+      "titulo": "Artículo once. Licencia Fiscal del Impuesto Industrial",
+      "archivo": "leyes/BOE-A-1982-13818/articulo-once-licencia-fiscal-del-impuesto-industrial.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "TITULO IV — Normas fiscales comunes a las Agrupaciones de Empresas y Uniones Temporales de Empresas",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "articulo-doce-empresas-miembros-residentes-en-el-extranjero",
+      "titulo": "Artículo doce. Empresas miembros residentes en el extranjero",
+      "archivo": "leyes/BOE-A-1982-13818/articulo-doce-empresas-miembros-residentes-en-el-extranjero.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "TITULO IV — Normas fiscales comunes a las Agrupaciones de Empresas y Uniones Temporales de Empresas",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": true
+    },
+    {
+      "id": "articulo-trece-uniones-que-operan-en-el-extranjero",
+      "titulo": "Artículo trece. Uniones que operan en el extranjero",
+      "archivo": "leyes/BOE-A-1982-13818/articulo-trece-uniones-que-operan-en-el-extranjero.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "TITULO IV — Normas fiscales comunes a las Agrupaciones de Empresas y Uniones Temporales de Empresas",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": true
+    },
+    {
+      "id": "articulo-catorce-empresas-miembros-espanolas-que-operan-en-u",
+      "titulo": "Artículo catorce. Empresas miembros españolas que operan en Uniones Temporales extranjeras",
+      "archivo": "leyes/BOE-A-1982-13818/articulo-catorce-empresas-miembros-espanolas-que-operan-en-u.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "TITULO IV — Normas fiscales comunes a las Agrupaciones de Empresas y Uniones Temporales de Empresas",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": true
+    },
+    {
+      "id": "articulo-quince-retencion-por-pago-de-rendimientos-entre-la-",
+      "titulo": "Artículo quince. Retención por pago de rendimientos entre la Unión y las Empresas miembros",
+      "archivo": "leyes/BOE-A-1982-13818/articulo-quince-retencion-por-pago-de-rendimientos-entre-la-.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "TITULO IV — Normas fiscales comunes a las Agrupaciones de Empresas y Uniones Temporales de Empresas",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": true
+    },
+    {
+      "id": "articulo-dieciseis-obligacion-de-declarar",
+      "titulo": "Artículo dieciséis. Obligación de declarar",
+      "archivo": "leyes/BOE-A-1982-13818/articulo-dieciseis-obligacion-de-declarar.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "TITULO IV — Normas fiscales comunes a las Agrupaciones de Empresas y Uniones Temporales de Empresas",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": true
+    },
+    {
+      "id": "articulo-diecisiete-periodo-de-liquidacion",
+      "titulo": "Articulo diecisiete. Período de liquidación",
+      "archivo": "leyes/BOE-A-1982-13818/articulo-diecisiete-periodo-de-liquidacion.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "TITULO IV — Normas fiscales comunes a las Agrupaciones de Empresas y Uniones Temporales de Empresas",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": true
+    },
+    {
+      "id": "articulo-dieciocho-revision-del-regimen-tributario",
+      "titulo": "Artículo dieciocho. Revisión del régimen tributario",
+      "archivo": "leyes/BOE-A-1982-13818/articulo-dieciocho-revision-del-regimen-tributario.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "TITULO IV — Normas fiscales comunes a las Agrupaciones de Empresas y Uniones Temporales de Empresas",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": true
+    },
+    {
+      "id": "articulo-diecinueve-cesion-de-unidades-de-obra",
+      "titulo": "Artículo diecinueve. Cesión de Unidades de Obra",
+      "archivo": "leyes/BOE-A-1982-13818/articulo-diecinueve-cesion-de-unidades-de-obra.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "TITULO V — De la cesión de Unidades de Obras",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": true
+    },
+    {
+      "id": "articulo-veinte",
+      "titulo": "Artículo veinte",
+      "archivo": "leyes/BOE-A-1982-13818/articulo-veinte.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TITULO VI — De las Sociedades de desarrollo industrial regional",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "articulo-veintiuno",
+      "titulo": "Artículo veintiuno",
+      "archivo": "leyes/BOE-A-1982-13818/articulo-veintiuno.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TITULO VI — De las Sociedades de desarrollo industrial regional",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "articulo-veintidos",
+      "titulo": "Artículo veintidós",
+      "archivo": "leyes/BOE-A-1982-13818/articulo-veintidos.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "TITULO VI — De las Sociedades de desarrollo industrial regional",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": true
+    },
+    {
+      "id": "articulo-veintitres",
+      "titulo": "Artículo veintitrés",
+      "archivo": "leyes/BOE-A-1982-13818/articulo-veintitres.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TITULO VI — De las Sociedades de desarrollo industrial regional",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false
+    }
+  ]
+};

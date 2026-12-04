@@ -1,0 +1,1138 @@
+// Fragmento de índice invertido (bu).
+window.BOE_SEARCH_SHARDS = window.BOE_SEARCH_SHARDS || {};
+window.BOE_SEARCH_SHARDS["bu"] = {
+  "buques": [
+    [
+      "BOE-A-1992-26146",
+      "title1",
+      "art-2",
+      "Artículo 2. Puertos marítimos: Concepto."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title1",
+      "art-3",
+      "Artículo 3. Puertos comerciales."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title1",
+      "art-6",
+      "Artículo 6. Marina mercante."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title1",
+      "art-8",
+      "Artículo 8. Flota civil y plataformas fijas."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title1",
+      "art-9",
+      "Artículo 9. Empresas navieras."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title3",
+      "art-73",
+      "Artículo 73. Consignatario de buques."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title4",
+      "art-75",
+      "Artículo 75. Registro de buques y Empresas navieras."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title4",
+      "art-76",
+      "Artículo 76. Abanderamiento de buques."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title4",
+      "art-77",
+      "Artículo 77. Dotaciones de los buques."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title4",
+      "art-78",
+      "Artículo 78. Responsabilidad civil."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title4",
+      "art-79",
+      "Artículo 79. Importación y exportación de buques."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title4",
+      "art-80",
+      "Artículo 80. Régimen de la navegación interior."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title4",
+      "art-81",
+      "Artículo 81. Navegación de cabotaje."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title4",
+      "art-82",
+      "Artículo 82. Navegación exterior y extranacional."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title4",
+      "art-85",
+      "Artículo 85. Obligaciones de información y consulta."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title4",
+      "art-86",
+      "Artículo 86. Competencias del Ministerio de Obras Públi"
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title4",
+      "art-88",
+      "Artículo 88. Capitanía Marítima. Funciones."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title4",
+      "art-90",
+      "Artículo 90. Objeto de la Sociedad estatal."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title4",
+      "art-102",
+      "Artículo 102. Definición y régimen de gestión."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title4",
+      "art-105",
+      "Artículo 105. Ambito y régimen de exigencia."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title5",
+      "art-106",
+      "Artículo 106. Reglamento de servicio y policía."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title5",
+      "art-107",
+      "Artículo 107. Hundimiento de buques."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title5",
+      "art-108",
+      "Artículo 108. Operaciones de desguace."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title5",
+      "art-109",
+      "Artículo 109. Protección de la navegación libre."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title5",
+      "art-110",
+      "Artículo 110. Situación de peligro a bordo."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title5",
+      "art-111",
+      "Artículo 111. Prevención de actividades ilícitas y tráf"
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title5",
+      "art-112",
+      "Artículo 112. Medidas de garantía de la navegación marí"
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title5",
+      "art-114",
+      "Artículo 114. Infracciones leves."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title5",
+      "art-115",
+      "Artículo 115. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title5",
+      "art-116",
+      "Artículo 116. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title5",
+      "art-118",
+      "Artículo 118. Responsables."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title5",
+      "art-120",
+      "Artículo 120. Multas y sanciones accesorias."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title5",
+      "art-123",
+      "Artículo 123. Competencia."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title5",
+      "art-125",
+      "Artículo 125. Procedimiento."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title5",
+      "art-127",
+      "Artículo 127. Obligaciones de consignación de los hecho"
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title5",
+      "art-128",
+      "Artículo 128. Retención de buques."
+    ],
+    [
+      "BOE-A-2011-11264",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-12-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 12/19"
+    ],
+    [
+      "BOE-A-2023-2027",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title2",
+      "art-18",
+      "Artículo 18. Concepto de importación de bienes."
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title2",
+      "art-19",
+      "Artículo 19. Operaciones asimiladas a las importaciones"
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title3",
+      "art-20",
+      "Artículo 20. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title3",
+      "art-21",
+      "Artículo 21. Exenciones en las exportaciones de bienes."
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title3",
+      "art-22",
+      "Artículo 22. Exenciones en las operaciones asimiladas a"
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title3",
+      "art-27",
+      "Artículo 27. Importaciones de bienes cuya entrega en el"
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title3",
+      "art-59",
+      "Artículo 59. Importaciones de productos de la pesca."
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title3",
+      "art-66",
+      "Artículo 66. Exenciones en las importaciones de bienes "
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title4",
+      "art-70",
+      "Artículo 70. Lugar de realización de las prestaciones d"
+    ],
+    [
+      "BOE-A-2019-4717",
+      "title1",
+      "art-7",
+      "Artículo 7. Costes compensables, cálculo y límites."
+    ],
+    [
+      "BOE-A-2020-6473",
+      "title1",
+      "art-6",
+      "Artículo 6. Costes compensables, cálculo y límites."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title2",
+      "art-1",
+      "Artículo 1. Entrada por pasos fronterizos."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title2",
+      "art-7",
+      "Artículo 7. Exigencia de visado."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title5",
+      "art-74",
+      "Artículo 74. Requisitos."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title2",
+      "art-23",
+      "Artículo 23."
+    ]
+  ],
+  "buque": [
+    [
+      "BOE-A-1992-26146",
+      "title1",
+      "art-8",
+      "Artículo 8. Flota civil y plataformas fijas."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title2",
+      "art-37",
+      "Artículo 37. Funciones."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title3",
+      "art-73",
+      "Artículo 73. Consignatario de buques."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title4",
+      "art-76",
+      "Artículo 76. Abanderamiento de buques."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title4",
+      "art-77",
+      "Artículo 77. Dotaciones de los buques."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title4",
+      "art-79",
+      "Artículo 79. Importación y exportación de buques."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title4",
+      "art-86",
+      "Artículo 86. Competencias del Ministerio de Obras Públi"
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title4",
+      "art-104",
+      "Artículo 104. Responsabilidad."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title5",
+      "art-107",
+      "Artículo 107. Hundimiento de buques."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title5",
+      "art-109",
+      "Artículo 109. Protección de la navegación libre."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title5",
+      "art-114",
+      "Artículo 114. Infracciones leves."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title5",
+      "art-115",
+      "Artículo 115. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title5",
+      "art-116",
+      "Artículo 116. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title5",
+      "art-118",
+      "Artículo 118. Responsables."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title5",
+      "art-120",
+      "Artículo 120. Multas y sanciones accesorias."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title5",
+      "art-121",
+      "Artículo 121. Medidas no sancionadoras."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title5",
+      "art-128",
+      "Artículo 128. Retención de buques."
+    ],
+    [
+      "BOE-A-2015-11430",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-11264",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-12-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 12/19"
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title3",
+      "art-22",
+      "Artículo 22. Exenciones en las operaciones asimiladas a"
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title4",
+      "art-68",
+      "Artículo 68. Lugar de realización de las entregas de bi"
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title4",
+      "art-70",
+      "Artículo 70. Lugar de realización de las prestaciones d"
+    ],
+    [
+      "BOE-A-2019-4717",
+      "title1",
+      "art-7",
+      "Artículo 7. Costes compensables, cálculo y límites."
+    ],
+    [
+      "BOE-A-2020-6473",
+      "title1",
+      "art-6",
+      "Artículo 6. Costes compensables, cálculo y límites."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title2",
+      "art-1",
+      "Artículo 1. Entrada por pasos fronterizos."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title2",
+      "art-7",
+      "Artículo 7. Exigencia de visado."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title3",
+      "art-31",
+      "Artículo 31. Visados expedidos en las fronteras exterio"
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title2",
+      "art-23",
+      "Artículo 23."
+    ]
+  ],
+  "buen": [
+    [
+      "BOE-A-1992-26146",
+      "title2",
+      "art-44",
+      "Artículo 44. Consejo de Navegación y Puerto."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title5",
+      "art-110",
+      "Artículo 110. Situación de peligro a bordo."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title5",
+      "art-128",
+      "Artículo 128. Retención de buques."
+    ],
+    [
+      "BOE-A-2015-11430",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title1",
+      "art-6",
+      "Artículo 6. Instrucciones y órdenes de servicio."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title2",
+      "art-66",
+      "Artículo 66. Los Directores generales."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title3",
+      "art-112",
+      "Artículo 112. Principios rectores."
+    ],
+    [
+      "BOE-A-2002-24252",
+      "title2",
+      "art-16",
+      "Artículo 16. Inversiones de los fondos de pensiones."
+    ],
+    [
+      "BOE-A-2002-24252",
+      "title2",
+      "art-55",
+      "Artículo 55. Comisión Promotora y de Seguimiento de los"
+    ],
+    [
+      "BOE-A-2002-24252",
+      "title2",
+      "art-60",
+      "Artículo 60. Régimen de inversiones de los fondos de pe"
+    ],
+    [
+      "BOE-A-2004-3453",
+      "title7",
+      "art-104",
+      "Artículo 104. Procedimiento para velar por el adecuado "
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title3",
+      "art-88",
+      "Artículo 88. Solvencia técnica en los contratos de obra"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title6",
+      "art-140",
+      "Artículo 140. Presentación de la documentación acredita"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title6",
+      "art-154",
+      "Artículo 154. Anuncio de formalización de los contratos"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title7",
+      "art-243",
+      "Artículo 243. Recepción y plazo de garantía."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title7",
+      "art-258",
+      "Artículo 258. Obligaciones del concesionario."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title7",
+      "art-272",
+      "Artículo 272. Incorporación a títulos negociables de lo"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title7",
+      "art-274",
+      "Artículo 274. Derechos del acreedor hipotecario."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title7",
+      "art-283",
+      "Artículo 283. Destino de las obras a la extinción de la"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title7",
+      "art-288",
+      "Artículo 288. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title7",
+      "art-312",
+      "Artículo 312. Especialidades de los contratos de servic"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title11",
+      "art-346",
+      "Artículo 346. Registro de Contratos del Sector Público."
+    ],
+    [
+      "BOE-A-2009-7352",
+      "title4",
+      "art-26",
+      "Artículo 26. Emisión."
+    ],
+    [
+      "BOE-A-2009-7352",
+      "title4",
+      "art-27",
+      "Artículo 27. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-4717",
+      "title1",
+      "art-6",
+      "Artículo 6. Reglas relativas al origen y transformación"
+    ],
+    [
+      "BOE-A-2020-6473",
+      "title1",
+      "art-5",
+      "Artículo 5. Reglas relativas al origen y transformación"
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title8",
+      "art-152",
+      "Artículo 152."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title8",
+      "art-160",
+      "Artículo 160."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title8",
+      "art-175",
+      "Artículo 175."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title11",
+      "art-269",
+      "Artículo 269."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title21",
+      "art-454",
+      "Artículo 454."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title21",
+      "art-467",
+      "Artículo 467."
+    ]
+  ],
+  "busqueda": [
+    [
+      "BOE-A-1992-26146",
+      "title4",
+      "art-87",
+      "Artículo 87. Del servicio público de salvamento."
+    ],
+    [
+      "BOE-A-2003-23102",
+      "title1",
+      "art-4-bis",
+      "Artículo 4 bis. Estrategia Española de Activación para "
+    ],
+    [
+      "BOE-A-2003-23102",
+      "title3",
+      "art-19-septies",
+      "Artículo 19 septies. Itinerario individual y personaliz"
+    ],
+    [
+      "BOE-A-2003-23102",
+      "title4",
+      "art-21-2",
+      "Artículo 21. bis. Agencias de colocación."
+    ],
+    [
+      "BOE-A-2013-12630",
+      "title1",
+      "art-3",
+      "Artículo 3. Acceso a la información del Registro Públic"
+    ],
+    [
+      "BOE-A-2015-11430",
+      "title2",
+      "art-51",
+      "Artículo 51. Despido colectivo."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title3",
+      "art-43",
+      "Artículo 43. Visados para la búsqueda de empleo."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title3",
+      "art-44",
+      "Artículo 44. Visados para la búsqueda de empleo dirigid"
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title3",
+      "art-45",
+      "Artículo 45. Visados para la búsqueda de empleo en dete"
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title3",
+      "art-47",
+      "Artículo 47. Enumeración de las situaciones."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title5",
+      "art-73",
+      "Artículo 73. Autorización inicial de residencia tempora"
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title7",
+      "art-114",
+      "Artículo 114. Figuras de la gestión colectiva de contra"
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title7",
+      "art-115",
+      "Artículo 115. Previsión anual de la gestión colectiva d"
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title8",
+      "art-132",
+      "Artículo 132. Prórroga de la autorización de residencia"
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title12",
+      "art-190",
+      "Artículo 190. De la situación de estancia de larga dura"
+    ]
+  ],
+  "buscan": [
+    [
+      "BOE-A-2003-23102",
+      "title4",
+      "art-20",
+      "Artículo 20. Concepto."
+    ]
+  ],
+  "buenas": [
+    [
+      "BOE-A-2021-15781",
+      "title7",
+      "art-28",
+      "Artículo 28. Procedimiento de seguimiento de los título"
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title3",
+      "art-112",
+      "Artículo 112. Principios rectores."
+    ],
+    [
+      "BOE-A-2004-3453",
+      "title4",
+      "art-69",
+      "Artículo 69. Principios generales de las inversiones."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title10",
+      "art-332",
+      "Artículo 332. Oficina Independiente de Regulación y Sup"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title10",
+      "art-334",
+      "Artículo 334. Estrategia Nacional de Contratación Públi"
+    ]
+  ],
+  "buena": [
+    [
+      "BOE-A-2015-11430",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-11430",
+      "title2",
+      "art-5",
+      "Artículo 5. Deberes laborales."
+    ],
+    [
+      "BOE-A-2015-11430",
+      "title2",
+      "art-20",
+      "Artículo 20. Dirección y control de la actividad labora"
+    ],
+    [
+      "BOE-A-2015-11430",
+      "title2",
+      "art-40",
+      "Artículo 40. Movilidad geográfica."
+    ],
+    [
+      "BOE-A-2015-11430",
+      "title2",
+      "art-41",
+      "Artículo 41. Modificaciones sustanciales de condiciones"
+    ],
+    [
+      "BOE-A-2015-11430",
+      "title2",
+      "art-44",
+      "Artículo 44. La sucesión de empresa."
+    ],
+    [
+      "BOE-A-2015-11430",
+      "title2",
+      "art-47",
+      "Artículo 47. Reducción de jornada o suspensión del cont"
+    ],
+    [
+      "BOE-A-2015-11430",
+      "title2",
+      "art-51",
+      "Artículo 51. Despido colectivo."
+    ],
+    [
+      "BOE-A-2015-11430",
+      "title2",
+      "art-54",
+      "Artículo 54. Despido disciplinario."
+    ],
+    [
+      "BOE-A-2015-11430",
+      "title4",
+      "art-89",
+      "Artículo 89. Tramitación."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2011-11264",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-12-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 12/19"
+    ],
+    [
+      "BOE-A-1982-20824",
+      "title2",
+      "art-28-bis",
+      "Artículo 28 bis."
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title2",
+      "art-30",
+      "Artículo 30. Derechos de acceso a los servicios público"
+    ],
+    [
+      "BOE-A-2002-24252",
+      "title2",
+      "art-28",
+      "Artículo 28. Aptitud y honorabilidad."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title2",
+      "art-34",
+      "Artículo 34. Libertad de pactos."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title3",
+      "art-88",
+      "Artículo 88. Solvencia técnica en los contratos de obra"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title6",
+      "art-145",
+      "Artículo 145. Requisitos y clases de criterios de adjud"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title7",
+      "art-279",
+      "Artículo 279. Causas de resolución."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title7",
+      "art-287",
+      "Artículo 287. Ejecución del contrato de concesión de se"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title7",
+      "art-312",
+      "Artículo 312. Especialidades de los contratos de servic"
+    ],
+    [
+      "BOE-A-2009-7352",
+      "title3",
+      "art-4",
+      "Artículo 4. La hipoteca."
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title3",
+      "art-47",
+      "Artículo 47. Importaciones de bienes efectuadas en el m"
+    ],
+    [
+      "BOE-A-1982-17235",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title15",
+      "art-244",
+      "Artículo 244. Contenido y efectos de la resolución del "
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title15",
+      "art-252",
+      "Artículo 252. Resolución del procedimiento para la impo"
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title8",
+      "art-165",
+      "Artículo 165."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title8",
+      "art-167",
+      "Artículo 167."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title8",
+      "art-168",
+      "Artículo 168."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title11",
+      "art-268",
+      "Artículo 268."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title32",
+      "art-542",
+      "Artículo 542."
+    ],
+    [
+      "BOE-A-2015-11719",
+      "title4",
+      "art-33",
+      "Artículo 33. Negociación colectiva."
+    ],
+    [
+      "BOE-A-2015-11719",
+      "title4",
+      "art-34",
+      "Artículo 34. Mesas de Negociación."
+    ],
+    [
+      "BOE-A-2015-11719",
+      "title4",
+      "art-53",
+      "Artículo 53. Principios éticos."
+    ]
+  ],
+  "bueno": [
+    [
+      "BOE-A-2015-10566",
+      "title1",
+      "art-18",
+      "Artículo 18. Actas."
+    ]
+  ],
+  "bulto": [
+    [
+      "BOE-A-2011-11264",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-12-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 12/19"
+    ]
+  ],
+  "buceo": [
+    [
+      "BOE-A-2006-13087",
+      "title5",
+      "art-119",
+      "Artículo 119. Caza, pesca, actividades marítimas y orde"
+    ],
+    [
+      "BOE-A-1982-17235",
+      "title4",
+      "art-49",
+      "Artículo 49."
+    ]
+  ],
+  "bursatil": [
+    [
+      "BOE-A-2004-3453",
+      "title4",
+      "art-70",
+      "Artículo 70. Inversiones aptas de los fondos de pension"
+    ],
+    [
+      "BOE-A-2004-3453",
+      "title4",
+      "art-72",
+      "Artículo 72. Criterios de diversificación, dispersión y"
+    ]
+  ],
+  "busquen": [
+    [
+      "BOE-A-2017-12902",
+      "title6",
+      "art-202",
+      "Artículo 202. Condiciones especiales de ejecución del c"
+    ]
+  ],
+  "buscador": [
+    [
+      "BOE-A-2017-12902",
+      "title11",
+      "art-344",
+      "Artículo 344. Publicidad."
+    ]
+  ],
+  "busingen": [
+    [
+      "BOE-A-1992-28740",
+      "title1",
+      "art-3",
+      "Artículo 3. Territorialidad."
+    ]
+  ],
+  "butano": [
+    [
+      "BOE-A-1992-28740",
+      "title3",
+      "art-65",
+      "Artículo 65. Importaciones de bienes que se vinculen al"
+    ]
+  ],
+  "bulbos": [
+    [
+      "BOE-A-1992-28740",
+      "title8",
+      "art-91",
+      "Artículo 91. Tipos impositivos reducidos."
+    ]
+  ],
+  "bultos": [
+    [
+      "BOE-A-2019-4717",
+      "title1",
+      "art-6",
+      "Artículo 6. Reglas relativas al origen y transformación"
+    ],
+    [
+      "BOE-A-2020-6473",
+      "title1",
+      "art-5",
+      "Artículo 5. Reglas relativas al origen y transformación"
+    ]
+  ],
+  "buenos": [
+    [
+      "BOE-A-1985-12666",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ]
+  ]
+};

@@ -1,0 +1,92 @@
+// Fragmento de índice invertido (dr).
+window.BOE_SEARCH_SHARDS = window.BOE_SEARCH_SHARDS || {};
+window.BOE_SEARCH_SHARDS["dr"] = {
+  "dragado": [
+    [
+      "BOE-A-1992-26146",
+      "title2",
+      "art-21",
+      "Artículo 21. Ampliación o modificación de puertos."
+    ]
+  ],
+  "drogas": [
+    [
+      "BOE-A-1992-26146",
+      "title5",
+      "art-114",
+      "Artículo 114. Infracciones leves."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title5",
+      "art-115",
+      "Artículo 115. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title5",
+      "art-116",
+      "Artículo 116. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-11264",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-12-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 12/19"
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title2",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title5",
+      "art-65",
+      "Artículo 65."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title5",
+      "art-88",
+      "Artículo 88."
+    ]
+  ],
+  "dramaticos": [
+    [
+      "BOE-A-1983-6317",
+      "title3",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1982-17235",
+      "title4",
+      "art-49",
+      "Artículo 49."
+    ]
+  ],
+  "drenaje": [
+    [
+      "BOE-A-2017-12902",
+      "title1",
+      "art-19",
+      "Artículo 19. Delimitación general."
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title8",
+      "art-91",
+      "Artículo 91. Tipos impositivos reducidos."
+    ]
+  ],
+  "dragados": [
+    [
+      "BOE-A-2017-12902",
+      "title7",
+      "art-243",
+      "Artículo 243. Recepción y plazo de garantía."
+    ]
+  ]
+};

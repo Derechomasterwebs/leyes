@@ -1,0 +1,312 @@
+// Fragmento de índice invertido (gl).
+window.BOE_SEARCH_SHARDS = window.BOE_SEARCH_SHARDS || {};
+window.BOE_SEARCH_SHARDS["gl"] = {
+  "globalmente": [
+    [
+      "BOE-A-1992-26146",
+      "title1",
+      "art-3",
+      "Artículo 3. Puertos comerciales."
+    ],
+    [
+      "BOE-A-2021-15781",
+      "title2",
+      "art-10",
+      "Artículo 10. Procedimientos de reconocimiento y transfe"
+    ],
+    [
+      "BOE-A-2015-11430",
+      "title3",
+      "art-63",
+      "Artículo 63. Comités de empresa."
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title9",
+      "art-99",
+      "Artículo 99. Ejercicio del derecho a la deducción."
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title9",
+      "art-105",
+      "Artículo 105. Procedimiento de la prorrata general."
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title9",
+      "art-112",
+      "Artículo 112. Regularización de las deducciones de las "
+    ],
+    [
+      "BOE-A-2015-11719",
+      "title4",
+      "art-21",
+      "Artículo 21. Determinación de las cuantías y de los inc"
+    ]
+  ],
+  "globales": [
+    [
+      "BOE-A-1992-26146",
+      "title2",
+      "art-40",
+      "Artículo 40. Consejo de Administración: Incompatibilida"
+    ],
+    [
+      "BOE-A-2021-15781",
+      "title6",
+      "art-21",
+      "Artículo 21. Estructuras curriculares específicas y de "
+    ],
+    [
+      "BOE-A-2004-3453",
+      "title3",
+      "art-23",
+      "Artículo 23. Revisión del plan de pensiones."
+    ],
+    [
+      "BOE-A-2004-3453",
+      "title4",
+      "art-74",
+      "Artículo 74. Condiciones generales de las operaciones."
+    ],
+    [
+      "BOE-A-2004-3453",
+      "title5",
+      "art-84",
+      "Artículo 84. Retribuciones de las entidades gestoras y "
+    ],
+    [
+      "BOE-A-2015-11719",
+      "title4",
+      "art-21",
+      "Artículo 21. Determinación de las cuantías y de los inc"
+    ]
+  ],
+  "global": [
+    [
+      "BOE-A-1992-26146",
+      "title4",
+      "art-96",
+      "Artículo 96. Régimen presupuestario."
+    ],
+    [
+      "BOE-A-2021-15781",
+      "title4",
+      "art-16",
+      "Artículo 16. Objetivos y organización de las enseñanzas"
+    ],
+    [
+      "BOE-A-2015-11430",
+      "title3",
+      "art-75",
+      "Artículo 75. Votación para delegados y comités de empre"
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title3",
+      "art-87",
+      "Artículo 87. Transformaciones de las entidades integran"
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title3",
+      "art-94",
+      "Artículo 94. Fusión de organismos públicos estatales."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title3",
+      "art-97",
+      "Artículo 97. Liquidación y extinción de organismos públ"
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title3",
+      "art-108-sexies",
+      "Artículo 108 sexies. Régimen presupuestario, de contabi"
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title3",
+      "art-127",
+      "Artículo 127. Disolución del consorcio."
+    ],
+    [
+      "BOE-A-2002-24252",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios básicos de los planes de pension"
+    ],
+    [
+      "BOE-A-2004-3453",
+      "title3",
+      "art-24",
+      "Artículo 24. Terminación de los planes de pensiones."
+    ],
+    [
+      "BOE-A-2004-3453",
+      "title5",
+      "art-81-ter",
+      "Artículo 81 ter. Control de la política de inversiones "
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title2",
+      "art-32",
+      "Artículo 32. Encargos de los poderes adjudicadores a me"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title3",
+      "art-87",
+      "Artículo 87. Acreditación de la solvencia económica y f"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title4",
+      "art-101",
+      "Artículo 101. Valor estimado."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title6",
+      "art-204",
+      "Artículo 204. Modificaciones previstas en el pliego de "
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title6",
+      "art-205",
+      "Artículo 205. Modificaciones no previstas en el pliego "
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title7",
+      "art-242",
+      "Artículo 242. Modificación del contrato de obras."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title7",
+      "art-280",
+      "Artículo 280. Efectos de la resolución."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title10",
+      "art-332",
+      "Artículo 332. Oficina Independiente de Regulación y Sup"
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title3",
+      "art-35",
+      "Artículo 35. Importaciones de bienes en régimen de viaj"
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title3",
+      "art-36",
+      "Artículo 36. Importaciones de pequeños envíos."
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title3",
+      "art-48",
+      "Artículo 48. Importaciones de bienes con fines de promo"
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title7",
+      "art-88",
+      "Artículo 88. Repercusión del impuesto."
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title9",
+      "art-106",
+      "Artículo 106. La prorrata especial."
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title9",
+      "art-119",
+      "Artículo 119. Régimen especial de devoluciones a empres"
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title10",
+      "art-137",
+      "Artículo 137. La base imponible."
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title10",
+      "art-163-3",
+      "Artículo 163 noniesdecies. Obligaciones formales."
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title10",
+      "art-163-6",
+      "Artículo 163 duovicies. Obligaciones formales."
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title10",
+      "art-163-9",
+      "Artículo 163 septvicies. Obligaciones formales."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title5",
+      "art-62",
+      "Artículo 62. Medios económicos a acreditar para la obte"
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title8",
+      "art-127",
+      "Artículo 127. Requisitos específicos."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title8",
+      "art-131",
+      "Artículo 131. Autorización de trabajo del titular de un"
+    ],
+    [
+      "BOE-A-2013-12385",
+      "title1",
+      "art-17",
+      "Artículo 17. Procedimiento para la presentación electró"
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title14",
+      "art-326",
+      "Artículo 326."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title22",
+      "art-479",
+      "Artículo 479."
+    ],
+    [
+      "BOE-A-2015-11719",
+      "title4",
+      "art-36",
+      "Artículo 36. Mesas Generales de Negociación."
+    ]
+  ],
+  "globalidad": [
+    [
+      "BOE-A-2021-15781",
+      "title6",
+      "art-21",
+      "Artículo 21. Estructuras curriculares específicas y de "
+    ]
+  ]
+};

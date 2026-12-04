@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Allow: /llms.txt
+Disallow: /scripts/
+Disallow: /search/
+Disallow: /leyes/*.md
+Disallow: /leyes/*/*.md
+Disallow: /leyes/*.js
+Disallow: /leyes/*/*.js
+Disallow: /*/completa
+
+Sitemap: /sitemap.xml

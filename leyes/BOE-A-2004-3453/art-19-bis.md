@@ -1,0 +1,9 @@
+# Artículo 19 bis. Tratamiento del superávit y del déficit.
+
+1. La base técnica del plan de pensiones deberá establecer el destino o aplicación de los excedentes generados por las desviaciones positivas registradas entre las hipótesis utilizadas en el mismo y la experiencia real obtenida, así como su posible incidencia en la cuantía de las aportaciones futuras, las prestaciones y los derechos consolidados. Podrán destinarse dichos excedentes, entre otros, a reducir las contribuciones presentes y futuras del promotor, a amortizar déficits originados por desviaciones de hipótesis actuariales, a incrementar el margen de solvencia, a aumentar las prestaciones o a aumentar los derechos consolidados. En cuanto al tratamiento del déficit podrán adoptarse las siguientes medidas: aplicación, en su caso, de la parte del margen de solvencia que exceda sobre el mínimo legal exigido, reducción de prestaciones o establecimiento de costes suplementarios en los plazos indicados en el apartado siguiente.
+
+2. La comisión de control del plan de pensiones de empleo acordará anualmente la aplicación de excedentes o el tratamiento del déficit que se pongan de manifiesto en el plan de pensiones, conforme a las previsiones contenidas en la base técnica del plan.
+
+3. En el caso de la existencia de déficit en el plan de pensiones, el mismo deberá amortizarse mediante aportaciones constantes o decrecientes del promotor del plan de pensiones en un período de tiempo no superior a 5 años. Dicho período podrá ser ampliado hasta un máximo de 10 años, previa autorización de la Dirección General de Seguros y Fondos de Pensiones.
+
+Una vez establecido el plan de amortización del déficit éste deberá irse adaptando a las posibles modificaciones que se produzcan en el mismo como consecuencia de las condiciones reales del plan de pensiones, no pudiendo extenderse el período de amortización, en ningún caso, por encima del plazo establecido inicialmente.

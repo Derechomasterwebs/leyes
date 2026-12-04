@@ -1,0 +1,73 @@
+# Artículo 50. Trámites preceptivos para la suscripción de convenios y sus efectos.
+
+1. Sin perjuicio de las especialidades que la legislación autonómica pueda prever, será necesario que el convenio se acompañe de una memoria justificativa donde se analice su necesidad y oportunidad, su impacto económico, el carácter no contractual de la actividad en cuestión, así como el cumplimiento de lo previsto en esta Ley.
+
+2. Los convenios que suscriba la Administración General del Estado o sus organismos públicos y entidades de derecho público vinculados o dependientes se acompañarán además de:
+
+a) El informe de su servicio jurídico, que deberá emitirse en un plazo máximo de siete días hábiles desde su solicitud, transcurridos los cuales se continuará la tramitación. En todo caso, dicho informe deberá emitirse e incorporarse al expediente antes de proceder al perfeccionamiento del convenio. No será necesario solicitar este informe cuando el convenio se ajuste a un modelo normalizado informado previamente por el servicio jurídico que corresponda.
+
+b) Cualquier otro informe preceptivo que establezca la normativa aplicable, que deberá emitirse en un plazo máximo de siete días hábiles desde su solicitud, transcurridos los cuales se continuará la tramitación. En cualquier caso, deberán emitirse e incorporarse al expediente todos los informes preceptivos antes de proceder al perfeccionamiento del convenio.
+
+c) La autorización previa del Ministerio de Hacienda y Función Pública para su firma, modificación, prórroga y resolución por mutuo acuerdo entre las partes, que deberá emitirse en un plazo máximo de siete días hábiles desde la solicitud, transcurridos los cuales se continuará la tramitación. En todo caso dicha autorización deberá emitirse e incorporarse al expediente antes de proceder al perfeccionamiento del convenio.
+
+Cuando el convenio a suscribir esté excepcionado de la autorización a la que se refiere el párrafo anterior, también lo estará del informe del Ministerio de Política Territorial.
+
+No obstante, en todo caso, será preceptivo el informe del Ministerio de Política Territorial, respecto de los convenios que se suscriban entre la Administración General del Estado y sus organismos públicos y entidades de derecho público vinculados o dependientes, con las Comunidades Autónomas o con Entidades Locales o con sus organismos públicos y entidades de derecho público vinculados o dependientes, en los casos siguientes:
+
+1. Convenios cuyo objeto sea la cesión o adquisición de la titularidad de infraestructuras por la Administración General del Estado.
+
+2. Convenios que tengan por objeto la creación de consorcios previstos en el artículo 123 de esta ley.
+
+d) Cuando los convenios plurianuales suscritos entre Administraciones Públicas incluyan aportaciones de fondos por parte del Estado para financiar actuaciones a ejecutar exclusivamente por parte de otra Administración Pública y el Estado asuma, en el ámbito de sus competencias, los compromisos frente a terceros, la aportación del Estado de anualidades futuras estará condicionada a la existencia de crédito en los correspondientes presupuestos.
+
+e) Los convenios interadministrativos suscritos con las Comunidades Autónomas serán remitidos al Senado por el Ministerio de Política Territorial.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2022-01-01 — en vigor desde 2021-01-01 | redacción BOE-A-2020-17340 | Se modifica el apartado 2 por la disposición final 2.2 del Real Decreto-ley 36/2020, de 30 de diciembre. Ref. BOE-A-2020-17340#df-2)
+
+# Artículo 50. Trámites preceptivos para la suscripción de convenios y sus efectos.
+
+1. Sin perjuicio de las especialidades que la legislación autonómica pueda prever, será necesario que el convenio se acompañe de una memoria justificativa donde se analice su necesidad y oportunidad, su impacto económico, el carácter no contractual de la actividad en cuestión, así como el cumplimiento de lo previsto en esta Ley.
+
+2. Los convenios que suscriba la Administración General del Estado o sus organismos públicos y entidades de derecho público vinculados o dependientes se acompañarán además de:
+
+a) El informe de su servicio jurídico, que deberá emitirse en un plazo máximo de siete días hábiles desde su solicitud, transcurridos los cuales se continuará la tramitación. En todo caso, dicho informe deberá emitirse e incorporarse al expediente antes de proceder al perfeccionamiento del convenio. No será necesario solicitar este informe cuando el convenio se ajuste a un modelo normalizado informado previamente por el servicio jurídico que corresponda.
+
+b) Cualquier otro informe preceptivo que establezca la normativa aplicable, que deberá emitirse en un plazo máximo de siete días hábiles desde su solicitud, transcurridos los cuales se continuará la tramitación. En cualquier caso deberán emitirse e incorporarse al expediente todos los informes preceptivos antes de proceder al perfeccionamiento del convenio.
+
+c) La autorización previa del Ministerio de Hacienda para su firma, modificación, prórroga y resolución por mutuo acuerdo entre las partes, que se entenderá otorgada si en el plazo de siete días hábiles desde su solicitud no ha sido emitida.
+
+Cuando el convenio a suscribir esté excepcionado de la autorización a la que se refiere el párrafo anterior, también lo estará del informe del Ministerio de Política Territorial y Función Pública.
+
+No obstante, en todo caso, será preceptivo el informe del Ministerio de Política Territorial y Función Pública, respecto de los convenios que se suscriban entre la Administración General del Estado y sus organismos públicos y entidades de derecho público vinculados o dependientes, con las Comunidades Autónomas o con Entidades Locales o con sus organismos públicos y entidades de derecho público vinculados o dependientes, en los casos siguientes:
+
+1. Convenios cuyo objeto sea la cesión o adquisición de la titularidad de infraestructuras por la Administración General del Estado.
+
+2. Convenios que tengan por objeto la creación de consorcios previstos en el artículo 123 de esta ley.
+
+d) Cuando los convenios plurianuales suscritos entre Administraciones Públicas incluyan aportaciones de fondos por parte del Estado para financiar actuaciones a ejecutar exclusivamente por parte de otra Administración Pública y el Estado asuma, en el ámbito de sus competencias, los compromisos frente a terceros, la aportación del Estado de anualidades futuras estará condicionada a la existencia de crédito en los correspondientes presupuestos.
+
+e) Los convenios interadministrativos suscritos con las Comunidades Autónomas serán remitidos al Senado por el Ministerio de Política Territorial y Función Pública.
+
+---
+
+### Anterior (vigente hasta el 2021-01-01 — en vigor desde 2016-10-02 | redacción BOE-A-2015-10566)
+
+# Artículo 50. Trámites preceptivos para la suscripción de convenios y sus efectos.
+
+1. Sin perjuicio de las especialidades que la legislación autonómica pueda prever, será necesario que el convenio se acompañe de una memoria justificativa donde se analice su necesidad y oportunidad, su impacto económico, el carácter no contractual de la actividad en cuestión, así como el cumplimiento de lo previsto en esta Ley.
+
+2. Los convenios que suscriba la Administración General del Estado o sus organismos públicos y entidades de derecho público vinculados o dependientes se acompañarán además de:
+
+a) El informe de su servicio jurídico. No será necesario solicitar este informe cuando el convenio se ajuste a un modelo normalizado informado previamente por el servicio jurídico que corresponda.
+
+b) Cualquier otro informe preceptivo que establezca la normativa aplicable.
+
+c) La autorización previa del Ministerio de Hacienda y Administraciones Públicas para su firma, modificación, prórroga y resolución por mutuo acuerdo entre las partes.
+
+d) Cuando los convenios plurianuales suscritos entre Administraciones Públicas incluyan aportaciones de fondos por parte del Estado para financiar actuaciones a ejecutar exclusivamente por parte de otra Administración Pública y el Estado asuma, en el ámbito de sus competencias, los compromisos frente a terceros, la aportación del Estado de anualidades futuras estará condicionada a la existencia de crédito en los correspondientes presupuestos.
+
+e) Los convenios interadministrativos suscritos con las Comunidades Autónomas, serán remitidos al Senado por el Ministerio de Hacienda y Administraciones Públicas.

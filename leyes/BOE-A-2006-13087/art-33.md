@@ -1,0 +1,11 @@
+# Artículo 33. Derechos lingüísticos ante las Administraciones públicas y las instituciones estatales.
+
+1. Los ciudadanos tienen el derecho de opción lingüística. En las relaciones con las instituciones, las organizaciones y las Administraciones públicas en Cataluña, todas las personas tienen derecho a utilizar la lengua oficial que elijan. Este derecho obliga a las instituciones, organizaciones y Administraciones públicas, incluida la Administración electoral en Cataluña, y, en general, a las entidades privadas que dependen de las mismas cuando ejercen funciones públicas.
+
+2. Todas las personas, en las relaciones con la Administración de Justicia, el Ministerio Fiscal, el notariado y los registros públicos, tienen derecho a utilizar la lengua oficial que elijan en todas las actuaciones judiciales, notariales y registrales, y a recibir toda la documentación oficial emitida en Cataluña en la lengua solicitada, sin que puedan sufrir indefensión ni dilaciones indebidas debido a la lengua utilizada, ni se les pueda exigir ningún tipo de traducción.
+
+3. Para garantizar el derecho de opción lingüística, los Jueces y los Magistrados, los Fiscales, los notarios, los registradores de la propiedad y mercantiles, los encargados del Registro Civil y el personal al servicio de la Administración de Justicia, para prestar sus servicios en Cataluña, deben acreditar, en la forma establecida en las leyes, que tienen un nivel de conocimiento adecuado y suficiente de las lenguas oficiales, que los hace aptos para ejercer las funciones propias de su cargo o su puesto de trabajo.
+
+4. Para garantizar el derecho de opción lingüística, la Administración del Estado situada en Cataluña debe acreditar que el personal a su servicio tiene un nivel de conocimiento adecuado y suficiente de las dos lenguas oficiales, que lo hace apto para ejercer las funciones propias de su puesto de trabajo.
+
+5. Los ciudadanos de Cataluña tienen el derecho a relacionarse por escrito en catalán con los órganos constitucionales y con los órganos jurisdiccionales de ámbito estatal, de acuerdo con el procedimiento establecido por la legislación correspondiente. Estas instituciones deben atender y deben tramitar los escritos presentados en catalán que tendrán, en todo caso, plena eficacia jurídica.

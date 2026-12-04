@@ -1,0 +1,90 @@
+// Fragmento de índice invertido (ja).
+window.BOE_SEARCH_SHARDS = window.BOE_SEARCH_SHARDS || {};
+window.BOE_SEARCH_SHARDS["ja"] = {
+  "jamon": [
+    [
+      "BOE-A-2014-318",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-318",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-318",
+      "title2",
+      "art-3",
+      "Artículo 3. Denominación de venta."
+    ],
+    [
+      "BOE-A-2014-318",
+      "title2",
+      "art-4",
+      "Artículo 4. Etiquetado."
+    ],
+    [
+      "BOE-A-2014-318",
+      "title5",
+      "art-11",
+      "Artículo 11. Elaboración del jamón, paleta y caña de lo"
+    ],
+    [
+      "BOE-A-2014-318",
+      "title5",
+      "art-12",
+      "Articulo 12. Características del jamón, la paleta y la "
+    ]
+  ],
+  "jamones": [
+    [
+      "BOE-A-2014-318",
+      "title4",
+      "art-9",
+      "Artículo 9. Identificación de canales y marcado de piez"
+    ],
+    [
+      "BOE-A-2014-318",
+      "title5",
+      "art-11",
+      "Artículo 11. Elaboración del jamón, paleta y caña de lo"
+    ],
+    [
+      "BOE-A-2014-318",
+      "title5",
+      "art-12",
+      "Articulo 12. Características del jamón, la paleta y la "
+    ],
+    [
+      "BOE-A-2014-318",
+      "title6",
+      "art-16",
+      "Artículo 16. Deber de información."
+    ]
+  ],
+  "jamaica": [
+    [
+      "BOE-A-2011-11264",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-12-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 12/19"
+    ]
+  ],
+  "jardines": [
+    [
+      "BOE-A-1992-28740",
+      "title3",
+      "art-20",
+      "Artículo 20. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title8",
+      "art-91",
+      "Artículo 91. Tipos impositivos reducidos."
+    ]
+  ]
+};

@@ -1,0 +1,7 @@
+# Artículo 47. Recursos contra actos de poderes adjudicadores que no sean Administración Pública y en relación con contratos subvencionados.
+
+1. Cuando se trate de los recursos interpuestos contra actos de los poderes adjudicadores que no tengan la consideración de Administraciones Públicas, la competencia estará atribuida al órgano independiente que la ostente respecto de la Administración a que esté vinculada la entidad autora del acto recurrido.
+
+Si la entidad contratante estuviera vinculada con más de una Administración, el órgano competente para resolver el recurso será aquel que tenga atribuida la competencia respecto de la que ostente el control o participación mayoritaria y, en caso de que todas o varias de ellas, ostenten una participación igual, ante el órgano que elija el recurrente de entre los que resulten competentes con arreglo a las normas de este apartado.
+
+2. En los contratos subvencionados la competencia corresponderá al órgano independiente que ejerza sus funciones respecto de la Administración a que esté adscrito el ente u organismo que hubiese otorgado la subvención, o al que esté adscrita la entidad que la hubiese concedido, cuando esta no tenga el carácter de Administración Pública. En el supuesto de concurrencia de subvenciones por parte de distintos sujetos del sector público, la competencia se determinará atendiendo a la subvención de mayor cuantía y, a igualdad de importe, al órgano ante el que el recurrente decida interponer el recurso de entre los que resulten competentes con arreglo a las normas de este apartado.

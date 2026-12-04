@@ -1,0 +1,3 @@
+# Artículo 75. Disolución anticipada del Parlamento.
+
+El Presidente o Presidenta de la Generalitat, previa deliberación del Gobierno y bajo su exclusiva responsabilidad, puede disolver el Parlamento. Esta facultad no puede ser ejercida cuando esté en trámite una moción de censura y tampoco si no ha transcurrido un año como mínimo desde la última disolución por este procedimiento. El Decreto de disolución debe establecer la convocatoria de nuevas elecciones, que deben tener lugar entre los cuarenta y los sesenta días siguientes a la fecha de publicación del decreto en el «Diari Oficial de la Generalitat de Catalunya».

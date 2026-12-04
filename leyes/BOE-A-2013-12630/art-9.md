@@ -1,0 +1,9 @@
+# Artículo 9. Remisión de las resoluciones procesales a los registros públicos y a otros registros.
+
+1. Corresponde al personal del Juzgado de lo Mercantil, bajo la dirección del Secretario judicial remitir las resoluciones que se dicten en su Juzgado a los registros públicos de personas y de bienes en los que deban aquéllas inscribirse o anotarse a través de la aplicación electrónica y con el modelo que el Registro pondrá a su disposición. A tal efecto, para el cumplimiento electrónico de los trámites fiscales y registrales y, eventualmente, para la subsanación de los defectos advertidos en la calificación podrá interesarse la tramitación telemática a través de cualquier profesional colaborador de la Administración de Justicia que cuente con los medios adecuados.
+
+No obstante, cuando no sea posible el traslado de las resoluciones a través de la aplicación electrónica será de aplicación lo dispuesto en el apartado 1 del artículo anterior.
+
+2. Si los datos que obran en las actuaciones y el mandamiento se refieren a un sujeto inscribible en el Registro Mercantil, el Secretario judicial, en la forma y con los requisitos previstos en el apartado anterior, solicitará del Registrador Mercantil competente que remita, el mismo día en que se hubiera practicado el correspondiente asiento, certificación telemática del contenido de la resolución dictada por el Juez del concurso al Registro de la Propiedad, al Registro de Bienes Muebles o a cualquier otro registro público de bienes competente, de conformidad con lo previsto en el Reglamento del Registro Mercantil.
+
+3. De igual forma, el personal de la Oficina judicial, bajo la dirección del Secretario judicial remitirá, en función de la naturaleza del concursado, las resoluciones a cualesquiera otros registros en los que se encuentre inscrito, incluidos los registros administrativos.

@@ -1,0 +1,18 @@
+// Fragmento de índice invertido (tf).
+window.BOE_SEARCH_SHARDS = window.BOE_SEARCH_SHARDS || {};
+window.BOE_SEARCH_SHARDS["tf"] = {
+  "tfg": [
+    [
+      "BOE-A-2021-15781",
+      "title3",
+      "art-14",
+      "Artículo 14. Directrices generales para el diseño de lo"
+    ],
+    [
+      "BOE-A-2021-15781",
+      "title4",
+      "art-18",
+      "Artículo 18. Acceso y admisión a las enseñanzas oficial"
+    ]
+  ]
+};

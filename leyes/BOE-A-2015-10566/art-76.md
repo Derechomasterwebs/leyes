@@ -1,0 +1,5 @@
+# Artículo 76. Estructura de las Delegaciones y Subdelegaciones del Gobierno.
+
+1. La estructura de las Delegaciones y Subdelegaciones del Gobierno se fijará por Real Decreto del Consejo de Ministros a propuesta del Ministerio de Hacienda y Administraciones Públicas, en razón de la dependencia orgánica de las Delegaciones del Gobierno, y contarán, en todo caso, con una Secretaría General, dependiente de los Delegados o, en su caso, de los Subdelegados del Gobierno, como órgano de gestión de los servicios comunes, y de la que dependerán los distintos servicios integrados en la misma, así como aquellos otros servicios y unidades que se determine en la relación de puestos de trabajo.
+
+2. La integración de nuevos servicios territoriales o la desintegración de servicios territoriales ya integrados en las Delegaciones del Gobierno, se llevará a cabo mediante Real Decreto de Consejo de Ministros, a propuesta del Ministerio de Hacienda y Administraciones Públicas, en razón de la dependencia orgánica de las Delegaciones del Gobierno, y del Ministerio competente del área de actividad.

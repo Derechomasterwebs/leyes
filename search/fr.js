@@ -1,0 +1,1594 @@
+// Fragmento de índice invertido (fr).
+window.BOE_SEARCH_SHARDS = window.BOE_SEARCH_SHARDS || {};
+window.BOE_SEARCH_SHARDS["fr"] = {
+  "fresca": [
+    [
+      "BOE-A-1992-26146",
+      "title1",
+      "art-3",
+      "Artículo 3. Puertos comerciales."
+    ],
+    [
+      "BOE-A-2014-318",
+      "title2",
+      "art-4",
+      "Artículo 4. Etiquetado."
+    ]
+  ],
+  "frecuencias": [
+    [
+      "BOE-A-1992-26146",
+      "title1",
+      "art-7",
+      "Artículo 7. Zonas y tipos de navegación."
+    ]
+  ],
+  "frente": [
+    [
+      "BOE-A-1992-26146",
+      "title2",
+      "art-29",
+      "Artículo 29. Presidente: Nombramiento y funciones."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title2",
+      "art-41",
+      "Artículo 41. Presidente: Nombramiento y funciones."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title3",
+      "art-73",
+      "Artículo 73. Consignatario de buques."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title4",
+      "art-90",
+      "Artículo 90. Objeto de la Sociedad estatal."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title4",
+      "art-93",
+      "Artículo 93. El Presidente: Nombramiento y funciones."
+    ],
+    [
+      "BOE-A-2003-23102",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de la política de empleo."
+    ],
+    [
+      "BOE-A-2003-23102",
+      "title4",
+      "art-28",
+      "Artículo 28. Cooperación y colaboración entre los servi"
+    ],
+    [
+      "BOE-A-2021-15781",
+      "title2",
+      "art-12",
+      "Artículo 12. Precios públicos de las enseñanzas univers"
+    ],
+    [
+      "BOE-A-2015-11430",
+      "title2",
+      "art-4",
+      "Artículo 4. Derechos laborales."
+    ],
+    [
+      "BOE-A-2015-11430",
+      "title2",
+      "art-10",
+      "Artículo 10. Trabajo en común y contrato de grupo."
+    ],
+    [
+      "BOE-A-2015-11430",
+      "title2",
+      "art-17",
+      "Artículo 17. No discriminación en las relaciones labora"
+    ],
+    [
+      "BOE-A-2015-11430",
+      "title2",
+      "art-20-bis",
+      "Artículo 20 bis. Derechos de los trabajadores a la inti"
+    ],
+    [
+      "BOE-A-2015-11430",
+      "title2",
+      "art-47",
+      "Artículo 47. Reducción de jornada o suspensión del cont"
+    ],
+    [
+      "BOE-A-2015-11430",
+      "title4",
+      "art-85",
+      "Artículo 85. Contenido."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title1",
+      "art-5",
+      "Artículo 5. Órganos administrativos."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title1",
+      "art-15",
+      "Artículo 15. Régimen."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title1",
+      "art-22",
+      "Artículo 22. Creación, modificación y supresión de órga"
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title1",
+      "art-33",
+      "Artículo 33. Responsabilidad concurrente de las Adminis"
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title1",
+      "art-50",
+      "Artículo 50. Trámites preceptivos para la suscripción d"
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title3",
+      "art-92",
+      "Artículo 92. Contenido y efectos del plan de actuación."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title3",
+      "art-114",
+      "Artículo 114. Creación y extinción."
+    ],
+    [
+      "BOE-A-2010-20138",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-28-2005-de-26-de-dicie",
+      "Artículo único. Modificación de la Ley 28/2005, de 26 d"
+    ],
+    [
+      "BOE-A-1982-20824",
+      "title3",
+      "art-59",
+      "Artículo 59."
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title2",
+      "art-41",
+      "Artículo 41. Perspectiva de género."
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title7",
+      "art-202",
+      "Artículo 202. Los recursos de la Generalitat."
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title7",
+      "art-219",
+      "Artículo 219. Suficiencia de recursos."
+    ],
+    [
+      "BOE-A-2023-2027",
+      "title2",
+      "art-6",
+      "Artículo 6. Cumplimiento de las obligaciones de ahorro "
+    ],
+    [
+      "BOE-A-2002-24252",
+      "title2",
+      "art-18",
+      "Artículo 18. Obligaciones frente a tercero."
+    ],
+    [
+      "BOE-A-2002-24252",
+      "title2",
+      "art-22",
+      "Artículo 22. Responsabilidad."
+    ],
+    [
+      "BOE-A-2002-24252",
+      "title2",
+      "art-72",
+      "Artículo 72. Especificaciones de los planes de pensione"
+    ],
+    [
+      "BOE-A-2004-3453",
+      "title2",
+      "art-4",
+      "Artículo 4. Entidades gestoras y entidades depositarias"
+    ],
+    [
+      "BOE-A-2004-3453",
+      "title3",
+      "art-30",
+      "Artículo 30. Composición de la comisión de control."
+    ],
+    [
+      "BOE-A-2004-3453",
+      "title3",
+      "art-39",
+      "Artículo 39. Especificaciones y anexos de los planes de"
+    ],
+    [
+      "BOE-A-2004-3453",
+      "title4",
+      "art-70",
+      "Artículo 70. Inversiones aptas de los fondos de pension"
+    ],
+    [
+      "BOE-A-2004-3453",
+      "title4",
+      "art-72",
+      "Artículo 72. Criterios de diversificación, dispersión y"
+    ],
+    [
+      "BOE-A-2004-3453",
+      "title4",
+      "art-74",
+      "Artículo 74. Condiciones generales de las operaciones."
+    ],
+    [
+      "BOE-A-2004-3453",
+      "title5",
+      "art-81",
+      "Artículo 81. Funciones de las entidades gestoras de fon"
+    ],
+    [
+      "BOE-A-2004-3453",
+      "title5",
+      "art-83",
+      "Artículo 83. Funciones de las entidades depositarias de"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title3",
+      "art-80",
+      "Artículo 80. Acuerdos o decisiones de clasificación: co"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title3",
+      "art-87",
+      "Artículo 87. Acreditación de la solvencia económica y f"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title3",
+      "art-96",
+      "Artículo 96. Certificaciones de Registros de Licitadore"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title6",
+      "art-154",
+      "Artículo 154. Anuncio de formalización de los contratos"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title6",
+      "art-157",
+      "Artículo 157. Examen de las proposiciones y propuesta d"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title6",
+      "art-173",
+      "Artículo 173. Primas o compensaciones."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title6",
+      "art-187",
+      "Artículo 187. Jurado y decisión del concurso."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title6",
+      "art-200",
+      "Artículo 200. Transmisión de los derechos de cobro."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title6",
+      "art-215",
+      "Artículo 215. Subcontratación."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title6",
+      "art-216",
+      "Artículo 216. Pagos a subcontratistas y suministradores"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title7",
+      "art-234",
+      "Artículo 234. Presentación del proyecto por el empresar"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title7",
+      "art-247",
+      "Artículo 247. Estudio de viabilidad."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title7",
+      "art-263",
+      "Artículo 263. Secuestro o intervención de la concesión."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title7",
+      "art-280",
+      "Artículo 280. Efectos de la resolución."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title11",
+      "art-337",
+      "Artículo 337. Registro Oficial de Licitadores y Empresa"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title11",
+      "art-340",
+      "Artículo 340. Competencia para la inscripción en el Reg"
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title3",
+      "art-20",
+      "Artículo 20. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title6",
+      "art-80",
+      "Artículo 80. Modificación de la base imponible."
+    ],
+    [
+      "BOE-A-2019-4717",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos generales y obligaciones de los"
+    ],
+    [
+      "BOE-A-2020-6473",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos generales y obligaciones de los "
+    ],
+    [
+      "BOE-A-1982-13818",
+      "title3",
+      "articulo-octavo-requisitos",
+      "Artículo octavo. Requisitos"
+    ],
+    [
+      "BOE-A-1982-13818",
+      "title3",
+      "articulo-noveno-responsabilidad-frente-a-la-administracion-t",
+      "Artículo noveno. Responsabilidad frente a la Administra"
+    ],
+    [
+      "BOE-A-1982-17235",
+      "title9",
+      "art-80",
+      "Artículo 80."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title5",
+      "art-74",
+      "Artículo 74. Requisitos."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title5",
+      "art-76",
+      "Artículo 76. Medios económicos, materiales y personales"
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title5",
+      "art-77",
+      "Artículo 77. Procedimiento."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title8",
+      "art-141",
+      "Artículo 141. Víctimas de violencia sexual menores de e"
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title9",
+      "art-157",
+      "Artículo 157. Ámbito de aplicación, requisitos y proced"
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title15",
+      "art-235",
+      "Artículo 235. La resolución en el procedimiento prefere"
+    ],
+    [
+      "BOE-A-2013-12385",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la Orden."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title1",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title2",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title5",
+      "art-89",
+      "Artículo 89."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title14",
+      "art-318",
+      "Artículo 318."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title25",
+      "art-495",
+      "Artículo 495."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title39",
+      "art-608",
+      "Artículo 608."
+    ],
+    [
+      "BOE-A-2015-11719",
+      "title4",
+      "art-14",
+      "Artículo 14. Derechos individuales."
+    ],
+    [
+      "BOE-A-2010-12705",
+      "title2",
+      "art-11",
+      "Artículo 11. Resolución del procedimiento de certificac"
+    ],
+    [
+      "BOE-A-2010-12705",
+      "title2",
+      "art-13",
+      "Artículo 13. Eficacia."
+    ]
+  ],
+  "franja": [
+    [
+      "BOE-A-1992-26146",
+      "title5",
+      "art-115",
+      "Artículo 115. Infracciones graves."
+    ],
+    [
+      "BOE-A-1982-17235",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ]
+  ],
+  "fresco": [
+    [
+      "BOE-A-2014-318",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-318",
+      "title2",
+      "art-3",
+      "Artículo 3. Denominación de venta."
+    ],
+    [
+      "BOE-A-2014-318",
+      "title2",
+      "art-4",
+      "Artículo 4. Etiquetado."
+    ],
+    [
+      "BOE-A-2014-318",
+      "title4",
+      "art-9",
+      "Artículo 9. Identificación de canales y marcado de piez"
+    ]
+  ],
+  "frondosas": [
+    [
+      "BOE-A-2014-318",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "fraccion": [
+    [
+      "BOE-A-2014-318",
+      "title2",
+      "art-3",
+      "Artículo 3. Denominación de venta."
+    ],
+    [
+      "BOE-A-2014-318",
+      "title4",
+      "art-9",
+      "Artículo 9. Identificación de canales y marcado de piez"
+    ],
+    [
+      "BOE-A-2015-11430",
+      "title3",
+      "art-66",
+      "Artículo 66. Composición."
+    ],
+    [
+      "BOE-A-2015-11430",
+      "title3",
+      "art-71",
+      "Artículo 71. Elección para el comité de empresa."
+    ],
+    [
+      "BOE-A-2015-11430",
+      "title3",
+      "art-72",
+      "Artículo 72. Representantes de quienes presten servicio"
+    ],
+    [
+      "BOE-A-2015-11430",
+      "title3",
+      "art-73",
+      "Artículo 73. Mesa electoral."
+    ],
+    [
+      "BOE-A-1983-6317",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title4",
+      "art-103",
+      "Artículo 103. Procedencia y límites."
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title9",
+      "art-104",
+      "Artículo 104. La prorrata general."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title10",
+      "art-163",
+      "Artículo 163. Desplazamiento temporal de menores con fi"
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title27",
+      "art-519",
+      "Artículo 519."
+    ],
+    [
+      "BOE-A-2015-11719",
+      "title4",
+      "art-39",
+      "Artículo 39. Órganos de representación."
+    ]
+  ],
+  "frescos": [
+    [
+      "BOE-A-2014-318",
+      "title6",
+      "art-16",
+      "Artículo 16. Deber de información."
+    ]
+  ],
+  "frontera": [
+    [
+      "BOE-A-2011-18536",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title2",
+      "art-2",
+      "Artículo 2. Habilitación de pasos fronterizos."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title2",
+      "art-7",
+      "Artículo 7. Exigencia de visado."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos sanitarios."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title2",
+      "art-16",
+      "Artículo 16. Obligaciones de los transportistas de cont"
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title2",
+      "art-18",
+      "Artículo 18. Obligaciones de los transportistas en caso"
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title2",
+      "art-20",
+      "Artículo 20. Documentación y plazos."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title2",
+      "art-23",
+      "Artículo 23. Devoluciones."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title3",
+      "art-31",
+      "Artículo 31. Visados expedidos en las fronteras exterio"
+    ]
+  ],
+  "fraude": [
+    [
+      "BOE-A-2011-17835",
+      "title3",
+      "art-8",
+      "Artículo 8. Plazo y procedimiento de homologación y cer"
+    ],
+    [
+      "BOE-A-2015-11430",
+      "title2",
+      "art-11",
+      "Artículo 11. Contrato formativo."
+    ],
+    [
+      "BOE-A-2015-11430",
+      "title2",
+      "art-40",
+      "Artículo 40. Movilidad geográfica."
+    ],
+    [
+      "BOE-A-2015-11430",
+      "title2",
+      "art-41",
+      "Artículo 41. Modificaciones sustanciales de condiciones"
+    ],
+    [
+      "BOE-A-2015-11430",
+      "title2",
+      "art-47",
+      "Artículo 47. Reducción de jornada o suspensión del cont"
+    ],
+    [
+      "BOE-A-2015-11430",
+      "title2",
+      "art-51",
+      "Artículo 51. Despido colectivo."
+    ],
+    [
+      "BOE-A-2015-11430",
+      "title4",
+      "art-82",
+      "Artículo 82. Concepto y eficacia."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title3",
+      "art-64",
+      "Artículo 64. Lucha contra la corrupción y prevención de"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title10",
+      "art-332",
+      "Artículo 332. Oficina Independiente de Regulación y Sup"
+    ],
+    [
+      "BOE-A-2009-7352",
+      "title3",
+      "art-4",
+      "Artículo 4. La hipoteca."
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title7",
+      "art-89",
+      "Artículo 89. Rectificación de las cuotas impositivas re"
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title10",
+      "art-163-3",
+      "Artículo 163 noniesdecies. Obligaciones formales."
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title10",
+      "art-163-6",
+      "Artículo 163 duovicies. Obligaciones formales."
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title10",
+      "art-163-9",
+      "Artículo 163 septvicies. Obligaciones formales."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title3",
+      "art-28",
+      "Artículo 28. Resolución de las solicitudes de visado."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title5",
+      "art-66",
+      "Artículo 66. Familiares reagrupables."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title5",
+      "art-94",
+      "Artículo 94. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title13",
+      "art-200",
+      "Artículo 200. Causas comunes de la extinción de la auto"
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ]
+  ],
+  "fracciones": [
+    [
+      "BOE-A-2015-11430",
+      "title2",
+      "art-37",
+      "Artículo 37. Descanso semanal, fiestas y permisos."
+    ],
+    [
+      "BOE-A-2015-11430",
+      "title3",
+      "art-71",
+      "Artículo 71. Elección para el comité de empresa."
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title3",
+      "art-65",
+      "Artículo 65. Importaciones de bienes que se vinculen al"
+    ],
+    [
+      "BOE-A-2015-11719",
+      "title4",
+      "art-48",
+      "Artículo 48. Permisos de los funcionarios públicos."
+    ]
+  ],
+  "fraccionada": [
+    [
+      "BOE-A-2015-11430",
+      "title2",
+      "art-46",
+      "Artículo 46. Excedencias."
+    ]
+  ],
+  "fraccionaria": [
+    [
+      "BOE-A-2015-11430",
+      "title3",
+      "art-71",
+      "Artículo 71. Elección para el comité de empresa."
+    ]
+  ],
+  "francos": [
+    [
+      "BOE-A-2011-11264",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-12-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 12/19"
+    ],
+    [
+      "BOE-A-2011-11264",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-55-1999-de-29-de-dic",
+      "Artículo segundo. Modificación de la Ley 55/1999, de 29"
+    ]
+  ],
+  "fraudulentos": [
+    [
+      "BOE-A-2011-11264",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-12-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 12/19"
+    ]
+  ],
+  "francas": [
+    [
+      "BOE-A-2011-11264",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-55-1999-de-29-de-dic",
+      "Artículo segundo. Modificación de la Ley 55/1999, de 29"
+    ]
+  ],
+  "fronterizos": [
+    [
+      "BOE-A-1982-20824",
+      "title3",
+      "art-68-bis",
+      "Artículo 68 bis."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title2",
+      "art-1",
+      "Artículo 1. Entrada por pasos fronterizos."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title2",
+      "art-2",
+      "Artículo 2. Habilitación de pasos fronterizos."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title2",
+      "art-3",
+      "Artículo 3. Cierre de pasos fronterizos."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title2",
+      "art-5",
+      "Artículo 5. Autorización de regreso."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos sanitarios."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title2",
+      "art-13",
+      "Artículo 13. Declaración de entrada."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title2",
+      "art-20",
+      "Artículo 20. Documentación y plazos."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title2",
+      "art-21",
+      "Artículo 21. Forma de efectuar la salida."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title15",
+      "art-218",
+      "Artículo 218. Iniciación del procedimiento sancionador."
+    ]
+  ],
+  "fraccionamiento": [
+    [
+      "BOE-A-2010-19707",
+      "title1",
+      "art-13",
+      "Artículo 13. Procedimiento para la presentación telemát"
+    ],
+    [
+      "BOE-A-2013-12385",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento general para la presentación "
+    ],
+    [
+      "BOE-A-2013-12385",
+      "title1",
+      "art-9",
+      "Artículo 9. Procedimiento para la presentación electrón"
+    ]
+  ],
+  "fraudulentas": [
+    [
+      "BOE-A-2006-13087",
+      "title2",
+      "art-28",
+      "Artículo 28. Derechos de los consumidores y usuarios."
+    ]
+  ],
+  "fraudes": [
+    [
+      "BOE-A-2006-13087",
+      "title5",
+      "art-116",
+      "Artículo 116. Agricultura, ganadería y aprovechamientos"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title3",
+      "art-71",
+      "Artículo 71. Prohibiciones de contratar."
+    ],
+    [
+      "BOE-A-1982-17235",
+      "title4",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title5",
+      "art-65",
+      "Artículo 65."
+    ]
+  ],
+  "frecuencia": [
+    [
+      "BOE-A-2023-2027",
+      "title4",
+      "art-16",
+      "Artículo 16. Coordinador Nacional del Sistema de Certif"
+    ],
+    [
+      "BOE-A-2002-24252",
+      "title2",
+      "art-24-ter",
+      "Artículo 24 ter. Facultades generales de supervisión."
+    ],
+    [
+      "BOE-A-2002-24252",
+      "title2",
+      "art-30-sexies",
+      "Artículo 30 sexies. Externalización."
+    ],
+    [
+      "BOE-A-2004-3453",
+      "title4",
+      "art-75",
+      "Artículo 75. Criterios de valoración."
+    ]
+  ],
+  "frecuente": [
+    [
+      "BOE-A-2002-24252",
+      "title2",
+      "art-19",
+      "Artículo 19. Cuentas anuales."
+    ],
+    [
+      "BOE-A-2004-3453",
+      "title6",
+      "art-99",
+      "Artículo 99. Requerimientos de información."
+    ]
+  ],
+  "fraccionadas": [
+    [
+      "BOE-A-2017-12902",
+      "title3",
+      "art-71",
+      "Artículo 71. Prohibiciones de contratar."
+    ]
+  ],
+  "fraccionarse": [
+    [
+      "BOE-A-2017-12902",
+      "title4",
+      "art-99",
+      "Artículo 99. Objeto del contrato."
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title2",
+      "art-14",
+      "Artículo 14. Adquisiciones no sujetas."
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title4",
+      "art-73",
+      "Artículo 73. Límite cuantitativo aplicable a las ventas"
+    ]
+  ],
+  "frecuentes": [
+    [
+      "BOE-A-2017-12902",
+      "title10",
+      "art-332",
+      "Artículo 332. Oficina Independiente de Regulación y Sup"
+    ]
+  ],
+  "francia": [
+    [
+      "BOE-A-1992-28740",
+      "title1",
+      "art-3",
+      "Artículo 3. Territorialidad."
+    ]
+  ],
+  "francesa": [
+    [
+      "BOE-A-1992-28740",
+      "title1",
+      "art-3",
+      "Artículo 3. Territorialidad."
+    ]
+  ],
+  "franceses": [
+    [
+      "BOE-A-1992-28740",
+      "title1",
+      "art-3",
+      "Artículo 3. Territorialidad."
+    ]
+  ],
+  "frio": [
+    [
+      "BOE-A-1992-28740",
+      "title2",
+      "art-7",
+      "Artículo 7. Operaciones no sujetas al impuesto."
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title2",
+      "art-8",
+      "Artículo 8. Concepto de entrega de bienes."
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title2",
+      "art-9",
+      "Artículo 9. Operaciones asimiladas a las entregas de bi"
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title2",
+      "art-13",
+      "Artículo 13. Hecho imponible."
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title3",
+      "art-66",
+      "Artículo 66. Exenciones en las importaciones de bienes "
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title4",
+      "art-68",
+      "Artículo 68. Lugar de realización de las entregas de bi"
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title7",
+      "art-84",
+      "Artículo 84. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2009-19915",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-instalaciones-",
+      "Artículo único. Modificación del Reglamento de Instalac"
+    ]
+  ],
+  "franquicia": [
+    [
+      "BOE-A-1992-28740",
+      "title2",
+      "art-7",
+      "Artículo 7. Operaciones no sujetas al impuesto."
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title2",
+      "art-13",
+      "Artículo 13. Hecho imponible."
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title3",
+      "art-28",
+      "Artículo 28. Importaciones de bienes personales por tra"
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title3",
+      "art-35",
+      "Artículo 35. Importaciones de bienes en régimen de viaj"
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title10",
+      "art-135",
+      "Artículo 135. Régimen especial de los bienes usados, ob"
+    ]
+  ],
+  "fronteriza": [
+    [
+      "BOE-A-1992-28740",
+      "title3",
+      "art-21",
+      "Artículo 21. Exenciones en las exportaciones de bienes."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title9",
+      "art-156",
+      "Artículo 156. Definición."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title9",
+      "art-157",
+      "Artículo 157. Ámbito de aplicación, requisitos y proced"
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title15",
+      "art-244",
+      "Artículo 244. Contenido y efectos de la resolución del "
+    ]
+  ],
+  "franca": [
+    [
+      "BOE-A-1992-28740",
+      "title3",
+      "art-24",
+      "Artículo 24. Exenciones relativas a regímenes aduaneros"
+    ]
+  ],
+  "frutos": [
+    [
+      "BOE-A-1992-28740",
+      "title3",
+      "art-65",
+      "Artículo 65. Importaciones de bienes que se vinculen al"
+    ]
+  ],
+  "fragmentacion": [
+    [
+      "BOE-A-1992-28740",
+      "title7",
+      "art-84",
+      "Artículo 84. Sujetos pasivos."
+    ]
+  ],
+  "frutas": [
+    [
+      "BOE-A-1992-28740",
+      "title8",
+      "art-91",
+      "Artículo 91. Tipos impositivos reducidos."
+    ]
+  ],
+  "franqueados": [
+    [
+      "BOE-A-1992-28740",
+      "title10",
+      "art-136",
+      "Artículo 136. Concepto de bienes usados, objetos de art"
+    ]
+  ],
+  "frecuentado": [
+    [
+      "BOE-A-2009-19915",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-instalaciones-",
+      "Artículo único. Modificación del Reglamento de Instalac"
+    ]
+  ],
+  "frascos": [
+    [
+      "BOE-A-2019-4717",
+      "title1",
+      "art-6",
+      "Artículo 6. Reglas relativas al origen y transformación"
+    ],
+    [
+      "BOE-A-2020-6473",
+      "title1",
+      "art-5",
+      "Artículo 5. Reglas relativas al origen y transformación"
+    ]
+  ],
+  "frigorifico": [
+    [
+      "BOE-A-2019-4717",
+      "title1",
+      "art-7",
+      "Artículo 7. Costes compensables, cálculo y límites."
+    ],
+    [
+      "BOE-A-2020-6473",
+      "title1",
+      "art-6",
+      "Artículo 6. Costes compensables, cálculo y límites."
+    ]
+  ],
+  "franco": [
+    [
+      "BOE-A-2019-4717",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos generales y obligaciones de los"
+    ],
+    [
+      "BOE-A-2019-4717",
+      "title2",
+      "art-12",
+      "Artículo 12. Documentación justificativa de los transpo"
+    ],
+    [
+      "BOE-A-2020-6473",
+      "title1",
+      "art-5",
+      "Artículo 5. Reglas relativas al origen y transformación"
+    ],
+    [
+      "BOE-A-2020-6473",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos generales y obligaciones de los "
+    ],
+    [
+      "BOE-A-2020-6473",
+      "title2",
+      "art-10",
+      "Artículo 10. Documentación justificativa de los transpo"
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title2",
+      "art-12",
+      "Artículo 12. Forma de efectuar la entrada."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title2",
+      "art-21",
+      "Artículo 21. Forma de efectuar la salida."
+    ]
+  ],
+  "frances": [
+    [
+      "BOE-A-2008-18947",
+      "title2",
+      "art-9",
+      "Artículo 9. Descripción de la fase general."
+    ],
+    [
+      "BOE-A-2008-18947",
+      "title5",
+      "art-29",
+      "Artículo 29. Prueba de acceso a la universidad para may"
+    ]
+  ],
+  "fronterizo": [
+    [
+      "BOE-A-2024-24099",
+      "title2",
+      "art-1",
+      "Artículo 1. Entrada por pasos fronterizos."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title2",
+      "art-12",
+      "Artículo 12. Forma de efectuar la entrada."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title2",
+      "art-15",
+      "Artículo 15. Denegación de entrada."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title3",
+      "art-25",
+      "Artículo 25. Definición."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title3",
+      "art-34",
+      "Artículo 34. Visado de estancia de larga duración por e"
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title3",
+      "art-37",
+      "Artículo 37. Visado de residencia."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title6",
+      "art-107",
+      "Artículo 107. Derechos y garantías."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title15",
+      "art-244",
+      "Artículo 244. Contenido y efectos de la resolución del "
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title15",
+      "art-245",
+      "Artículo 245. Ejecución de la resolución en el procedim"
+    ]
+  ],
+  "fronteras": [
+    [
+      "BOE-A-2024-24099",
+      "title2",
+      "art-1",
+      "Artículo 1. Entrada por pasos fronterizos."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title2",
+      "art-5",
+      "Artículo 5. Autorización de regreso."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title2",
+      "art-7",
+      "Artículo 7. Exigencia de visado."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title2",
+      "art-9",
+      "Artículo 9. Acreditación de medios económicos."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title2",
+      "art-12",
+      "Artículo 12. Forma de efectuar la entrada."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title2",
+      "art-23",
+      "Artículo 23. Devoluciones."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title3",
+      "art-31",
+      "Artículo 31. Visados expedidos en las fronteras exterio"
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title3",
+      "art-32",
+      "Artículo 32. Prórroga del visado de estancia de corta d"
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title3",
+      "art-33",
+      "Artículo 33. Anulación y retirada del visado de estanci"
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title4",
+      "art-48",
+      "Artículo 48. Definición."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title4",
+      "art-49",
+      "Artículo 49. Prórroga de estancia de corta duración sin"
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title7",
+      "art-122",
+      "Artículo 122. Tramitación del procedimiento de ofertas "
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title8",
+      "art-144",
+      "Artículo 144. Autorización de residencia y trabajo por "
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title10",
+      "art-163",
+      "Artículo 163. Desplazamiento temporal de menores con fi"
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title10",
+      "art-167",
+      "Artículo 167. Competencia sobre el procedimiento de rep"
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title13",
+      "art-201",
+      "Artículo 201. Extinción de la autorización de residenci"
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title14",
+      "art-205",
+      "Artículo 205. Número de identidad de extranjero."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title14",
+      "art-210",
+      "Artículo 210. Requisitos y procedimiento para la docume"
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title15",
+      "art-218",
+      "Artículo 218. Iniciación del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title15",
+      "art-244",
+      "Artículo 244. Contenido y efectos de la resolución del "
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title15",
+      "art-245",
+      "Artículo 245. Ejecución de la resolución en el procedim"
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title16",
+      "art-260",
+      "Artículo 260. Funciones."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title5",
+      "art-88",
+      "Artículo 88."
+    ]
+  ],
+  "fraudulentamente": [
+    [
+      "BOE-A-2024-24099",
+      "title4",
+      "art-54",
+      "Artículo 54. Procedimiento."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title4",
+      "art-59",
+      "Artículo 59. Movilidad dentro de la Unión Europea."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title5",
+      "art-78",
+      "Artículo 78. Denegación de las autorizaciones iniciales"
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title6",
+      "art-105",
+      "Artículo 105. Causas específicas de extinción de la aut"
+    ]
+  ],
+  "fronterizas": [
+    [
+      "BOE-A-2024-24099",
+      "title9",
+      "art-156",
+      "Artículo 156. Definición."
+    ]
+  ],
+  "fraudulenta": [
+    [
+      "BOE-A-2024-24099",
+      "title13",
+      "art-201",
+      "Artículo 201. Extinción de la autorización de residenci"
+    ]
+  ],
+  "fraccionado": [
+    [
+      "BOE-A-2013-12385",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la Orden."
+    ]
+  ],
+  "fracciona": [
+    [
+      "BOE-A-2013-12385",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento general para la presentación "
+    ]
+  ]
+};

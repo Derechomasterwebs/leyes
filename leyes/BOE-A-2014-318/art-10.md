@@ -1,0 +1,3 @@
+# Artículo 10. Trazabilidad.
+
+En todas las etapas de la producción, transformación, almacenamiento y distribución deberá asegurarse la trazabilidad de los productos objeto de la norma, de manera que se puedan relacionar las piezas o porciones de los productos con el animal o el lote o lotes de explotación de que procedan, sin perjuicio de lo establecido en el artículo 18 del Reglamento (CE) n.º 178/2002, de 28 de enero, por el que se establecen los principios y los requisitos generales de la legislación alimentaria, se crea la Autoridad Europea de Seguridad Alimentaria y se fijan procedimientos relativos a la seguridad alimentaria.

@@ -1,0 +1,5 @@
+# Artículo 3. Requisitos de los sistemas técnicos de juego.
+
+1. Los sistemas técnicos de juego empleados por los operadores habilitados para la organización, explotación y desarrollo de las actividades de juego por medios electrónicos, informáticos, telemáticos e interactivos reunirán las condiciones que, mediante disposición, establezca la Comisión Nacional del Juego y deberán permitir el cumplimiento de las obligaciones establecidas en la Ley 13/2011, de 27 de mayo, de regulación del juego, las establecidas en este real decreto y las que, en su caso, se establezcan en la reglamentación básica de los juegos y en los correspondientes títulos habilitantes.
+
+2. En cualquier caso, los sistemas técnicos de juego deberán garantizar la efectividad de los controles en relación con la duración del tiempo de juego, cantidad máxima jugada o utilización de las opciones de autoexclusión, entre otras medidas, que fueran exigidas por la Comisión Nacional del Juego, en relación con el desarrollo de los juegos o de sus modalidades de ejercicio, así como los demás extremos previstos en el artículo 17.2 de la Ley 13/2011, de 27 de mayo, de regulación del juego.

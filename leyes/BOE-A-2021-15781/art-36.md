@@ -1,0 +1,3 @@
+# Artículo 36. Las enseñanzas propias universitarias.
+
+Las universidades en uso de su autonomía podrán impartir otras enseñanzas conducentes a la obtención de otros títulos distintos a los títulos universitarios oficiales a los que hace referencia el artículo 3.1, que serán definidos como títulos propios. La expedición de estos títulos se realizará del modo que determine la universidad, y teniendo presente lo establecido en el presente real decreto, sin que en ningún caso ni su denominación ni el formato en que se elaboren e informen públicamente los correspondientes títulos propios puedan inducir a confusión con respecto los títulos universitarios oficiales.
