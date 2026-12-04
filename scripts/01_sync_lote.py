@@ -2,7 +2,7 @@
 """
 Paso 1: Sincronizador por lotes (máx. 50 normas por ejecución) de legislación
 consolidada del BOE agrupada por Título (titleN.md), excluyendo Órdenes/Circulares
-y normas derogadas o anuladas hace más de 5 años.
+y normas derogadas o anuladas hace más de 5 años (o sin fecha de baja informada).
 """
 
 from __future__ import annotations
@@ -109,6 +109,16 @@ def completar_fechas_desde_metadatos(meta: dict) -> bool:
     if md.get("fecha_vigencia") and not meta.get("fechaVigencia"):
         meta["fechaVigencia"] = str(md["fecha_vigencia"]).strip()
     return True
+
+
+def es_derogada_o_anulada_sin_fecha(meta: dict) -> bool:
+    es_baja = (
+        meta.get("estatusDerogacion") == "S"
+        or meta.get("estatusAnulacion") == "S"
+        or meta.get("vigenciaAgotada") == "S"
+    )
+    f_baja = meta.get("fechaDerogacion") or meta.get("fechaAnulacion") or ""
+    return es_baja and not f_baja
 
 
 def es_excluida_por_derogacion_antigua(meta: dict, ref_dt: datetime) -> bool:
@@ -392,11 +402,11 @@ def main() -> int:
             if completar_fechas_desde_metadatos(meta):
                 meta["metadatosAuditados"] = True
 
-        if es_excluida_por_derogacion_antigua(meta, ahora):
+        if es_excluida_por_derogacion_antigua(meta, ahora) or es_derogada_o_anulada_sin_fecha(meta):
             descartadas_metadatos += 1
             excluidas_derog += 1
-            f_baja = meta.get("fechaDerogacion") or meta.get("fechaAnulacion") or ""
-            print(f"[DESCARTADA] {id_boe} — Derogada/anulada el {core.fmt_fecha(f_baja)} (> {ANOS_RETENCION_DEROGADAS} años).")
+            f_baja = meta.get("fechaDerogacion") or meta.get("fechaAnulacion") or "sin fecha informada"
+            print(f"[DESCARTADA] {id_boe} — Derogada/anulada ({core.fmt_fecha(f_baja)}).")
             continue
 
         print(f"[{procesadas + 1}/{args.limite}] ({meta.get('ambito') or 'N/D'} · {meta.get('rango') or 'Norma'}) {id_boe} — {meta['titulo'][:70]}...")
