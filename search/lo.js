@@ -1,0 +1,2386 @@
+// Fragmento de índice invertido (lo).
+window.BOE_SEARCH_SHARDS = window.BOE_SEARCH_SHARDS || {};
+window.BOE_SEARCH_SHARDS["lo"] = {
+  "local": [
+    [
+      "BOE-A-1992-26146",
+      "title1",
+      "art-3",
+      "Artículo 3. Puertos comerciales."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title2",
+      "art-19",
+      "Artículo 19. Obras a realizar en el dominio público por"
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title2",
+      "art-40",
+      "Artículo 40. Consejo de Administración: Incompatibilida"
+    ],
+    [
+      "BOE-A-2003-23102",
+      "title1",
+      "art-4",
+      "Artículo 4. La dimensión local de la política de empleo"
+    ],
+    [
+      "BOE-A-2003-23102",
+      "title1",
+      "art-4-bis",
+      "Artículo 4 bis. Estrategia Española de Activación para "
+    ],
+    [
+      "BOE-A-2015-11430",
+      "title2",
+      "art-19",
+      "Artículo 19. Seguridad y salud en el trabajo."
+    ],
+    [
+      "BOE-A-2015-11430",
+      "title3",
+      "art-81",
+      "Artículo 81. Locales y tablón de anuncios."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito Subjetivo."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title1",
+      "art-11",
+      "Artículo 11. Encomiendas de gestión."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title1",
+      "art-27",
+      "Artículo 27. Principio de tipicidad."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title1",
+      "art-48",
+      "Artículo 48. Requisitos de validez y eficacia de los co"
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title3",
+      "art-81",
+      "Artículo 81. Principios generales de actuación."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title3",
+      "art-82",
+      "Artículo 82. El Inventario de Entidades del Sector Públ"
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title3",
+      "art-83",
+      "Artículo 83. Inscripción en el Inventario de Entidades "
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title3",
+      "art-96",
+      "Artículo 96. Disolución de organismos públicos estatale"
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title3",
+      "art-107",
+      "Artículo 107. Régimen económico-financiero y patrimonia"
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title3",
+      "art-119",
+      "Artículo 119. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title4",
+      "art-140",
+      "Artículo 140. Principios de las relaciones interadminis"
+    ],
+    [
+      "BOE-A-2010-20138",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-28-2005-de-26-de-dicie",
+      "Artículo único. Modificación de la Ley 28/2005, de 26 d"
+    ],
+    [
+      "BOE-A-1982-20824",
+      "title2",
+      "art-18-bis",
+      "Artículo 18 bis."
+    ],
+    [
+      "BOE-A-1982-20824",
+      "title3",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-1983-6317",
+      "title3",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1983-6317",
+      "title6",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title2",
+      "art-50",
+      "Artículo 50. Fomento y difusión del catalán."
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title3",
+      "art-71",
+      "Artículo 71. Disposiciones generales y principios de or"
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title3",
+      "art-76",
+      "Artículo 76. Funciones."
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title3",
+      "art-78",
+      "Artículo 78. Funciones y relaciones con otras instituci"
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title3",
+      "art-83",
+      "Artículo 83. Organización del gobierno local de Cataluñ"
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title3",
+      "art-84",
+      "Artículo 84. Competencias locales."
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title3",
+      "art-86",
+      "Artículo 86. El municipio y la autonomía municipal."
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title3",
+      "art-90",
+      "Artículo 90. La veguería."
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title3",
+      "art-92",
+      "Artículo 92. La comarca."
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title5",
+      "art-136",
+      "Artículo 136. La función pública y el personal al servi"
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title5",
+      "art-146",
+      "Artículo 146. Medios de comunicación social y servicios"
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title5",
+      "art-151",
+      "Artículo 151. Organización territorial."
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title5",
+      "art-159",
+      "Artículo 159. Régimen jurídico, procedimiento, contrata"
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title5",
+      "art-160",
+      "Artículo 160. Régimen local."
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title7",
+      "art-218",
+      "Artículo 218. Autonomía y competencias financieras."
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title7",
+      "art-219",
+      "Artículo 219. Suficiencia de recursos."
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title7",
+      "art-220",
+      "Artículo 220. Ley de haciendas locales."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title2",
+      "art-46",
+      "Artículo 46. Órgano competente para la resolución del r"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title3",
+      "art-73",
+      "Artículo 73. Efectos de la declaración de la prohibició"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title6",
+      "art-121",
+      "Artículo 121. Pliegos de cláusulas administrativas gene"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title6",
+      "art-228",
+      "Artículo 228. Creación de centrales de contratación por"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title7",
+      "art-273",
+      "Artículo 273. Objeto de la hipoteca de la concesión y p"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title8",
+      "art-319",
+      "Artículo 319. Efectos y extinción."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title10",
+      "art-332",
+      "Artículo 332. Oficina Independiente de Regulación y Sup"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title10",
+      "art-333",
+      "Artículo 333. La Oficina Nacional de Evaluación."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title10",
+      "art-334",
+      "Artículo 334. Estrategia Nacional de Contratación Públi"
+    ],
+    [
+      "BOE-A-2009-7352",
+      "title3",
+      "art-7",
+      "Artículo 7. Titularidad de los bienes."
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title2",
+      "art-7",
+      "Artículo 7. Operaciones no sujetas al impuesto."
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title10",
+      "art-123",
+      "Artículo 123. Contenido del régimen simplificado."
+    ],
+    [
+      "BOE-A-1982-17235",
+      "title4",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-1982-17235",
+      "title4",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-1982-17235",
+      "title8",
+      "art-64",
+      "Artículo 64."
+    ],
+    [
+      "BOE-A-1982-17235",
+      "title9",
+      "art-70",
+      "Artículo 70."
+    ],
+    [
+      "BOE-A-1981-9564",
+      "title4",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1981-9564",
+      "title5",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title5",
+      "art-67",
+      "Artículo 67. Requisitos."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title8",
+      "art-127",
+      "Artículo 127. Requisitos específicos."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title15",
+      "art-244",
+      "Artículo 244. Contenido y efectos de la resolución del "
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title15",
+      "art-252",
+      "Artículo 252. Resolución del procedimiento para la impo"
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title11",
+      "art-272",
+      "Artículo 272."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title14",
+      "art-351",
+      "Artículo 351."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title14",
+      "art-356",
+      "Artículo 356."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title14",
+      "art-358",
+      "Artículo 358."
+    ],
+    [
+      "BOE-A-2015-11719",
+      "title2",
+      "art-3",
+      "Artículo 3. Personal funcionario de las Entidades Local"
+    ],
+    [
+      "BOE-A-2015-11719",
+      "title9",
+      "art-100",
+      "Artículo 100. Órganos de cooperación."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title2",
+      "art-13",
+      "Art. 13."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title2",
+      "art-26",
+      "Art. 26."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title2",
+      "art-44",
+      "Art. 44."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title2",
+      "art-50",
+      "Art. 50."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title2",
+      "art-51",
+      "Art. 51."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title3",
+      "art-61",
+      "Art. 61."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title3",
+      "art-62",
+      "Art. 62."
+    ],
+    [
+      "BOE-A-1986-21944",
+      "title3",
+      "art-107",
+      "Art. 107."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title4",
+      "art-30",
+      "Artículo 30. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title4",
+      "art-31",
+      "Artículo 31. Competencias de desarrollo legislativo y e"
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-70",
+      "Artículo 70. Competencias propias."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-75",
+      "Artículo 75. Los municipios."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-24-bis",
+      "Artículo 24 bis."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title3",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title3",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-55",
+      "Artículo 55."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-59",
+      "Artículo 59."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-60",
+      "Artículo 60."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-62",
+      "Artículo 62."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-65",
+      "Artículo 65."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-69",
+      "Artículo 69."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-70",
+      "Artículo 70."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-70-bis",
+      "Artículo 70 bis."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-70-quater",
+      "Artículo 70 quater."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-75",
+      "Artículo 75."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-75-bis",
+      "Artículo 75 bis. Régimen retributivo de los miembros de"
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title6",
+      "art-84-bis",
+      "Artículo 84 bis."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title6",
+      "art-85",
+      "Artículo 85."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title6",
+      "art-85-bis",
+      "Artículo 85 bis."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title6",
+      "art-86",
+      "Artículo 86."
+    ]
+  ],
+  "logistica": [
+    [
+      "BOE-A-1992-26146",
+      "title2",
+      "art-25",
+      "Artículo 25. Competencias."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title2",
+      "art-26",
+      "Artículo 26. Funciones."
+    ],
+    [
+      "BOE-A-2011-11264",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-12-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 12/19"
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title5",
+      "art-169",
+      "Artículo 169. Transportes."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title6",
+      "art-71",
+      "Artículo 71. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección General de Estrategias de Movili"
+    ]
+  ],
+  "lograr": [
+    [
+      "BOE-A-1992-26146",
+      "title2",
+      "art-36",
+      "Artículo 36. Competencias."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de intervención de las Administr"
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title1",
+      "art-34",
+      "Artículo 34. Indemnización."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title7",
+      "art-305",
+      "Artículo 305. Vicios o defectos durante el plazo de gar"
+    ],
+    [
+      "BOE-A-1982-17235",
+      "title7",
+      "art-62",
+      "Artículo 62."
+    ],
+    [
+      "BOE-A-2015-11719",
+      "title6",
+      "art-84",
+      "Artículo 84. La movilidad voluntaria entre Administraci"
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title2",
+      "art-12",
+      "Artículo 12. Contenido del plan estratégico."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title3",
+      "art-72",
+      "Artículo 72. Objetivos en materia de formación profesio"
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title4",
+      "art-78",
+      "Artículo 78. Objetivos nacionales en materia de ahorro "
+    ]
+  ],
+  "logisticos": [
+    [
+      "BOE-A-1992-26146",
+      "title2",
+      "art-37",
+      "Artículo 37. Funciones."
+    ]
+  ],
+  "localizada": [
+    [
+      "BOE-A-1992-26146",
+      "title2",
+      "art-40",
+      "Artículo 40. Consejo de Administración: Incompatibilida"
+    ]
+  ],
+  "localizacion": [
+    [
+      "BOE-A-1992-26146",
+      "title4",
+      "art-87",
+      "Artículo 87. Del servicio público de salvamento."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title5",
+      "art-115",
+      "Artículo 115. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-18536",
+      "title1",
+      "art-4",
+      "Artículo 4. Alimentación en comederos o muladares."
+    ],
+    [
+      "BOE-A-2011-18536",
+      "title1",
+      "art-8",
+      "Artículo 8. Información."
+    ],
+    [
+      "BOE-A-2010-20138",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-28-2005-de-26-de-dicie",
+      "Artículo único. Modificación de la Ley 28/2005, de 26 d"
+    ],
+    [
+      "BOE-A-1982-20824",
+      "title3",
+      "art-60",
+      "Artículo 60."
+    ],
+    [
+      "BOE-A-1982-17235",
+      "title3",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title4",
+      "art-57",
+      "Artículo 57. Acceso al empleo de las personas titulares"
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title10",
+      "art-166",
+      "Artículo 166. Determinación de la edad."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title14",
+      "art-214",
+      "Artículo 214. Registro de Menores Extranjeros No Acompa"
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title29",
+      "art-526",
+      "Artículo 526."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title7",
+      "art-98",
+      "Artículo 98. Administración de Justicia."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-16",
+      "Artículo 16. Dirección General del Instituto Geográfico"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-61",
+      "Artículo 61. Transparencia de la información."
+    ]
+  ],
+  "locales": [
+    [
+      "BOE-A-1992-26146",
+      "title4",
+      "art-87",
+      "Artículo 87. Del servicio público de salvamento."
+    ],
+    [
+      "BOE-A-2003-23102",
+      "title1",
+      "art-4",
+      "Artículo 4. La dimensión local de la política de empleo"
+    ],
+    [
+      "BOE-A-2003-23102",
+      "title4",
+      "art-24",
+      "Artículo 24. Principios generales de las políticas acti"
+    ],
+    [
+      "BOE-A-2013-3906",
+      "title1",
+      "art-7",
+      "Artículo 7. Fomento del sistema EMAS."
+    ],
+    [
+      "BOE-A-2015-11430",
+      "title2",
+      "art-3",
+      "Artículo 3. Fuentes de la relación laboral."
+    ],
+    [
+      "BOE-A-2015-11430",
+      "title2",
+      "art-37",
+      "Artículo 37. Descanso semanal, fiestas y permisos."
+    ],
+    [
+      "BOE-A-2015-11430",
+      "title3",
+      "art-77",
+      "Artículo 77. Las asambleas de trabajadores."
+    ],
+    [
+      "BOE-A-2015-11430",
+      "title3",
+      "art-81",
+      "Artículo 81. Locales y tablón de anuncios."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title1",
+      "art-25",
+      "Artículo 25. Principio de legalidad."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title1",
+      "art-50",
+      "Artículo 50. Trámites preceptivos para la suscripción d"
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title2",
+      "art-63",
+      "Artículo 63. Los Subsecretarios."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title2",
+      "art-65",
+      "Artículo 65. Los Secretarios generales técnicos."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title2",
+      "art-66",
+      "Artículo 66. Los Directores generales."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title2",
+      "art-70",
+      "Artículo 70. Los Directores Insulares de la Administrac"
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title2",
+      "art-72",
+      "Artículo 72. Los Delegados del Gobierno en las Comunida"
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title2",
+      "art-73",
+      "Artículo 73. Competencias de los Delegados del Gobierno"
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title2",
+      "art-74",
+      "Artículo 74. Los Subdelegados del Gobierno en las provi"
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title2",
+      "art-75",
+      "Artículo 75. Competencias de los Subdelegados del Gobie"
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title3",
+      "art-119",
+      "Artículo 119. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title4",
+      "art-141",
+      "Artículo 141. Deber de colaboración entre las Administr"
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title4",
+      "art-145",
+      "Artículo 145. Órganos de cooperación."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title4",
+      "art-154",
+      "Artículo 154. Comisiones Territoriales de Coordinación."
+    ],
+    [
+      "BOE-A-2011-11264",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-12-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 12/19"
+    ],
+    [
+      "BOE-A-2011-11264",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-55-1999-de-29-de-dic",
+      "Artículo segundo. Modificación de la Ley 55/1999, de 29"
+    ],
+    [
+      "BOE-A-2010-20138",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-28-2005-de-26-de-dicie",
+      "Artículo único. Modificación de la Ley 28/2005, de 26 d"
+    ],
+    [
+      "BOE-A-2014-12326",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-12326",
+      "title1",
+      "art-7",
+      "Artículo 7. Competencias de las Comunidades Autónomas y"
+    ],
+    [
+      "BOE-A-2014-12326",
+      "title4",
+      "art-44",
+      "Artículo 44. Competencia."
+    ],
+    [
+      "BOE-A-2014-12326",
+      "title5",
+      "art-52",
+      "Artículo 52. Celebración de acuerdos internacionales ad"
+    ],
+    [
+      "BOE-A-2014-12326",
+      "title5",
+      "art-53",
+      "Artículo 53. Celebración de acuerdos internacionales no"
+    ],
+    [
+      "BOE-A-1982-20824",
+      "title2",
+      "art-18-bis",
+      "Artículo 18 bis."
+    ],
+    [
+      "BOE-A-1982-20824",
+      "title3",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-1982-20824",
+      "title3",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-1983-6317",
+      "title3",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1983-6317",
+      "title4",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title1",
+      "art-2",
+      "Artículo 2. La Generalitat."
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title2",
+      "art-29",
+      "Artículo 29. Derecho de participación."
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title3",
+      "art-78",
+      "Artículo 78. Funciones y relaciones con otras instituci"
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title3",
+      "art-80",
+      "Artículo 80. Funciones y relaciones con el Tribunal de "
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title3",
+      "art-84",
+      "Artículo 84. Competencias locales."
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title3",
+      "art-85",
+      "Artículo 85. El Consejo de Gobiernos Locales."
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title3",
+      "art-92",
+      "Artículo 92. La comarca."
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title3",
+      "art-93",
+      "Artículo 93. Los demás entes locales supramunicipales."
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title5",
+      "art-122",
+      "Artículo 122. Consultas populares."
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title5",
+      "art-132",
+      "Artículo 132. Emergencias y protección civil."
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title5",
+      "art-141",
+      "Artículo 141. Juego y espectáculos."
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title5",
+      "art-151",
+      "Artículo 151. Organización territorial."
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title5",
+      "art-156",
+      "Artículo 156. Protección de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title5",
+      "art-160",
+      "Artículo 160. Régimen local."
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title5",
+      "art-163",
+      "Artículo 163. Seguridad privada."
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title5",
+      "art-164",
+      "Artículo 164. Seguridad pública."
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title6",
+      "art-199",
+      "Artículo 199. Coordinación de las acciones exteriores."
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title7",
+      "art-204",
+      "Artículo 204. La Agencia Tributaria de Cataluña."
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title7",
+      "art-217",
+      "Artículo 217. Principios rectores."
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title7",
+      "art-218",
+      "Artículo 218. Autonomía y competencias financieras."
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title7",
+      "art-219",
+      "Artículo 219. Suficiencia de recursos."
+    ],
+    [
+      "BOE-A-2006-13087",
+      "title7",
+      "art-220",
+      "Artículo 220. Ley de haciendas locales."
+    ],
+    [
+      "BOE-A-2002-24252",
+      "title2",
+      "art-16",
+      "Artículo 16. Inversiones de los fondos de pensiones."
+    ],
+    [
+      "BOE-A-2002-24252",
+      "title2",
+      "art-67",
+      "Artículo 67. Tipos de planes de pensiones de empleo sim"
+    ],
+    [
+      "BOE-A-2004-3453",
+      "title4",
+      "art-70",
+      "Artículo 70. Inversiones aptas de los fondos de pension"
+    ],
+    [
+      "BOE-A-2004-3453",
+      "title4",
+      "art-72",
+      "Artículo 72. Criterios de diversificación, dispersión y"
+    ],
+    [
+      "BOE-A-2004-3453",
+      "title8",
+      "art-112",
+      "Artículo 112. Promotores y partícipes de los planes de "
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title1",
+      "art-6",
+      "Artículo 6. Convenios y encomiendas de gestión."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title1",
+      "art-19",
+      "Artículo 19. Delimitación general."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title2",
+      "art-46",
+      "Artículo 46. Órgano competente para la resolución del r"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title3",
+      "art-73",
+      "Artículo 73. Efectos de la declaración de la prohibició"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title3",
+      "art-96",
+      "Artículo 96. Certificaciones de Registros de Licitadore"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title5",
+      "art-106",
+      "Artículo 106. Exigencia y régimen de la garantía provis"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title5",
+      "art-108",
+      "Artículo 108. Garantías definitivas admisibles."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title6",
+      "art-228",
+      "Artículo 228. Creación de centrales de contratación por"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title7",
+      "art-236",
+      "Artículo 236. Replanteo del proyecto."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title7",
+      "art-247",
+      "Artículo 247. Estudio de viabilidad."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title7",
+      "art-248",
+      "Artículo 248. Anteproyecto de construcción y explotació"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title7",
+      "art-260",
+      "Artículo 260. Zonas complementarias de explotación come"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title7",
+      "art-261",
+      "Artículo 261. Prerrogativas y derechos de la Administra"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title7",
+      "art-271",
+      "Artículo 271. Emisión de obligaciones y otros títulos."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title7",
+      "art-302",
+      "Artículo 302. Pago en metálico y en otros bienes."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title10",
+      "art-328",
+      "Artículo 328. Junta Consultiva de Contratación Pública "
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title10",
+      "art-329",
+      "Artículo 329. Comité de cooperación en materia de contr"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title10",
+      "art-330",
+      "Artículo 330. Órganos consultivos en materia de contrat"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title10",
+      "art-331",
+      "Artículo 331. Aportación de información por las Comunid"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title10",
+      "art-332",
+      "Artículo 332. Oficina Independiente de Regulación y Sup"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title10",
+      "art-333",
+      "Artículo 333. La Oficina Nacional de Evaluación."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title11",
+      "art-341",
+      "Artículo 341. Registros de licitadores y empresas clasi"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title12",
+      "art-347",
+      "Artículo 347. Plataforma de Contratación del Sector Púb"
+    ],
+    [
+      "BOE-A-2009-7352",
+      "title3",
+      "art-7",
+      "Artículo 7. Titularidad de los bienes."
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title2",
+      "art-7",
+      "Artículo 7. Operaciones no sujetas al impuesto."
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title2",
+      "art-11",
+      "Artículo 11. Concepto de prestación de servicios."
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title3",
+      "art-48",
+      "Artículo 48. Importaciones de bienes con fines de promo"
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title8",
+      "art-91",
+      "Artículo 91. Tipos impositivos reducidos."
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title9",
+      "art-95",
+      "Artículo 95. Limitaciones del derecho a deducir."
+    ],
+    [
+      "BOE-A-2009-19915",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-instalaciones-",
+      "Artículo único. Modificación del Reglamento de Instalac"
+    ],
+    [
+      "BOE-A-1983-15108",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1982-17235",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1982-17235",
+      "title3",
+      "art-39",
+      "Artículo 39. La Sindicatura de Comptes."
+    ],
+    [
+      "BOE-A-1982-17235",
+      "title3",
+      "art-43",
+      "Artículo 43. El Consell Jurídic Consultiu."
+    ],
+    [
+      "BOE-A-1982-17235",
+      "title4",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-1982-17235",
+      "title4",
+      "art-55",
+      "Artículo 55."
+    ],
+    [
+      "BOE-A-1982-17235",
+      "title5",
+      "art-59",
+      "Artículo 59."
+    ],
+    [
+      "BOE-A-1982-17235",
+      "title8",
+      "art-63",
+      "Artículo 63."
+    ],
+    [
+      "BOE-A-1982-17235",
+      "title8",
+      "art-64",
+      "Artículo 64."
+    ],
+    [
+      "BOE-A-1982-17235",
+      "title8",
+      "art-65",
+      "Artículo 65."
+    ],
+    [
+      "BOE-A-1982-17235",
+      "title9",
+      "art-70",
+      "Artículo 70."
+    ],
+    [
+      "BOE-A-1981-9564",
+      "title4",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1981-9564",
+      "title5",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-1981-9564",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1981-9564",
+      "title6",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title3",
+      "art-26",
+      "Artículo 26. Lugares y formas de presentación de las so"
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title5",
+      "art-88",
+      "Artículo 88. Excepciones a la autorización de trabajo."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title7",
+      "art-122",
+      "Artículo 122. Tramitación del procedimiento de ofertas "
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title14",
+      "art-214",
+      "Artículo 214. Registro de Menores Extranjeros No Acompa"
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title15",
+      "art-218",
+      "Artículo 218. Iniciación del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title5",
+      "art-74",
+      "Artículo 74."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title8",
+      "art-168",
+      "Artículo 168."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title14",
+      "art-356",
+      "Artículo 356."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title15",
+      "art-389",
+      "Artículo 389."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title15",
+      "art-395",
+      "Artículo 395."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title21",
+      "art-445",
+      "Artículo 445."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title21",
+      "art-459",
+      "Artículo 459."
+    ]
+  ],
+  "londres": [
+    [
+      "BOE-A-1992-26146",
+      "title5",
+      "art-107",
+      "Artículo 107. Hundimiento de buques."
+    ]
+  ],
+  "lomo": [
+    [
+      "BOE-A-2014-318",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-318",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-318",
+      "title2",
+      "art-3",
+      "Artículo 3. Denominación de venta."
+    ],
+    [
+      "BOE-A-2014-318",
+      "title2",
+      "art-4",
+      "Artículo 4. Etiquetado."
+    ],
+    [
+      "BOE-A-2014-318",
+      "title4",
+      "art-9",
+      "Artículo 9. Identificación de canales y marcado de piez"
+    ],
+    [
+      "BOE-A-2014-318",
+      "title5",
+      "art-11",
+      "Artículo 11. Elaboración del jamón, paleta y caña de lo"
+    ],
+    [
+      "BOE-A-2014-318",
+      "title5",
+      "art-12",
+      "Articulo 12. Características del jamón, la paleta y la "
+    ]
+  ],
+  "lote": [
+    [
+      "BOE-A-2014-318",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-318",
+      "title2",
+      "art-3",
+      "Artículo 3. Denominación de venta."
+    ],
+    [
+      "BOE-A-2014-318",
+      "title3",
+      "art-5",
+      "Artículo 5. Identificación de los animales y registro d"
+    ],
+    [
+      "BOE-A-2014-318",
+      "title3",
+      "art-6",
+      "Artículo 6. Condiciones de manejo para los animales que"
+    ],
+    [
+      "BOE-A-2014-318",
+      "title4",
+      "art-9",
+      "Artículo 9. Identificación de canales y marcado de piez"
+    ],
+    [
+      "BOE-A-2014-318",
+      "title4",
+      "art-10",
+      "Artículo 10. Trazabilidad."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title1",
+      "art-20",
+      "Artículo 20. Contratos de obras, de concesión de obras "
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title1",
+      "art-21",
+      "Artículo 21. Contratos de suministro sujetos a una regu"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title1",
+      "art-22",
+      "Artículo 22. Contratos de servicios sujetos a una regul"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title4",
+      "art-99",
+      "Artículo 99. Objeto del contrato."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title6",
+      "art-140",
+      "Artículo 140. Presentación de la documentación acredita"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title6",
+      "art-221",
+      "Artículo 221. Adjudicación de contratos basados en un a"
+    ]
+  ],
+  "longitudinalmente": [
+    [
+      "BOE-A-2014-318",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "lomos": [
+    [
+      "BOE-A-2014-318",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-318",
+      "title6",
+      "art-16",
+      "Artículo 16. Deber de información."
+    ]
+  ],
+  "longisimos": [
+    [
+      "BOE-A-2014-318",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "loncheado": [
+    [
+      "BOE-A-2014-318",
+      "title2",
+      "art-3",
+      "Artículo 3. Denominación de venta."
+    ]
+  ],
+  "loncheados": [
+    [
+      "BOE-A-2014-318",
+      "title2",
+      "art-4",
+      "Artículo 4. Etiquetado."
+    ],
+    [
+      "BOE-A-2014-318",
+      "title4",
+      "art-9",
+      "Artículo 9. Identificación de canales y marcado de piez"
+    ]
+  ],
+  "logotipos": [
+    [
+      "BOE-A-2014-318",
+      "title2",
+      "art-4",
+      "Artículo 4. Etiquetado."
+    ],
+    [
+      "BOE-A-2010-20138",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-28-2005-de-26-de-dicie",
+      "Artículo único. Modificación de la Ley 28/2005, de 26 d"
+    ]
+  ],
+  "lotes": [
+    [
+      "BOE-A-2014-318",
+      "title3",
+      "art-5",
+      "Artículo 5. Identificación de los animales y registro d"
+    ],
+    [
+      "BOE-A-2014-318",
+      "title4",
+      "art-9",
+      "Artículo 9. Identificación de canales y marcado de piez"
+    ],
+    [
+      "BOE-A-2014-318",
+      "title4",
+      "art-10",
+      "Artículo 10. Trazabilidad."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title1",
+      "art-20",
+      "Artículo 20. Contratos de obras, de concesión de obras "
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title1",
+      "art-21",
+      "Artículo 21. Contratos de suministro sujetos a una regu"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title1",
+      "art-22",
+      "Artículo 22. Contratos de servicios sujetos a una regul"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title3",
+      "art-87",
+      "Artículo 87. Acreditación de la solvencia económica y f"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title4",
+      "art-99",
+      "Artículo 99. Objeto del contrato."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title4",
+      "art-101",
+      "Artículo 101. Valor estimado."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title5",
+      "art-106",
+      "Artículo 106. Exigencia y régimen de la garantía provis"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title6",
+      "art-116",
+      "Artículo 116. Expediente de contratación: iniciación y "
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title6",
+      "art-140",
+      "Artículo 140. Presentación de la documentación acredita"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title6",
+      "art-221",
+      "Artículo 221. Adjudicación de contratos basados en un a"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title7",
+      "art-285",
+      "Artículo 285. Pliegos y anteproyecto de obra y explotac"
+    ]
+  ],
+  "lonchas": [
+    [
+      "BOE-A-2014-318",
+      "title4",
+      "art-9",
+      "Artículo 9. Identificación de canales y marcado de piez"
+    ]
+  ],
+  "logotipo": [
+    [
+      "BOE-A-2013-3906",
+      "title2",
+      "art-10",
+      "Artículo 10. Notificación a la organización de la inscr"
+    ]
+  ],
+  "localizara": [
+    [
+      "BOE-A-2013-12630",
+      "title1",
+      "art-2",
+      "Artículo 2. Gestión y organización del Registro Público"
+    ]
+  ],
+  "logica": [
+    [
+      "BOE-A-2011-17835",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "logicos": [
+    [
+      "BOE-A-2011-17835",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "logico": [
+    [
+      "BOE-A-2011-17835",
+      "title6",
+      "art-21",
+      "Artículo 21. Control de acceso y seguridad."
+    ]
+  ],
+  "logicas": [
+    [
+      "BOE-A-2011-17835",
+      "title6",
+      "art-21",
+      "Artículo 21. Control de acceso y seguridad."
+    ]
+  ],
+  "logicamente": [
+    [
+      "BOE-A-2011-17835",
+      "title6",
+      "art-24",
+      "Artículo 24. Registro y trazabilidad de las operaciones"
+    ]
+  ],
+  "localidad": [
+    [
+      "BOE-A-2015-11430",
+      "title2",
+      "art-40",
+      "Artículo 40. Movilidad geográfica."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title2",
+      "art-69",
+      "Artículo 69. Las Delegaciones y las Subdelegaciones del"
+    ],
+    [
+      "BOE-A-1982-6884",
+      "title1",
+      "articulo-undecimo",
+      "Artículo undécimo."
+    ],
+    [
+      "BOE-A-1983-15108",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title4",
+      "art-49",
+      "Artículo 49. Prórroga de estancia de corta duración sin"
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title5",
+      "art-74",
+      "Artículo 74. Requisitos."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title9",
+      "art-157",
+      "Artículo 157. Ámbito de aplicación, requisitos y proced"
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title9",
+      "art-182",
+      "Artículo 182."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title10",
+      "art-213",
+      "Artículo 213."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title14",
+      "art-373",
+      "Artículo 373."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title20",
+      "art-437",
+      "Artículo 437."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title20",
+      "art-439-ter",
+      "Artículo 439 ter."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title26",
+      "art-508",
+      "Artículo 508."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title26",
+      "art-509",
+      "Artículo 509."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title29",
+      "art-529",
+      "Artículo 529."
+    ],
+    [
+      "BOE-A-2015-11719",
+      "title4",
+      "art-48",
+      "Artículo 48. Permisos de los funcionarios públicos."
+    ],
+    [
+      "BOE-A-2015-11719",
+      "title6",
+      "art-82",
+      "Artículo 82. Movilidad por razón de violencia de género"
+    ],
+    [
+      "BOE-A-2015-11719",
+      "title7",
+      "art-87",
+      "Artículo 87. Servicios especiales."
+    ],
+    [
+      "BOE-A-2015-11719",
+      "title7",
+      "art-89",
+      "Artículo 89. Excedencia."
+    ],
+    [
+      "BOE-A-2015-11719",
+      "title8",
+      "art-96",
+      "Artículo 96. Sanciones."
+    ]
+  ],
+  "logrado": [
+    [
+      "BOE-A-2015-11430",
+      "title4",
+      "art-91",
+      "Artículo 91. Aplicación e interpretación del convenio c"
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title10",
+      "art-216-bis-4",
+      "Artículo 216 bis 4."
+    ],
+    [
+      "BOE-A-2015-11719",
+      "title4",
+      "art-45",
+      "Artículo 45. Solución extrajudicial de conflictos colec"
+    ]
+  ],
+  "lograrlos": [
+    [
+      "BOE-A-2015-10566",
+      "title3",
+      "art-85",
+      "Artículo 85. Control de eficacia y supervisión continua"
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title3",
+      "art-96",
+      "Artículo 96. Disolución de organismos públicos estatale"
+    ]
+  ],
+  "logro": [
+    [
+      "BOE-A-2015-10566",
+      "title4",
+      "art-140",
+      "Artículo 140. Principios de las relaciones interadminis"
+    ],
+    [
+      "BOE-A-2023-2027",
+      "title4",
+      "art-18",
+      "Artículo 18. Catálogo de medidas estandarizadas de efic"
+    ],
+    [
+      "BOE-A-2015-11719",
+      "title4",
+      "art-20",
+      "Artículo 20. La evaluación del desempeño."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title2",
+      "art-23",
+      "Artículo 23. Bienestar y cohesión social."
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title1",
+      "art-8",
+      "Artículo 8. Principios generales."
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title2",
+      "art-32",
+      "Artículo 32. Sostenibilidad presupuestaria de las Admin"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title3",
+      "art-31",
+      "Artículo 31. Seguimiento de la salud."
+    ]
+  ],
+  "logistico": [
+    [
+      "BOE-A-2014-12326",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "localizarse": [
+    [
+      "BOE-A-1983-6317",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ]
+  ],
+  "lonjas": [
+    [
+      "BOE-A-2006-13087",
+      "title5",
+      "art-119",
+      "Artículo 119. Caza, pesca, actividades marítimas y orde"
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-25",
+      "Artículo 25."
+    ]
+  ],
+  "localizados": [
+    [
+      "BOE-A-2006-13087",
+      "title5",
+      "art-169",
+      "Artículo 169. Transportes."
+    ]
+  ],
+  "localizadas": [
+    [
+      "BOE-A-2006-13087",
+      "title5",
+      "art-169",
+      "Artículo 169. Transportes."
+    ]
+  ],
+  "logra": [
+    [
+      "BOE-A-2006-13087",
+      "title8",
+      "art-223",
+      "Artículo 223. La reforma del resto de los Títulos."
+    ],
+    [
+      "BOE-A-1982-17235",
+      "title3",
+      "art-27",
+      "Artículo 27."
+    ]
+  ],
+  "lograrse": [
+    [
+      "BOE-A-2002-24252",
+      "title2",
+      "art-32",
+      "Artículo 32. Disolución y terminación administrativas."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title6",
+      "art-168",
+      "Artículo 168. Supuestos de aplicación del procedimiento"
+    ]
+  ],
+  "logisticas": [
+    [
+      "BOE-A-2017-12902",
+      "title1",
+      "art-5",
+      "Artículo 5. Negocios jurídicos y contratos excluidos en"
+    ]
+  ],
+  "logren": [
+    [
+      "BOE-A-2017-12902",
+      "title1",
+      "art-6",
+      "Artículo 6. Convenios y encomiendas de gestión."
+    ]
+  ],
+  "loterias": [
+    [
+      "BOE-A-1992-28740",
+      "title3",
+      "art-20",
+      "Artículo 20. Exenciones en operaciones interiores."
+    ]
+  ],
+  "logopedas": [
+    [
+      "BOE-A-1992-28740",
+      "title3",
+      "art-20",
+      "Artículo 20. Exenciones en operaciones interiores."
+    ]
+  ],
+  "log": [
+    [
+      "BOE-A-2009-19915",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-de-instalaciones-",
+      "Artículo único. Modificación del Reglamento de Instalac"
+    ]
+  ],
+  "localizador": [
+    [
+      "BOE-A-2019-4717",
+      "title2",
+      "art-12",
+      "Artículo 12. Documentación justificativa de los transpo"
+    ],
+    [
+      "BOE-A-2020-6473",
+      "title2",
+      "art-10",
+      "Artículo 10. Documentación justificativa de los transpo"
+    ]
+  ],
+  "localidades": [
+    [
+      "BOE-A-1982-6884",
+      "title1",
+      "articulo-undecimo",
+      "Artículo undécimo."
+    ],
+    [
+      "BOE-A-1983-15108",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title2",
+      "art-1",
+      "Artículo 1. Entrada por pasos fronterizos."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title4",
+      "art-57",
+      "Artículo 57. Acceso al empleo de las personas titulares"
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title20",
+      "art-436",
+      "Artículo 436."
+    ],
+    [
+      "BOE-A-2015-11719",
+      "title6",
+      "art-82",
+      "Artículo 82. Movilidad por razón de violencia de género"
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title4",
+      "art-62",
+      "Artículo 62. Principios de organización y funcionamient"
+    ],
+    [
+      "BOE-A-2011-4117",
+      "title4",
+      "art-95",
+      "Artículo 95. Servicios de transporte de interés público"
+    ]
+  ],
+  "localicen": [
+    [
+      "BOE-A-2024-24099",
+      "title10",
+      "art-166",
+      "Artículo 166. Determinación de la edad."
+    ]
+  ],
+  "lograre": [
+    [
+      "BOE-A-1985-12666",
+      "title39",
+      "art-606",
+      "Artículo 606."
+    ]
+  ]
+};

@@ -1,0 +1,56 @@
+// Fragmento de índice invertido (lg).
+window.BOE_SEARCH_SHARDS = window.BOE_SEARCH_SHARDS || {};
+window.BOE_SEARCH_SHARDS["lg"] = {
+  "lgtbi": [
+    [
+      "BOE-A-2015-11430",
+      "title2",
+      "art-17",
+      "Artículo 17. No discriminación en las relaciones labora"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title3",
+      "art-71",
+      "Artículo 71. Prohibiciones de contratar."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title1",
+      "art-4",
+      "Artículo 4. Marco específico de promoción de la igualda"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title1",
+      "art-7",
+      "Artículo 7. Práctica deportiva de las personas menores "
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title2",
+      "art-14",
+      "Artículo 14. Competencias del Consejo Superior de Depor"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title10",
+      "art-124",
+      "Artículo 124. Instalaciones deportivas."
+    ]
+  ],
+  "lgtbifobia": [
+    [
+      "BOE-A-2022-24430",
+      "title2",
+      "art-14",
+      "Artículo 14. Competencias del Consejo Superior de Depor"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title10",
+      "art-124",
+      "Artículo 124. Instalaciones deportivas."
+    ]
+  ]
+};

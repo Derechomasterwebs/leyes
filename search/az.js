@@ -1,0 +1,80 @@
+// Fragmento de índice invertido (az).
+window.BOE_SEARCH_SHARDS = window.BOE_SEARCH_SHARDS || {};
+window.BOE_SEARCH_SHARDS["az"] = {
+  "azores": [
+    [
+      "BOE-A-1992-28740",
+      "title3",
+      "art-22",
+      "Artículo 22. Exenciones en las operaciones asimiladas a"
+    ]
+  ],
+  "azucar": [
+    [
+      "BOE-A-1992-28740",
+      "title3",
+      "art-65",
+      "Artículo 65. Importaciones de bienes que se vinculen al"
+    ]
+  ],
+  "azar": [
+    [
+      "BOE-A-1992-28740",
+      "title4",
+      "art-69",
+      "Artículo 69. Lugar de realización de las prestaciones d"
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title4",
+      "art-70",
+      "Artículo 70. Lugar de realización de las prestaciones d"
+    ]
+  ],
+  "azucares": [
+    [
+      "BOE-A-1992-28740",
+      "title8",
+      "art-91",
+      "Artículo 91. Tipos impositivos reducidos."
+    ]
+  ],
+  "azul": [
+    [
+      "BOE-A-1982-17235",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1981-9564",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title5",
+      "art-69",
+      "Artículo 69. Residencia de los familiares reagrupados, "
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title11",
+      "art-176",
+      "Artículo 176. Requisitos."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title11",
+      "art-177",
+      "Artículo 177. Procedimiento."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title13",
+      "art-201",
+      "Artículo 201. Extinción de la autorización de residenci"
+    ]
+  ]
+};

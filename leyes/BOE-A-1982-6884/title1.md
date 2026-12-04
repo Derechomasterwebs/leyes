@@ -1,0 +1,140 @@
+<!-- ART:articulo-primero -->
+# Artículo primero.
+
+La Comisión Mixta de Transferencias, constituida de acuerdo con la disposición transitoria cuarta del Estatuto de Autonomía para Galicia, ajustará su actuación a las presentes normas, que formula ella misma dentro de los preceptos de la referida disposición transitoria y restantes normas del citado Estatuto.
+
+<!-- ART:articulo-segundo -->
+# Artículo segundo.
+
+La Comisión Mixta estará compuesta paritariamente por nueve Vocales, designados por el Gobierno y otros nueve por la Junta de Galicia, y será presidida por el Ministro de Administración Territorial y por un representante expresamente designado por la Junta. El primero actuará como Presidente y el segundo como Vicepresidente y ejercerán las funciones inherentes a dichos cargos.
+
+Tanto el Presidente como el Vicepresidente, así como los Vocales, podrán ser sustituidos en cualquier momento por los órganos que los hayan designado, comunicándolo oficialmente a la propia Comisión.
+
+<!-- ART:articulo-tercero -->
+# Artículo tercero.
+
+La Secretaría de la Comisión será ejercida por un funcionario del Estado y otro de la Junta, designados por la Comisión, sobre propuestas del Presidente y del Vicepresidente de aquélla, respectivamente.
+
+Conjuntamente levantarán actas de las reuniones de la Comisión, autorizadas con sus firmas y visadas por la Presidencia, y expedirán las certificaciones de los acuerdos que deban ser elevados como propuestas a la aprobación del Consejo de Ministros.
+
+El Secretario propuesto por el Presidente custodiará la documentación y atenderá el funcionamiento interno de la Comisión.
+
+<!-- ART:articulo-cuarto -->
+# Artículo cuarto.
+
+La Comisión se reunirá en Pleno en Madrid o en el territorio de la Comunidad Autónoma según decida la Presidencia. La convocatoria corresponderá al Presidente, de acuerdo con el Vicepresidente, y será notificada a los Vocales con una antelación mínima de cuarenta y ocho horas, excepto en los casos de urgencia libremente apreciados por el convocante.
+
+De cada reunión se levantará un acta conteniendo la lista de asistentes y los acuerdos habidos, prescindiendo de la deliberación, salvo que la Presidencia o algún Vocal solicite se incluya alguna manifestación producida en el curso de la reunión. Las actas se extenderán por duplicado, en interés de la representación del Estado y de la Comunidad Autónoma.
+
+<!-- ART:articulo-quinto -->
+# Artículo quinto.
+
+Corresponderá al Pleno aprobar los acuerdos de transferencia de funciones y traspasos de servicios, con el contenido que se determina más adelante, y tomará las demás decisiones que correspondan a la competencia de aquél. En especial, le corresponderá la interpretación y desarrollo de las presentes normas y resolver las cuestiones que le sometan los Organismos encargados de llevar a cumplimiento y ejecución los acuerdos antes mencionados.
+
+Los acuerdos se adoptarán por consenso de las dos representaciones y se entenderá formalizada la propuesta al Gobierno cuando den su conformidad expresa a los mismos el Presidente y el Vicepresidente de la Comisión.
+
+<!-- ART:articulo-sexto -->
+# Artículo sexto.
+
+Uno. Sin perjuicio de lo dispuesto en el apartado siguiente, para preparar los traspasos y para verificarlos por bloques orgánicos de naturaleza homogénea la Comisión Mixta de Transferencias estará asistida por comisiones sectoriales de ámbito nacional agrupadas por materia cuyo cometido fundamental será determinar con la representación de la Administración del Estado los traspasos de competencias y de medios personales, financieros y materiales que debe recibir la Comunidad Autónoma.
+
+Las comisiones sectoriales trasladarán sus propuestas de acuerdo a la Comisión Mixta para que las ratifique, en su caso.
+
+Dos. Para la preparación de las transferencias y traspasos en materias de su Estatuto que excedan de lo previsto en el artículo ciento cuarenta y ocho de la Constitución o en aquellas otras de especial interés o significación para la Comunidad Autónoma de Galicia, la Comisión Mixta estará asistida por ponencias especializadas con participación paritaria de ambas representaciones que podrán tener la asistencia de los expertos que consideren convenientes.
+
+<!-- ART:articulo-septimo -->
+# Artículo séptimo.
+
+Los acuerdos de transferencias de funciones y atribuciones y de traspaso de servicios contendrán al menos los siguientes extremos:
+
+A) Referencia a las normas constitucionales y estatutarias en que se ampara la transferencia de competencias, funciones y servicios.
+
+B) Identificación concreta de los servicios transferidos y de las funciones y competencias que la Junta pasará a ejercer.
+
+C) Especificación, en su caso, de los servicios y de las funciones y competencias que sobre la materia objeto de traspaso continúan correspondiendo a la Administración del Estado.
+
+D) Identificación concreta y especificación, en su caso, de aquellas funciones concurrentes y compartidas entre ambas Administraciones, determinando las formas institucionales de cooperación entre ellas.
+
+E) Inventario detallado de los bienes, derechos y obligaciones de la Administración del Estado que se hallen adscritos a la prestación del servicio transferido o que pertenezcan por cualquier título a la institución que se traspasa, con especificación de los datos que permitan la correcta identificación de los bienes inmuebles y con determinación de las concesiones y contratos afectados por el traspaso.
+
+Los bienes, derechos y obligaciones traspasados continuarán en las mismas condiciones jurídicas, subrogándose en ellas la Junta.
+
+F) Relaciones nominales del personal adscrito a los servicios que se traspasan con expresión de su número de Registro de Personal y además, en el caso de los funcionarios, del Cuerpo, de su puesto de trabajo, situación administrativa y régimen de retribuciones; en el del personal laboral, de su categoría, puesto de trabajo y régimen de retribuciones y en el del personal contratado en régimen de Derecho administrativo, el Cuerpo o Escala al que se asimila y sus retribuciones. En ningún caso podrán transferirse plazas vacantes no dotadas presupuestariamente.
+
+G) Relación de vacantes dotadas presupuestariamente de los servicios e instituciones que se traspasan con indicación del Cuerpo al que están adscritas, nivel orgánico e importe de la dotación económica.
+
+H) La valoración definitiva o provisional del coste efectivo de los servicios transferidos, así como las modificaciones que, en su caso, deban operarse en los presupuestos del Estado o de los Organismos autónomos correspondientes. Cuando la valoración del coste sea definitiva se fijará el porcentaje equivalente sobre los ingresos del presupuesto del Estado. Dicha valoración se realizará de acuerdo con lo previsto en la disposición transitoria quinta punto dos del Estatuto de Autonomía.
+
+I) Inventario de la documentación administrativa relativa a los servicios o competencias transferidas.
+
+J) Fecha de efectividad de la transferencia de las competencias, funciones, servicios e instituciones traspasados.
+
+<!-- ART:articulo-octavo -->
+# Artículo octavo.
+
+Los expedientes en tramitación correspondientes a los servicios o competencias que estén pendientes de resolución definitiva antes de la fecha de efectividad de la transferencia se entregarán a la Comunidad Autónoma para su decisión. No obstante, los recursos administrativos contra resoluciones de la Administración del Estado se tramitarán y resolverán por los órganos de ésta.
+
+La entrega de bienes, derechos y obligaciones y documentación deberá formalizarse mediante la correspondiente acta de entrega y recepción, conforme a la normativa estatal correspondiente.
+
+Respecto a la documentación que se encuentre archivada, la Junta de Galicia podrá solicitar su entrega para la mejor prestación del servicio. La Administración del Estado la remitirá en su original o por copia, según crea conveniente en cada caso.
+
+<!-- ART:articulo-noveno -->
+# Artículo noveno.
+
+De cada uno de los acuerdos de traspasos de servicios que adopte la Comisión Mixta será expedida una certificación en forma, con arreglo a lo dispuesto en el artículo tercero, la cual será elevada al Gobierno a través del Ministerio de Administración Territorial, para su aprobación por Real Decreto, en el cual la certificación deberá figurar como anexo.
+
+La aprobación gubernamental será comunicada a la Presidencia de la Junta, por conducto reglamentario, a fin de que aquélla ordene su publicación en el «Diario Oficial de Galicia».
+
+<!-- ART:articulo-decimo -->
+# Artículo décimo.
+
+Será título suficiente para la inscripción en el Registro de la Propiedad del traspaso de bienes inmuebles de la Administración del Estado a la Comunidad Autónoma la certificación por la Comisión Mixta de los acuerdos de traspaso debidamente promulgados. Esta certificación deberá contener los requisitos exigidos por la legislación hipotecaria y expresión del carácter de traspaso y de las condiciones de la cesión.
+
+<!-- ART:articulo-undecimo -->
+# Artículo undécimo.
+
+Los funcionarios de carrera de la Administración Civil del Estado, de su Administración institucional y de las Entidades gestoras y Servicios comunes de la Seguridad Social, adscritos a funciones y servicios transferidos a Galicia, pasarán a depender de ésta con las siguientes peculiaridades:
+
+a) Quedarán en situación de supernumerarios en los Cuerpos o Escalas a que pertenezcan en el momento del traspaso, teniendo derecho de preferencia permanente para el reingreso al servicio activo en la localidad donde servían cuando pasaron a esta situación.
+
+El reingreso al servicio activo en otras localidades quedará sujeto a las normas que sean de aplicación general.
+
+b) El tiempo de servicios prestados en la Comunidad Autónoma les será computable a todos los efectos en los Cuerpos o Escalas a que pertenezcan en el momento del traspaso. Del mismo modo el tiempo de servicios acreditados en los Cuerpos o Escalas a que pertenezcan en el momento del traspaso serán computables a todos los efectos en la Comunidad Autónoma.
+
+En ningún caso podrá existir duplicidad en el cómputo de servicios.
+
+c) La Junta asumirá las obligaciones del Estado en materia de Seguridad Social respecto de estos funcionarios. En ningún caso podrá existir duplicidad de pensiones como consecuencia de los servicios prestados al Estado y a la Comunidad Autónoma.
+
+De acuerdo con lo establecido en la disposición transitoria cuarta, cuatro del Estatuto de Autonomía a dichos funcionarios les serán respetados los derechos de cualquier orden y naturaleza que les correspondan en el momento del traspaso, incluso el de participar en los concursos de traslado que convoque el Estado, en igualdad de condiciones que los restantes miembros de su Cuerpo o escala, pudiendo ejercer de esta manera su derecho permanente de opción.
+
+Las dotaciones presupuestarias de los funcionarios a que se refieren los párrafos anteriores serán transferidas a la Junta y se darán de baja en los Presupuestos Generales del Estado.
+
+A los funcionarios interinos, personal contratado en régimen de Derecho administrativo y personal laboral transferidos les serán respetados los derechos que les correspondan en el momento de la adscripción, y entre éstos el de concurrir a turnos restringidos de acceso a la Función Pública. Las dotaciones presupuestarias correspondientes se darán de baja en los Presupuestos Generales del Estado. En tanto no se modifique la naturaleza jurídica de la prestación de servicios, se mantendrá el régimen de Seguridad Social que les fuera aplicable en el momento de la adscripción, con cargo a la Junta de Galicia.
+
+<!-- ART:articulo-duodecimo -->
+# Artículo duodécimo.
+
+Los traspasos de servicios comprenderán la totalidad de las unidades administrativas correspondientes a dichos servicios transferidos de la Administración del Estado. Cuando ello no pueda legalmente conseguirse se establecerá la necesaria adaptación del servicio traspasado y su coordinación con los que siga prestando la Administración del Estado para conseguir el máximo rendimiento, evitando duplicidad o interferencia de actuaciones respectivas.
+
+En estos casos, se procurará asimismo no recurrir a la creación de comisiones paritarias u otros órganos de coordinación más que cuando sean inexcusables o resulten de alguna disposición del Estatuto de Galicia.
+
+<!-- ART:articulo-decimotercero -->
+# Artículo decimotercero.
+
+La Comisión Mixta procederá a las transferencias de competencias, funciones y servicios del Estado que le correspondan a la Comunidad Autónoma de Galicia según su Estatuto con la máxima celeridad posible y sin interrupción, hasta dejarlos completados en el más breve plazo.
+
+Sin perjuicio de los calendarios que para el mejor desarrollo de su trabajo pueda establecer en cada momento, en el plazo de dos años, a contar desde su constitución deberá acordar formalmente el término dentro del cual tendrá que completar la totalidad de los traspasos comprendidos en la función que tiene encomendada, elevando seguidamente dicho acuerdo al Gobierno Central y a la Junta.
+
+<!-- ART:articulo-decimocuarto -->
+# Artículo decimocuarto.
+
+Para el eficaz cumplimiento de las funciones que competen a la Comisión Mixta, ésta podrá:
+
+Primero. Reclamar de los diferentes Ministerios, Centros, Organismos autónomos y Dependencias Administrativas, por conducto reglamentario, la documentación e informes que sean necesarios para tomar los acuerdos de traspaso y consignar en los mismos los extremos referidos en el artículo séptimo.
+
+Segundo. Delegar en alguno de sus Vocales la práctica de las actuaciones o diligencias que considere precisas para llevar a cabo su cometido.
+
+<!-- ART:articulo-decimoquinto -->
+# Artículo decimoquinto.
+
+Una vez completado el traspaso de la totalidad de los servicios que constituye la finalidad de esta Comisión Mixta, la misma se disolverá.

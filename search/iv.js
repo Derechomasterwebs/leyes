@@ -1,0 +1,126 @@
+// Fragmento de índice invertido (iv).
+window.BOE_SEARCH_SHARDS = window.BOE_SEARCH_SHARDS || {};
+window.BOE_SEARCH_SHARDS["iv"] = {
+  "iva": [
+    [
+      "BOE-A-2017-12902",
+      "title3",
+      "art-63",
+      "Artículo 63. Perfil de contratante."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title5",
+      "art-107",
+      "Artículo 107. Exigencia de la garantía definitiva."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title6",
+      "art-150",
+      "Artículo 150. Clasificación de las ofertas y adjudicaci"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title6",
+      "art-153",
+      "Artículo 153. Formalización de los contratos."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title6",
+      "art-191",
+      "Artículo 191. Procedimiento de ejercicio."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title6",
+      "art-192",
+      "Artículo 192. Incumplimiento parcial o cumplimiento def"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title6",
+      "art-193",
+      "Artículo 193. Demora en la ejecución."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title6",
+      "art-205",
+      "Artículo 205. Modificaciones no previstas en el pliego "
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title6",
+      "art-206",
+      "Artículo 206. Obligatoriedad de las modificaciones del "
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title6",
+      "art-212",
+      "Artículo 212. Aplicación de las causas de resolución."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title7",
+      "art-233",
+      "Artículo 233. Contenido de los proyectos y responsabili"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title7",
+      "art-235",
+      "Artículo 235. Supervisión de proyectos."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title7",
+      "art-242",
+      "Artículo 242. Modificación del contrato de obras."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title7",
+      "art-246",
+      "Artículo 246. Efectos de la resolución."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title7",
+      "art-307",
+      "Artículo 307. Efectos de la resolución."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title7",
+      "art-313",
+      "Artículo 313. Causas y efectos de la resolución."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title7",
+      "art-315",
+      "Artículo 315. Indemnizaciones por desviaciones en la ej"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title8",
+      "art-319",
+      "Artículo 319. Efectos y extinción."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title10",
+      "art-324",
+      "Artículo 324. Autorización para contratar."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title11",
+      "art-346",
+      "Artículo 346. Registro de Contratos del Sector Público."
+    ]
+  ]
+};

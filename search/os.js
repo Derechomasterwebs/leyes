@@ -1,0 +1,1364 @@
+// Fragmento de índice invertido (os).
+window.BOE_SEARCH_SHARDS = window.BOE_SEARCH_SHARDS || {};
+window.BOE_SEARCH_SHARDS["os"] = {
+  "ostentar": [
+    [
+      "BOE-A-1992-26146",
+      "title1",
+      "art-5",
+      "Artículo 5. Puertos de interés general."
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title2",
+      "art-26",
+      "Artículo 26. Funciones."
+    ],
+    [
+      "BOE-A-2003-23102",
+      "title2",
+      "art-13",
+      "Artículo 13. Competencias."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title1",
+      "art-19",
+      "Artículo 19. Régimen de los órganos colegiados de la Ad"
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title2",
+      "art-62",
+      "Artículo 62. Los Secretarios de Estado."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title3",
+      "art-93",
+      "Artículo 93. Contenido de los estatutos."
+    ],
+    [
+      "BOE-A-2023-2027",
+      "title2",
+      "art-8",
+      "Artículo 8. Certificados de ahorro energético."
+    ],
+    [
+      "BOE-A-2002-24252",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios básicos de los planes de pension"
+    ],
+    [
+      "BOE-A-2002-24252",
+      "title2",
+      "art-7",
+      "Artículo 7. La comisión de control del plan de pensione"
+    ],
+    [
+      "BOE-A-2004-3453",
+      "title3",
+      "art-24",
+      "Artículo 24. Terminación de los planes de pensiones."
+    ],
+    [
+      "BOE-A-2004-3453",
+      "title3",
+      "art-30",
+      "Artículo 30. Composición de la comisión de control."
+    ],
+    [
+      "BOE-A-2004-3453",
+      "title3",
+      "art-44",
+      "Artículo 44. Terminación de los planes de empleo de pro"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title6",
+      "art-159",
+      "Artículo 159. Procedimiento abierto simplificado."
+    ],
+    [
+      "BOE-A-2019-4717",
+      "title2",
+      "art-11",
+      "Artículo 11. Identificación y firma de los interesados "
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title5",
+      "art-68",
+      "Artículo 68. Procedimiento."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title8",
+      "art-126",
+      "Artículo 126. Requisitos generales."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title8",
+      "art-152",
+      "Artículo 152."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title8",
+      "art-166",
+      "Artículo 166."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title39",
+      "art-598",
+      "Artículo 598."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-75",
+      "Artículo 75."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title9",
+      "art-129",
+      "Artículo 129. La asesoría jurídica."
+    ],
+    [
+      "BOE-A-2024-4865",
+      "title1",
+      "art-8",
+      "Artículo 8. Dirección General de Aviación Civil."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-67",
+      "Artículo 67. Participaciones significativas."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-68",
+      "Artículo 68. Posesión de títulos representativos en más"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-71",
+      "Artículo 71. Órgano de administración."
+    ],
+    [
+      "BOE-A-1991-30862",
+      "title3",
+      "art-12",
+      "Art. 12."
+    ]
+  ],
+  "ostenten": [
+    [
+      "BOE-A-1992-26146",
+      "title2",
+      "art-40",
+      "Artículo 40. Consejo de Administración: Incompatibilida"
+    ],
+    [
+      "BOE-A-2015-11430",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-11430",
+      "title3",
+      "art-76",
+      "Artículo 76. Reclamaciones en materia electoral."
+    ],
+    [
+      "BOE-A-2015-11430",
+      "title4",
+      "art-88",
+      "Artículo 88. Comisión negociadora."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title1",
+      "art-12",
+      "Artículo 12. Delegación de firma."
+    ],
+    [
+      "BOE-A-2023-2027",
+      "title4",
+      "art-19",
+      "Artículo 19. Subastas de necesidades de ahorro energéti"
+    ],
+    [
+      "BOE-A-2002-24252",
+      "title2",
+      "art-7",
+      "Artículo 7. La comisión de control del plan de pensione"
+    ],
+    [
+      "BOE-A-2002-24252",
+      "title2",
+      "art-20",
+      "Artículo 20. Entidades gestoras."
+    ],
+    [
+      "BOE-A-2002-24252",
+      "title2",
+      "art-28",
+      "Artículo 28. Aptitud y honorabilidad."
+    ],
+    [
+      "BOE-A-2004-3453",
+      "title3",
+      "art-31",
+      "Artículo 31. Designación o elección de los miembros de "
+    ],
+    [
+      "BOE-A-2004-3453",
+      "title3",
+      "art-44",
+      "Artículo 44. Terminación de los planes de empleo de pro"
+    ],
+    [
+      "BOE-A-2004-3453",
+      "title3",
+      "art-53",
+      "Artículo 53. Comisión de control del plan asociado."
+    ],
+    [
+      "BOE-A-2004-3453",
+      "title4",
+      "art-64",
+      "Artículo 64. Funcionamiento de la comisión de control d"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title2",
+      "art-44",
+      "Artículo 44. Recurso especial en materia de contratació"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title2",
+      "art-47",
+      "Artículo 47. Recursos contra actos de poderes adjudicad"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title9",
+      "art-321",
+      "Artículo 321. Adjudicación de contratos de las entidade"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title9",
+      "art-322",
+      "Artículo 322. Efectos, modificación y extinción de los "
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title2",
+      "art-7",
+      "Artículo 7. Operaciones no sujetas al impuesto."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title4",
+      "art-58",
+      "Artículo 58. Régimen especial de los estudios de especi"
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title10",
+      "art-161",
+      "Artículo 161. Definición, requisitos y procedimiento co"
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title8",
+      "art-149",
+      "Artículo 149."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title8",
+      "art-166",
+      "Artículo 166."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title14",
+      "art-329",
+      "Artículo 329."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title14",
+      "art-330",
+      "Artículo 330."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title14",
+      "art-356",
+      "Artículo 356."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title15",
+      "art-401",
+      "Artículo 401."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title17",
+      "art-431",
+      "Artículo 431."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title21",
+      "art-467",
+      "Artículo 467."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title40",
+      "art-626",
+      "Artículo 626."
+    ],
+    [
+      "BOE-A-2015-11719",
+      "title4",
+      "art-49",
+      "Artículo 49. Permisos por motivos de conciliación de la"
+    ],
+    [
+      "BOE-A-2015-11719",
+      "title6",
+      "art-82",
+      "Artículo 82. Movilidad por razón de violencia de género"
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title3",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title9",
+      "art-126",
+      "Artículo 126. Organización de la Junta de Gobierno Loca"
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title1",
+      "art-4",
+      "Artículo 4. Condición política de aragonés."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title1",
+      "art-9",
+      "Artículo 9. Eficacia de las normas."
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title1",
+      "art-13",
+      "Artículo 13. Requisitos para obtener la condición de be"
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title3",
+      "art-40",
+      "Artículo 40. Obligados al reintegro."
+    ],
+    [
+      "BOE-A-2003-20977",
+      "title5",
+      "art-69",
+      "Artículo 69. Responsabilidades."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title1",
+      "art-12",
+      "Artículo 12. Representación internacional."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-40",
+      "Artículo 40. Registro Estatal de Entidades Deportivas."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-46",
+      "Artículo 46. Contenido mínimo de los estatutos de las f"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-57",
+      "Artículo 57. Contenido mínimo de los estatutos de las l"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-68",
+      "Artículo 68. Posesión de títulos representativos en más"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-71",
+      "Artículo 71. Órgano de administración."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title8",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
+    ]
+  ],
+  "ostente": [
+    [
+      "BOE-A-1992-26146",
+      "title2",
+      "art-40",
+      "Artículo 40. Consejo de Administración: Incompatibilida"
+    ],
+    [
+      "BOE-A-1992-26146",
+      "title4",
+      "art-102",
+      "Artículo 102. Definición y régimen de gestión."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title3",
+      "art-120",
+      "Artículo 120. Régimen de adscripción."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title3",
+      "art-129",
+      "Artículo 129. Régimen de adscripción de las fundaciones"
+    ],
+    [
+      "BOE-A-2023-2027",
+      "title4",
+      "art-21",
+      "Artículo 21. Comisión de Coordinación del Sistema de Ce"
+    ],
+    [
+      "BOE-A-2004-3453",
+      "title5",
+      "art-84",
+      "Artículo 84. Retribuciones de las entidades gestoras y "
+    ],
+    [
+      "BOE-A-2004-3453",
+      "title7",
+      "art-103",
+      "Artículo 103. Comisión Promotora y de Seguimiento de lo"
+    ],
+    [
+      "BOE-A-2004-3453",
+      "title7",
+      "art-107",
+      "Artículo 107. Retribuciones de las entidades gestoras y"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title2",
+      "art-32",
+      "Artículo 32. Encargos de los poderes adjudicadores a me"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title2",
+      "art-33",
+      "Artículo 33. Encargos de entidades pertenecientes al se"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title2",
+      "art-41",
+      "Artículo 41. Revisión de oficio."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title2",
+      "art-44",
+      "Artículo 44. Recurso especial en materia de contratació"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title2",
+      "art-46",
+      "Artículo 46. Órgano competente para la resolución del r"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title2",
+      "art-47",
+      "Artículo 47. Recursos contra actos de poderes adjudicad"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title2",
+      "art-51",
+      "Artículo 51. Forma y lugar de interposición del recurso"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title3",
+      "art-72",
+      "Artículo 72. Apreciación de la prohibición de contratar"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title3",
+      "art-80",
+      "Artículo 80. Acuerdos o decisiones de clasificación: co"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title3",
+      "art-88",
+      "Artículo 88. Solvencia técnica en los contratos de obra"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title9",
+      "art-321",
+      "Artículo 321. Adjudicación de contratos de las entidade"
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title3",
+      "art-21",
+      "Artículo 21. Exenciones en las exportaciones de bienes."
+    ],
+    [
+      "BOE-A-2019-4717",
+      "title2",
+      "art-11",
+      "Artículo 11. Identificación y firma de los interesados "
+    ],
+    [
+      "BOE-A-2020-6473",
+      "title2",
+      "art-9",
+      "Artículo 9. Identificación y firma de los interesados e"
+    ],
+    [
+      "BOE-A-1982-17235",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title3",
+      "art-35",
+      "Artículo 35. Requisitos para obtener el visado."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title5",
+      "art-69",
+      "Artículo 69. Residencia de los familiares reagrupados, "
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title10",
+      "art-168",
+      "Artículo 168. Inicio del procedimiento de repatriación "
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title10",
+      "art-169",
+      "Artículo 169. Alegaciones y determinación del periodo d"
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title10",
+      "art-174",
+      "Artículo 174. Acceso a la mayoría de edad del menor ext"
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title5",
+      "art-73",
+      "Artículo 73."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title8",
+      "art-149",
+      "Artículo 149."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title8",
+      "art-166",
+      "Artículo 166."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title8",
+      "art-168",
+      "Artículo 168."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title10",
+      "art-224",
+      "Artículo 224."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title14",
+      "art-329",
+      "Artículo 329."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title14",
+      "art-330",
+      "Artículo 330."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title14",
+      "art-333",
+      "Artículo 333."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title16",
+      "art-423",
+      "Artículo 423."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title37",
+      "art-579",
+      "Artículo 579."
+    ],
+    [
+      "BOE-A-2015-11719",
+      "title4",
+      "art-41",
+      "Artículo 41. Garantías de la función representativa del"
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title9",
+      "art-112",
+      "Artículo 112. Cámara de Cuentas de Aragón."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title2",
+      "art-17",
+      "Artículo 17. Conferencia Sectorial de Deporte."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-45",
+      "Artículo 45. Estructura y funcionamiento de las federac"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-46",
+      "Artículo 46. Contenido mínimo de los estatutos de las f"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-57",
+      "Artículo 57. Contenido mínimo de los estatutos de las l"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-59",
+      "Artículo 59. Normas de gobernanza."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-61",
+      "Artículo 61. Transparencia de la información."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-64",
+      "Artículo 64. Obligaciones."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-68",
+      "Artículo 68. Posesión de títulos representativos en más"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title8",
+      "art-101",
+      "Artículo 101. Iniciación del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title8",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title9",
+      "art-120",
+      "Artículo 120. Tribunal Administrativo del Deporte."
+    ],
+    [
+      "BOE-A-1991-30862",
+      "title4",
+      "art-17",
+      "Art. 17."
+    ]
+  ],
+  "osteomuscular": [
+    [
+      "BOE-A-2014-318",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "osteomusculares": [
+    [
+      "BOE-A-2014-318",
+      "title5",
+      "art-11",
+      "Artículo 11. Elaboración del jamón, paleta y caña de lo"
+    ]
+  ],
+  "ostentara": [
+    [
+      "BOE-A-2015-11430",
+      "title2",
+      "art-10",
+      "Artículo 10. Trabajo en común y contrato de grupo."
+    ],
+    [
+      "BOE-A-2002-24252",
+      "title2",
+      "art-11-ter",
+      "Artículo 11 ter. Fondos de pensiones abiertos."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title2",
+      "art-46",
+      "Artículo 46. Órgano competente para la resolución del r"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title7",
+      "art-261",
+      "Artículo 261. Prerrogativas y derechos de la Administra"
+    ],
+    [
+      "BOE-A-1992-28740",
+      "title10",
+      "art-163-2",
+      "Artículo 163 nonies. Obligaciones específicas en el rég"
+    ],
+    [
+      "BOE-A-1982-17235",
+      "title9",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title3",
+      "art-35",
+      "Artículo 35. Requisitos para obtener el visado."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title10",
+      "art-174",
+      "Artículo 174. Acceso a la mayoría de edad del menor ext"
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title8",
+      "art-169",
+      "Artículo 169."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title11",
+      "art-236-decies",
+      "Artículo 236 decies."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title21",
+      "art-464",
+      "Artículo 464."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title22",
+      "art-478",
+      "Artículo 478."
+    ]
+  ],
+  "oscilaciones": [
+    [
+      "BOE-A-2015-11430",
+      "title2",
+      "art-15",
+      "Artículo 15. Duración del contrato de trabajo."
+    ]
+  ],
+  "ostentaran": [
+    [
+      "BOE-A-2015-11430",
+      "title2",
+      "art-51",
+      "Artículo 51. Despido colectivo."
+    ],
+    [
+      "BOE-A-1982-20824",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title5",
+      "art-61-bis",
+      "Artículo 61 bis."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title14",
+      "art-301",
+      "Artículo 301."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title40",
+      "art-622",
+      "Artículo 622."
+    ],
+    [
+      "BOE-A-2015-11719",
+      "title4",
+      "art-33",
+      "Artículo 33. Negociación colectiva."
+    ],
+    [
+      "BOE-A-1991-30862",
+      "title1",
+      "art-5",
+      "Art. 5."
+    ],
+    [
+      "BOE-A-1991-30862",
+      "title1",
+      "art-6",
+      "Art. 6."
+    ]
+  ],
+  "ostentada": [
+    [
+      "BOE-A-2015-11430",
+      "title3",
+      "art-75",
+      "Artículo 75. Votación para delegados y comités de empre"
+    ],
+    [
+      "BOE-A-2023-2027",
+      "title4",
+      "art-21",
+      "Artículo 21. Comisión de Coordinación del Sistema de Ce"
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title32",
+      "art-545",
+      "Artículo 545."
+    ]
+  ],
+  "ostenta": [
+    [
+      "BOE-A-2015-11430",
+      "title4",
+      "art-89",
+      "Artículo 89. Tramitación."
+    ],
+    [
+      "BOE-A-2015-10566",
+      "title1",
+      "art-19",
+      "Artículo 19. Régimen de los órganos colegiados de la Ad"
+    ],
+    [
+      "BOE-A-1982-20824",
+      "title2",
+      "art-28-bis",
+      "Artículo 28 bis."
+    ],
+    [
+      "BOE-A-1982-20824",
+      "title2",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1982-20824",
+      "title3",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-1982-20824",
+      "title3",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-1982-20824",
+      "title3",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-1982-20824",
+      "title3",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-1982-20824",
+      "title3",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-1983-6317",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-2004-3453",
+      "title4",
+      "art-60",
+      "Artículo 60. Modificaciones posteriores de los fondos d"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title2",
+      "art-32",
+      "Artículo 32. Encargos de los poderes adjudicadores a me"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title3",
+      "art-80",
+      "Artículo 80. Acuerdos o decisiones de clasificación: co"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title6",
+      "art-140",
+      "Artículo 140. Presentación de la documentación acredita"
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title6",
+      "art-159",
+      "Artículo 159. Procedimiento abierto simplificado."
+    ],
+    [
+      "BOE-A-2017-12902",
+      "title6",
+      "art-190",
+      "Artículo 190. Enumeración."
+    ],
+    [
+      "BOE-A-1982-17235",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1982-17235",
+      "title3",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-1982-17235",
+      "title4",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-1982-17235",
+      "title6",
+      "art-61",
+      "Artículo 61."
+    ],
+    [
+      "BOE-A-1981-9564",
+      "title3",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1981-9564",
+      "title4",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title10",
+      "art-169",
+      "Artículo 169. Alegaciones y determinación del periodo d"
+    ],
+    [
+      "BOE-A-2024-24099",
+      "title14",
+      "art-210",
+      "Artículo 210. Requisitos y procedimiento para la docume"
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title6",
+      "art-105",
+      "Artículo 105."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title8",
+      "art-161",
+      "Artículo 161."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title36",
+      "art-562",
+      "Artículo 562."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title38",
+      "art-585",
+      "Artículo 585."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title2",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title9",
+      "art-124",
+      "Artículo 124. El Alcalde."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title1",
+      "art-1",
+      "Artículo 1. El autogobierno de Aragón."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title3",
+      "art-46",
+      "Artículo 46. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title4",
+      "art-61",
+      "Artículo 61. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2007-8444",
+      "title5",
+      "art-67",
+      "Artículo 67. Medios al servicio de la Administración de"
+    ],
+    [
+      "BOE-A-2006-13371",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title2",
+      "art-14",
+      "Artículo 14. Competencias del Consejo Superior de Depor"
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-41",
+      "Artículo 41. Facultades en materia de control económico"
+    ],
+    [
+      "BOE-A-1991-30862",
+      "title4",
+      "art-17",
+      "Art. 17."
+    ]
+  ],
+  "ostentan": [
+    [
+      "BOE-A-2015-10566",
+      "title2",
+      "art-63",
+      "Artículo 63. Los Subsecretarios."
+    ],
+    [
+      "BOE-A-2002-24252",
+      "title2",
+      "art-28",
+      "Artículo 28. Aptitud y honorabilidad."
+    ],
+    [
+      "BOE-A-2004-3453",
+      "title4",
+      "art-60",
+      "Artículo 60. Modificaciones posteriores de los fondos d"
+    ],
+    [
+      "BOE-A-2004-3453",
+      "title8",
+      "art-111",
+      "Artículo 111. Integración de los planes de pensiones si"
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title21",
+      "art-452",
+      "Artículo 452."
+    ],
+    [
+      "BOE-A-2007-4233",
+      "title5",
+      "art-61",
+      "Artículo 61. Los Consejos Insulares."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title9",
+      "art-126",
+      "Artículo 126. Organización de la Junta de Gobierno Loca"
+    ]
+  ],
+  "ostentando": [
+    [
+      "BOE-A-1982-20824",
+      "title3",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title5",
+      "art-73",
+      "Artículo 73."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title14",
+      "art-329",
+      "Artículo 329."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title14",
+      "art-330",
+      "Artículo 330."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title14",
+      "art-344",
+      "Artículo 344."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title21",
+      "art-440",
+      "Artículo 440."
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title22",
+      "art-476",
+      "Artículo 476."
+    ],
+    [
+      "BOE-A-1991-30862",
+      "title1",
+      "art-6",
+      "Art. 6."
+    ]
+  ],
+  "ostentaria": [
+    [
+      "BOE-A-2017-12902",
+      "title2",
+      "art-32",
+      "Artículo 32. Encargos de los poderes adjudicadores a me"
+    ]
+  ],
+  "ostentarian": [
+    [
+      "BOE-A-2017-12902",
+      "title2",
+      "art-32",
+      "Artículo 32. Encargos de los poderes adjudicadores a me"
+    ]
+  ],
+  "ostentase": [
+    [
+      "BOE-A-2017-12902",
+      "title3",
+      "art-80",
+      "Artículo 80. Acuerdos o decisiones de clasificación: co"
+    ],
+    [
+      "BOE-A-1991-30862",
+      "title4",
+      "art-18",
+      "Art. 18."
+    ]
+  ],
+  "ostentadas": [
+    [
+      "BOE-A-2017-12902",
+      "title3",
+      "art-82",
+      "Artículo 82. Plazo de vigencia y revisión de las clasif"
+    ]
+  ],
+  "ostentado": [
+    [
+      "BOE-A-2024-24099",
+      "title14",
+      "art-210",
+      "Artículo 210. Requisitos y procedimiento para la docume"
+    ],
+    [
+      "BOE-A-1985-12666",
+      "title14",
+      "art-356",
+      "Artículo 356."
+    ],
+    [
+      "BOE-A-1985-5392",
+      "title5",
+      "art-75",
+      "Artículo 75."
+    ]
+  ],
+  "oscilara": [
+    [
+      "BOE-A-2024-24099",
+      "title15",
+      "art-245",
+      "Artículo 245. Ejecución de la resolución en el procedim"
+    ]
+  ],
+  "ostensiblemente": [
+    [
+      "BOE-A-1985-12666",
+      "title10",
+      "art-188",
+      "Artículo 188."
+    ]
+  ],
+  "ostensibles": [
+    [
+      "BOE-A-1985-12666",
+      "title10",
+      "art-191",
+      "Artículo 191."
+    ]
+  ],
+  "oscuro": [
+    [
+      "BOE-A-1985-12666",
+      "title11",
+      "art-267",
+      "Artículo 267."
+    ]
+  ],
+  "ostentarse": [
+    [
+      "BOE-A-2015-11719",
+      "title5",
+      "art-60",
+      "Artículo 60. Órganos de selección."
+    ],
+    [
+      "BOE-A-2022-24430",
+      "title4",
+      "art-68",
+      "Artículo 68. Posesión de títulos representativos en más"
+    ]
+  ],
+  "ostentaban": [
+    [
+      "BOE-A-2022-24430",
+      "title8",
+      "art-111",
+      "Artículo 111. Causas de extinción de la responsabilidad"
+    ]
+  ]
+};

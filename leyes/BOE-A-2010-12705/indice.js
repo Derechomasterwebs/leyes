@@ -1,0 +1,250 @@
+// Índice de artículos de BOE-A-2010-12705.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2010-12705"] = {
+  "idBoe": "BOE-A-2010-12705",
+  "titulo": "Real Decreto 931/2010, de 23 de julio, por el que se regula el procedimiento de certificación de proveedores civiles de servicios de navegación aérea y su control normativo.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20100723",
+  "fechaPublicacion": "20100807",
+  "fechaActualizacionBoe": "20261203T085347Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "vigenciaAgotada": "S",
+  "urlEli": "https://www.boe.es/eli/es/rd/2010/07/23/931",
+  "actualizadoLocal": "2026-12-04",
+  "proximaVigenciaBoe": "",
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto.",
+      "archivo": "leyes/BOE-A-2010-12705/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO I — Disposiciones generales",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Ámbito de aplicación.",
+      "archivo": "leyes/BOE-A-2010-12705/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO I — Disposiciones generales",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Exclusiones.",
+      "archivo": "leyes/BOE-A-2010-12705/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO I — Disposiciones generales",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Competencia.",
+      "archivo": "leyes/BOE-A-2010-12705/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO I — Disposiciones generales",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Definiciones.",
+      "archivo": "leyes/BOE-A-2010-12705/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO I — Disposiciones generales",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Régimen aplicable.",
+      "archivo": "leyes/BOE-A-2010-12705/title2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO II — Procedimiento de certificación",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-7",
+      "titulo": "Artículo 7. Solicitudes.",
+      "archivo": "leyes/BOE-A-2010-12705/title2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO II — Procedimiento de certificación",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-8",
+      "titulo": "Artículo 8. Documentación.",
+      "archivo": "leyes/BOE-A-2010-12705/title2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO II — Procedimiento de certificación",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-9",
+      "titulo": "Artículo 9. Medios aceptables para la acreditación del cumplimiento de los requisitos.",
+      "archivo": "leyes/BOE-A-2010-12705/title2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO II — Procedimiento de certificación",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-10",
+      "titulo": "Artículo 10. Verificación del cumplimiento de requisitos.",
+      "archivo": "leyes/BOE-A-2010-12705/title2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO II — Procedimiento de certificación",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-11",
+      "titulo": "Artículo 11. Resolución del procedimiento de certificación.",
+      "archivo": "leyes/BOE-A-2010-12705/title2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO II — Procedimiento de certificación",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-12",
+      "titulo": "Artículo 12. Vigencia del certificado.",
+      "archivo": "leyes/BOE-A-2010-12705/title2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO II — Procedimiento de certificación",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-13",
+      "titulo": "Artículo 13. Eficacia.",
+      "archivo": "leyes/BOE-A-2010-12705/title2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO II — Procedimiento de certificación",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-14",
+      "titulo": "Artículo 14. Certificación de un conjunto de servicios.",
+      "archivo": "leyes/BOE-A-2010-12705/title2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO II — Procedimiento de certificación",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-15",
+      "titulo": "Artículo 15. Renovación del certificado.",
+      "archivo": "leyes/BOE-A-2010-12705/title3.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO III — Disposiciones específicas para la renovación o modificación de la certificación",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-16",
+      "titulo": "Artículo 16. Modificación del alcance del certificado.",
+      "archivo": "leyes/BOE-A-2010-12705/title3.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO III — Disposiciones específicas para la renovación o modificación de la certificación",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-17",
+      "titulo": "Artículo 17. Control normativo continuado.",
+      "archivo": "leyes/BOE-A-2010-12705/title4.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO IV — Control normativo continuado",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-18",
+      "titulo": "Artículo 18. Programa de inspección de control normativo.",
+      "archivo": "leyes/BOE-A-2010-12705/title4.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO IV — Control normativo continuado",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-19",
+      "titulo": "Artículo 19. Cambios que afecten a la seguridad.",
+      "archivo": "leyes/BOE-A-2010-12705/title4.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO IV — Control normativo continuado",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-20",
+      "titulo": "Artículo 20. Medidas en caso de incumplimiento.",
+      "archivo": "leyes/BOE-A-2010-12705/title4.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO IV — Control normativo continuado",
+      "seccion": "",
+      "derogado": false
+    },
+    {
+      "id": "art-21",
+      "titulo": "Artículo 21. Régimen sancionador.",
+      "archivo": "leyes/BOE-A-2010-12705/title4.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO IV — Control normativo continuado",
+      "seccion": "",
+      "derogado": false
+    }
+  ]
+};
