@@ -1,3 +1,0 @@
-# Artículo 60.
-
-Cuando una entidad local incumpliera las obligaciones impuestas directamente por la Ley de forma que tal incumplimiento afectará al ejercicio de competencias de la Administración del Estado o de la Comunidad Autónoma, y cuya cobertura económica estuviere legalmente o presupuestariamente garantizada, una u otra, según su respectivo ámbito competencial, deberá recordarle su cumplimiento concediendo al efecto el plazo que fuere necesario. Si, transcurrido dicho plazo, nunca inferior a un mes, el incumplimiento persistiera, se procederá a adoptar las medidas necesarias para el cumplimiento de la obligación a costa y en sustitución de la entidad local.

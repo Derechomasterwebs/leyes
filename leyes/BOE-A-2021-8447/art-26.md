@@ -1,7 +1,0 @@
-# Artículo 26. Fomento de la capacidad de absorción de los sumideros de carbono.
-
-1. Las Administraciones Públicas competentes promoverán la identificación, clasificación, cartografía, aumento y mejora de los sumideros de carbono, incluidos los sumideros de carbono azul definidos por el Grupo Intergubernamental de Expertos sobre el Cambio Climático, así como su evaluación y contabilización a partir de las fuentes de información existentes.
-
-2. Las Administraciones Públicas, en el marco del Consejo Nacional del Clima y la Comisión de Coordinación de Políticas de Cambio Climático, adoptarán las acciones oportunas para incentivar la participación de personas y entidades propietarias y gestoras públicas y privadas, especialmente los del sector agrario y forestal, en el aumento de la capacidad de captación de CO2 de los sumideros de carbono.
-
-3. A los fines señalados en los apartados anteriores, se fomentarán las acciones que resalten las externalidades positivas que proporcionan los sumideros de carbono terrestres y marinos, especialmente aquellas que proporciona el sector agrario y forestal, así como el uso de la biomasa de origen primario como fuente de materiales, los productos forestales de los montes como materias primas con ciclo de vida óptimo, servicios ecosistémicos y energía de origen renovable y sostenible. A tal efecto, la acción de fomento señalada se llevará a cabo en el marco del necesario apoyo a la bioeconomía como motor de desarrollo de las zonas rurales, y adaptada a las obligaciones ligadas a la calidad del aire.

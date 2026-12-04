@@ -1,3 +1,0 @@
-# Artículo 6. Iniciación.
-
-Cuando el Protectorado inste la liquidación, en los casos previstos en el artículo 33.1 de la Ley 50/2002, de 26 de diciembre, solicitará el nombramiento de un liquidador al Tribunal que hubiera declarado extinguida la fundación o, en su caso, al que resulte competente con arreglo a lo previsto en el artículo 43.3 de la citada ley. En la solicitud se hará constar la concurrencia de los requisitos exigidos legalmente y se acompañará de los documentos en que se apoye la solicitud, de conformidad con lo previsto en el capítulo III del título VIII de la Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.

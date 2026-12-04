@@ -1,7 +1,0 @@
-# Artículo 35. Ensayos de identificación de variedades modificadas genéticamente.
-
-1. Los ensayos de identificación de variedades modificadas genéticamente, corresponden a la Oficina Española de Variedades Vegetales, que los llevará a cabo directamente o mediante acuerdos con las comunidades autónomas por los Centros de examen a que hace referencia el artículo 37.1, u otros entes públicos o privados que realicen tareas similares, siempre que la modificación genética que incorpora disponga de una autorización concedida por la Comisión Europea que permita su cultivo y comercialización y además se puedan cumplir las condiciones que en la citada autorización se establezca.
-
-2. Los ensayos de identificación de una variedad que incorpore una modificación genética que disponga de autorización concedida por el Consejo Interministerial de Organismos Modificados Genéticamente, se realizarán bajo control oficial, a costa del solicitante y cumpliendo las condiciones que en la citada autorización se establezca, en un lugar cercano al Centro de examen donde se efectúen los ensayos oficiales, ya que la toma de datos relativos a la distinción, homogeneidad y estabilidad, será realizada por el personal técnico dependiente de la autoridad encargada del ensayo, siguiendo el protocolo de ensayo que corresponda conforme al artículo 33.
-
-3. Si la variedad objeto de estudio deriva de una variedad ya incluida en la Listas de Variedades Comerciales, los citados ensayos tendrán una duración de al menos un año.

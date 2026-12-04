@@ -1,3 +1,0 @@
-# Artículo 73. Enseñanza.
-
-Corresponde a la Comunidad Autónoma la competencia compartida en enseñanza en toda su extensión, niveles y grados, modalidades y especialidades, que, en todo caso, incluye la ordenación del sector de la enseñanza y de la actividad docente y educativa, su programación, inspección y evaluación; el establecimiento de criterios de admisión a los centros sostenidos con fondos públicos para asegurar una red educativa equilibrada y de carácter compensatorio; la promoción y apoyo al estudio; la formación y el perfeccionamiento del personal docente; la garantía de la calidad del sistema educativo, y la ordenación, coordinación y descentralización del sistema universitario de Aragón con respeto al principio de autonomía universitaria.

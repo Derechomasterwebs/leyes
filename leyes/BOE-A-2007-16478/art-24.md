@@ -1,9 +1,0 @@
-# Artículo 24. Concentradores secundarios.
-
-La instalación de los concentradores secundarios tendrá carácter voluntario excepto para los encargados de la lectura que deberán instalar concentradores secundarios con las características que se señalen en las instrucciones técnicas complementarias.
-
-Cuando una empresa de distribución adquiera habitualmente energía eléctrica a través de uno o más puntos frontera de otra empresa de distribución, podrá previo acuerdo de las partes traspasar sus derechos y obligaciones en relación con el establecimiento de un concentrador secundario, a la empresa de distribución a la que está conectada, o bien podrá instalar un concentrador secundario compartido con otras empresas de distribución que se encuentren en idéntica situación.
-
-Cuando existan concentradores secundarios ajenos al concentrador secundario del encargado de la lectura, los registradores conectados mediante comunicaciones con el primero, podrán ser leídos por el encargado de la lectura a través de dicho concentrador, siempre que sea posible, se disponga de firma electrónica y se garanticen todos los requisitos exigibles en relación con las lecturas. El encargado de la lectura podrá obtener éstas directamente de este concentrador secundario o exigir el acceso hasta cada registrador. En todo caso, el titular del concentrador secundario está obligado a facilitar el acceso y todo lo que se pueda requerir para que el encargado de la lectura efectúe adecuadamente dichas lecturas. En caso de desacuerdo se someterá a la Comisión Nacional de Energía, la cual resolverá con carácter vinculante.
-
-El operador del sistema mantendrá un inventario actualizado de todos los concentradores secundarios que actúan en el sistema de medidas y de sus titulares. Para la inclusión en el inventario y puesta en explotación de un concentrador secundario, éste deberá cumplir los requisitos exigidos por este reglamento y por las instrucciones técnicas complementarias.

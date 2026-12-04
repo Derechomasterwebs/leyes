@@ -1,5 +1,0 @@
-# Artículo 6. Información previa al consentimiento en los supuestos de interrupción voluntaria del embarazo previstos en el artículo 15.b) de la Ley Orgánica 2/2010, de 3 de marzo.
-
-1. En el supuesto de interrupción voluntaria del embarazo prevista en el artículo 15.b) de la Ley Orgánica 2/2010, de 3 de marzo, además de la información a que se refiere el artículo 4 de este real decreto y de acuerdo con el artículo 17.3 de la citada ley, se hará entrega a la mujer interesada de una información referente a los derechos, prestaciones y ayudas públicas existentes de apoyo a la autonomía de las personas con alguna discapacidad, así como sobre la red de organizaciones sociales de asistencia social a dichas personas.
-
-2. Esta información se entregará a la gestante en un sobre que especifique esta circunstancia –«Información sobre la IVE. Artículo 15.b) de la Ley Orgánica 2/2010»–, y tendrá, por lo demás, los requisitos y características detalladas en el artículo anterior, salvo la necesidad de incorporar el dato relativo a la fecha en que se entrega.

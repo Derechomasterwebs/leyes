@@ -1,5 +1,0 @@
-# Artículo 5. Naturaleza y régimen jurídico.
-
-1. La Mutualidad General Judicial es un organismo público con personalidad jurídica pública diferenciada, patrimonio y tesorería propios, así como autonomía de gestión, y se regirá por las previsiones de la Ley 6/1997, de 14 de abril, de Organización y Funcionamiento de la Administración General del Estado, relativas a los Organismos autónomos, salvo lo dispuesto en el apartado siguiente. Asimismo, la Mutualidad General Judicial gozará del mismo tratamiento fiscal que la Ley establezca para el Estado.
-
-2. El régimen económico-financiero, patrimonial, presupuestario y contable, así como el de intervención y control financiero de las prestaciones y el régimen de los conciertos para la prestación de los servicios de asistencia sanitaria y farmacéutica será el establecido por su legislación específica, por la Ley General Presupuestaria en las materias que sean de aplicación y supletoriamente por la Ley de Organización y Funcionamiento de la Administración General del Estado.

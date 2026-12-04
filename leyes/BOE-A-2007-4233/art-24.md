@@ -1,5 +1,0 @@
-# Artículo 24. Actividad turística y sector primario.
-
-1. Los poderes públicos de la Comunidad Autónoma reconocerán la actividad turística como elemento económico estratégico de las Illes Balears. El fomento y la ordenación de la actividad turística deben llevarse a cabo con el objetivo de hacerla compatible con el respeto al medio ambiente, al patrimonio cultural y al territorio, así como con el impulso de políticas generales y sectoriales de fomento y ordenación económica que tengan como finalidad favorecer el crecimiento económico a medio y largo plazo.
-
-2. Desde el reconocimiento social y cultural del sector primario de las Illes Balears y de su importante labor en la actividad productiva, en el mantenimiento del paisaje, del territorio, del medio ambiente, de la cultura, de las tradiciones y costumbres más definitorias de la identidad balear, las Administraciones públicas de las Illes Balears adoptarán las medidas políticas, jurídicas y legislativas que garanticen los derechos de este sector y de sus agricultores y ganaderos en su desarrollo y protección.

@@ -1,5 +1,0 @@
-# Artículo 32. Aportación de financiación propia en las actividades subvencionadas.
-
-1. Salvo que las bases reguladoras establezcan otra cosa, el presupuesto de la actividad presentado por el solicitante, o sus modificaciones posteriores, servirán de referencia para la determinación final del importe de la subvención, calculándose éste como un porcentaje del coste final de la actividad. En este caso, el eventual exceso de financiación pública se calculará tomando como referencia la proporción que debe alcanzar dicha aportación respecto del coste total, de conformidad con la normativa reguladora de la subvención y las condiciones de la convocatoria.
-
-2. Si la normativa reguladora de la subvención hubiese fijado la aportación pública como un importe cierto y sin referencia a un porcentaje o fracción del coste total, se entenderá que queda de cuenta del beneficiario la diferencia de financiación necesaria para la total ejecución de la actividad subvencionada, debiendo ser reintegrada en tal caso la financiación pública únicamente por el importe que rebasara el coste total de dicha actividad.

@@ -1,7 +1,0 @@
-# Artículo 52. Acceso al expediente.
-
-1. Si el interesado desea examinar el expediente de contratación de forma previa a la interposición del recurso especial, deberá solicitarlo al órgano de contratación, el cual tendrá la obligación de ponerlo de manifiesto sin perjuicio de los límites de confidencialidad establecidos en la Ley.
-
-2. Los interesados podrán hacer la solicitud de acceso al expediente dentro del plazo de interposición del recurso especial, debiendo el órgano de contratación facilitar el acceso en los cinco días hábiles siguientes a la recepción de la solicitud. La presentación de esta solicitud no paralizará en ningún caso el plazo para la interposición del recurso especial.
-
-3. El incumplimiento de las previsiones contenidas en el apartado 1 anterior no eximirá a los interesados de la obligación de interponer el recurso especial dentro del plazo legalmente establecido. Ello no obstante, el citado incumplimiento podrá ser alegado por el recurrente en su recurso, en cuyo caso el órgano competente para resolverlo deberá conceder al recurrente el acceso al expediente de contratación en sus oficinas por plazo de diez días, con carácter previo al trámite de alegaciones, para que proceda a completar su recurso. En este supuesto concederá un plazo de dos días hábiles al órgano de contratación para que emita el informe correspondiente y cinco días hábiles a los restantes interesados para que efectúen las alegaciones que tuvieran por conveniente.

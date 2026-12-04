@@ -1,5 +1,0 @@
-# Artículo 36. Formaciones de certificación profesional.
-
-1. Reglamentariamente se determinarán las formaciones de Grado C conducentes a un Certificado Profesional, atendiendo a criterios de significación en el mercado laboral y quedarán incluidas en el Catálogo Nacional de Ofertas de Formación Profesional.
-
-2. Con el fin de flexibilizar la oferta de formación profesional, las administraciones competentes podrán proponer cursos de Grado C diferentes a los previstos en el Catálogo Nacional de Ofertas de Formación Profesional para atender a perfiles profesionales específicos de su territorio, siempre en el marco de los módulos profesionales vigentes recogidos en el Catálogo Modular de Formación Profesional. Los cursos así diseñados tendrán validez exclusivamente en el ámbito territorial de la correspondiente administración responsable y sólo podrán dar lugar a un Certificado Profesional una vez incorporados, tras su comunicación y aprobación, al Catálogo Nacional de Ofertas de Formación Profesional.

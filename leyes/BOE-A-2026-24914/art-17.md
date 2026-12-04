@@ -1,9 +1,0 @@
-# Artículo 17. Mantenimiento del distintivo.
-
-1. No obstante el carácter indefinido del distintivo, y a fin de que continúe vigente el reconocimiento otorgado, la entidad o empresa distinguida habrá de acreditar documentalmente, ante el Ministerio de Igualdad, a través del Instituto de las Mujeres, O.A., y siempre que le sea solicitado, el mantenimiento de los requisitos que permitieron su concesión, así como el cumplimiento de cualquier previsión normativa en materia de igualdad de oportunidades entre mujeres y hombres o prevención y sensibilización frente a la violencia contra las mujeres en el ámbito laboral que pudiera haber entrado en vigor con carácter posterior a la concesión del distintivo.
-
-A su vez, una vez revisada la acreditación del cumplimiento de los requisitos establecidos en el artículo 4 y de cualquier otra previsión normativa en materia de igualdad de oportunidades entre mujeres y hombres o prevención y sensibilización frente a la violencia contra las mujeres en el ámbito laboral posterior a la concesión del distintivo, la entidad o empresa podrá ser requerida para que presente un informe, en modelo normalizado, que refleje las actuaciones implantadas y los efectos de las mismas en el marco de los planes de igualdad o de las medidas de igualdad cuya valoración justificó la concesión del distintivo «Igualdad en la empresa y por una sociedad libre de violencia de género», tomando en consideración los criterios de valoración descritos en el artículo 10.
-
-2. El plazo para acreditar el mantenimiento de los requisitos que dieron lugar a la concesión del distintivo será de un mes desde el día siguiente al requerimiento por el órgano instructor.
-
-De serle requerida la presentación del informe previsto en el apartado anterior, la entidad o empresa dispondrá de un mes, desde la notificación del requerimiento, para su presentación a través de la sede electrónica del Ministerio de Igualdad, según el procedimiento que se habilite.

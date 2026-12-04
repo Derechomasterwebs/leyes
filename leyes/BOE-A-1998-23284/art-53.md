@@ -1,3 +1,0 @@
-# Artículo 53. Obligaciones generales.
-
-Quienes en virtud del artículo 50 de la presente Ley estén obligados a mantener existencias mínimas de seguridad, así como toda aquella compañía que preste servicios de logística de productos petrolíferos, quedan obligados a cumplir las directrices dictadas por el Ministerio de Industria y Energía respecto de sus instalaciones y mantenimiento, seguridad, calidad de los productos y aportación de información. Igualmente, quedarán obligados a poner a disposición los suministros prioritarios que se señalen por razones de estrategia o dificultad en el abastecimiento.

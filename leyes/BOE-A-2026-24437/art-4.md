@@ -1,7 +1,0 @@
-# Artículo 4. Medidas en materia de personal.
-
-1. No resultarán de aplicación a las convocatorias para la contratación de personal destinado a la realización de actividades vinculadas a las líneas de investigación previstas en este título y a los proyectos de investigación, desarrollo e innovación que las conformen, las limitaciones de oferta de empleo público previstas en las correspondientes leyes de presupuestos o de la masa salarial del personal laboral, pudiendo suscribirse contratos en cualquiera de las modalidades previstas por la Ley 14/2011, de 1 de junio, de la Ciencia, la Tecnología y la Innovación, así como por la legislación laboral general. En todo caso, dichas contrataciones estarán condicionadas a la existencia de crédito adecuado y suficiente para su financiación, con cargo a la línea de investigación o al proyecto correspondiente.
-
-2. Dicho personal deberá cumplir los requerimientos que resulten necesarios para poder participar en las líneas de investigación de los centros y en los proyectos que las conformen y acceder, tratar y manejar la información que derive de ellos, incluyendo la posesión de las habilitaciones de seguridad personal que pudieran requerirse.
-
-3. Las convocatorias, contratos y condiciones de incorporación del personal deberán adecuarse a la naturaleza de las líneas de investigación y de los proyectos de investigación que las conformen, a sus exigencias de seguridad, confidencialidad, control de acceso, continuidad operativa y protección de los resultados o capacidades estratégicas generadas.

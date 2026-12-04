@@ -1,7 +1,0 @@
-# Artículo 41. Funcionarios en prácticas.
-
-1) Los aspirantes que hayan superado las pruebas selectivas serán nombrados funcionarios en prácticas y seguirán un curso que tendrá carácter asimismo selectivo en el Centro de Estudios Jurídicos de la Administración de Justicia, curso que se desarrollará y resolverá conforme a lo previsto en la normativa reguladora del Centro y que en todo caso constará de un período de aprendizaje teórico-práctico en el propio Centro por tiempo no inferior a dos meses y de otro período posterior de práctica tuteladas en las Oficinas judiciales por tiempo no inferior a cuatro meses.
-
-2) Los aspirantes que no superen el curso selectivo de acuerdo con el procedimiento de calificación previsto en la convocatoria, podrán incorporarse al inmediatamente posterior, con la puntuación asignada al último de los aprobados en las pruebas selectivas en la fase de oposición o concurso oposición de dicho proceso selectivo. Quienes no superaren el curso tampoco en esta segunda ocasión perderán todos sus derechos al nombramiento como Secretarios Judiciales derivados de las pruebas de acceso que hubiesen aprobado.
-
-3) Quienes no pudieran realizar el curso por causa de fuerza mayor debidamente justificada y apreciada por la Dirección del Centro de Estudios Jurídicos, podrán efectuarlo con posterioridad, incorporándose al inmediato que se convoque de la misma clase, salvo imposibilidad manifiesta y por una sola vez, conservando la puntuación obtenida en la oposición o concurso-oposición previos.

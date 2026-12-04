@@ -1,3 +1,0 @@
-# Artículo 11. Comunicaciones de oficio.
-
-En el supuesto de que la autoridad laboral efectuase la comunicación de oficio a que se refiere el artículo 90.5 del Estatuto de los Trabajadores, al hacer constar tal hecho en el correspondiente asiento electrónico se hará mención expresa de las normas que se estimen conculcadas o los intereses de terceros presuntamente lesionados, debiendo constar estas circunstancias asimismo en la notificación que se practique a la comisión negociadora. En lo referente al registro definitivo y publicación del convenio o acuerdo colectivo, se estará a lo que disponga la sentencia del órgano judicial, cuyo contenido se reflejará asimismo en el registro.

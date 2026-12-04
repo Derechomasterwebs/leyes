@@ -1,5 +1,0 @@
-# Artículo 98. Limitaciones medioambientales a las autorizaciones y concesiones.
-
-Los Organismos de cuenca, en las concesiones y autorizaciones que otorguen, adoptarán las medidas necesarias para hacer compatible el aprovechamiento con el respeto del medio ambiente y garantizar los caudales ecológicos o demandas ambientales previstas en la planificación hidrológica.
-
-En la tramitación de concesiones y autorizaciones que afecten al dominio público hidráulico que pudieran implicar riesgos para el medio ambiente, será preceptiva la presentación de un informe sobre los posibles efectos nocivos para el medio, del que se dará traslado al órgano ambiental competente para que se pronuncie sobre las medidas correctoras que, a su juicio, deban introducirse como consecuencia del informe presentado. Sin perjuicio de los supuestos en que resulte obligatorio, conforme a lo previsto en la normativa vigente, en los casos en que el Organismo de cuenca presuma la existencia de un riesgo grave para el medio ambiente, someterá igualmente a la consideración del órgano ambiental competente la conveniencia de iniciar el procedimiento de evaluación de impacto ambiental.

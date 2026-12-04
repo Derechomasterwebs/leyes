@@ -1,3 +1,0 @@
-# Artículo 24. Pagos por actuaciones realizadas en las redes de transporte o distribución tras la obtención de los permisos de acceso y de conexión de instalaciones de generación de electricidad en puntos de tensión superior a 36 kV.
-
-Los titulares de permisos de acceso y de conexión de instalaciones de generación, cuyo punto de conexión sea de tensión superior a 36 kV, deberán realizar los pagos y suscribir el contrato de encargo de proyecto a los que se refieren los apartados segundo y tercero de la disposición adicional tercera del Real Decreto-ley 15/2018, de 5 de octubre, en los plazos y términos previstos en los mismos.

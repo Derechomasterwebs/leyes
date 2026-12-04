@@ -1,3 +1,0 @@
-# Artículo 97. Alegaciones.
-
-Si como consecuencia de la información practicada, de acuerdo con el artículo anterior, se hubiesen presentado alegaciones, éstas se pondrán en conocimiento del solicitante para que éste a su vez comunique al órgano encargado de la tramitación lo que estime pertinente en el plazo no superior a quince días, quien, a su vez, junto con el resto del expediente tramitado, remitirá dichas alegaciones y las manifestaciones del peticionario a la Dirección General de Política Energética y Minas, así como, en el caso de necesaria expropiación, un informe basado en el proyecto presentado, relativo al cumplimiento de las condiciones establecidas en el artículo 95 del presente Real Decreto.

@@ -1,3 +1,0 @@
-# Artículo 27. Canales de comunicación con los usuarios.
-
-El acceso de los usuarios a los concentradores principal y secundarios para consulta de datos se realizará mediante los canales de comunicación y procedimientos que establezcan los procedimientos de operación del sistema con objeto de garantizar su seguridad. Además de la seguridad, en la selección de los canales se considerarán como criterios prioritarios que sean accesibles para el mayor número posible de usuarios actuales y potenciales, y que el coste para el usuario sea mínimo, considerando tanto la inversión en el equipo como el gasto previsto en las comunicaciones.

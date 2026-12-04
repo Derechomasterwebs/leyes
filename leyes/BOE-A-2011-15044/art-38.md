@@ -1,9 +1,0 @@
-# Artículo 38. Del personal al servicio de la Agencia.
-
-1. El personal al servicio de la Agencia podrá ser funcionario o laboral y, en su caso, estatutario.
-
-2. El personal funcionario y el personal estatutario se regirán por las normas reguladoras del régimen jurídico de los funcionarios públicos de la Administración General del Estado, con las especialidades previstas en la Ley 28/2006, de 18 de julio, de Agencias estatales para la mejora de los servicios públicos y en el presente Estatuto. Además, para el personal estatutario serán de aplicación, cuando la naturaleza o contenido del acto a adoptar así lo exija, las previsiones contenidas en la Ley 55/2003, de 16 de diciembre, del Estatuto Marco del personal estatutario de los servicios de salud, y sus normas de desarrollo sin perjuicio de lo dispuesto en la disposición transitoria cuarta del real decreto por el que se aprueba este Estatuto.
-
-3. El personal laboral se regirá por el Real Decreto Legislativo 1/1995, de 24 de marzo, por el que se aprueba el texto refundido de la Ley del Estatuto de los Trabajadores y demás legislación laboral, por la norma convencional que le sea de aplicación, y también por los preceptos que así lo dispongan tanto de la Ley 28/2006, de 18 de julio, como de la Ley 7/2007, de 12 de abril.
-
-4. Los puestos de trabajo podrán ser provistos, según los distintos procedimientos de selección y provisión que figuran en los artículos 19 y 20 de la Ley 28/2006, de 18 de julio, por personal de la Administración General del Estado o, en su caso, de otras administraciones públicas, de ser necesario, por su particular naturaleza y funciones en los términos que establezca el Contrato de gestión. A tal efecto, las relaciones de puesto de trabajo se elaborarán posibilitando esta provisión y de acuerdo con dicho Contrato de gestión.

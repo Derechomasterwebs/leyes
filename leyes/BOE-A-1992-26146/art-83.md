@@ -1,5 +1,0 @@
-# Artículo 83. Establecimiento de obligaciones de servicio público.
-
-1. La Administración competente podrá establecer obligaciones de servicio público en aquellos servicios regulares de navegación interior y de cabotaje en que así lo estime pertinente, en atención a sus especiales características, con la finalidad de garantizar su prestación bajo condiciones de continuidad y regularidad. Dichas obligaciones podrán, en su caso, dar derecho a compensaciones económicas por parte de la Administración, en las condiciones que se determinen con carácter general o bien en las correspondientes autorizaciones.
-
-2. Asimismo, la Administración competente podrá establecer obligaciones específicas a las Empresas navieras que realicen servicios regulares o no regulares de navegación interior, de cabotaje, exterior o extranacional por motivos de salvamento, seguridad marítima, lucha contra la contaminación, sanitarios u otras causas graves de utilidad pública o interés social. Esta exigencia dará derecho, en su caso, a las Empresas afectadas a la percepción de la correspondiente compensación económica por los costes adicionales en que hubieran incurrido.

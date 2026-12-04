@@ -1,9 +1,0 @@
-# Artículo 86. Concursos para el acceso a plazas de personal docente e investigador laboral.
-
-1. La selección de personal docente e investigador laboral, excepto las modalidades de Profesoras/es Visitantes, Profesoras/es Distinguidos y Profesoras/es Eméritos, así como de las modalidades previstas en la Ley 14/2011, de 1 de junio, se hará mediante concurso público, al que se dará la necesaria publicidad y cuya convocatoria será comunicada con la suficiente antelación al registro público de concursos de personal docente e investigador del Ministerio de Universidades.
-
-Los procedimientos de selección de este personal laboral se realizarán en todo caso a través de convocatorias públicas en las que se garanticen los principios de igualdad, mérito, capacidad, publicidad y concurrencia, así como la posibilidad de recurso ante la propia universidad. Asimismo, la composición de las comisiones de selección garantizará los principios de objetividad, imparcialidad, neutralidad, transparencia y cualificación.
-
-2. Las convocatorias deberán ajustarse a lo establecido en el artículo 65 y el artículo 71.1, quedando excluida de esta disposición la selección de Profesoras/es Asociadas/os, que se realizará mediante la evaluación de los méritos de las personas candidatas por una comisión compuesta por miembros de la universidad.
-
-También quedará excluida de esta disposición la selección de personal docente e investigador proveniente de los programas de excelencia que las Comunidades Autónomas reconozcan como tales. En este caso, la comisión estará integrada mayoritariamente por miembros externos a la universidad elegidos a partir de una lista cualificada de profesorado y personal investigador, justificando debidamente su selección y garantizando, en todo caso, la publicidad de los criterios de selección de sus miembros y de los criterios de evaluación de las personas candidatas.

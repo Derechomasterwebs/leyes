@@ -1,5 +1,0 @@
-# Artículo 52. No discriminación.
-
-1. Respecto a las condiciones que deben cumplirse para obtener un crédito, los prestamistas y los intermediarios de crédito no discriminarán a los consumidores que residan legalmente en la Unión por razón de nacionalidad, lugar de residencia, nacimiento, origen racial o étnico, sexo, religión, convicción u opinión, edad, discapacidad, orientación o identidad sexual o cualquier otra condición o circunstancia personal o social o razón contemplada en el artículo 21 de la Carta de los Derechos Fundamentales de la Unión Europea, cuando dichos consumidores soliciten, celebren o hayan suscrito un contrato de crédito, posibilidad de descubierto o descubierto tácito sin perjuicio de la posibilidad de ofrecer diferentes condiciones de acceso a un crédito cuando dichas diferentes condiciones estén debidamente justificadas por criterios objetivos.
-
-2. Lo previsto en el apartado 1 no debe entenderse como una imposición a los prestamistas o intermediarios de crédito de la obligación de prestar servicios en ámbitos en los que no ejercen su actividad.

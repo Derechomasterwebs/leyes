@@ -1,3 +1,0 @@
-# Artículo 1. Objeto.
-
-La presente ley tiene por objeto el establecimiento de las normas básicas y de coordinación para la aplicación en el Reino de España del sistema de gestión de las ayudas de la Política Agrícola Común (PAC) y otras materias conexas a partir del año 2023, incluyendo las penalizaciones y sanciones a las personas beneficiarias, así como las relativas a determinados sectores agrarios relacionados con la PAC (en el ámbito de la comercialización del aceite de oliva, la producción y comercialización de la leche y los productos lácteos, la cría de animales, la nutrición de los suelos agrarios y las Mejoras Técnicas Disponibles en las explotaciones ganaderas).

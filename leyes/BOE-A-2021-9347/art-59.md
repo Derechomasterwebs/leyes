@@ -1,7 +1,0 @@
-# Artículo 59. Consecuencias del incumplimiento del requisito en caso de personas que realicen actividades en régimen de voluntariado.
-
-1. La existencia de antecedentes en el Registro Central de Delincuentes Sexuales y de Trata de Seres Humanos al inicio de la actividad en aquellas actividades de voluntariado que impliquen el contacto habitual con personas menores de edad obliga a la entidad de voluntariado a prescindir de forma inmediata del voluntario o voluntaria. A tal efecto, quien pretenda el acceso a tales actividades deberá acreditar esta circunstancia mediante la aportación de una certificación negativa del Registro Central de delincuentes sexuales.
-
-2. La existencia sobrevenida de antecedentes en el Registro Central de Delincuentes Sexuales y de Trata de Seres Humanos conllevará el fin inmediato de la participación de la persona voluntaria en las actividades que impliquen el contacto habitual con personas menores. No obstante, siempre que fuera posible, en atención a las circunstancias concurrentes en la entidad y a la actividad desarrollada en el mismo, la entidad podrá efectuar un cambio de actividad de voluntariado siempre que la misma no suponga el contacto habitual con personas menores de edad.
-
-3. Las comunidades autónomas establecerán mediante norma con rango de ley el régimen sancionador correspondiente al incumplimiento de las obligaciones establecidas en el artículo 57.1.

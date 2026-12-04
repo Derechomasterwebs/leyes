@@ -1,5 +1,0 @@
-# Artículo 11. Naturaleza y régimen jurídico.
-
-El Servicio Público de Empleo Estatal es un organismo autónomo de los previstos en el capítulo II del título III de la Ley 6/1997, de 14 de abril, de Organización y Funcionamiento de la Administración General del Estado, adscrito al Ministerio de Trabajo y Asuntos Sociales, a través de su titular.
-
-Como organismo autónomo tiene personalidad jurídica propia e independiente de la Administración General del Estado, plena capacidad de obrar para el cumplimiento de sus funciones, patrimonio y tesorería propios, así como autonomía de gestión, rigiéndose por lo establecido en la Ley 6/1997, de 14 de abril, de Organización y Funcionamiento de la Administración General del Estado, la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común, la Ley General Presupuestaria y por las demás disposiciones de aplicación a los organismos autónomos de la Administración General del Estado.

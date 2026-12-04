@@ -1,5 +1,0 @@
-# Artículo 55. Suficiencia financiera.
-
-1. Las Administraciones Públicas dotarán a las universidades de los recursos económicos necesarios para garantizar la suficiencia financiera que les permita dar cumplimiento a lo establecido en esta ley orgánica y asegurar la consecución de los objetivos en ella previstos.
-
-2. En el marco del plan de incremento del gasto público para 2030 previsto en el artículo 155.2 de la Ley Orgánica 2/2006, de 3 de mayo, el Estado, las Comunidades Autónomas y las universidades comparten el objetivo de destinar como mínimo el 1 por ciento del Producto Interior Bruto al gasto público en educación universitaria pública en el conjunto del Estado, permitiendo así la equiparación progresiva a la inversión media de los Estados miembros de la Unión Europea y el cumplimiento de los objetivos establecidos en la presente ley orgánica. Para alcanzar ese objetivo de carácter plurianual, se establecerán en los Presupuestos de las Comunidades Autónomas, en los del conjunto de universidades y en los Presupuestos Generales del Estado, las correspondientes aportaciones, de acuerdo con las disponibilidades presupuestarias de cada ejercicio.

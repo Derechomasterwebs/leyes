@@ -1,3 +1,0 @@
-# Artículo 34. Currículos formativos.
-
-En los programas formativos de los técnicos deportivos y demás titulaciones relacionadas con la salud en el deporte se incluirán determinaciones específicas para asegurar que las personas docentes tengan los conocimientos necesarios en el plano de la fisiología, la higiene, la biomecánica, la nutrición, las ciencias sociales y demás áreas que tengan relación con la salud, incluida la aplicación de la actividad física y el deporte en el tratamiento y prevención de enfermedades, con especial referencia a las necesidades específicas de mujeres y hombres, menores de edad, personas mayores y personas con discapacidad.

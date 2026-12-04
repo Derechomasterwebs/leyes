@@ -1,3 +1,0 @@
-# Artículo 50. Plazo de presentación de las autoliquidaciones complementarias en la disposición de derechos consolidados de sistemas de previsión social.
-
-A efectos de lo previsto en los artículos 51.8 y 53.4 y en la disposición adicional undécima. Uno.5.c) de la Ley del Impuesto, las autoliquidaciones complementarias para reponer las reducciones en la base imponible indebidamente practicadas por la disposición anticipada de los derechos consolidados en sistemas de previsión social se presentarán en el plazo que medie entre la fecha de dicha disposición anticipada y la finalización del plazo reglamentario de declaración correspondiente al período impositivo en el que se realice la disposición anticipada.

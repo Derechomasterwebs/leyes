@@ -1,7 +1,0 @@
-# Artículo 33. Negociación colectiva.
-
-1. La negociación colectiva de condiciones de trabajo de los funcionarios públicos que estará sujeta a los principios de legalidad, cobertura presupuestaria, obligatoriedad, buena fe negocial, publicidad y transparencia, se efectuará mediante el ejercicio de la capacidad representativa reconocida a las organizaciones sindicales en los artículos 6.3.c); 7.1 y 7.2 de la Ley Orgánica 11/1985, de 2 de agosto, de Libertad Sindical, y lo previsto en este capítulo.
-
-A este efecto, se constituirán Mesas de Negociación en las que estarán legitimados para estar presentes, por una parte, los representantes de la Administración Pública correspondiente, y por otra, las organizaciones sindicales más representativas a nivel estatal, las organizaciones sindicales más representativas de comunidad autónoma, así como los sindicatos que hayan obtenido el 10 por 100 o más de los representantes en las elecciones para Delegados y Juntas de Personal, en las unidades electorales comprendidas en el ámbito específico de su constitución.
-
-2. Las Administraciones Públicas podrán encargar el desarrollo de las actividades de negociación colectiva a órganos creados por ellas, de naturaleza estrictamente técnica, que ostentarán su representación en la negociación colectiva previas las instrucciones políticas correspondientes y sin perjuicio de la ratificación de los acuerdos alcanzados por los órganos de gobierno o administrativos con competencia para ello.

@@ -1,3 +1,0 @@
-# Artículo 93. Definición.
-
-Se encontrará en situación de residencia temporal la persona extranjera que, obteniendo una autorización conforme a lo previsto en este capítulo, no posea la nacionalidad de uno de los Estados miembros de la Unión Europea, ni de otro Estado parte del Acuerdo sobre el Espacio Económico Europeo ni de Suiza y tenga con una persona de nacionalidad española una relación familiar de las que se incluyen en este capítulo, independientemente del lugar y el momento en que se cree el vínculo, siempre que se mantenga y le acompañen, se unan o se reúnan con él en territorio nacional, salvo en el caso previsto en el artículo 94.1 h) del presente reglamento en cuyo caso podrán hacerlo en cualquier circunstancia.

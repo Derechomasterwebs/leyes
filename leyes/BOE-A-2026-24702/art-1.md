@@ -1,3 +1,0 @@
-# Artículo 1. Objeto.
-
-El libro primero de este real decreto-ley tiene por objeto establecer el régimen jurídico aplicable a los contratos de crédito al consumo, incluyendo la regulación de determinadas normas de protección al consumidor que aseguren la información y transparencia durante todo el proceso de contratación. Además, se regula el régimen jurídico de los prestamistas, que establece un régimen de autorización y actuación para los prestamistas de alto coste autorizados, así como de los servicios de asesoramiento en crédito al consumo. Asimismo, quedan determinadas las facultades de supervisión sobre los sujetos mencionados en este artículo y el régimen sancionador aplicable.

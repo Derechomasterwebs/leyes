@@ -1,3 +1,0 @@
-# Artículo 25. Nota media del expediente de la prueba de acceso para los estudiantes de sistemas educativos extranjeros no exentos de prueba.
-
-A los efectos de la obtención de la nota de admisión a la que se refiere el artículo 14, los estudiantes deberán aportar las oportunas certificaciones académicas, debidamente traducidas y legalizadas, correspondientes a los dos últimos cursos de las enseñanzas cursadas en el sistema educativo de origen, conducentes al título homologado al título español de bachillerato. En el caso de no aportarse la certificación citada, la nota media del expediente será de 5 puntos.

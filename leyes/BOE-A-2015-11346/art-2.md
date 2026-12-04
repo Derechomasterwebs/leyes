@@ -1,3 +1,0 @@
-# Artículo 2. Extensión del campo de aplicación.
-
-Quedarán encuadradas en el Régimen Especial de la Seguridad Social de los Trabajadores del Mar las personas trabajadoras o asimiladas que, cumpliendo los requisitos para estar comprendidas en el sistema de la Seguridad Social recogidos en el artículo 7 del texto refundido de la Ley General de la Seguridad Social, aprobado por el Real Decreto Legislativo 1/1994, de 20 de junio, ejerzan su actividad en territorio nacional, con las salvedades contempladas en el artículo 6 de la presente ley, y se encuentren incluidas en alguno de los supuestos contemplados en este capítulo.

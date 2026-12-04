@@ -1,5 +1,0 @@
-# Artículo 36. Autorización de instalaciones.
-
-1. El procedimiento para el otorgamiento de autorizaciones administrativas para la puesta en funcionamiento, modificación, transmisión, cierre temporal y cierre definitivo de las instalaciones a las que hace referencia este real decreto, cuando sea competencia de la Administración General del Estado, se regirá por las normas por las que se regulan con carácter general las instalaciones de producción de energía eléctrica, o las instalaciones de generación eólicas marinas, sin perjuicio de las concesiones y autorizaciones que sean necesarias, de acuerdo con otras disposiciones que resulten aplicables, que pudieran ser previas a la autorización de instalaciones como en el caso de la concesión de aguas para las centrales hidroeléctricas.
-
-2. Para la obtención de la autorización de la instalación, será un requisito previo indispensable la obtención de los permisos de acceso y conexión a las redes de transporte o distribución correspondientes por la totalidad de la potencia de la instalación.

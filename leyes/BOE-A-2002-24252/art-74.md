@@ -1,5 +1,0 @@
-# Artículo 74. Modificación de las especificaciones y de la base técnica de los planes de pensiones de empleo simplificados.
-
-1. La modificación del régimen de prestaciones y aportaciones o cualesquiera otros extremos, y, en su caso, la consiguiente adaptación de la base técnica de los planes simplificados se acordará, en función del tipo de plan al que se refiere el artículo 67, párrafos a), b) y c), mediante acuerdo colectivo entre la representación de las empresas y de las personas trabajadoras en el ámbito supraempresarial, acuerdo en el seno de la mesa de negociación de la administración pública correspondiente, y decisión de la asociación de autónomos, colegio profesional o mutualidad de previsión social y sociedades cooperativas y laborales u organizaciones representativas de las mismas que lo promuevan, respectivamente.
-
-2. No obstante, para la modificación de condiciones particulares contenidas en los anexos de cada empresa o entidad, se estará al procedimiento previsto en ellas, sin que los correspondientes acuerdos puedan modificar o dejar sin efecto las condiciones generales de las especificaciones del plan.

@@ -1,5 +1,0 @@
-# Artículo 15. Nombramiento y mandato de los miembros del Consejo.
-
-1. Los miembros del Consejo, y entre ellos el Presidente y el Vicepresidente, serán nombrados por el Gobierno, mediante Real Decreto, a propuesta del Ministro de Economía y Competitividad, entre personas de reconocido prestigio y competencia profesional en el ámbito de actuación de la Comisión, previa comparecencia de la persona propuesta para el cargo ante la Comisión correspondiente del Congreso de los Diputados. El Congreso, a través de la Comisión competente y por acuerdo adoptado por mayoría absoluta, podrá vetar el nombramiento del candidato propuesto en el plazo de un mes natural a contar desde la recepción de la correspondiente comunicación. Transcurrido dicho plazo sin manifestación expresa del Congreso, se entenderán aceptados los correspondientes nombramientos.
-
-2. El mandato de los miembros del Consejo será de seis años sin posibilidad de reelección. La renovación de los miembros del Consejo se hará parcialmente cada dos años, de modo que ningún miembro del Consejo permanezca en su cargo por tiempo superior a seis años.

@@ -1,3 +1,0 @@
-# Artículo 16. Recursos.
-
-Frente a las resoluciones de la persona titular del Ministerio de Ciencia, Innovación y Universidades a que se refiere el artículo 13, que ponen fin a la vía administrativa, cabrá la interposición del recurso potestativo de reposición, conforme a lo establecido en los artículos 123 y 124 de la Ley 39/2015, de 1 de octubre, sin perjuicio de su impugnación directa ante el orden jurisdiccional contencioso-administrativo según lo establecido por la Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa, en el plazo de dos meses a contar desde el día siguiente a la fecha de su notificación, cuando el acto fuera expreso, o de seis meses a partir del día siguiente a aquél en que se produzca el acto presunto.

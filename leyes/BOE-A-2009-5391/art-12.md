@@ -1,5 +1,0 @@
-# Artículo 12. Comunicaciones comerciales y publicidad.
-
-1. En la publicidad y comunicaciones comerciales de las empresas y en los anuncios y ofertas exhibidos en sus establecimientos abiertos al público en los que se ofrezcan préstamos o créditos hipotecarios, siempre que se haga referencia al importe del crédito o préstamo o se indique el tipo de interés o cualesquiera cifras relacionadas con el coste del crédito o préstamo, las empresas deberán mencionar también la tasa anual equivalente, mediante un ejemplo representativo, así como aquellos otros extremos que, siendo compatibles con la legislación sobre prácticas comerciales desleales con los consumidores, reglamentariamente determinen las comunidades autónomas.
-
-2. En el caso de que la comunicación comercial se refiera a la agrupación de distintos créditos o préstamos en uno solo, deberá facilitarse información de forma clara, concisa y destacada de cualquier tipo de gastos relacionados con la citada agrupación. Además se prohíbe hacer referencia a la reducción de la cuota mensual a pagar, sin mencionar de forma expresa el aumento del capital pendiente y el plazo de pago del nuevo préstamo o crédito.

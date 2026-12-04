@@ -1,9 +1,0 @@
-# Artículo 52. Adopción de medidas cautelares.
-
-1. El incumplimiento por parte de los beneficiarios o causantes de las prestaciones económicas del sistema de la Seguridad Social de la obligación de presentar, en los plazos establecidos, declaraciones preceptivas, documentos, antecedentes, justificantes o datos que no obren en la entidad gestora, cuando a ello sean requeridos, siempre que los mismos puedan afectar a la conservación del derecho a las prestaciones, o al complemento por mínimos, podrá dar lugar a que por las entidades gestoras de la Seguridad Social se suspenda cautelarmente el abono de las citadas prestaciones o del complemento hasta que quede debidamente acreditado, por los citados beneficiarios o causantes, que se cumplen los requisitos legales imprescindibles para el mantenimiento del derecho a aquellos.
-
-2. Asimismo, la incomparecencia de los beneficiarios de prestaciones económicas del sistema de la Seguridad Social, o del complemento por mínimos, cuyo disfrute se encuentre condicionado a la residencia efectiva en España, cuando sean citados por la entidad gestora competente de conformidad con lo previsto en el artículo 51.1, podrá dar lugar a la suspensión cautelar del abono de la prestación o del complemento.
-
-3. Si se presenta la información solicitada o se comparece transcurrido el plazo fijado, se producirá la rehabilitación de la prestación o, en su caso, del complemento por mínimos, cuando concurran los requisitos para el mantenimiento del derecho, con una retroactividad máxima de noventa días naturales.
-
-4. Lo previsto en los apartados anteriores se entiende sin perjuicio de lo establecido en el artículo 47.1.d) del texto refundido de la Ley sobre Infracciones y Sanciones en el Orden Social, aprobado por el Real Decreto Legislativo 5/2000, de 4 de agosto.

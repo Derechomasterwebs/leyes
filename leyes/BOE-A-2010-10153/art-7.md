@@ -1,3 +1,0 @@
-# Artículo 7. Información común previa al consentimiento informado.
-
-En todos los supuestos de interrupción del embarazo previstos en la Ley Orgánica 2/2010, de 3 de marzo, y con carácter inmediato y previo a la prestación del consentimiento por escrito, se habrá de informar a la mujer, preferentemente en forma verbal, en los términos de los artículos 4 y 10 de la Ley 41/2002 de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica y, específicamente, sobre las consecuencias médicas, psicológicas y sociales de la prosecución del embarazo o de la interrupción del mismo.

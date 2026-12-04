@@ -1,3 +1,0 @@
-# Artículo 9. Personas extranjeras.
-
-La Administración General del Estado, en el marco de sus competencias y atendiendo a lo dispuesto en la Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social, promoverá la práctica deportiva de las personas extranjeras que tengan residencia legal en España, especialmente los menores, como vía de integración social, velando por su efectividad, con remoción de los obstáculos normativos, reglamentarios o fácticos que puedan existir en las entidades deportivas, y de conformidad con la normativa federativa nacional e internacional en cada caso aplicable cuando esta haya sido reconocida por los organismos internacionales conformados por Estados.

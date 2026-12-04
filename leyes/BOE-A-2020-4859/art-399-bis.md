@@ -1,5 +1,0 @@
-# Artículo 399 bis. Aumento del capital en ejecución de convenio.
-
-1. Si el convenio en que se hubiera previsto la conversión de créditos concursales en acciones o participaciones de la sociedad deudora fuera aprobado por el juez, los administradores de la sociedad estarán facultados para aumentar el capital social en la medida necesaria para la conversión de los créditos, sin necesidad de acuerdo de la junta general de socios. En la suscripción de las nuevas acciones o en la asunción de las nuevas participaciones los socios no tendrán derecho de preferencia.
-
-2. Aunque los estatutos sociales contengan cláusulas limitativas de la libre transmisibilidad de las acciones, las nuevas que se emitan en ejecución del convenio serán libremente transmisibles por actos inter vivos hasta que transcurran diez años a contar desde la inscripción del aumento del capital en el registro mercantil. Las nuevas participaciones sociales que se creen en ejecución del convenio serán libremente transmisibles hasta que transcurran diez años a contar desde la inscripción del aumento del capital en el registro mercantil.

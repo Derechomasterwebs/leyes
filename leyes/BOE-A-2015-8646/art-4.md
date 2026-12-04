@@ -1,5 +1,0 @@
-# Artículo 4. Planificación.
-
-A los efectos de la planificación definida en el artículo 4 de la Ley 24/2013, de 26 de diciembre, en estos sistemas eléctricos, la estimación de la potencia que deba ser instalada para cubrir la demanda en cada sistema eléctrico aislado será aquella que proporcione un valor mensual de probabilidad de déficit de cobertura de menos de un día en 10 años.
-
-Del mismo modo, y sin perjuicio de lo dispuesto en el artículo 10.2.a) de la Ley 24/2013, de 26 de diciembre, se llevará a cabo una estimación de la potencia que deba ser instalada para cubrir la demanda prevista bajo criterios de seguridad de suministro, diversificación energética, mejora de la eficiencia y protección del medio ambiente, identificando los diferentes tipos de tecnología que facilitarían el cumplimiento de los citados principios. En su caso, y en colaboración con el gestor del sistema gasista, se realizará una valoración conjunta de la penetración y utilización del gas natural. Asimismo y en todos los casos, se realizará un análisis coste-beneficio para el sistema de las opciones planteadas.

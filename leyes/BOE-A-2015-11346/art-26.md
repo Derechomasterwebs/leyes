@@ -1,9 +1,0 @@
-# Artículo 26. Riesgo durante el embarazo.
-
-1. La prestación económica de riesgo durante el embarazo se otorgará a las trabajadoras por cuenta ajena y por cuenta propia del Régimen Especial de la Seguridad Social de los Trabajadores del Mar en las mismas condiciones y con los mismos requisitos que los establecidos en la normativa vigente del Régimen General o, en su caso, del Régimen Especial de la Seguridad Social de los Trabajadores por Cuenta Propia o Autónomos.
-
-2. A los efectos de la citada prestación se considerará situación protegida, para las trabajadoras por cuenta ajena, el periodo de suspensión del contrato de trabajo en los supuestos en que, debiendo la mujer trabajadora cambiar de puesto de trabajo por otro compatible con su estado, en los términos previstos en el artículo 26, apartados 2 y 3, de la Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales, dicho cambio de puesto no resulte técnica ni objetivamente posible, o no pueda razonablemente exigirse por motivos justificados.
-
-3. Asimismo, en el supuesto de trabajadoras por cuenta propia, se considerará situación protegida aquella en que se encuentra la trabajadora embarazada durante el período de interrupción de la actividad profesional, en los supuestos en que el desempeño de la misma influya negativamente en su salud o en la del feto y así se certifique por los servicios médicos de la Entidad Gestora o de la mutua colaboradora con la Seguridad Social competente.
-
-4. A los efectos de esta prestación no se considera situación protegida la derivada de riesgos o patologías que puedan influir negativamente en la salud de la trabajadora o en la del feto, cuando no esté relacionada con agentes, procedimientos o condiciones de trabajo de la actividad desempeñada, determinante de su inclusión en el campo de aplicación del Régimen Especial de la Seguridad Social de los Trabajadores del Mar.

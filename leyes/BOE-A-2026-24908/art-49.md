@@ -1,3 +1,0 @@
-# Artículo 49. Régimen jurídico de los bienes adscritos.
-
-La adscripción y desadscripción de bienes por parte de la Administración General del Estado se regirá por la legislación reguladora del patrimonio de las administraciones públicas, conservando aquéllos su calificación y titularidad jurídica originaria y correspondiendo a la Agencia el ejercicio de las competencias demaniales, así como la vigilancia, protección jurídica, defensa, administración, conservación, mantenimiento y demás actuaciones que requiera el correcto uso y utilización de los mismos y cuantas prerrogativas referentes al dominio público y a los bienes patrimoniales del Estado se encuentren legalmente establecidas.

@@ -1,3 +1,0 @@
-# Artículo 49. Doble declaración de animales para las ayudas asociadas.
-
-Ningún animal podrá recibir el pago por más de una de las ayudas asociadas contempladas con independencia de que pudiera reunir los requisitos de elegibilidad simultáneamente para más de una de ellas. Se establece como excepción la ayuda asociada a los ganaderos extensivos de ovino y caprino que pastan barbechos, rastrojeras o restos de cosecha hortícola, incluida la ganadería extensiva y semiextensiva sin pastos a su disposición, que sí será compatible con la ayuda asociada para la producción sostenible de leche de oveja o cabra, o con la ayuda asociada para los ganaderos de ovino y caprino incluida la ganadería extensiva y semiextensiva sin pastos a su disposición.
