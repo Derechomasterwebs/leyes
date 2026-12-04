@@ -8,6 +8,10 @@ permissions:
   pages: write
   id-token: write
 
+concurrency:
+  group: "sync-boe-pipeline"
+  cancel-in-progress: false
+
 jobs:
   sync-boe:
     runs-on: ubuntu-latest
