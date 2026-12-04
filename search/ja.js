@@ -145,6 +145,66 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title3",
       "articulo-veinte",
       "Artículo veinte"
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-doce",
+      "Artículo doce."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-trece",
+      "Artículo trece."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-dieciocho",
+      "Artículo dieciocho."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-diecinueve",
+      "Artículo diecinueve."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-veintidos",
+      "Artículo veintidós."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-veinticinco",
+      "Artículo veinticinco."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ochenta-y-tres",
+      "Artículo ochenta y tres."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ochenta-y-cuatro",
+      "Artículo ochenta y cuatro."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-cuarenta-y-seis",
+      "Artículo ciento cuarenta y seis."
     ]
   ],
   "jazz": [
@@ -201,6 +261,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title4",
       "art-28",
       "Artículo 28. Biorresiduos."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-veintidos",
+      "Artículo ciento veintidós."
     ]
   ],
   "jaen": [
@@ -209,6 +275,36 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-2",
       "Artículo 2. Territorio."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-75",
+      "Artículo 75. Importes."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-78",
+      "Artículo 78. Importes."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Importe."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-87",
+      "Artículo 87. Importe."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-89",
+      "Artículo 89. Importe."
     ]
   ],
   "jardinerias": [
@@ -217,6 +313,62 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ]
+  ],
+  "jaguar": [
+    [
+      "BOE-A-1992-28925",
+      "title10",
+      "art-59",
+      "Artículo 59. Requisitos de aplicación."
+    ]
+  ],
+  "japon": [
+    [
+      "BOE-A-1992-28925",
+      "title10",
+      "art-59",
+      "Artículo 59. Requisitos de aplicación."
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title3",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ]
+  ],
+  "jai": [
+    [
+      "BOE-A-1992-28925",
+      "title11",
+      "art-62-ter",
+      "Artículo 62 ter. Contenido de los registros de proveedo"
+    ]
+  ],
+  "javier": [
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-75",
+      "Artículo 75. Importes."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-78",
+      "Artículo 78. Importes."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Importe."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-87",
+      "Artículo 87. Importe."
     ]
   ]
 };

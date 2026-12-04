@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title9",
       "art-96",
       "Artículo 96. Exclusiones y restricciones del derecho a "
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title10",
+      "art-59",
+      "Artículo 59. Requisitos de aplicación."
     ]
   ],
   "zaragoza": [
@@ -39,6 +45,36 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title7",
       "art-87",
       "Artículo 87. Ley de capitalidad."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-75",
+      "Artículo 75. Importes."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-78",
+      "Artículo 78. Importes."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Importe."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-87",
+      "Artículo 87. Importe."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-89",
+      "Artículo 89. Importe."
     ]
   ],
   "zanjas": [

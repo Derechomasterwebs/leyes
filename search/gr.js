@@ -1035,6 +1035,150 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-46",
       "Artículo 46. Depósito de documentación y constancia de "
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title2",
+      "art-7",
+      "Artículo 7. Documentos generales."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title2",
+      "art-37-bis",
+      "Artículo 37 bis. Concurso sin masa."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-199",
+      "Artículo 199. Descripción de los bienes y derechos."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-201",
+      "Artículo 201. Valoración de los bienes y derechos."
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title12",
+      "art-73",
+      "Artículo 73. Liquidación del impuesto en las importacio"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title3",
+      "art-15",
+      "Artículo 15. Comercialización en España de las acciones"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title3",
+      "art-16",
+      "Artículo 16. Comercialización de las acciones y partici"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title3",
+      "art-16-ter",
+      "Artículo 16 ter. Comercialización en el ámbito de la Un"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title4",
+      "art-77",
+      "Artículo 77. Comercialización en España a inversores pr"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title4",
+      "art-79",
+      "Artículo 79. Comercialización en España a inversores no"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title4",
+      "art-80",
+      "Artículo 80. Comercialización de ECR y EICC gestionadas"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title2",
+      "art-12",
+      "Artículo 12. Constitución de derechos reales limitados "
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title2",
+      "art-14",
+      "Artículo 14. Certificados de legitimación."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title2",
+      "art-15",
+      "Artículo 15. Traslado de valores y regla de la prorrata"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title5",
+      "art-136",
+      "Artículo 136. Compraventas forzosas."
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title7",
+      "art-25",
+      "Artículo 25. Registro de la Unión Europea."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title9",
+      "art-168",
+      "Artículo 168. Publicación."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title9",
+      "art-176",
+      "Artículo 176. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title10",
+      "art-255",
+      "Artículo 255. Importación y exportación de buques."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ciento-uno",
+      "Artículo ciento uno."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ciento-nueve",
+      "Artículo ciento nueve."
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-hipotecaria-de-8-de-",
+      "Artículo tercero. Modificación de la Ley Hipotecaria de"
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimo-modificacion-de-la-ley-de-procedimiento-labo",
+      "Artículo décimo. Modificación de la Ley de Procedimient"
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
+      "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
     ]
   ],
   "grave": [
@@ -4687,6 +4831,66 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title10",
       "art-383",
       "Artículo 383. Acta de la reproducción y custodia de los"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-103",
+      "Artículo 103. Excepciones al derecho de desistimiento."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title6",
+      "art-194",
+      "Artículo 194. Registros."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title17",
+      "art-307",
+      "Artículo 307. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
+      "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimo-modificacion-de-la-ley-de-procedimiento-labo",
+      "Artículo décimo. Modificación de la Ley de Procedimient"
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimocuarto-modificacion-de-la-ley-29-1998-de-13-d",
+      "Artículo decimocuarto. Modificación de la Ley 29/1998, "
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
+      "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title2",
+      "art-18",
+      "Artículo 18. Carácter reservado de la información."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title5",
+      "art-48-bis",
+      "Artículo 48 bis. Infracciones en relación con control d"
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title5",
+      "art-50",
+      "Artículo 50. Infracciones del deber de colaboración con"
     ]
   ],
   "gravemente": [
@@ -4869,6 +5073,162 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-22",
       "Art. 22. Procedimiento."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title1",
+      "art-4",
+      "Artículo 4. Fuerza mayor y circunstancias excepcionales"
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-39",
+      "Artículo 39. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title6",
+      "art-94",
+      "Artículo 94. Modificación de la Ley 24/1988, de 28 de j"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title2",
+      "art-20-ter",
+      "Artículo 20 ter. Limitación del incremento del precio f"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title5",
+      "art-47",
+      "Artículo 47. Infracciones en materia de defensa de los "
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title4",
+      "art-143",
+      "Artículo 143. Suspensión de las actuaciones y de los pr"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title4",
+      "art-172",
+      "Artículo 172. Presentación de la solicitud."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title21",
+      "art-688",
+      "Artículo 688. Presentación de información o documentaci"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title23",
+      "art-718",
+      "Artículo 718. Régimen general aplicable a la calificaci"
+    ],
+    [
+      "BOE-A-2014-6726",
+      "title1",
+      "art-23",
+      "Artículo 23. Medidas para asegurar la gestión sana y pr"
+    ],
+    [
+      "BOE-A-2014-6726",
+      "title3",
+      "art-64",
+      "Artículo 64. Medidas provisionales en caso de incumplim"
+    ],
+    [
+      "BOE-A-2014-6726",
+      "title3",
+      "art-70",
+      "Artículo 70. Causas de intervención y sustitución de ad"
+    ],
+    [
+      "BOE-A-2014-6726",
+      "title3",
+      "art-72",
+      "Artículo 72. Acuerdos de intervención o sustitución."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title3",
+      "art-13",
+      "Artículo 13. Revocación y suspensión de la autorización"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title5",
+      "art-45",
+      "Artículo 45. Participaciones significativas."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title7",
+      "art-73",
+      "Artículo 73. Petición y adopción de acuerdo sobre inter"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title7",
+      "art-80",
+      "Artículo 80. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-53",
+      "Artículo 53. Revocación."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title5",
+      "art-93",
+      "Artículo 93. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title6",
+      "art-180",
+      "Artículo 180. Medidas preventivas."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-281",
+      "Artículo 281. Infracciones relativas a los sistemas de "
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-285",
+      "Artículo 285. Infracciones por incumplimiento de las me"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-288",
+      "Artículo 288. Infracciones por incumplimientos del Regl"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-289-ter",
+      "Artículo 289 ter. Infracciones por incumplimientos del "
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title17",
+      "art-307",
+      "Artículo 307. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title5",
+      "art-46",
+      "Artículo 46. Infracciones relativas al transporte de me"
     ]
   ],
   "graduacion": [
@@ -5039,6 +5399,102 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-112",
       "Artículo 112. Graduación de sanciones."
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title8",
+      "art-59",
+      "Artículo 59. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2022-23049",
+      "title3",
+      "art-19",
+      "Artículo 19. Incumplimientos y penalizaciones."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title5",
+      "art-46",
+      "Artículo 46. Principios generales."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title5",
+      "art-48",
+      "Artículo 48. Calificación y Graduación de las infraccio"
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title5",
+      "art-36",
+      "Artículo 36. Régimen de los establecimientos de cambio "
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title13",
+      "art-508",
+      "Artículo 508. Secciones."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title22",
+      "art-697-ter",
+      "Artículo 697 ter. Contenido del plan de continuación."
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title3",
+      "art-17",
+      "Artículo 17. Criterios de graduación, cuantías y medida"
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title4",
+      "art-25",
+      "Artículo 25. Régimen sancionador en materia de contrata"
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title4",
+      "art-28",
+      "Artículo 28. Régimen sancionador en relación al registr"
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title8",
+      "art-32",
+      "Artículo 32. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title8",
+      "art-142",
+      "Artículo 142. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2003-23101",
+      "title12",
+      "art-73",
+      "Artículo 73. Clases, anotación, prescripción y cancelac"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title17",
+      "art-314",
+      "Artículo 314. Criterios de graduación."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-trece",
+      "Artículo trece."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title5",
+      "art-59",
+      "Artículo 59. Criterios para la graduación de las sancio"
     ]
   ],
   "gratuito": [
@@ -5497,6 +5953,186 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-53",
       "Artículo 53. Contenido de las facturas."
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title6",
+      "art-39",
+      "Artículo 39. Fundaciones y asociaciones."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-10970",
+      "title1",
+      "art-3",
+      "Artículo 3. Contratos excluidos."
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title2",
+      "art-14",
+      "Artículo 14. Normas de transparencia en la comercializa"
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title2",
+      "art-19",
+      "Artículo 19. Actividad de asesoramiento en préstamos in"
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title3",
+      "art-31",
+      "Artículo 31. Información y publicidad del registro."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-48",
+      "Artículo 48. Deber de atender y resolver reclamaciones."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-64",
+      "Artículo 64. Servicios de asesoramiento en créditos al "
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title10",
+      "art-119",
+      "Artículo 119. Deber de atender y resolver las reclamaci"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title2",
+      "art-21",
+      "Artículo 21. Régimen de comprobación y servicios de ate"
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title5",
+      "art-29",
+      "Artículo 29. Departamento de atención a la clientela y "
+    ],
+    [
+      "BOE-A-2025-15652",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen económico, financiero, patrimonial "
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title2",
+      "art-35",
+      "Artículo 35. Publicidad de la declaración de concurso."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-227",
+      "Artículo 227. Presunciones absolutas de perjuicio."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title14",
+      "art-560",
+      "Artículo 560. El Registro público concursal."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title15",
+      "art-577",
+      "Artículo 577. Carácter gratuito del cargo."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title21",
+      "art-691",
+      "Artículo 691. Solicitud de apertura del procedimiento e"
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title3",
+      "art-18",
+      "Artículo 18. Reimportaciones de bienes exentas del Impu"
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title2",
+      "art-9",
+      "Artículo 9. Contribuyentes que tienen su residencia hab"
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title4",
+      "art-25",
+      "Artículo 25. Rendimientos íntegros del capital mobiliar"
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title4",
+      "art-42",
+      "Artículo 42. Rentas en especie."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title3",
+      "art-18",
+      "Artículo 18. Información a partícipes y accionistas, al"
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title1",
+      "art-7",
+      "Artículo 7. Publicidad preparatoria del acuerdo."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title3",
+      "art-93",
+      "Artículo 93. Transmisión del certificado previo."
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title6",
+      "art-70",
+      "Artículo 70. Consentimiento informado y protección de d"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title6",
+      "art-88",
+      "Artículo 88. Datos de infraestructuras de transporte ex"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title6",
+      "art-90",
+      "Artículo 90. Punto de Acceso Nacional de Transporte Mul"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title7",
+      "art-73",
+      "Artículo 73. Régimen de utilización del dominio público"
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title5",
+      "articulo-ciento-sesenta-y-seis",
+      "Artículo ciento sesenta y seis."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title5",
+      "articulo-ciento-sesenta-y-siete",
+      "Artículo ciento sesenta y siete."
     ]
   ],
   "gratuidad": [
@@ -5577,6 +6213,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-37",
       "Artículo 37. Principios rectores."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title10",
+      "art-118",
+      "Artículo 118. Régimen jurídico de la puesta en conformi"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title10",
+      "art-127",
+      "Artículo 127. Garantías comerciales."
     ]
   ],
   "gratuita": [
@@ -6089,6 +6737,372 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-50",
       "Artículo 50. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-87",
+      "Artículo 87. Controles en retiradas de mercado."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-91",
+      "Artículo 91. Comprobaciones a realizar en los controles"
+    ],
+    [
+      "BOE-A-2011-10970",
+      "title2",
+      "art-10",
+      "Artículo 10. Información previa al contrato."
+    ],
+    [
+      "BOE-A-2011-10970",
+      "title2",
+      "art-12",
+      "Artículo 12. Información previa a determinados contrato"
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title3",
+      "art-34",
+      "Artículo 34. Supervisión de la actuación a través de su"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title2",
+      "art-13",
+      "Artículo 13. Registro de prestamistas de alto coste."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-25",
+      "Artículo 25. Deber de suministro de la información prec"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-26",
+      "Artículo 26. Asistencia al consumidor previa al contrat"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-31",
+      "Artículo 31. Forma y contenido del contrato de crédito."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-44",
+      "Artículo 44. Derecho de desistimiento."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-45",
+      "Artículo 45. Contratos de crédito de duración indefinid"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-53",
+      "Artículo 53. Obligación de proporcionar información gra"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title6",
+      "art-99",
+      "Artículo 99. Registro de administradores de créditos."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title3",
+      "art-37",
+      "Artículo 37. Derechos de las asociaciones de consumidor"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title7",
+      "art-60",
+      "Artículo 60. Información previa al contrato."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title7",
+      "art-63",
+      "Artículo 63. Confirmación documental de la contratación"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-108-quinquies",
+      "Artículo 108 quinquies. Asistencia al consumidor."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title10",
+      "art-127",
+      "Artículo 127. Garantías comerciales."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title3",
+      "art-52",
+      "Artículo 52. Carácter exclusivo y excluyente de la juri"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title14",
+      "art-557",
+      "Artículo 557. Resoluciones objeto de publicidad en los "
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title14",
+      "art-558",
+      "Artículo 558. Resoluciones objeto de publicidad en los "
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title1",
+      "art-6",
+      "Artículo 6. Comunicación de datos estadísticos."
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title4",
+      "art-28",
+      "Artículo 28. Reglas generales de cálculo del rendimient"
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title4",
+      "art-42",
+      "Artículo 42. Rentas en especie."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title5",
+      "art-47-ter",
+      "Artículo 47 ter. Política de implicación."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-67-bis",
+      "Artículo 67 bis. Política de implicación."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title4",
+      "art-75",
+      "Artículo 75. Límites a la comercialización de ECR y EIC"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title5",
+      "art-137-ter",
+      "Artículo 137 ter. Código de Conducta."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title5",
+      "art-137-quater",
+      "Artículo 137 quater. Informe anual."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title9",
+      "art-224-bis",
+      "Artículo 224 bis. Política de implicación de las empres"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-282",
+      "Artículo 282. Infracciones por incumplimiento de las ob"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-295",
+      "Artículo 295. Infracciones por incumplimiento de las ob"
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title3",
+      "art-9",
+      "Artículo 9. Naturaleza jurídica de los derechos de emis"
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title4",
+      "art-16",
+      "Artículo 16. Instalaciones susceptibles de recibir asig"
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title4",
+      "art-17",
+      "Artículo 17. Reglas de asignación."
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title4",
+      "art-18",
+      "Artículo 18. Nuevos entrantes."
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title4",
+      "art-19",
+      "Artículo 19. Asignación gratuita individualizada de der"
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title5",
+      "art-20",
+      "Artículo 20. Ajustes en los niveles de derechos de emis"
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title6",
+      "art-21-bis",
+      "Artículo 21 bis. Seguimiento de las emisiones y de los "
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title6",
+      "art-22",
+      "Artículo 22. Notificación de información."
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title6",
+      "art-24",
+      "Artículo 24. Verificación de datos."
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title7",
+      "art-26",
+      "Artículo 26. Expedición de derechos de emisión."
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title8",
+      "art-29",
+      "Artículo 29. Tipificación de las infracciones para inst"
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title8",
+      "art-34",
+      "Artículo 34. Medidas de carácter provisional."
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title8",
+      "art-40",
+      "Artículo 40. Solicitud de asignación gratuita procedent"
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title8",
+      "art-40-bis",
+      "Artículo 40 bis. Devolución de derechos de emisión por "
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title1",
+      "art-7",
+      "Artículo 7. Publicidad preparatoria del acuerdo."
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title6",
+      "art-85",
+      "Artículo 85. Datos abiertos de los servicios de transpo"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title6",
+      "art-86",
+      "Artículo 86. Datos abiertos de infraestructuras de tran"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title9",
+      "art-106",
+      "Artículo 106. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title4",
+      "art-44",
+      "Artículo 44. Desafectación de bienes de dominio público"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title4",
+      "art-45",
+      "Artículo 45. Desafectación de bienes de dominio público"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title9",
+      "art-169",
+      "Artículo 169. Exenciones del pago de la tasa de ocupaci"
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ochenta-y-cuatro",
+      "Artículo ochenta y cuatro."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-diecisiete",
+      "Artículo ciento diecisiete."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-cuarenta-y-seis",
+      "Artículo ciento cuarenta y seis."
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
+      "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimo-modificacion-de-la-ley-de-procedimiento-labo",
+      "Artículo décimo. Modificación de la Ley de Procedimient"
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-undecimo-modificacion-de-la-ley-35-1995-de-11-de-di",
+      "Artículo undécimo. Modificación de la Ley 35/1995, de 1"
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-duodecimo-modificacion-de-la-ley-1-1996-de-10-de-en",
+      "Artículo duodécimo. Modificación de la Ley 1/1996, de 1"
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
+      "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
     ]
   ],
   "grasa": [
@@ -6153,6 +7167,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-121",
       "Artículo 121. Proyecto educativo."
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title4",
+      "art-26",
+      "Artículo 26. Políticas y procedimientos."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title2",
+      "art-19",
+      "Artículo 19. Normas de actuación de los prestamistas de"
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title8",
+      "art-38",
+      "Artículo 38. Asignación de derechos de emisión a los op"
     ]
   ],
   "grafica": [
@@ -6239,6 +7271,60 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-16",
       "Artículo 16. Obligaciones generales para las empresas c"
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title2",
+      "art-18",
+      "Artículo 18. Utilización del Sistema de Información Geo"
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title2",
+      "art-20",
+      "Artículo 20. Responsabilidad del beneficiario de ayudas"
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title2",
+      "art-21",
+      "Artículo 21. Solicitudes de modificación del Sistema de"
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title2",
+      "art-22",
+      "Artículo 22. Definición y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title2",
+      "art-27",
+      "Artículo 27. Evaluación de la calidad de la declaración"
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title2",
+      "art-28",
+      "Artículo 28. Evaluación de la calidad del Sistema de mo"
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-48",
+      "Artículo 48. Doble declaración de superficies."
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
+      "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
     ]
   ],
   "grosor": [
@@ -6279,6 +7365,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-22",
       "Artículo 22. Obligaciones del agregador independiente."
+    ],
+    [
+      "BOE-A-2022-23044",
+      "title4",
+      "art-27",
+      "Artículo 27. Interconexión entre el Registro de Flota y"
     ]
   ],
   "grabacion": [
@@ -6395,6 +7487,42 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones como titulares de la fe pública j"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title21",
+      "art-687",
+      "Artículo 687. Forma de celebración y notificación de lo"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title6",
+      "art-194",
+      "Artículo 194. Registros."
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
+      "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimo-modificacion-de-la-ley-de-procedimiento-labo",
+      "Artículo décimo. Modificación de la Ley de Procedimient"
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimocuarto-modificacion-de-la-ley-29-1998-de-13-d",
+      "Artículo decimocuarto. Modificación de la Ley 29/1998, "
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
+      "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
     ]
   ],
   "graduado": [
@@ -6631,6 +7759,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-21",
       "Artículo 21. Contrato predoctoral."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title3",
+      "art-63",
+      "Artículo 63. Representación de la persona jurídica admi"
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimo-modificacion-de-la-ley-de-procedimiento-labo",
+      "Artículo décimo. Modificación de la Ley de Procedimient"
+    ],
+    [
+      "BOE-A-2026-12038",
+      "title4",
+      "art-19",
+      "Artículo 19. Requisitos de acceso a las Enseñanzas Prof"
     ]
   ],
   "graduada": [
@@ -6699,6 +7845,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-16",
       "Artículo 16. Nombramiento y competencias."
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title2",
+      "art-10",
+      "Artículo 10. Aplicación de medidas simplificadas de dil"
+    ],
+    [
+      "BOE-A-2026-12038",
+      "title4",
+      "art-19",
+      "Artículo 19. Requisitos de acceso a las Enseñanzas Prof"
     ]
   ],
   "grados": [
@@ -7583,6 +8741,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-22",
       "Artículo 22. Base Liquidable."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-12",
+      "Artículo 12. Aplicación de la reducción del 30 por cien"
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title2",
+      "art-7",
+      "Artículo 7. Rentas exentas."
+    ],
+    [
+      "BOE-A-2003-23101",
+      "title5",
+      "art-27",
+      "Artículo 27. Incapacidad permanente."
     ]
   ],
   "gratificacion": [
@@ -7659,6 +8835,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-95",
       "Artículo 95. Cuantías retribuciones básicas y complemen"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title2",
+      "art-5",
+      "Artículo 5. Exención de las gratificaciones extraordina"
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title2",
+      "art-7",
+      "Artículo 7. Rentas exentas."
     ]
   ],
   "gran": [
@@ -8003,6 +9191,366 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-23",
       "Artículo 23. Contrato de investigador/a distinguido/a."
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title5",
+      "art-34",
+      "Artículo 34. Obligación de declarar."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title14",
+      "art-162",
+      "Artículo 162. Reducción del precio e indemnización por "
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title14",
+      "art-561",
+      "Artículo 561. Organización del registro."
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title8",
+      "art-26-bis",
+      "Artículo 26 bis. Tipo impositivo reducido."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title2",
+      "art-2",
+      "Artículo 2. Exención de becas al estudio y de formación"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title2",
+      "art-3",
+      "Artículo 3. Exención de determinados premios literarios"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-41-bis",
+      "Artículo 41 bis. Concepto de vivienda habitual a efecto"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title7",
+      "art-72",
+      "Artículo 72. Acreditación de la condición de persona co"
+    ],
+    [
+      "BOE-A-2001-15221",
+      "title2",
+      "art-12",
+      "Artículo 12. Baja y exclusión del fondo."
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title2",
+      "art-7",
+      "Artículo 7. Rentas exentas."
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title4",
+      "art-23",
+      "Artículo 23. Gastos deducibles y reducciones."
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title4",
+      "art-33",
+      "Artículo 33. Concepto."
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title5",
+      "art-51",
+      "Artículo 51. Reducciones por aportaciones y contribucio"
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title6",
+      "art-60",
+      "Artículo 60. Mínimo por discapacidad."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title3",
+      "art-25",
+      "Artículo 25. Transformación."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title12",
+      "art-331",
+      "Artículo 331. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y objeto."
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title2",
+      "art-4",
+      "Artículo 4. Hecho imponible."
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title3",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title4",
+      "art-6",
+      "Artículo 6. Sujetos pasivos y reglas de sujeción."
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title4",
+      "art-8",
+      "Artículo 8. Localización de las entidades constitutivas"
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title5",
+      "art-10",
+      "Artículo 10. Ajustes para determinar las ganancias o pé"
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title5",
+      "art-14",
+      "Artículo 14. Exclusión de rentas vinculadas a la sustan"
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title6",
+      "art-17",
+      "Artículo 17. Impuestos cubiertos ajustados."
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title6",
+      "art-19",
+      "Artículo 19. Elección de pérdidas admisibles."
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title7",
+      "art-22",
+      "Artículo 22. Determinación del tipo impositivo efectivo"
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title8",
+      "art-24",
+      "Artículo 24. Cuota del Impuesto Complementario."
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title8",
+      "art-25",
+      "Artículo 25. Impuesto complementario nacional."
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title8",
+      "art-30",
+      "Artículo 30. Impuesto complementario adicional."
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title9",
+      "art-31",
+      "Artículo 31. Período impositivo."
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title11",
+      "art-36",
+      "Artículo 36. Inclusión o exclusión de entidades constit"
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title11",
+      "art-38",
+      "Artículo 38. Negocios conjuntos."
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title11",
+      "art-39",
+      "Artículo 39. Grupos multinacionales con múltiples entid"
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title11",
+      "art-40",
+      "Artículo 40. Entidad matriz última transparente."
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title11",
+      "art-41",
+      "Artículo 41. Entidad matriz última sujeta a un régimen "
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title11",
+      "art-42",
+      "Artículo 42. Sistemas tributarios de distribución admis"
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title12",
+      "art-43",
+      "Artículo 43. Determinación del tipo impositivo efectivo"
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title12",
+      "art-45",
+      "Artículo 45. Régimen de distribución imponible."
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title12",
+      "art-46",
+      "Artículo 46. Entidad constitutiva de propiedad minorita"
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title13",
+      "art-47",
+      "Artículo 47. Obligación de información."
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title13",
+      "art-48",
+      "Artículo 48. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2003-23101",
+      "title5",
+      "art-27",
+      "Artículo 27. Incapacidad permanente."
+    ],
+    [
+      "BOE-A-2021-4628",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-23176",
+      "title3",
+      "art-7",
+      "Artículo 7. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2026-23176",
+      "title7",
+      "art-19",
+      "Artículo 19. Procedimiento para el reconocimiento del d"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-19251",
+      "title3",
+      "art-9",
+      "Artículo 9. Comunicación de las transacciones de los ad"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title8",
+      "art-132",
+      "Artículo 132. Régimen de prestación."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title9",
+      "art-197",
+      "Artículo 197. Cuota íntegra por acceso y estancia en Zo"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title9",
+      "art-240",
+      "Artículo 240. Cuota íntegra."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-setenta-y-tres",
+      "Artículo setenta y tres."
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
+      "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title4",
+      "art-37",
+      "Artículo 37. Obligaciones específicas de las compañías "
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title5",
+      "art-45-bis",
+      "Artículo 45 bis. Infracciones en relación con la asiste"
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-75",
+      "Artículo 75. Importes."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-76",
+      "Artículo 76. Recargo por ruido."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-78",
+      "Artículo 78. Importes."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Importe."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-87",
+      "Artículo 87. Importe."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-89",
+      "Artículo 89. Importe."
     ]
   ],
   "graduados": [
@@ -8071,6 +9619,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-12",
       "Artículo 12. Requisitos de titulación académica del pro"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title13",
+      "art-513",
+      "Artículo 513. Representación y defensa de las Administr"
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimo-modificacion-de-la-ley-de-procedimiento-labo",
+      "Artículo décimo. Modificación de la Ley de Procedimient"
     ]
   ],
   "grabarse": [
@@ -8365,6 +9925,240 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-56",
       "Artículo 56. Registro Central de información sobre la v"
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title8",
+      "art-59",
+      "Artículo 59. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2022-23049",
+      "title2",
+      "art-15",
+      "Artículo 15. Cálculo de las penalizaciones."
+    ],
+    [
+      "BOE-A-2022-23049",
+      "title3",
+      "art-19",
+      "Artículo 19. Incumplimientos y penalizaciones."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title4",
+      "art-80",
+      "Artículo 80. Intervención de la comercialización de cré"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title2",
+      "art-15",
+      "Artículo 15. Actuaciones administrativas."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title2",
+      "art-16",
+      "Artículo 16. Medidas extraordinarias ante situaciones d"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title5",
+      "art-46",
+      "Artículo 46. Principios generales."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title5",
+      "art-48",
+      "Artículo 48. Calificación y Graduación de las infraccio"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title5",
+      "art-49",
+      "Artículo 49. Sanciones."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title5",
+      "art-50",
+      "Artículo 50. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title10",
+      "art-119",
+      "Artículo 119. Régimen jurídico de la reducción del prec"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title14",
+      "art-161",
+      "Artículo 161. Responsabilidad por la ejecución del viaj"
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title2",
+      "art-14",
+      "Artículo 14. Cuotas participativas."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-38",
+      "Artículo 38. De las actuaciones en sanidad exterior."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title6",
+      "art-54",
+      "Artículo 54. Medidas especiales y cautelares."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title7",
+      "art-57",
+      "Artículo 57. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title7",
+      "art-58",
+      "Artículo 58. Sanciones."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title11",
+      "art-455",
+      "Artículo 455. Sentencia de calificación."
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title2",
+      "art-9",
+      "Artículo 9. Penalizaciones."
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title3",
+      "art-17",
+      "Artículo 17. Criterios de graduación, cuantías y medida"
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title4",
+      "art-28",
+      "Artículo 28. Régimen sancionador en relación al registr"
+    ],
+    [
+      "BOE-A-2014-6726",
+      "title1",
+      "art-24",
+      "Artículo 24. Requisitos de idoneidad."
+    ],
+    [
+      "BOE-A-2014-6726",
+      "title3",
+      "art-50",
+      "Artículo 50. Función supervisora del Banco de España."
+    ],
+    [
+      "BOE-A-2014-6726",
+      "title3",
+      "art-70",
+      "Artículo 70. Causas de intervención y sustitución de ad"
+    ],
+    [
+      "BOE-A-2014-6726",
+      "title4",
+      "art-103",
+      "Artículo 103. Criterios para la determinación de sancio"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title7",
+      "art-72",
+      "Artículo 72. Causas de intervención o sustitución."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title7",
+      "art-78",
+      "Artículo 78. Ejercicio de la potestad sancionadora."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title7",
+      "art-88",
+      "Artículo 88. Criterios para la determinación de las san"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-310",
+      "Artículo 310. Criterios determinantes de las sanciones."
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title8",
+      "art-32",
+      "Artículo 32. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title8",
+      "art-33",
+      "Artículo 33. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title8",
+      "art-142",
+      "Artículo 142. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-1989-10767",
+      "title6",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title9",
+      "art-107",
+      "Artículo 107. Cuantía de las sanciones."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title8",
+      "articulo-doscientos-veintiocho",
+      "Artículo doscientos veintiocho."
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
+      "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title3",
+      "art-29-bis",
+      "Artículo 29 bis. Prohibición de presentar nuevas declar"
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title5",
+      "art-59",
+      "Artículo 59. Criterios para la graduación de las sancio"
     ]
   ],
   "graduar": [
@@ -8373,6 +10167,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-31",
       "Artículo 31. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title8",
+      "art-32",
+      "Artículo 32. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title8",
+      "articulo-doscientos-veintiocho",
+      "Artículo doscientos veintiocho."
     ]
   ],
   "graduaran": [
@@ -8417,6 +10223,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-7",
       "Artículo 7. De las infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title8",
+      "art-59",
+      "Artículo 59. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title3",
+      "art-17",
+      "Artículo 17. Criterios de graduación, cuantías y medida"
     ]
   ],
   "grandes": [
@@ -8575,6 +10393,96 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General de Biodiversidad, Bosque"
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title1",
+      "art-8",
+      "Artículo 8. Reforma del régimen jurídico de las Cajas d"
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title10",
+      "art-38",
+      "Artículo 38. Contenido del régimen simplificado."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-37",
+      "Artículo 37. Determinación del rendimiento neto en el m"
+    ],
+    [
+      "BOE-A-2014-6726",
+      "title1",
+      "art-12",
+      "Artículo 12. Apertura de sucursales y libre prestación "
+    ],
+    [
+      "BOE-A-2014-6726",
+      "title4",
+      "art-92",
+      "Artículo 92. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-283",
+      "Artículo 283. Infracciones por incumplimiento de medida"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-292",
+      "Artículo 292. Infracciones por incumplimiento de las ob"
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title6",
+      "art-22",
+      "Artículo 22. Notificación de información."
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title2",
+      "art-10",
+      "Artículo 10. Funciones del Foro Territorial de Movilida"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title3",
+      "art-16",
+      "Artículo 16. Orientaciones generales para una movilidad"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title3",
+      "art-18",
+      "Artículo 18. Los documentos de recomendaciones metodoló"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title3",
+      "art-25",
+      "Artículo 25. Planes de movilidad sostenible para grande"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title3",
+      "art-27",
+      "Artículo 27. Seguimiento."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title8",
+      "art-114",
+      "Artículo 114. Plazo máximo de la licencia de prestación"
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-septimo",
+      "Artículo séptimo."
     ]
   ],
   "greuges": [
@@ -9059,6 +10967,318 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-31",
       "Artículo 31. Impuesto sobre el Alcohol y Bebidas Deriva"
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen jurídico de las garantías constitui"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-206",
+      "Artículo 206. Excepciones a la prohibición legal de ena"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-212",
+      "Artículo 212. Enajenación de bienes y derechos afectos "
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-225",
+      "Artículo 225. Cancelación de cargas."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title26",
+      "art-748",
+      "Artículo 748. Medidas cautelares."
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title3",
+      "art-13",
+      "Artículo 13. Exenciones relativas a las entregas de bie"
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title4",
+      "art-23",
+      "Artículo 23. Reglas relacionadas con la localización de"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-9",
+      "Artículo 9. Dietas y asignaciones para gastos de locomo"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-18",
+      "Artículo 18. Tributación de la rentabilidad obtenida ha"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-41",
+      "Artículo 41. Exención por reinversión en vivienda habit"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-42",
+      "Artículo 42. Exención por reinversión en rentas vitalic"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-45",
+      "Artículo 45. Rendimientos del trabajo exentos por gasto"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-75",
+      "Artículo 75. Rentas sujetas a retención o ingreso a cue"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-108",
+      "Artículo 108. Obligaciones formales del retenedor y del"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title9",
+      "art-114",
+      "Artículo 114. Contenido del régimen especial de tributa"
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title4",
+      "art-31",
+      "Artículo 31. Normas para la determinación del rendimien"
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title4",
+      "art-38",
+      "Artículo 38. Ganancias excluidas de gravamen en supuest"
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title6",
+      "art-56",
+      "Artículo 56. Mínimo personal y familiar."
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title7",
+      "art-62",
+      "Artículo 62. Cuota íntegra estatal."
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title7",
+      "art-63",
+      "Artículo 63. Escala general del Impuesto."
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title7",
+      "art-66",
+      "Artículo 66. Tipos de gravamen del ahorro."
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title8",
+      "art-71",
+      "Artículo 71. Normas comunes aplicables para la determin"
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title8",
+      "art-73",
+      "Artículo 73. Cuota íntegra autonómica."
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title8",
+      "art-74",
+      "Artículo 74. Escala autonómica del Impuesto."
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title8",
+      "art-76",
+      "Artículo 76. Tipo de gravamen del ahorro."
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title9",
+      "art-80",
+      "Artículo 80. Deducción por doble imposición internacion"
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title10",
+      "art-84",
+      "Artículo 84. Normas aplicables en la tributación conjun"
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title11",
+      "art-91",
+      "Artículo 91. Imputación de rentas en el régimen de tran"
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title11",
+      "art-92",
+      "Artículo 92. Imputación de rentas por la cesión de dere"
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title11",
+      "art-95-ter",
+      "Artículo 95 ter. Tributación del titular de la Cuenta d"
+    ],
+    [
+      "BOE-A-2009-17000",
+      "title1",
+      "art-9",
+      "Artículo 9. Régimen fiscal especial de la sociedad en e"
+    ],
+    [
+      "BOE-A-2009-17000",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen fiscal especial de los socios."
+    ],
+    [
+      "BOE-A-2009-17000",
+      "title1",
+      "art-11",
+      "Artículo 11. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2009-17000",
+      "title1",
+      "art-12",
+      "Artículo 12. Régimen fiscal de la entrada-salida de est"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title2",
+      "art-12",
+      "Artículo 12. Constitución de derechos reales limitados "
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y objeto."
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title5",
+      "art-15",
+      "Artículo 15. Determinación de la base imponible."
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title6",
+      "art-20",
+      "Artículo 20. Atribución específica de los impuestos cub"
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title8",
+      "art-23",
+      "Artículo 23. Tipo de gravamen del Impuesto Complementar"
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title8",
+      "art-24",
+      "Artículo 24. Cuota del Impuesto Complementario."
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title12",
+      "art-43",
+      "Artículo 43. Determinación del tipo impositivo efectivo"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title7",
+      "art-92",
+      "Artículo 92. Actos de transmisión y de gravamen."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title9",
+      "art-166",
+      "Artículo 166. Coeficientes correctores."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title9",
+      "art-176",
+      "Artículo 176. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title9",
+      "art-181",
+      "Artículo 181. Bonificaciones."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title9",
+      "art-186",
+      "Artículo 186. Cálculo de la cuota."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title9",
+      "art-188",
+      "Artículo 188. Criterios y límites para la fijación del "
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title9",
+      "art-189",
+      "Artículo 189. Fijación de la base imponible y el tipo d"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title9",
+      "art-190",
+      "Artículo 190. Actualización de la base imponible."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title9",
+      "art-222",
+      "Artículo 222. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title5",
+      "articulo-ciento-setenta-y-uno",
+      "Artículo ciento setenta y uno."
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
+      "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
     ]
   ],
   "grabadas": [
@@ -9091,6 +11311,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-147",
       "Artículo 147. Documentación de las actuaciones mediante"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-236",
+      "Artículo 236. Obligaciones de colaboración con la Comis"
     ]
   ],
   "gracias": [
@@ -9117,6 +11343,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title10",
       "art-106",
       "Artículo 106. Objetivos de la internacionalización."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-302",
+      "Artículo 302. Sanciones por infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-303",
+      "Artículo 303. Sanciones por infracciones graves."
     ]
   ],
   "granel": [
@@ -9167,6 +11405,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-46-bis",
       "Artículo 46 bis. Instalaciones de GLP a granel."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title9",
+      "art-188",
+      "Artículo 188. Criterios y límites para la fijación del "
     ]
   ],
   "gracia": [
@@ -9231,6 +11475,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-203",
       "Artículo 203. Infracción tributaria por resistencia, ob"
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza del Impuesto."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title19",
+      "art-200",
+      "Artículo 200. Ayuda extraordinaria y temporal para sufr"
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y objeto."
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title3",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "gratuitas": [
@@ -9299,6 +11567,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-17",
       "Artículo 17. Comunicación de situaciones de violencia p"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title10",
+      "art-118",
+      "Artículo 118. Régimen jurídico de la puesta en conformi"
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title4",
+      "art-16",
+      "Artículo 16. Instalaciones susceptibles de recibir asig"
     ]
   ],
   "graficos": [
@@ -9429,6 +11709,48 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-110",
       "Artículo 110. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-96",
+      "Artículo 96. Comunicaciones comerciales a distancia."
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title4",
+      "art-16",
+      "Artículo 16. Instalaciones susceptibles de recibir asig"
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title8",
+      "art-29",
+      "Artículo 29. Tipificación de las infracciones para inst"
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title8",
+      "art-39",
+      "Artículo 39. Reserva de derechos gratuitos para el uso "
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title2",
+      "art-46",
+      "Artículo 46. Información sobre la fusión."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title2",
+      "art-47",
+      "Artículo 47. Acuerdo de fusión."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title2",
+      "art-55",
+      "Artículo 55. Junta general de la sociedad absorbente."
     ]
   ],
   "gramos": [
@@ -9607,6 +11929,174 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-43",
       "Artículo 43. Sistema de intercambio de información para"
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title7",
+      "art-48-bis",
+      "Artículo 48 bis. Cooperación internacional."
+    ],
+    [
+      "BOE-A-2011-10970",
+      "title2",
+      "art-10",
+      "Artículo 10. Información previa al contrato."
+    ],
+    [
+      "BOE-A-2011-10970",
+      "title3",
+      "art-15",
+      "Artículo 15. Acceso a ficheros."
+    ],
+    [
+      "BOE-A-2011-10970",
+      "title4",
+      "art-16",
+      "Artículo 16. Forma y contenido de los contratos."
+    ],
+    [
+      "BOE-A-2011-10970",
+      "title4",
+      "art-27",
+      "Artículo 27. Contratos de crédito de duración indefinid"
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de transparencia en relación c"
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title1",
+      "art-2",
+      "Artículo 2. Información Financiera-PYME."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-25",
+      "Artículo 25. Deber de suministro de la información prec"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-29",
+      "Artículo 29. Resultado de la evaluación."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-31",
+      "Artículo 31. Forma y contenido del contrato de crédito."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-32",
+      "Artículo 32. Oferta de crédito vinculante."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title14",
+      "art-164",
+      "Artículo 164. Efectividad y alcance de la garantía fren"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title3",
+      "art-15-quinquies",
+      "Artículo 15 quinquies. Comercialización en España a inv"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title3",
+      "art-18",
+      "Artículo 18. Información a partícipes y accionistas, al"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title4",
+      "art-75",
+      "Artículo 75. Límites a la comercialización de ECR y EIC"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title7",
+      "art-197-octies",
+      "Artículo 197 octies. Requisitos de difusión y tratamien"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title7",
+      "art-197-2",
+      "Artículo 197 nonies. Requisitos de difusión y tratamien"
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title5",
+      "art-20",
+      "Artículo 20. Ajustes en los niveles de derechos de emis"
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title7",
+      "art-26",
+      "Artículo 26. Expedición de derechos de emisión."
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title8",
+      "art-38",
+      "Artículo 38. Asignación de derechos de emisión a los op"
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title3",
+      "art-89",
+      "Artículo 89. Publicidad preparatoria y complementaria."
+    ],
+    [
+      "BOE-A-1989-10767",
+      "title3",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title7",
+      "art-100",
+      "Artículo 100. Efectos de la extinción."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ochenta-y-tres",
+      "Artículo ochenta y tres."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ochenta-y-cuatro",
+      "Artículo ochenta y cuatro."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-veintidos",
+      "Artículo ciento veintidós."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title5",
+      "articulo-ciento-setenta-y-dos",
+      "Artículo ciento setenta y dos."
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-duodecimo-modificacion-de-la-ley-1-1996-de-10-de-en",
+      "Artículo duodécimo. Modificación de la Ley 1/1996, de 1"
     ]
   ],
   "grabados": [
@@ -9633,6 +12123,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title10",
       "art-136",
       "Artículo 136. Concepto de bienes usados, objetos de art"
+    ],
+    [
+      "BOE-A-2023-24840",
+      "title3",
+      "art-8",
+      "Artículo 8. Requisitos de los sistemas informáticos de "
     ]
   ],
   "gravados": [
@@ -9683,6 +12179,96 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-33",
       "Artículo 33. Impuesto sobre las Labores del Tabaco."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-19",
+      "Artículo 19. Titulización sintética."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title6",
+      "art-270",
+      "Artículo 270. Créditos con privilegio especial."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title17",
+      "art-603",
+      "Artículo 603. De la ejecución de garantías reales."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title18",
+      "art-624",
+      "Artículo 624. Créditos con garantía real."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title18",
+      "art-651",
+      "Artículo 651. Titulares de derechos de garantía real."
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title9",
+      "art-80",
+      "Artículo 80. Deducción por doble imposición internacion"
+    ],
+    [
+      "BOE-A-2009-17000",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen fiscal especial de los socios."
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y objeto."
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title3",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title4",
+      "art-6",
+      "Artículo 6. Sujetos pasivos y reglas de sujeción."
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title6",
+      "art-16",
+      "Artículo 16. Impuestos cubiertos."
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title8",
+      "art-28",
+      "Artículo 28. Aplicación de la regla de beneficios insuf"
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title8",
+      "art-29",
+      "Artículo 29. Cálculo y atribución del impuesto compleme"
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title11",
+      "art-39",
+      "Artículo 39. Grupos multinacionales con múltiples entid"
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title13",
+      "art-47",
+      "Artículo 47. Obligación de información."
     ]
   ],
   "grasas": [
@@ -9845,6 +12431,36 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-95",
       "Artículo 95. Impuestos y tributos."
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto 2402/1985, de"
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title10",
+      "art-84",
+      "Artículo 84. Normas aplicables en la tributación conjun"
+    ],
+    [
+      "BOE-A-2009-17000",
+      "title1",
+      "art-11",
+      "Artículo 11. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y objeto."
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title4",
+      "art-6",
+      "Artículo 6. Sujetos pasivos y reglas de sujeción."
     ]
   ],
   "gravado": [
@@ -9901,6 +12517,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title19",
       "art-656",
       "Artículo 656. Certificación de dominio y cargas."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title6",
+      "art-270",
+      "Artículo 270. Créditos con privilegio especial."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title11",
+      "art-314",
+      "Artículo 314. Exención del Impuesto sobre el Valor Añad"
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
+      "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-68",
+      "Artículo 68. Ingresos de «Aena Aeropuertos, S.A.»"
     ]
   ],
   "graven": [
@@ -9999,6 +12639,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-95",
       "Artículo 95. Impuestos y tributos."
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Real Decreto 1326/1987, de"
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title4",
+      "art-43",
+      "Artículo 43. Valoración de las rentas en especie."
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title6",
+      "art-16",
+      "Artículo 16. Impuestos cubiertos."
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
+      "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
     ]
   ],
   "granalla": [
@@ -10099,6 +12763,54 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-21",
       "Artículo 21. Cuota íntegra."
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto 2402/1985, de"
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title10",
+      "art-51-ter",
+      "Artículo 51 ter. Renuncia a la exención."
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title7",
+      "art-63",
+      "Artículo 63. Escala general del Impuesto."
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title7",
+      "art-66",
+      "Artículo 66. Tipos de gravamen del ahorro."
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title8",
+      "art-74",
+      "Artículo 74. Escala autonómica del Impuesto."
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title8",
+      "art-76",
+      "Artículo 76. Tipo de gravamen del ahorro."
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title9",
+      "art-80",
+      "Artículo 80. Deducción por doble imposición internacion"
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ciento-once",
+      "Artículo ciento once."
     ]
   ],
   "grandeza": [
@@ -10127,6 +12839,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-26",
       "Artículo 26. Lugares y formas de presentación de las so"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-106-bis",
+      "Artículo 106 bis. Ejercicio del derecho de desistimient"
     ]
   ],
   "grabara": [
@@ -10173,6 +12891,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-6",
       "Artículo 6. Derechos del consumidor de energía eléctric"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-108-bis",
+      "Artículo 108 bis. Requisitos y contenido de la informac"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-276-bis",
+      "Artículo 276 bis. Tipos y canales de comunicación de in"
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
+      "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
+      "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
     ]
   ],
   "graduara": [
@@ -10235,6 +12977,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-113",
       "Artículo 113. Sanciones."
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title8",
+      "art-59",
+      "Artículo 59. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-1989-10767",
+      "title6",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title9",
+      "art-107",
+      "Artículo 107. Cuantía de las sanciones."
     ]
   ],
   "grabado": [
@@ -10291,6 +13051,36 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones como titulares de la fe pública j"
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
+      "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimo-modificacion-de-la-ley-de-procedimiento-labo",
+      "Artículo décimo. Modificación de la Ley de Procedimient"
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimocuarto-modificacion-de-la-ley-29-1998-de-13-d",
+      "Artículo decimocuarto. Modificación de la Ley 29/1998, "
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
+      "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2022-23044",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos generales de los procedimientos "
     ]
   ],
   "graduandose": [
@@ -10355,6 +13145,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-7",
       "Artículo 7. Límites a que están sujetos los derechos de"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-205",
+      "Artículo 205. Prohibición de enajenación."
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title3",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
+      "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
     ]
   ],
   "gravimetrica": [
@@ -10401,6 +13209,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-109",
       "Artículo 109. Alcance de la servidumbre de paso de las "
+    ],
+    [
+      "BOE-A-2009-17000",
+      "title1",
+      "art-12",
+      "Artículo 12. Régimen fiscal de la entrada-salida de est"
     ]
   ],
   "grandezas": [
@@ -10447,6 +13261,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-107",
       "Artículo 107. Servidumbres y autorizaciones de paso."
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title11",
+      "art-93",
+      "Artículo 93. Régimen fiscal especial aplicable a los tr"
     ]
   ],
   "gradualmente": [
@@ -10537,6 +13357,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title21",
       "art-738",
       "Artículo 738. Ejecución de la medida cautelar."
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title2",
+      "art-25-bis",
+      "Artículo 25 bis. Cesión de los derechos."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-47",
+      "Artículo 47. Cesión de los derechos."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-73",
+      "Artículo 73. Incumplimiento de las obligaciones de info"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title7",
+      "art-102",
+      "Artículo 102. No alteración de las obligaciones, derech"
     ]
   ],
   "gravosas": [
@@ -10585,6 +13429,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-18-quater",
       "Artículo 18 quáter. Asesoramiento independiente."
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title2",
+      "art-19",
+      "Artículo 19. Actividad de asesoramiento en préstamos in"
+    ],
+    [
+      "BOE-A-2014-6726",
+      "title1",
+      "art-34",
+      "Artículo 34. Elementos variables de la remuneración."
     ]
   ],
   "graneles": [
@@ -10599,6 +13455,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-7",
       "Artículo 7. Competencias de la Agencia estatal «Agencia"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title9",
+      "art-245",
+      "Artículo 245. Bonificaciones de las tasas de actividad "
     ]
   ],
   "grafico": [
@@ -10607,6 +13469,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-15",
       "Artículo 15. Contenido de la historia clínica de cada p"
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title2",
+      "art-19",
+      "Artículo 19. Carácter y naturaleza jurídica del Sistema"
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-48",
+      "Artículo 48. Doble declaración de superficies."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-50",
+      "Artículo 50. Controles cruzados de coherencia entre la "
     ]
   ],
   "granada": [
@@ -10621,6 +13501,36 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4. Capitalidad y sedes."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-75",
+      "Artículo 75. Importes."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-78",
+      "Artículo 78. Importes."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Importe."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-87",
+      "Artículo 87. Importe."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-89",
+      "Artículo 89. Importe."
     ]
   ],
   "graciable": [
@@ -10637,6 +13547,96 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-45",
       "Artículo 45. Uso seguro y responsable de Internet."
+    ]
+  ],
+  "gripe": [
+    [
+      "BOE-A-2003-17157",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y fines."
+    ],
+    [
+      "BOE-A-2003-17157",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2003-17157",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones y competencias."
+    ]
+  ],
+  "graficamente": [
+    [
+      "BOE-A-2022-23047",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "granallas": [
+    [
+      "BOE-A-1992-28925",
+      "title6",
+      "art-24-ter",
+      "Artículo 24 ter. Concepto de oro sin elaborar y de prod"
+    ]
+  ],
+  "grabaran": [
+    [
+      "BOE-A-2015-11435",
+      "title6",
+      "art-194",
+      "Artículo 194. Registros."
+    ]
+  ],
+  "gruas": [
+    [
+      "BOE-A-2011-16467",
+      "title8",
+      "art-130",
+      "Artículo 130. Definición y ámbito del servicio portuari"
+    ]
+  ],
+  "grua": [
+    [
+      "BOE-A-2011-16467",
+      "title8",
+      "art-130",
+      "Artículo 130. Definición y ámbito del servicio portuari"
+    ]
+  ],
+  "grada": [
+    [
+      "BOE-A-2011-16467",
+      "title9",
+      "art-197",
+      "Artículo 197. Cuota íntegra por acceso y estancia en Zo"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title9",
+      "art-198",
+      "Artículo 198. Cuota íntegra por atraque en Zona II y en"
+    ]
+  ],
+  "gravandolos": [
+    [
+      "BOE-A-1976-11506",
+      "title5",
+      "articulo-ciento-setenta-y-tres",
+      "Artículo ciento setenta y tres."
+    ]
+  ],
+  "gravosidad": [
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimo-modificacion-de-la-ley-de-procedimiento-labo",
+      "Artículo décimo. Modificación de la Ley de Procedimient"
     ]
   ]
 };

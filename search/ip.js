@@ -7,6 +7,24 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title4",
       "art-104",
       "Artículo 104. Responsabilidad."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title9",
+      "art-178",
+      "Artículo 178. Reflejo, actualización y revisión de la c"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title9",
+      "art-188",
+      "Artículo 188. Criterios y límites para la fijación del "
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title12",
+      "art-281",
+      "Artículo 281. Responsabilidad."
     ]
   ],
   "iprem": [
@@ -65,6 +83,30 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title2",
       "art-5",
       "Artículo 5. Planificación de infraestructuras ferroviar"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title2",
+      "art-10",
+      "Artículo 10. Funciones del Foro Territorial de Movilida"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title2",
+      "art-12",
+      "Artículo 12. Funciones del Consejo Superior de Movilida"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title3",
+      "art-22",
+      "Artículo 22. Instrumento de Planificación Estratégica E"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title4",
+      "art-49",
+      "Artículo 49. Criterios para la planificación de las inf"
     ]
   ],
   "ipcc": [

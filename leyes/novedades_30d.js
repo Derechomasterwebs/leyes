@@ -1,9 +1,9 @@
 // Notificaciones de cambios normativos (últimos 30 días y vacatio legis próxima).
 window.BOE_NOVEDADES_30D = {
-  "generado": "2026-12-04T21:02:54.599616+00:00",
+  "generado": "2026-12-04T22:00:32.519713+00:00",
   "desde": "2026-11-04",
   "hasta": "2026-12-04",
-  "total": 35,
+  "total": 43,
   "items": [
     {
       "idBoe": "BOE-A-2026-24928",
@@ -138,6 +138,18 @@ window.BOE_NOVEDADES_30D = {
       "indiceScript": "leyes/BOE-A-2026-24926/indice.js"
     },
     {
+      "idBoe": "BOE-A-2022-23047",
+      "titulo": "Real Decreto 1047/2022, de 27 de diciembre, por el que se regula el sistema de gestión y control de las intervenciones del Plan Estratégico y otras ayudas de la Política Agrícola Común.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-01",
+      "totalArticulos": 145,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2022-23047/indice.js"
+    },
+    {
       "idBoe": "BOE-A-2015-11724",
       "titulo": "Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Seguridad Social.",
       "rango": "Real Decreto Legislativo",
@@ -150,6 +162,30 @@ window.BOE_NOVEDADES_30D = {
       "indiceScript": "leyes/BOE-A-2015-11724/indice.js"
     },
     {
+      "idBoe": "BOE-A-2007-6820",
+      "titulo": "Real Decreto 439/2007, de 30 de marzo, por el que se aprueba el Reglamento del Impuesto sobre la Renta de las Personas Físicas y se modifica el Reglamento de Planes y Fondos de Pensiones, aprobado por Real Decreto 304/2004, de 20 de febrero.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-01",
+      "totalArticulos": 130,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2007-6820/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2006-20764",
+      "titulo": "Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas y de modificación parcial de las leyes de los Impuestos sobre Sociedades, sobre la Renta de no Residentes y sobre el Patrimonio.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-01",
+      "totalArticulos": 113,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2006-20764/indice.js"
+    },
+    {
       "idBoe": "BOE-A-2003-23186",
       "titulo": "Ley 58/2003, de 17 de diciembre, General Tributaria.",
       "rango": "Ley",
@@ -160,6 +196,18 @@ window.BOE_NOVEDADES_30D = {
       "modificados": 0,
       "cambios": [],
       "indiceScript": "leyes/BOE-A-2003-23186/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-1992-28925",
+      "titulo": "Real Decreto 1624/1992, de 29 de diciembre, por el que se aprueba el Reglamento del Impuesto sobre el Valor Añadido y se modifica el Real Decreto 1041/1990, de 27 de julio, por el que se regulan las declaraciones censales que han de presentar a efectos fiscales los empresarios, los profesionales y otros obligados tributarios; el Real Decreto 338/1990, de 9 de marzo, por el que se regula la composición y la forma de utilización del número de identificación fiscal, el Real Decreto 2402/1985, de 18 de diciembre, por el que se regula el deber de expedir y entregar factura que incumbe a los empresarios y profesionales, y el Real Decreto 1326/1987, de 11 de septiembre, por el que se establece el procedimiento de aplicación de las Directivas de la Comunidad Económica Europea sobre intercambio de información tributaria.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-01",
+      "totalArticulos": 128,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-1992-28925/indice.js"
     },
     {
       "idBoe": "BOE-A-1992-28740",
@@ -1262,6 +1310,98 @@ window.BOE_NOVEDADES_30D = {
       "indiceScript": "leyes/BOE-A-2026-24906/indice.js"
     },
     {
+      "idBoe": "BOE-A-2026-24809",
+      "titulo": "Real Decreto 1072/2026, de 25 de noviembre, por el que se aprueba el Plan Estatal de Preparación y Respuesta frente a amenazas graves para la salud.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-26",
+      "totalArticulos": 1,
+      "modificados": 1,
+      "cambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-plan-estatal-de-preparacion-y-",
+          "titulo": "Artículo único. Aprobación del Plan Estatal de Preparación y Respuesta frente a amenazas graves para la salud.",
+          "nota": "Ref. BOE-A-2026-24809 (vigencia 2026-11-27)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-24809/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-24702",
+      "titulo": "Real Decreto-ley 44/2026, de 24 de noviembre, de contratos de créditos al consumo y de protección de los prestatarios en la cesión de carteras de créditos dudosos.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-25",
+      "totalArticulos": 130,
+      "modificados": 130,
+      "cambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones relativas al régimen de los contratos de crédito al consumo.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Contratos excluidos.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Carácter imperativo de las normas.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Nulidad del contrato.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-89",
+          "titulo": "Artículo 89. Objeto.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-90",
+          "titulo": "Artículo 90. Definiciones relativas al régimen de compradores y administradores de crédito.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-91",
+          "titulo": "Artículo 91. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-92",
+          "titulo": "Artículo 92. Exclusiones al ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-01-25)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-24702/indice.js"
+    },
+    {
       "idBoe": "BOE-A-2026-24437",
       "titulo": "Real Decreto-ley 40/2026, de 20 de noviembre, de medidas urgentes para el impulso de la competitividad y la soberanía tecnológica en el ámbito científico e investigador.",
       "rango": "Real Decreto-ley",
@@ -1333,6 +1473,134 @@ window.BOE_NOVEDADES_30D = {
         }
       ],
       "indiceScript": "leyes/BOE-A-2026-24437/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-23177",
+      "titulo": "Real Decreto 958/2026, de 4 de noviembre, por el que se adoptan medidas de impulso de la tecnología DAB+ en el servicio de radiodifusión sonora digital terrestre.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-05",
+      "totalArticulos": 7,
+      "modificados": 7,
+      "cambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-23177 (vigencia 2027-02-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Especificaciones técnicas de las emisiones y número de canales radiofónicos en cada red de radiodifusión sonora digital terrestre.",
+          "nota": "Ref. BOE-A-2026-23177 (vigencia 2027-02-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Medidas de impulso de la tecnología DAB+ en el servicio de comunicación audiovisual de radiodifusión sonora digital terrestre de ámbito estatal.",
+          "nota": "Ref. BOE-A-2026-23177 (vigencia 2027-02-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Medidas de impulso de la tecnología DAB+ en el servicio de comunicación audiovisual de radiodifusión sonora digital terrestre de ámbito autonómico y local.",
+          "nota": "Ref. BOE-A-2026-23177 (vigencia 2027-02-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Gestión técnica de las redes de radiodifusión sonora digital terrestre.",
+          "nota": "Ref. BOE-A-2026-23177 (vigencia 2027-02-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Sistema de alerta automática de seguridad.",
+          "nota": "Ref. BOE-A-2026-23177 (vigencia 2027-02-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Características de los aparatos receptores de radiodifusión sonora digital terrestre.",
+          "nota": "Ref. BOE-A-2026-23177 (vigencia 2027-02-06)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-23177/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-23176",
+      "titulo": "Real Decreto 957/2026, de 4 de noviembre, de desarrollo del régimen jurídico de la prestación económica por cuidado de menores afectados por cáncer u otra enfermedad grave en el sistema de la Seguridad Social.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-05",
+      "totalArticulos": 19,
+      "modificados": 19,
+      "cambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-23176 (vigencia 2027-01-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-23176 (vigencia 2027-01-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Situación protegida.",
+          "nota": "Ref. BOE-A-2026-23176 (vigencia 2027-01-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Situaciones asimiladas a ingreso hospitalario.",
+          "nota": "Ref. BOE-A-2026-23176 (vigencia 2027-01-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Enfermedades graves.",
+          "nota": "Ref. BOE-A-2026-23176 (vigencia 2027-01-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Acreditación del padecimiento del cáncer u otra enfermedad grave.",
+          "nota": "Ref. BOE-A-2026-23176 (vigencia 2027-01-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Personas beneficiarias.",
+          "nota": "Ref. BOE-A-2026-23176 (vigencia 2027-01-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Concurrencia de personas beneficiarias.",
+          "nota": "Ref. BOE-A-2026-23176 (vigencia 2027-01-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Situaciones especiales.",
+          "nota": "Ref. BOE-A-2026-23176 (vigencia 2027-01-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Periodos mínimos de cotización.",
+          "nota": "Ref. BOE-A-2026-23176 (vigencia 2027-01-05)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-23176/indice.js"
     }
   ]
 };

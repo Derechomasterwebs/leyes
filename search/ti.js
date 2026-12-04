@@ -133,6 +133,204 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-23049",
+      "title2",
+      "art-17-bis",
+      "Artículo 17 bis. Seguimiento de autorizaciones para las"
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-38",
+      "Artículo 38. Control de los ingresos agrarios."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-42",
+      "Artículo 42. Reducción de pagos en la ayuda básica a la"
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-44",
+      "Artículo 44. Controles relativos a la figura de joven a"
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-45",
+      "Artículo 45. Controles relativos a la figura de nuevo a"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title3",
+      "art-34",
+      "Artículo 34. Cumplimiento de los objetivos de suministr"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title2",
+      "art-2",
+      "Artículo 2. Puertos marítimos: Concepto."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title6",
+      "art-62",
+      "Artículo 62. Prevención y lucha contra la contaminación"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title6",
+      "art-63",
+      "Artículo 63. Recepción de desechos y residuos procedent"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title7",
+      "art-69",
+      "Artículo 69. Delimitación de los Espacios y Usos Portua"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title7",
+      "art-70",
+      "Artículo 70. Modificación de la Delimitación de los Esp"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title7",
+      "art-72",
+      "Artículo 72. Usos y actividades permitidas en el domini"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title7",
+      "art-75",
+      "Artículo 75. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title8",
+      "art-106",
+      "Artículo 106. Concepto de servicios generales."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title8",
+      "art-129",
+      "Artículo 129. Definición y alcance del servicio al pasa"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title8",
+      "art-130",
+      "Artículo 130. Definición y ámbito del servicio portuari"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title8",
+      "art-133",
+      "Artículo 133. Concepto de autoprestación."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title11",
+      "art-263",
+      "Artículo 263. Competencias del Ministerio de Fomento."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title17",
+      "art-307",
+      "Artículo 307. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title17",
+      "art-315",
+      "Artículo 315. Competencia."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-cincuenta-y-ocho",
+      "Artículo cincuenta y ocho."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ciento-cuatro",
+      "Artículo ciento cuatro."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title5",
+      "articulo-ciento-setenta-y-ocho",
+      "Artículo ciento setenta y ocho."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title3",
+      "art-20",
+      "Artículo 20. Concepto y alcance."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title3",
+      "art-22",
+      "Artículo 22. Contenido de la función de inspección."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title3",
+      "art-25",
+      "Artículo 25. Atribuciones de los inspectores."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title5",
+      "art-49",
+      "Artículo 49. Infracciones en relación con la coordinaci"
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title5",
+      "art-52",
+      "Artículo 52. Responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title5",
+      "art-59",
+      "Artículo 59. Criterios para la graduación de las sancio"
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-68",
+      "Artículo 68. Ingresos de «Aena Aeropuertos, S.A.»"
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-88",
+      "Artículo 88. Obligados al pago."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-89",
+      "Artículo 89. Importe."
     ]
   ],
   "tipo": [
@@ -7265,6 +7463,90 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-20",
       "Artículo 20. Modalidades contractuales."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title8",
+      "art-89",
+      "Artículo 89. Cláusulas abusivas que afectan al perfecci"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title3",
+      "art-61",
+      "Artículo 61. Requisitos para la inscripción."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title3",
+      "art-63",
+      "Artículo 63. Representación de la persona jurídica admi"
+    ],
+    [
+      "BOE-A-2013-5940",
+      "title3",
+      "art-16",
+      "Artículo 16. Funcionamiento del Consejo."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title9",
+      "art-113",
+      "Artículo 113. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-23101",
+      "title2",
+      "art-6",
+      "Artículo 6. Personal estatutario sanitario."
+    ],
+    [
+      "BOE-A-2003-23101",
+      "title6",
+      "art-30",
+      "Artículo 30. Convocatorias de selección y requisitos de"
+    ],
+    [
+      "BOE-A-2003-23101",
+      "title6",
+      "art-31",
+      "Artículo 31. Sistemas de selección."
+    ],
+    [
+      "BOE-A-2003-23101",
+      "title6",
+      "art-34",
+      "Artículo 34. Promoción interna."
+    ],
+    [
+      "BOE-A-2003-23101",
+      "title6",
+      "art-35",
+      "Artículo 35. Promoción interna temporal."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title3",
+      "art-33",
+      "Artículo 33. Director."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title4",
+      "art-50",
+      "Artículo 50. Selección de personal."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title11",
+      "art-263",
+      "Artículo 263. Competencias del Ministerio de Fomento."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title12",
+      "art-279",
+      "Artículo 279. Régimen de gestión."
     ]
   ],
   "titulaciones": [
@@ -7945,6 +8227,48 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-36",
       "Artículo 36. Implicación de la Educación Superior en la"
+    ],
+    [
+      "BOE-A-2003-23101",
+      "title3",
+      "art-14",
+      "Artículo 14. Ordenación del personal estatutario."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title8",
+      "art-126",
+      "Artículo 126. Definición y características del servicio"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title11",
+      "art-278",
+      "Artículo 278. Cuerpos de Marina Civil."
+    ],
+    [
+      "BOE-A-2026-12038",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales de las Enseñanzas Prof"
+    ],
+    [
+      "BOE-A-2026-12038",
+      "title2",
+      "art-6",
+      "Artículo 6. Estructura de los títulos de las Enseñanzas"
+    ],
+    [
+      "BOE-A-2026-12038",
+      "title2",
+      "art-8",
+      "Artículo 8. Dobles titulaciones."
+    ],
+    [
+      "BOE-A-2026-12038",
+      "title4",
+      "art-21",
+      "Artículo 21. Exenciones de la prueba específica de acce"
     ]
   ],
   "tipificadas": [
@@ -8313,6 +8637,246 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-177",
       "Artículo 177. Hechos que pueden generar responsabilidad"
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title8",
+      "art-52",
+      "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title8",
+      "art-61",
+      "Artículo 61. Procedimiento sancionador y medidas cautel"
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title8",
+      "art-62",
+      "Artículo 62. Concurrencia de sanciones y vinculación co"
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-113",
+      "Artículo 113. Controles sobre el terreno."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title5",
+      "art-53",
+      "Artículo 53. Infracciones por incumplimiento de las obl"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title5",
+      "art-46",
+      "Artículo 46. Principios generales."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title5",
+      "art-52-bis",
+      "Artículo 52 bis. Administración competente."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title7",
+      "art-57",
+      "Artículo 57. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title3",
+      "art-11",
+      "Artículo 11. Concepto de infracción."
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title3",
+      "art-14",
+      "Artículo 14. Infracciones."
+    ],
+    [
+      "BOE-A-2007-13411",
+      "title3",
+      "art-18",
+      "Artículo 18. Sanciones administrativas."
+    ],
+    [
+      "BOE-A-2014-6726",
+      "title4",
+      "art-105",
+      "Artículo 105. Responsabilidad de los grupos consolidabl"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title7",
+      "art-88-bis",
+      "Artículo 88 bis."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title5",
+      "art-92",
+      "Artículo 92. Procedimiento."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-277",
+      "Artículo 277. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-290",
+      "Artículo 290. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-309",
+      "Artículo 309. Sanciones por infracciones referidas a ob"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-312",
+      "Artículo 312. Requerimiento al presunto responsable de "
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title8",
+      "art-30",
+      "Artículo 30. Sanciones."
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title8",
+      "art-32",
+      "Artículo 32. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title11",
+      "art-64",
+      "Artículo 64. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-1989-10767",
+      "title6",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-2003-23101",
+      "title12",
+      "art-72",
+      "Artículo 72. Clases y prescripción de las faltas."
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title9",
+      "art-103",
+      "Artículo 103. Concepto y clasificación."
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title9",
+      "art-104",
+      "Artículo 104. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title8",
+      "art-125",
+      "Artículo 125. Supervisión y promoción de la competencia"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title17",
+      "art-305",
+      "Artículo 305. Concepto y clasificación."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title17",
+      "art-306",
+      "Artículo 306. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title17",
+      "art-307",
+      "Artículo 307. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title17",
+      "art-308",
+      "Artículo 308. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
+      "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title5",
+      "art-43",
+      "Artículo 43. Concepto y clases de infracciones."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title5",
+      "art-44",
+      "Artículo 44. Infracciones contra la seguridad de la avi"
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title5",
+      "art-45-ter",
+      "Artículo 45 ter. Infracciones en relación con la utiliz"
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title5",
+      "art-46",
+      "Artículo 46. Infracciones relativas al transporte de me"
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title5",
+      "art-51",
+      "Artículo 51. Reincidencia."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title5",
+      "art-53",
+      "Artículo 53. Concurrencia de responsabilidades."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title5",
+      "art-59",
+      "Artículo 59. Criterios para la graduación de las sancio"
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title5",
+      "art-62",
+      "Artículo 62. Iniciación."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title5",
+      "art-64",
+      "Artículo 64. Instrucción."
     ]
   ],
   "titulos": [
@@ -10161,6 +10725,48 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-57",
       "Artículo 57. Requisito para el acceso a profesiones, of"
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, definiciones y ámbito de aplicación"
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title3",
+      "art-12",
+      "Artículo 12. Responsables."
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title4",
+      "art-23",
+      "Artículo 23. Régimen sancionador en materia de comercia"
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title4",
+      "art-26",
+      "Artículo 26. Normativa sancionadora en materia de cría "
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-313-bis",
+      "Artículo 313 bis. Información y notificación de sentenc"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title8",
+      "art-125",
+      "Artículo 125. Supervisión y promoción de la competencia"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title9",
+      "art-187",
+      "Artículo 187. Criterios para la fijación de la base imp"
     ]
   ],
   "tiempos": [
@@ -10289,6 +10895,60 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-22",
       "Artículo 22. Acciones de planificación equitativa de lo"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title23",
+      "art-707",
+      "Artículo 707. Tramitación del plan de liquidación."
+    ],
+    [
+      "BOE-A-2003-23101",
+      "title10",
+      "art-48",
+      "Artículo 48. Jornada complementaria."
+    ],
+    [
+      "BOE-A-2003-23101",
+      "title10",
+      "art-51",
+      "Artículo 51. Jornada y descanso diarios."
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title8",
+      "art-101",
+      "Artículo 101. Transparencia."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title8",
+      "art-126",
+      "Artículo 126. Definición y características del servicio"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title9",
+      "art-233",
+      "Artículo 233. Devengo de la tasa."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias en materia de estructura y ges"
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title4",
+      "art-36",
+      "Artículo 36. Obligaciones específicas de los operadores"
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title5",
+      "art-48-ter",
+      "Artículo 48 ter. Infracciones en relación con la gestió"
     ]
   ],
   "tipificado": [
@@ -10345,6 +11005,42 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-57",
       "Artículo 57. Requisito para el acceso a profesiones, of"
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title4",
+      "art-26",
+      "Artículo 26. Normativa sancionadora en materia de cría "
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title8",
+      "art-29",
+      "Artículo 29. Tipificación de las infracciones para inst"
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title8",
+      "art-29-ter",
+      "Artículo 29 ter. Tipificación de las infracciones para "
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title8",
+      "art-29-quater",
+      "Artículo 29 quater. Tipificación de las infracciones pa"
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
+      "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title5",
+      "art-50",
+      "Artículo 50. Infracciones del deber de colaboración con"
     ]
   ],
   "titulados": [
@@ -10497,6 +11193,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-98",
       "Artículo 98. Profesorado de enseñanzas deportivas."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title3",
+      "art-61",
+      "Artículo 61. Requisitos para la inscripción."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title8",
+      "art-379",
+      "Artículo 379. Determinación de la aceptación de las pro"
     ]
   ],
   "tituladas": [
@@ -10627,6 +11335,54 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-30",
       "Artículo 30. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2022-23049",
+      "title3",
+      "art-19",
+      "Artículo 19. Incumplimientos y penalizaciones."
+    ],
+    [
+      "BOE-A-2014-6726",
+      "title1",
+      "art-24",
+      "Artículo 24. Requisitos de idoneidad."
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title8",
+      "art-29",
+      "Artículo 29. Tipificación de las infracciones para inst"
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title8",
+      "art-29-bis",
+      "Artículo 29 bis. Tipificación de las infracciones para "
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title8",
+      "art-29-ter",
+      "Artículo 29 ter. Tipificación de las infracciones para "
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title8",
+      "art-29-quater",
+      "Artículo 29 quater. Tipificación de las infracciones pa"
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title11",
+      "art-64",
+      "Artículo 64. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title8",
+      "articulo-doscientos-veintisiete",
+      "Artículo doscientos veintisiete."
     ]
   ],
   "tipicidad": [
@@ -10653,6 +11409,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-178",
       "Artículo 178. Principios de la potestad sancionadora."
+    ],
+    [
+      "BOE-A-2003-23101",
+      "title12",
+      "art-71",
+      "Artículo 71. Principios de la potestad disciplinaria."
     ]
   ],
   "tipificar": [
@@ -10787,6 +11549,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-45",
       "Artículo 45. Utilización de espacios."
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto 2402/1985, de"
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title3",
+      "art-9",
+      "Artículo 9. Exenciones relativas a las exportaciones."
     ]
   ],
   "tiendan": [
@@ -10825,6 +11599,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-43",
       "Artículo 43. Suministro."
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimo-modificacion-de-la-ley-de-procedimiento-labo",
+      "Artículo décimo. Modificación de la Ley de Procedimient"
     ]
   ],
   "ticu": [
@@ -11011,6 +11791,78 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-43",
       "Artículo 43. Plan de intervención."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title2",
+      "art-19",
+      "Artículo 19. Normas de actuación de los prestamistas de"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-26",
+      "Artículo 26. Asistencia al consumidor previa al contrat"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-61",
+      "Artículo 61. Prácticas de venta vinculada."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title6",
+      "art-99",
+      "Artículo 99. Registro de administradores de créditos."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title7",
+      "art-104",
+      "Artículo 104. Información al supervisor por parte de la"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title7",
+      "art-108",
+      "Artículo 108. Información al Banco de España sobre la c"
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title13",
+      "art-156",
+      "Artículo 156. Objeto, ámbito de aplicación y régimen ju"
+    ],
+    [
+      "BOE-A-2023-24840",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido del registro de facturación de a"
+    ],
+    [
+      "BOE-A-2023-24840",
+      "title3",
+      "art-13",
+      "Artículo 13. Declaración responsable de los sistemas in"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title3",
+      "art-36",
+      "Artículo 36. Cálculo e información de la huella de carb"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title4",
+      "art-50",
+      "Artículo 50. Procedimientos de evaluación de las infrae"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title4",
+      "art-51",
+      "Artículo 51. Análisis preliminar de rentabilidad socioa"
     ]
   ],
   "tipica": [
@@ -11027,6 +11879,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-30-bis",
       "Artículo 30 bis. Función de gestión de riesgos."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title2",
+      "art-18",
+      "Artículo 18. Activo computable y otros límites a las in"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title2",
+      "art-25",
+      "Artículo 25. Otros límites a las inversiones."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title2",
+      "art-38",
+      "Artículo 38. Régimen jurídico de las SICC y los FICC."
     ]
   ],
   "tipicas": [
@@ -11041,6 +11911,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-44",
       "Artículo 44"
+    ],
+    [
+      "BOE-A-2001-15221",
+      "title2",
+      "art-4",
+      "Artículo 4. Ámbito territorial y cobertura garantizada."
+    ],
+    [
+      "BOE-A-2001-15221",
+      "title3",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title1",
+      "art-7",
+      "Artículo 7. Concepto de entidad financiera y de empresa"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title5",
+      "art-75",
+      "Artículo 75. Desarrollo de la actividad de los miembros"
     ]
   ],
   "tipicos": [
@@ -11049,6 +11943,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-9",
       "Artículo 9. Relaciones jurídicas, negocios y contratos "
+    ],
+    [
+      "BOE-A-2014-6726",
+      "title1",
+      "art-5",
+      "Artículo 5. Protección del cliente de entidades de créd"
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-setenta-y-tres",
+      "Artículo setenta y tres."
     ]
   ],
   "tic": [
@@ -11085,6 +11991,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-257",
       "Artículo 257. Derechos del concesionario."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title2",
+      "art-6",
+      "Artículo 6. Establecimientos financieros de crédito."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-17",
+      "Artículo 17. Transmisión de activos."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-19",
+      "Artículo 19. Titulización sintética."
     ]
   ],
   "titulizacion": [
@@ -11141,6 +12065,264 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title2",
+      "art-6",
+      "Artículo 6. Establecimientos financieros de crédito."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-15",
+      "Artículo 15. Fondos de titulización y sus compartimento"
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-16",
+      "Artículo 16. Activo de los fondos de titulización."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-17",
+      "Artículo 17. Transmisión de activos."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-18",
+      "Artículo 18. Pasivo de los fondos de titulización."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-19",
+      "Artículo 19. Titulización sintética."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-20",
+      "Artículo 20. Fondos de titulización cerrados."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-21",
+      "Artículo 21. Fondos de titulización abiertos."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-22",
+      "Artículo 22. Requisitos de constitución de los fondos d"
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-24",
+      "Artículo 24. Modificación de la escritura pública de co"
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-25",
+      "Artículo 25. Objeto social."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-26",
+      "Artículo 26. Obligaciones de las sociedades gestoras."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-27",
+      "Artículo 27. Autorización y registro de las sociedades "
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-28",
+      "Artículo 28. Reserva de actividad y denominación."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-29",
+      "Artículo 29. Requisitos para ejercer la actividad."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-30",
+      "Artículo 30. Requisitos organizativos."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-31",
+      "Artículo 31. Modificación de Estatutos."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-32",
+      "Artículo 32. Renuncia."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-34",
+      "Artículo 34. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-37",
+      "Artículo 37. Junta de acreedores."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-38",
+      "Artículo 38. Función supervisora y régimen sancionador."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-39",
+      "Artículo 39. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-40",
+      "Artículo 40. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-41",
+      "Artículo 41. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-42",
+      "Artículo 42. Sanciones."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title4",
+      "art-43",
+      "Artículo 43. Modificación de la Ley 24/1988, de 28 de j"
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title3",
+      "art-18",
+      "Artículo 18. Ampliación del objeto de la participación "
+    ],
+    [
+      "BOE-A-2024-8194",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General del Tesoro y Política Fin"
+    ],
+    [
+      "BOE-A-2013-5940",
+      "title2",
+      "art-7",
+      "Artículo 7. Supervisión y control en el sector eléctric"
+    ],
+    [
+      "BOE-A-1996-28535",
+      "title1",
+      "art-4",
+      "Artículo 4. Definición de los depósitos garantizados."
+    ],
+    [
+      "BOE-A-2001-15221",
+      "title3",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-2014-6726",
+      "title2",
+      "art-40",
+      "Artículo 40. Ámbito subjetivo de aplicación de la norma"
+    ],
+    [
+      "BOE-A-2014-6726",
+      "title4",
+      "art-92",
+      "Artículo 92. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title1",
+      "art-6",
+      "Artículo 6. Entidades excluidas."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title1",
+      "art-7",
+      "Artículo 7. Concepto de entidad financiera y de empresa"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title2",
+      "art-18",
+      "Artículo 18. Activo computable y otros límites a las in"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title2",
+      "art-25",
+      "Artículo 25. Otros límites a las inversiones."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title2",
+      "art-38",
+      "Artículo 38. Régimen jurídico de las SICC y los FICC."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title6",
+      "art-142",
+      "Artículo 142. Otras disposiciones sobre los servicios d"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-238",
+      "Artículo 238. Registros públicos en relación con los me"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-283",
+      "Artículo 283. Infracciones por incumplimiento de medida"
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title8",
+      "art-25",
+      "Artículo 25. Impuesto complementario nacional."
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title8",
+      "art-29",
+      "Artículo 29. Cálculo y atribución del impuesto compleme"
     ]
   ],
   "timbrados": [
@@ -11283,6 +12465,48 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-48",
       "Artículo 48. Agricultura, ganadería, pesca, aprovechami"
+    ],
+    [
+      "BOE-A-2022-23049",
+      "title2",
+      "art-14",
+      "Artículo 14. Aplicación de penalizaciones."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title2",
+      "art-18",
+      "Artículo 18. Utilización del Sistema de Información Geo"
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title2",
+      "art-22",
+      "Artículo 22. Definición y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title2",
+      "art-23",
+      "Artículo 23. Sistema de comunicaciones con los agricult"
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title2",
+      "art-26",
+      "Artículo 26. Evaluación de la Calidad del SIGPAC."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-40",
+      "Artículo 40. Parcelas a disposición."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-68",
+      "Artículo 68. Contenido del informe de control."
     ]
   ],
   "tirada": [
@@ -11325,6 +12549,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-21",
       "Artículo 21. Trazabilidad de los productos del tabaco."
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title12",
+      "art-100",
+      "Artículo 100. Normas sobre pagos a cuenta, transmisión "
     ]
   ],
   "ticulo": [
@@ -11339,6 +12569,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-5",
       "Artículo 5. Acreditación de las aportaciones a la dotac"
+    ],
+    [
+      "BOE-A-2005-19251",
+      "title4",
+      "art-13",
+      "Artículo 13. Obligaciones adicionales relacionadas con "
     ]
   ],
   "tinta": [
@@ -11433,6 +12669,48 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-40",
       "Artículo 40. Cálculo de los precios de combustible."
+    ],
+    [
+      "BOE-A-2011-10970",
+      "title7",
+      "art-34",
+      "Artículo 34. Infracciones y sanciones administrativas."
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title4",
+      "art-28",
+      "Artículo 28. Régimen sancionador en relación al registr"
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title12",
+      "art-83",
+      "Artículo 83. Sujetos pasivos acogidos al régimen del re"
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title8",
+      "art-29-bis",
+      "Artículo 29 bis. Tipificación de las infracciones para "
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title8",
+      "art-32",
+      "Artículo 32. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title8",
+      "art-35-bis",
+      "Artículo 35 bis. Especialidades del procedimiento admin"
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title5",
+      "art-55",
+      "Artículo 55. Sanciones."
     ]
   ],
   "tie": [
@@ -11469,6 +12747,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-79-bis",
       "Artículo 79 bis. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-39",
+      "Artículo 39. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title9",
+      "art-217",
+      "Artículo 217. Instrumentos financieros no complejos."
     ]
   ],
   "timbrado": [
@@ -11689,6 +12979,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-81",
       "Artículo 81. Entidades no pertenecientes al Sistema de "
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title2",
+      "art-6",
+      "Artículo 6. Establecimientos financieros de crédito."
     ]
   ],
   "tipologicas": [
@@ -11705,6 +13001,114 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-108",
       "Artículo 108. Infracciones."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title7",
+      "art-56",
+      "Artículo 56. Infracciones y régimen sancionador."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title7",
+      "art-57",
+      "Artículo 57. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title5",
+      "art-43",
+      "Artículo 43. Concepto y clases de infracciones."
+    ]
+  ],
+  "titularidades": [
+    [
+      "BOE-A-2010-6737",
+      "title2",
+      "art-4-bis",
+      "Artículo 4 bis. Información de titularidad real de pers"
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title6",
+      "art-43",
+      "Artículo 43. Fichero de Titularidades Financieras."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title12",
+      "art-493-bis",
+      "Artículo 493 bis. Régimen de la revocación."
+    ]
+  ],
+  "tireostatico": [
+    [
+      "BOE-A-2022-23049",
+      "title2",
+      "art-8",
+      "Artículo 8. Controles sobre el terreno. Selección de la"
+    ]
+  ],
+  "tinos": [
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-96",
+      "Artículo 96. Controles específicos adicionales relativo"
+    ]
+  ],
+  "tique": [
+    [
+      "BOE-A-2007-20555",
+      "title10",
+      "art-123",
+      "Artículo 123. Documentación justificativa."
+    ]
+  ],
+  "tickets": [
+    [
+      "BOE-A-1992-28925",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto 2402/1985, de"
+    ]
+  ],
+  "tigre": [
+    [
+      "BOE-A-1992-28925",
+      "title10",
+      "art-59",
+      "Artículo 59. Requisitos de aplicación."
+    ]
+  ],
+  "tivo": [
+    [
+      "BOE-A-2007-6820",
+      "title7",
+      "art-70",
+      "Artículo 70. Obligaciones de información de las entidad"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-75",
+      "Artículo 75. Rentas sujetas a retención o ingreso a cue"
+    ]
+  ],
+  "tipico": [
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-setenta-y-tres",
+      "Artículo setenta y tres."
+    ]
+  ],
+  "tipifi": [
+    [
+      "BOE-A-2003-13616",
+      "title5",
+      "art-55",
+      "Artículo 55. Sanciones."
     ]
   ]
 };

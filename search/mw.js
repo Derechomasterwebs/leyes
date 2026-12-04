@@ -73,6 +73,12 @@ window.BOE_SEARCH_SHARDS["mw"] = {
       "title6",
       "art-53",
       "Artículo 53. Representantes."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title17",
+      "art-187",
+      "Artículo 187. Previsiones relativas a la actualización "
     ]
   ],
   "mw2": [
@@ -87,6 +93,14 @@ window.BOE_SEARCH_SHARDS["mw"] = {
       "title6",
       "art-62",
       "Artículo 62. Costes variables de combustible de despach"
+    ]
+  ],
+  "mwhpcs": [
+    [
+      "BOE-A-2023-15135",
+      "title17",
+      "art-188",
+      "Artículo 188. Previsiones relativas a la actualización "
     ]
   ]
 };

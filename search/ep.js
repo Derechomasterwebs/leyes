@@ -19,6 +19,36 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-19",
       "Artículo 19. Consideración del cambio climático en la p"
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title19",
+      "art-196",
+      "Artículo 196. Financiación de las medidas de mejora de "
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title19",
+      "art-198",
+      "Artículo 198. Fondos de reserva de crisis."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title19",
+      "art-199",
+      "Artículo 199. Modificación del Real Decreto-ley 4/2023,"
+    ],
+    [
+      "BOE-A-2026-23176",
+      "title2",
+      "art-4",
+      "Artículo 4. Situaciones asimiladas a ingreso hospitalar"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title16",
+      "art-304",
+      "Artículo 304. Hundimiento de buques."
     ]
   ],
   "epoca": [
@@ -51,6 +81,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title8",
       "articulo-cuarenta-y-nueve",
       "Artículo cuarenta y nueve"
+    ],
+    [
+      "BOE-A-2022-23049",
+      "title2",
+      "art-17-ter",
+      "Artículo 17 ter. RLG 3. Recolección mecánica nocturna."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-95",
+      "Artículo 95. Controles específicos adicionales relativo"
     ]
   ],
   "epidemiologica": [
@@ -77,6 +119,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-55",
       "Artículo 55. Salud, sanidad y farmacia."
+    ],
+    [
+      "BOE-A-2003-17157",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y fines."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title20",
+      "art-208",
+      "Artículo 208. Modificación del Real Decreto 2210/1995, "
     ]
   ],
   "epigrafes": [
@@ -199,6 +253,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title5",
       "art-29",
       "Artículo 29. Impuesto sobre la cerveza."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-75",
+      "Artículo 75. Rentas sujetas a retención o ingreso a cue"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-95",
+      "Artículo 95. Importe de las retenciones sobre rendimien"
     ]
   ],
   "epigrafe": [
@@ -327,6 +393,54 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title5",
       "art-33",
       "Artículo 33. Impuesto sobre las Labores del Tabaco."
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title2",
+      "art-8",
+      "Artículo 8. Cálculo de la Tasa Anual Equivalente (TAE)."
+    ],
+    [
+      "BOE-A-2013-5940",
+      "title2",
+      "art-12",
+      "Artículo 12. Resolución de conflictos."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-75",
+      "Artículo 75. Rentas sujetas a retención o ingreso a cue"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-95",
+      "Artículo 95. Importe de las retenciones sobre rendimien"
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title19",
+      "art-195",
+      "Artículo 195. Modificación del Decreto de 15 de diciemb"
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title19",
+      "art-200",
+      "Artículo 200. Ayuda extraordinaria y temporal para sufr"
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-cuarenta-y-siete",
+      "Artículo cuarenta y siete."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title5",
+      "art-55",
+      "Artículo 55. Sanciones."
     ]
   ],
   "epocas": [
@@ -341,6 +455,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title5",
       "articulo-treinta-y-nueve",
       "Artículo treinta y nueve"
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title4",
+      "art-27",
+      "Artículo 27. Régimen sancionador en materia de nutrició"
     ]
   ],
   "epidemiologicas": [
@@ -373,6 +493,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-23",
       "Artículo 23. Supresión de datos."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-19",
+      "Artículo 19. La prevención de problemas de salud."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-41",
+      "Artículo 41. Organización de los sistemas de informació"
+    ],
+    [
+      "BOE-A-2025-15652",
+      "title1",
+      "art-7",
+      "Artículo 7. Tratamientos de datos de carácter personal."
     ]
   ],
   "epidemiologicos": [
@@ -387,6 +525,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title5",
       "art-16",
       "Artículo 16. Usos de la historia clínica."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title4",
+      "art-43",
+      "Artículo 43. Cooperación en materia de control de la ca"
     ]
   ],
   "epizootias": [
@@ -403,6 +547,20 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-54",
       "Artículo 54. Ejercicio de las actividades profesionales"
+    ]
+  ],
+  "epndb": [
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-72",
+      "Artículo 72. Definiciones."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-76",
+      "Artículo 76. Recargo por ruido."
     ]
   ]
 };

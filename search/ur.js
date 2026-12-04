@@ -151,6 +151,288 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-67",
       "Artículo 67. Autorizaciones administrativas."
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title3",
+      "art-20",
+      "Artículo 20. Concienciación y sensibilización."
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title3",
+      "art-24",
+      "Artículo 24. Planes de movilidad sostenible de entidade"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title3",
+      "art-25",
+      "Artículo 25. Competencias."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title5",
+      "art-56",
+      "Artículo 56. Articulación urbanística de los puertos."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title5",
+      "art-57",
+      "Artículo 57. Construcción de nuevos puertos."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-veinticinco",
+      "Artículo veinticinco."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-veintiseis",
+      "Artículo veintiséis."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-veintiocho",
+      "Artículo veintiocho."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-treinta",
+      "Artículo treinta."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-treinta-y-uno",
+      "Artículo treinta y uno."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-treinta-y-dos",
+      "Artículo treinta y dos."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-treinta-y-tres",
+      "Artículo treinta y tres."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-treinta-y-cinco",
+      "Artículo treinta y cinco."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-treinta-y-seis",
+      "Artículo treinta y seis."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-treinta-y-siete",
+      "Artículo treinta y siete."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-treinta-y-nueve",
+      "Artículo treinta y nueve."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-cuarenta",
+      "Artículo cuarenta."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-cuarenta-y-tres",
+      "Artículo cuarenta y tres."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-cuarenta-y-cuatro",
+      "Artículo cuarenta y cuatro."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-cuarenta-y-siete",
+      "Artículo cuarenta y siete."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-cincuenta-y-uno",
+      "Artículo cincuenta y uno."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-cincuenta-y-ocho",
+      "Artículo cincuenta y ocho."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-sesenta-y-ocho",
+      "Artículo sesenta y ocho."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-setenta",
+      "Artículo setenta."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-setenta-y-cinco",
+      "Artículo setenta y cinco."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ochenta-y-uno",
+      "Artículo ochenta y uno."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-noventa",
+      "Artículo noventa."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-treinta-y-ocho",
+      "Artículo ciento treinta y ocho."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-cuarenta-y-nueve",
+      "Artículo ciento cuarenta y nueve."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title5",
+      "articulo-ciento-cincuenta-y-cinco",
+      "Artículo ciento cincuenta y cinco."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title5",
+      "articulo-ciento-cincuenta-y-ocho",
+      "Artículo ciento cincuenta y ocho."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title5",
+      "articulo-ciento-ochenta",
+      "Artículo ciento ochenta."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title5",
+      "articulo-ciento-ochenta-y-dos",
+      "Artículo ciento ochenta y dos."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title5",
+      "articulo-ciento-ochenta-y-siete",
+      "Artículo ciento ochenta y siete."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title6",
+      "articulo-ciento-noventa-y-seis",
+      "Artículo ciento noventa y seis."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title6",
+      "articulo-ciento-noventa-y-siete",
+      "Artículo ciento noventa y siete."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title7",
+      "articulo-doscientos-siete",
+      "Artículo doscientos siete."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title7",
+      "articulo-doscientos-diez",
+      "Artículo doscientos diez."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title7",
+      "articulo-doscientos-once",
+      "Artículo doscientos once."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title7",
+      "articulo-doscientos-doce",
+      "Artículo doscientos doce."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title7",
+      "articulo-doscientos-trece",
+      "Artículo doscientos trece."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title8",
+      "articulo-doscientos-veinte",
+      "Artículo doscientos veinte."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title8",
+      "articulo-doscientos-veintiuno",
+      "Artículo doscientos veintiuno."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title8",
+      "articulo-doscientos-veinticuatro",
+      "Artículo doscientos veinticuatro."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title8",
+      "articulo-doscientos-veintiocho",
+      "Artículo doscientos veintiocho."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title8",
+      "articulo-doscientos-treinta-y-tres",
+      "Artículo doscientos treinta y tres."
     ]
   ],
   "urbanistica": [
@@ -495,6 +777,426 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-110",
       "Artículo 110. Servidumbre de paso subterráneo de instal"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title3",
+      "art-25",
+      "Artículo 25. Planes de movilidad sostenible para grande"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title3",
+      "art-26",
+      "Artículo 26. Planes de movilidad sostenible al trabajo."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title3",
+      "art-26",
+      "Artículo 26. Funciones."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title5",
+      "art-56",
+      "Artículo 56. Articulación urbanística de los puertos."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title5",
+      "art-59",
+      "Artículo 59. Obras en el dominio público portuario."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-sexto",
+      "Artículo sexto."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-diez",
+      "Artículo diez."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-once",
+      "Artículo once."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-doce",
+      "Artículo doce."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-trece",
+      "Artículo trece."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-dieciseis",
+      "Artículo dieciséis."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-treinta",
+      "Artículo treinta."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-treinta-y-cuatro",
+      "Artículo treinta y cuatro."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-treinta-y-cinco",
+      "Artículo treinta y cinco."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-treinta-y-siete",
+      "Artículo treinta y siete."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-cuarenta-y-uno",
+      "Artículo cuarenta y uno."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-cincuenta-y-cinco",
+      "Artículo cincuenta y cinco."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-cincuenta-y-seis",
+      "Artículo cincuenta y seis."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-cincuenta-y-siete",
+      "Artículo cincuenta y siete."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-cincuenta-y-ocho",
+      "Artículo cincuenta y ocho."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-sesenta-y-tres",
+      "Artículo sesenta y tres."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-sesenta-y-nueve",
+      "Artículo sesenta y nueve."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-setenta-y-cuatro",
+      "Artículo setenta y cuatro."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-setenta-y-seis",
+      "Artículo setenta y seis."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-setenta-y-nueve",
+      "Artículo setenta y nueve."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ochenta-y-cuatro",
+      "Artículo ochenta y cuatro."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ochenta-y-cinco",
+      "Artículo ochenta y cinco."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ochenta-y-siete",
+      "Artículo ochenta y siete."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ochenta-y-nueve",
+      "Artículo ochenta y nueve."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-noventa-y-tres",
+      "Artículo noventa y tres."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-noventa-y-cuatro",
+      "Artículo noventa y cuatro."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-noventa-y-seis",
+      "Artículo noventa y seis."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-noventa-y-siete",
+      "Artículo noventa y siete."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-noventa-y-ocho",
+      "Artículo noventa y ocho."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-dieciseis",
+      "Artículo ciento dieciséis."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-diecisiete",
+      "Artículo ciento diecisiete."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-dieciocho",
+      "Artículo ciento dieciocho."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-diecinueve",
+      "Artículo ciento diecinueve."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-veinte",
+      "Artículo ciento veinte."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-veintitres",
+      "Artículo ciento veintitrés."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-veinticinco",
+      "Artículo ciento veinticinco."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-veintiseis",
+      "Artículo ciento veintiséis."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-treinta-y-cuatro",
+      "Artículo ciento treinta y cuatro."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-cuarenta-y-cinco",
+      "Artículo ciento cuarenta y cinco."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-cuarenta-y-seis",
+      "Artículo ciento cuarenta y seis."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-cuarenta-y-siete",
+      "Artículo ciento cuarenta y siete."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-cuarenta-y-nueve",
+      "Artículo ciento cuarenta y nueve."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-cincuenta",
+      "Artículo ciento cincuenta."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-cincuenta-y-uno",
+      "Artículo ciento cincuenta y uno."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-cincuenta-y-dos",
+      "Artículo ciento cincuenta y dos."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-cincuenta-y-tres",
+      "Artículo ciento cincuenta y tres."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title5",
+      "articulo-ciento-cincuenta-y-cuatro",
+      "Artículo ciento cincuenta y cuatro."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title5",
+      "articulo-ciento-setenta-y-ocho",
+      "Artículo ciento setenta y ocho."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title5",
+      "articulo-ciento-ochenta-y-seis",
+      "Artículo ciento ochenta y seis."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title5",
+      "articulo-ciento-ochenta-y-nueve",
+      "Artículo ciento ochenta y nueve."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title6",
+      "articulo-ciento-noventa-y-uno",
+      "Artículo ciento noventa y uno."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title6",
+      "articulo-ciento-noventa-y-seis",
+      "Artículo ciento noventa y seis."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title7",
+      "articulo-doscientos-siete",
+      "Artículo doscientos siete."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title7",
+      "articulo-doscientos-catorce",
+      "Artículo doscientos catorce."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title7",
+      "articulo-doscientos-quince",
+      "Artículo doscientos quince."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title7",
+      "articulo-doscientos-dieciseis",
+      "Artículo doscientos dieciséis."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title8",
+      "articulo-doscientos-veintiocho",
+      "Artículo doscientos veintiocho."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title8",
+      "articulo-doscientos-veintinueve",
+      "Artículo doscientos veintinueve."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title8",
+      "articulo-doscientos-treinta-y-uno",
+      "Artículo doscientos treinta y uno."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title8",
+      "articulo-doscientos-treinta-y-cinco",
+      "Artículo doscientos treinta y cinco."
     ]
   ],
   "urgencia": [
@@ -1181,6 +1883,222 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-41",
       "Artículo 41. Actuaciones por parte de los servicios soc"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title2",
+      "art-16",
+      "Artículo 16. Medidas extraordinarias ante situaciones d"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title2",
+      "art-20-ter",
+      "Artículo 20 ter. Limitación del incremento del precio f"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-97",
+      "Artículo 97. Información precontractual de los contrato"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title14",
+      "art-166",
+      "Artículo 166. Reconocimiento mutuo de la protección fre"
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title6",
+      "art-52",
+      "Artículo 52. La Autoridad Sanitaria estatal."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title6",
+      "art-54",
+      "Artículo 54. Medidas especiales y cautelares."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title2",
+      "art-35",
+      "Artículo 35. Publicidad de la declaración de concurso."
+    ],
+    [
+      "BOE-A-2014-6726",
+      "title3",
+      "art-50",
+      "Artículo 50. Función supervisora del Banco de España."
+    ],
+    [
+      "BOE-A-2014-6726",
+      "title3",
+      "art-61",
+      "Artículo 61. Colaboración del Banco de España con autor"
+    ],
+    [
+      "BOE-A-2014-6726",
+      "title3",
+      "art-62",
+      "Artículo 62. Colaboración con las autoridades superviso"
+    ],
+    [
+      "BOE-A-2014-6726",
+      "title3",
+      "art-64",
+      "Artículo 64. Medidas provisionales en caso de incumplim"
+    ],
+    [
+      "BOE-A-2014-6726",
+      "title3",
+      "art-81",
+      "Artículo 81. Obligaciones de información del Banco de E"
+    ],
+    [
+      "BOE-A-2014-6726",
+      "title3",
+      "art-82",
+      "Artículo 82. Obligación de secreto."
+    ],
+    [
+      "BOE-A-2014-6726",
+      "title4",
+      "art-111",
+      "Artículo 111. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-246",
+      "Artículo 246. Consulta previa a otras autoridades compe"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-251",
+      "Artículo 251. Cooperación en materia de supervisión pru"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-259",
+      "Artículo 259. Supervisión prudencial de las empresas de"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-266",
+      "Artículo 266. Colegios de supervisores."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-269",
+      "Artículo 269. Obligaciones de información de la Comisió"
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title8",
+      "art-133",
+      "Artículo 133. Medidas provisionales."
+    ],
+    [
+      "BOE-A-1989-10767",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2003-23101",
+      "title2",
+      "art-9",
+      "Artículo 9. Personal estatutario temporal."
+    ],
+    [
+      "BOE-A-2003-23101",
+      "title4",
+      "art-19",
+      "Artículo 19. Deberes."
+    ],
+    [
+      "BOE-A-2003-23101",
+      "title12",
+      "art-72",
+      "Artículo 72. Clases y prescripción de las faltas."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title3",
+      "art-21",
+      "Artículo 21. Consejo Rector: Composición y funciones."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title3",
+      "art-30",
+      "Artículo 30. Consejo de Administración: composición, fu"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title5",
+      "art-61",
+      "Artículo 61. Declaración de utilidad pública y necesida"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title7",
+      "art-99",
+      "Artículo 99. Rescate de concesiones."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title8",
+      "art-137",
+      "Artículo 137. Concepto y regulación."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title16",
+      "art-304",
+      "Artículo 304. Hundimiento de buques."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title17",
+      "art-310",
+      "Artículo 310. Responsables."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-setenta",
+      "Artículo setenta."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-diecinueve",
+      "Artículo ciento diecinueve."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-treinta-y-ocho",
+      "Artículo ciento treinta y ocho."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title5",
+      "articulo-ciento-ochenta",
+      "Artículo ciento ochenta."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title5",
+      "articulo-ciento-ochenta-y-tres",
+      "Artículo ciento ochenta y tres."
     ]
   ],
   "urbanistico": [
@@ -1345,6 +2263,162 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-68",
       "Artículo 68. Coordinación con planes urbanísticos."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title3",
+      "art-26",
+      "Artículo 26. Funciones."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title7",
+      "art-72",
+      "Artículo 72. Usos y actividades permitidas en el domini"
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-sexto",
+      "Artículo sexto."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-veinte",
+      "Artículo veinte."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-veintiuno",
+      "Artículo veintiuno."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-veintisiete",
+      "Artículo veintisiete."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-treinta-y-cuatro",
+      "Artículo treinta y cuatro."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-cincuenta",
+      "Artículo cincuenta."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-cincuenta-y-cinco",
+      "Artículo cincuenta y cinco."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ochenta-y-cuatro",
+      "Artículo ochenta y cuatro."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ochenta-y-siete",
+      "Artículo ochenta y siete."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-noventa-y-uno",
+      "Artículo noventa y uno."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-noventa-y-ocho",
+      "Artículo noventa y ocho."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ciento-cinco",
+      "Artículo ciento cinco."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ciento-seis",
+      "Artículo ciento seis."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ciento-ocho",
+      "Artículo ciento ocho."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ciento-nueve",
+      "Artículo ciento nueve."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title5",
+      "articulo-ciento-cincuenta-y-siete",
+      "Artículo ciento cincuenta y siete."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title5",
+      "articulo-ciento-sesenta-y-cuatro",
+      "Artículo ciento sesenta y cuatro."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title5",
+      "articulo-ciento-sesenta-y-ocho",
+      "Artículo ciento sesenta y ocho."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title5",
+      "articulo-ciento-ochenta",
+      "Artículo ciento ochenta."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title5",
+      "articulo-ciento-ochenta-y-ocho",
+      "Artículo ciento ochenta y ocho."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title7",
+      "articulo-doscientos-dieciseis",
+      "Artículo doscientos dieciséis."
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimocuarto-modificacion-de-la-ley-29-1998-de-13-d",
+      "Artículo decimocuarto. Modificación de la Ley 29/1998, "
     ]
   ],
   "urgente": [
@@ -1629,6 +2703,66 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-14",
       "Artículo 14. Derecho a la asistencia jurídica gratuita."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title9",
+      "art-115",
+      "Artículo 115. Supervisión de los administradores de cré"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-103",
+      "Artículo 103. Excepciones al derecho de desistimiento."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho a la información."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title6",
+      "art-52",
+      "Artículo 52. La Autoridad Sanitaria estatal."
+    ],
+    [
+      "BOE-A-2003-23101",
+      "title10",
+      "art-59",
+      "Artículo 59. Medidas especiales en materia de salud púb"
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
+      "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimo-modificacion-de-la-ley-de-procedimiento-labo",
+      "Artículo décimo. Modificación de la Ley de Procedimient"
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimocuarto-modificacion-de-la-ley-29-1998-de-13-d",
+      "Artículo decimocuarto. Modificación de la Ley 29/1998, "
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
+      "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title3",
+      "art-30",
+      "Artículo 30. Medidas extraordinarias."
     ]
   ],
   "urgentes": [
@@ -1919,6 +3053,276 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-15",
       "Artículo 15. Dirección General de Servicios."
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title1",
+      "art-2",
+      "Artículo 2. Sujetos obligados."
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title2",
+      "art-25-bis",
+      "Artículo 25 bis. Cesión de los derechos."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones relativas al régimen de los co"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title6",
+      "art-96",
+      "Artículo 96. Capacidad para recibir y mantener fondos."
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title5",
+      "art-29",
+      "Artículo 29. Departamento de atención a la clientela y "
+    ],
+    [
+      "BOE-A-2024-8194",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General de Política Económica."
+    ],
+    [
+      "BOE-A-2024-8194",
+      "title1",
+      "art-12",
+      "Artículo 12. Subsecretaría de Economía, Comercio y Empr"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title13",
+      "art-517",
+      "Artículo 517. Extensión de facultades del juez del conc"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title15",
+      "art-578",
+      "Artículo 578. Régimen especial del concurso de acreedor"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title16",
+      "art-583",
+      "Artículo 583. Presupuesto subjetivo."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title17",
+      "art-599",
+      "Artículo 599. Especialidades para determinados acuerdos"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title17",
+      "art-603",
+      "Artículo 603. De la ejecución de garantías reales."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title18",
+      "art-619",
+      "Artículo 619. Especialidades para determinados acuerdos"
+    ],
+    [
+      "BOE-A-2013-5940",
+      "title2",
+      "art-7",
+      "Artículo 7. Supervisión y control en el sector eléctric"
+    ],
+    [
+      "BOE-A-2013-5940",
+      "title2",
+      "art-10",
+      "Artículo 10. Supervisión y control en materia de tarifa"
+    ],
+    [
+      "BOE-A-2013-5940",
+      "title2",
+      "art-12",
+      "Artículo 12. Resolución de conflictos."
+    ],
+    [
+      "BOE-A-2013-5940",
+      "title4",
+      "art-31",
+      "Artículo 31. Régimen jurídico del personal."
+    ],
+    [
+      "BOE-A-2007-13411",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos adicionales de información."
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title4",
+      "art-23",
+      "Artículo 23. Gastos deducibles y reducciones."
+    ],
+    [
+      "BOE-A-2014-6726",
+      "title3",
+      "art-62",
+      "Artículo 62. Colaboración con las autoridades superviso"
+    ],
+    [
+      "BOE-A-2014-6726",
+      "title4",
+      "art-92",
+      "Artículo 92. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-6726",
+      "title4",
+      "art-93",
+      "Artículo 93. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title4",
+      "art-30",
+      "Artículo 30. Activos aptos para la inversión, reglas so"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title2",
+      "art-2",
+      "Artículo 2. Instrumentos financieros sujetos a esta ley"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title5",
+      "art-96",
+      "Artículo 96. Garantías orientadas a mitigar el riesgo d"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title5",
+      "art-110",
+      "Artículo 110. Reglas aplicables en caso de incumplimien"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-251",
+      "Artículo 251. Cooperación en materia de supervisión pru"
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title12",
+      "art-152",
+      "Artículo 152. Prórroga del mecanismo de apoyo para gara"
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title12",
+      "art-154",
+      "Artículo 154. Modificación del Real Decreto-ley 6/2022,"
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title14",
+      "art-168",
+      "Artículo 168. Modificación del Real Decreto-ley 11/2020"
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title14",
+      "art-169",
+      "Artículo 169. Modificación del Real Decreto 401/2021, d"
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title14",
+      "art-170",
+      "Artículo 170. Modificación del Real Decreto-ley 37/2020"
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title15",
+      "art-174",
+      "Artículo 174. Prórroga de los beneficios fiscales estab"
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title15",
+      "art-175",
+      "Artículo 175. Prórroga del aplazamiento del pago de cuo"
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title15",
+      "art-178",
+      "Artículo 178. Prórroga de los expedientes de regulación"
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title15",
+      "art-179",
+      "Artículo 179. Modificación del Real Decreto-ley 20/2021"
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title19",
+      "art-193",
+      "Artículo 193. Modificación del Real Decreto-ley 4/2022,"
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title19",
+      "art-196",
+      "Artículo 196. Financiación de las medidas de mejora de "
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title19",
+      "art-198",
+      "Artículo 198. Fondos de reserva de crisis."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title19",
+      "art-199",
+      "Artículo 199. Modificación del Real Decreto-ley 4/2023,"
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title20",
+      "art-206",
+      "Artículo 206. Modificación de la Ley 2/2021, de 29 de m"
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title20",
+      "art-212",
+      "Artículo 212. Modificación del Real Decreto-ley 2/2023,"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title4",
+      "art-43",
+      "Artículo 43. Obligaciones de servicio público en los se"
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
+      "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
+      "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
     ]
   ],
   "urnas": [
@@ -2121,6 +3525,294 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-68",
       "Artículo 68. Coordinación con planes urbanísticos."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title4",
+      "art-168",
+      "Artículo 168. Rehabilitación de contratos de arrendamie"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-32",
+      "Artículo 32. Ámbito de aplicación del método de estimac"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-100",
+      "Artículo 100. Importe de las retenciones sobre arrendam"
+    ],
+    [
+      "BOE-A-2013-12888",
+      "title4",
+      "art-17",
+      "Artículo 17. Instrumentación del principio de necesidad"
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title11",
+      "art-150",
+      "Artículo 150. Medidas de sostenibilidad del transporte "
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title13",
+      "art-156",
+      "Artículo 156. Objeto, ámbito de aplicación y régimen ju"
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title13",
+      "art-160",
+      "Artículo 160. Objeto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title13",
+      "art-161",
+      "Artículo 161. Beneficiarios."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title13",
+      "art-162",
+      "Artículo 162. Suplementos de créditos."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title13",
+      "art-165",
+      "Artículo 165. Afectación de los recursos."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title13",
+      "art-166",
+      "Artículo 166. Compatibilidad de las medidas de apoyo."
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad de la ley."
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title3",
+      "art-18",
+      "Artículo 18. Los documentos de recomendaciones metodoló"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title3",
+      "art-22",
+      "Artículo 22. Instrumento de Planificación Estratégica E"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title3",
+      "art-28",
+      "Artículo 28. Sistema de medios de movilidad en el ámbit"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title3",
+      "art-29",
+      "Artículo 29. Planificación urbana para el fomento de la"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title5",
+      "art-55",
+      "Artículo 55. Contribución financiera del Estado para la"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title5",
+      "art-57",
+      "Artículo 57. Asignación de recursos del Fondo Estatal d"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title5",
+      "art-58",
+      "Artículo 58. Condición de beneficiario y requisitos que"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title5",
+      "art-59",
+      "Artículo 59. Procedimiento para la determinación de la "
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title5",
+      "art-60",
+      "Artículo 60. Límites cuantitativos de las subvenciones "
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title7",
+      "art-72",
+      "Artículo 72. Usos y actividades permitidas en el domini"
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-once",
+      "Artículo once."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-doce",
+      "Artículo doce."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-catorce",
+      "Artículo catorce."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-quince",
+      "Artículo quince."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-diecisiete",
+      "Artículo diecisiete."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-veintidos",
+      "Artículo veintidós."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-veintitres",
+      "Artículo veintitrés."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-veinticuatro",
+      "Artículo veinticuatro."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-treinta-y-cuatro",
+      "Artículo treinta y cuatro."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-cincuenta-y-nueve",
+      "Artículo cincuenta y nueve."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-setenta-y-siete",
+      "Artículo setenta y siete."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-setenta-y-ocho",
+      "Artículo setenta y ocho."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ochenta-y-uno",
+      "Artículo ochenta y uno."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ochenta-y-dos",
+      "Artículo ochenta y dos."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ochenta-y-tres",
+      "Artículo ochenta y tres."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-noventa-y-seis",
+      "Artículo noventa y seis."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-noventa-y-nueve",
+      "Artículo noventa y nueve."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ciento-cinco",
+      "Artículo ciento cinco."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ciento-ocho",
+      "Artículo ciento ocho."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-diecisiete",
+      "Artículo ciento diecisiete."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-treinta-y-cuatro",
+      "Artículo ciento treinta y cuatro."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-treinta-y-cinco",
+      "Artículo ciento treinta y cinco."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title7",
+      "articulo-doscientos-trece",
+      "Artículo doscientos trece."
     ]
   ],
   "urbanizacion": [
@@ -2201,6 +3893,246 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-56",
       "Artículo 56. Vivienda, urbanismo, ordenación del territ"
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title6",
+      "art-24-quater",
+      "Artículo 24 quater. Aplicación de las reglas de inversi"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title9",
+      "art-175",
+      "Artículo 175. Base imponible."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title9",
+      "art-181",
+      "Artículo 181. Bonificaciones."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-doce",
+      "Artículo doce."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-trece",
+      "Artículo trece."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-quince",
+      "Artículo quince."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-dieciseis",
+      "Artículo dieciséis."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-treinta-y-cinco",
+      "Artículo treinta y cinco."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-treinta-y-ocho",
+      "Artículo treinta y ocho."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-cuarenta-y-uno",
+      "Artículo cuarenta y uno."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-cuarenta-y-cinco",
+      "Artículo cuarenta y cinco."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-cincuenta-y-dos",
+      "Artículo cincuenta y dos."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-cincuenta-y-tres",
+      "Artículo cincuenta y tres."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-cincuenta-y-ocho",
+      "Artículo cincuenta y ocho."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-sesenta-y-dos",
+      "Artículo sesenta y dos."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-setenta-y-uno",
+      "Artículo setenta y uno."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-setenta-y-ocho",
+      "Artículo setenta y ocho."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-setenta-y-nueve",
+      "Artículo setenta y nueve."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ochenta-y-tres",
+      "Artículo ochenta y tres."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ochenta-y-cuatro",
+      "Artículo ochenta y cuatro."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ochenta-y-ocho",
+      "Artículo ochenta y ocho."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-noventa-y-nueve",
+      "Artículo noventa y nueve."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ciento-cinco",
+      "Artículo ciento cinco."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ciento-diez",
+      "Artículo ciento diez."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-diecisiete",
+      "Artículo ciento diecisiete."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-veinte",
+      "Artículo ciento veinte."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-veintidos",
+      "Artículo ciento veintidós."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-veintiseis",
+      "Artículo ciento veintiséis."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-treinta",
+      "Artículo ciento treinta."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-treinta-y-uno",
+      "Artículo ciento treinta y uno."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-treinta-y-dos",
+      "Artículo ciento treinta y dos."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-cuarenta-y-dos",
+      "Artículo ciento cuarenta y dos."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-cuarenta-y-nueve",
+      "Artículo ciento cuarenta y nueve."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title5",
+      "articulo-ciento-cincuenta-y-cuatro",
+      "Artículo ciento cincuenta y cuatro."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title6",
+      "articulo-ciento-noventa-y-siete",
+      "Artículo ciento noventa y siete."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title6",
+      "articulo-doscientos-dos",
+      "Artículo doscientos dos."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title6",
+      "articulo-doscientos-tres",
+      "Artículo doscientos tres."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title8",
+      "articulo-doscientos-veintiuno",
+      "Artículo doscientos veintiuno."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title8",
+      "articulo-doscientos-treinta-y-siete",
+      "Artículo doscientos treinta y siete."
     ]
   ],
   "urbanisticas": [
@@ -2251,6 +4183,228 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-13",
       "Artículo 13. Rendimientos íntegros de determinados bien"
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title11",
+      "art-85",
+      "Artículo 85. Imputación de rentas inmobiliarias."
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title3",
+      "art-22",
+      "Artículo 22. Instrumento de Planificación Estratégica E"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title7",
+      "art-69",
+      "Artículo 69. Delimitación de los Espacios y Usos Portua"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title7",
+      "art-70",
+      "Artículo 70. Modificación de la Delimitación de los Esp"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title7",
+      "art-85",
+      "Artículo 85. Procedimiento de otorgamiento."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-once",
+      "Artículo once."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-doce",
+      "Artículo doce."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-dieciseis",
+      "Artículo dieciséis."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-veintidos",
+      "Artículo veintidós."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-veintitres",
+      "Artículo veintitrés."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-treinta",
+      "Artículo treinta."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-treinta-y-dos",
+      "Artículo treinta y dos."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-treinta-y-cuatro",
+      "Artículo treinta y cuatro."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-treinta-y-cinco",
+      "Artículo treinta y cinco."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-cuarenta-y-tres",
+      "Artículo cuarenta y tres."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-cuarenta-y-siete",
+      "Artículo cuarenta y siete."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-sesenta-y-uno",
+      "Artículo sesenta y uno."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-sesenta-y-tres",
+      "Artículo sesenta y tres."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-sesenta-y-siete",
+      "Artículo sesenta y siete."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-setenta-y-uno",
+      "Artículo setenta y uno."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-setenta-y-cinco",
+      "Artículo setenta y cinco."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-noventa-y-seis",
+      "Artículo noventa y seis."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-catorce",
+      "Artículo ciento catorce."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-diecisiete",
+      "Artículo ciento diecisiete."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-veinticinco",
+      "Artículo ciento veinticinco."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-cuarenta-y-dos",
+      "Artículo ciento cuarenta y dos."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-cuarenta-y-seis",
+      "Artículo ciento cuarenta y seis."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-cuarenta-y-nueve",
+      "Artículo ciento cuarenta y nueve."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-cincuenta",
+      "Artículo ciento cincuenta."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title5",
+      "articulo-ciento-setenta-y-uno",
+      "Artículo ciento setenta y uno."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title5",
+      "articulo-ciento-ochenta-y-tres",
+      "Artículo ciento ochenta y tres."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title5",
+      "articulo-ciento-ochenta-y-siete",
+      "Artículo ciento ochenta y siete."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title7",
+      "articulo-doscientos-diecisiete",
+      "Artículo doscientos diecisiete."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title8",
+      "articulo-doscientos-veinticinco",
+      "Artículo doscientos veinticinco."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title8",
+      "articulo-doscientos-veintiseis",
+      "Artículo doscientos veintiséis."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title8",
+      "articulo-doscientos-veintisiete",
+      "Artículo doscientos veintisiete."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title8",
+      "articulo-doscientos-treinta",
+      "Artículo doscientos treinta."
     ]
   ],
   "urbanos": [
@@ -2451,6 +4605,222 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-25",
       "Artículo 25. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title7",
+      "art-60",
+      "Artículo 60. Información previa al contrato."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title7",
+      "art-66-quater",
+      "Artículo 66 quáter. Prohibición de envíos y suministros"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-97",
+      "Artículo 97. Información precontractual de los contrato"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-98",
+      "Artículo 98. Requisitos formales de los contratos a dis"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-99",
+      "Artículo 99. Requisitos formales de los contratos celeb"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-104",
+      "Artículo 104. Plazo para el ejercicio del derecho de de"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-106",
+      "Artículo 106. Ejercicio y efectos del derecho de desist"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-108",
+      "Artículo 108. Obligaciones y responsabilidad del consum"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title4",
+      "art-168",
+      "Artículo 168. Rehabilitación de contratos de arrendamie"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-75",
+      "Artículo 75. Rentas sujetas a retención o ingreso a cue"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-100",
+      "Artículo 100. Importe de las retenciones sobre arrendam"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-110",
+      "Artículo 110. Importe del fraccionamiento."
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title4",
+      "art-21",
+      "Artículo 21. Definición de rendimientos del capital."
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title4",
+      "art-22",
+      "Artículo 22. Rendimientos íntegros del capital inmobili"
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title4",
+      "art-23",
+      "Artículo 23. Gastos deducibles y reducciones."
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title11",
+      "art-85",
+      "Artículo 85. Imputación de rentas inmobiliarias."
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title11",
+      "art-91",
+      "Artículo 91. Imputación de rentas en el régimen de tran"
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title12",
+      "art-101",
+      "Artículo 101. Importe de los pagos a cuenta."
+    ],
+    [
+      "BOE-A-2009-17000",
+      "title1",
+      "art-9",
+      "Artículo 9. Régimen fiscal especial de la sociedad en e"
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title13",
+      "art-156",
+      "Artículo 156. Objeto, ámbito de aplicación y régimen ju"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title3",
+      "art-28",
+      "Artículo 28. Sistema de medios de movilidad en el ámbit"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title3",
+      "art-29",
+      "Artículo 29. Planificación urbana para el fomento de la"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title3",
+      "art-33",
+      "Artículo 33. Carriles reservados a determinados vehícul"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title4",
+      "art-39",
+      "Artículo 39. Coordinación de los servicios de transport"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title5",
+      "art-57",
+      "Artículo 57. Asignación de recursos del Fondo Estatal d"
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-doce",
+      "Artículo doce."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-trece",
+      "Artículo trece."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-dieciocho",
+      "Artículo dieciocho."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-cincuenta-y-ocho",
+      "Artículo cincuenta y ocho."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-sesenta",
+      "Artículo sesenta."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-setenta-y-uno",
+      "Artículo setenta y uno."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-setenta-y-tres",
+      "Artículo setenta y tres."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ciento-seis",
+      "Artículo ciento seis."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title8",
+      "articulo-doscientos-treinta-y-seis",
+      "Artículo doscientos treinta y seis."
     ]
   ],
   "urbanizable": [
@@ -2507,6 +4877,126 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-68",
       "Artículo 68. Coordinación con planes urbanísticos."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-once",
+      "Artículo once."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-doce",
+      "Artículo doce."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-trece",
+      "Artículo trece."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-dieciseis",
+      "Artículo dieciséis."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-cuarenta-y-ocho",
+      "Artículo cuarenta y ocho."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-setenta-y-cuatro",
+      "Artículo setenta y cuatro."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-setenta-y-siete",
+      "Artículo setenta y siete."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-setenta-y-nueve",
+      "Artículo setenta y nueve."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ochenta",
+      "Artículo ochenta."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ochenta-y-uno",
+      "Artículo ochenta y uno."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ochenta-y-cuatro",
+      "Artículo ochenta y cuatro."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ochenta-y-cinco",
+      "Artículo ochenta y cinco."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ochenta-y-seis",
+      "Artículo ochenta y seis."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-noventa-y-seis",
+      "Artículo noventa y seis."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ciento-cinco",
+      "Artículo ciento cinco."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ciento-siete",
+      "Artículo ciento siete."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ciento-ocho",
+      "Artículo ciento ocho."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-dieciseis",
+      "Artículo ciento dieciséis."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-veintitres",
+      "Artículo ciento veintitrés."
     ]
   ],
   "urbanisticos": [
@@ -2617,6 +5107,54 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-9",
       "Artículo 9. Dirección General de la Costa y el Mar."
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title3",
+      "art-16",
+      "Artículo 16. Orientaciones generales para una movilidad"
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-dieciocho",
+      "Artículo dieciocho."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-noventa-y-cuatro",
+      "Artículo noventa y cuatro."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title5",
+      "articulo-ciento-setenta-y-dos",
+      "Artículo ciento setenta y dos."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title7",
+      "articulo-doscientos-ocho",
+      "Artículo doscientos ocho."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title8",
+      "articulo-doscientos-diecinueve",
+      "Artículo doscientos diecinueve."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title8",
+      "articulo-doscientos-veintidos",
+      "Artículo doscientos veintidós."
     ]
   ],
   "urbana": [
@@ -3003,6 +5541,216 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-25",
       "Artículo 25. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title4",
+      "art-23",
+      "Artículo 23. Gastos deducibles y reducciones."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title4",
+      "art-35",
+      "Artículo 35. Concepto y denominación."
+    ],
+    [
+      "BOE-A-2009-17000",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto social de las SOCIMI."
+    ],
+    [
+      "BOE-A-2009-17000",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de inversión."
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title4",
+      "art-16",
+      "Artículo 16. Instalaciones susceptibles de recibir asig"
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title8",
+      "art-36-bis",
+      "Artículo 36 bis. Notificación de emisiones de operadore"
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title13",
+      "art-155",
+      "Artículo 155. Prórroga de las ayudas a los servicios de"
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title13",
+      "art-156",
+      "Artículo 156. Objeto, ámbito de aplicación y régimen ju"
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title13",
+      "art-161",
+      "Artículo 161. Beneficiarios."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title13",
+      "art-162",
+      "Artículo 162. Suplementos de créditos."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title13",
+      "art-163",
+      "Artículo 163. Gestión de las ayudas."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title18",
+      "art-191",
+      "Artículo 191. Aprobación de una línea de avales para la"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title2",
+      "art-13",
+      "Artículo 13. Espacio de Datos Integrado de Movilidad (E"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title3",
+      "art-15",
+      "Artículo 15. El Documento de Orientaciones para la Movi"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title3",
+      "art-16",
+      "Artículo 16. Orientaciones generales para una movilidad"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title3",
+      "art-24",
+      "Artículo 24. Planes de movilidad sostenible de entidade"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title3",
+      "art-29",
+      "Artículo 29. Planificación urbana para el fomento de la"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title4",
+      "art-50",
+      "Artículo 50. Procedimientos de evaluación de las infrae"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title5",
+      "art-55",
+      "Artículo 55. Contribución financiera del Estado para la"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title5",
+      "art-57",
+      "Artículo 57. Asignación de recursos del Fondo Estatal d"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title5",
+      "art-61",
+      "Artículo 61. Subvenciones para proyectos de inversión p"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title17",
+      "art-315",
+      "Artículo 315. Competencia."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-cincuenta-y-siete",
+      "Artículo cincuenta y siete."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-sesenta-y-cuatro",
+      "Artículo sesenta y cuatro."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-noventa",
+      "Artículo noventa."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ciento-cuatro",
+      "Artículo ciento cuatro."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title5",
+      "articulo-ciento-setenta-y-ocho",
+      "Artículo ciento setenta y ocho."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title6",
+      "articulo-ciento-noventa-y-seis",
+      "Artículo ciento noventa y seis."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title6",
+      "articulo-doscientos-dos",
+      "Artículo doscientos dos."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title6",
+      "articulo-doscientos-tres",
+      "Artículo doscientos tres."
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-hipotecaria-de-8-de-",
+      "Artículo tercero. Modificación de la Ley Hipotecaria de"
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
+      "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2022-23044",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23044",
+      "title4",
+      "art-26",
+      "Artículo 26. Transmisión de datos entre los Ministerios"
     ]
   ],
   "urbanizados": [
@@ -3011,6 +5759,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-20",
       "Artículo 20. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-setenta-y-nueve",
+      "Artículo setenta y nueve."
     ]
   ],
   "url": [
@@ -3039,6 +5793,54 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-8",
       "Artículo 8. Pasos a nivel."
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title10",
+      "art-59",
+      "Artículo 59. Requisitos de aplicación."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-cincuenta-y-tres",
+      "Artículo cincuenta y tres."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-cincuenta-y-cinco",
+      "Artículo cincuenta y cinco."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-sesenta-y-dos",
+      "Artículo sesenta y dos."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title5",
+      "articulo-ciento-ochenta-y-uno",
+      "Artículo ciento ochenta y uno."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title6",
+      "articulo-ciento-noventa-y-cuatro",
+      "Artículo ciento noventa y cuatro."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title6",
+      "articulo-doscientos-dos",
+      "Artículo doscientos dos."
     ]
   ],
   "urbanas": [
@@ -3155,6 +5957,48 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-25",
       "Artículo 25. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-41",
+      "Artículo 41. Exención por reinversión en vivienda habit"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title3",
+      "art-29",
+      "Artículo 29. Planificación urbana para el fomento de la"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title4",
+      "art-40",
+      "Artículo 40. Servicios de transporte y movilidad para p"
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ochenta-y-cinco",
+      "Artículo ochenta y cinco."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-treinta-y-seis",
+      "Artículo ciento treinta y seis."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title5",
+      "articulo-ciento-setenta-y-ocho",
+      "Artículo ciento setenta y ocho."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title5",
+      "articulo-ciento-noventa",
+      "Artículo ciento noventa."
     ]
   ],
   "urna": [
@@ -3227,6 +6071,24 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title6",
       "art-21",
       "Artículo 21. Contrato técnico de acceso a la red."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-setenta-y-nueve",
+      "Artículo setenta y nueve."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ochenta-y-cuatro",
+      "Artículo ochenta y cuatro."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-cuarenta-y-dos",
+      "Artículo ciento cuarenta y dos."
     ]
   ],
   "urbanizables": [
@@ -3235,6 +6097,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-15",
       "Artículo 15. Límite de edificación."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-cuarenta-y-seis",
+      "Artículo ciento cuarenta y seis."
     ]
   ],
   "urbanisticamente": [
@@ -3243,6 +6111,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasa por la utilización o aprovechamiento "
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-treinta-y-dos",
+      "Artículo treinta y dos."
     ]
   ],
   "urbanizadas": [
@@ -3251,6 +6125,96 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title8",
       "art-203",
       "Artículo 203. Uso eficiente del suelo y sistemas integr"
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ochenta-y-dos",
+      "Artículo ochenta y dos."
+    ]
+  ],
+  "urbanizada": [
+    [
+      "BOE-A-2025-24545",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title9",
+      "art-181",
+      "Artículo 181. Bonificaciones."
+    ]
+  ],
+  "urbanizar": [
+    [
+      "BOE-A-2011-16467",
+      "title9",
+      "art-181",
+      "Artículo 181. Bonificaciones."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title6",
+      "articulo-ciento-noventa-y-tres",
+      "Artículo ciento noventa y tres."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title8",
+      "articulo-doscientos-treinta-y-cuatro",
+      "Artículo doscientos treinta y cuatro."
+    ]
+  ],
+  "urbanizador": [
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-cincuenta-y-tres",
+      "Artículo cincuenta y tres."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title6",
+      "articulo-doscientos-dos",
+      "Artículo doscientos dos."
+    ]
+  ],
+  "urbanizarse": [
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-setenta-y-uno",
+      "Artículo setenta y uno."
+    ]
+  ],
+  "urbanizadoras": [
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-veintisiete",
+      "Artículo ciento veintisiete."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title8",
+      "articulo-doscientos-veintitres",
+      "Artículo doscientos veintitrés."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title8",
+      "articulo-doscientos-treinta-y-cuatro",
+      "Artículo doscientos treinta y cuatro."
+    ]
+  ],
+  "urgentemente": [
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimocuarto-modificacion-de-la-ley-29-1998-de-13-d",
+      "Artículo decimocuarto. Modificación de la Ley 29/1998, "
     ]
   ]
 };

@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["cs"] = {
       "art-47",
       "Artículo 47. Organismos Públicos de Investigación de la"
     ]
+  ],
+  "csp": [
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-43",
+      "Artículo 43. Declaración completa de superficies."
+    ]
   ]
 };

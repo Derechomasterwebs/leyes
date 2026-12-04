@@ -3717,6 +3717,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-79",
       "Artículo 79. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title9",
+      "art-180",
+      "Artículo 180. Oferta de importes adicionales en concurs"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title9",
+      "art-192",
+      "Artículo 192. Importes adicionales en concursos."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title10",
+      "art-257",
+      "Artículo 257. Navegación de cabotaje."
     ]
   ],
   "ofrecer": [
@@ -4127,6 +4145,150 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-53",
       "Artículo 53. Contenido de las facturas."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-115",
+      "Artículo 115. Controles específicos relativos a la ayud"
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title2",
+      "art-25-bis",
+      "Artículo 25 bis. Cesión de los derechos."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-52",
+      "Artículo 52. No discriminación."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-66",
+      "Artículo 66. Política de renegociación de deudas."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title2",
+      "art-20",
+      "Artículo 20. Información necesaria en la oferta comerci"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-106",
+      "Artículo 106. Ejercicio y efectos del derecho de desist"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-108-quinquies",
+      "Artículo 108 quinquies. Asistencia al consumidor."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title10",
+      "art-127",
+      "Artículo 127. Garantías comerciales."
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title5",
+      "art-29",
+      "Artículo 29. Departamento de atención a la clientela y "
+    ],
+    [
+      "BOE-A-2025-15652",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivo y fines generales."
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title12",
+      "art-71",
+      "Artículo 71. Liquidación del Impuesto. Normas generales"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title7",
+      "art-63",
+      "Artículo 63. Fraccionamiento en los supuestos de fallec"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title7",
+      "art-67",
+      "Artículo 67. Colaboración externa en la presentación y "
+    ],
+    [
+      "BOE-A-2001-15221",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title5",
+      "art-51",
+      "Artículo 51. Reducciones por aportaciones y contribucio"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title2",
+      "art-15",
+      "Artículo 15. Traslado de valores y regla de la prorrata"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title7",
+      "art-197-ter-2",
+      "Artículo 197 terdecies. Requisitos de organización para"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title9",
+      "art-220-bis",
+      "Artículo 220 bis. Remuneración y conflicto de interés."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title1",
+      "art-13",
+      "Artículo 13. Protección de los acreedores."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title8",
+      "art-131",
+      "Artículo 131. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-23101",
+      "title6",
+      "art-35",
+      "Artículo 35. Promoción interna temporal."
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title3",
+      "art-26",
+      "Artículo 26. Planes de movilidad sostenible al trabajo."
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title6",
+      "art-68",
+      "Artículo 68. Protocolo de pruebas."
     ]
   ],
   "oficialidad": [
@@ -4165,6 +4327,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-109",
       "Artículo 109. Concurso de traslado."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title17",
+      "art-306",
+      "Artículo 306. Infracciones leves."
     ]
   ],
   "oficinas": [
@@ -5025,6 +5193,48 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-51",
       "Artículo 51. Embajadas y Consulados."
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title6",
+      "art-42",
+      "Artículo 42. Sanciones y contramedidas financieras inte"
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title6",
+      "art-43",
+      "Artículo 43. Fichero de Titularidades Financieras."
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title2",
+      "art-12",
+      "Artículo 12. Información relativa a la solvencia del po"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-55",
+      "Artículo 55. Accesibilidad universal."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title2",
+      "art-21",
+      "Artículo 21. Régimen de comprobación y servicios de ate"
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title5",
+      "art-29",
+      "Artículo 29. Departamento de atención a la clientela y "
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title5",
+      "art-29-ter",
+      "Artículo 29 ter. Forma, contenido y lugar de la present"
     ]
   ],
   "ofrecimiento": [
@@ -5069,6 +5279,48 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title8",
       "art-95",
       "Artículo 95. Cometido y fines."
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title2",
+      "art-25-ter",
+      "Artículo 25 ter. Política de renegociación de deudas."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-66",
+      "Artículo 66. Política de renegociación de deudas."
+    ],
+    [
+      "BOE-A-1996-28535",
+      "title1",
+      "art-11",
+      "Artículo 11. Medidas preventivas y de saneamiento."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title2",
+      "art-20",
+      "Artículo 20. Proyecto de transformación."
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title6",
+      "art-85",
+      "Artículo 85. Datos abiertos de los servicios de transpo"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title17",
+      "art-307",
+      "Artículo 307. Infracciones graves."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title5",
+      "articulo-ciento-sesenta",
+      "Artículo ciento sesenta."
     ]
   ],
   "oficiales": [
@@ -6249,6 +6501,66 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-37",
       "Artículo 37. Condiciones del contrato de suministro a t"
+    ],
+    [
+      "BOE-A-2011-10970",
+      "title4",
+      "art-18",
+      "Artículo 18. Información sobre el tipo deudor."
+    ],
+    [
+      "BOE-A-2011-10970",
+      "title4",
+      "art-19",
+      "Artículo 19. Obligación de información vinculada a los "
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-36",
+      "Artículo 36. Modificación del tipo deudor del crédito."
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title5",
+      "art-38",
+      "Artículo 38. Régimen de la comunicación de información "
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title4",
+      "art-26",
+      "Artículo 26. Normativa sancionadora en materia de cría "
+    ],
+    [
+      "BOE-A-1989-10767",
+      "title2",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title5",
+      "art-58",
+      "Artículo 58. Condición de beneficiario y requisitos que"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title17",
+      "art-308",
+      "Artículo 308. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-23044",
+      "title1",
+      "art-5",
+      "Artículo 5. Potencia de los buques de pesca."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title3",
+      "art-23",
+      "Artículo 23. Transferencia de responsabilidades de insp"
     ]
   ],
   "ofrezcan": [
@@ -6467,6 +6779,156 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-125",
       "Artículo 125. Renuncia."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title1",
+      "art-7",
+      "Artículo 7. Contribución al objetivo transversal de sim"
+    ],
+    [
+      "BOE-A-2011-10970",
+      "title1",
+      "art-3",
+      "Artículo 3. Contratos excluidos."
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title2",
+      "art-17",
+      "Artículo 17. Práctica de ventas vinculadas y combinadas"
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title2",
+      "art-18",
+      "Artículo 18. Política de remuneración."
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title3",
+      "art-36",
+      "Artículo 36. Requisitos de garantía de los intermediari"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title1",
+      "art-4",
+      "Artículo 4. Contratos excluidos."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title2",
+      "art-7",
+      "Artículo 7. Reserva de actividad para la concesión de c"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-60",
+      "Artículo 60. Prohibición de la concesión no solicitada "
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-66",
+      "Artículo 66. Política de renegociación de deudas."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-67",
+      "Artículo 67. Políticas de remuneración."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title2",
+      "art-19",
+      "Artículo 19. Principio general y prácticas comerciales."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title13",
+      "art-150",
+      "Artículo 150. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title14",
+      "art-153",
+      "Artículo 153. Información precontractual."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title14",
+      "art-164",
+      "Artículo 164. Efectividad y alcance de la garantía fren"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title14",
+      "art-166",
+      "Artículo 166. Reconocimiento mutuo de la protección fre"
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title5",
+      "art-36",
+      "Artículo 36. Régimen de los establecimientos de cambio "
+    ],
+    [
+      "BOE-A-2007-13411",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title4",
+      "art-30",
+      "Artículo 30. Activos aptos para la inversión, reglas so"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title6",
+      "art-193",
+      "Artículo 193. Requisitos de organización interna."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title9",
+      "art-203",
+      "Artículo 203. Clases de clientes."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title9",
+      "art-208-ter",
+      "Artículo 208 ter. Diseño y comercialización de producto"
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title8",
+      "art-131",
+      "Artículo 131. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title17",
+      "art-310",
+      "Artículo 310. Responsables."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-setenta-y-tres",
+      "Artículo setenta y tres."
     ]
   ],
   "ofrece": [
@@ -6553,6 +7015,126 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-134",
       "Artículo 134. Requisitos para ser candidato a director."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-68",
+      "Artículo 68. Contenido del informe de control."
+    ],
+    [
+      "BOE-A-2011-10970",
+      "title1",
+      "art-2",
+      "Artículo 2. Partes del contrato de crédito."
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title3",
+      "art-35",
+      "Artículo 35. Requisitos de información de los intermedi"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones relativas al régimen de los co"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-27",
+      "Artículo 27. Ofertas personalizadas basadas en un trata"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title2",
+      "art-20",
+      "Artículo 20. Información necesaria en la oferta comerci"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title7",
+      "art-59-bis",
+      "Artículo 59 bis. Definiciones."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-97-bis",
+      "Artículo 97 bis. Requisitos de información específicos "
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-108",
+      "Artículo 108. Obligaciones y responsabilidad del consum"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-108-quinquies",
+      "Artículo 108 quinquies. Asistencia al consumidor."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title12",
+      "art-137",
+      "Artículo 137. Concepto legal de producto defectuoso."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title18",
+      "art-633",
+      "Artículo 633. Contenido del plan de reestructuración."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title22",
+      "art-697-ter",
+      "Artículo 697 ter. Contenido del plan de continuación."
+    ],
+    [
+      "BOE-A-2001-15221",
+      "title2",
+      "art-3",
+      "Artículo 3. Entidades adheridas."
+    ],
+    [
+      "BOE-A-2014-6726",
+      "title3",
+      "art-66",
+      "Artículo 66. Colegios de supervisores."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title6",
+      "art-146",
+      "Artículo 146. Agentes de empresas de servicios y activi"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title6",
+      "art-182",
+      "Artículo 182. Sistemas de gobierno corporativo."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-266",
+      "Artículo 266. Colegios de supervisores."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-69",
+      "Artículo 69. Gestión y cobro de los ingresos de «Aena A"
     ]
   ],
   "ofertados": [
@@ -6615,6 +7197,48 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-25",
       "Artículo 25. Procedimientos de solicitud de acometidas."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title2",
+      "art-20",
+      "Artículo 20. Información necesaria en la oferta comerci"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title2",
+      "art-21",
+      "Artículo 21. Régimen de comprobación y servicios de ate"
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title1",
+      "art-4",
+      "Artículo 4. Creación y régimen de funcionamiento de sis"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-48",
+      "Artículo 48. Precio ofertado."
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title4",
+      "art-43",
+      "Artículo 43. Valoración de las rentas en especie."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-279",
+      "Artículo 279. Infracciones por incumplimiento de las ob"
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title5",
+      "art-45",
+      "Artículo 45. Infracciones en relación con el transporte"
     ]
   ],
   "oficina": [
@@ -7585,6 +8209,66 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-46",
       "Artículo 46. Diagnóstico y control de contenidos."
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title2",
+      "art-17",
+      "Artículo 17. Práctica de ventas vinculadas y combinadas"
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title3",
+      "art-37",
+      "Artículo 37. Actividad transfronteriza de los intermedi"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title1",
+      "art-4",
+      "Artículo 4. Contratos excluidos."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title2",
+      "art-18",
+      "Artículo 18. Etiquetado y presentación de los bienes y "
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title2",
+      "art-20",
+      "Artículo 20. Información necesaria en la oferta comerci"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title2",
+      "art-21",
+      "Artículo 21. Régimen de comprobación y servicios de ate"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-97-bis",
+      "Artículo 97 bis. Requisitos de información específicos "
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title13",
+      "art-151",
+      "Artículo 151. Definiciones."
+    ],
+    [
+      "BOE-A-2009-17000",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de inversión."
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title4",
+      "art-45",
+      "Artículo 45. Establecimiento de obligaciones de servici"
     ]
   ],
   "ofertan": [
@@ -7631,6 +8315,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-15",
       "Artículo 15. Oferta de plazas y gratuidad."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-61",
+      "Artículo 61. Prácticas de venta vinculada."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title14",
+      "art-164",
+      "Artículo 164. Efectividad y alcance de la garantía fren"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title4",
+      "art-164",
+      "Artículo 164. Mantenimiento del contrato por resolución"
     ]
   ],
   "ofertadas": [
@@ -7801,6 +8503,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-25",
       "Artículo 25. Procedimientos de solicitud de acometidas."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title9",
+      "art-180",
+      "Artículo 180. Oferta de importes adicionales en concurs"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title9",
+      "art-192",
+      "Artículo 192. Importes adicionales en concursos."
+    ],
+    [
+      "BOE-A-2026-12038",
+      "title4",
+      "art-20",
+      "Artículo 20. Regulación y validez de la prueba específi"
+    ],
+    [
+      "BOE-A-2026-12038",
+      "title4",
+      "art-23",
+      "Artículo 23. Reserva de plazas y criterios de admisión."
     ]
   ],
   "ofertada": [
@@ -7851,6 +8577,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-73",
       "Artículo 73. Autorización de instalaciones mediante pro"
+    ],
+    [
+      "BOE-A-2022-23044",
+      "title2",
+      "art-17",
+      "Artículo 17. Disponibilidad de la capacidad."
     ]
   ],
   "ofertar": [
@@ -7961,6 +8693,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-46",
       "Artículo 46. Acceso a los ciclos de grado medio y super"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-61",
+      "Artículo 61. Prácticas de venta vinculada."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-62",
+      "Artículo 62. Prácticas de venta combinada."
+    ],
+    [
+      "BOE-A-2026-12038",
+      "title4",
+      "art-22",
+      "Artículo 22. Acceso a los grados medio y superior sin r"
     ]
   ],
   "ofrecido": [
@@ -8095,6 +8845,120 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-20",
       "Artículo 20. Información previa al contrato."
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title2",
+      "art-23",
+      "Artículo 23. Reembolso anticipado."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones relativas al régimen de los co"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-61",
+      "Artículo 61. Prácticas de venta vinculada."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-66",
+      "Artículo 66. Política de renegociación de deudas."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title7",
+      "art-60",
+      "Artículo 60. Información previa al contrato."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-97",
+      "Artículo 97. Información precontractual de los contrato"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-107",
+      "Artículo 107. Obligaciones y derechos del empresario en"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title10",
+      "art-114",
+      "Artículo 114. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title14",
+      "art-159",
+      "Artículo 159. Alteración de otras cláusulas del contrat"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-218",
+      "Artículo 218. Contenido de las ofertas."
+    ],
+    [
+      "BOE-A-2009-17000",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de inversión."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title5",
+      "art-82",
+      "Artículo 82. Exclusión de negociación voluntaria."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title5",
+      "art-137",
+      "Artículo 137. Ofertas públicas de adquisición voluntari"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title9",
+      "art-214",
+      "Artículo 214. Evaluación de la conveniencia."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title9",
+      "art-216",
+      "Artículo 216. Exención de la evaluación de la convenien"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title9",
+      "art-219",
+      "Artículo 219. Servicios de inversión como parte de un p"
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title8",
+      "art-31-bis",
+      "Artículo 31 bis. Órdenes de expulsión e inmovilización "
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
+      "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
     ]
   ],
   "ofensas": [
@@ -8273,6 +9137,234 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-45",
       "Artículo 45. Uso seguro y responsable de Internet."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-72",
+      "Artículo 72. Controles administrativos de las solicitud"
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-74",
+      "Artículo 74. Controles administrativos de las solicitud"
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-75",
+      "Artículo 75. Controles sobre el terreno. Principios gen"
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-80",
+      "Artículo 80. Controles a posteriori."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-98",
+      "Artículo 98. Controles específicos adicionales relativo"
+    ],
+    [
+      "BOE-A-2011-10970",
+      "title2",
+      "art-8",
+      "Artículo 8. Oferta vinculante."
+    ],
+    [
+      "BOE-A-2011-10970",
+      "title2",
+      "art-9",
+      "Artículo 9. Información básica que deberá figurar en la"
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title2",
+      "art-25-bis",
+      "Artículo 25 bis. Cesión de los derechos."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title1",
+      "art-4",
+      "Artículo 4. Contratos excluidos."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-25",
+      "Artículo 25. Deber de suministro de la información prec"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-31",
+      "Artículo 31. Forma y contenido del contrato de crédito."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-46",
+      "Artículo 46. Reembolso anticipado."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-61",
+      "Artículo 61. Prácticas de venta vinculada."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title10",
+      "art-127",
+      "Artículo 127. Garantías comerciales."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title12",
+      "art-137",
+      "Artículo 137. Concepto legal de producto defectuoso."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title14",
+      "art-159",
+      "Artículo 159. Alteración de otras cláusulas del contrat"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title14",
+      "art-164",
+      "Artículo 164. Efectividad y alcance de la garantía fren"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title18",
+      "art-638",
+      "Artículo 638. Requisitos para la homologación del plan "
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title18",
+      "art-654",
+      "Artículo 654. Impugnación del auto de homologación del "
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title18",
+      "art-656",
+      "Artículo 656. Impugnación del auto de homologación del "
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title21",
+      "art-688",
+      "Artículo 688. Presentación de información o documentaci"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title22",
+      "art-698-2",
+      "Artículo 698. bis. Homologación judicial del plan."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title23",
+      "art-710",
+      "Artículo 710. Transmisión de la empresa o de sus unidad"
+    ],
+    [
+      "BOE-A-2001-15221",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen económico."
+    ],
+    [
+      "BOE-A-2013-12888",
+      "title4",
+      "art-18",
+      "Artículo 18. Actuaciones que limitan la libertad de est"
+    ],
+    [
+      "BOE-A-2014-6726",
+      "title1",
+      "art-8",
+      "Artículo 8. Revocación de la autorización."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title5",
+      "art-41",
+      "Artículo 41. Autorización y registro."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-68",
+      "Artículo 68. Obligaciones de información a los inversor"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title6",
+      "art-151",
+      "Artículo 151. Autorización de empresas de servicios y a"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title9",
+      "art-219",
+      "Artículo 219. Servicios de inversión como parte de un p"
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title1",
+      "art-4",
+      "Artículo 4. Proyecto de modificación estructural."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title2",
+      "art-54",
+      "Artículo 54. Absorción de sociedad participada al noven"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title6",
+      "art-65",
+      "Artículo 65. Régimen de admisión y participación."
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
+      "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimo-modificacion-de-la-ley-de-procedimiento-labo",
+      "Artículo décimo. Modificación de la Ley de Procedimient"
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimocuarto-modificacion-de-la-ley-29-1998-de-13-d",
+      "Artículo decimocuarto. Modificación de la Ley 29/1998, "
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
+      "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
     ]
   ],
   "ofrecida": [
@@ -8377,6 +9469,72 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-71-bis",
       "Artículo 71 bis. Exenciones relativas a los gasoductos "
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-61",
+      "Artículo 61. Prácticas de venta vinculada."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title12",
+      "art-137",
+      "Artículo 137. Concepto legal de producto defectuoso."
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title5",
+      "art-29",
+      "Artículo 29. Departamento de atención a la clientela y "
+    ],
+    [
+      "BOE-A-1996-28535",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis. Información a los depositantes."
+    ],
+    [
+      "BOE-A-2001-15221",
+      "title2",
+      "art-3",
+      "Artículo 3. Entidades adheridas."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title5",
+      "art-133",
+      "Artículo 133. Otras disposiciones."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title1",
+      "art-6",
+      "Artículo 6. Informe de experto independiente."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title1",
+      "art-11",
+      "Artículo 11. Impugnación del acuerdo."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title1",
+      "art-12",
+      "Artículo 12. Protección de los socios: derecho a una co"
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
+      "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title4",
+      "art-37",
+      "Artículo 37. Obligaciones específicas de las compañías "
     ]
   ],
   "ofrecen": [
@@ -8493,6 +9651,54 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-17",
       "Artículo 17. Información vinculada a la interrupción vo"
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title3",
+      "art-35",
+      "Artículo 35. Requisitos de información de los intermedi"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-62",
+      "Artículo 62. Prácticas de venta combinada."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-20",
+      "Artículo 20. Actuaciones específicas sobre cribados."
+    ],
+    [
+      "BOE-A-2014-6726",
+      "title1",
+      "art-5",
+      "Artículo 5. Protección del cliente de entidades de créd"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title6",
+      "art-182",
+      "Artículo 182. Sistemas de gobierno corporativo."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title9",
+      "art-208-ter",
+      "Artículo 208 ter. Diseño y comercialización de producto"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title2",
+      "art-13",
+      "Artículo 13. Espacio de Datos Integrado de Movilidad (E"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title3",
+      "art-19",
+      "Artículo 19. Las guías de buenas prácticas."
     ]
   ],
   "oferentes": [
@@ -8507,6 +9713,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-34",
       "Artículo 34. Responsabilidad sobre las pérdidas de tran"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-210",
+      "Artículo 210. Realización directa de los bienes afectos"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-224-bis",
+      "Artículo 224 bis. Solicitud de concurso con presentació"
     ]
   ],
   "ofrecera": [
@@ -8587,6 +9805,78 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-52",
       "Artículo 52. Entidad Central de Almacenamiento."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-79",
+      "Artículo 79. Informe de control sobre el terreno."
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title2",
+      "art-18",
+      "Artículo 18. Política de remuneración."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-37",
+      "Artículo 37. Contratos de crédito en forma de posibilid"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-38",
+      "Artículo 38. Descubierto tácito."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-96",
+      "Artículo 96. Comunicaciones comerciales a distancia."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title14",
+      "art-161",
+      "Artículo 161. Responsabilidad por la ejecución del viaj"
+    ],
+    [
+      "BOE-A-1996-28535",
+      "title1",
+      "art-11",
+      "Artículo 11. Medidas preventivas y de saneamiento."
+    ],
+    [
+      "BOE-A-2014-6726",
+      "title1",
+      "art-33",
+      "Artículo 33. Requisitos generales de la política de rem"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title5",
+      "art-46-bis",
+      "Artículo 46 bis. Información sobre las políticas de rem"
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title3",
+      "art-90",
+      "Artículo 90. Certificado previo a la modificación estru"
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimo-modificacion-de-la-ley-de-procedimiento-labo",
+      "Artículo décimo. Modificación de la Ley de Procedimient"
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
+      "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
     ]
   ],
   "ofertado": [
@@ -8679,6 +9969,36 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-53",
       "Artículo 53. Contenido de las facturas."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title2",
+      "art-20",
+      "Artículo 20. Información necesaria en la oferta comerci"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title2",
+      "art-20-ter",
+      "Artículo 20 ter. Limitación del incremento del precio f"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-101",
+      "Artículo 101. Necesidad de consentimiento expreso."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-48",
+      "Artículo 48. Precio ofertado."
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title4",
+      "art-43",
+      "Artículo 43. Valoración de las rentas en especie."
     ]
   ],
   "ofreceran": [
@@ -8729,6 +10049,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-18-bis",
       "Artículo 18 bis. Medidas para garantizar la información"
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title2",
+      "art-10",
+      "Artículo 10. Información precontractual de los préstamo"
     ]
   ],
   "ofreciera": [
@@ -8789,6 +10115,126 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title8",
       "art-95",
       "Artículo 95. Cometido y fines."
+    ],
+    [
+      "BOE-A-2011-10970",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido económico del contrato."
+    ],
+    [
+      "BOE-A-2011-10970",
+      "title2",
+      "art-9",
+      "Artículo 9. Información básica que deberá figurar en la"
+    ],
+    [
+      "BOE-A-2011-10970",
+      "title2",
+      "art-10",
+      "Artículo 10. Información previa al contrato."
+    ],
+    [
+      "BOE-A-2011-10970",
+      "title2",
+      "art-12",
+      "Artículo 12. Información previa a determinados contrato"
+    ],
+    [
+      "BOE-A-2011-10970",
+      "title4",
+      "art-30",
+      "Artículo 30. Reembolso anticipado."
+    ],
+    [
+      "BOE-A-2011-10970",
+      "title6",
+      "art-33",
+      "Artículo 33. Obligaciones de los intermediarios de créd"
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title2",
+      "art-6",
+      "Artículo 6. Información básica que deberá figurar en la"
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title2",
+      "art-8",
+      "Artículo 8. Cálculo de la Tasa Anual Equivalente (TAE)."
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title2",
+      "art-9",
+      "Artículo 9. Información general de los préstamos inmobi"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones relativas al régimen de los co"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-22",
+      "Artículo 22. Información básica que deberá figurar en l"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-25",
+      "Artículo 25. Deber de suministro de la información prec"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-61",
+      "Artículo 61. Prácticas de venta vinculada."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title7",
+      "art-61",
+      "Artículo 61. Integración de la oferta, promoción y publ"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title9",
+      "art-108-bis",
+      "Artículo 108 bis. Requisitos y contenido de la informac"
+    ],
+    [
+      "BOE-A-1996-28535",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis. Información a los depositantes."
+    ],
+    [
+      "BOE-A-2001-15221",
+      "title2",
+      "art-14",
+      "Artículo 14. Información a los inversores."
+    ],
+    [
+      "BOE-A-2001-15221",
+      "title3",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title1",
+      "art-6",
+      "Artículo 6. Informe de experto independiente."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title1",
+      "art-13",
+      "Artículo 13. Protección de los acreedores."
     ]
   ],
   "oficinales": [
@@ -8817,6 +10263,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-71",
       "Artículo 71. Centros de intercambio de derechos."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-61",
+      "Artículo 61. Prácticas de venta vinculada."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-62",
+      "Artículo 62. Prácticas de venta combinada."
+    ],
+    [
+      "BOE-A-2003-23101",
+      "title11",
+      "art-65-bis",
+      "Artículo 65 bis. Servicios de gestión clínica."
     ]
   ],
   "ofendida": [
@@ -8877,6 +10341,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title16",
       "art-406",
       "Artículo 406."
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
+      "Artículo segundo. Modificación de la Ley de Enjuiciamie"
     ]
   ],
   "ofensivas": [
@@ -8911,6 +10381,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-69",
       "Artículo 69. Oferta de formación de Grado C, D y E."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title4",
+      "art-34",
+      "Artículo 34. Obligación de publicar folleto informativo"
     ]
   ],
   "oficios": [
@@ -8973,6 +10449,54 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-60",
       "Artículo 60. Cancelación de antecedentes en el Registro"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title14",
+      "art-553",
+      "Artículo 553. Edictos."
+    ],
+    [
+      "BOE-A-2003-23101",
+      "title2",
+      "art-7",
+      "Artículo 7. Personal estatutario de gestión y servicios"
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
+      "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimo-modificacion-de-la-ley-de-procedimiento-labo",
+      "Artículo décimo. Modificación de la Ley de Procedimient"
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
+      "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2026-12038",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2026-12038",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos de las Enseñanzas Profesionales d"
+    ],
+    [
+      "BOE-A-2026-12038",
+      "title4",
+      "art-19",
+      "Artículo 19. Requisitos de acceso a las Enseñanzas Prof"
     ]
   ],
   "ofimaticos": [
@@ -8995,6 +10519,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-15",
       "Artículo 15. Dirección General de Servicios."
+    ],
+    [
+      "BOE-A-2024-8194",
+      "title1",
+      "art-12",
+      "Artículo 12. Subsecretaría de Economía, Comercio y Empr"
     ]
   ],
   "oferente": [
@@ -9039,6 +10569,72 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-61",
       "Artículo 61. Ofertas públicas de adquisición voluntaria"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-218",
+      "Artículo 218. Contenido de las ofertas."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-219",
+      "Artículo 219. Regla de la preferencia."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-224-septies",
+      "Artículo 224 septies. Presentación de ofertas."
+    ],
+    [
+      "BOE-A-1996-28535",
+      "title1",
+      "art-11",
+      "Artículo 11. Medidas preventivas y de saneamiento."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title4",
+      "art-38",
+      "Artículo 38. Responsabilidad del folleto."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title5",
+      "art-82",
+      "Artículo 82. Exclusión de negociación voluntaria."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title5",
+      "art-133",
+      "Artículo 133. Otras disposiciones."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title5",
+      "art-134",
+      "Artículo 134. Obligaciones de los órganos de administra"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title5",
+      "art-135",
+      "Artículo 135. Medidas de neutralización."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title5",
+      "art-136",
+      "Artículo 136. Compraventas forzosas."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title5",
+      "art-137",
+      "Artículo 137. Ofertas públicas de adquisición voluntari"
     ]
   ],
   "ofreciese": [
@@ -9047,6 +10643,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title17",
       "art-528",
       "Artículo 528. Oposición a la ejecución provisional y a "
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
+      "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
     ]
   ],
   "ofrecio": [
@@ -9105,6 +10707,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-7-bis",
       "Artículo 7 bis. Atención a la salud reproductiva."
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
+      "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
     ]
   ],
   "ofrecerla": [
@@ -9113,6 +10721,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title21",
       "art-728",
       "Artículo 728. Peligro por la mora procesal. Apariencia "
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
+      "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
     ]
   ],
   "offs": [
@@ -9163,6 +10777,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-29-bis",
       "Artículo 29 bis. Particularidades relativas a las oblig"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title2",
+      "art-19",
+      "Artículo 19. Normas de actuación de los prestamistas de"
+    ],
+    [
+      "BOE-A-2013-5940",
+      "title2",
+      "art-12",
+      "Artículo 12. Resolución de conflictos."
     ]
   ],
   "ofrecerles": [
@@ -9223,6 +10849,46 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-36-quinquies",
       "Artículo 36 quinquies. Mecanismos de evaluación de las "
+    ]
+  ],
+  "ofertantes": [
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-82",
+      "Artículo 82. Control de la moderación de costes."
+    ]
+  ],
+  "ofrecieran": [
+    [
+      "BOE-A-2007-20555",
+      "title5",
+      "art-46",
+      "Artículo 46. Principios generales."
+    ]
+  ],
+  "ofreceria": [
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-218",
+      "Artículo 218. Contenido de las ofertas."
+    ]
+  ],
+  "ofva": [
+    [
+      "BOE-A-2025-24545",
+      "title6",
+      "art-82",
+      "Artículo 82. Oficina para la Facilitación de Pruebas de"
+    ]
+  ],
+  "ofendidos": [
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
+      "Artículo segundo. Modificación de la Ley de Enjuiciamie"
     ]
   ]
 };

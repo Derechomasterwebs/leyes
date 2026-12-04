@@ -301,6 +301,24 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-56",
       "Artículo 56. Inspección de los Servicios y potestad dis"
+    ],
+    [
+      "BOE-A-2024-8194",
+      "title1",
+      "art-12",
+      "Artículo 12. Subsecretaría de Economía, Comercio y Empr"
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title2",
+      "art-10",
+      "Artículo 10. Contribuyentes que tienen su residencia ha"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title11",
+      "art-278",
+      "Artículo 278. Cuerpos de Marina Civil."
     ]
   ],
   "jerarquia": [
@@ -495,6 +513,36 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title6",
       "art-144",
       "Artículo 144. Principios de actuación y prerrogativas."
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title2",
+      "art-13",
+      "Artículo 13. Corresponsalía bancaria transfronteriza."
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title2",
+      "art-14",
+      "Artículo 14. Personas con responsabilidad pública."
+    ],
+    [
+      "BOE-A-2026-22615",
+      "title2",
+      "art-4",
+      "Artículo 4. Principio de uso en cascada."
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title3",
+      "art-26",
+      "Artículo 26. Planes de movilidad sostenible al trabajo."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title7",
+      "articulo-doscientos-ocho",
+      "Artículo doscientos ocho."
     ]
   ],
   "jerarquica": [
@@ -599,6 +647,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-56",
       "Artículo 56. Inspección de los Servicios y potestad dis"
+    ],
+    [
+      "BOE-A-2024-8194",
+      "title1",
+      "art-9",
+      "Artículo 9. Secretaría de Estado de Comercio."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-62",
+      "Artículo 62. Gestión del riesgo."
     ]
   ],
   "jerarquicamente": [
@@ -697,6 +757,36 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-8",
       "Artículo 8. Modificación de la Ley 21/2013, de 9 de dic"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-62",
+      "Artículo 62. Gestión del riesgo."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-64",
+      "Artículo 64. Valoración."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-65",
+      "Artículo 65. Delegación de funciones."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-66",
+      "Artículo 66. Subdelegación de funciones."
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
+      "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
     ]
   ],
   "jerarquico": [
@@ -825,6 +915,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-4",
       "Artículo 4. Eficacia de sus actos y resoluciones."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title7",
+      "articulo-doscientos-ocho",
+      "Artículo doscientos ocho."
     ]
   ],
   "jefatura": [
@@ -1157,6 +1253,48 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title5",
       "art-35",
       "Artículo 35. Actualización de las Tasas."
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title5",
+      "art-46",
+      "Artículo 46. Organización y funciones de la Comisión Na"
+    ],
+    [
+      "BOE-A-2024-8194",
+      "title1",
+      "art-12",
+      "Artículo 12. Subsecretaría de Economía, Comercio y Empr"
+    ],
+    [
+      "BOE-A-2013-5940",
+      "title3",
+      "art-19",
+      "Artículo 19. Funciones del Presidente."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title3",
+      "art-25",
+      "Artículo 25. Funciones del Presidente y del Vicepreside"
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title13",
+      "art-156",
+      "Artículo 156. Objeto, ámbito de aplicación y régimen ju"
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
+      "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title1",
+      "art-4-bis",
+      "Artículo 4 bis. Competencias en materia de infraestruct"
     ]
   ],
   "jefes": [
@@ -1273,6 +1411,24 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title7",
       "art-182",
       "Artículo 182. Diligencias previas."
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title2",
+      "art-14",
+      "Artículo 14. Personas con responsabilidad pública."
+    ],
+    [
+      "BOE-A-2024-8194",
+      "title1",
+      "art-9",
+      "Artículo 9. Secretaría de Estado de Comercio."
+    ],
+    [
+      "BOE-A-2003-23101",
+      "title4",
+      "art-17",
+      "Artículo 17. Derechos individuales."
     ]
   ],
   "jerarquicos": [
@@ -1359,6 +1515,24 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title6",
       "art-129",
       "Artículo 129. Sustitución ordinaria."
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title5",
+      "art-29",
+      "Artículo 29. Departamento de atención a la clientela y "
+    ],
+    [
+      "BOE-A-2003-23101",
+      "title4",
+      "art-19",
+      "Artículo 19. Deberes."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title7",
+      "articulo-doscientos-ocho",
+      "Artículo doscientos ocho."
     ]
   ],
   "jefa": [
@@ -1403,6 +1577,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title5",
       "art-34",
       "Artículo 34. Impuesto Especial sobre Determinados Medio"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-22",
+      "Artículo 22. Elementos patrimoniales afectos a una acti"
     ]
   ],
   "jefaturas": [
@@ -1485,6 +1665,44 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-2",
       "Artículo 2. Duración de los programas de apoyo."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-75",
+      "Artículo 75. Importes."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-78",
+      "Artículo 78. Importes."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Importe."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-87",
+      "Artículo 87. Importe."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-89",
+      "Artículo 89. Importe."
+    ]
+  ],
+  "jerarquizados": [
+    [
+      "BOE-A-2025-24545",
+      "title7",
+      "art-99",
+      "Artículo 99. Coordinación entre Administraciones para l"
     ]
   ]
 };

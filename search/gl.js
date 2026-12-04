@@ -55,6 +55,18 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title4",
       "art-62",
       "Artículo 62. Exenciones."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title12",
+      "art-465",
+      "Artículo 465. Causas."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title2",
+      "art-3",
+      "Artículo 3. Puertos comerciales."
     ]
   ],
   "globales": [
@@ -171,6 +183,96 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title2",
       "art-5",
       "Artículo 5. Reclasificación de Personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-94",
+      "Artículo 94. Controles específicos adicionales relativo"
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title1",
+      "art-1",
+      "Artículo 1. Integración de los sistemas de compensación"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title18",
+      "art-633",
+      "Artículo 633. Contenido del plan de reestructuración."
+    ],
+    [
+      "BOE-A-2014-6726",
+      "title1",
+      "art-34",
+      "Artículo 34. Elementos variables de la remuneración."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title5",
+      "art-46-bis",
+      "Artículo 46 bis. Información sobre las políticas de rem"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title5",
+      "art-63",
+      "Artículo 63. Entidades gestoras."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title3",
+      "art-80",
+      "Artículo 80. Modificaciones estructurales incluidas."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title3",
+      "art-82",
+      "Artículo 82. Ley aplicable."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title3",
+      "art-117",
+      "Artículo 117. Protección de los socios."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title4",
+      "art-121",
+      "Artículo 121. Modificaciones estructurales incluidas."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title4",
+      "art-126",
+      "Artículo 126. Cesión global de activo y pasivo."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title3",
+      "art-30",
+      "Artículo 30. Consejo de Administración: composición, fu"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title9",
+      "art-159",
+      "Artículo 159. Fondo de Compensación Interportuario."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-once",
+      "Artículo once."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-doce",
+      "Artículo doce."
     ]
   ],
   "global": [
@@ -779,6 +881,300 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title2",
+      "art-30",
+      "Artículo 30. Evaluación de la calidad de los indicadore"
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-113",
+      "Artículo 113. Controles sobre el terreno."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title1",
+      "art-1",
+      "Artículo 1. Preaviso por terminación o disminución del "
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title2",
+      "art-10",
+      "Artículo 10. Autorización de operaciones de modificació"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title12",
+      "art-141",
+      "Artículo 141. Límite de responsabilidad."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title13",
+      "art-151",
+      "Artículo 151. Definiciones."
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title1",
+      "art-1",
+      "Artículo 1. Integración de los sistemas de compensación"
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title5",
+      "art-43",
+      "Artículo 43. Modificación del régimen sancionador de la"
+    ],
+    [
+      "BOE-A-2024-8194",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General de Inteligencia Económic"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title5",
+      "art-214",
+      "Artículo 214. Bienes y derechos incluidos en establecim"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title8",
+      "art-399-ter",
+      "Artículo 399 ter. Fusión, escisión o cesión global de a"
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title10",
+      "art-50",
+      "Artículo 50. Opción por la determinación de la base imp"
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title10",
+      "art-51",
+      "Artículo 51. Obligaciones formales y registrales especí"
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title11",
+      "art-63",
+      "Artículo 63. Libro registro de facturas expedidas."
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title11",
+      "art-64",
+      "Artículo 64. Libro registro de facturas recibidas."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-41",
+      "Artículo 41. Exención por reinversión en vivienda habit"
+    ],
+    [
+      "BOE-A-2013-12529",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-13-1985-de-25-de-may",
+      "Artículo primero. Modificación de la Ley 13/1985, de 25"
+    ],
+    [
+      "BOE-A-2013-12529",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
+      "Artículo tercero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2001-15221",
+      "title2",
+      "art-6",
+      "Artículo 6. Importe garantizado y límite cuantitativo d"
+    ],
+    [
+      "BOE-A-2014-6726",
+      "title1",
+      "art-32",
+      "Artículo 32. Política de remuneraciones."
+    ],
+    [
+      "BOE-A-2014-6726",
+      "title3",
+      "art-69-bis",
+      "Artículo 69 bis. Orientación sobre recursos propios adi"
+    ],
+    [
+      "BOE-A-2014-6726",
+      "title4",
+      "art-92",
+      "Artículo 92. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title3",
+      "art-16-bis",
+      "Artículo 16 bis. Notificación del cese de la comerciali"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title3",
+      "art-16-quinquies",
+      "Artículo 16 quinquies. Notificación del cese de la come"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title4",
+      "art-30",
+      "Artículo 30. Activos aptos para la inversión, reglas so"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-62",
+      "Artículo 62. Gestión del riesgo."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-70",
+      "Artículo 70. Obligaciones de información periódica a la"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title2",
+      "art-9",
+      "Artículo 9. Sistema de registro y tenencia de valores."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title5",
+      "art-63",
+      "Artículo 63. Entidades gestoras."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title6",
+      "art-189-bis",
+      "Artículo 189 bis. Política de remuneraciones y gestión "
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title9",
+      "art-213",
+      "Artículo 213. Evaluación de la idoneidad."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title9",
+      "art-214",
+      "Artículo 214. Evaluación de la conveniencia."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title1",
+      "art-3",
+      "Artículo 3. Limitaciones y exclusiones."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title2",
+      "art-72",
+      "Artículo 72. Cesión global de activo y pasivo."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title2",
+      "art-73",
+      "Artículo 73. Cesión global plural."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title2",
+      "art-74",
+      "Artículo 74. Proyecto de cesión global."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title2",
+      "art-75",
+      "Artículo 75. Informe de los administradores."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title2",
+      "art-76",
+      "Artículo 76. Informe de experto independiente."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title2",
+      "art-77",
+      "Artículo 77. Acuerdo de cesión global."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title2",
+      "art-78",
+      "Artículo 78. Escritura e inscripción de la cesión globa"
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title3",
+      "art-82",
+      "Artículo 82. Ley aplicable."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title3",
+      "art-89",
+      "Artículo 89. Publicidad preparatoria y complementaria."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title3",
+      "art-91",
+      "Artículo 91. Control de legalidad en caso de sospecha d"
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title3",
+      "art-114",
+      "Artículo 114. Concepto."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title3",
+      "art-115",
+      "Artículo 115. Ley aplicable."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title3",
+      "art-116",
+      "Artículo 116. Proyecto de cesión global."
     ]
   ],
   "globalidad": [
@@ -829,6 +1225,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-3",
       "Artículo 3. Sistema Español de Ciencia, Tecnología e In"
+    ],
+    [
+      "BOE-A-2026-12038",
+      "title6",
+      "art-28",
+      "Artículo 28. Titulación."
     ]
   ],
   "glp": [
@@ -885,6 +1287,24 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title5",
       "art-32",
       "Artículo 32. Impuesto sobre Hidrocarburos."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-48-bis",
+      "Artículo 48 bis. Reducción de la valoración de los rend"
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title13",
+      "art-156",
+      "Artículo 156. Objeto, ámbito de aplicación y régimen ju"
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title17",
+      "art-188",
+      "Artículo 188. Previsiones relativas a la actualización "
     ]
   ],
   "globos": [
@@ -909,6 +1329,14 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title2",
       "art-14",
       "Artículo 14. Ordenación y principios pedagógicos."
+    ]
+  ],
+  "gloton": [
+    [
+      "BOE-A-1992-28925",
+      "title10",
+      "art-59",
+      "Artículo 59. Requisitos de aplicación."
     ]
   ]
 };

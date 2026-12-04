@@ -67,6 +67,36 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-35",
       "Artículo 35. El Departamento de Inspección y Control de"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title17",
+      "art-306",
+      "Artículo 306. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title17",
+      "art-307",
+      "Artículo 307. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title17",
+      "art-308",
+      "Artículo 308. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
+      "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title3",
+      "art-25",
+      "Artículo 25. Atribuciones de los inspectores."
     ]
   ],
   "psicologicos": [
@@ -131,6 +161,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-26",
       "Artículo 26. Prevención en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
+      "Artículo segundo. Modificación de la Ley de Enjuiciamie"
     ]
   ],
   "psiquiatricos": [
@@ -219,6 +255,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios generales."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title7",
+      "art-59-bis",
+      "Artículo 59 bis. Definiciones."
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title5",
+      "art-53",
+      "Artículo 53. Reducciones por aportaciones y contribucio"
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title4",
+      "art-34",
+      "Artículo 34. Obligaciones específicas del personal aero"
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title5",
+      "art-48-bis",
+      "Artículo 48 bis. Infracciones en relación con control d"
     ]
   ],
   "psicologos": [
@@ -307,6 +367,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-12",
       "Artículo 12. Derecho a la atención integral."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones relativas al régimen de los co"
     ]
   ],
   "psiquico": [
@@ -357,6 +423,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-32",
+      "Artículo 32. Salud laboral."
+    ],
+    [
+      "BOE-A-2021-4628",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "psiquicamente": [
@@ -479,6 +557,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-17",
       "Artículo 17. Deducciones."
+    ],
+    [
+      "BOE-A-1980-15955",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title2",
+      "art-7",
+      "Artículo 7. Rentas exentas."
+    ],
+    [
+      "BOE-A-2021-4628",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "psicotecnicas": [
@@ -533,6 +629,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title9",
       "art-157",
       "Artículo 157. Recursos para la mejora de los aprendizaj"
+    ],
+    [
+      "BOE-A-2026-12038",
+      "title9",
+      "art-40",
+      "Artículo 40. Tutoría y orientación."
     ]
   ],
   "psicofisica": [
@@ -553,6 +655,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-69",
       "Artículo 69. Régimen aplicable al personal ferroviario."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title5",
+      "art-48-bis",
+      "Artículo 48 bis. Infracciones en relación con control d"
     ]
   ],
   "psicofisicas": [
@@ -647,6 +755,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-69",
       "Artículo 69. Régimen aplicable al personal ferroviario."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title4",
+      "art-34",
+      "Artículo 34. Obligaciones específicas del personal aero"
     ]
   ],
   "psicotropicos": [

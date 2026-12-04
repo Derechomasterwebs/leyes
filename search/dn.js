@@ -22,5 +22,13 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "art-15",
       "Artículo 15. Dirección General de Servicios."
     ]
+  ],
+  "dns": [
+    [
+      "BOE-A-2023-15135",
+      "title8",
+      "art-131",
+      "Artículo 131. Ámbito de aplicación."
+    ]
   ]
 };

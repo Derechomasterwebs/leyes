@@ -32,5 +32,13 @@ window.BOE_SEARCH_SHARDS["ls"] = {
       "art-22",
       "Artículo 22. Estimación del precio de mercado y ajuste "
     ]
+  ],
+  "lss": [
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-cuarenta-y-nueve",
+      "Artículo cuarenta y nueve."
+    ]
   ]
 };

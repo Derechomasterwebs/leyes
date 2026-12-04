@@ -49,6 +49,18 @@ window.BOE_SEARCH_SHARDS["oz"] = {
       "title5",
       "art-17",
       "Artículo 17. Recuperación de gases contenidos en espuma"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title6",
+      "art-63",
+      "Artículo 63. Recepción de desechos y residuos procedent"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title8",
+      "art-132",
+      "Artículo 132. Régimen de prestación."
     ]
   ]
 };

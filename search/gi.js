@@ -51,6 +51,54 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-54",
       "Artículo 54. Período de pago de los contratos de sumini"
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title1",
+      "art-2",
+      "Artículo 2. Sujetos obligados."
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title1",
+      "art-8",
+      "Artículo 8. Reforma del régimen jurídico de las Cajas d"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title2",
+      "art-8",
+      "Artículo 8. Documentos contables y complementarios."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title4",
+      "art-112",
+      "Artículo 112. Autorización general de determinados acto"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-76",
+      "Artículo 76. Obligados a retener o ingresar a cuenta."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-91",
+      "Artículo 91. Concepto y clasificación de activos financ"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-92",
+      "Artículo 92. Requisitos fiscales para la transmisión, r"
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title4",
+      "art-25",
+      "Artículo 25. Rendimientos íntegros del capital mobiliar"
     ]
   ],
   "girar": [
@@ -77,6 +125,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title6",
       "art-87",
       "Artículo 87. Otras causas de la suspensión del suminist"
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title14",
+      "art-52",
+      "Artículo 52. Liquidación provisional."
     ]
   ],
   "giros": [
@@ -91,6 +145,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title5",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title8",
+      "art-91",
+      "Artículo 91. Contratos relativos a valores, instrumento"
     ]
   ],
   "gitana": [
@@ -223,6 +283,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title6",
       "art-87",
       "Artículo 87. Otras causas de la suspensión del suminist"
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ciento-dos",
+      "Artículo ciento dos."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-veintinueve",
+      "Artículo ciento veintinueve."
     ]
   ],
   "gimnasio": [
@@ -367,6 +439,60 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title4",
       "art-30",
       "Artículo 30. Políticas públicas y protocolos."
+    ]
+  ],
+  "ginetas": [
+    [
+      "BOE-A-1992-28925",
+      "title10",
+      "art-59",
+      "Artículo 59. Requisitos de aplicación."
+    ]
+  ],
+  "giradas": [
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-91",
+      "Artículo 91. Concepto y clasificación de activos financ"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title7",
+      "art-98",
+      "Artículo 98. Caducidad."
+    ]
+  ],
+  "girona": [
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-75",
+      "Artículo 75. Importes."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-78",
+      "Artículo 78. Importes."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-83",
+      "Artículo 83. Importe."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-87",
+      "Artículo 87. Importe."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-89",
+      "Artículo 89. Importe."
     ]
   ]
 };

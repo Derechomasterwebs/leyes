@@ -3151,6 +3151,210 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title6",
       "art-36",
       "Artículo 36. Procedimiento para la aplicación de la cor"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones relativas al régimen de los co"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-37",
+      "Artículo 37. Contratos de crédito en forma de posibilid"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title3",
+      "art-38",
+      "Artículo 38. Descubierto tácito."
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title2",
+      "art-19",
+      "Artículo 19. Principio general y prácticas comerciales."
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title2",
+      "art-14",
+      "Artículo 14. Cuotas participativas."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title8",
+      "art-376",
+      "Artículo 376. Mayorías necesarias para la aceptación de"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title8",
+      "art-397",
+      "Artículo 397. Extensión del convenio a los créditos pri"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title27",
+      "art-749",
+      "Artículo 749. Obligaciones de cooperación."
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title3",
+      "art-14",
+      "Artículo 14. Infracciones."
+    ],
+    [
+      "BOE-A-2022-22127",
+      "title4",
+      "art-24",
+      "Artículo 24. Régimen sancionador en determinados ámbito"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-31",
+      "Artículo 31. Entidades en régimen de atribución."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-39",
+      "Artículo 39. Entidades en régimen de atribución."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title6",
+      "art-60",
+      "Artículo 60. Procedimiento para la práctica de la deduc"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title7",
+      "art-63",
+      "Artículo 63. Fraccionamiento en los supuestos de fallec"
+    ],
+    [
+      "BOE-A-1996-28535",
+      "title1",
+      "art-7",
+      "Artículo 7. Alcance del importe de los depósitos garant"
+    ],
+    [
+      "BOE-A-1996-28535",
+      "title1",
+      "art-7-bis",
+      "Artículo 7 bis. Alcance del importe de los valores gara"
+    ],
+    [
+      "BOE-A-2001-15221",
+      "title2",
+      "art-6",
+      "Artículo 6. Importe garantizado y límite cuantitativo d"
+    ],
+    [
+      "BOE-A-2001-15221",
+      "title3",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title4",
+      "art-20",
+      "Artículo 20. Reducción por obtención de rendimientos de"
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title4",
+      "art-32",
+      "Artículo 32. Reducciones."
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title6",
+      "art-61",
+      "Artículo 61. Normas comunes para la aplicación del míni"
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title9",
+      "art-81-bis",
+      "Artículo 81 bis. Deducciones por familia numerosa o per"
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title11",
+      "art-89",
+      "Artículo 89. Cálculo de la renta atribuible y pagos a c"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title7",
+      "art-67",
+      "Artículo 67. Operaciones vinculadas."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title5",
+      "art-57",
+      "Artículo 57. La Sociedad de Bolsas."
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title5",
+      "art-10",
+      "Artículo 10. Ajustes para determinar las ganancias o pé"
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title8",
+      "art-26",
+      "Artículo 26. Atribución del impuesto complementario pri"
+    ],
+    [
+      "BOE-A-2003-23101",
+      "title9",
+      "art-42",
+      "Artículo 42. Retribuciones básicas."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-noventa-y-cinco",
+      "Artículo noventa y cinco."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title5",
+      "articulo-ciento-sesenta-y-tres",
+      "Artículo ciento sesenta y tres."
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
+      "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2026-12038",
+      "title5",
+      "art-24",
+      "Artículo 24. Evaluación y calificación."
+    ],
+    [
+      "BOE-A-2022-23044",
+      "title2",
+      "art-15",
+      "Artículo 15. Regularización de la capacidad de los buqu"
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-75",
+      "Artículo 75. Importes."
     ]
   ],
   "iglesias": [
@@ -3213,6 +3417,36 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-8",
       "Artículo 8. Vocales de la Comisión."
+    ],
+    [
+      "BOE-A-1980-15955",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-1980-15955",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
+    ],
+    [
+      "BOE-A-1980-15955",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
+    ],
+    [
+      "BOE-A-1980-15955",
+      "title1",
+      "articulo-septimo",
+      "Artículo séptimo."
+    ],
+    [
+      "BOE-A-1980-15955",
+      "title1",
+      "articulo-octavo",
+      "Artículo octavo."
     ]
   ],
   "iguale": [
@@ -3239,6 +3473,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-17",
       "Artículo 17. Retribución a la operación de la instalaci"
+    ],
+    [
+      "BOE-A-2001-15221",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title17",
+      "art-188",
+      "Artículo 188. Previsiones relativas a la actualización "
     ]
   ],
   "igualitario": [
@@ -3315,6 +3561,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title1",
+      "art-8",
+      "Artículo 8. Reforma del régimen jurídico de las Cajas d"
     ]
   ],
   "ignorancia": [
@@ -3355,6 +3607,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-30",
       "Artículo 30. Principios."
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title3",
+      "art-32",
+      "Artículo 32. Terminales de transporte, talleres de mate"
     ]
   ],
   "igc": [
@@ -3407,6 +3665,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title14",
       "art-498",
       "Artículo 498. Comunicación de la existencia del proceso"
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
+      "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
+      "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
     ]
   ],
   "iguala": [
@@ -3421,6 +3691,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title19",
       "art-666",
       "Artículo 666. Valoración de inmuebles para su subasta."
+    ],
+    [
+      "BOE-A-2011-10970",
+      "title5",
+      "art-32",
+      "Artículo 32. Cálculo de la tasa anual equivalente."
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
+      "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
     ]
   ],
   "ignorarlas": [
@@ -3437,6 +3719,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title15",
       "art-510",
       "Artículo 510. Motivos."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title25",
+      "art-737",
+      "Artículo 737. Pago al concursado en el extranjero."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title26",
+      "art-747",
+      "Artículo 747. Cumplimiento a favor del deudor."
     ]
   ],
   "ignorase": [
@@ -3445,6 +3739,24 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title20",
       "art-701",
       "Artículo 701. Entrega de cosa mueble determinada."
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title25",
+      "art-737",
+      "Artículo 737. Pago al concursado en el extranjero."
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
+      "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
+      "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
     ]
   ],
   "ignore": [
@@ -3453,6 +3765,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title23",
       "art-783",
       "Artículo 783. Convocatoria de Junta para designar conta"
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimo-modificacion-de-la-ley-de-procedimiento-labo",
+      "Artículo décimo. Modificación de la Ley de Procedimient"
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
+      "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
     ]
   ],
   "ignorarse": [
@@ -3467,6 +3791,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title23",
       "art-796",
       "Artículo 796. Cesación de la intervención judicial de l"
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
+      "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
     ]
   ],
   "igualar": [
@@ -3489,6 +3819,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-34",
       "Artículo 34. Contratos de la Administración General del"
+    ],
+    [
+      "BOE-A-1996-28535",
+      "title1",
+      "art-3",
+      "Artículo 3. Patrimonio del Fondo de Garantía de Depósit"
     ]
   ],
   "igd": [
@@ -3537,6 +3873,64 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-23",
       "Artículo 23. De la prevención."
+    ]
+  ],
+  "igps": [
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-51",
+      "Artículo 51. Controles cruzados de coherencia entre la "
+    ]
+  ],
+  "ign": [
+    [
+      "BOE-A-2022-23047",
+      "title4",
+      "art-132",
+      "Artículo 132. Resolución de pago."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title4",
+      "art-134",
+      "Artículo 134. Gestión del SIGPAC."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title4",
+      "art-137",
+      "Artículo 137. Colaboración entre Administraciones Públi"
+    ]
+  ],
+  "ignorando": [
+    [
+      "BOE-A-2020-4859",
+      "title26",
+      "art-747",
+      "Artículo 747. Cumplimiento a favor del deudor."
+    ]
+  ],
+  "ignorare": [
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
+      "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ]
+  ],
+  "ignoradas": [
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
+      "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-hipotecaria-de-8-de-",
+      "Artículo tercero. Modificación de la Ley Hipotecaria de"
     ]
   ]
 };

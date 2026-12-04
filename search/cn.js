@@ -49,6 +49,30 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title7",
       "art-26",
       "Artículo 26. Caducidad de los permisos de acceso y de c"
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-36",
+      "Artículo 36. Control de las actividades excluidas."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-37",
+      "Artículo 37. Control de la afiliación a la Seguridad So"
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title13",
+      "art-156",
+      "Artículo 156. Objeto, ámbito de aplicación y régimen ju"
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title15",
+      "art-176",
+      "Artículo 176. Prórroga de las medidas extraordinarias d"
     ]
   ],
   "cnig": [
@@ -83,6 +107,726 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title8",
       "art-84",
       "Artículo 84. Ámbito de la supervisión, inspección y san"
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title5",
+      "art-47",
+      "Artículo 47. Autorización de las plataformas de financi"
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title5",
+      "art-48",
+      "Artículo 48. Registro."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title5",
+      "art-49",
+      "Artículo 49. Autoridad nacional competente."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title5",
+      "art-50",
+      "Artículo 50. Colaboración con otras autoridades compete"
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title5",
+      "art-55",
+      "Artículo 55. Régimen jurídico de las plataformas de fin"
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title5",
+      "art-56",
+      "Artículo 56. Agrupación de inversores."
+    ],
+    [
+      "BOE-A-2024-8194",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Economía y Apoyo a "
+    ],
+    [
+      "BOE-A-2001-15221",
+      "title2",
+      "art-3",
+      "Artículo 3. Entidades adheridas."
+    ],
+    [
+      "BOE-A-2001-15221",
+      "title2",
+      "art-4",
+      "Artículo 4. Ámbito territorial y cobertura garantizada."
+    ],
+    [
+      "BOE-A-2001-15221",
+      "title2",
+      "art-5",
+      "Artículo 5. Declaración de incumplimiento y derechos de"
+    ],
+    [
+      "BOE-A-2001-15221",
+      "title2",
+      "art-6",
+      "Artículo 6. Importe garantizado y límite cuantitativo d"
+    ],
+    [
+      "BOE-A-2001-15221",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen económico."
+    ],
+    [
+      "BOE-A-2001-15221",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen de adhesión."
+    ],
+    [
+      "BOE-A-2001-15221",
+      "title2",
+      "art-10",
+      "Artículo 10. Aportaciones de nuevas entidades adheridas"
+    ],
+    [
+      "BOE-A-2001-15221",
+      "title2",
+      "art-11",
+      "Artículo 11. Financiaciones."
+    ],
+    [
+      "BOE-A-2001-15221",
+      "title2",
+      "art-12",
+      "Artículo 12. Baja y exclusión del fondo."
+    ],
+    [
+      "BOE-A-2001-15221",
+      "title2",
+      "art-13",
+      "Artículo 13. Plazo para satisfacer los derechos de los "
+    ],
+    [
+      "BOE-A-2001-15221",
+      "title2",
+      "art-14",
+      "Artículo 14. Información a los inversores."
+    ],
+    [
+      "BOE-A-2001-15221",
+      "title2",
+      "art-16",
+      "Artículo 16. Estatutos sociales."
+    ],
+    [
+      "BOE-A-2001-15221",
+      "title2",
+      "art-18",
+      "Artículo 18. Modificaciones en el capital social."
+    ],
+    [
+      "BOE-A-2001-15221",
+      "title2",
+      "art-19",
+      "Artículo 19. Régimen económico."
+    ],
+    [
+      "BOE-A-2001-15221",
+      "title2",
+      "art-20",
+      "Artículo 20. Funciones."
+    ],
+    [
+      "BOE-A-2001-15221",
+      "title2",
+      "art-21",
+      "Artículo 21. Consejo de Administración y Director gener"
+    ],
+    [
+      "BOE-A-2001-15221",
+      "title2",
+      "art-22",
+      "Artículo 22. Supervisión de la sociedad gestora."
+    ],
+    [
+      "BOE-A-2014-6726",
+      "title1",
+      "art-6-bis",
+      "Artículo 6 bis. Autorización de las empresas a que se r"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title1",
+      "art-2-bis",
+      "Artículo 2 bis. Precomercialización en el ámbito de la "
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title2",
+      "art-7",
+      "Artículo 7. Participación."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title3",
+      "art-10",
+      "Artículo 10. Autorización y registro."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title3",
+      "art-11",
+      "Artículo 11. Requisitos de acceso y ejercicio de la act"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title3",
+      "art-12",
+      "Artículo 12. Modificación de proyectos constitutivos, e"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title3",
+      "art-13",
+      "Artículo 13. Revocación y suspensión de la autorización"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title3",
+      "art-13-bis",
+      "Artículo 13 bis. Comunicación de la revocación a otras "
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title3",
+      "art-14",
+      "Artículo 14. Reserva de actividad y denominación."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title3",
+      "art-15",
+      "Artículo 15. Comercialización en España de las acciones"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title3",
+      "art-15-quinquies",
+      "Artículo 15 quinquies. Comercialización en España a inv"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title3",
+      "art-16",
+      "Artículo 16. Comercialización de las acciones y partici"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title3",
+      "art-16-bis",
+      "Artículo 16 bis. Notificación del cese de la comerciali"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title3",
+      "art-16-ter",
+      "Artículo 16 ter. Comercialización en el ámbito de la Un"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title3",
+      "art-16-quinquies",
+      "Artículo 16 quinquies. Notificación del cese de la come"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title3",
+      "art-17",
+      "Artículo 17. Documentos informativos."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title3",
+      "art-19",
+      "Artículo 19. Hechos relevantes."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title3",
+      "art-20",
+      "Artículo 20. Normas contables."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title3",
+      "art-24",
+      "Artículo 24. Disolución y liquidación."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title3",
+      "art-25",
+      "Artículo 25. Transformación."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title3",
+      "art-26",
+      "Artículo 26. Fusión."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title3",
+      "art-28",
+      "Artículo 28. Traspaso de participaciones o acciones."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title4",
+      "art-30",
+      "Artículo 30. Activos aptos para la inversión, reglas so"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title4",
+      "art-38",
+      "Artículo 38. Fondos de inversión inmobiliaria."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title4",
+      "art-39",
+      "Artículo 39. Otras IIC no financieras."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title5",
+      "art-40",
+      "Artículo 40. Concepto, objeto social y reserva de activ"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title5",
+      "art-41",
+      "Artículo 41. Autorización y registro."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title5",
+      "art-43",
+      "Artículo 43. Requisitos de acceso a la actividad."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title5",
+      "art-44",
+      "Artículo 44. Modificación de estatutos."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title5",
+      "art-45",
+      "Artículo 45. Participaciones significativas."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title5",
+      "art-46",
+      "Artículo 46. Obligaciones y responsabilidad."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title5",
+      "art-49",
+      "Artículo 49. Causas de la revocación."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title5",
+      "art-51",
+      "Artículo 51. Suspensión."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title5",
+      "art-53",
+      "Artículo 53. Sustitución."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title5",
+      "art-54",
+      "Artículo 54. Actuación transfronteriza de las sociedade"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title5",
+      "art-54-bis",
+      "Artículo 54 bis. Condiciones para la gestión transfront"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title5",
+      "art-55",
+      "Artículo 55. Sociedades gestoras autorizadas por la Dir"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title6",
+      "art-59",
+      "Artículo 59. Autorización."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title6",
+      "art-61",
+      "Artículo 61. Sustitución."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title6",
+      "art-63",
+      "Artículo 63. Suspensión."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title7",
+      "art-68",
+      "Artículo 68. Separación del depositario."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title7",
+      "art-70-bis",
+      "Artículo 70 bis. Suspensión de la emisión, reembolso o "
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title7",
+      "art-71",
+      "Artículo 71. Supervisión de entidades de otros Estados "
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title7",
+      "art-71-ter",
+      "Artículo 71 ter. Cooperación transfronteriza entre auto"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title7",
+      "art-71-quater",
+      "Artículo 71 quáter. Divulgación de la información."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title7",
+      "art-71-quinquies",
+      "Artículo 71 quinquies. Intercambio de información y sec"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title7",
+      "art-72",
+      "Artículo 72. Causas de intervención o sustitución."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title7",
+      "art-75",
+      "Artículo 75. Efectos de la sustitución."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title7",
+      "art-76",
+      "Artículo 76. Intervención pública en la disolución de u"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title7",
+      "art-86-bis",
+      "Artículo 86 bis. Comunicación de la imposición de sanci"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title7",
+      "art-92",
+      "Artículo 92. Órganos competentes."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title2",
+      "art-26",
+      "Artículo 26. Definición y régimen jurídico."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title2",
+      "art-40-bis",
+      "Artículo 40 bis. Régimen jurídico de los fondos de inve"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-48",
+      "Artículo 48. Requisitos de la autorización."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-58",
+      "Artículo 58. Registro."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-68",
+      "Artículo 68. Obligaciones de información a los inversor"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title4",
+      "art-75-bis",
+      "Artículo 75 bis. Precomercialización de ECR y EICC gest"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title4",
+      "art-77",
+      "Artículo 77. Comercialización en España a inversores pr"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title4",
+      "art-78",
+      "Artículo 78. Comercialización en España a inversores pr"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title4",
+      "art-79",
+      "Artículo 79. Comercialización en España a inversores no"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title4",
+      "art-80",
+      "Artículo 80. Comercialización de ECR y EICC gestionadas"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title4",
+      "art-80-bis",
+      "Artículo 80 bis. Notificación del cese de la comerciali"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title4",
+      "art-81",
+      "Artículo 81. Condiciones para la gestión transfronteriz"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title5",
+      "art-85",
+      "Artículo 85. Ámbito."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y contenido."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title4",
+      "art-35",
+      "Artículo 35. Obligaciones relativas a la colocación de "
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title4",
+      "art-36",
+      "Artículo 36. Requisitos de información para la admisión"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title4",
+      "art-39",
+      "Artículo 39. Responsabilidad en la aprobación del folle"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title5",
+      "art-85",
+      "Artículo 85. Límites a las posiciones y controles de la"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title5",
+      "art-86",
+      "Artículo 86. Comunicación de las posiciones en derivado"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title6",
+      "art-144",
+      "Artículo 144. Reserva de actividad y denominación."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title6",
+      "art-145",
+      "Artículo 145. Otras entidades autorizadas a prestar ser"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title6",
+      "art-147",
+      "Artículo 147. Inscripción en el registro de agentes."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title6",
+      "art-149",
+      "Artículo 149. Autorización."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title6",
+      "art-151",
+      "Artículo 151. Autorización de empresas de servicios y a"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title6",
+      "art-153",
+      "Artículo 153. Requisitos específicos para la autorizaci"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title6",
+      "art-155",
+      "Artículo 155. Denegación de la autorización."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title6",
+      "art-156",
+      "Artículo 156. Modificaciones estatutarias."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title6",
+      "art-158",
+      "Artículo 158. Nombramiento de nuevos cargos de administ"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title6",
+      "art-160",
+      "Artículo 160. Revocación de la autorización."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title6",
+      "art-161",
+      "Artículo 161. Procedimiento de revocación de la autoriz"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title6",
+      "art-165",
+      "Artículo 165. Sucursales y agentes vinculados de empres"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title6",
+      "art-166",
+      "Artículo 166. Libre prestación de servicios por empresa"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title6",
+      "art-167",
+      "Artículo 167. Sucursales en España de empresas de servi"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title6",
+      "art-168",
+      "Artículo 168. Supervisión de sucursales en España de em"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title6",
+      "art-169",
+      "Artículo 169. Libre prestación de servicios en España p"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title6",
+      "art-170",
+      "Artículo 170. Medidas preventivas."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title6",
+      "art-171",
+      "Artículo 171. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title6",
+      "art-172",
+      "Artículo 172. Actuación transfronteriza de las empresas"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title6",
+      "art-173",
+      "Artículo 173. Actuación transfronteriza en España de em"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title6",
+      "art-175",
+      "Artículo 175. Deber de notificación."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title6",
+      "art-176",
+      "Artículo 176. Evaluación de la adquisición propuesta."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title6",
+      "art-177",
+      "Artículo 177. Colaboración entre autoridades supervisor"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title6",
+      "art-182",
+      "Artículo 182. Sistemas de gobierno corporativo."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title6",
+      "art-184-bis",
+      "Artículo 184 bis. Política de idoneidad para la selecci"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title6",
+      "art-185",
+      "Artículo 185. Selección y evaluación de cargos."
     ]
   ],
   "cns": [
@@ -117,6 +861,28 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title6",
       "art-109",
       "Artículo 109. Infracciones muy graves."
+    ]
+  ],
+  "cnmc": [
+    [
+      "BOE-A-2024-8194",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Economía y Apoyo a "
+    ],
+    [
+      "BOE-A-2026-23177",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión técnica de las redes de radiodifusi"
+    ]
+  ],
+  "cnvm": [
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-238",
+      "Artículo 238. Registros públicos en relación con los me"
     ]
   ]
 };

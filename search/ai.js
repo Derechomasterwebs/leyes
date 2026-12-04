@@ -49,6 +49,36 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title8",
       "art-31",
       "Artículo 31. Contratación pública."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title5",
+      "art-58",
+      "Artículo 58. Ampliación o modificación de puertos."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title9",
+      "art-156",
+      "Artículo 156. Autofinanciación del sistema portuario."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title9",
+      "art-159",
+      "Artículo 159. Fondo de Compensación Interportuario."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title9",
+      "art-245",
+      "Artículo 245. Bonificaciones de las tasas de actividad "
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title5",
+      "art-46",
+      "Artículo 46. Infracciones relativas al transporte de me"
     ]
   ],
   "aire": [
@@ -405,6 +435,60 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-8",
       "Artículo 8. Dirección General de Calidad y Evaluación A"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-95",
+      "Artículo 95. Importe de las retenciones sobre rendimien"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad de la ley."
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title3",
+      "art-22",
+      "Artículo 22. Instrumento de Planificación Estratégica E"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title3",
+      "art-35",
+      "Artículo 35. Uso y suministro de fuentes de energía alt"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title3",
+      "art-37",
+      "Artículo 37. Información sobre la emisión de gases de e"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title5",
+      "art-57",
+      "Artículo 57. Asignación de recursos del Fondo Estatal d"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title5",
+      "art-58",
+      "Artículo 58. Condición de beneficiario y requisitos que"
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title5",
+      "art-45-ter",
+      "Artículo 45 ter. Infracciones en relación con la utiliz"
     ]
   ],
   "aislado": [
@@ -575,6 +659,234 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title4",
       "art-18",
       "Artículo 18. Incentivo a la inversión por reducción del"
+    ],
+    [
+      "BOE-A-2010-6737",
+      "title8",
+      "art-52",
+      "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-10970",
+      "title7",
+      "art-34",
+      "Artículo 34. Infracciones y sanciones administrativas."
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title4",
+      "art-46",
+      "Artículo 46. Infracciones."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title1",
+      "art-4",
+      "Artículo 4. Supervisión y régimen sancionador."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-39",
+      "Artículo 39. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-40",
+      "Artículo 40. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title6",
+      "art-94",
+      "Artículo 94. Modificación de la Ley 24/1988, de 28 de j"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title5",
+      "art-84",
+      "Artículo 84. Carácter de normas de ordenación y discipl"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title5",
+      "art-87",
+      "Artículo 87. Infracciones."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title11",
+      "art-124",
+      "Artículo 124. Infracciones."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title11",
+      "art-126",
+      "Artículo 126. Infracciones."
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title11",
+      "art-128",
+      "Artículo 128. Infracciones."
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title1",
+      "art-1",
+      "Artículo 1. Integración de los sistemas de compensación"
+    ],
+    [
+      "BOE-A-2007-13411",
+      "title3",
+      "art-18",
+      "Artículo 18. Sanciones administrativas."
+    ],
+    [
+      "BOE-A-2014-6726",
+      "title4",
+      "art-92",
+      "Artículo 92. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-6726",
+      "title4",
+      "art-93",
+      "Artículo 93. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title7",
+      "art-80",
+      "Artículo 80. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title7",
+      "art-81",
+      "Artículo 81. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title5",
+      "art-93",
+      "Artículo 93. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title5",
+      "art-94",
+      "Artículo 94. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title5",
+      "art-95",
+      "Artículo 95. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-278",
+      "Artículo 278. Infracciones por incumplimiento de la res"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-279",
+      "Artículo 279. Infracciones por incumplimiento de las ob"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-281",
+      "Artículo 281. Infracciones relativas a los sistemas de "
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-282",
+      "Artículo 282. Infracciones por incumplimiento de las ob"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-283",
+      "Artículo 283. Infracciones por incumplimiento de medida"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-284",
+      "Artículo 284. Infracciones por incumplimiento de la obl"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-287",
+      "Artículo 287. Infracciones por incumplimientos del Regl"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-288",
+      "Artículo 288. Infracciones por incumplimientos del Regl"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-289",
+      "Artículo 289. Infracciones relativas a las agencias de "
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-289-bis",
+      "Artículo 289 bis. Infracciones por incumplimientos del "
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-289-ter",
+      "Artículo 289 ter. Infracciones por incumplimientos del "
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-291",
+      "Artículo 291. Infracciones por incumplimiento de la res"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-294",
+      "Artículo 294. Infracciones relativas a los sistemas de "
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-295",
+      "Artículo 295. Infracciones por incumplimiento de las ob"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-296",
+      "Artículo 296. Infracciones por incumplimiento de medida"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-298",
+      "Artículo 298. Infracciones por incumplimientos de Regla"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-299",
+      "Artículo 299. Infracciones relativas a las agencias de "
     ]
   ],
   "aisladamente": [
@@ -607,6 +919,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-32",
+      "Artículo 32. Ámbito de aplicación del método de estimac"
     ]
   ],
   "aislada": [
@@ -723,6 +1041,78 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title6",
+      "art-94",
+      "Artículo 94. Modificación de la Ley 24/1988, de 28 de j"
+    ],
+    [
+      "BOE-A-2026-24702",
+      "title2",
+      "art-19",
+      "Artículo 19. Normas de actuación de los prestamistas de"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title8",
+      "art-82",
+      "Artículo 82. Concepto de cláusulas abusivas."
+    ],
+    [
+      "BOE-A-2014-6726",
+      "title4",
+      "art-93",
+      "Artículo 93. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title5",
+      "art-93",
+      "Artículo 93. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-234",
+      "Artículo 234. Facultades de supervisión e inspección."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-284",
+      "Artículo 284. Infracciones por incumplimiento de la obl"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-286",
+      "Artículo 286. Infracciones por incumplimientos del Regl"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-289-bis",
+      "Artículo 289 bis. Infracciones por incumplimientos del "
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-289-ter",
+      "Artículo 289 ter. Infracciones por incumplimientos del "
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-298",
+      "Artículo 298. Infracciones por incumplimientos de Regla"
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ochenta-y-cinco",
+      "Artículo ochenta y cinco."
     ]
   ],
   "aisladas": [
@@ -755,6 +1145,30 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title7",
       "art-39",
       "Artículo 39. Autorización de instalaciones de distribuc"
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title5",
+      "art-58",
+      "Artículo 58. Deducción por rentas obtenidas en Ceuta y "
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-diecisiete",
+      "Artículo ciento diecisiete."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-treinta-y-cuatro",
+      "Artículo ciento treinta y cuatro."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-treinta-y-cinco",
+      "Artículo ciento treinta y cinco."
     ]
   ],
   "aislando": [
@@ -771,6 +1185,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title4",
       "art-31",
       "Artículo 31"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title5",
+      "art-43",
+      "Artículo 43. Definición."
     ]
   ],
   "aislados": [
@@ -893,6 +1313,24 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title4",
       "art-18",
       "Artículo 18. Incentivo a la inversión por reducción del"
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-diecinueve",
+      "Artículo diecinueve."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ochenta-y-cinco",
+      "Artículo ochenta y cinco."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-veinticinco",
+      "Artículo ciento veinticinco."
     ]
   ],
   "aires": [
@@ -953,6 +1391,14 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ]
+  ],
+  "aislamientos": [
+    [
+      "BOE-A-2007-6820",
+      "title8",
+      "art-95",
+      "Artículo 95. Importe de las retenciones sobre rendimien"
     ]
   ]
 };

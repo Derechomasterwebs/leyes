@@ -8,5 +8,601 @@ window.BOE_SEARCH_SHARDS["sg"] = {
       "art-65-ter",
       "Artículo 65 ter. Operador del mercado organizado de gas"
     ]
+  ],
+  "sga": [
+    [
+      "BOE-A-2022-23047",
+      "title4",
+      "art-123",
+      "Artículo 123. Aplicaciones informáticas."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title4",
+      "art-124",
+      "Artículo 124. Sistema de gestión de ayudas."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title4",
+      "art-133",
+      "Artículo 133. Sistema de gestión de ayudas."
+    ]
+  ],
+  "sgft": [
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-28",
+      "Artículo 28. Reserva de actividad y denominación."
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title3",
+      "art-29",
+      "Artículo 29. Requisitos para ejercer la actividad."
+    ]
+  ],
+  "sgiic": [
+    [
+      "BOE-A-2026-24702",
+      "title1",
+      "art-92",
+      "Artículo 92. Exclusiones al ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title1",
+      "art-2-bis",
+      "Artículo 2 bis. Precomercialización en el ámbito de la "
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title3",
+      "art-11",
+      "Artículo 11. Requisitos de acceso y ejercicio de la act"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title3",
+      "art-16-bis",
+      "Artículo 16 bis. Notificación del cese de la comerciali"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title3",
+      "art-16-ter",
+      "Artículo 16 ter. Comercialización en el ámbito de la Un"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title3",
+      "art-16-quinquies",
+      "Artículo 16 quinquies. Notificación del cese de la come"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title5",
+      "art-40",
+      "Artículo 40. Concepto, objeto social y reserva de activ"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title5",
+      "art-41",
+      "Artículo 41. Autorización y registro."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title5",
+      "art-41-bis",
+      "Artículo 41 bis. Supuestos de exención."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title5",
+      "art-42",
+      "Artículo 42. Denegación de la autorización."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title5",
+      "art-43",
+      "Artículo 43. Requisitos de acceso a la actividad."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title5",
+      "art-46-bis",
+      "Artículo 46 bis. Información sobre las políticas de rem"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title5",
+      "art-47",
+      "Artículo 47. Auditoría de cuentas y otras condiciones d"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title5",
+      "art-47-bis",
+      "Artículo 47 bis. Obligaciones derivadas de la adquisici"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title5",
+      "art-49",
+      "Artículo 49. Causas de la revocación."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title5",
+      "art-50",
+      "Artículo 50. Procedimiento de revocación."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title5",
+      "art-51",
+      "Artículo 51. Suspensión."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title5",
+      "art-53",
+      "Artículo 53. Sustitución."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title5",
+      "art-53-bis",
+      "Artículo 53 bis. Operaciones societarias."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title5",
+      "art-54",
+      "Artículo 54. Actuación transfronteriza de las sociedade"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title5",
+      "art-54-bis",
+      "Artículo 54 bis. Condiciones para la gestión transfront"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title5",
+      "art-56-bis",
+      "Artículo 56 bis. Condiciones aplicables a las SGIIC que"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title6",
+      "art-57",
+      "Artículo 57. Concepto."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title6",
+      "art-62-bis",
+      "Artículo 62 bis. Transferencia de responsabilidad de lo"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title7",
+      "art-65",
+      "Artículo 65. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title7",
+      "art-71-bis",
+      "Artículo 71 bis. Supervisión de IIC que comercializan t"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title7",
+      "art-71-septies",
+      "Artículo 71 septies. Supervisión de los límites al apal"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title7",
+      "art-72",
+      "Artículo 72. Causas de intervención o sustitución."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title7",
+      "art-76",
+      "Artículo 76. Intervención pública en la disolución de u"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title7",
+      "art-80",
+      "Artículo 80. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title7",
+      "art-81",
+      "Artículo 81. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title1",
+      "art-7",
+      "Artículo 7. Concepto de entidad financiera y de empresa"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title2",
+      "art-29",
+      "Artículo 29. Delegación de la gestión."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title2",
+      "art-35",
+      "Artículo 35. Administración."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-47",
+      "Artículo 47. Sociedades gestoras de Instituciones de In"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-65",
+      "Artículo 65. Delegación de funciones."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title5",
+      "art-84",
+      "Artículo 84. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title5",
+      "art-85",
+      "Artículo 85. Ámbito."
+    ]
+  ],
+  "sgeic": [
+    [
+      "BOE-A-2014-11714",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title1",
+      "art-6",
+      "Artículo 6. Entidades excluidas."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title1",
+      "art-7",
+      "Artículo 7. Concepto de entidad financiera y de empresa"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title2",
+      "art-8",
+      "Artículo 8. Constitución de entidades de capital-riesgo"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title2",
+      "art-11",
+      "Artículo 11. Reserva de denominación."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title2",
+      "art-26",
+      "Artículo 26. Definición y régimen jurídico."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title2",
+      "art-29",
+      "Artículo 29. Delegación de la gestión."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title2",
+      "art-35",
+      "Artículo 35. Administración."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-41",
+      "Artículo 41. Concepto y objeto social."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-42",
+      "Artículo 42. Requisitos de acceso a la actividad."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-43",
+      "Artículo 43. Servicios accesorios."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-44",
+      "Artículo 44. Actividades prohibidas."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-45",
+      "Artículo 45. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-46",
+      "Artículo 46. Resolución de la autorización."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-47",
+      "Artículo 47. Sociedades gestoras de Instituciones de In"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-48",
+      "Artículo 48. Requisitos de la autorización."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-49",
+      "Artículo 49. Consulta a la autoridad supervisora de otr"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-50",
+      "Artículo 50. Depositario."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-52",
+      "Artículo 52. Modificaciones de las condiciones de autor"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-53",
+      "Artículo 53. Revocación."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-56",
+      "Artículo 56. Suspensión."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-57",
+      "Artículo 57. Sustitución de gestoras."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-59",
+      "Artículo 59. Principios generales."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-60",
+      "Artículo 60. Políticas y procedimientos relacionados co"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-61",
+      "Artículo 61. Conflictos de interés."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-62",
+      "Artículo 62. Gestión del riesgo."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-63",
+      "Artículo 63. Gestión de la liquidez."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-64",
+      "Artículo 64. Valoración."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-65",
+      "Artículo 65. Delegación de funciones."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-66",
+      "Artículo 66. Subdelegación de funciones."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-67",
+      "Artículo 67. Obligaciones de información, de auditoría "
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-67-bis",
+      "Artículo 67 bis. Política de implicación."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-67-ter",
+      "Artículo 67 ter. Obligaciones de información de la SGEI"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-68",
+      "Artículo 68. Obligaciones de información a los inversor"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-69",
+      "Artículo 69. Obligaciones de información periódica a lo"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-70",
+      "Artículo 70. Obligaciones de información periódica a la"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-71",
+      "Artículo 71. Obligaciones de información derivadas de l"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-72",
+      "Artículo 72. Condiciones de acceso y de ejercicio de la"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-73",
+      "Artículo 73. Condiciones de acceso y de ejercicio de la"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-74",
+      "Artículo 74. Condiciones de acceso y de ejercicio de la"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-74-bis",
+      "Artículo 74 bis. Condiciones de acceso y de ejercicio d"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title4",
+      "art-75",
+      "Artículo 75. Límites a la comercialización de ECR y EIC"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title4",
+      "art-75-bis",
+      "Artículo 75 bis. Precomercialización de ECR y EICC gest"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title4",
+      "art-80",
+      "Artículo 80. Comercialización de ECR y EICC gestionadas"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title4",
+      "art-80-bis",
+      "Artículo 80 bis. Notificación del cese de la comerciali"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title4",
+      "art-81",
+      "Artículo 81. Condiciones para la gestión transfronteriz"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title4",
+      "art-83",
+      "Artículo 83. Condiciones aplicables a las SGEIC que ges"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title5",
+      "art-84",
+      "Artículo 84. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title5",
+      "art-85",
+      "Artículo 85. Ámbito."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title5",
+      "art-87",
+      "Artículo 87. Supervisión de los límites al apalancamien"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title5",
+      "art-92",
+      "Artículo 92. Procedimiento."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title5",
+      "art-93",
+      "Artículo 93. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title5",
+      "art-94",
+      "Artículo 94. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title5",
+      "art-102",
+      "Artículo 102. Medidas de intervención y sustitución."
+    ]
   ]
 };

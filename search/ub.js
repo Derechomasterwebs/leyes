@@ -253,6 +253,126 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-55",
       "Artículo 55. Régimen de autorización de instalaciones."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title1",
+      "art-6",
+      "Artículo 6. Intercambio de información sobre solicitude"
+    ],
+    [
+      "BOE-A-2015-4607",
+      "title6",
+      "art-94",
+      "Artículo 94. Modificación de la Ley 24/1988, de 28 de j"
+    ],
+    [
+      "BOE-A-2001-15221",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen de adhesión."
+    ],
+    [
+      "BOE-A-2014-6726",
+      "title2",
+      "art-45",
+      "Artículo 45. Colchón de capital anticíclico específico."
+    ],
+    [
+      "BOE-A-2014-6726",
+      "title2",
+      "art-47",
+      "Artículo 47. Colchón contra riesgos sistémicos."
+    ],
+    [
+      "BOE-A-2014-6726",
+      "title3",
+      "art-62",
+      "Artículo 62. Colaboración con las autoridades superviso"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title5",
+      "art-52",
+      "Artículo 52. Creación."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title6",
+      "art-171",
+      "Artículo 171. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title10",
+      "art-264",
+      "Artículo 264. Solicitudes de designación de sucursales "
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title3",
+      "art-9",
+      "Artículo 9. Naturaleza jurídica de los derechos de emis"
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title7",
+      "art-25",
+      "Artículo 25. Registro de la Unión Europea."
+    ],
+    [
+      "BOE-A-2026-22615",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-23101",
+      "title7",
+      "art-36",
+      "Artículo 36. Movilidad por razón del servicio."
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title2",
+      "art-2",
+      "Artículo 2. Puertos marítimos: Concepto."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title3",
+      "art-26",
+      "Artículo 26. Funciones."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title8",
+      "art-137",
+      "Artículo 137. Concepto y regulación."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title14",
+      "art-295",
+      "Artículo 295. Reglamento de Explotación y Policía."
+    ],
+    [
+      "BOE-A-2022-23044",
+      "title5",
+      "art-31",
+      "Artículo 31. Tramitación y resolución de los cambios de"
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title5",
+      "art-47-bis",
+      "Artículo 47 bis. Infracciones en materia de servidumbre"
     ]
   ],
   "ubique": [
@@ -345,6 +465,66 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-95",
       "Artículo 95. Solicitud de reconocimiento de utilidad pú"
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title2",
+      "art-21",
+      "Artículo 21. Solicitudes de modificación del Sistema de"
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title4",
+      "art-23",
+      "Artículo 23. Gastos deducibles y reducciones."
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitud de autorización de emisión."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title13",
+      "art-157",
+      "Artículo 157. Administración competente para la tramita"
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title19",
+      "art-201",
+      "Artículo 201. Administración competente para la tramita"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title3",
+      "art-25",
+      "Artículo 25. Planes de movilidad sostenible para grande"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title3",
+      "art-26",
+      "Artículo 26. Planes de movilidad sostenible al trabajo."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title2",
+      "art-4",
+      "Artículo 4. Puertos de interés general."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title3",
+      "art-35",
+      "Artículo 35. Impugnación y revisión de oficio de acuerd"
     ]
   ],
   "ubicados": [
@@ -593,6 +773,30 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-51",
       "Artículo 51. Lectura de los suministros."
+    ],
+    [
+      "BOE-A-2003-23101",
+      "title3",
+      "art-12",
+      "Artículo 12. Planificación de recursos humanos."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title3",
+      "art-24",
+      "Artículo 24. Denominación y naturaleza."
+    ],
+    [
+      "BOE-A-2022-23044",
+      "title5",
+      "art-31",
+      "Artículo 31. Tramitación y resolución de los cambios de"
+    ],
+    [
+      "BOE-A-2022-23044",
+      "title5",
+      "art-32",
+      "Artículo 32. Cambios de puerto base de buques auxiliare"
     ]
   ],
   "ubicacion": [
@@ -1045,6 +1249,102 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-91-bis",
       "Artículo 91 bis. Traslado y sustitución de instalacione"
+    ],
+    [
+      "BOE-A-2007-20555",
+      "title14",
+      "art-153",
+      "Artículo 153. Información precontractual."
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title11",
+      "art-62-ter",
+      "Artículo 62 ter. Contenido de los registros de proveedo"
+    ],
+    [
+      "BOE-A-2014-6726",
+      "title3",
+      "art-87",
+      "Artículo 87. Informe bancario anual."
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title6",
+      "art-192",
+      "Artículo 192. Informe anual de empresas de servicios de"
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title1",
+      "art-5",
+      "Artículo 5. Informe del órgano de administración."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title3",
+      "art-85",
+      "Artículo 85. Informe del órgano de administración."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title3",
+      "art-90",
+      "Artículo 90. Certificado previo a la modificación estru"
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title3",
+      "art-91",
+      "Artículo 91. Control de legalidad en caso de sospecha d"
+    ],
+    [
+      "BOE-A-2024-26694",
+      "title11",
+      "art-39",
+      "Artículo 39. Grupos multinacionales con múltiples entid"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title7",
+      "art-88",
+      "Artículo 88. Modificación de concesiones."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title7",
+      "art-89",
+      "Artículo 89. Revisión de concesiones."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title8",
+      "art-137",
+      "Artículo 137. Concepto y regulación."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title9",
+      "art-234",
+      "Artículo 234. Cuota íntegra."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title11",
+      "art-263",
+      "Artículo 263. Competencias del Ministerio de Fomento."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title16",
+      "art-304",
+      "Artículo 304. Hundimiento de buques."
     ]
   ],
   "ubicarse": [
@@ -1107,6 +1407,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-9",
       "Artículo 9. Equipos de medida básicos."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title7",
+      "art-72",
+      "Artículo 72. Usos y actividades permitidas en el domini"
     ]
   ],
   "ubicaciones": [
@@ -1121,6 +1427,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title8",
       "art-48",
       "Artículo 48. Servicios de recarga energética."
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title7",
+      "art-96",
+      "Artículo 96. Zonas de estacionamiento seguras y protegi"
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title3",
+      "art-25",
+      "Artículo 25. Atribuciones de los inspectores."
     ]
   ],
   "ubiquen": [
@@ -1267,6 +1585,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-68",
       "Artículo 68. Coordinación con planes urbanísticos."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-40",
+      "Artículo 40. Parcelas a disposición."
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title2",
+      "art-4",
+      "Artículo 4. Instalaciones sometidas a autorización de e"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title7",
+      "art-72",
+      "Artículo 72. Usos y actividades permitidas en el domini"
     ]
   ],
   "ubica": [
@@ -1323,6 +1659,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-48",
       "Artículo 48. Clases de Oficinas Consulares y organizaci"
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-50",
+      "Artículo 50. Controles cruzados de coherencia entre la "
     ]
   ],
   "ubicada": [
@@ -1409,6 +1751,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-71",
       "Artículo 71. Exención de obligación de acceso de tercer"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title6",
+      "art-173",
+      "Artículo 173. Actuación transfronteriza en España de em"
+    ],
+    [
+      "BOE-A-2026-22615",
+      "title2",
+      "art-5",
+      "Artículo 5. Restricciones al otorgamiento de apoyo fina"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title8",
+      "art-116",
+      "Artículo 116. Licencias de servicios portuarios en esta"
     ]
   ],
   "ubicarla": [
@@ -1425,6 +1785,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title5",
       "art-171",
       "Artículo 171. Turismo."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-40",
+      "Artículo 40. Parcelas a disposición."
     ]
   ],
   "ubicado": [
@@ -1529,6 +1895,48 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos de proximidad aplicables a las c"
+    ],
+    [
+      "BOE-A-1992-28925",
+      "title9",
+      "art-31",
+      "Artículo 31. Devoluciones a empresarios o profesionales"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title3",
+      "art-16-bis",
+      "Artículo 16 bis. Notificación del cese de la comerciali"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title3",
+      "art-16-quinquies",
+      "Artículo 16 quinquies. Notificación del cese de la come"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title9",
+      "art-241",
+      "Artículo 241. Pago de la tasa."
+    ],
+    [
+      "BOE-A-2022-23044",
+      "title5",
+      "art-30",
+      "Artículo 30. Requisitos para la autorización de cambio "
+    ],
+    [
+      "BOE-A-2022-23044",
+      "title5",
+      "art-32",
+      "Artículo 32. Cambios de puerto base de buques auxiliare"
+    ],
+    [
+      "BOE-A-2022-23044",
+      "title5",
+      "art-33",
+      "Artículo 33. Autorización específica para la utilizació"
     ]
   ],
   "ubicaran": [

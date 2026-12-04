@@ -22,5 +22,19 @@ window.BOE_SEARCH_SHARDS["cm"] = {
       "art-18",
       "Artículo 18. El Comité de Medicamentos de Uso Humano."
     ]
+  ],
+  "cmmv": [
+    [
+      "BOE-A-2003-20331",
+      "title3",
+      "art-16",
+      "Artículo 16. Comercialización de las acciones y partici"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title3",
+      "art-25",
+      "Artículo 25. Transformación."
+    ]
   ]
 };

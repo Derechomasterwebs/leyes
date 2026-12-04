@@ -2015,6 +2015,102 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-91",
       "Artículo 91. Régimen económico de las actividades inclu"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title6",
+      "art-287",
+      "Artículo 287. Subclasificación de los créditos privileg"
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title4",
+      "art-32",
+      "Artículo 32. Reducciones."
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title11",
+      "art-95-bis",
+      "Artículo 95 bis. Ganancias patrimoniales por cambio de "
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title2",
+      "art-19",
+      "Artículo 19. Adquisición de participaciones en empresas"
+    ],
+    [
+      "BOE-A-2015-11435",
+      "title5",
+      "art-85",
+      "Artículo 85. Límites a las posiciones y controles de la"
+    ],
+    [
+      "BOE-A-2005-3941",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title13",
+      "art-156",
+      "Artículo 156. Objeto, ámbito de aplicación y régimen ju"
+    ],
+    [
+      "BOE-A-2023-15135",
+      "title13",
+      "art-158",
+      "Artículo 158. Cumplimiento de la normativa de ayudas de"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title4",
+      "art-48",
+      "Artículo 48. Servicios de transporte público regular de"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title2",
+      "art-3",
+      "Artículo 3. Puertos comerciales."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ochenta-y-nueve",
+      "Artículo ochenta y nueve."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title4",
+      "articulo-ciento-diecisiete",
+      "Artículo ciento diecisiete."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title5",
+      "articulo-ciento-setenta",
+      "Artículo ciento setenta."
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimocuarto-modificacion-de-la-ley-29-1998-de-13-d",
+      "Artículo decimocuarto. Modificación de la Ley 29/1998, "
+    ],
+    [
+      "BOE-A-2009-17493",
+      "title1",
+      "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
+      "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
     ]
   ],
   "economica": [
@@ -5897,6 +5993,24 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-21",
       "Artículo 21. Contrato predoctoral."
+    ],
+    [
+      "BOE-A-2026-12038",
+      "title2",
+      "art-6",
+      "Artículo 6. Estructura de los títulos de las Enseñanzas"
+    ],
+    [
+      "BOE-A-2026-12038",
+      "title3",
+      "art-11",
+      "Artículo 11. Estructura básica de los módulos profesion"
+    ],
+    [
+      "BOE-A-2026-12038",
+      "title7",
+      "art-31",
+      "Artículo 31. Expediente académico."
     ]
   ],
   "ecologia": [
@@ -6081,6 +6195,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-17",
       "Artículo 17. Comisionado del Ciclo del Agua y Restaurac"
+    ],
+    [
+      "BOE-A-2022-23049",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones con respecto a la condicionali"
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title1",
+      "art-3",
+      "Artículo 3. De los principios generales de acción en sa"
     ]
   ],
   "economias": [
@@ -6095,6 +6221,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title8",
       "art-95",
       "Artículo 95. Cometido y fines."
+    ],
+    [
+      "BOE-A-2024-8194",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Análisis Económico."
+    ],
+    [
+      "BOE-A-2013-12888",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "eco": [
@@ -6115,6 +6253,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-6",
       "Artículo 6. Destino del superávit de las entidades loca"
+    ],
+    [
+      "BOE-A-2019-3814",
+      "title2",
+      "art-13",
+      "Artículo 13. Tasación de los bienes inmuebles."
+    ],
+    [
+      "BOE-A-2002-22807",
+      "title5",
+      "art-29",
+      "Artículo 29. Departamento de atención a la clientela y "
     ]
   ],
   "ecologicas": [
@@ -6227,6 +6377,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title6",
       "art-17",
       "Artículo 17. Adaptación al Cambio Climático."
+    ],
+    [
+      "BOE-A-2024-8194",
+      "title1",
+      "art-11",
+      "Artículo 11. La Dirección General de Política Comercial"
     ]
   ],
   "economatos": [
@@ -6241,6 +6397,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-60",
       "Artículo 60. Servicios declarados esenciales."
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title4",
+      "art-42",
+      "Artículo 42. Rentas en especie."
     ]
   ],
   "ecologicamente": [
@@ -6345,6 +6507,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-1",
       "Artículo 1. Organización general del Departamento."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title3",
+      "articulo-ochenta",
+      "Artículo ochenta."
     ]
   ],
   "economizando": [
@@ -6483,6 +6651,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-55",
       "Artículo 55. De los cuerpos que integran el servicio ex"
+    ],
+    [
+      "BOE-A-2020-4859",
+      "title3",
+      "art-61",
+      "Artículo 61. Requisitos para la inscripción."
     ]
   ],
   "ecosistemicos": [
@@ -6535,6 +6709,556 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-35",
       "Artículo 35. Actualización de las Tasas."
+    ]
+  ],
+  "ecorregimenes": [
+    [
+      "BOE-A-2022-23047",
+      "title1",
+      "art-5",
+      "Artículo 5. Doble financiación."
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-56",
+      "Artículo 56. Controles por monitorización."
+    ]
+  ],
+  "ecorregimen": [
+    [
+      "BOE-A-2022-23047",
+      "title1",
+      "art-5",
+      "Artículo 5. Doble financiación."
+    ]
+  ],
+  "economi": [
+    [
+      "BOE-A-2015-4607",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de información de los estable"
+    ]
+  ],
+  "ecuacion": [
+    [
+      "BOE-A-2002-22807",
+      "title5",
+      "art-41",
+      "Artículo 41. Modificación del régimen jurídico de las i"
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title3",
+      "art-26",
+      "Artículo 26. Fusión."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title2",
+      "art-28",
+      "Artículo 28. Transformación, fusión, escisión y demás o"
+    ]
+  ],
+  "ecofin": [
+    [
+      "BOE-A-2024-8194",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Financiación Internaci"
+    ],
+    [
+      "BOE-A-2024-8194",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Análisis Económico."
+    ]
+  ],
+  "ecosistema": [
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-43",
+      "Artículo 43. Entrega de acciones a trabajadores."
+    ],
+    [
+      "BOE-A-2007-6820",
+      "title9",
+      "art-119",
+      "Artículo 119. Comunicaciones a la Administración tribut"
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title2",
+      "art-14",
+      "Artículo 14. Imputación temporal."
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title4",
+      "art-42",
+      "Artículo 42. Rentas en especie."
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title7",
+      "art-68",
+      "Artículo 68. Deducciones."
+    ],
+    [
+      "BOE-A-2006-20764",
+      "title11",
+      "art-93",
+      "Artículo 93. Régimen fiscal especial aplicable a los tr"
+    ]
+  ],
+  "ecr": [
+    [
+      "BOE-A-2003-20331",
+      "title7",
+      "art-80",
+      "Artículo 80. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-20331",
+      "title7",
+      "art-85",
+      "Artículo 85. Sanciones por la comisión de infracciones "
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title1",
+      "art-3",
+      "Artículo 3. Entidades de capital-riesgo."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title1",
+      "art-6",
+      "Artículo 6. Entidades excluidas."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title2",
+      "art-8",
+      "Artículo 8. Constitución de entidades de capital-riesgo"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title2",
+      "art-9",
+      "Artículo 9. Actividad principal."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title2",
+      "art-10",
+      "Artículo 10. Actividades complementarias."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title2",
+      "art-13",
+      "Artículo 13. Coeficiente obligatorio de inversión de la"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title2",
+      "art-14",
+      "Artículo 14. Inversión en ECR."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title2",
+      "art-15",
+      "Artículo 15. Coeficiente de libre disposición."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title2",
+      "art-16",
+      "Artículo 16. Limitaciones de grupo y diversificación de"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title2",
+      "art-17",
+      "Artículo 17. Incumplimientos temporales de los límites "
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title2",
+      "art-18",
+      "Artículo 18. Activo computable y otros límites a las in"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title2",
+      "art-19",
+      "Artículo 19. Adquisición de participaciones en empresas"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title2",
+      "art-20",
+      "Artículo 20. Entidades de capital-riesgo-Pyme."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title2",
+      "art-21",
+      "Artículo 21. Coeficiente obligatorio de inversión de la"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title2",
+      "art-22",
+      "Artículo 22. Coeficiente de libre disposición de las EC"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title2",
+      "art-23",
+      "Artículo 23. Limitaciones de grupo y diversificación de"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title2",
+      "art-25",
+      "Artículo 25. Otros límites a las inversiones."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title2",
+      "art-26",
+      "Artículo 26. Definición y régimen jurídico."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-41",
+      "Artículo 41. Concepto y objeto social."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-42",
+      "Artículo 42. Requisitos de acceso a la actividad."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-43",
+      "Artículo 43. Servicios accesorios."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-45",
+      "Artículo 45. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-47",
+      "Artículo 47. Sociedades gestoras de Instituciones de In"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-48",
+      "Artículo 48. Requisitos de la autorización."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-50",
+      "Artículo 50. Depositario."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-53",
+      "Artículo 53. Revocación."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-57",
+      "Artículo 57. Sustitución de gestoras."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-59",
+      "Artículo 59. Principios generales."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-61",
+      "Artículo 61. Conflictos de interés."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-62",
+      "Artículo 62. Gestión del riesgo."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-63",
+      "Artículo 63. Gestión de la liquidez."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-64",
+      "Artículo 64. Valoración."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-65",
+      "Artículo 65. Delegación de funciones."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-66",
+      "Artículo 66. Subdelegación de funciones."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-67",
+      "Artículo 67. Obligaciones de información, de auditoría "
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-67-bis",
+      "Artículo 67 bis. Política de implicación."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-68",
+      "Artículo 68. Obligaciones de información a los inversor"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-69",
+      "Artículo 69. Obligaciones de información periódica a lo"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-70",
+      "Artículo 70. Obligaciones de información periódica a la"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-71",
+      "Artículo 71. Obligaciones de información derivadas de l"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title3",
+      "art-72",
+      "Artículo 72. Condiciones de acceso y de ejercicio de la"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title4",
+      "art-75",
+      "Artículo 75. Límites a la comercialización de ECR y EIC"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title4",
+      "art-75-bis",
+      "Artículo 75 bis. Precomercialización de ECR y EICC gest"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title4",
+      "art-75-ter",
+      "Artículo 75 ter. Servicios disponibles para los inverso"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title4",
+      "art-76",
+      "Artículo 76. Comercialización en España de ECR o EICC c"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title4",
+      "art-77",
+      "Artículo 77. Comercialización en España a inversores pr"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title4",
+      "art-78",
+      "Artículo 78. Comercialización en España a inversores pr"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title4",
+      "art-79",
+      "Artículo 79. Comercialización en España a inversores no"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title4",
+      "art-80",
+      "Artículo 80. Comercialización de ECR y EICC gestionadas"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title4",
+      "art-80-bis",
+      "Artículo 80 bis. Notificación del cese de la comerciali"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title4",
+      "art-81",
+      "Artículo 81. Condiciones para la gestión transfronteriz"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title4",
+      "art-82",
+      "Artículo 82. Condiciones para la gestión de ECR y EICC "
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title4",
+      "art-83",
+      "Artículo 83. Condiciones aplicables a las SGEIC que ges"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title5",
+      "art-84",
+      "Artículo 84. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title5",
+      "art-85",
+      "Artículo 85. Ámbito."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title5",
+      "art-87",
+      "Artículo 87. Supervisión de los límites al apalancamien"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title5",
+      "art-88",
+      "Artículo 88. Supervisión de gestoras autorizadas en otr"
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title5",
+      "art-93",
+      "Artículo 93. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title5",
+      "art-94",
+      "Artículo 94. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-11714",
+      "title5",
+      "art-96",
+      "Artículo 96. Sanciones por infracciones muy graves."
+    ]
+  ],
+  "ecp": [
+    [
+      "BOE-A-2026-12038",
+      "title2",
+      "art-5",
+      "Artículo 5. Ciclos formativos de Artes Plásticas y Dise"
+    ],
+    [
+      "BOE-A-2026-12038",
+      "title2",
+      "art-6",
+      "Artículo 6. Estructura de los títulos de las Enseñanzas"
+    ],
+    [
+      "BOE-A-2026-12038",
+      "title3",
+      "art-10",
+      "Artículo 10. Características y tipos de módulos profesi"
+    ],
+    [
+      "BOE-A-2026-12038",
+      "title3",
+      "art-11",
+      "Artículo 11. Estructura básica de los módulos profesion"
+    ],
+    [
+      "BOE-A-2026-12038",
+      "title3",
+      "art-18",
+      "Artículo 18. Competencias en materia de currículo."
+    ],
+    [
+      "BOE-A-2026-12038",
+      "title4",
+      "art-21",
+      "Artículo 21. Exenciones de la prueba específica de acce"
+    ],
+    [
+      "BOE-A-2026-12038",
+      "title6",
+      "art-28",
+      "Artículo 28. Titulación."
+    ],
+    [
+      "BOE-A-2026-12038",
+      "title6",
+      "art-29",
+      "Artículo 29. Efectos de los títulos."
+    ],
+    [
+      "BOE-A-2026-12038",
+      "title8",
+      "art-34",
+      "Artículo 34. Aspectos generales de la convalidación de "
+    ],
+    [
+      "BOE-A-2026-12038",
+      "title8",
+      "art-38",
+      "Artículo 38. Convalidación de módulos profesionales por"
+    ],
+    [
+      "BOE-A-2026-12038",
+      "title8",
+      "art-39",
+      "Artículo 39. Exención de módulos profesionales y de la "
     ]
   ]
 };

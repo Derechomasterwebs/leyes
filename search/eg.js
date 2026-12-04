@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["eg"] = {
       "art-18",
       "Artículo 18. Incentivo a la inversión por reducción del"
     ]
+  ],
+  "egmont": [
+    [
+      "BOE-A-2010-6737",
+      "title7",
+      "art-48-bis",
+      "Artículo 48 bis. Cooperación internacional."
+    ]
   ]
 };

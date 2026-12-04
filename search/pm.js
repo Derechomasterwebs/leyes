@@ -56,5 +56,29 @@ window.BOE_SEARCH_SHARDS["pm"] = {
       "art-22",
       "Artículo 22. Estimación del precio de mercado y ajuste "
     ]
+  ],
+  "pms": [
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-43",
+      "Artículo 43. Declaración completa de superficies."
+    ]
+  ],
+  "pmrs": [
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-68",
+      "Artículo 68. Ingresos de «Aena Aeropuertos, S.A.»"
+    ]
+  ],
+  "pmr": [
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-78",
+      "Artículo 78. Importes."
+    ]
   ]
 };

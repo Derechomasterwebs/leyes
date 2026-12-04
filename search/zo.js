@@ -1857,6 +1857,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title6",
       "art-109",
       "Artículo 109. Responsabilidades en el cumplimiento de l"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title4",
+      "art-41",
+      "Artículo 41. Régimen de prestación de los servicios de "
     ]
   ],
   "zonificacion": [
@@ -1883,6 +1889,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title5",
       "art-19",
       "Artículo 19. Criterios aplicables a los concursos."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title2",
+      "articulo-cincuenta",
+      "Artículo cincuenta."
+    ],
+    [
+      "BOE-A-1976-11506",
+      "title5",
+      "articulo-ciento-ochenta-y-ocho",
+      "Artículo ciento ochenta y ocho."
     ]
   ],
   "zonificaran": [
@@ -1905,6 +1923,66 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-55",
       "Artículo 55. Concursos para la reducción de costes."
+    ]
+  ],
+  "zoonosis": [
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-12",
+      "Artículo 12. De la vigilancia en salud pública."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-19",
+      "Artículo 19. La prevención de problemas de salud."
+    ],
+    [
+      "BOE-A-2011-15623",
+      "title3",
+      "art-24",
+      "Artículo 24. De la colaboración de otros centros y esta"
+    ]
+  ],
+  "zootecnica": [
+    [
+      "BOE-A-2022-22127",
+      "title4",
+      "art-26",
+      "Artículo 26. Normativa sancionadora en materia de cría "
+    ]
+  ],
+  "zootecnico": [
+    [
+      "BOE-A-2022-22127",
+      "title4",
+      "art-26",
+      "Artículo 26. Normativa sancionadora en materia de cría "
+    ]
+  ],
+  "zootecnicos": [
+    [
+      "BOE-A-2022-22127",
+      "title4",
+      "art-26",
+      "Artículo 26. Normativa sancionadora en materia de cría "
+    ]
+  ],
+  "zootecnicas": [
+    [
+      "BOE-A-2022-22127",
+      "title4",
+      "art-26",
+      "Artículo 26. Normativa sancionadora en materia de cría "
+    ]
+  ],
+  "zorro": [
+    [
+      "BOE-A-1992-28925",
+      "title10",
+      "art-59",
+      "Artículo 59. Requisitos de aplicación."
     ]
   ]
 };

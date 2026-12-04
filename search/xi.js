@@ -43,6 +43,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title5",
       "art-51",
       "Artículo 51. Procedimientos administrativos a efectos r"
+    ],
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-96",
+      "Artículo 96. Controles específicos adicionales relativo"
     ]
   ],
   "xiv": [
@@ -99,6 +105,18 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title4",
       "art-149",
       "Artículo 149. Registro."
+    ],
+    [
+      "BOE-A-2003-23101",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-23101",
+      "title3",
+      "art-15",
+      "Artículo 15. Creación, modificación y supresión de cate"
     ]
   ],
   "xiii": [

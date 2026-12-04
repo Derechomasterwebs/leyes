@@ -19,6 +19,24 @@ window.BOE_SEARCH_SHARDS["eb"] = {
       "title5",
       "art-116",
       "Artículo 116. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title17",
+      "art-306",
+      "Artículo 306. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title17",
+      "art-307",
+      "Artículo 307. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title17",
+      "art-308",
+      "Artículo 308. Infracciones muy graves."
     ]
   ],
   "ebro": [
@@ -27,6 +45,14 @@ window.BOE_SEARCH_SHARDS["eb"] = {
       "title1",
       "art-6",
       "Artículo 6. Dirección General del Agua."
+    ]
+  ],
+  "ebu": [
+    [
+      "BOE-A-2026-23177",
+      "title1",
+      "art-2",
+      "Artículo 2. Especificaciones técnicas de las emisiones "
     ]
   ]
 };

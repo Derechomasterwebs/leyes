@@ -14,5 +14,21 @@ window.BOE_SEARCH_SHARDS["sp"] = {
       "art-36-quinquies",
       "Artículo 36 quinquies. Mecanismos de evaluación de las "
     ]
+  ],
+  "spreader": [
+    [
+      "BOE-A-2011-16467",
+      "title8",
+      "art-130",
+      "Artículo 130. Definición y ámbito del servicio portuari"
+    ]
+  ],
+  "space": [
+    [
+      "BOE-A-2003-13616",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ]
   ]
 };

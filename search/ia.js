@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["ia"] = {
       "art-47",
       "Artículo 47. Organismos Públicos de Investigación de la"
     ]
+  ],
+  "iae": [
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-37",
+      "Artículo 37. Control de la afiliación a la Seguridad So"
+    ]
   ]
 };

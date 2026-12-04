@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["vt"] = {
       "art-35",
       "Artículo 35. Actualización de las Tasas."
     ]
+  ],
+  "vtc": [
+    [
+      "BOE-A-2023-15135",
+      "title13",
+      "art-156",
+      "Artículo 156. Objeto, ámbito de aplicación y régimen ju"
+    ]
   ]
 };

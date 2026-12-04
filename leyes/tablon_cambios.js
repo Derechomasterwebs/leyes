@@ -1,7 +1,7 @@
 // Tablón cronológico de cambios normativos consolidados.
 window.BOE_TABLON_CAMBIOS = {
-  "generado": "2026-12-04T21:02:54.599616+00:00",
-  "total": 15,
+  "generado": "2026-12-04T22:00:32.519713+00:00",
+  "total": 21,
   "entradas": [
     {
       "fecha": "2026-11-28",
@@ -1822,6 +1822,186 @@ window.BOE_TABLON_CAMBIOS = {
       "indiceScript": "leyes/BOE-A-2026-24906/indice.js"
     },
     {
+      "fecha": "2026-11-26",
+      "idBoe": "BOE-A-2026-24809",
+      "titulo": "Real Decreto 1072/2026, de 25 de noviembre, por el que se aprueba el Plan Estatal de Preparación y Respuesta frente a amenazas graves para la salud.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "articulo-unico-aprobacion-del-plan-estatal-de-preparacion-y-",
+          "titulo": "Artículo único. Aprobación del Plan Estatal de Preparación y Respuesta frente a amenazas graves para la salud.",
+          "nota": "Ref. BOE-A-2026-24809 (vigencia 2026-11-27)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-24809/indice.js"
+    },
+    {
+      "fecha": "2026-11-25",
+      "idBoe": "BOE-A-2026-24702",
+      "titulo": "Real Decreto-ley 44/2026, de 24 de noviembre, de contratos de créditos al consumo y de protección de los prestatarios en la cesión de carteras de créditos dudosos.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "2027-01-25",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones relativas al régimen de los contratos de crédito al consumo.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Contratos excluidos.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Carácter imperativo de las normas.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Nulidad del contrato.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-89",
+          "titulo": "Artículo 89. Objeto.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-90",
+          "titulo": "Artículo 90. Definiciones relativas al régimen de compradores y administradores de crédito.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-91",
+          "titulo": "Artículo 91. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-92",
+          "titulo": "Artículo 92. Exclusiones al ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Reserva de actividad para la concesión de créditos al consumo.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-02-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Prestación de servicios de intermediación de crédito.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-02-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Actuación mediante intermediarios de crédito.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-02-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Autorización.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Requisitos de autorización.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Procedimiento de autorización.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Registro de prestamistas de alto coste.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Requisitos de actividad.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Autorizaciones posteriores a la inscripción.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Revocación de la autorización.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Adquisición de participaciones significativas.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-01-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Régimen de actividad de los prestamistas de alto coste autorizados.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-02-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Normas de actuación de los prestamistas de alto coste autorizados.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Información relativa a créditos de alto coste concedidos.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-05-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Publicidad y comercialización de los contratos de crédito.",
+          "nota": "Ref. BOE-A-2026-24702 (vigencia 2027-01-25)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-24702/indice.js"
+    },
+    {
       "fecha": "2026-11-21",
       "idBoe": "BOE-A-2026-24437",
       "titulo": "Real Decreto-ley 40/2026, de 20 de noviembre, de medidas urgentes para el impulso de la competitividad y la soberanía tecnológica en el ámbito científico e investigador.",
@@ -1982,6 +2162,258 @@ window.BOE_TABLON_CAMBIOS = {
         }
       ],
       "indiceScript": "leyes/BOE-A-2026-24437/indice.js"
+    },
+    {
+      "fecha": "2026-11-05",
+      "idBoe": "BOE-A-2026-23177",
+      "titulo": "Real Decreto 958/2026, de 4 de noviembre, por el que se adoptan medidas de impulso de la tecnología DAB+ en el servicio de radiodifusión sonora digital terrestre.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "2027-02-06",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-23177 (vigencia 2027-02-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Especificaciones técnicas de las emisiones y número de canales radiofónicos en cada red de radiodifusión sonora digital terrestre.",
+          "nota": "Ref. BOE-A-2026-23177 (vigencia 2027-02-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Medidas de impulso de la tecnología DAB+ en el servicio de comunicación audiovisual de radiodifusión sonora digital terrestre de ámbito estatal.",
+          "nota": "Ref. BOE-A-2026-23177 (vigencia 2027-02-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Medidas de impulso de la tecnología DAB+ en el servicio de comunicación audiovisual de radiodifusión sonora digital terrestre de ámbito autonómico y local.",
+          "nota": "Ref. BOE-A-2026-23177 (vigencia 2027-02-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Gestión técnica de las redes de radiodifusión sonora digital terrestre.",
+          "nota": "Ref. BOE-A-2026-23177 (vigencia 2027-02-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Sistema de alerta automática de seguridad.",
+          "nota": "Ref. BOE-A-2026-23177 (vigencia 2027-02-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Características de los aparatos receptores de radiodifusión sonora digital terrestre.",
+          "nota": "Ref. BOE-A-2026-23177 (vigencia 2027-02-06)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-23177/indice.js"
+    },
+    {
+      "fecha": "2026-11-05",
+      "idBoe": "BOE-A-2026-23176",
+      "titulo": "Real Decreto 957/2026, de 4 de noviembre, de desarrollo del régimen jurídico de la prestación económica por cuidado de menores afectados por cáncer u otra enfermedad grave en el sistema de la Seguridad Social.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "2027-01-05",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-23176 (vigencia 2027-01-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-23176 (vigencia 2027-01-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Situación protegida.",
+          "nota": "Ref. BOE-A-2026-23176 (vigencia 2027-01-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Situaciones asimiladas a ingreso hospitalario.",
+          "nota": "Ref. BOE-A-2026-23176 (vigencia 2027-01-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Enfermedades graves.",
+          "nota": "Ref. BOE-A-2026-23176 (vigencia 2027-01-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Acreditación del padecimiento del cáncer u otra enfermedad grave.",
+          "nota": "Ref. BOE-A-2026-23176 (vigencia 2027-01-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Personas beneficiarias.",
+          "nota": "Ref. BOE-A-2026-23176 (vigencia 2027-01-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Concurrencia de personas beneficiarias.",
+          "nota": "Ref. BOE-A-2026-23176 (vigencia 2027-01-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Situaciones especiales.",
+          "nota": "Ref. BOE-A-2026-23176 (vigencia 2027-01-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Periodos mínimos de cotización.",
+          "nota": "Ref. BOE-A-2026-23176 (vigencia 2027-01-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Prestación económica.",
+          "nota": "Ref. BOE-A-2026-23176 (vigencia 2027-01-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Nacimiento y prórrogas del derecho.",
+          "nota": "Ref. BOE-A-2026-23176 (vigencia 2027-01-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Duración del derecho.",
+          "nota": "Ref. BOE-A-2026-23176 (vigencia 2027-01-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Suspensión del derecho.",
+          "nota": "Ref. BOE-A-2026-23176 (vigencia 2027-01-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Extinción del derecho.",
+          "nota": "Ref. BOE-A-2026-23176 (vigencia 2027-01-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Obligación de mantener el cumplimiento de los requisitos.",
+          "nota": "Ref. BOE-A-2026-23176 (vigencia 2027-01-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Seguimiento del cumplimiento del requisito de la necesidad de cuidado directo, continuo y permanente de la persona causante.",
+          "nota": "Ref. BOE-A-2026-23176 (vigencia 2027-01-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Gestión y pago de la prestación económica.",
+          "nota": "Ref. BOE-A-2026-23176 (vigencia 2027-01-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Procedimiento para el reconocimiento del derecho.",
+          "nota": "Ref. BOE-A-2026-23176 (vigencia 2027-01-05)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-23176/indice.js"
+    },
+    {
+      "fecha": "2026-10-29",
+      "idBoe": "BOE-A-2026-22615",
+      "titulo": "Real Decreto 926/2026, de 28 de octubre, por el que se regulan determinados aspectos relativos a los biocarburantes, biolíquidos y combustibles de biomasa utilizados para la producción de energía, y por el que se modifican diversos reales decretos en la materia.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-22615 (vigencia 2026-10-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2026-22615 (vigencia 2026-10-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-22615 (vigencia 2026-10-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principio de uso en cascada.",
+          "nota": "Ref. BOE-A-2026-22615 (vigencia 2026-10-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Restricciones al otorgamiento de apoyo financiero directo a la producción de energía mediante el uso de determinada biomasa forestal.",
+          "nota": "Ref. BOE-A-2026-22615 (vigencia 2026-10-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Apoyo a la producción de electricidad a partir de biomasa forestal en instalaciones únicamente eléctricas.",
+          "nota": "Ref. BOE-A-2026-22615 (vigencia 2026-10-30)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-22615/indice.js"
+    },
+    {
+      "fecha": "2026-10-03",
+      "idBoe": "BOE-A-2026-20528",
+      "titulo": "Ley 4/2026, de 1 de octubre, por la que se modifican el Texto Refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social, aprobado por el Real Decreto Legislativo 1/2013, de 29 de noviembre, y la Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia, para la extensión y refuerzo de los derechos de las personas con discapacidad a la inclusión, la autonomía y la accesibilidad universal conforme al artículo 49 de la Constitución Española.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+          "titulo": "Artículo primero. Modificación del Texto Refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social, aprobado por el Real Decreto Legislativo 1/2013, de 29 de noviembre.",
+          "nota": "«m) Ajustes razonables: son las modificaciones y adaptaciones necesarias y adecuadas del entorno físico, cognitivo, comunicativo, social y actitudinal a las realidades o situaciones concretas de una persona con discapacidad y que no impongan una carga desproporcionada o indebida para los derechos de las personas, cuando se requieran en un caso particular de manera eficaz y práctica, para facilitar la accesibilidad y la participación, garantizando a las personas con discapacidad el goce o ejercicio, en igualdad de condiciones con las demás, de todos sus derechos. La no realización de un ajuste razonable supone una discriminación por razón de discapacidad y la violación del derecho a la no discriminación. En este sentido, en la denegación de los ajustes entran en juego las disposiciones en materia de no discriminación y, también, las relativas a la protección de los derechos.»",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo-modificacion-de-la-ley-39-2006-de-14-de-dic",
+          "titulo": "Artículo segundo. Modificación de la Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia.",
+          "nota": "p) A que sea respetada la confidencialidad en la recogida y el tratamiento de sus datos, de acuerdo con lo establecido en el Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las personas físicas en lo que respecta al tratamiento de datos personales y a la libre circulación de estos datos y por el que se deroga la Directiva 95/46/CE, y en la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de derechos digitales.",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-20528/indice.js"
     }
   ]
 };

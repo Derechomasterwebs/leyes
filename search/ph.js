@@ -28,5 +28,19 @@ window.BOE_SEARCH_SHARDS["ph"] = {
       "art-70",
       "Artículo 70. Cálculo del precio de adquisición de la de"
     ]
+  ],
+  "phev": [
+    [
+      "BOE-A-2007-6820",
+      "title3",
+      "art-48-bis",
+      "Artículo 48 bis. Reducción de la valoración de los rend"
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title9",
+      "art-214",
+      "Artículo 214. Cuota íntegra en instalaciones o en termi"
+    ]
   ]
 };

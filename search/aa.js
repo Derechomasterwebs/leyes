@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["aa"] = {
       "art-27",
       "Artículo 27. Retribución financiera de la inversión."
     ]
+  ],
+  "aacv2": [
+    [
+      "BOE-A-2026-23177",
+      "title1",
+      "art-2",
+      "Artículo 2. Especificaciones técnicas de las emisiones "
+    ]
   ]
 };

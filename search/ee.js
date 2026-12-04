@@ -90,5 +90,25 @@ window.BOE_SEARCH_SHARDS["ee"] = {
       "art-44",
       "Artículo 44. Estrategias para la calidad, el reconocimi"
     ]
+  ],
+  "eee": [
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-72",
+      "Artículo 72. Definiciones."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-78",
+      "Artículo 78. Importes."
+    ],
+    [
+      "BOE-A-2003-13616",
+      "title6",
+      "art-89",
+      "Artículo 89. Importe."
+    ]
   ]
 };

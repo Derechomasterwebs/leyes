@@ -93,6 +93,20 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title5",
       "art-36",
       "Artículo 36. Autorización de instalaciones."
+    ],
+    [
+      "BOE-A-2011-16467",
+      "title9",
+      "art-182",
+      "Artículo 182. Bonificaciones singulares."
+    ]
+  ],
+  "eod": [
+    [
+      "BOE-A-2023-15135",
+      "title17",
+      "art-188",
+      "Artículo 188. Previsiones relativas a la actualización "
     ]
   ]
 };

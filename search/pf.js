@@ -46,5 +46,13 @@ window.BOE_SEARCH_SHARDS["pf"] = {
       "art-22",
       "Artículo 22. Estimación del precio de mercado y ajuste "
     ]
+  ],
+  "pfp": [
+    [
+      "BOE-A-2015-4607",
+      "title5",
+      "art-56",
+      "Artículo 56. Agrupación de inversores."
+    ]
   ]
 };

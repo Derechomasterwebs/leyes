@@ -60,5 +60,13 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "art-66",
       "Artículo 66. Coste de los derechos de emisión de despac"
     ]
+  ],
+  "cct": [
+    [
+      "BOE-A-2025-24545",
+      "title5",
+      "art-59",
+      "Artículo 59. Procedimiento para la determinación de la "
+    ]
   ]
 };

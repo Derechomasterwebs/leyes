@@ -24,5 +24,19 @@ window.BOE_SEARCH_SHARDS["rt"] = {
       "art-21",
       "Artículo 21. Medios y protocolos de comunicación."
     ]
+  ],
+  "rte": [
+    [
+      "BOE-A-2025-24545",
+      "title3",
+      "art-34",
+      "Artículo 34. Cumplimiento de los objetivos de suministr"
+    ],
+    [
+      "BOE-A-2025-24545",
+      "title3",
+      "art-35",
+      "Artículo 35. Uso y suministro de fuentes de energía alt"
+    ]
   ]
 };

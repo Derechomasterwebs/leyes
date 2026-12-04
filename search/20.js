@@ -8,5 +8,21 @@ window.BOE_SEARCH_SHARDS["20"] = {
       "art-120",
       "Artículo 120. Regla para determinar la participación en"
     ]
+  ],
+  "2027y": [
+    [
+      "BOE-A-2022-23047",
+      "title3",
+      "art-58",
+      "Artículo 58. Controles generales de las intervenciones "
+    ]
+  ],
+  "2013reglamento": [
+    [
+      "BOE-A-2014-6726",
+      "title2",
+      "art-48-bis",
+      "Artículo 48 bis. Incumplimiento del requisito combinado"
+    ]
   ]
 };

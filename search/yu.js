@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["yu"] = {
       "art-34",
       "Artículo 34. Derechos adquiridos en la antigua Yugoslav"
     ]
+  ],
+  "yuxtaposicion": [
+    [
+      "BOE-A-2007-13411",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho de desistimiento."
+    ]
   ]
 };
