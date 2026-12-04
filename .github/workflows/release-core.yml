@@ -1,0 +1,73 @@
+name: Publicar Release Limpia (Solo Código Fuente)
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Etiqueta de versión (ej. v1.0.0)"
+        required: true
+        default: "v1.0.0"
+      notas:
+        description: "Notas breves de la release (opcional)"
+        required: false
+        default: "Release limpia del motor Python, interfaz SPA/PWA y workflows (sin datos autogenerados del BOE)."
+
+permissions:
+  contents: write
+
+jobs:
+  crear-release-limpia:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repositorio
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Empaquetar únicamente código fuente del sistema
+        env:
+          VERSION: ${{ inputs.version }}
+        run: |
+          # Exporta el árbol limpio excluyendo todo el contenido generado autónomamente
+          git archive --format=zip --prefix="codigo-juridico-${VERSION}/" \
+            --output="codigo-juridico-core-${VERSION}.zip" HEAD -- \
+            . \
+            ':(exclude)leyes/**' \
+            ':(exclude)search/**' \
+            ':(exclude)BOE-*/**' \
+            ':(exclude)sitemap.xml' \
+            ':(exclude)robots.txt' \
+            ':(exclude)llms.txt' \
+            ':(exclude)temp/**'
+
+          git archive --format=tar.gz --prefix="codigo-juridico-${VERSION}/" \
+            --output="codigo-juridico-core-${VERSION}.tar.gz" HEAD -- \
+            . \
+            ':(exclude)leyes/**' \
+            ':(exclude)search/**' \
+            ':(exclude)BOE-*/**' \
+            ':(exclude)sitemap.xml' \
+            ':(exclude)robots.txt' \
+            ':(exclude)llms.txt' \
+            ':(exclude)temp/**'
+
+          echo "Contenido empaquetado:"
+          unzip -l "codigo-juridico-core-${VERSION}.zip"
+
+      - name: Crear GitHub Release con el paquete limpio
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ inputs.version }}
+          name: "Release ${{ inputs.version }} (Motor y Frontend)"
+          body: |
+            ${{ inputs.notas }}
+
+            ### Contenido incluido en los paquetes adjuntos (`codigo-juridico-core-*`)
+            - **Backend Python (`scripts/`):** Sincronizador BOE, historial, novedades/tablón, garbage collector, remisiones y SEO/buscador.
+            - **Frontend (`index.html`, `404.html`, `styles.css`, `app.js`, `app-pwa.js`, `app-personalizer.js`, `sw.js`):** Visor jurídico, máquina del tiempo, buscador fragmentado y PWA offline selectiva.
+            - **Automatización (`.github/workflows/`):** Workflows de sincronización, generación de iconos y releases.
+
+            > *Nota: Los archivos `codigo-juridico-core-*` excluyen las carpetas autogeneradas (`leyes/`, `search/`, `BOE-*/`, `sitemap.xml`, `robots.txt`, `llms.txt`).*
+          files: |
+            codigo-juridico-core-${{ inputs.version }}.zip
+            codigo-juridico-core-${{ inputs.version }}.tar.gz
