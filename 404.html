@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <base href="/">
+  <title>Legislación Consolidada — Código Jurídico</title>
+  <meta name="description" content="Consulta rápida de legislación española consolidada, historial de redacciones, vacatio legis y concordancias entre artículos.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div id="app-shell">
+    <!-- Barra superior -->
+    <header id="topbar">
+      <div class="topbar-left">
+        <button id="btn-toggle-sidebar" class="icon-btn" aria-label="Abrir índice" title="Índice de la norma">☰</button>
+        <a href="/" class="brand" data-link>
+          <span class="brand-badge">LEX</span>
+          <span class="brand-title">Legislación Consolidada</span>
+        </a>
+      </div>
+
+      <div class="topbar-center">
+        <div class="search-box">
+          <input type="search" id="global-search" placeholder="Buscar ley, BOE-A-..., o ir a art. 1902..." autocomplete="off">
+          <kbd class="kbd-hint">/</kbd>
+        </div>
+      </div>
+
+      <div class="topbar-right">
+        <button id="btn-tablon" class="nav-pill" title="Tablón de cambios normativos">Tablón</button>
+        <button id="btn-novedades" class="nav-pill" title="Novedades últimos 30 días">
+          Novedades <span id="badge-novedades" class="badge" hidden>0</span>
+        </button>
+        <button id="btn-theme" class="icon-btn" title="Cambiar tema claro/oscuro">◐</button>
+      </div>
+    </header>
+
+    <!-- Contenedor principal -->
+    <div id="workspace">
+      <aside id="sidebar" aria-label="Estructura de la norma"></aside>
+      <main id="reader" tabindex="-1"></main>
+      <aside id="drawer" aria-label="Concordancias e historial" hidden></aside>
+    </div>
+  </div>
+</body>
+</html>
