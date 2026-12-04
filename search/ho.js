@@ -231,6 +231,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-54",
       "Artículo 54. Plan Director de Infraestructuras del Puer"
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title4",
+      "art-74",
+      "Artículo 74. Cálculo del capital de solvencia obligator"
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title4",
+      "art-78",
+      "Artículo 78. Capital mínimo obligatorio."
+    ],
+    [
+      "BOE-A-2014-6276",
+      "title1",
+      "art-6",
+      "Artículo 6. Alcance de la compatibilidad entre las boni"
+    ],
+    [
+      "BOE-A-2024-15213",
+      "title1",
+      "art-11",
+      "Artículo 11. El Comisionado de Salud Mental."
     ]
   ],
   "homologaciones": [
@@ -329,6 +353,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title11",
       "art-263",
       "Artículo 263. Competencias del Ministerio de Fomento."
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-65",
+      "Artículo 65. Convalidación, reconocimiento de créditos "
     ]
   ],
   "homologacion": [
@@ -1347,6 +1377,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-46",
       "Artículo 46. Infracciones relativas al transporte de me"
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-63",
+      "Artículo 63. Validez de los títulos."
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title3",
+      "art-6",
+      "Artículo 6. Competencias."
     ]
   ],
   "hospital": [
@@ -3431,6 +3473,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-24",
       "Artículo 24. Planes de movilidad sostenible de entidade"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-60",
+      "Artículo 60. Retribución de las actividades reguladas."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title4",
+      "art-15",
+      "Artículo 15. Gastos no deducibles."
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title3",
+      "art-6",
+      "Artículo 6. Competencias."
+    ],
+    [
+      "BOE-A-2024-8193",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de Programas Industriales"
     ]
   ],
   "homogeneo": [
@@ -3481,6 +3547,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-15",
       "Artículo 15. Creación, modificación y supresión de cate"
+    ],
+    [
+      "BOE-A-2026-24307",
+      "title4",
+      "art-7",
+      "Artículo 7. Asignación de posibilidades de pesca."
     ]
   ],
   "homogeneidad": [
@@ -3657,6 +3729,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-39",
       "Artículo 39. Régimen contable."
+    ],
+    [
+      "BOE-A-2022-19911",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-15213",
+      "title1",
+      "art-8",
+      "Artículo 8. Dirección General de Salud Digital y Sistem"
     ]
   ],
   "hombre": [
@@ -3737,6 +3821,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-10",
       "Artículo 10. Objetivos básicos de la Comunidad Autónoma"
+    ],
+    [
+      "BOE-A-1982-20820",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "homologado": [
@@ -3919,6 +4009,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-7",
+      "Artículo 7. Acceso a los estudios de grado en enseñanza"
     ]
   ],
   "homologara": [
@@ -4169,6 +4265,66 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title10",
       "art-260",
       "Artículo 260. Establecimiento de obligaciones de servic"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title1",
+      "art-4",
+      "Artículo 4. Declaración de zonas de gran afluencia turí"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 1/2004, de 21 de dic"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title2",
+      "art-29",
+      "Artículo 29. Contenido del Documento de Regulación Aero"
+    ],
+    [
+      "BOE-A-2026-24439",
+      "title1",
+      "art-8",
+      "Artículo 8. Correlación horaria."
+    ],
+    [
+      "BOE-A-2026-24439",
+      "title1",
+      "art-9",
+      "Artículo 9. Compensación por desviaciones respecto de l"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-5",
+      "Artículo 5. Flexibilización temporal de los contratos d"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-7",
+      "Artículo 7. Reactivación del mecanismo de apoyo para ga"
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title1",
+      "art-5",
+      "Artículo 5. Esfuerzo pesquero."
+    ],
+    [
+      "BOE-A-2026-23604",
+      "title1",
+      "art-6",
+      "Artículo 6. Otras medidas de protección en materia soci"
+    ],
+    [
+      "BOE-A-2006-2779",
+      "title3",
+      "art-11",
+      "Artículo 11. Contenido máximo de azufre de los combusti"
     ]
   ],
   "hoja": [
@@ -4399,6 +4555,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-28",
       "Artículo 28. Interconexión entre los registros de las c"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title8",
+      "art-119",
+      "Artículo 119. Baja en el índice de entidades."
+    ],
+    [
+      "BOE-A-1985-11578",
+      "title1",
+      "art-3",
+      "Art. 3. Medidas generales de administración del profeso"
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title6",
+      "art-202",
+      "Artículo 202."
     ]
   ],
   "horas": [
@@ -5423,6 +5597,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-19",
       "Artículo 19. Procedimiento para el reconocimiento del d"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title1",
+      "art-11",
+      "Artículo 11. Exclusiones."
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-11",
+      "Artículo 11. Tipos de cotización por accidentes de trab"
     ]
   ],
   "honor": [
@@ -6165,6 +6351,84 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-75",
       "Artículo 75. Importes."
+    ],
+    [
+      "BOE-A-2026-24439",
+      "title1",
+      "art-8",
+      "Artículo 8. Correlación horaria."
+    ],
+    [
+      "BOE-A-2026-24439",
+      "title1",
+      "art-9",
+      "Artículo 9. Compensación por desviaciones respecto de l"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-11",
+      "Artículo 11. Prestación por reserva de capacidad de acc"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-13",
+      "Artículo 13. Condiciones particulares de aplicación en "
+    ],
+    [
+      "BOE-A-1985-151",
+      "title3",
+      "articulo-tercero",
+      "Artículo tercero."
+    ],
+    [
+      "BOE-A-1985-151",
+      "title4",
+      "articulo-doce",
+      "Artículo doce."
+    ],
+    [
+      "BOE-A-1985-151",
+      "title4",
+      "articulo-catorce",
+      "Artículo catorce."
+    ],
+    [
+      "BOE-A-1985-11578",
+      "title1",
+      "art-10",
+      "Art. 10. Calendario académico."
+    ],
+    [
+      "BOE-A-1985-11578",
+      "title2",
+      "art-20",
+      "Art. 20. Profesores asociados."
+    ],
+    [
+      "BOE-A-2011-6099",
+      "title5",
+      "art-16",
+      "Artículo 16. Prohibiciones."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title7",
+      "art-164",
+      "Artículo 164."
+    ],
+    [
+      "BOE-A-2009-8961",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho a compensación por la interrupción"
+    ],
+    [
+      "BOE-A-2009-8961",
+      "title2",
+      "art-22",
+      "Artículo 22. Facturación desglosada del servicio telefó"
     ]
   ],
   "horaria": [
@@ -6473,6 +6737,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-76",
       "Artículo 76. Recargo por ruido."
+    ],
+    [
+      "BOE-A-2026-24439",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para el otorgamiento de los perm"
+    ],
+    [
+      "BOE-A-2026-24439",
+      "title1",
+      "art-8",
+      "Artículo 8. Correlación horaria."
+    ],
+    [
+      "BOE-A-2026-24439",
+      "title1",
+      "art-9",
+      "Artículo 9. Compensación por desviaciones respecto de l"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-68",
+      "Artículo 68. Gastos subvencionables."
     ]
   ],
   "hospitalizacion": [
@@ -6653,6 +6941,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-40",
       "Artículo 40. Actuaciones de los centros y servicios san"
+    ],
+    [
+      "BOE-A-1982-635",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1982-20820",
+      "title5",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "hospitalizado": [
@@ -6777,6 +7077,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-29",
       "Artículo 29. Planificación urbana para el fomento de la"
+    ],
+    [
+      "BOE-A-1984-18430",
+      "title3",
+      "art-3",
+      "Artículo 3. Formas de presentación, conservación y prep"
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "homogenea": [
@@ -6851,6 +7163,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-8",
       "Artículo 8. Sistemas de gestión y control."
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-17",
+      "Artículo 17. Catálogo de medidas de mitigación en las Z"
+    ],
+    [
+      "BOE-A-1982-635",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1982-20820",
+      "title5",
+      "art-37",
+      "Artículo 37."
     ]
   ],
   "homogeneizar": [
@@ -6895,6 +7225,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-17",
       "Artículo 17. Creación y composición."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title2",
+      "art-19",
+      "Artículo 19. Distribución de competencias."
     ]
   ],
   "hoteles": [
@@ -6915,6 +7251,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-9",
       "Artículo 9. Dietas y asignaciones para gastos de locomo"
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-23",
+      "Artículo 23. Base de cotización."
     ]
   ],
   "hostales": [
@@ -7039,6 +7381,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-42",
       "Artículo 42. Rentas en especie."
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-30",
+      "Artículo 30. Medida de apoyo a la prolongación del peri"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-31",
+      "Artículo 31. Bonificaciones respecto de personas contra"
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-23",
+      "Artículo 23. Base de cotización."
     ]
   ],
   "homofobia": [
@@ -7103,6 +7463,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-9",
+      "Artículo 9. Plan de impulso de la bomba de calor median"
     ]
   ],
   "honorabilidad": [
@@ -7417,6 +7783,60 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-197-undecies",
       "Artículo 197 undecies. Requisitos relativos al órgano d"
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title3",
+      "art-22",
+      "Artículo 22. Requisitos generales de la autorización de"
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title3",
+      "art-26",
+      "Artículo 26. Consulta previa a autoridades de supervisi"
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title3",
+      "art-38",
+      "Artículo 38. Honorabilidad y aptitud de quienes ejerzan"
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title3",
+      "art-47",
+      "Artículo 47. Condiciones para el establecimiento de suc"
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title4",
+      "art-65",
+      "Artículo 65. Requisitos generales del sistema de gobier"
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title7",
+      "art-165",
+      "Artículo 165. Sustitución provisional de los órganos de"
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title8",
+      "art-176",
+      "Artículo 176. Efectos en otros Estados miembros de la l"
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title8",
+      "art-180",
+      "Artículo 180. Régimen jurídico de los liquidadores."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title9",
+      "art-195",
+      "Artículo 195. Infracciones graves."
     ]
   ],
   "hospitalario": [
@@ -7663,6 +8083,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-1985-11578",
+      "title1",
+      "art-3",
+      "Art. 3. Medidas generales de administración del profeso"
+    ],
+    [
+      "BOE-A-1985-11578",
+      "title2",
+      "art-20",
+      "Art. 20. Profesores asociados."
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-30",
+      "Artículo 30. Guías telefónicas."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title6",
+      "art-202",
+      "Artículo 202."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title6",
+      "art-210",
+      "Artículo 210."
     ]
   ],
   "hospitales": [
@@ -7737,6 +8187,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title10",
       "art-61",
       "Artículo 61. Hospitales."
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-13",
+      "Artículo 13. Condiciones particulares de aplicación en "
+    ],
+    [
+      "BOE-A-1985-11578",
+      "title1",
+      "art-9",
+      "Art. 9. Régimen de dedicación."
+    ],
+    [
+      "BOE-A-2024-15213",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Cartera Común de Servi"
     ]
   ],
   "horizontal": [
@@ -7871,6 +8339,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title9",
       "art-218",
       "Artículo 218. Hecho imponible."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title2",
+      "art-10",
+      "Artículo 10. Definiciones."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title4",
+      "art-25",
+      "Artículo 25. Definición del arte de palangre de fondo."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title5",
+      "art-33",
+      "Artículo 33. Artes menores de anzuelo."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title3",
+      "art-69",
+      "Artículo 69."
     ]
   ],
   "honorarios": [
@@ -8089,6 +8581,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title8",
+      "art-189",
+      "Artículo 189. Actuación del Consorcio de Compensación d"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-22",
+      "Artículo 22. Gastos subvencionables."
     ]
   ],
   "homologadas": [
@@ -8281,6 +8785,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-72",
       "Artículo 72. Usos y actividades permitidas en el domini"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title2",
+      "art-56",
+      "Artículo 56. Modificación del texto refundido de la Ley"
     ]
   ],
   "hologramas": [
@@ -8381,6 +8891,96 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-11",
       "Artículo 11. La Dirección General de Política Comercial"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-9",
+      "Artículo 9. Criterios de prioridad."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-10",
+      "Artículo 10. Asignación de fondos."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-12",
+      "Artículo 12. Reasignación de fondos entre comunidades a"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-13",
+      "Artículo 13. Cálculo de la ayuda."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-15",
+      "Artículo 15. Modificaciones de las operaciones de las p"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-17",
+      "Artículo 17. Comunicaciones."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-34",
+      "Artículo 34. Aplicación de la cosecha en verde."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-39",
+      "Artículo 39. Criterios de prioridad."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-40",
+      "Artículo 40. Procedimiento de selección y aprobación de"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-41",
+      "Artículo 41. Cálculo de la ayuda."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-43",
+      "Artículo 43. Comunicaciones."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-48",
+      "Artículo 48. Requisitos de los subproductos entregados "
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-52",
+      "Artículo 52. Cálculo de la ayuda."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-53",
+      "Artículo 53. Pago de la ayuda."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title3",
+      "art-73",
+      "Artículo 73. Gestión de fondos."
     ]
   ],
   "hospedaje": [
@@ -8707,6 +9307,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-35",
       "Artículo 35. Los créditos y programas presupuestarios."
+    ],
+    [
+      "BOE-A-1982-635",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2024-15213",
+      "title1",
+      "art-9",
+      "Artículo 9. Subsecretaría de Sanidad."
     ]
   ],
   "honorario": [
@@ -8767,6 +9379,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title11",
       "art-121",
       "Artículo 121. Proceso de negociación y conclusión de op"
+    ],
+    [
+      "BOE-A-2007-17492",
+      "title2",
+      "art-10",
+      "Artículo 10. Aceptación, renuncia, abstención y recusac"
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title1",
+      "art-9",
+      "Artículo 9. Cambios o intercambios definitivos de censo"
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title4",
+      "art-13",
+      "Artículo 13. Dirección de la Agencia Estatal de Salud P"
+    ],
+    [
+      "BOE-A-2023-19027",
+      "title2",
+      "art-11",
+      "Artículo 11. Renuncia, abstención y recusación."
     ]
   ],
   "homologuen": [
@@ -8851,6 +9487,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title19",
       "art-200",
       "Artículo 200. Ayuda extraordinaria y temporal para sufr"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title4",
+      "art-46",
+      "Artículo 46. Ayuda extraordinaria y temporal para sufra"
     ]
   ],
   "horcajadas": [
@@ -8899,6 +9541,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title17",
       "art-525",
       "Artículo 525. Sentencias no provisionalmente ejecutable"
+    ],
+    [
+      "BOE-A-1985-11578",
+      "title2",
+      "art-22",
+      "Art. 22. Profesores eméritos."
     ]
   ],
   "homologo": [
@@ -8955,6 +9603,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-7",
       "Artículo 7. Medidas para la constitución o participació"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title6",
+      "art-35",
+      "Artículo 35. Deducción por actividades de investigación"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "homologa": [
@@ -9031,6 +9691,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title22",
       "art-698-2",
       "Artículo 698. bis. Homologación judicial del plan."
+    ],
+    [
+      "BOE-A-2007-17492",
+      "title3",
+      "art-12",
+      "Artículo 12. Acreditación para el acceso al Cuerpo de P"
     ]
   ],
   "homologarse": [
@@ -9065,6 +9731,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-15",
       "Artículo 15. Límite de edificación."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title2",
+      "art-10",
+      "Artículo 10. Definiciones."
     ]
   ],
   "hormigon": [
@@ -9097,6 +9769,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-55",
       "Artículo 55. Funcionamiento."
+    ],
+    [
+      "BOE-A-1985-11578",
+      "title2",
+      "art-22",
+      "Art. 22. Profesores eméritos."
     ]
   ],
   "horquillas": [
@@ -9133,6 +9811,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-45",
       "Artículo 45. Agentes de financiación adscritos al Minis"
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title1",
+      "art-9",
+      "Artículo 9. Cambios o intercambios definitivos de censo"
     ]
   ],
   "homofobico": [
@@ -9241,6 +9925,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivo y fines generales."
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title2",
+      "art-3",
+      "Artículo 3. Objetivo y fines generales."
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title3",
+      "art-7",
+      "Artículo 7. Principios básicos de actuación."
     ]
   ],
   "homologando": [
@@ -9359,6 +10055,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-72",
       "Artículo 72. Usos y actividades permitidas en el domini"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title2",
+      "art-56",
+      "Artículo 56. Modificación del texto refundido de la Ley"
     ]
   ],
   "hoteleros": [
@@ -9375,6 +10077,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "articulo-doce",
       "Artículo doce."
+    ]
+  ],
+  "homogeneizado": [
+    [
+      "BOE-A-1984-18430",
+      "title3",
+      "art-3",
+      "Artículo 3. Formas de presentación, conservación y prep"
+    ]
+  ],
+  "hospitalarias": [
+    [
+      "BOE-A-2024-15213",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Cartera Común de Servi"
+    ]
+  ],
+  "homonimas": [
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-4",
+      "Artículo 4. Estudio justificativo de la solicitud de re"
     ]
   ]
 };

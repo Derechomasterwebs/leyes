@@ -7,6 +7,36 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title6",
       "art-15",
       "Artículo 15. Entidades de Inspección y Certificación."
+    ],
+    [
+      "BOE-A-2017-2991",
+      "title5",
+      "art-8",
+      "Artículo 8. Requisitos para la delegación en organismos"
+    ],
+    [
+      "BOE-A-2017-2991",
+      "title6",
+      "art-11",
+      "Artículo 11. Control interno de las entidades de gestió"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title4",
+      "art-53",
+      "Artículo 53. Certificación del cumplimiento del pliego "
+    ],
+    [
+      "BOE-A-2015-5288",
+      "title5",
+      "art-23",
+      "Artículo 23. Delegación de tareas de control oficial."
+    ],
+    [
+      "BOE-A-2015-5288",
+      "title5",
+      "art-24",
+      "Artículo 24. El control interno de las entidades de ges"
     ]
   ],
   "iet": [
@@ -33,6 +63,12 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title4",
       "art-26-bis",
       "Artículo 26 bis. Efectos retributivos de la modificació"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-62",
+      "Artículo 62. Retribución de las actividades reguladas d"
     ]
   ],
   "ie2004": [
@@ -41,6 +77,22 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title4",
       "art-120",
       "Artículo 120. Regla para determinar la participación en"
+    ]
+  ],
+  "ieo": [
+    [
+      "BOE-A-2023-7052",
+      "title7",
+      "art-50",
+      "Artículo 50. El Instituto Español de Oceanografía."
+    ]
+  ],
+  "ief": [
+    [
+      "BOE-A-2024-9155",
+      "title1",
+      "art-4",
+      "Artículo 4. La Secretaría General de Universidades."
     ]
   ]
 };

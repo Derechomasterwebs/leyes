@@ -26,5 +26,13 @@ window.BOE_SEARCH_SHARDS["up"] = {
       "art-38",
       "Artículo 38. Informe técnico de ensayos de identificaci"
     ]
+  ],
+  "ups": [
+    [
+      "BOE-A-2026-24299",
+      "title4",
+      "art-25",
+      "Artículo 25. Departamento de Ciencia, Innovación y Cali"
+    ]
   ]
 };

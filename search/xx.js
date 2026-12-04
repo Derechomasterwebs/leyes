@@ -7,6 +7,92 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title1",
       "art-11",
       "Artículo 11. Interés público estatal en el deporte de a"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-57",
+      "Artículo 57. Productos y países admisibles."
+    ]
+  ],
+  "xxii": [
+    [
+      "BOE-A-2022-17475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "xxiii": [
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-60",
+      "Artículo 60. Criterios de admisibilidad de las personas"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-62",
+      "Artículo 62. Presentación de solicitudes de ayuda."
+    ]
+  ],
+  "xxiv": [
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-63",
+      "Artículo 63. Tramitación de las solicitudes de ayuda y "
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-65",
+      "Artículo 65. Procedimiento de selección de programas."
+    ]
+  ],
+  "xxvi": [
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-64",
+      "Artículo 64. Asignación de fondos."
+    ]
+  ],
+  "xxv": [
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-65",
+      "Artículo 65. Procedimiento de selección de programas."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-72",
+      "Artículo 72. Informes."
+    ]
+  ],
+  "xxvii": [
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-68",
+      "Artículo 68. Gastos subvencionables."
+    ]
+  ],
+  "xxviii": [
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-68",
+      "Artículo 68. Gastos subvencionables."
     ]
   ]
 };

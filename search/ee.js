@@ -81,6 +81,54 @@ window.BOE_SEARCH_SHARDS["ee"] = {
       "title8",
       "art-48",
       "Artículo 48. Garantía de la calidad de las enseñanzas a"
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios y fines de las enseñanzas artíst"
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-8",
+      "Artículo 8. Establecimiento de los títulos y los planes"
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-10",
+      "Artículo 10. Acceso a los estudios de máster en enseñan"
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-26",
+      "Artículo 26. Autonomía de los centros de enseñanzas art"
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-49",
+      "Artículo 49. Becas y ayudas al estudio."
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-59",
+      "Artículo 59. Evaluación de los títulos de enseñanzas ar"
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-61",
+      "Artículo 61. Internacionalización."
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-65",
+      "Artículo 65. Convalidación, reconocimiento de créditos "
     ]
   ],
   "eei": [

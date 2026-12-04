@@ -247,6 +247,138 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-31",
       "Artículo 31. Tramitación y resolución de los cambios de"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title2",
+      "art-35",
+      "Artículo 35. Información suministrada."
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title4",
+      "art-51",
+      "Artículo 51. Ayuda compensatoria a empresas armadoras d"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-113",
+      "Artículo 113. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-114",
+      "Artículo 114. Determinación de la base imponible por el"
+    ],
+    [
+      "BOE-A-2026-24307",
+      "title2",
+      "art-3",
+      "Artículo 3. Acceso a los recursos pesqueros."
+    ],
+    [
+      "BOE-A-2026-24307",
+      "title2",
+      "art-4",
+      "Artículo 4. Acceso a los recursos pesqueros en aguas ba"
+    ],
+    [
+      "BOE-A-2026-24307",
+      "title4",
+      "art-7",
+      "Artículo 7. Asignación de posibilidades de pesca."
+    ],
+    [
+      "BOE-A-2026-24307",
+      "title4",
+      "art-10",
+      "Artículo 10. Transmisión definitiva entre buques de las"
+    ],
+    [
+      "BOE-A-2026-24307",
+      "title4",
+      "art-24",
+      "Artículo 24. Reservas de posibilidades de pesca."
+    ],
+    [
+      "BOE-A-2026-24307",
+      "title5",
+      "art-28",
+      "Artículo 28. Sustitución de buques en censos específico"
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title1",
+      "art-3",
+      "Artículo 3. Buques autorizados para la pesca."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title1",
+      "art-9",
+      "Artículo 9. Cambios o intercambios definitivos de censo"
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title2",
+      "art-7",
+      "Artículo 7. Acceso a los recursos pesqueros."
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title2",
+      "art-8",
+      "Artículo 8. Licencia de pesca."
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title2",
+      "art-9",
+      "Artículo 9. Registro General de la Flota Pesquera."
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title2",
+      "art-10",
+      "Artículo 10. Censos por caladero y modalidad."
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title2",
+      "art-13",
+      "Artículo 13. Autorización para la flota pesquera exteri"
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title3",
+      "art-16",
+      "Artículo 16. Regulación del esfuerzo pesquero."
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title5",
+      "art-32",
+      "Artículo 32. Asignación de posibilidades de pesca."
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title5",
+      "art-40",
+      "Artículo 40. Reservas de posibilidades de pesca."
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title5",
+      "art-42",
+      "Artículo 42. Gestión de las posibilidades de pesca no u"
     ]
   ],
   "flotante": [
@@ -291,6 +423,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title9",
       "art-198",
       "Artículo 198. Cuota íntegra por atraque en Zona II y en"
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-32",
+      "Artículo 32. Teléfonos públicos de pago u otros puntos "
     ]
   ],
   "fletes": [
@@ -317,6 +455,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-45",
       "Artículo 45. Infracciones en relación con el transporte"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title6",
+      "art-33",
+      "Artículo 33. Bonificación por rentas obtenidas en Ceuta"
     ]
   ],
   "flotantes": [
@@ -755,6 +899,30 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title11",
       "art-274",
       "Artículo 274. Régimen presupuestario."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title2",
+      "art-56",
+      "Artículo 56. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-114",
+      "Artículo 114. Modificación de la Ley 56/2003, de 16 de "
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-72",
+      "Artículo 72. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title8",
+      "art-120",
+      "Artículo 120. Obligaciones contables. Facultades de la "
     ]
   ],
   "flexibilizar": [
@@ -981,6 +1149,36 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-36",
       "Artículo 36. Cálculo e información de la huella de carb"
+    ],
+    [
+      "BOE-A-2026-24307",
+      "title4",
+      "art-18",
+      "Artículo 18. Flexibilidad interespecie."
+    ],
+    [
+      "BOE-A-2026-24307",
+      "title4",
+      "art-20",
+      "Artículo 20. Flexibilidad interanual."
+    ],
+    [
+      "BOE-A-2026-24307",
+      "title4",
+      "art-23",
+      "Artículo 23. Mecanismo de optimización."
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title5",
+      "art-38",
+      "Artículo 38. Mecanismos de flexibilidad en la gestión d"
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title5",
+      "art-39",
+      "Artículo 39. Mecanismo de optimización en la gestión de"
     ]
   ],
   "flexible": [
@@ -1169,6 +1367,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-48-ter",
       "Artículo 48 ter. Infracciones en relación con la gestió"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-13",
+      "Artículo 13. Condiciones particulares de aplicación en "
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title6",
+      "art-131",
+      "Artículo 131. Definiciones y normas sobre la supervisió"
     ]
   ],
   "flora": [
@@ -1225,6 +1441,42 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "articulo-ochenta",
       "Artículo ochenta."
+    ],
+    [
+      "BOE-A-1984-18430",
+      "title3",
+      "art-3",
+      "Artículo 3. Formas de presentación, conservación y prep"
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title4",
+      "art-28",
+      "Artículo 28. Extracción de flora."
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title8",
+      "art-52",
+      "Artículo 52. Autoridad competente."
+    ],
+    [
+      "BOE-A-2015-5288",
+      "title6",
+      "art-32",
+      "Artículo 32. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "flagrante": [
@@ -1299,6 +1551,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-101",
       "Artículo 101. Composición, elección y mandato."
+    ],
+    [
+      "BOE-A-1982-635",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1982-20820",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "fluvial": [
@@ -1373,6 +1637,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-64",
       "Artículo 64. Transportes y comunicaciones."
+    ],
+    [
+      "BOE-A-1982-635",
+      "title3",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1982-20820",
+      "title5",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "flujo": [
@@ -1513,6 +1789,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title10",
       "art-259",
       "Artículo 259. Supervisión prudencial de las empresas de"
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title4",
+      "art-17",
+      "Artículo 17. La Comisión Intersectorial."
     ]
   ],
   "fluviales": [
@@ -1545,6 +1827,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-42",
       "Artículo 42. Instalaciones de servicio."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title1",
+      "art-11",
+      "Artículo 11. Grandes riesgos."
+    ],
+    [
+      "BOE-A-1982-635",
+      "title3",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1982-20820",
+      "title5",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "fletamento": [
@@ -1577,6 +1877,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-11",
       "Artículo 11. Exclusión de la renta derivada del transpo"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-114",
+      "Artículo 114. Determinación de la base imponible por el"
     ]
   ],
   "fluidos": [
@@ -1721,6 +2027,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-4-bis",
       "Artículo 4 bis. Transversalidad de género."
+    ],
+    [
+      "BOE-A-2026-24307",
+      "title4",
+      "art-27",
+      "Artículo 27. Seguimiento del consumo de las posibilidad"
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title5",
+      "art-38",
+      "Artículo 38. Mecanismos de flexibilidad en la gestión d"
     ]
   ],
   "flexibilizacion": [
@@ -1831,6 +2149,30 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-24",
       "Artículo 24. Evaluación y calificación."
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-5",
+      "Artículo 5. Flexibilización temporal de los contratos d"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-6",
+      "Artículo 6. Flexibilización de contratos de suministro "
+    ],
+    [
+      "BOE-A-2026-24307",
+      "title4",
+      "art-6",
+      "Artículo 6. Medidas de gestión de los recursos pesquero"
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title5",
+      "art-31",
+      "Artículo 31. Medidas de gestión de los recursos pesquer"
     ]
   ],
   "flexibles": [
@@ -1939,6 +2281,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title6",
       "art-51",
       "Artículo 51. Usos comunes especiales sujetos a declarac"
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title4",
+      "art-25",
+      "Artículo 25. Definición del arte de palangre de fondo."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title5",
+      "art-30",
+      "Artículo 30. Artes menores de enmalle y/o enredo."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title5",
+      "art-31",
+      "Artículo 31. Artes menores de parada."
     ]
   ],
   "fluido": [
@@ -2241,6 +2601,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-10",
       "Artículo 10. Ajustes para determinar las ganancias o pé"
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title1",
+      "art-14",
+      "Artículo 14. Riesgos."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title4",
+      "art-96",
+      "Artículo 96. Deber general de información al tomador de"
     ]
   ],
   "fluctuacion": [
@@ -2381,6 +2753,122 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-12",
       "Artículo 12. Procedimientos de importación/transferenci"
+    ],
+    [
+      "BOE-A-2026-24307",
+      "title4",
+      "art-24",
+      "Artículo 24. Reservas de posibilidades de pesca."
+    ],
+    [
+      "BOE-A-2026-24307",
+      "title4",
+      "art-25",
+      "Artículo 25. Intercambios de posibilidades de pesca con"
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title5",
+      "art-38",
+      "Artículo 38. Mecanismos de flexibilidad en la gestión d"
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title5",
+      "art-40",
+      "Artículo 40. Reservas de posibilidades de pesca."
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title5",
+      "art-41",
+      "Artículo 41. Intercambios de posibilidades de pesca con"
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title5",
+      "art-42",
+      "Artículo 42. Gestión de las posibilidades de pesca no u"
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title7",
+      "art-46",
+      "Artículo 46. Fomento de la investigación."
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title7",
+      "art-47",
+      "Artículo 47. Objetivos de la investigación pesquera y o"
+    ]
+  ],
+  "flojamente": [
+    [
+      "BOE-A-2022-10675",
+      "title2",
+      "art-10",
+      "Artículo 10. Definiciones."
+    ]
+  ],
+  "flotadores": [
+    [
+      "BOE-A-2022-10675",
+      "title2",
+      "art-10",
+      "Artículo 10. Definiciones."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title2",
+      "art-14",
+      "Artículo 14. Sistemas diseñados para su empleo en fondo"
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title4",
+      "art-21",
+      "Artículo 21. Definición del arte de volanta."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title4",
+      "art-23",
+      "Artículo 23. Definición del arte de rasco."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title5",
+      "art-31",
+      "Artículo 31. Artes menores de parada."
+    ]
+  ],
+  "flotabilidad": [
+    [
+      "BOE-A-2022-10675",
+      "title2",
+      "art-14",
+      "Artículo 14. Sistemas diseñados para su empleo en fondo"
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title3",
+      "art-17",
+      "Artículo 17. Definición."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title5",
+      "art-31",
+      "Artículo 31. Artes menores de parada."
+    ]
+  ],
+  "florencia": [
+    [
+      "BOE-A-2024-9155",
+      "title1",
+      "art-4",
+      "Artículo 4. La Secretaría General de Universidades."
     ]
   ]
 };

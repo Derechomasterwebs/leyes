@@ -169,6 +169,18 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title15",
       "art-176",
       "Artículo 176. Prórroga de las medidas extraordinarias d"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title3",
+      "art-77",
+      "Artículo 77. Admisibilidad del Impuesto sobre el Valor "
+    ],
+    [
+      "BOE-A-2009-8961",
+      "title2",
+      "art-22",
+      "Artículo 22. Facturación desglosada del servicio telefó"
     ]
   ],
   "ive": [

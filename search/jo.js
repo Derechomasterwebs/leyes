@@ -1317,6 +1317,102 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title19",
       "art-199",
       "Artículo 199. Modificación del Real Decreto-ley 4/2023,"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-87",
+      "Artículo 87. Objeto."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-88",
+      "Artículo 88. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-89",
+      "Artículo 89. Principios generales."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-90",
+      "Artículo 90. Objetivos."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-105",
+      "Artículo 105. Requisitos y proceso de atención."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-106",
+      "Artículo 106. Medidas y acciones."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-108",
+      "Artículo 108. Modificación de la Ley 11/2013, de 26 de "
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-114",
+      "Artículo 114. Modificación de la Ley 56/2003, de 16 de "
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title4",
+      "art-53",
+      "Artículo 53. Línea de ayudas ICO-MAPA-SAECA."
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-17",
+      "Artículo 17. Bonificaciones en los contratos de duració"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-28",
+      "Artículo 28. Bonificaciones por la incorporación de per"
+    ],
+    [
+      "BOE-A-2014-6276",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-24307",
+      "title4",
+      "art-24",
+      "Artículo 24. Reservas de posibilidades de pesca."
+    ],
+    [
+      "BOE-A-2023-19027",
+      "title2",
+      "art-21",
+      "Artículo 21. Méritos y competencias evaluables y criter"
+    ],
+    [
+      "BOE-A-1982-20820",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1982-20820",
+      "title5",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "jornadas": [
@@ -1505,6 +1601,36 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title10",
       "art-59",
       "Artículo 59. Medidas especiales en materia de salud púb"
+    ],
+    [
+      "BOE-A-2022-19911",
+      "title1",
+      "art-9",
+      "Artículo 9. Coordinación y seguimiento del Registro Gen"
+    ],
+    [
+      "BOE-A-1985-151",
+      "title4",
+      "articulo-trece",
+      "Artículo trece."
+    ],
+    [
+      "BOE-A-2025-17189",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-41",
+      "Artículo 41. Elementos, contenido, liquidación y pago d"
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-42",
+      "Artículo 42. Elementos, contenido y liquidación de la c"
     ]
   ],
   "joven": [
@@ -1549,6 +1675,30 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title3",
       "art-44",
       "Artículo 44. Controles relativos a la figura de joven a"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-93",
+      "Artículo 93. Funciones del fichero."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-105",
+      "Artículo 105. Requisitos y proceso de atención."
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-35",
+      "Artículo 35. Pactos locales o comarcales de empleo."
+    ],
+    [
+      "BOE-A-2014-6276",
+      "title1",
+      "art-6",
+      "Artículo 6. Alcance de la compatibilidad entre las boni"
     ]
   ],
   "joyas": [
@@ -1657,6 +1807,14 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title8",
       "art-83",
       "Artículo 83. Base para calcular el tipo de retención."
+    ]
+  ],
+  "jobs": [
+    [
+      "BOE-A-2023-19027",
+      "title3",
+      "art-29",
+      "Artículo 29. Convocatoria de los concursos de acceso."
     ]
   ]
 };

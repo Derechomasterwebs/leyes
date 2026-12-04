@@ -1955,6 +1955,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title17",
       "art-308",
       "Artículo 308. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title3",
+      "art-6",
+      "Artículo 6. Competencias."
+    ],
+    [
+      "BOE-A-2024-15213",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de Salud Pública y Equida"
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "bilateral": [
@@ -2203,6 +2227,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-6",
       "Artículo 6. El Sistema General de Movilidad Sostenible."
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-16",
+      "Artículo 16. Procedimiento de aprobación de las ZAR."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title1",
+      "art-5",
+      "Artículo 5. Esfuerzo pesquero."
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title9",
+      "art-54",
+      "Artículo 54. Cooperación y participación pesqueras."
+    ],
+    [
+      "BOE-A-2024-9155",
+      "title1",
+      "art-2",
+      "Artículo 2. La Secretaría de Estado de Ciencia, Innovac"
+    ],
+    [
+      "BOE-A-2024-8193",
+      "title1",
+      "art-8",
+      "Artículo 8. Dirección General de Políticas Turísticas."
     ]
   ],
   "biodiversidad": [
@@ -2355,6 +2409,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-51",
       "Artículo 51. Análisis preliminar de rentabilidad socioa"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-18",
+      "Artículo 18. Efectos de la designación de ZAR."
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title4",
+      "art-24",
+      "Artículo 24. Zonas de repoblación marina."
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title4",
+      "art-25",
+      "Artículo 25. Arrecifes artificiales destinados a la pro"
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title7",
+      "art-46",
+      "Artículo 46. Fomento de la investigación."
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title7",
+      "art-47",
+      "Artículo 47. Objetivos de la investigación pesquera y o"
     ]
   ],
   "biomasa": [
@@ -2483,6 +2567,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-6",
       "Artículo 6. Apoyo a la producción de electricidad a par"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title3",
+      "art-42",
+      "Artículo 42. Tipo impositivo aplicable del Impuesto sob"
     ]
   ],
   "biologica": [
@@ -2533,6 +2623,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General de Biodiversidad, Bosque"
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title8",
+      "art-51",
+      "Artículo 51. Acceso a los recursos genéticos que tengan"
     ]
   ],
   "bilaterales": [
@@ -2673,6 +2775,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-duodecimo-modificacion-de-la-ley-1-1996-de-10-de-en",
       "Artículo duodécimo. Modificación de la Ley 1/1996, de 1"
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title4",
+      "art-27",
+      "Artículo 27. Actividades con efectos negativos intercom"
+    ],
+    [
+      "BOE-A-2024-8193",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Estrategia Industrial "
     ]
   ],
   "biologicas": [
@@ -2735,6 +2849,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-20",
       "Artículo 20. El Comité de Medicamentos Veterinarios."
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title4",
+      "art-27",
+      "Artículo 27. Departamento de Seguridad Química y Riesgo"
     ]
   ],
   "billete": [
@@ -2913,6 +3033,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title10",
       "art-260",
       "Artículo 260. Establecimiento de obligaciones de servic"
+    ],
+    [
+      "BOE-A-1994-12553",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios generales."
+    ],
+    [
+      "BOE-A-1994-12553",
+      "title2",
+      "art-15",
+      "Artículo 15. Emisión y puesta en circulación de billete"
     ]
   ],
   "bienal": [
@@ -2999,6 +3131,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-93",
       "Artículo 93. Prospección y detección de necesidades for"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-6",
+      "Artículo 6. Operaciones subvencionables."
     ]
   ],
   "biblioteca": [
@@ -3181,6 +3319,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title8",
       "articulo-cincuenta-y-dos",
       "Artículo cincuenta y dos"
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-15",
+      "Artículo 15. Modalidad semipresencial, virtual y dual."
+    ],
+    [
+      "BOE-A-2024-15213",
+      "title1",
+      "art-10",
+      "Artículo 10. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2024-8193",
+      "title1",
+      "art-10",
+      "Artículo 10. Secretaría General Técnica."
     ]
   ],
   "bibliotecas": [
@@ -3435,6 +3591,42 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-7",
       "Artículo 7. Oferta formativa y modalidades de enseñanza"
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-57",
+      "Artículo 57. Investigación."
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title3",
+      "art-66",
+      "Artículo 66. Organización de las enseñanzas artísticas "
+    ],
+    [
+      "BOE-A-1982-635",
+      "title3",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1982-635",
+      "title3",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1982-20820",
+      "title5",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-2024-9155",
+      "title1",
+      "art-9",
+      "Artículo 9. La Secretaría General Técnica."
     ]
   ],
   "biotica": [
@@ -3879,6 +4071,78 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "articulo-septimo",
       "Artículo séptimo."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-112",
+      "Artículo 112. Coordinación y seguimiento."
+    ],
+    [
+      "BOE-A-1982-635",
+      "title3",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title2",
+      "art-3",
+      "Artículo 3. Objetivo y fines generales."
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title3",
+      "art-6",
+      "Artículo 6. Competencias."
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title4",
+      "art-9",
+      "Artículo 9. La Presidencia."
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title4",
+      "art-10",
+      "Artículo 10. Consejo Rector."
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title4",
+      "art-24",
+      "Artículo 24. Departamento de Estrategia, Cooperación y "
+    ],
+    [
+      "BOE-A-2024-15213",
+      "title1",
+      "art-10",
+      "Artículo 10. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2026-23604",
+      "title1",
+      "art-2",
+      "Artículo 2. Derecho a la protección específica de las s"
+    ],
+    [
+      "BOE-A-2017-2991",
+      "title4",
+      "art-6",
+      "Artículo 6. Designación de la autoridad competente."
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title4",
+      "art-22",
+      "Artículo 22. Contenido de la autorización."
+    ],
+    [
+      "BOE-A-2024-8193",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Estrategia Industrial "
     ]
   ],
   "bibliotecario": [
@@ -4161,6 +4425,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-6",
       "Artículo 6. Apoyo a la producción de electricidad a par"
+    ],
+    [
+      "BOE-A-2006-2779",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-2779",
+      "title2",
+      "art-8",
+      "Artículo 8. Utilización de biocarburantes y biolíquidos"
     ]
   ],
   "bingo": [
@@ -4273,6 +4549,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-36-quinquies",
       "Artículo 36 quinquies. Mecanismos de evaluación de las "
+    ],
+    [
+      "BOE-A-2026-24307",
+      "title4",
+      "art-8",
+      "Artículo 8. Transmisión temporal entre buques de las po"
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title6",
+      "art-64",
+      "Artículo 64. Definiciones."
     ]
   ],
   "biotecnologia": [
@@ -4413,6 +4701,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title9",
       "art-218",
       "Artículo 218. Hecho imponible."
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title3",
+      "art-6",
+      "Artículo 6. Competencias."
+    ],
+    [
+      "BOE-A-2024-15213",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de Salud Pública y Equida"
     ]
   ],
   "bibliografia": [
@@ -4477,6 +4777,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-21",
       "Artículo 21. El patrimonio histórico, artístico y cultu"
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-19",
+      "Artículo 19. Requisitos mínimos."
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-57",
+      "Artículo 57. Investigación."
     ]
   ],
   "bicentenario": [
@@ -4513,6 +4825,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-50",
       "Artículo 50. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title3",
+      "art-38",
+      "Artículo 38. Tipos impositivos del Impuesto sobre Hidro"
     ]
   ],
   "biodiesel": [
@@ -4527,6 +4845,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-50",
       "Artículo 50. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title3",
+      "art-38",
+      "Artículo 38. Tipos impositivos del Impuesto sobre Hidro"
+    ],
+    [
+      "BOE-A-2006-2779",
+      "title2",
+      "art-8",
+      "Artículo 8. Utilización de biocarburantes y biolíquidos"
     ]
   ],
   "biocombustibles": [
@@ -4573,6 +4903,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-50",
       "Artículo 50. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title3",
+      "art-38",
+      "Artículo 38. Tipos impositivos del Impuesto sobre Hidro"
+    ],
+    [
+      "BOE-A-2006-2779",
+      "title1",
+      "art-2",
+      "Artículo 2. Especificaciones técnicas de gasolinas."
+    ],
+    [
+      "BOE-A-2006-2779",
+      "title2",
+      "art-8",
+      "Artículo 8. Utilización de biocarburantes y biolíquidos"
     ]
   ],
   "biogas": [
@@ -4695,6 +5043,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-50",
       "Artículo 50. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-92",
+      "Artículo 92. Factor de agotamiento: inversión."
     ]
   ],
   "biocombustible": [
@@ -4743,6 +5097,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-87",
       "Artículo 87. Supervisión de los límites al apalancamien"
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title6",
+      "art-154",
+      "Artículo 154. Verificación de la equivalencia."
     ]
   ],
   "bimestral": [
@@ -4909,6 +5269,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-34",
       "Artículo 34. Cumplimiento de los objetivos de suministr"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-26",
+      "Artículo 26. Impulso del biometano en el marco de la re"
     ]
   ],
   "biodegradacion": [
@@ -4989,6 +5355,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen económico, financiero, patrimonial "
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title3",
+      "art-6",
+      "Artículo 6. Competencias."
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title4",
+      "art-27",
+      "Artículo 27. Departamento de Seguridad Química y Riesgo"
+    ],
+    [
+      "BOE-A-2024-15213",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de Salud Pública y Equida"
+    ],
+    [
+      "BOE-A-2017-2312",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas de control y erradicación."
     ]
   ],
   "biomedica": [
@@ -5015,6 +5405,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-22-bis",
       "Artículo 22 bis. Reconocimiento del certificado R3 como"
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title2",
+      "art-4",
+      "Artículo 4. Cooperación y coordinación administrativa."
     ]
   ],
   "bilingue": [
@@ -5057,6 +5453,48 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-45",
       "Artículo 45. Financiación."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-6",
+      "Artículo 6. Operaciones subvencionables."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos de las solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-10",
+      "Artículo 10. Asignación de fondos."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-11",
+      "Artículo 11. Procedimiento de selección y aprobación de"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-20",
+      "Artículo 20. Operaciones subvencionables."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-26",
+      "Artículo 26. Asignación de fondos."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-29",
+      "Artículo 29. Procedimientos específicos de la intervenc"
     ]
   ],
   "biografia": [
@@ -5073,6 +5511,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-24",
       "Artículo 24. Organización de los cursos primero a terce"
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title7",
+      "art-47",
+      "Artículo 47. Objetivos de la investigación pesquera y o"
+    ],
+    [
+      "BOE-A-2017-2312",
+      "title2",
+      "art-6",
+      "Artículo 6. Confirmación oficial y acciones inmediatas."
     ]
   ],
   "biopsicosocial": [
@@ -5171,6 +5621,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-10",
       "Artículo 10. Comité Español de Ética de la Investigació"
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title5",
+      "art-30",
+      "Artículo 30. Comité de Ética y Salud Pública."
     ]
   ],
   "bioliquido": [
@@ -5223,6 +5679,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-6",
       "Artículo 6. Apoyo a la producción de electricidad a par"
+    ],
+    [
+      "BOE-A-2006-2779",
+      "title2",
+      "art-8",
+      "Artículo 8. Utilización de biocarburantes y biolíquidos"
     ]
   ],
   "bimestralmente": [
@@ -5343,6 +5805,92 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-89",
       "Artículo 89. Importe."
+    ]
+  ],
+  "bibliometricos": [
+    [
+      "BOE-A-2007-17492",
+      "title4",
+      "art-14",
+      "Artículo 14. Solicitudes."
+    ]
+  ],
+  "biocustodia": [
+    [
+      "BOE-A-2026-24299",
+      "title3",
+      "art-6",
+      "Artículo 6. Competencias."
+    ]
+  ],
+  "biomonitorizacion": [
+    [
+      "BOE-A-2026-24299",
+      "title3",
+      "art-6",
+      "Artículo 6. Competencias."
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title4",
+      "art-27",
+      "Artículo 27. Departamento de Seguridad Química y Riesgo"
+    ]
+  ],
+  "bibliografica": [
+    [
+      "BOE-A-2026-24299",
+      "title4",
+      "art-25",
+      "Artículo 25. Departamento de Ciencia, Innovación y Cali"
+    ]
+  ],
+  "bibliometria": [
+    [
+      "BOE-A-2023-19027",
+      "title2",
+      "art-26",
+      "Artículo 26. Comisión de evaluación y seguimiento."
+    ]
+  ],
+  "bidasoa": [
+    [
+      "BOE-A-2011-6099",
+      "title1",
+      "art-2",
+      "Artículo 2. Zonas de pesca marítima de recreo."
+    ]
+  ],
+  "biotecnologica": [
+    [
+      "BOE-A-2024-15213",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Cartera Común de Servi"
+    ]
+  ],
+  "biparentales": [
+    [
+      "BOE-A-2026-23604",
+      "title1",
+      "art-2",
+      "Artículo 2. Derecho a la protección específica de las s"
+    ]
+  ],
+  "biblio": [
+    [
+      "BOE-A-1982-20820",
+      "title5",
+      "art-33",
+      "Artículo 33."
+    ]
+  ],
+  "bioeconomicas": [
+    [
+      "BOE-A-2023-7052",
+      "title7",
+      "art-47",
+      "Artículo 47. Objetivos de la investigación pesquera y o"
     ]
   ]
 };

@@ -45,6 +45,18 @@ window.BOE_SEARCH_SHARDS["iz"] = {
       "title8",
       "art-130",
       "Artículo 130. Definición y ámbito del servicio portuari"
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title2",
+      "art-10",
+      "Artículo 10. Definiciones."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title2",
+      "art-16",
+      "Artículo 16. Medidas técnicas de la red de arrastre en "
     ]
   ]
 };

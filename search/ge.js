@@ -2009,6 +2009,210 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-132",
       "Artículo 132. Régimen de prestación."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-67",
+      "Artículo 67. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 22/1973, de 21 de j"
+    ],
+    [
+      "BOE-A-1982-20820",
+      "title3",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-36",
+      "Artículo 36. Designación de operador para la prestación"
+    ],
+    [
+      "BOE-A-2017-2991",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-2991",
+      "title2",
+      "art-2-bis",
+      "Artículo 2 bis. Normas adicionales para las agrupacione"
+    ],
+    [
+      "BOE-A-2017-2991",
+      "title4",
+      "art-6",
+      "Artículo 6. Designación de la autoridad competente."
+    ],
+    [
+      "BOE-A-2017-2991",
+      "title4",
+      "art-7",
+      "Artículo 7. Verificación del cumplimiento de los pliego"
+    ],
+    [
+      "BOE-A-2017-2991",
+      "title8",
+      "art-16",
+      "Artículo 16. Regulación sobre la indicación del uso de "
+    ],
+    [
+      "BOE-A-2018-12837",
+      "title1",
+      "art-3",
+      "Artículo 3. Etiquetado. Indicación del origen de la lec"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-2",
+      "Artículo 2. Legitimación para presentar solicitud de re"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-3",
+      "Artículo 3. Presentación de solicitud de registro."
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-4",
+      "Artículo 4. Estudio justificativo de la solicitud de re"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento nacional de oposición de la s"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-9",
+      "Artículo 9. Envío a la Comisión Europea de la solicitud"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-11",
+      "Artículo 11. Examen por la Comisión Europea y procedimi"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-12",
+      "Artículo 12. Procedimiento nacional en el procedimiento"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-13",
+      "Artículo 13. Legitimación para presentar solicitud de m"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-15",
+      "Artículo 15. Examen de la solicitud de modificación del"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-20",
+      "Artículo 20. Legitimación para presentar solicitud de c"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title4",
+      "art-51",
+      "Artículo 51. Presentación de oposición a solicitudes de"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title4",
+      "art-52",
+      "Artículo 52. Protección nacional transitoria de las ind"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title5",
+      "art-55",
+      "Artículo 55. Mesa de coordinación de la calidad diferen"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title6",
+      "art-57",
+      "Artículo 57. Presentación de la solicitud para la adopc"
+    ],
+    [
+      "BOE-A-2015-5288",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-5288",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5288",
+      "title2",
+      "art-8",
+      "Artículo 8. Órganos de cooperación en materia de Denomi"
+    ],
+    [
+      "BOE-A-2015-5288",
+      "title3",
+      "art-10",
+      "Artículo 10. Denominaciones de Origen Protegidas e Indi"
+    ],
+    [
+      "BOE-A-2015-5288",
+      "title3",
+      "art-11",
+      "Artículo 11. Denominaciones de Origen e Indicaciones Ge"
+    ],
+    [
+      "BOE-A-2015-5288",
+      "title3",
+      "art-14",
+      "Artículo 14. Reconocimiento de Denominaciones de Origen"
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title4",
+      "art-10",
+      "Artículo 10. Modificación de la instalación."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "gestionadas": [
@@ -2341,6 +2545,72 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-12",
       "Artículo 12. Puertos e instalaciones gestionadas por el"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title2",
+      "art-34",
+      "Artículo 34. Creación del Programa Auto+."
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title4",
+      "art-48",
+      "Artículo 48. Crédito extraordinario en el Ministerio de"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title4",
+      "art-49",
+      "Artículo 49. Crédito extraordinario en el Ministerio de"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title5",
+      "art-57",
+      "Artículo 57. Crédito extraordinario en el Ministerio de"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title5",
+      "art-60",
+      "Artículo 60. Crédito extraordinario en el Ministerio de"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title4",
+      "art-19",
+      "Artículo 19. Cambios de residencia, operaciones realiza"
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title5",
+      "art-35",
+      "Artículo 35. Cese de la actividad en caso de agotamient"
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title4",
+      "art-12",
+      "Artículo 12. Contenido de la solicitud."
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title4",
+      "art-19",
+      "Artículo 19. Informe del organismo de cuenca."
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title4",
+      "art-26",
+      "Artículo 26. Revisión de la autorización ambiental inte"
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title5",
+      "art-30",
+      "Artículo 30. Control, inspección y sanción."
     ]
   ],
   "gestionados": [
@@ -3003,6 +3273,66 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-87",
       "Artículo 87. Importe."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title2",
+      "art-17",
+      "Artículo 17. Gestión directa de los aeropuertos de inte"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title2",
+      "art-19",
+      "Artículo 19. Definiciones en el ámbito aeroportuario."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-114",
+      "Artículo 114. Modificación de la Ley 56/2003, de 16 de "
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-116",
+      "Artículo 116. Modificación de la Ley 14/1994, de 1 de j"
+    ],
+    [
+      "BOE-A-2022-19911",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-24439",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos de soberanía digital."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-113",
+      "Artículo 113. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-16",
+      "Artículo 16. Centros de enseñanzas artísticas superiore"
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title4",
+      "art-89",
+      "Artículo 89. Liquidación de aportaciones por integració"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-66",
+      "Artículo 66. Resolución de concesión de la ayuda."
     ]
   ],
   "generales": [
@@ -4039,6 +4369,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-16",
       "Artículo 16. Denominación y naturaleza."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title6",
+      "art-36",
+      "Artículo 36. Deducción por inversiones en producciones "
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title4",
+      "art-18",
+      "Artículo 18. Composición de la Comisión Intersectorial."
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title4",
+      "art-21",
+      "Artículo 21. El Consejo de Participación Social."
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title5",
+      "art-29",
+      "Artículo 29. Comités y grupos de trabajo."
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title5",
+      "art-30",
+      "Artículo 30. Comité de Ética y Salud Pública."
     ]
   ],
   "gestores": [
@@ -4833,6 +5193,84 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-55",
       "Artículo 55. Sanciones."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title2",
+      "art-47",
+      "Artículo 47. Medidas compensatorias en materia de calid"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-67",
+      "Artículo 67. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2026-24439",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-24439",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para el otorgamiento de los perm"
+    ],
+    [
+      "BOE-A-2026-24439",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos de soberanía digital."
+    ],
+    [
+      "BOE-A-2026-24439",
+      "title1",
+      "art-9",
+      "Artículo 9. Compensación por desviaciones respecto de l"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-10",
+      "Artículo 10. Incremento de la transparencia sobre las c"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-25",
+      "Artículo 25. Extensión excepcional del quinto hito admi"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title2",
+      "art-28-bis",
+      "Artículo 28 bis. Seguimiento reforzado de márgenes brut"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title2",
+      "art-29",
+      "Artículo 29. Proyectos Estratégicos de Inversión y crea"
+    ],
+    [
+      "BOE-A-2024-15213",
+      "title1",
+      "art-9",
+      "Artículo 9. Subsecretaría de Sanidad."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title3",
+      "art-74",
+      "Artículo 74. Modalidades de pago de la ayuda."
     ]
   ],
   "gestionar": [
@@ -6175,6 +6613,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-40",
       "Artículo 40. Obligaciones de los gestores de aeropuerto"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-114",
+      "Artículo 114. Determinación de la base imponible por el"
+    ],
+    [
+      "BOE-A-2026-24307",
+      "title4",
+      "art-15",
+      "Artículo 15. Regularización del exceso de consumo de po"
+    ],
+    [
+      "BOE-A-2026-24307",
+      "title4",
+      "art-16",
+      "Artículo 16. Compensación de excesos de capturas."
+    ],
+    [
+      "BOE-A-1982-20820",
+      "title4",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios informadores de la autorización "
     ]
   ],
   "gestionara": [
@@ -6291,6 +6759,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-28",
       "Artículo 28. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2014-6276",
+      "title1",
+      "art-6",
+      "Artículo 6. Alcance de la compatibilidad entre las boni"
+    ],
+    [
+      "BOE-A-2026-24307",
+      "title4",
+      "art-13",
+      "Artículo 13. Gestión conjunta de las posibilidades de p"
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title3",
+      "art-14",
+      "Artículo 14. Medidas de conservación de los recursos pe"
+    ],
+    [
+      "BOE-A-2024-9155",
+      "title1",
+      "art-2",
+      "Artículo 2. La Secretaría de Estado de Ciencia, Innovac"
     ]
   ],
   "genere": [
@@ -6527,6 +7019,60 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-82",
       "Artículo 82. Plazo de las concesiones."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title1",
+      "art-3",
+      "Artículo 3. Cancelación de las operaciones de préstamo "
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title2",
+      "art-56",
+      "Artículo 56. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title4",
+      "art-15-bis",
+      "Artículo 15 bis. Asimetrías híbridas."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title4",
+      "art-21",
+      "Artículo 21. Exención sobre dividendos y rentas derivad"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title4",
+      "art-26",
+      "Artículo 26. Compensación de bases imponibles negativas"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title6",
+      "art-36",
+      "Artículo 36. Deducción por inversiones en producciones "
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title6",
+      "art-39",
+      "Artículo 39. Normas comunes a las deducciones previstas"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-100",
+      "Artículo 100. Imputación de rentas positivas obtenidas "
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title8",
+      "art-130",
+      "Artículo 130. Derecho a la conversión de activos por im"
     ]
   ],
   "gerentes": [
@@ -6645,6 +7191,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-135",
       "Artículo 135. Requisitos y procedimiento de otorgamient"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-31",
+      "Artículo 31. Bonificaciones respecto de personas contra"
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-28",
+      "Artículo 28. Conexión a la red pública y acceso al serv"
+    ],
+    [
+      "BOE-A-2017-2312",
+      "title2",
+      "art-14",
+      "Artículo 14. Comunicación al Ministerio de Agricultura "
+    ],
+    [
+      "BOE-A-2015-5288",
+      "title3",
+      "art-13",
+      "Artículo 13. Protección."
+    ],
+    [
+      "BOE-A-2015-5288",
+      "title6",
+      "art-32",
+      "Artículo 32. Infracciones muy graves."
     ]
   ],
   "generar": [
@@ -7091,6 +7667,54 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title13",
       "art-282",
       "Artículo 282. Ámbito y régimen de exigencia."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 7/1996, de 15 de ene"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-48",
+      "Artículo 48. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title3",
+      "art-6",
+      "Artículo 6. Competencias."
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title4",
+      "art-25",
+      "Artículo 25. Departamento de Ciencia, Innovación y Cali"
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title4",
+      "art-27",
+      "Artículo 27. Departamento de Seguridad Química y Riesgo"
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title9",
+      "art-48",
+      "Artículo 48. Recursos de la AESAP."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-60",
+      "Artículo 60. Criterios de admisibilidad de las personas"
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title4",
+      "art-12",
+      "Artículo 12. Contenido de la solicitud."
     ]
   ],
   "generados": [
@@ -7501,6 +8125,96 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title17",
       "art-306",
       "Artículo 306. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title2",
+      "art-19",
+      "Artículo 19. Definiciones en el ámbito aeroportuario."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title2",
+      "art-35",
+      "Artículo 35. Información suministrada."
+    ],
+    [
+      "BOE-A-2026-24439",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title4",
+      "art-21",
+      "Artículo 21. Exención sobre dividendos y rentas derivad"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title6",
+      "art-38-bis",
+      "Artículo 38 bis. Deducción por inversiones realizadas p"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-67",
+      "Artículo 67. Reglas especiales de incorporación de enti"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-74",
+      "Artículo 74. Efectos de la pérdida del régimen de conso"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title8",
+      "art-130",
+      "Artículo 130. Derecho a la conversión de activos por im"
+    ],
+    [
+      "BOE-A-2026-24307",
+      "title2",
+      "art-4",
+      "Artículo 4. Acceso a los recursos pesqueros en aguas ba"
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title4",
+      "art-25",
+      "Artículo 25. Departamento de Ciencia, Innovación y Cali"
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-35",
+      "Artículo 35. Concepto y objetivos."
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-44",
+      "Artículo 44. Coste neto de las obligaciones relativas a"
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title4",
+      "art-10",
+      "Artículo 10. Modificación de la instalación."
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title4",
+      "art-12",
+      "Artículo 12. Contenido de la solicitud."
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title4",
+      "art-22",
+      "Artículo 22. Contenido de la autorización."
     ]
   ],
   "geografica": [
@@ -7977,6 +8691,258 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-45-ter",
       "Artículo 45 ter. Infracciones en relación con la utiliz"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 22/1973, de 21 de j"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-114",
+      "Artículo 114. Modificación de la Ley 56/2003, de 16 de "
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-18",
+      "Artículo 18. Efectos de la designación de ZAR."
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title3",
+      "art-6",
+      "Artículo 6. Competencias."
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title4",
+      "art-21",
+      "Artículo 21. Declaración de zonas de protección pesquer"
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-27",
+      "Artículo 27. Concepto y delimitación de los servicios q"
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-32",
+      "Artículo 32. Teléfonos públicos de pago u otros puntos "
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-44",
+      "Artículo 44. Coste neto de las obligaciones relativas a"
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title6",
+      "art-64",
+      "Artículo 64. Definiciones."
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title6",
+      "art-88",
+      "Artículo 88. Información relativa a la interceptación."
+    ],
+    [
+      "BOE-A-2017-2991",
+      "title2",
+      "art-2-bis",
+      "Artículo 2 bis. Normas adicionales para las agrupacione"
+    ],
+    [
+      "BOE-A-2017-2991",
+      "title2",
+      "art-2-ter",
+      "Artículo 2 ter. Sistema de reconocimiento de las agrupa"
+    ],
+    [
+      "BOE-A-2017-2991",
+      "title2",
+      "art-3-bis",
+      "Artículo 3 bis. Normas adicionales para las agrupacione"
+    ],
+    [
+      "BOE-A-2017-2991",
+      "title8",
+      "art-16",
+      "Artículo 16. Regulación sobre la indicación del uso de "
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-3",
+      "Artículo 3. Presentación de solicitud de registro."
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-4",
+      "Artículo 4. Estudio justificativo de la solicitud de re"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-5",
+      "Artículo 5. Examen de la solicitud de registro."
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento nacional de oposición de la s"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-7",
+      "Artículo 7. Legitimación para presentar oposición a la "
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-8",
+      "Artículo 8. Resolución de la solicitud de registro."
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-10",
+      "Artículo 10. Solicitud de suspensión del examen de la C"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-12",
+      "Artículo 12. Procedimiento nacional en el procedimiento"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-13",
+      "Artículo 13. Legitimación para presentar solicitud de m"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-14",
+      "Artículo 14. Presentación de solicitud de modificación "
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-20",
+      "Artículo 20. Legitimación para presentar solicitud de c"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-21",
+      "Artículo 21. Presentación de solicitud de cancelación."
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-23",
+      "Artículo 23. Procedimiento nacional de oposición de la "
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title4",
+      "art-52",
+      "Artículo 52. Protección nacional transitoria de las ind"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title4",
+      "art-53",
+      "Artículo 53. Certificación del cumplimiento del pliego "
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title5",
+      "art-55",
+      "Artículo 55. Mesa de coordinación de la calidad diferen"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title6",
+      "art-56",
+      "Artículo 56. Solicitantes de normas vinculantes para la"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title6",
+      "art-58",
+      "Artículo 58. Requisitos del acuerdo previo para la regu"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title6",
+      "art-59",
+      "Artículo 59. Requisitos del plan para la regulación de "
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-57",
+      "Artículo 57. Productos y países admisibles."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-61",
+      "Artículo 61. Criterios de admisibilidad de los programa"
+    ],
+    [
+      "BOE-A-2015-5288",
+      "title3",
+      "art-11",
+      "Artículo 11. Denominaciones de Origen e Indicaciones Ge"
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title3",
+      "art-7",
+      "Artículo 7. Valores límite de emisión y medidas técnica"
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2009-8961",
+      "title2",
+      "art-3",
+      "Artículo 3. Derechos de los usuarios finales."
+    ],
+    [
+      "BOE-A-2009-8961",
+      "title2",
+      "art-4",
+      "Artículo 4. Servicios que se incluyen en el ámbito del "
     ]
   ],
   "generacion": [
@@ -9903,6 +10869,114 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title9",
       "art-234",
       "Artículo 234. Cuota íntegra."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title2",
+      "art-22",
+      "Artículo 22. Garantías para el mantenimiento de la red "
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title5",
+      "art-122",
+      "Artículo 122. Modificación de la Ley 35/2006, de 28 de "
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title4",
+      "art-11",
+      "Artículo 11. Imputación temporal. Inscripción contable "
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title4",
+      "art-21",
+      "Artículo 21. Exención sobre dividendos y rentas derivad"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title4",
+      "art-23",
+      "Artículo 23. Reducción de las rentas procedentes de det"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title6",
+      "art-35",
+      "Artículo 35. Deducción por actividades de investigación"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title6",
+      "art-39",
+      "Artículo 39. Normas comunes a las deducciones previstas"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-62",
+      "Artículo 62. Determinación de la base imponible del gru"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-80",
+      "Artículo 80. Régimen fiscal del canje de valores."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-84",
+      "Artículo 84. Subrogación en los derechos y las obligaci"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-85",
+      "Artículo 85. Pérdidas de los establecimientos permanent"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-88",
+      "Artículo 88. Normas para evitar la doble imposición."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-115",
+      "Artículo 115. Tipo de gravamen y cuota."
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title6",
+      "art-86",
+      "Artículo 86. Requisitos generales."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos de admisibilidad."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-13",
+      "Artículo 13. Cálculo de la ayuda."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-26",
+      "Artículo 26. Asignación de fondos."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-64",
+      "Artículo 64. Asignación de fondos."
     ]
   ],
   "geografico": [
@@ -10235,6 +11309,72 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-136",
       "Artículo 136. Compensaciones económicas."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-114",
+      "Artículo 114. Modificación de la Ley 56/2003, de 16 de "
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title6",
+      "art-29",
+      "Artículo 29. El tipo de gravamen."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title6",
+      "art-30-bis",
+      "Artículo 30 bis. Tributación mínima."
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-61",
+      "Artículo 61. Internacionalización."
+    ],
+    [
+      "BOE-A-2026-24307",
+      "title4",
+      "art-13",
+      "Artículo 13. Gestión conjunta de las posibilidades de p"
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title5",
+      "art-34",
+      "Artículo 34. Gestión conjunta de posibilidades de pesca"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-3",
+      "Artículo 3. Presentación de solicitud de registro."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5288",
+      "title3",
+      "art-13",
+      "Artículo 13. Protección."
+    ],
+    [
+      "BOE-A-2015-5288",
+      "title4",
+      "art-20",
+      "Artículo 20. Ámbito geográfico."
+    ],
+    [
+      "BOE-A-2015-5288",
+      "title6",
+      "art-32",
+      "Artículo 32. Infracciones muy graves."
     ]
   ],
   "gestionarse": [
@@ -10425,6 +11565,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-97",
       "Artículo 97. Nodos logísticos de importancia estratégic"
+    ],
+    [
+      "BOE-A-2026-24307",
+      "title4",
+      "art-13",
+      "Artículo 13. Gestión conjunta de las posibilidades de p"
+    ],
+    [
+      "BOE-A-2026-24307",
+      "title4",
+      "art-23",
+      "Artículo 23. Mecanismo de optimización."
     ]
   ],
   "genitales": [
@@ -10551,6 +11703,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-59-bis",
       "Artículo 59 bis. Definiciones."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-6",
+      "Artículo 6. Operaciones subvencionables."
     ]
   ],
   "genealogico": [
@@ -11553,6 +12711,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title9",
       "art-182",
       "Artículo 182. Bonificaciones singulares."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title4",
+      "art-15-bis",
+      "Artículo 15 bis. Asimetrías híbridas."
     ]
   ],
   "generador": [
@@ -11705,6 +12869,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-53",
       "Artículo 53. Representantes."
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-25",
+      "Artículo 25. Extensión excepcional del quinto hito admi"
     ]
   ],
   "generalista": [
@@ -11847,6 +13017,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-22",
+      "Artículo 22. Denominación de los centros públicos."
     ]
   ],
   "gestionado": [
@@ -12035,6 +13211,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-90",
       "Artículo 90. Prestación patrimonial pública por servici"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 55/2007, de 28 de di"
+    ],
+    [
+      "BOE-A-2022-19911",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title2",
+      "art-9",
+      "Artículo 9. Registro General de la Flota Pesquera."
     ]
   ],
   "generan": [
@@ -12133,6 +13327,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-132",
       "Artículo 132. Régimen de prestación."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title6",
+      "art-36",
+      "Artículo 36. Deducción por inversiones en producciones "
     ]
   ],
   "geolocalizacion": [
@@ -13353,6 +14553,66 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-44",
       "Artículo 44. Principios aplicables a las obligaciones d"
+    ],
+    [
+      "BOE-A-2026-24439",
+      "title1",
+      "art-9",
+      "Artículo 9. Compensación por desviaciones respecto de l"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title4",
+      "art-15-bis",
+      "Artículo 15 bis. Asimetrías híbridas."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title4",
+      "art-21",
+      "Artículo 21. Exención sobre dividendos y rentas derivad"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title4",
+      "art-23",
+      "Artículo 23. Reducción de las rentas procedentes de det"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title6",
+      "art-36",
+      "Artículo 36. Deducción por inversiones en producciones "
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-30",
+      "Artículo 30. Medida de apoyo a la prolongación del peri"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-21",
+      "Artículo 21. Requisitos de las solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-22",
+      "Artículo 22. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2024-8193",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Estrategia Industrial "
+    ],
+    [
+      "BOE-A-2024-8193",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de Programas Industriales"
     ]
   ],
   "gestantes": [
@@ -13485,6 +14745,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-2",
       "Artículo 2. Presupuesto objetivo."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title5",
+      "art-35",
+      "Artículo 35. Artes menores de trampa."
     ]
   ],
   "generada": [
@@ -13841,6 +15107,108 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-16",
       "Artículo 16. Orientaciones generales para una movilidad"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-92",
+      "Artículo 92. Creación y naturaleza."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-98",
+      "Artículo 98. Procedimiento para la inscripción."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-99",
+      "Artículo 99. Lista única de demanda."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-101",
+      "Artículo 101. Modificación de los datos y baja en el si"
+    ],
+    [
+      "BOE-A-2026-24439",
+      "title1",
+      "art-8",
+      "Artículo 8. Correlación horaria."
+    ],
+    [
+      "BOE-A-2026-24439",
+      "title1",
+      "art-9",
+      "Artículo 9. Compensación por desviaciones respecto de l"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title4",
+      "art-21",
+      "Artículo 21. Exención sobre dividendos y rentas derivad"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title5",
+      "art-27",
+      "Artículo 27. Período impositivo."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title6",
+      "art-36",
+      "Artículo 36. Deducción por inversiones en producciones "
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title6",
+      "art-39",
+      "Artículo 39. Normas comunes a las deducciones previstas"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-67",
+      "Artículo 67. Reglas especiales de incorporación de enti"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-77",
+      "Artículo 77. Régimen de las rentas derivadas de la tran"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-80",
+      "Artículo 80. Régimen fiscal del canje de valores."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-81",
+      "Artículo 81. Tributación de los socios en las operacion"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-114",
+      "Artículo 114. Determinación de la base imponible por el"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-21",
+      "Artículo 21. Requisitos de las solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-22",
+      "Artículo 22. Gastos subvencionables."
     ]
   ],
   "generos": [
@@ -13861,6 +15229,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-58",
       "Artículo 58. Deducción por rentas obtenidas en Ceuta y "
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title6",
+      "art-33",
+      "Artículo 33. Bonificación por rentas obtenidas en Ceuta"
     ]
   ],
   "geotermicos": [
@@ -13869,6 +15243,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-57",
       "Artículo 57."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-92",
+      "Artículo 92. Factor de agotamiento: inversión."
     ]
   ],
   "generalitat": [
@@ -14757,6 +16137,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Derecho a la movilidad sostenible."
+    ],
+    [
+      "BOE-A-1982-20820",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "generaus": [
@@ -14857,6 +16249,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-8",
       "Artículo 8. Dirección General de Calidad y Evaluación A"
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "gestoras": [
@@ -15991,6 +17389,66 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-59",
       "Artículo 59. Criterios para la graduación de las sancio"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title1",
+      "art-3",
+      "Artículo 3. Cancelación de las operaciones de préstamo "
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title5",
+      "art-122",
+      "Artículo 122. Modificación de la Ley 35/2006, de 28 de "
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title4",
+      "art-11",
+      "Artículo 11. Imputación temporal. Inscripción contable "
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title4",
+      "art-15",
+      "Artículo 15. Gastos no deducibles."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title4",
+      "art-25",
+      "Artículo 25. Reserva de capitalización."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title6",
+      "art-39",
+      "Artículo 39. Normas comunes a las deducciones previstas"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-65",
+      "Artículo 65. Incorporaciones."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-74",
+      "Artículo 74. Efectos de la pérdida del régimen de conso"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-84",
+      "Artículo 84. Subrogación en los derechos y las obligaci"
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title7",
+      "art-47",
+      "Artículo 47. Objetivos de la investigación pesquera y o"
     ]
   ],
   "generadoras": [
@@ -16053,6 +17511,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-5",
       "Artículo 5. Instalaciones existentes."
+    ],
+    [
+      "BOE-A-1982-635",
+      "title6",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-1982-20820",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title3",
+      "art-8",
+      "Artículo 8. Información, comunicación y acceso a la inf"
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title4",
+      "art-12",
+      "Artículo 12. Contenido de la solicitud."
     ]
   ],
   "generadora": [
@@ -16225,6 +17707,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-197-ter-2",
       "Artículo 197 terdecies. Requisitos de organización para"
+    ],
+    [
+      "BOE-A-2024-9155",
+      "title1",
+      "art-8",
+      "Artículo 8. La Subsecretaría de Ciencia, Innovación y U"
+    ],
+    [
+      "BOE-A-2009-8961",
+      "title2",
+      "art-8",
+      "Artículo 8. Contenido de los contratos."
+    ],
+    [
+      "BOE-A-2009-8961",
+      "title2",
+      "art-26",
+      "Artículo 26. Servicio de atención al cliente de los ope"
     ]
   ],
   "generica": [
@@ -16335,6 +17835,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "articulo-once",
       "Artículo once."
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-22",
+      "Artículo 22. Denominación de los centros públicos."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "generalmente": [
@@ -16493,6 +18005,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-de-enjuiciamiento-ci",
       "Artículo primero. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title4",
+      "art-18",
+      "Artículo 18. Operaciones vinculadas."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title4",
+      "art-69",
+      "Artículo 69. Provisiones técnicas."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title5",
+      "art-30",
+      "Artículo 30. Artes menores de enmalle y/o enredo."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title5",
+      "art-33",
+      "Artículo 33. Artes menores de anzuelo."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title3",
+      "art-75",
+      "Artículo 75. Contribuciones en especie."
     ]
   ],
   "gestione": [
@@ -16663,6 +18205,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title9",
       "art-234",
       "Artículo 234. Cuota íntegra."
+    ],
+    [
+      "BOE-A-1985-151",
+      "title4",
+      "articulo-doce",
+      "Artículo doce."
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title6",
+      "art-38",
+      "Artículo 38. Régimen de personal."
     ]
   ],
   "generico": [
@@ -16965,6 +18519,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title11",
       "art-85",
       "Artículo 85. Imputación de rentas inmobiliarias."
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-40",
+      "Artículo 40. Componentes de coste neto del servicio uni"
     ]
   ],
   "gerencia": [
@@ -17045,6 +18605,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "articulo-doscientos-dieciseis",
       "Artículo doscientos dieciséis."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title2",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title2",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "gerente": [
@@ -17185,6 +18757,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "articulo-doscientos-quince",
       "Artículo doscientos quince."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title2",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "genericos": [
@@ -17289,6 +18867,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title23",
       "art-707",
       "Artículo 707. Tramitación del plan de liquidación."
+    ],
+    [
+      "BOE-A-2024-15213",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Cartera Común de Servi"
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-46",
+      "Artículo 46. Regularización anual de la cotización."
     ]
   ],
   "gestacion": [
@@ -17521,6 +19111,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-120",
       "Artículo 120. Registros de Empresas Prestadoras de Serv"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title2",
+      "art-46",
+      "Artículo 46. Información a las autoridades administrati"
     ]
   ],
   "geograficamente": [
@@ -17547,6 +19143,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-42",
+      "Artículo 42. Derecho de acceso."
+    ],
+    [
+      "BOE-A-2017-2312",
+      "title2",
+      "art-6",
+      "Artículo 6. Confirmación oficial y acciones inmediatas."
     ]
   ],
   "genital": [
@@ -17657,6 +19265,42 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title20",
       "art-439-quater",
       "Artículo 439 quater."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title2",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title2",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title2",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title2",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "gestionaran": [
@@ -17777,6 +19421,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos generales."
+    ],
+    [
+      "BOE-A-2026-24307",
+      "title2",
+      "art-4",
+      "Artículo 4. Acceso a los recursos pesqueros en aguas ba"
+    ],
+    [
+      "BOE-A-2024-15213",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de Salud Pública y Equida"
     ]
   ],
   "generaria": [
@@ -17835,6 +19491,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title2",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "genericamente": [
@@ -17941,6 +19603,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-16",
       "Artículo 16. Dirección General del Instituto Geográfico"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-96",
+      "Artículo 96. Factor de agotamiento: requisitos."
     ]
   ],
   "geodesia": [
@@ -18025,6 +19693,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-12",
       "Artículo 12. Obligación de información."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-99",
+      "Artículo 99. Amortización de inversiones intangibles y "
     ]
   ],
   "geomagnetismo": [
@@ -18085,6 +19759,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-9",
       "Artículo 9. Régimen jurídico de las actividades."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-67",
+      "Artículo 67. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 22/1973, de 21 de j"
     ]
   ],
   "geoespacial": [
@@ -18177,6 +19863,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-2991",
+      "title8",
+      "art-14",
+      "Artículo 14. Solicitud y reconocimiento de paraje calif"
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "geologicos": [
@@ -18221,6 +19925,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General de Política Energética y "
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-90",
+      "Artículo 90. Entidades mineras: libertad de amortizació"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-92",
+      "Artículo 92. Factor de agotamiento: inversión."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-99",
+      "Artículo 99. Amortización de inversiones intangibles y "
     ]
   ],
   "geologico": [
@@ -18291,6 +20013,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-54",
       "Artículo 54. Reducciones por aportaciones a patrimonios"
+    ],
+    [
+      "BOE-A-2026-24307",
+      "title2",
+      "art-4",
+      "Artículo 4. Acceso a los recursos pesqueros en aguas ba"
     ]
   ],
   "generarse": [
@@ -18349,6 +20077,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title11",
       "art-36",
       "Artículo 36. Inclusión o exclusión de entidades constit"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title8",
+      "art-130",
+      "Artículo 130. Derecho a la conversión de activos por im"
     ]
   ],
   "gestionada": [
@@ -18531,6 +20265,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-82",
       "Artículo 82. Oficina para la Facilitación de Pruebas de"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title2",
+      "art-21",
+      "Artículo 21. Servicio de interés económico general."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-60",
+      "Artículo 60. Retribución de las actividades reguladas."
+    ],
+    [
+      "BOE-A-2022-19911",
+      "title1",
+      "art-3",
+      "Artículo 3. Registro General de las Mejores Técnicas Di"
+    ],
+    [
+      "BOE-A-2023-19027",
+      "title3",
+      "art-29",
+      "Artículo 29. Convocatoria de los concursos de acceso."
     ]
   ],
   "germenes": [
@@ -18581,6 +20339,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-11",
       "Artículo 11. La Dirección General de Política Comercial"
+    ],
+    [
+      "BOE-A-2024-15213",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Cartera Común de Servi"
     ]
   ],
   "geometricos": [
@@ -18865,6 +20629,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-26",
       "Artículo 26. Prevención en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "gerontologica": [
@@ -18939,6 +20709,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-61",
       "Artículo 61. Controles sobre el terreno de las interven"
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas de la política de pesca marítima."
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title8",
+      "art-51",
+      "Artículo 51. Acceso a los recursos genéticos que tengan"
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title8",
+      "art-52",
+      "Artículo 52. Autoridad competente."
     ]
   ],
   "geoespaciales": [
@@ -19071,6 +20865,74 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-4",
       "Artículo 4. Derecho a solicitar la prestación de ayuda "
+    ]
+  ],
+  "geodesica": [
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 22/1973, de 21 de j"
+    ]
+  ],
+  "georreferenciado": [
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-16",
+      "Artículo 16. Procedimiento de aprobación de las ZAR."
+    ]
+  ],
+  "geologica": [
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-96",
+      "Artículo 96. Factor de agotamiento: requisitos."
+    ]
+  ],
+  "gestcuotas": [
+    [
+      "BOE-A-2026-24307",
+      "title4",
+      "art-27",
+      "Artículo 27. Seguimiento del consumo de las posibilidad"
+    ]
+  ],
+  "geometricamente": [
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title3",
+      "art-92",
+      "Artículo 92."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title3",
+      "art-93",
+      "Artículo 93."
+    ]
+  ],
+  "geotecnicas": [
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-58",
+      "Artículo 58."
+    ]
+  ],
+  "generalidades": [
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-61",
+      "Artículo 61."
     ]
   ]
 };

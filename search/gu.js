@@ -187,6 +187,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "articulo-decimo-modificacion-de-la-ley-de-procedimiento-labo",
       "Artículo décimo. Modificación de la Ley de Procedimient"
+    ],
+    [
+      "BOE-A-2026-23604",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "gubernativa": [
@@ -473,6 +479,108 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title9",
       "art-245",
       "Artículo 245. Bonificaciones de las tasas de actividad "
+    ],
+    [
+      "BOE-A-2022-19911",
+      "title1",
+      "art-9",
+      "Artículo 9. Coordinación y seguimiento del Registro Gen"
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title5",
+      "art-111",
+      "Artículo 111. Transparencia de la actuación supervisora"
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-43",
+      "Artículo 43. Derechos relativos a la formación académic"
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title5",
+      "art-30",
+      "Artículo 30. Artes menores de enmalle y/o enredo."
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title4",
+      "art-27",
+      "Artículo 27. Departamento de Seguridad Química y Riesgo"
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title3",
+      "art-20",
+      "Artículo 20. Condiciones exigibles a los operadores que"
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-30",
+      "Artículo 30. Guías telefónicas."
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-31",
+      "Artículo 31. Servicio de consulta telefónica sobre núme"
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-37",
+      "Artículo 37. Prestación del servicio universal mediante"
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-40",
+      "Artículo 40. Componentes de coste neto del servicio uni"
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-43",
+      "Artículo 43. Coste neto de las obligaciones relativas a"
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title6",
+      "art-67",
+      "Artículo 67. Guías de servicios de comunicaciones elect"
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title6",
+      "art-68",
+      "Artículo 68. Prestación de los servicios de elaboración"
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title6",
+      "art-69",
+      "Artículo 69. Llamadas no solicitadas para fines de vent"
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title6",
+      "art-71",
+      "Artículo 71. Visualización y restricción de la línea de"
+    ],
+    [
+      "BOE-A-2009-8961",
+      "title2",
+      "art-28",
+      "Artículo 28. Medidas para garantizar la accesibilidad a"
+    ],
+    [
+      "BOE-A-2009-8961",
+      "title2",
+      "art-31",
+      "Artículo 31. Derechos en materia de protección de datos"
     ]
   ],
   "guia": [
@@ -559,6 +667,30 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-49",
       "Artículo 49. Autoridad nacional competente."
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-27",
+      "Artículo 27. Concepto y delimitación de los servicios q"
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-30",
+      "Artículo 30. Guías telefónicas."
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title6",
+      "art-67",
+      "Artículo 67. Guías de servicios de comunicaciones elect"
+    ],
+    [
+      "BOE-A-2009-8961",
+      "title2",
+      "art-4",
+      "Artículo 4. Servicios que se incluyen en el ámbito del "
     ]
   ],
   "guidelines": [
@@ -567,6 +699,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-25",
       "Artículo 25. Aseguramiento de la calidad de las enseñan"
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-58",
+      "Artículo 58. Garantía de la calidad de las enseñanzas a"
     ]
   ],
   "guarda": [
@@ -1031,6 +1169,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2026-23604",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-23604",
+      "title1",
+      "art-3",
+      "Artículo 3. Supuestos protegidos."
+    ],
+    [
+      "BOE-A-2026-21872",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-47-2015-de-21-de-oct",
+      "Artículo segundo. Modificación de la Ley 47/2015, de 21"
     ]
   ],
   "guardando": [
@@ -1331,6 +1487,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-64",
       "Artículo 64. Archivo cronológico."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-82-bis",
+      "Artículo 82 bis. Sanciones por las infracciones tipific"
     ]
   ],
   "guardar": [
@@ -1711,6 +1873,66 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-59",
       "Artículo 59. Criterios para la graduación de las sancio"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-82",
+      "Artículo 82. Sanciones por las infracciones tipificadas"
+    ],
+    [
+      "BOE-A-2007-17492",
+      "title2",
+      "art-8",
+      "Artículo 8. Código Ético."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title5",
+      "art-127",
+      "Artículo 127. Deber de secreto profesional."
+    ],
+    [
+      "BOE-A-1994-12553",
+      "title1",
+      "art-6",
+      "Artículo 6. Deber de secreto."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title1",
+      "art-6",
+      "Artículo 6. Compatibilidad de artes en el caladero del "
+    ],
+    [
+      "BOE-A-2023-19027",
+      "title2",
+      "art-10",
+      "Artículo 10. Código Ético."
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title4",
+      "art-78",
+      "Artículo 78. Criterios para la liquidación de capitales"
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title5",
+      "art-33",
+      "Artículo 33. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-77",
+      "Artículo 77."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-85",
+      "Artículo 85."
     ]
   ],
   "guarden": [
@@ -1953,6 +2175,36 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "articulo-ochenta-y-cinco",
       "Artículo ochenta y cinco."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title3",
+      "art-43",
+      "Artículo 43. Mutualidades de previsión social."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title7",
+      "art-163",
+      "Artículo 163. Intervención de la entidad aseguradora."
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title4",
+      "art-12",
+      "Artículo 12. Contenido de la solicitud."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title3",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "gubernativas": [
@@ -2165,6 +2417,30 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title8",
       "art-132",
       "Artículo 132. Régimen de prestación."
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-26",
+      "Artículo 26. Impulso del biometano en el marco de la re"
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title4",
+      "art-21",
+      "Artículo 21. El Consejo de Participación Social."
+    ],
+    [
+      "BOE-A-2024-15213",
+      "title1",
+      "art-7",
+      "Artículo 7. Delegación del Gobierno para el Plan Nacion"
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title9",
+      "art-54",
+      "Artículo 54. Cooperación y participación pesqueras."
     ]
   ],
   "guerra": [
@@ -2293,6 +2569,72 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title8",
       "art-132",
       "Artículo 132. Régimen de prestación."
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title2",
+      "art-27",
+      "Artículo 27. Devolución de gastos y concesión de ayudas"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title2",
+      "art-28",
+      "Artículo 28. Seguimiento del mercado de distribución de"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title2",
+      "art-28-quater",
+      "Artículo 28 quater. Estudio de efectividad y traslación"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title4",
+      "art-46",
+      "Artículo 46. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title4",
+      "art-50",
+      "Artículo 50. Ayuda extraordinaria por el incremento de "
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title4",
+      "art-51",
+      "Artículo 51. Ayuda compensatoria a empresas armadoras d"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title4",
+      "art-53",
+      "Artículo 53. Línea de ayudas ICO-MAPA-SAECA."
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title4",
+      "art-54",
+      "Artículo 54. Subvenciones destinadas a la obtención de "
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title5",
+      "art-58",
+      "Artículo 58. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones de personas destinatarias de l"
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-63",
+      "Artículo 63. Cotización para la inclusión en la protecc"
     ]
   ],
   "guiones": [
@@ -2419,6 +2761,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title9",
       "art-81",
       "Artículo 81. Deducción por maternidad."
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-23",
+      "Artículo 23. Base de cotización."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title7",
+      "art-5-2",
+      "Artículo 5."
     ]
   ],
   "gubernamental": [
@@ -2581,6 +2935,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title3",
+      "art-88",
+      "Artículo 88."
     ]
   ],
   "guiara": [
@@ -2747,6 +3107,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-6",
       "Artículo 6. Dirección General del Agua."
+    ],
+    [
+      "BOE-A-2011-6099",
+      "title1",
+      "art-2",
+      "Artículo 2. Zonas de pesca marítima de recreo."
     ]
   ],
   "guadalquivir": [
@@ -2795,6 +3161,14 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ]
+  ],
+  "guadalajara": [
+    [
+      "BOE-A-1982-20820",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ]
 };

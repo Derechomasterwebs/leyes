@@ -3139,6 +3139,48 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title1",
+      "art-10",
+      "Artículo 10. Definiciones."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title4",
+      "art-21",
+      "Artículo 21. Exención sobre dividendos y rentas derivad"
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title8",
+      "art-188",
+      "Artículo 188. Junta general de acreedores."
+    ],
+    [
+      "BOE-A-1985-11578",
+      "title1",
+      "art-15",
+      "Art. 15. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2024-9155",
+      "title1",
+      "art-4",
+      "Artículo 4. La Secretaría General de Universidades."
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title3",
+      "art-8",
+      "Artículo 8. Información, comunicación y acceso a la inf"
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title3",
+      "art-90",
+      "Artículo 90."
     ]
   ],
   "ultimar": [
@@ -3153,6 +3195,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title3",
       "art-27",
       "Artículo 27. Promoción de un plan de pensiones de emple"
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title8",
+      "art-181",
+      "Artículo 181. Proceso de liquidación."
     ]
   ],
   "ultimada": [
@@ -3655,6 +3703,108 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title6",
       "art-70",
       "Artículo 70. Ingresos de las sociedades filiales gestor"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title4",
+      "art-21",
+      "Artículo 21. Exención sobre dividendos y rentas derivad"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title6",
+      "art-32",
+      "Artículo 32. Deducción para evitar la doble imposición "
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-60",
+      "Artículo 60. Determinación del dominio y de los derecho"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-63",
+      "Artículo 63. Reglas especiales aplicables en la determi"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-76",
+      "Artículo 76. Definiciones."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-100",
+      "Artículo 100. Imputación de rentas positivas obtenidas "
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title3",
+      "art-43",
+      "Artículo 43. Mutualidades de previsión social."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title6",
+      "art-139",
+      "Artículo 139. Cooperación con las autoridades superviso"
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title7",
+      "art-160",
+      "Artículo 160. Medidas de control especial que pueden ad"
+    ],
+    [
+      "BOE-A-2011-6099",
+      "title1",
+      "art-3-bis",
+      "Artículo 3 bis. Uso de medios electrónicos en materia d"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos de admisibilidad."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-13",
+      "Artículo 13. Cálculo de la ayuda."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-38",
+      "Artículo 38. Requisitos de las solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-41",
+      "Artículo 41. Cálculo de la ayuda."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-48",
+      "Artículo 48. Requisitos de los subproductos entregados "
+    ],
+    [
+      "BOE-A-2015-5288",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title3",
+      "art-93",
+      "Artículo 93."
     ]
   ],
   "ultimarse": [
@@ -3857,6 +4007,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title8",
+      "art-127",
+      "Artículo 127. Devolución."
+    ],
+    [
+      "BOE-A-2024-9155",
+      "title1",
+      "art-4",
+      "Artículo 4. La Secretaría General de Universidades."
     ]
   ],
   "ultimaran": [
@@ -4021,6 +4183,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title8",
       "art-41",
       "Artículo 41. Requisitos de compensación y obligación de"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-23",
+      "Artículo 23. Cálculo de la ayuda."
     ]
   ],
   "ultimados": [
@@ -4057,6 +4231,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-64-octies",
       "Artículo 64 octies. Exenciones."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title9",
+      "art-192",
+      "Artículo 192. Potestad sancionadora respecto de entidad"
     ]
   ],
   "ultraperiferica": [
@@ -4077,6 +4257,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title7",
       "art-97",
       "Artículo 97. Nodos logísticos de importancia estratégic"
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title9",
+      "art-53",
+      "Artículo 53. Relación entre Estado y comunidades autóno"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ultrarrapida": [
@@ -4111,6 +4303,22 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title9",
       "art-245",
       "Artículo 245. Bonificaciones de las tasas de actividad "
+    ]
+  ],
+  "ultracongelacion": [
+    [
+      "BOE-A-1984-18430",
+      "title3",
+      "art-3",
+      "Artículo 3. Formas de presentación, conservación y prep"
+    ]
+  ],
+  "ultracongelado": [
+    [
+      "BOE-A-1984-18430",
+      "title3",
+      "art-3",
+      "Artículo 3. Formas de presentación, conservación y prep"
     ]
   ]
 };

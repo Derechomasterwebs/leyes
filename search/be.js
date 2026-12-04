@@ -2429,6 +2429,216 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-59",
       "Artículo 59. Procedimiento para la determinación de la "
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-105",
+      "Artículo 105. Requisitos y proceso de atención."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-106",
+      "Artículo 106. Medidas y acciones."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-108",
+      "Artículo 108. Modificación de la Ley 11/2013, de 26 de "
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-114",
+      "Artículo 114. Modificación de la Ley 56/2003, de 16 de "
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title4",
+      "art-50",
+      "Artículo 50. Ayuda extraordinaria por el incremento de "
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title6",
+      "art-62",
+      "Artículo 62. Prohibición del despido."
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title6",
+      "art-64",
+      "Artículo 64. Medidas aplicables en materia de movilidad"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title4",
+      "art-18",
+      "Artículo 18. Operaciones vinculadas."
+    ],
+    [
+      "BOE-A-2023-625",
+      "title1",
+      "art-3",
+      "Artículo 3. Servicios de información, formación y acomp"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-26",
+      "Artículo 26. Bonificaciones a la formación en alternanc"
+    ],
+    [
+      "BOE-A-2014-6276",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de las empresas beneficiarias de"
+    ],
+    [
+      "BOE-A-2014-6276",
+      "title1",
+      "art-7",
+      "Artículo 7. Aplicación de las bonificaciones."
+    ],
+    [
+      "BOE-A-2026-24301",
+      "title3",
+      "art-14",
+      "Artículo 14. Ingreso de la fracción de cuota por las pe"
+    ],
+    [
+      "BOE-A-2026-23104",
+      "title1",
+      "art-2",
+      "Artículo 2. Beneficiarios."
+    ],
+    [
+      "BOE-A-2026-23104",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento de concesión y pago de las ay"
+    ],
+    [
+      "BOE-A-2026-21872",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-47-2015-de-21-de-oct",
+      "Artículo segundo. Modificación de la Ley 47/2015, de 21"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-13",
+      "Artículo 13. Cálculo de la ayuda."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-15",
+      "Artículo 15. Modificaciones de las operaciones de las p"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-16",
+      "Artículo 16. Procedimientos específicos de la intervenc"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-27",
+      "Artículo 27. Resolución de concesión de la ayuda."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-29",
+      "Artículo 29. Procedimientos específicos de la intervenc"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-41",
+      "Artículo 41. Cálculo de la ayuda."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-42",
+      "Artículo 42. Procedimientos específicos de la intervenc"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-60",
+      "Artículo 60. Criterios de admisibilidad de las personas"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-62",
+      "Artículo 62. Presentación de solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-66",
+      "Artículo 66. Resolución de concesión de la ayuda."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-67",
+      "Artículo 67. Modificación de los programas."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-69",
+      "Artículo 69. Comprobación del material de información y"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-70",
+      "Artículo 70. Procedimientos específicos para el pago de"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title3",
+      "art-74",
+      "Artículo 74. Modalidades de pago de la ayuda."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title3",
+      "art-78",
+      "Artículo 78. Pago de la ayuda."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title3",
+      "art-79",
+      "Artículo 79. Anticipos y liberación de garantías."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title3",
+      "art-80",
+      "Artículo 80. Comunicaciones relativas a los anticipos."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title3",
+      "art-84",
+      "Artículo 84. Controles."
     ]
   ],
   "beneficiarios": [
@@ -3735,6 +3945,66 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-20",
       "Artículo 20. Actualización de datos en el Registro de F"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title4",
+      "art-11",
+      "Artículo 11. Imputación temporal. Inscripción contable "
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-100",
+      "Artículo 100. Imputación de rentas positivas obtenidas "
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title3",
+      "art-41",
+      "Artículo 41. Mutuas de seguros."
+    ],
+    [
+      "BOE-A-1982-635",
+      "title3",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-2026-24301",
+      "title3",
+      "art-15",
+      "Artículo 15. Garantía de pensión."
+    ],
+    [
+      "BOE-A-2026-23604",
+      "title1",
+      "art-6",
+      "Artículo 6. Otras medidas de protección en materia soci"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-60",
+      "Artículo 60. Criterios de admisibilidad de las personas"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title3",
+      "art-77",
+      "Artículo 77. Admisibilidad del Impuesto sobre el Valor "
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title6",
+      "art-168",
+      "Artículo 168."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title6",
+      "art-181",
+      "Artículo 181."
     ]
   ],
   "bellota": [
@@ -4803,6 +5073,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-21",
       "Artículo 21. Exenciones de la prueba específica de acce"
+    ],
+    [
+      "BOE-A-1982-635",
+      "title3",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "beneficas": [
@@ -4865,6 +5141,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-2",
       "Artículo 2. Sujetos obligados."
+    ],
+    [
+      "BOE-A-1982-635",
+      "title3",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1982-20820",
+      "title5",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "benefico": [
@@ -4921,6 +5209,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "articulo-ciento-setenta",
       "Artículo ciento setenta."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title4",
+      "art-24",
+      "Artículo 24. Obra benéfico-social de las cajas de ahorr"
     ]
   ],
   "becas": [
@@ -5085,6 +5379,30 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title13",
       "art-77",
       "Artículo 77. Normas específicas."
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-49",
+      "Artículo 49. Becas y ayudas al estudio."
+    ],
+    [
+      "BOE-A-2026-23604",
+      "title1",
+      "art-6",
+      "Artículo 6. Otras medidas de protección en materia soci"
+    ],
+    [
+      "BOE-A-2024-9155",
+      "title1",
+      "art-2",
+      "Artículo 2. La Secretaría de Estado de Ciencia, Innovac"
+    ],
+    [
+      "BOE-A-2024-9155",
+      "title1",
+      "art-4",
+      "Artículo 4. La Secretaría General de Universidades."
     ]
   ],
   "beneficien": [
@@ -5219,6 +5537,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title14",
       "art-173",
       "Artículo 173. Prórroga de medidas laborales vinculadas "
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title5",
+      "art-55",
+      "Artículo 55. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title5",
+      "art-60",
+      "Artículo 60. Crédito extraordinario en el Ministerio de"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title6",
+      "art-38-bis",
+      "Artículo 38 bis. Deducción por inversiones realizadas p"
     ]
   ],
   "bebidas": [
@@ -5485,6 +5821,48 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Real Decreto 2402/1985, de"
+    ],
+    [
+      "BOE-A-2017-2991",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-2991",
+      "title4",
+      "art-7",
+      "Artículo 7. Verificación del cumplimiento de los pliego"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-3",
+      "Artículo 3. Presentación de solicitud de registro."
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-4",
+      "Artículo 4. Estudio justificativo de la solicitud de re"
+    ],
+    [
+      "BOE-A-2015-5288",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5288",
+      "title3",
+      "art-10",
+      "Artículo 10. Denominaciones de Origen Protegidas e Indi"
     ]
   ],
   "beneficie": [
@@ -5529,6 +5907,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-18",
       "Artículo 18. Reimportaciones de bienes exentas del Impu"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title6",
+      "art-56",
+      "Artículo 56. Solicitantes de normas vinculantes para la"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "beneficiarse": [
@@ -5681,6 +6071,72 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title10",
       "art-34",
       "Artículo 34. No exigibilidad del Impuesto Complementari"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-88",
+      "Artículo 88. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-91",
+      "Artículo 91. Necesidad de inscripción."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-96",
+      "Artículo 96. Objeto de la inscripción."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-100",
+      "Artículo 100. Obligaciones relativas a los datos."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-104",
+      "Artículo 104. Objeto."
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-8",
+      "Artículo 8. Asignación extraordinaria de capacidad anua"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title5",
+      "art-58",
+      "Artículo 58. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-102",
+      "Artículo 102. Libertad de amortización."
+    ],
+    [
+      "BOE-A-2023-625",
+      "title1",
+      "art-7",
+      "Artículo 7. Determinación de los beneficiarios."
+    ],
+    [
+      "BOE-A-2026-24307",
+      "title4",
+      "art-15",
+      "Artículo 15. Regularización del exceso de consumo de po"
+    ],
+    [
+      "BOE-A-2026-24307",
+      "title4",
+      "art-23",
+      "Artículo 23. Mecanismo de optimización."
     ]
   ],
   "beneficiado": [
@@ -5797,6 +6253,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-2",
       "Artículo 2. Prácticas que falsean la libre formación de"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos de admisibilidad."
     ]
   ],
   "beneficencia": [
@@ -5837,6 +6299,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-31",
       "Artículo 31. Impuesto sobre el Alcohol y Bebidas Deriva"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-3",
+      "Artículo 3. Presentación de solicitud de registro."
     ]
   ],
   "belico": [
@@ -5869,6 +6337,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title19",
       "art-199",
       "Artículo 199. Modificación del Real Decreto-ley 4/2023,"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title4",
+      "art-53",
+      "Artículo 53. Línea de ayudas ICO-MAPA-SAECA."
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title5",
+      "art-55",
+      "Artículo 55. Ayuda extraordinaria y temporal para sufra"
     ]
   ],
   "beneficia": [
@@ -6081,6 +6561,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "articulo-ciento-cuarenta-y-cinco",
       "Artículo ciento cuarenta y cinco."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title6",
+      "art-198",
+      "Artículo 198."
     ]
   ],
   "beneficiadas": [
@@ -6113,6 +6599,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title19",
       "art-201",
       "Artículo 201. Administración competente para la tramita"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title4",
+      "art-47",
+      "Artículo 47. Administración competente para la tramitac"
     ]
   ],
   "benefactores": [
@@ -6121,6 +6613,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-6",
       "Artículo 6. Rentas exentas."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-110",
+      "Artículo 110. Rentas exentas."
     ]
   ],
   "benevolos": [
@@ -6257,6 +6755,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title9",
       "art-92",
       "Artículo 92. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title3",
+      "art-6",
+      "Artículo 6. Competencias."
     ]
   ],
   "belleza": [
@@ -6271,6 +6775,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "articulo-diecinueve",
       "Artículo diecinueve."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-79",
+      "Artículo 79."
     ]
   ],
   "becario": [
@@ -6293,6 +6803,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title9",
       "art-214",
       "Artículo 214. Cuota íntegra en instalaciones o en termi"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title5",
+      "art-58",
+      "Artículo 58. Ayuda extraordinaria y temporal para sufra"
     ]
   ],
   "bellezas": [
@@ -6313,6 +6829,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "articulo-setenta-y-tres",
       "Artículo setenta y tres."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-79",
+      "Artículo 79."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title3",
+      "art-98",
+      "Artículo 98."
     ]
   ],
   "beneficiaren": [
@@ -6321,6 +6855,44 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "articulo-ciento-noventa-y-siete",
       "Artículo ciento noventa y siete."
+    ]
+  ],
+  "belicas": [
+    [
+      "BOE-A-2014-10517",
+      "title2",
+      "art-27",
+      "Artículo 27. Modificación del Documento de Regulación A"
+    ]
+  ],
+  "beneficiandose": [
+    [
+      "BOE-A-2023-625",
+      "title1",
+      "art-10",
+      "Artículo 10. Cuantías y duración de los beneficios."
+    ]
+  ],
+  "betillas": [
+    [
+      "BOE-A-2022-10675",
+      "title5",
+      "art-30",
+      "Artículo 30. Artes menores de enmalle y/o enredo."
+    ]
+  ],
+  "betas": [
+    [
+      "BOE-A-2022-10675",
+      "title5",
+      "art-30",
+      "Artículo 30. Artes menores de enmalle y/o enredo."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title5",
+      "art-38",
+      "Artículo 38. Balizamiento de los artes menores."
     ]
   ]
 };

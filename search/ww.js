@@ -7,6 +7,18 @@ window.BOE_SEARCH_SHARDS["ww"] = {
       "title5",
       "art-23",
       "Artículo 23. Solicitud de persona interesada."
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title4",
+      "art-50",
+      "Artículo 50. Ayuda extraordinaria por el incremento de "
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title4",
+      "art-51",
+      "Artículo 51. Ayuda compensatoria a empresas armadoras d"
     ]
   ]
 };

@@ -523,6 +523,54 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title6",
       "art-78",
       "Artículo 78. Importes."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 22/1973, de 21 de j"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title5",
+      "art-61",
+      "Artículo 61. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title1",
+      "art-2",
+      "Artículo 2. Zonas de pesca marítima."
+    ],
+    [
+      "BOE-A-2011-6099",
+      "title1",
+      "art-2",
+      "Artículo 2. Zonas de pesca marítima de recreo."
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title2",
+      "art-10",
+      "Artículo 10. Censos por caladero y modalidad."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-6",
+      "Artículo 6. Operaciones subvencionables."
+    ],
+    [
+      "BOE-A-2017-2312",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "isquiopubiana": [
@@ -581,6 +629,60 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title9",
       "art-245",
       "Artículo 245. Bonificaciones de las tasas de actividad "
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title6",
+      "art-35",
+      "Artículo 35. Deducción por actividades de investigación"
+    ],
+    [
+      "BOE-A-2017-2991",
+      "title5",
+      "art-8",
+      "Artículo 8. Requisitos para la delegación en organismos"
+    ],
+    [
+      "BOE-A-2017-2991",
+      "title6",
+      "art-11",
+      "Artículo 11. Control interno de las entidades de gestió"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title4",
+      "art-53",
+      "Artículo 53. Certificación del cumplimiento del pliego "
+    ],
+    [
+      "BOE-A-2006-2779",
+      "title1",
+      "art-7",
+      "Artículo 7. Muestreo y análisis."
+    ],
+    [
+      "BOE-A-2006-2779",
+      "title3",
+      "art-9",
+      "Artículo 9. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5288",
+      "title5",
+      "art-23",
+      "Artículo 23. Delegación de tareas de control oficial."
+    ],
+    [
+      "BOE-A-2015-5288",
+      "title5",
+      "art-24",
+      "Artículo 24. El control interno de las entidades de ges"
+    ],
+    [
+      "BOE-A-2009-8961",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones sobre calidad y facturación."
     ]
   ],
   "isla": [
@@ -751,6 +853,18 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title3",
       "art-29",
       "Artículo 29. Planificación urbana para el fomento de la"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title5",
+      "art-61",
+      "Artículo 61. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2011-6099",
+      "title1",
+      "art-2",
+      "Artículo 2. Zonas de pesca marítima de recreo."
     ]
   ],
   "islenos": [
@@ -795,6 +909,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title6",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-29",
+      "Artículo 29. Clérigos de la Iglesia Católica y demás Mi"
     ]
   ],
   "islamica": [
@@ -831,6 +951,56 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title5",
       "art-47",
       "Artículo 47. Organismos Públicos de Investigación de la"
+    ],
+    [
+      "BOE-A-2024-9155",
+      "title1",
+      "art-3",
+      "Artículo 3. La Secretaría General de Investigación."
+    ]
+  ],
+  "isobata": [
+    [
+      "BOE-A-2022-10675",
+      "title2",
+      "art-15",
+      "Artículo 15. Fondos mínimos."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title4",
+      "art-24",
+      "Artículo 24. Características técnicas del arte de rasco"
+    ]
+  ],
+  "islamicos": [
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-29",
+      "Artículo 29. Clérigos de la Iglesia Católica y demás Mi"
+    ]
+  ],
+  "islamicas": [
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-29",
+      "Artículo 29. Clérigos de la Iglesia Católica y demás Mi"
+    ]
+  ],
+  "isv": [
+    [
+      "BOE-A-2022-17475",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos de admisibilidad."
     ]
   ]
 };

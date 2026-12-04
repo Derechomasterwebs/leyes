@@ -61,6 +61,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title11",
       "art-275",
       "Artículo 275. Régimen patrimonial y financiero."
+    ],
+    [
+      "BOE-A-1982-635",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title2",
+      "art-14",
+      "Artículo 14. Sistemas diseñados para su empleo en fondo"
     ]
   ],
   "rol": [
@@ -143,6 +155,36 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title4",
+      "art-27",
+      "Artículo 27. Balizamiento de los artes de volanta, pala"
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title5",
+      "art-31",
+      "Artículo 31. Artes menores de parada."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title5",
+      "art-38",
+      "Artículo 38. Balizamiento de los artes menores."
+    ],
+    [
+      "BOE-A-1982-20820",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "rotacion": [
@@ -277,6 +319,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-3",
       "Artículo 3. Símbolos y capitalidad."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title4",
+      "art-27",
+      "Artículo 27. Balizamiento de los artes de volanta, pala"
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title5",
+      "art-38",
+      "Artículo 38. Balizamiento de los artes menores."
     ]
   ],
   "rotatoria": [
@@ -459,6 +513,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-69",
       "Artículo 69. Residencia de los familiares reagrupados, "
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title3",
+      "art-98",
+      "Artículo 98."
     ]
   ],
   "rollet": [
@@ -519,6 +579,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title10",
       "art-46",
       "Artículo 46. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2025-17189",
+      "title3",
+      "art-12",
+      "Artículo 12. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title4",
+      "art-10",
+      "Artículo 10. Consejo Rector."
     ]
   ],
   "rotulacion": [
@@ -527,6 +599,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-75",
       "Art. 75."
+    ],
+    [
+      "BOE-A-2015-5288",
+      "title6",
+      "art-31",
+      "Artículo 31. Infracciones graves."
     ]
   ],
   "roca": [
@@ -587,6 +665,30 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-48-ter",
       "Artículo 48 ter. Infracciones en relación con la gestió"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title2",
+      "art-29",
+      "Artículo 29. Contenido del Documento de Regulación Aero"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title6",
+      "art-36",
+      "Artículo 36. Deducción por inversiones en producciones "
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-32",
+      "Artículo 32. Artistas en espectáculos públicos."
     ]
   ],
   "rogado": [
@@ -877,6 +979,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "articulo-ochenta-y-uno",
       "Artículo ochenta y uno."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title4",
+      "art-101",
+      "Artículo 101."
     ]
   ],
   "rotulo": [
@@ -939,6 +1053,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title2",
+      "art-10",
+      "Artículo 10. Definiciones."
     ]
   ],
   "romanos": [
@@ -979,6 +1099,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-92",
+      "Artículo 92. Factor de agotamiento: inversión."
     ]
   ],
   "roj": [
@@ -1045,6 +1171,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title9",
       "art-245",
       "Artículo 245. Bonificaciones de las tasas de actividad "
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title5",
+      "art-61",
+      "Artículo 61. Ayudas a los servicios de transporte marít"
     ]
   ],
   "rodantes": [
@@ -1073,6 +1205,90 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title8",
       "art-132",
       "Artículo 132. Régimen de prestación."
+    ]
+  ],
+  "rodadas": [
+    [
+      "BOE-A-2014-12328",
+      "title6",
+      "art-36",
+      "Artículo 36. Deducción por inversiones en producciones "
+    ]
+  ],
+  "rodean": [
+    [
+      "BOE-A-2022-10675",
+      "title1",
+      "art-2",
+      "Artículo 2. Zonas de pesca marítima."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title2",
+      "art-10",
+      "Artículo 10. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title2",
+      "art-10",
+      "Artículo 10. Censos por caladero y modalidad."
+    ]
+  ],
+  "rombica": [
+    [
+      "BOE-A-2022-10675",
+      "title2",
+      "art-10",
+      "Artículo 10. Definiciones."
+    ]
+  ],
+  "rocosos": [
+    [
+      "BOE-A-2022-10675",
+      "title2",
+      "art-14",
+      "Artículo 14. Sistemas diseñados para su empleo en fondo"
+    ]
+  ],
+  "rotlo": [
+    [
+      "BOE-A-2022-10675",
+      "title5",
+      "art-31",
+      "Artículo 31. Artes menores de parada."
+    ]
+  ],
+  "rodajas": [
+    [
+      "BOE-A-1984-18430",
+      "title3",
+      "art-3",
+      "Artículo 3. Formas de presentación, conservación y prep"
+    ]
+  ],
+  "rompe": [
+    [
+      "BOE-A-2026-23604",
+      "title1",
+      "art-3",
+      "Artículo 3. Supuestos protegidos."
+    ]
+  ],
+  "ropciv": [
+    [
+      "BOE-A-2017-2312",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "rocoso": [
+    [
+      "BOE-A-2016-12601",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

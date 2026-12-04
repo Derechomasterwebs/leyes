@@ -91,6 +91,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "articulo-septimo-modificacion-de-la-ley-19-1985-cambiaria-y-",
       "Artículo séptimo. Modificación de la Ley 19/1985, Cambi"
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-23",
+      "Artículo 23. Base de cotización."
     ]
   ],
   "cheques": [
@@ -165,6 +171,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title5",
       "art-36",
       "Artículo 36. Régimen de los establecimientos de cambio "
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-23",
+      "Artículo 23. Base de cotización."
     ]
   ],
   "chipre": [
@@ -337,6 +349,46 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title12",
       "art-72",
       "Artículo 72. Clases y prescripción de las faltas."
+    ]
+  ],
+  "ch4": [
+    [
+      "BOE-A-2022-19911",
+      "title1",
+      "art-7",
+      "Artículo 7. Sistema informatizado ECOGAN."
+    ]
+  ],
+  "chambel": [
+    [
+      "BOE-A-2022-10675",
+      "title5",
+      "art-33",
+      "Artículo 33. Artes menores de anzuelo."
+    ]
+  ],
+  "chivo": [
+    [
+      "BOE-A-2022-10675",
+      "title5",
+      "art-33",
+      "Artículo 33. Artes menores de anzuelo."
+    ]
+  ],
+  "chatarras": [
+    [
+      "BOE-A-2023-7052",
+      "title4",
+      "art-25",
+      "Artículo 25. Arrecifes artificiales destinados a la pro"
+    ]
+  ],
+  "chispa": [
+    [
+      "BOE-A-2006-2779",
+      "title1",
+      "art-2",
+      "Artículo 2. Especificaciones técnicas de gasolinas."
     ]
   ]
 };

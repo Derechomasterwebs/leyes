@@ -625,6 +625,78 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-48-ter",
       "Artículo 48 ter. Infracciones en relación con la gestió"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-77",
+      "Artículo 77. Responsables."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-79",
+      "Artículo 79. Infracciones en el ámbito del sistema naci"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-81",
+      "Artículo 81. Sanciones por las infracciones tipificadas"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-82",
+      "Artículo 82. Sanciones por las infracciones tipificadas"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-23",
+      "Artículo 23. Especialidades de los procedimientos de ev"
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title8",
+      "art-185",
+      "Artículo 185. Normas generales de procedimiento."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title9",
+      "art-194",
+      "Artículo 194. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-5288",
+      "title6",
+      "art-30",
+      "Artículo 30. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-5288",
+      "title6",
+      "art-31",
+      "Artículo 31. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-5288",
+      "title6",
+      "art-33",
+      "Artículo 33. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title4",
+      "art-103",
+      "Artículo 103."
     ]
   ],
   "omisiones": [
@@ -1455,6 +1527,60 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-55",
       "Artículo 55. Sanciones."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-78",
+      "Artículo 78. Infracciones."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title9",
+      "art-190",
+      "Artículo 190. Sujetos infractores."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title9",
+      "art-205",
+      "Artículo 205. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2026-23104",
+      "title1",
+      "art-4",
+      "Artículo 4. Gestión de las ayudas."
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento nacional de oposición de la s"
+    ],
+    [
+      "BOE-A-2015-5288",
+      "title6",
+      "art-31",
+      "Artículo 31. Infracciones graves."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title4",
+      "art-127",
+      "Artículo 127."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title4",
+      "art-128",
+      "Artículo 128."
     ]
   ],
   "omi": [
@@ -1481,6 +1607,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title17",
       "art-307",
       "Artículo 307. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-2779",
+      "title1",
+      "art-7",
+      "Artículo 7. Muestreo y análisis."
     ]
   ],
   "omitidos": [
@@ -1501,6 +1633,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "articulo-decimo-modificacion-de-la-ley-de-procedimiento-labo",
       "Artículo décimo. Modificación de la Ley de Procedimient"
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title5",
+      "art-132",
+      "Artículo 132."
     ]
   ],
   "omitir": [
@@ -1551,6 +1689,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title10",
       "art-246",
       "Artículo 246. Consulta previa a otras autoridades compe"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-79",
+      "Artículo 79. Infracciones en el ámbito del sistema naci"
     ]
   ],
   "omitido": [
@@ -1643,6 +1787,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title4",
+      "art-18",
+      "Artículo 18. Operaciones vinculadas."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-86",
+      "Artículo 86. Obligaciones contables."
     ]
   ],
   "omitida": [
@@ -1651,6 +1807,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title10",
       "art-163-2",
       "Artículo 163 nonies. Obligaciones específicas en el rég"
+    ],
+    [
+      "BOE-A-2026-24439",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos de soberanía digital."
     ]
   ],
   "omite": [
@@ -1717,6 +1879,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title10",
       "art-282",
       "Artículo 282. Infracciones por incumplimiento de las ob"
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-30",
+      "Artículo 30. Guías telefónicas."
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title6",
+      "art-67",
+      "Artículo 67. Guías de servicios de comunicaciones elect"
     ]
   ],
   "omitan": [
@@ -1849,6 +2023,14 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "articulo-decimo-modificacion-de-la-ley-de-procedimiento-labo",
       "Artículo décimo. Modificación de la Ley de Procedimient"
+    ]
+  ],
+  "ompi": [
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-4",
+      "Artículo 4. Estudio justificativo de la solicitud de re"
     ]
   ]
 };

@@ -141,6 +141,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title4",
       "art-23",
       "Artículo 23. Régimen sancionador en materia de comercia"
+    ],
+    [
+      "BOE-A-1984-18430",
+      "title3",
+      "art-3",
+      "Artículo 3. Formas de presentación, conservación y prep"
     ]
   ],
   "olimpicas": [

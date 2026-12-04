@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["aa"] = {
       "art-2",
       "Artículo 2. Especificaciones técnicas de las emisiones "
     ]
+  ],
+  "aaa": [
+    [
+      "BOE-A-2022-10675",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ]
   ]
 };

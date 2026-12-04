@@ -1,9 +1,9 @@
 // Notificaciones de cambios normativos (últimos 30 días y vacatio legis próxima).
 window.BOE_NOVEDADES_30D = {
-  "generado": "2026-12-04T22:00:32.519713+00:00",
+  "generado": "2026-12-04T22:32:19.765153+00:00",
   "desde": "2026-11-04",
   "hasta": "2026-12-04",
-  "total": 43,
+  "total": 61,
   "items": [
     {
       "idBoe": "BOE-A-2026-24928",
@@ -40,6 +40,18 @@ window.BOE_NOVEDADES_30D = {
       "modificados": 0,
       "cambios": [],
       "indiceScript": "leyes/BOE-A-2023-16889/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2022-19911",
+      "titulo": "Real Decreto 988/2022, de 29 de noviembre, por el que se regula el Registro General de las Mejores Técnicas Disponibles en Explotaciones y el soporte para el cálculo, seguimiento y notificación de las emisiones en ganadería, y se modifican diversas normas en materia agraria.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-02",
+      "totalArticulos": 12,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2022-19911/indice.js"
     },
     {
       "idBoe": "BOE-A-2017-1679",
@@ -138,6 +150,30 @@ window.BOE_NOVEDADES_30D = {
       "indiceScript": "leyes/BOE-A-2026-24926/indice.js"
     },
     {
+      "idBoe": "BOE-A-2026-24301",
+      "titulo": "Real Decreto 1005/2026, de 18 de noviembre, por el que se regulan los términos y las condiciones de inclusión en el Régimen General de la Seguridad Social de los ministros de culto de la Iglesia Ortodoxa Rumana en España.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-01",
+      "totalArticulos": 15,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2026-24301/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-23604",
+      "titulo": "Real Decreto-ley 35/2026, de 10 de noviembre, de medidas urgentes para el reconocimiento y protección a las familias monoparentales y otras medidas de apoyo a familias.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-01",
+      "totalArticulos": 8,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2026-23604/indice.js"
+    },
+    {
       "idBoe": "BOE-A-2022-23047",
       "titulo": "Real Decreto 1047/2022, de 27 de diciembre, por el que se regula el sistema de gestión y control de las intervenciones del Plan Estratégico y otras ayudas de la Política Agrícola Común.",
       "rango": "Real Decreto",
@@ -162,6 +198,18 @@ window.BOE_NOVEDADES_30D = {
       "indiceScript": "leyes/BOE-A-2015-11724/indice.js"
     },
     {
+      "idBoe": "BOE-A-2009-8961",
+      "titulo": "Real Decreto 899/2009, de 22 de mayo, por el que se aprueba la carta de derechos del usuario de los servicios de comunicaciones electrónicas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-01",
+      "totalArticulos": 32,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2009-8961/indice.js"
+    },
+    {
       "idBoe": "BOE-A-2007-6820",
       "titulo": "Real Decreto 439/2007, de 30 de marzo, por el que se aprueba el Reglamento del Impuesto sobre la Renta de las Personas Físicas y se modifica el Reglamento de Planes y Fondos de Pensiones, aprobado por Real Decreto 304/2004, de 20 de febrero.",
       "rango": "Real Decreto",
@@ -184,6 +232,18 @@ window.BOE_NOVEDADES_30D = {
       "modificados": 0,
       "cambios": [],
       "indiceScript": "leyes/BOE-A-2006-20764/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2005-6970",
+      "titulo": "Real Decreto 424/2005, de 15 de abril, por el que se aprueba el Reglamento sobre las condiciones para la prestación de servicios de comunicaciones electrónicas, el servicio universal y la protección de los usuarios.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-01",
+      "totalArticulos": 121,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2005-6970/indice.js"
     },
     {
       "idBoe": "BOE-A-2003-23186",
@@ -268,6 +328,42 @@ window.BOE_NOVEDADES_30D = {
       "modificados": 0,
       "cambios": [],
       "indiceScript": "leyes/BOE-A-1987-11621/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-24315",
+      "titulo": "Real Decreto 1024/2026, de 18 de noviembre, por el que se regula el procedimiento para la acreditación del profesorado permanente laboral por la Agencia Nacional de Evaluación de la Calidad y Acreditación, O.A., y se modifica el Real Decreto 678/2023, de 18 de julio, por el que se regula la acreditación estatal para el acceso a los cuerpos docentes universitarios y el régimen de los concursos de acceso a plazas de dichos cuerpos.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2026-12-20",
+      "totalArticulos": 5,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2026-24315/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2023-19027",
+      "titulo": "Real Decreto 678/2023, de 18 de julio, por el que se regula la acreditación estatal para el acceso a los cuerpos docentes universitarios y el régimen de los concursos de acceso a plazas de dichos cuerpos.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2026-12-20",
+      "totalArticulos": 37,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2023-19027/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2002-19804",
+      "titulo": "Real Decreto 1052/2002, de 11 de octubre, por el que se regula el procedimiento para la obtención de la evaluación de la Agencia Nacional de Evaluación de la Calidad y Acreditación, y de su certificación, a los efectos de contratación de personal docente e investigador universitario.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2026-12-20",
+      "totalArticulos": 5,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2002-19804/indice.js"
     },
     {
       "idBoe": "BOE-A-2026-24931",
@@ -1402,6 +1498,79 @@ window.BOE_NOVEDADES_30D = {
       "indiceScript": "leyes/BOE-A-2026-24702/indice.js"
     },
     {
+      "idBoe": "BOE-A-2026-24439",
+      "titulo": "Real Decreto 1032/2026, de 20 de noviembre, por el que se regulan los requisitos de sostenibilidad energética, medioambiental y de resiliencia y soberanía digital aplicables a los centros de datos.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-21",
+      "totalArticulos": 13,
+      "modificados": 13,
+      "cambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-24439 (vigencia 2026-11-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-24439 (vigencia 2026-11-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2026-24439 (vigencia 2026-11-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Requisitos para el otorgamiento de los permisos de acceso y conexión.",
+          "nota": "Ref. BOE-A-2026-24439 (vigencia 2026-11-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Requisitos de soberanía digital.",
+          "nota": "Ref. BOE-A-2026-24439 (vigencia 2026-11-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Requisitos de eficiencia energética y eficiencia hídrica.",
+          "nota": "Ref. BOE-A-2026-24439 (vigencia 2026-11-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Adicionalidad.",
+          "nota": "Ref. BOE-A-2026-24439 (vigencia 2026-11-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Correlación horaria.",
+          "nota": "Ref. BOE-A-2026-24439 (vigencia 2026-11-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Compensación por desviaciones respecto de los requisitos de adicionalidad y correlación horaria.",
+          "nota": "Ref. BOE-A-2026-24439 (vigencia 2026-11-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2026-24439 (vigencia 2026-11-22)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-24439/indice.js"
+    },
+    {
       "idBoe": "BOE-A-2026-24437",
       "titulo": "Real Decreto-ley 40/2026, de 20 de noviembre, de medidas urgentes para el impulso de la competitividad y la soberanía tecnológica en el ámbito científico e investigador.",
       "rango": "Real Decreto-ley",
@@ -1473,6 +1642,452 @@ window.BOE_NOVEDADES_30D = {
         }
       ],
       "indiceScript": "leyes/BOE-A-2026-24437/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-24316",
+      "titulo": "Real Decreto 1025/2026, de 18 de noviembre, por el que se determinan las especialidades de conocimiento, a efectos del establecimiento de los perfiles de los concursos de las plazas de profesorado universitario de las universidades públicas, y los ámbitos de conocimiento, a efectos de la adscripción de los puestos de trabajo del profesorado universitario, y se modifica el Real Decreto 898/1985, de 30 de abril, sobre régimen del profesorado universitario.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-20",
+      "totalArticulos": 5,
+      "modificados": 5,
+      "cambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-24316 (vigencia 2026-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Las especialidades de conocimiento.",
+          "nota": "Ref. BOE-A-2026-24316 (vigencia 2026-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Relación de especialidades de conocimiento.",
+          "nota": "Ref. BOE-A-2026-24316 (vigencia 2026-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Los ámbitos de conocimiento.",
+          "nota": "Ref. BOE-A-2026-24316 (vigencia 2026-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Relación de ámbitos de conocimiento.",
+          "nota": "Ref. BOE-A-2026-24316 (vigencia 2026-11-21)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-24316/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-24315",
+      "titulo": "Real Decreto 1024/2026, de 18 de noviembre, por el que se regula el procedimiento para la acreditación del profesorado permanente laboral por la Agencia Nacional de Evaluación de la Calidad y Acreditación, O.A., y se modifica el Real Decreto 678/2023, de 18 de julio, por el que se regula la acreditación estatal para el acceso a los cuerpos docentes universitarios y el régimen de los concursos de acceso a plazas de dichos cuerpos.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-20",
+      "totalArticulos": 5,
+      "modificados": 5,
+      "cambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-24315 (vigencia 2026-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Requisitos para optar a la acreditación.",
+          "nota": "Ref. BOE-A-2026-24315 (vigencia 2026-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Tramitación del procedimiento.",
+          "nota": "Ref. BOE-A-2026-24315 (vigencia 2026-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Evaluación y resolución de las solicitudes y régimen de reclamaciones.",
+          "nota": "Ref. BOE-A-2026-24315 (vigencia 2026-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Comunicación de resultados al Ministerio.",
+          "nota": "Ref. BOE-A-2026-24315 (vigencia 2026-12-20)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-24315/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-24307",
+      "titulo": "Real Decreto 1017/2026, de 18 de noviembre, por el que se regula el acceso y la gestión de los recursos pesqueros.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-20",
+      "totalArticulos": 30,
+      "modificados": 30,
+      "cambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-24307 (vigencia 2026-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación y definiciones.",
+          "nota": "Ref. BOE-A-2026-24307 (vigencia 2026-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Acceso a los recursos pesqueros.",
+          "nota": "Ref. BOE-A-2026-24307 (vigencia 2026-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Acceso a los recursos pesqueros en aguas bajo regulación de una Organización Regional de Pesca, o en aguas de terceros países, o en alta mar.",
+          "nota": "Ref. BOE-A-2026-24307 (vigencia 2026-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Limitación del volumen de capturas.",
+          "nota": "Ref. BOE-A-2026-24307 (vigencia 2026-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Medidas de gestión de los recursos pesqueros.",
+          "nota": "Ref. BOE-A-2026-24307 (vigencia 2026-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Asignación de posibilidades de pesca.",
+          "nota": "Ref. BOE-A-2026-24307 (vigencia 2026-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Transmisión temporal entre buques de las posibilidades de pesca asignadas.",
+          "nota": "Ref. BOE-A-2026-24307 (vigencia 2026-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Procedimiento de autorización de las transmisiones temporales de posibilidades de pesca.",
+          "nota": "Ref. BOE-A-2026-24307 (vigencia 2026-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Transmisión definitiva entre buques de las posibilidades de pesca.",
+          "nota": "Ref. BOE-A-2026-24307 (vigencia 2026-11-21)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-24307/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-24302",
+      "titulo": "Real Decreto 1006/2026, de 18 de noviembre, sobre el uso de los sistemas de limpieza de gases de escape de buques.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-20",
+      "totalArticulos": 7,
+      "modificados": 7,
+      "cambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-24302 (vigencia 2027-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-24302 (vigencia 2027-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Descarga de aguas de los sistemas de limpieza de gases de escape.",
+          "nota": "Ref. BOE-A-2026-24302 (vigencia 2027-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Excepciones.",
+          "nota": "Ref. BOE-A-2026-24302 (vigencia 2027-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Comunicación previa a la entrada a puerto.",
+          "nota": "Ref. BOE-A-2026-24302 (vigencia 2027-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Control del cumplimiento.",
+          "nota": "Ref. BOE-A-2026-24302 (vigencia 2027-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2026-24302 (vigencia 2027-07-01)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-24302/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-24301",
+      "titulo": "Real Decreto 1005/2026, de 18 de noviembre, por el que se regulan los términos y las condiciones de inclusión en el Régimen General de la Seguridad Social de los ministros de culto de la Iglesia Ortodoxa Rumana en España.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-20",
+      "totalArticulos": 15,
+      "modificados": 15,
+      "cambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-24301 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Asimilación a personas trabajadoras por cuenta ajena.",
+          "nota": "Ref. BOE-A-2026-24301 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Acreditación de la condición de ministro de culto.",
+          "nota": "Ref. BOE-A-2026-24301 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Acción protectora.",
+          "nota": "Ref. BOE-A-2026-24301 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Cotización.",
+          "nota": "Ref. BOE-A-2026-24301 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Obligaciones empresariales.",
+          "nota": "Ref. BOE-A-2026-24301 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Alcance del reconocimiento.",
+          "nota": "Ref. BOE-A-2026-24301 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Acreditación del tiempo de desempeño de la actividad.",
+          "nota": "Ref. BOE-A-2026-24301 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Solicitud de reconocimiento de periodos.",
+          "nota": "Ref. BOE-A-2026-24301 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Efectos del reconocimiento de periodos sobre la pensión de jubilación.",
+          "nota": "Ref. BOE-A-2026-24301 (vigencia 2027-01-01)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-24301/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-24299",
+      "titulo": "Real Decreto 1003/2026, de 18 de noviembre, por el que se aprueba el Estatuto de la Agencia Estatal de Salud Pública.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-20",
+      "totalArticulos": 55,
+      "modificados": 55,
+      "cambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-estatuto-de-la-agencia-estatal",
+          "titulo": "Artículo único. Aprobación del Estatuto de la Agencia Estatal de Salud Pública.",
+          "nota": "Ref. BOE-A-2026-24299 (vigencia 2026-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza jurídica, adscripción, sede y denominación.",
+          "nota": "Ref. BOE-A-2026-24299 (vigencia 2026-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2026-24299 (vigencia 2026-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Objetivo y fines generales.",
+          "nota": "Ref. BOE-A-2026-24299 (vigencia 2026-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Cooperación y coordinación administrativa.",
+          "nota": "Ref. BOE-A-2026-24299 (vigencia 2026-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Resoluciones, actos administrativos y régimen de impugnación.",
+          "nota": "Ref. BOE-A-2026-24299 (vigencia 2026-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Competencias.",
+          "nota": "Ref. BOE-A-2026-24299 (vigencia 2026-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Principios básicos de actuación.",
+          "nota": "Ref. BOE-A-2026-24299 (vigencia 2026-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Estructura y órganos colegiados de la AESAP.",
+          "nota": "Ref. BOE-A-2026-24299 (vigencia 2026-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. La Presidencia.",
+          "nota": "Ref. BOE-A-2026-24299 (vigencia 2026-11-21)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-24299/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-23604",
+      "titulo": "Real Decreto-ley 35/2026, de 10 de noviembre, de medidas urgentes para el reconocimiento y protección a las familias monoparentales y otras medidas de apoyo a familias.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-11",
+      "totalArticulos": 8,
+      "modificados": 8,
+      "cambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-23604 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Derecho a la protección específica de las situaciones familiares en que exista una sola persona progenitora.",
+          "nota": "Ref. BOE-A-2026-23604 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Supuestos protegidos.",
+          "nota": "Ref. BOE-A-2026-23604 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Categorías de las situaciones familiares en que exista una sola persona progenitora.",
+          "nota": "Ref. BOE-A-2026-23604 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Reconocimiento de la condición de situación familiar en que existe una sola persona progenitora.",
+          "nota": "Ref. BOE-A-2026-23604 (vigencia 2027-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Otras medidas de protección en materia sociolaboral, de empleo y conciliación.",
+          "nota": "Ref. BOE-A-2026-23604 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Exenciones, bonificaciones en tasas y precios.",
+          "nota": "Ref. BOE-A-2026-23604 (vigencia 2026-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Atención al pago de alimentos en situaciones de ruptura familiar.",
+          "nota": "Ref. BOE-A-2026-23604 (vigencia 2026-11-12)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-23604/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-23603",
+      "titulo": "Real Decreto-ley 34/2026, de 10 de noviembre, de medidas urgentes para el refuerzo de la seguridad operacional en el transporte ferroviario y la protección social del personal ferroviario.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-11",
+      "totalArticulos": 2,
+      "modificados": 2,
+      "cambios": [
+        {
+          "slug": "articulo-primero-modificacion-del-real-decreto-929-2020-de-2",
+          "titulo": "Artículo primero. Modificación del Real Decreto 929/2020, de 27 de octubre, sobre seguridad operacional e interoperabilidad ferroviarias.",
+          "nota": "«2. Se considerará tiempo de conducción la duración de la actividad durante la cual el maquinista sea responsable de la conducción de un vehículo ferroviario.",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
+          "titulo": "Artículo segundo. Modificación de la Ley 38/2015, de 29 de septiembre, del Sector Ferroviario.",
+          "nota": "«CAPÍTULO IV",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-23603/indice.js"
     },
     {
       "idBoe": "BOE-A-2026-23177",
@@ -1601,6 +2216,73 @@ window.BOE_NOVEDADES_30D = {
         }
       ],
       "indiceScript": "leyes/BOE-A-2026-23176/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-23104",
+      "titulo": "Real Decreto-ley 32/2026, de 3 de noviembre, de ayudas a las víctimas del accidente ferroviario de Urda (Toledo) y por el que se garantiza la accesibilidad equitativa a bienes y servicios en situaciones de emergencia.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-04",
+      "totalArticulos": 9,
+      "modificados": 9,
+      "cambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-23104 (vigencia 2026-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Beneficiarios.",
+          "nota": "Ref. BOE-A-2026-23104 (vigencia 2026-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Importe de las ayudas.",
+          "nota": "Ref. BOE-A-2026-23104 (vigencia 2026-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Gestión de las ayudas.",
+          "nota": "Ref. BOE-A-2026-23104 (vigencia 2026-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Procedimiento de concesión y pago de las ayudas.",
+          "nota": "Ref. BOE-A-2026-23104 (vigencia 2026-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Compatibilidad de las ayudas.",
+          "nota": "Ref. BOE-A-2026-23104 (vigencia 2026-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Régimen jurídico de las ayudas.",
+          "nota": "Ref. BOE-A-2026-23104 (vigencia 2026-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Aspectos financieros.",
+          "nota": "Ref. BOE-A-2026-23104 (vigencia 2026-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Modificación del Real Decreto Legislativo 1/2007, de 16 de noviembre, por el que se aprueba el texto refundido de la Ley General para la Defensa de los Consumidores y Usuarios y otras leyes complementarias.",
+          "nota": "«c) El precio final completo, incluidos los impuestos, desglosando, en su caso, el importe de los incrementos o descuentos que sean de aplicación a la oferta y los gastos adicionales, incluidos los potenciales gastos de gestión, que se repercutan al consumidor o usuario.",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-23104/indice.js"
     }
   ]
 };

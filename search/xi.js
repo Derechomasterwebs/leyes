@@ -49,6 +49,48 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title3",
       "art-96",
       "Artículo 96. Controles específicos adicionales relativo"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-75",
+      "Artículo 75. Obligaciones de aportación al Fondo Nacion"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-49",
+      "Artículo 49. Bonificaciones."
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title3",
+      "art-36",
+      "Artículo 36. Procedimiento nacional en el procedimiento"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title4",
+      "art-51",
+      "Artículo 51. Presentación de oposición a solicitudes de"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-20",
+      "Artículo 20. Operaciones subvencionables."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-22",
+      "Artículo 22. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title3",
+      "art-77",
+      "Artículo 77. Admisibilidad del Impuesto sobre el Valor "
     ]
   ],
   "xiv": [
@@ -117,6 +159,36 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title3",
       "art-15",
       "Artículo 15. Creación, modificación y supresión de cate"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title3",
+      "art-9",
+      "Artículo 9. Exenciones."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title8",
+      "art-120",
+      "Artículo 120. Obligaciones contables. Facultades de la "
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title3",
+      "art-45",
+      "Artículo 45. Presentación de solicitud de cancelación."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-25",
+      "Artículo 25. Procedimiento de selección y aprobación de"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-26",
+      "Artículo 26. Asignación de fondos."
     ]
   ],
   "xiii": [
@@ -137,6 +209,34 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title4",
       "art-139",
       "Artículo 139. Forma y contenido de las certificaciones "
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-25",
+      "Artículo 25. Procedimiento de selección y aprobación de"
+    ]
+  ],
+  "xiphias": [
+    [
+      "BOE-A-2022-10675",
+      "title5",
+      "art-31",
+      "Artículo 31. Artes menores de parada."
+    ]
+  ],
+  "xix": [
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-51",
+      "Artículo 51. Solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-52",
+      "Artículo 52. Cálculo de la ayuda."
     ]
   ]
 };

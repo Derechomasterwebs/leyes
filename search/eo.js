@@ -108,5 +108,19 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "art-188",
       "Artículo 188. Previsiones relativas a la actualización "
     ]
+  ],
+  "eoi": [
+    [
+      "BOE-A-2024-8193",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Industria."
+    ],
+    [
+      "BOE-A-2024-8193",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Estrategia Industrial "
+    ]
   ]
 };

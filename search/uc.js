@@ -127,6 +127,18 @@ window.BOE_SEARCH_SHARDS["uc"] = {
       "title19",
       "art-205",
       "Artículo 205. Ayudas de Estado complementarias por cons"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title4",
+      "art-53",
+      "Artículo 53. Línea de ayudas ICO-MAPA-SAECA."
+    ],
+    [
+      "BOE-A-2023-625",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones de personas destinatarias de l"
     ]
   ],
   "ucranianas": [

@@ -1701,6 +1701,108 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-33",
       "Artículo 33. Autorización específica para la utilizació"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title4",
+      "art-51",
+      "Artículo 51. Ayuda compensatoria a empresas armadoras d"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title4",
+      "art-52",
+      "Artículo 52. Exención de la tasa de la pesca fresca."
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title5",
+      "art-61",
+      "Artículo 61. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-113",
+      "Artículo 113. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-114",
+      "Artículo 114. Determinación de la base imponible por el"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-117",
+      "Artículo 117. Aplicación del régimen."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title7",
+      "art-167",
+      "Artículo 167. Medidas adoptadas respecto a entidades as"
+    ],
+    [
+      "BOE-A-2026-24307",
+      "title2",
+      "art-3",
+      "Artículo 3. Acceso a los recursos pesqueros."
+    ],
+    [
+      "BOE-A-2026-24307",
+      "title2",
+      "art-4",
+      "Artículo 4. Acceso a los recursos pesqueros en aguas ba"
+    ],
+    [
+      "BOE-A-2026-24307",
+      "title4",
+      "art-7",
+      "Artículo 7. Asignación de posibilidades de pesca."
+    ],
+    [
+      "BOE-A-2026-24307",
+      "title4",
+      "art-8",
+      "Artículo 8. Transmisión temporal entre buques de las po"
+    ],
+    [
+      "BOE-A-2026-24307",
+      "title4",
+      "art-10",
+      "Artículo 10. Transmisión definitiva entre buques de las"
+    ],
+    [
+      "BOE-A-2026-24307",
+      "title4",
+      "art-11",
+      "Artículo 11. Procedimiento de autorización de las trans"
+    ],
+    [
+      "BOE-A-2026-24307",
+      "title4",
+      "art-12",
+      "Artículo 12. Pignoración de posibilidades de pesca."
+    ],
+    [
+      "BOE-A-2026-24307",
+      "title4",
+      "art-13",
+      "Artículo 13. Gestión conjunta de las posibilidades de p"
+    ],
+    [
+      "BOE-A-2026-24307",
+      "title4",
+      "art-15",
+      "Artículo 15. Regularización del exceso de consumo de po"
+    ],
+    [
+      "BOE-A-2026-24307",
+      "title4",
+      "art-16",
+      "Artículo 16. Compensación de excesos de capturas."
     ]
   ],
   "buen": [
@@ -2803,6 +2905,42 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title11",
       "art-264",
       "Artículo 264. Del servicio público de salvamento."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-106",
+      "Artículo 106. Medidas y acciones."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-114",
+      "Artículo 114. Modificación de la Ley 56/2003, de 16 de "
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-117",
+      "Artículo 117. Modificación de la Ley 56/2003, de 16 de "
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title4",
+      "art-25",
+      "Artículo 25. Departamento de Ciencia, Innovación y Cali"
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title7",
+      "art-47",
+      "Artículo 47. Objetivos de la investigación pesquera y o"
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title6",
+      "art-67",
+      "Artículo 67. Guías de servicios de comunicaciones elect"
     ]
   ],
   "buscan": [
@@ -3257,6 +3395,36 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title9",
       "art-245",
       "Artículo 245. Bonificaciones de las tasas de actividad "
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title5",
+      "art-119",
+      "Artículo 119. Protección administrativa."
+    ],
+    [
+      "BOE-A-2025-17189",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title4",
+      "art-25",
+      "Artículo 25. Departamento de Ciencia, Innovación y Cali"
+    ],
+    [
+      "BOE-A-2024-15213",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de Salud Pública y Equida"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "buena": [
@@ -3955,6 +4123,72 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-34",
       "Artículo 34. Obligaciones específicas del personal aero"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title4",
+      "art-18",
+      "Artículo 18. Operaciones vinculadas."
+    ],
+    [
+      "BOE-A-1994-12553",
+      "title2",
+      "art-15",
+      "Artículo 15. Emisión y puesta en circulación de billete"
+    ],
+    [
+      "BOE-A-1982-20820",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-27",
+      "Artículo 27. Resolución de concesión de la ayuda."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-28",
+      "Artículo 28. Modificación de las operaciones aprobadas."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-30",
+      "Artículo 30. Liberación y ejecución de garantías."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-62",
+      "Artículo 62. Presentación de solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-66",
+      "Artículo 66. Resolución de concesión de la ayuda."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-67",
+      "Artículo 67. Modificación de los programas."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-70",
+      "Artículo 70. Procedimientos específicos para el pago de"
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title4",
+      "art-127",
+      "Artículo 127."
     ]
   ],
   "bueno": [
@@ -4075,6 +4309,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-48",
       "Artículo 48. Agricultura, ganadería, pesca, aprovechami"
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title7",
+      "art-49",
+      "Artículo 49. Colaboración del sector."
     ]
   ],
   "bursatil": [
@@ -4181,6 +4421,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title6",
       "art-202",
       "Artículo 202. Condiciones especiales de ejecución del c"
+    ],
+    [
+      "BOE-A-2026-23604",
+      "title1",
+      "art-2",
+      "Artículo 2. Derecho a la protección específica de las s"
     ]
   ],
   "buscador": [
@@ -4229,6 +4475,24 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-56",
       "Artículo 56. Fabricación de gases combustibles."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-58",
+      "Artículo 58. Listado de operadores al por mayor de GLP "
+    ],
+    [
+      "BOE-A-2006-2779",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-2779",
+      "title1",
+      "art-5",
+      "Artículo 5. Especificaciones técnicas de los gases licu"
     ]
   ],
   "bulbos": [
@@ -4257,6 +4521,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title7",
       "art-107",
       "Artículo 107. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-23104",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "buenos": [
@@ -4423,6 +4693,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2024-15213",
+      "title1",
+      "art-11",
+      "Artículo 11. El Comisionado de Salud Mental."
     ]
   ],
   "burunduky": [
@@ -4463,6 +4739,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2017-2312",
+      "title2",
+      "art-6",
+      "Artículo 6. Confirmación oficial y acciones inmediatas."
     ]
   ],
   "burgos": [
@@ -4495,6 +4777,64 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title6",
       "art-89",
       "Artículo 89. Importe."
+    ]
+  ],
+  "burlon": [
+    [
+      "BOE-A-2022-10675",
+      "title2",
+      "art-10",
+      "Artículo 10. Definiciones."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title2",
+      "art-14",
+      "Artículo 14. Sistemas diseñados para su empleo en fondo"
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title3",
+      "art-17",
+      "Artículo 17. Definición."
+    ]
+  ],
+  "buche": [
+    [
+      "BOE-A-2022-10675",
+      "title5",
+      "art-31",
+      "Artículo 31. Artes menores de parada."
+    ]
+  ],
+  "buceando": [
+    [
+      "BOE-A-2011-6099",
+      "title1",
+      "art-3",
+      "Artículo 3. Modalidades."
+    ]
+  ],
+  "buceador": [
+    [
+      "BOE-A-2011-6099",
+      "title5",
+      "art-15",
+      "Artículo 15. Balizamiento."
+    ]
+  ],
+  "bucle": [
+    [
+      "BOE-A-2009-8961",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2009-8961",
+      "title2",
+      "art-5",
+      "Artículo 5. Celebración de los contratos."
     ]
   ]
 };

@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["mm"] = {
       "title13",
       "art-156",
       "Artículo 156. Objeto, ámbito de aplicación y régimen ju"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title5",
+      "art-58",
+      "Artículo 58. Ayuda extraordinaria y temporal para sufra"
     ]
   ]
 };

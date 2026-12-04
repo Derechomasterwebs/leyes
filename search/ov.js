@@ -64,5 +64,29 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "art-24",
       "Artículo 24. Régimen sancionador en determinados ámbito"
     ]
+  ],
+  "ovoide": [
+    [
+      "BOE-A-2022-10675",
+      "title2",
+      "art-14",
+      "Artículo 14. Sistemas diseñados para su empleo en fondo"
+    ]
+  ],
+  "ovaricas": [
+    [
+      "BOE-A-1984-18430",
+      "title3",
+      "art-4",
+      "Artículo 4. Partes de los productos de la pesca."
+    ]
+  ],
+  "oviductos": [
+    [
+      "BOE-A-1984-18430",
+      "title3",
+      "art-4",
+      "Artículo 4. Partes de los productos de la pesca."
+    ]
   ]
 };

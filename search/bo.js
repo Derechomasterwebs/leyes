@@ -1239,6 +1239,144 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-72",
       "Artículo 72. Definiciones."
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title4",
+      "art-51",
+      "Artículo 51. Ayuda compensatoria a empresas armadoras d"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-117",
+      "Artículo 117. Aplicación del régimen."
+    ],
+    [
+      "BOE-A-2026-24307",
+      "title4",
+      "art-17",
+      "Artículo 17. Cierre de pesquerías."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title2",
+      "art-13",
+      "Artículo 13. Prohibiciones."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title4",
+      "art-26",
+      "Artículo 26. Características técnicas del arte de palan"
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title5",
+      "art-33",
+      "Artículo 33. Artes menores de anzuelo."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title5",
+      "art-35",
+      "Artículo 35. Artes menores de trampa."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title5",
+      "art-37",
+      "Artículo 37. Alternancia de artes menores."
+    ],
+    [
+      "BOE-A-2026-24302",
+      "title1",
+      "art-6",
+      "Artículo 6. Control del cumplimiento."
+    ],
+    [
+      "BOE-A-2011-6099",
+      "title1",
+      "art-3-bis",
+      "Artículo 3 bis. Uso de medios electrónicos en materia d"
+    ],
+    [
+      "BOE-A-2011-6099",
+      "title4",
+      "art-10",
+      "Artículo 10. Especies de protección diferenciada."
+    ],
+    [
+      "BOE-A-2011-6099",
+      "title4",
+      "art-11",
+      "Artículo 11. Aparejos permitidos."
+    ],
+    [
+      "BOE-A-2011-6099",
+      "title4",
+      "art-12",
+      "Artículo 12. Prohibiciones."
+    ],
+    [
+      "BOE-A-2011-6099",
+      "title5",
+      "art-14",
+      "Artículo 14. Instrumentos de captura."
+    ],
+    [
+      "BOE-A-2026-23104",
+      "title1",
+      "art-2",
+      "Artículo 2. Beneficiarios."
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title2",
+      "art-8",
+      "Artículo 8. Licencia de pesca."
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title3",
+      "art-17",
+      "Artículo 17. Artes de pesca."
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title3",
+      "art-18",
+      "Artículo 18. Talla o peso de las especies."
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title5",
+      "art-36",
+      "Artículo 36. Cierre de pesquerías."
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title7",
+      "art-49",
+      "Artículo 49. Colaboración del sector."
+    ],
+    [
+      "BOE-A-2006-2779",
+      "title1",
+      "art-7",
+      "Artículo 7. Muestreo y análisis."
+    ],
+    [
+      "BOE-A-2006-2779",
+      "title3",
+      "art-9",
+      "Artículo 9. Definiciones."
     ]
   ],
   "botadura": [
@@ -1633,6 +1771,348 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-45",
       "Artículo 45. Infracciones en relación con el transporte"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title2",
+      "art-32",
+      "Artículo 32. Régimen de las tarifas aeroportuarias."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title2",
+      "art-43",
+      "Artículo 43. Infracciones."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-108",
+      "Artículo 108. Modificación de la Ley 11/2013, de 26 de "
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-109",
+      "Artículo 109. Contrato para la formación y el aprendiza"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-110",
+      "Artículo 110. Revisión de las bonificaciones."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-114",
+      "Artículo 114. Modificación de la Ley 56/2003, de 16 de "
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-121",
+      "Artículo 121. Ordenación de los incentivos al autoemple"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title6",
+      "art-30",
+      "Artículo 30. Cuota íntegra y cuota líquida."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title6",
+      "art-30-bis",
+      "Artículo 30 bis. Tributación mínima."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title6",
+      "art-39",
+      "Artículo 39. Normas comunes a las deducciones previstas"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title6",
+      "art-40",
+      "Artículo 40. El pago fraccionado."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-43",
+      "Artículo 43. Agrupaciones de interés económico española"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-48",
+      "Artículo 48. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-49",
+      "Artículo 49. Bonificaciones."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-71",
+      "Artículo 71. Deducciones y bonificaciones de la cuota í"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-625",
+      "title1",
+      "art-4",
+      "Artículo 4. Personas destinatarias de la contratación l"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title1",
+      "art-5",
+      "Artículo 5. Personas destinatarias de otros programas o"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title1",
+      "art-8",
+      "Artículo 8. Requisitos de los beneficiarios."
+    ],
+    [
+      "BOE-A-2023-625",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligaciones de mantenimiento en el empleo."
+    ],
+    [
+      "BOE-A-2023-625",
+      "title1",
+      "art-10",
+      "Artículo 10. Cuantías y duración de los beneficios."
+    ],
+    [
+      "BOE-A-2023-625",
+      "title1",
+      "art-12",
+      "Artículo 12. Incompatibilidad y concurrencia de benefic"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-14",
+      "Artículo 14. Bonificaciones por la contratación indefin"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-15",
+      "Artículo 15. Bonificaciones por la contratación indefin"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-16",
+      "Artículo 16. Bonificaciones por la contratación indefin"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-17",
+      "Artículo 17. Bonificaciones en los contratos de duració"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-18",
+      "Artículo 18. Bonificaciones en la cotización de las per"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-20",
+      "Artículo 20. Bonificaciones por la contratación indefin"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-22",
+      "Artículo 22. Bonificaciones por la contratación indefin"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-23",
+      "Artículo 23. Bonificaciones por la realización del cont"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-24",
+      "Artículo 24. Bonificación por la transformación en inde"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-26",
+      "Artículo 26. Bonificaciones a la formación en alternanc"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-28",
+      "Artículo 28. Bonificaciones por la incorporación de per"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-31",
+      "Artículo 31. Bonificaciones respecto de personas contra"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-36",
+      "Artículo 36. Aplicación de las bonificaciones en la cot"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-37",
+      "Artículo 37. Control o verificación de los requisitos o"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-38",
+      "Artículo 38. Coordinación."
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-39",
+      "Artículo 39. Acreditación de los requisitos de los bene"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-40",
+      "Artículo 40. Acreditación de la inexistencia de exclusi"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title3",
+      "art-41",
+      "Artículo 41. Financiación."
+    ],
+    [
+      "BOE-A-2023-625",
+      "title3",
+      "art-42",
+      "Artículo 42. Evaluación de las medidas."
+    ],
+    [
+      "BOE-A-2014-6276",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-6276",
+      "title1",
+      "art-3",
+      "Artículo 3. Exclusiones."
+    ],
+    [
+      "BOE-A-2014-6276",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de las empresas beneficiarias de"
+    ],
+    [
+      "BOE-A-2014-6276",
+      "title1",
+      "art-5",
+      "Artículo 5. Concurrencia y cuantía máxima de las bonifi"
+    ],
+    [
+      "BOE-A-2014-6276",
+      "title1",
+      "art-6",
+      "Artículo 6. Alcance de la compatibilidad entre las boni"
+    ],
+    [
+      "BOE-A-2014-6276",
+      "title1",
+      "art-7",
+      "Artículo 7. Aplicación de las bonificaciones."
+    ],
+    [
+      "BOE-A-2014-6276",
+      "title1",
+      "art-8",
+      "Artículo 8. Control de las bonificaciones."
+    ],
+    [
+      "BOE-A-2014-6276",
+      "title1",
+      "art-9",
+      "Artículo 9. Devolución de bonificaciones."
+    ],
+    [
+      "BOE-A-2014-6276",
+      "title1",
+      "art-10",
+      "Artículo 10. Financiación."
+    ],
+    [
+      "BOE-A-1982-635",
+      "title6",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-2026-23604",
+      "title1",
+      "art-7",
+      "Artículo 7. Exenciones, bonificaciones en tasas y preci"
+    ],
+    [
+      "BOE-A-1982-20820",
+      "title6",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-6",
+      "Artículo 6. La obligación de cotizar. Objeto."
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-17",
+      "Artículo 17. Deducciones."
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-35",
+      "Artículo 35. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2024-9155",
+      "title1",
+      "art-5",
+      "Artículo 5. La Secretaría General de Innovación."
     ]
   ],
   "bovina": [
@@ -1963,6 +2443,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "articulo-veintisiete",
       "Artículo veintisiete."
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title4",
+      "art-24",
+      "Artículo 24. Notificación y publicidad."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title5",
+      "art-117",
+      "Artículo 117."
     ]
   ],
   "bolsa": [
@@ -2549,6 +3041,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title10",
       "art-248",
       "Artículo 248. Secreto profesional."
+    ],
+    [
+      "BOE-A-1982-635",
+      "title3",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1982-20820",
+      "title5",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "bonificacion": [
@@ -2755,6 +3259,276 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title9",
       "art-245",
       "Artículo 245. Bonificaciones de las tasas de actividad "
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-108",
+      "Artículo 108. Modificación de la Ley 11/2013, de 26 de "
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-109",
+      "Artículo 109. Contrato para la formación y el aprendiza"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-110",
+      "Artículo 110. Revisión de las bonificaciones."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title4",
+      "art-21",
+      "Artículo 21. Exención sobre dividendos y rentas derivad"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title6",
+      "art-31",
+      "Artículo 31. Deducción para evitar la doble imposición "
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title6",
+      "art-33",
+      "Artículo 33. Bonificación por rentas obtenidas en Ceuta"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title6",
+      "art-34",
+      "Artículo 34. Bonificación por prestación de servicios p"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-48",
+      "Artículo 48. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-49",
+      "Artículo 49. Bonificaciones."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-115",
+      "Artículo 115. Tipo de gravamen y cuota."
+    ],
+    [
+      "BOE-A-2023-625",
+      "title1",
+      "art-4",
+      "Artículo 4. Personas destinatarias de la contratación l"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title1",
+      "art-8",
+      "Artículo 8. Requisitos de los beneficiarios."
+    ],
+    [
+      "BOE-A-2023-625",
+      "title1",
+      "art-10",
+      "Artículo 10. Cuantías y duración de los beneficios."
+    ],
+    [
+      "BOE-A-2023-625",
+      "title1",
+      "art-12",
+      "Artículo 12. Incompatibilidad y concurrencia de benefic"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-14",
+      "Artículo 14. Bonificaciones por la contratación indefin"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-15",
+      "Artículo 15. Bonificaciones por la contratación indefin"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-16",
+      "Artículo 16. Bonificaciones por la contratación indefin"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-17",
+      "Artículo 17. Bonificaciones en los contratos de duració"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-18",
+      "Artículo 18. Bonificaciones en la cotización de las per"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-19",
+      "Artículo 19. Bonificación en los supuestos de cambio de"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-20",
+      "Artículo 20. Bonificaciones por la contratación indefin"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-21",
+      "Artículo 21. Bonificación por la contratación indefinid"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-22",
+      "Artículo 22. Bonificaciones por la contratación indefin"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-23",
+      "Artículo 23. Bonificaciones por la realización del cont"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-24",
+      "Artículo 24. Bonificación por la transformación en inde"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-25",
+      "Artículo 25. Bonificación por la contratación indefinid"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-26",
+      "Artículo 26. Bonificaciones a la formación en alternanc"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-27",
+      "Artículo 27. Bonificación por la contratación de person"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-28",
+      "Artículo 28. Bonificaciones por la incorporación de per"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-29",
+      "Artículo 29. Bonificación por la transformación en cont"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-30",
+      "Artículo 30. Medida de apoyo a la prolongación del peri"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-31",
+      "Artículo 31. Bonificaciones respecto de personas contra"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-36",
+      "Artículo 36. Aplicación de las bonificaciones en la cot"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-40",
+      "Artículo 40. Acreditación de la inexistencia de exclusi"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title3",
+      "art-42",
+      "Artículo 42. Evaluación de las medidas."
+    ],
+    [
+      "BOE-A-2014-6276",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-6276",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-6276",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de las empresas beneficiarias de"
+    ],
+    [
+      "BOE-A-2014-6276",
+      "title1",
+      "art-6",
+      "Artículo 6. Alcance de la compatibilidad entre las boni"
+    ],
+    [
+      "BOE-A-2014-6276",
+      "title1",
+      "art-7",
+      "Artículo 7. Aplicación de las bonificaciones."
+    ],
+    [
+      "BOE-A-2014-6276",
+      "title1",
+      "art-8",
+      "Artículo 8. Control de las bonificaciones."
+    ],
+    [
+      "BOE-A-2014-6276",
+      "title1",
+      "art-9",
+      "Artículo 9. Devolución de bonificaciones."
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-35",
+      "Artículo 35. Concepto y objetivos."
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-17",
+      "Artículo 17. Deducciones."
+    ],
+    [
+      "BOE-A-2009-8961",
+      "title2",
+      "art-29",
+      "Artículo 29. Garantía del carácter asequible del servic"
     ]
   ],
   "bono": [
@@ -2841,6 +3615,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-1",
+      "Artículo 1. Descuentos en el año 2026 a consumidores do"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-2",
+      "Artículo 2. Incremento de la cuantía de la ayuda mínima"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-3",
+      "Artículo 3. Refuerzo presupuestario para el Bono Social"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title3",
+      "art-42",
+      "Artículo 42. Tipo impositivo aplicable del Impuesto sob"
     ]
   ],
   "botanicos": [
@@ -2931,6 +3729,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title10",
       "art-46",
       "Artículo 46. Servicios accesorios incluidos en el régim"
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title3",
+      "art-44",
+      "Artículo 44. Ámbito de cobertura y prestaciones de las "
     ]
   ],
   "botanica": [
@@ -3315,6 +4119,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-20",
       "Artículo 20. Hecho imponible."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title5",
+      "art-35",
+      "Artículo 35. Artes menores de trampa."
+    ],
+    [
+      "BOE-A-1984-18430",
+      "title3",
+      "art-4",
+      "Artículo 4. Partes de los productos de la pesca."
     ]
   ],
   "bonificada": [
@@ -3401,6 +4217,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-97",
       "Artículo 97. Cánones de acceso mínimo a las líneas ferr"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-49",
+      "Artículo 49. Bonificaciones."
+    ],
+    [
+      "BOE-A-2023-625",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligaciones de mantenimiento en el empleo."
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-18",
+      "Artículo 18. Bonificaciones en la cotización de las per"
     ]
   ],
   "bomberos": [
@@ -3555,6 +4389,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title9",
       "art-181",
       "Artículo 181. Bonificaciones."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title2",
+      "art-32",
+      "Artículo 32. Régimen de las tarifas aeroportuarias."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-49",
+      "Artículo 49. Bonificaciones."
     ]
   ],
   "boca": [
@@ -3563,6 +4409,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-46",
       "Artículo 46. Formación en Odontología."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title2",
+      "art-10",
+      "Artículo 10. Definiciones."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title2",
+      "art-13",
+      "Artículo 13. Prohibiciones."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title2",
+      "art-14",
+      "Artículo 14. Sistemas diseñados para su empleo en fondo"
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title5",
+      "art-31",
+      "Artículo 31. Artes menores de parada."
     ]
   ],
   "bombeos": [
@@ -3663,6 +4533,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title8",
       "art-130",
       "Artículo 130. Definición y ámbito del servicio portuari"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-24",
+      "Artículo 24. Presentación de solicitudes de ayuda de in"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-38",
+      "Artículo 38. Requisitos de las solicitudes de ayuda."
     ]
   ],
   "boyas": [
@@ -3671,6 +4553,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title9",
       "art-197",
       "Artículo 197. Cuota íntegra por acceso y estancia en Zo"
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title4",
+      "art-27",
+      "Artículo 27. Balizamiento de los artes de volanta, pala"
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title5",
+      "art-30",
+      "Artículo 30. Artes menores de enmalle y/o enredo."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title5",
+      "art-38",
+      "Artículo 38. Balizamiento de los artes menores."
     ]
   ],
   "boya": [
@@ -3679,6 +4579,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title9",
       "art-226",
       "Artículo 226. Cuota íntegra."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title4",
+      "art-27",
+      "Artículo 27. Balizamiento de los artes de volanta, pala"
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title5",
+      "art-38",
+      "Artículo 38. Balizamiento de los artes menores."
+    ],
+    [
+      "BOE-A-2011-6099",
+      "title5",
+      "art-15",
+      "Artículo 15. Balizamiento."
     ]
   ],
   "botanico": [
@@ -3687,6 +4605,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "articulo-dieciocho",
       "Artículo dieciocho."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-78",
+      "Artículo 78."
     ]
   ],
   "botanicas": [
@@ -3695,6 +4619,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "articulo-diecinueve",
       "Artículo diecinueve."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-79",
+      "Artículo 79."
     ]
   ],
   "bonet": [
@@ -3735,6 +4665,104 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-78",
       "Artículo 78. Importes."
+    ]
+  ],
+  "bomba": [
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-9",
+      "Artículo 9. Plan de impulso de la bomba de calor median"
+    ]
+  ],
+  "bonifica": [
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-49",
+      "Artículo 49. Bonificaciones."
+    ],
+    [
+      "BOE-A-2023-625",
+      "title1",
+      "art-12",
+      "Artículo 12. Incompatibilidad y concurrencia de benefic"
+    ],
+    [
+      "BOE-A-2014-6276",
+      "title1",
+      "art-5",
+      "Artículo 5. Concurrencia y cuantía máxima de las bonifi"
+    ]
+  ],
+  "bonificado": [
+    [
+      "BOE-A-2014-6276",
+      "title1",
+      "art-8",
+      "Artículo 8. Control de las bonificaciones."
+    ]
+  ],
+  "bolonia": [
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios y fines de las enseñanzas artíst"
+    ]
+  ],
+  "bonito": [
+    [
+      "BOE-A-2022-10675",
+      "title1",
+      "art-8",
+      "Artículo 8. Cambios temporales de modalidad de pesca."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title2",
+      "art-13",
+      "Artículo 13. Prohibiciones."
+    ]
+  ],
+  "bolos": [
+    [
+      "BOE-A-2022-10675",
+      "title2",
+      "art-14",
+      "Artículo 14. Sistemas diseñados para su empleo en fondo"
+    ]
+  ],
+  "bochas": [
+    [
+      "BOE-A-2022-10675",
+      "title2",
+      "art-14",
+      "Artículo 14. Sistemas diseñados para su empleo en fondo"
+    ]
+  ],
+  "bolero": [
+    [
+      "BOE-A-2022-10675",
+      "title5",
+      "art-30",
+      "Artículo 30. Artes menores de enmalle y/o enredo."
+    ]
+  ],
+  "bonitolera": [
+    [
+      "BOE-A-2022-10675",
+      "title5",
+      "art-30",
+      "Artículo 30. Artes menores de enmalle y/o enredo."
+    ]
+  ],
+  "bocados": [
+    [
+      "BOE-A-1984-18430",
+      "title3",
+      "art-3",
+      "Artículo 3. Formas de presentación, conservación y prep"
     ]
   ]
 };

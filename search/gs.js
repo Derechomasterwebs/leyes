@@ -13,6 +13,12 @@ window.BOE_SEARCH_SHARDS["gs"] = {
       "title5",
       "art-21",
       "Artículo 21. Medios y protocolos de comunicación."
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title6",
+      "art-72",
+      "Artículo 72. Supresión en origen, llamada a llamada, de"
     ]
   ]
 };

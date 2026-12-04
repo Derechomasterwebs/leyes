@@ -115,6 +115,12 @@ window.BOE_SEARCH_SHARDS["kw"] = {
       "title3",
       "art-53",
       "Artículo 53. Contenido de las facturas."
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-8",
+      "Artículo 8. Asignación extraordinaria de capacidad anua"
     ]
   ]
 };

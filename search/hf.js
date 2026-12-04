@@ -41,6 +41,18 @@ window.BOE_SEARCH_SHARDS["hf"] = {
       "title1",
       "art-1",
       "Artículo 1. Organización general del departamento."
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title5",
+      "art-55",
+      "Artículo 55. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title5",
+      "art-58",
+      "Artículo 58. Ayuda extraordinaria y temporal para sufra"
     ]
   ]
 };

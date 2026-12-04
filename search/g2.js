@@ -19,6 +19,12 @@ window.BOE_SEARCH_SHARDS["g2"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General de Financiación Internaci"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-73",
+      "Artículo 73. Organización, gestión y control del Fondo."
     ]
   ]
 };

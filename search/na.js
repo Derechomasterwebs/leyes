@@ -1907,6 +1907,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title11",
       "art-263",
       "Artículo 263. Competencias del Ministerio de Fomento."
+    ],
+    [
+      "BOE-A-2011-6099",
+      "title6",
+      "art-17",
+      "Artículo 17. Autorización de concursos."
     ]
   ],
   "nacional": [
@@ -2915,6 +2921,54 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title9",
       "art-181",
       "Artículo 181. Bonificaciones."
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title5",
+      "art-61",
+      "Artículo 61. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title2",
+      "art-15",
+      "Artículo 15. Fondos mínimos."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title4",
+      "art-27",
+      "Artículo 27. Balizamiento de los artes de volanta, pala"
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title5",
+      "art-35",
+      "Artículo 35. Artes menores de trampa."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title5",
+      "art-38",
+      "Artículo 38. Balizamiento de los artes menores."
+    ],
+    [
+      "BOE-A-2011-6099",
+      "title4",
+      "art-12",
+      "Artículo 12. Prohibiciones."
+    ],
+    [
+      "BOE-A-2011-6099",
+      "title5",
+      "art-15",
+      "Artículo 15. Balizamiento."
+    ],
+    [
+      "BOE-A-2011-6099",
+      "title6",
+      "art-17",
+      "Artículo 17. Autorización de concursos."
     ]
   ],
   "navegaciones": [
@@ -2983,6 +3037,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title10",
       "art-257",
       "Artículo 257. Navegación de cabotaje."
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title5",
+      "art-61",
+      "Artículo 61. Ayudas a los servicios de transporte marít"
     ]
   ],
   "nacionales": [
@@ -4151,6 +4211,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-28",
       "Artículo 28. Interconexión entre los registros de las c"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-113",
+      "Artículo 113. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "naviera": [
@@ -4267,6 +4339,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title17",
       "art-310",
       "Artículo 310. Responsables."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-114",
+      "Artículo 114. Determinación de la base imponible por el"
+    ],
+    [
+      "BOE-A-2026-24302",
+      "title1",
+      "art-4",
+      "Artículo 4. Excepciones."
     ]
   ],
   "navales": [
@@ -5263,6 +5347,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-30",
       "Artículo 30. Consejo de Administración: composición, fu"
+    ],
+    [
+      "BOE-A-1994-12553",
+      "title3",
+      "art-21",
+      "Artículo 21. Competencias del Consejo de Gobierno."
     ]
   ],
   "naviero": [
@@ -6137,6 +6227,90 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-36",
       "Artículo 36. Obligaciones específicas de los operadores"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 55/2007, de 28 de di"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-97",
+      "Artículo 97. Requisitos para la inscripción."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-111",
+      "Artículo 111. Creación de un fichero de datos de caráct"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title6",
+      "art-36",
+      "Artículo 36. Deducción por inversiones en producciones "
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title3",
+      "art-61",
+      "Artículo 61. Autorización de sucursales de entidades as"
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title8",
+      "art-175",
+      "Artículo 175. Normas generales de liquidación."
+    ],
+    [
+      "BOE-A-2023-625",
+      "title1",
+      "art-4",
+      "Artículo 4. Personas destinatarias de la contratación l"
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-62",
+      "Artículo 62. Profesorado especialista y profesorado vis"
+    ],
+    [
+      "BOE-A-1985-11578",
+      "title2",
+      "art-20",
+      "Art. 20. Profesores asociados."
+    ],
+    [
+      "BOE-A-2023-19027",
+      "title2",
+      "art-24",
+      "Artículo 24. Internacionalización."
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title3",
+      "art-4",
+      "Artículo 4. Requisitos generales."
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title3",
+      "art-5",
+      "Artículo 5. Notificación a la Comisión del Mercado de l"
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title3",
+      "art-10",
+      "Artículo 10. Inscripción en el registro."
     ]
   ],
   "naveguen": [
@@ -6195,6 +6369,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title11",
       "art-278",
       "Artículo 278. Cuerpos de Marina Civil."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-113",
+      "Artículo 113. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title4",
+      "art-27",
+      "Artículo 27. Balizamiento de los artes de volanta, pala"
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title5",
+      "art-38",
+      "Artículo 38. Balizamiento de los artes menores."
     ]
   ],
   "naval": [
@@ -6433,6 +6625,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title17",
       "art-307",
       "Artículo 307. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title2",
+      "art-10",
+      "Artículo 10. Definiciones."
     ]
   ],
   "navegabilidad": [
@@ -8277,6 +8475,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-8",
       "Artículo 8. Ámbito de aplicación. Particularidades de l"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-15",
+      "Artículo 15. Criterios mínimos para la designación de Z"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-18",
+      "Artículo 18. Efectos de la designación de ZAR."
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-23",
+      "Artículo 23. Especialidades de los procedimientos de ev"
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title4",
+      "art-26",
+      "Artículo 26. Régimen aplicable en los Espacios Naturale"
     ]
   ],
   "nacera": [
@@ -8393,6 +8615,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-9-quater",
       "Artículo 9 quater. Medidas dirigidas al control de la t"
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-12",
+      "Artículo 12. Nacimiento."
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-39",
+      "Artículo 39. Contenido de la obligación de cotizar."
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-47",
+      "Artículo 47. Período de liquidación y contenido de la o"
     ]
   ],
   "navidad": [
@@ -8459,6 +8699,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-70",
       "Artículo 70. Protección de los acreedores y responsabil"
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title5",
+      "art-91",
+      "Artículo 91. Impugnación de los actos de liquidación."
     ]
   ],
   "nacido": [
@@ -8823,6 +9069,48 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "articulo-dieciocho",
       "Artículo dieciocho."
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title4",
+      "art-22",
+      "Artículo 22. Funciones del Consejo de Participación Soc"
+    ],
+    [
+      "BOE-A-1982-20820",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1982-20820",
+      "title3",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1982-20820",
+      "title5",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1982-20820",
+      "title6",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-1982-20820",
+      "title7",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-78",
+      "Artículo 78."
     ]
   ],
   "natos": [
@@ -8891,6 +9179,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-23",
       "Artículo 23. El Consejo de la Comisión Nacional del Mer"
+    ],
+    [
+      "BOE-A-1994-12553",
+      "title3",
+      "art-21",
+      "Artículo 21. Competencias del Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-1994-12553",
+      "title3",
+      "art-24",
+      "Artículo 24. Designación de los órganos rectores."
+    ],
+    [
+      "BOE-A-1994-12553",
+      "title3",
+      "art-25",
+      "Artículo 25. Renovación y cese de los órganos rectores."
     ]
   ],
   "nauticos": [
@@ -9117,6 +9423,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-27",
       "Artículo 27. Supresión y entrega de derechos de emisión"
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title1",
+      "art-6",
+      "Artículo 6. Entidades."
     ]
   ],
   "navarra": [
@@ -9623,6 +9935,36 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-17",
       "Artículo 17. Impuestos cubiertos ajustados."
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title4",
+      "art-47",
+      "Artículo 47. Administración competente para la tramitac"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title5",
+      "art-56",
+      "Artículo 56. Administración competente para la tramitac"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title5",
+      "art-59",
+      "Artículo 59. Administración competente para la tramitac"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación espacial."
+    ],
+    [
+      "BOE-A-2017-2312",
+      "title3",
+      "art-16",
+      "Artículo 16. Indemnizaciones."
     ]
   ],
   "navarros": [
@@ -9819,6 +10161,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2026-23604",
+      "title1",
+      "art-3",
+      "Artículo 3. Supuestos protegidos."
     ]
   ],
   "nace": [
@@ -9863,6 +10211,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-98",
       "Artículo 98. Base liquidable."
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-60",
+      "Artículo 60. Régimen general de la obligación de cotiza"
     ]
   ],
   "navegado": [
@@ -9915,6 +10269,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-97",
       "Artículo 97. Base de retención sobre las ganancias patr"
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-44",
+      "Artículo 44. Bases y tipos de cotización."
     ]
   ],
   "nave": [
@@ -9929,6 +10289,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-316",
       "Artículo 316. Cobertura de las contingencias profesiona"
+    ],
+    [
+      "BOE-A-2022-19911",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "nacidos": [
@@ -9985,6 +10351,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title11",
       "art-91",
       "Artículo 91. Imputación de rentas en el régimen de tran"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title2",
+      "art-5",
+      "Artículo 5. Concepto de actividad económica y entidad p"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-84",
+      "Artículo 84. Subrogación en los derechos y las obligaci"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-100",
+      "Artículo 100. Imputación de rentas positivas obtenidas "
     ]
   ],
   "nacionalizado": [
@@ -10035,6 +10419,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "articulo-ciento-cuatro",
       "Artículo ciento cuatro."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "nazcan": [
@@ -10083,6 +10473,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title9",
       "art-108-ter",
       "Artículo 108 ter. Derecho de desistimiento en los contr"
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "narraran": [
@@ -10135,6 +10531,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-18",
       "Artículo 18. Procedimiento de declaración de equivalenc"
+    ],
+    [
+      "BOE-A-2024-9155",
+      "title1",
+      "art-4",
+      "Artículo 4. La Secretaría General de Universidades."
     ]
   ],
   "nasal": [
@@ -10167,6 +10569,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General de Biodiversidad, Bosque"
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title8",
+      "art-51",
+      "Artículo 51. Acceso a los recursos genéticos que tengan"
     ]
   ],
   "nacen": [
@@ -10205,6 +10613,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title13",
       "art-155",
       "Artículo 155. Prórroga de las ayudas a los servicios de"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title5",
+      "art-61",
+      "Artículo 61. Ayudas a los servicios de transporte marít"
     ]
   ],
   "naos": [
@@ -10221,6 +10635,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title19",
       "art-203",
       "Artículo 203. Suplemento de crédito en el Ministerio de"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title4",
+      "art-48",
+      "Artículo 48. Crédito extraordinario en el Ministerio de"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title5",
+      "art-57",
+      "Artículo 57. Crédito extraordinario en el Ministerio de"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title5",
+      "art-60",
+      "Artículo 60. Crédito extraordinario en el Ministerio de"
     ]
   ],
   "nafo": [
@@ -10261,6 +10693,88 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "natas": [
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-26",
+      "Artículo 26. Autonomía de los centros de enseñanzas art"
+    ]
+  ],
+  "nasas": [
+    [
+      "BOE-A-2022-10675",
+      "title1",
+      "art-5",
+      "Artículo 5. Esfuerzo pesquero."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title5",
+      "art-35",
+      "Artículo 35. Artes menores de trampa."
+    ]
+  ],
+  "naranja": [
+    [
+      "BOE-A-2022-10675",
+      "title4",
+      "art-27",
+      "Artículo 27. Balizamiento de los artes de volanta, pala"
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title5",
+      "art-38",
+      "Artículo 38. Balizamiento de los artes menores."
+    ]
+  ],
+  "narrajera": [
+    [
+      "BOE-A-2022-10675",
+      "title5",
+      "art-33",
+      "Artículo 33. Artes menores de anzuelo."
+    ]
+  ],
+  "navega": [
+    [
+      "BOE-A-2022-10675",
+      "title5",
+      "art-33",
+      "Artículo 33. Artes menores de anzuelo."
+    ]
+  ],
+  "nasa": [
+    [
+      "BOE-A-2022-10675",
+      "title5",
+      "art-35",
+      "Artículo 35. Artes menores de trampa."
+    ]
+  ],
+  "narrativa": [
+    [
+      "BOE-A-2023-19027",
+      "title2",
+      "art-21",
+      "Artículo 21. Méritos y competencias evaluables y criter"
+    ]
+  ],
+  "narcotica": [
+    [
+      "BOE-A-2011-6099",
+      "title4",
+      "art-12",
+      "Artículo 12. Prohibiciones."
     ]
   ]
 };

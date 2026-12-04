@@ -205,6 +205,102 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title4",
       "articulo-ciento-cuarenta-y-seis",
       "Artículo ciento cuarenta y seis."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-79",
+      "Artículo 79."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-82",
+      "Artículo 82."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-86",
+      "Artículo 86."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title7",
+      "art-3-2",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title7",
+      "art-4-2",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title7",
+      "art-11-2",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title7",
+      "art-12-2",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title4",
+      "art-76",
+      "Artículo 76."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title3",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title3",
+      "art-59",
+      "Artículo 59."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title7",
+      "art-219",
+      "Artículo 219."
     ]
   ],
   "jazz": [
@@ -267,6 +363,36 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title4",
       "articulo-ciento-veintidos",
       "Artículo ciento veintidós."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-55",
+      "Artículo 55."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-70",
+      "Artículo 70."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title3",
+      "art-59",
+      "Artículo 59."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title7",
+      "art-219",
+      "Artículo 219."
     ]
   ],
   "jaen": [
@@ -369,6 +495,38 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title6",
       "art-87",
       "Artículo 87. Importe."
+    ]
+  ],
+  "jable": [
+    [
+      "BOE-A-2026-6544",
+      "title5",
+      "art-61",
+      "Artículo 61. Ayudas a los servicios de transporte marít"
+    ]
+  ],
+  "japonicus": [
+    [
+      "BOE-A-2022-10675",
+      "title2",
+      "art-13",
+      "Artículo 13. Prohibiciones."
+    ]
+  ],
+  "jareta": [
+    [
+      "BOE-A-2022-10675",
+      "title3",
+      "art-17",
+      "Artículo 17. Definición."
+    ]
+  ],
+  "jaula": [
+    [
+      "BOE-A-2022-10675",
+      "title5",
+      "art-35",
+      "Artículo 35. Artes menores de trampa."
     ]
   ]
 };

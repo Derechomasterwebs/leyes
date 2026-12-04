@@ -61,6 +61,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title11",
       "art-271",
       "Artículo 271. Nombramiento y funciones del Presidente."
+    ],
+    [
+      "BOE-A-2007-17492",
+      "title4",
+      "art-14",
+      "Artículo 14. Solicitudes."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-114",
+      "Artículo 114. Determinación de la base imponible por el"
+    ],
+    [
+      "BOE-A-2017-2991",
+      "title2",
+      "art-4",
+      "Artículo 4. Comunicación de acuerdos de las entidades d"
     ]
   ],
   "totalidad": [
@@ -1969,6 +1987,60 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title12",
       "art-281",
       "Artículo 281. Responsabilidad."
+    ],
+    [
+      "BOE-A-2026-24307",
+      "title4",
+      "art-22",
+      "Artículo 22. Topes máximos de captura y desembarque."
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-9",
+      "Artículo 9. Límites absolutos, máximo y mínimo, y límit"
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-29",
+      "Artículo 29. Clérigos de la Iglesia Católica y demás Mi"
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-32",
+      "Artículo 32. Artistas en espectáculos públicos."
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-33",
+      "Artículo 33. Profesionales taurinos."
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-48",
+      "Artículo 48. Cotización en determinadas situaciones de "
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-57",
+      "Artículo 57. Bases de cotización."
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-65",
+      "Artículo 65. Cotización en los supuestos de contratos d"
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title7",
+      "art-9-2",
+      "Artículo 9."
     ]
   ],
   "toxicas": [
@@ -2471,6 +2543,102 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title1",
+      "art-3",
+      "Artículo 3. Cancelación de las operaciones de préstamo "
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-67",
+      "Artículo 67. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title3",
+      "art-9",
+      "Artículo 9. Exenciones."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title3",
+      "art-33",
+      "Artículo 33. Capital social."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title8",
+      "art-169",
+      "Artículo 169. Causas de revocación y sus efectos."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title8",
+      "art-188",
+      "Artículo 188. Junta general de acreedores."
+    ],
+    [
+      "BOE-A-2014-6276",
+      "title1",
+      "art-3",
+      "Artículo 3. Exclusiones."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title2",
+      "art-10",
+      "Artículo 10. Definiciones."
+    ],
+    [
+      "BOE-A-1985-11578",
+      "title1",
+      "art-9",
+      "Art. 9. Régimen de dedicación."
+    ],
+    [
+      "BOE-A-2017-2312",
+      "title3",
+      "art-19",
+      "Artículo 19. Vigencia del programa."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title3",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title3",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title3",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title6",
+      "art-178",
+      "Artículo 178."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title6",
+      "art-210",
+      "Artículo 210."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title6",
+      "art-212",
+      "Artículo 212."
     ]
   ],
   "tomara": [
@@ -3277,6 +3445,102 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title17",
       "art-316",
       "Artículo 316. Indemnización por daños y perjuicios."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title2",
+      "art-26",
+      "Artículo 26. Aprobación del Documento de Regulación Aer"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-65",
+      "Artículo 65. Primer periodo regulatorio."
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title4",
+      "art-51",
+      "Artículo 51. Ayuda compensatoria a empresas armadoras d"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title5",
+      "art-61",
+      "Artículo 61. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title4",
+      "art-21",
+      "Artículo 21. Exención sobre dividendos y rentas derivad"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title6",
+      "art-40",
+      "Artículo 40. El pago fraccionado."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-78",
+      "Artículo 78. Valoración fiscal de los bienes adquiridos"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-80",
+      "Artículo 80. Régimen fiscal del canje de valores."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-106",
+      "Artículo 106. Contratos de arrendamiento financiero."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title2",
+      "art-17",
+      "Artículo 17. Dirección General de Seguros y Fondos de P"
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title6",
+      "art-154",
+      "Artículo 154. Verificación de la equivalencia."
+    ],
+    [
+      "BOE-A-2026-24307",
+      "title4",
+      "art-23",
+      "Artículo 23. Mecanismo de optimización."
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-69",
+      "Artículo 69. Situaciones de permanencia en alta sin ret"
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title4",
+      "art-23",
+      "Artículo 23. Cierre de la instalación."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title7",
+      "art-9-2",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title3",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "torno": [
@@ -3357,6 +3621,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "articulo-decimocuarto-modificacion-de-la-ley-29-1998-de-13-d",
       "Artículo decimocuarto. Modificación de la Ley 29/1998, "
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-114",
+      "Artículo 114. Modificación de la Ley 56/2003, de 16 de "
     ]
   ],
   "torax": [
@@ -3525,6 +3795,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-48-ter",
       "Artículo 48 ter. Infracciones en relación con la gestió"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2015-5288",
+      "title6",
+      "art-31",
+      "Artículo 31. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-5288",
+      "title6",
+      "art-32",
+      "Artículo 32. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "totalizara": [
@@ -4159,6 +4453,54 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-73",
       "Artículo 73. Clasificación de los aeropuertos."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-116",
+      "Artículo 116. Modificación de la Ley 14/1994, de 1 de j"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title2",
+      "art-30",
+      "Artículo 30. Suspensión de la causa de disolución por p"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title4",
+      "art-50",
+      "Artículo 50. Ayuda extraordinaria por el incremento de "
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title4",
+      "art-51",
+      "Artículo 51. Ayuda compensatoria a empresas armadoras d"
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-58",
+      "Artículo 58. Garantía de la calidad de las enseñanzas a"
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-55",
+      "Artículo 55. Principios aplicables para la determinació"
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title4",
+      "art-22",
+      "Artículo 22. Contenido de la autorización."
     ]
   ],
   "tomada": [
@@ -4253,6 +4595,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-53",
       "Artículo 53. Control de requisitos adicionales sobre el"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-113",
+      "Artículo 113. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-30",
+      "Artículo 30. Guías telefónicas."
     ]
   ],
   "toxicomania": [
@@ -5549,6 +5903,90 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title9",
       "art-245",
       "Artículo 245. Bonificaciones de las tasas de actividad "
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-116",
+      "Artículo 116. Modificación de la Ley 14/1994, de 1 de j"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-11",
+      "Artículo 11. Prestación por reserva de capacidad de acc"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title4",
+      "art-11",
+      "Artículo 11. Imputación temporal. Inscripción contable "
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title4",
+      "art-24",
+      "Artículo 24. Obra benéfico-social de las cajas de ahorr"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-111",
+      "Artículo 111. Determinación de la base imponible."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title8",
+      "art-124",
+      "Artículo 124. Declaraciones."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title4",
+      "art-101",
+      "Artículo 101. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title4",
+      "art-24",
+      "Artículo 24. Características técnicas del arte de rasco"
+    ],
+    [
+      "BOE-A-2024-15213",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Cartera Común de Servi"
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title5",
+      "art-33",
+      "Artículo 33. Transmisión de posibilidades de pesca."
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-23",
+      "Artículo 23. Base de cotización."
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-57",
+      "Artículo 57. Bases de cotización."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title3",
+      "art-76",
+      "Artículo 76. Gastos administrativos."
+    ],
+    [
+      "BOE-A-2006-2779",
+      "title1",
+      "art-2",
+      "Artículo 2. Especificaciones técnicas de gasolinas."
     ]
   ],
   "tomado": [
@@ -5665,6 +6103,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title2",
+      "art-48",
+      "Artículo 48. Modificación de los anexos."
+    ],
+    [
+      "BOE-A-2026-24302",
+      "title1",
+      "art-4",
+      "Artículo 4. Excepciones."
     ]
   ],
   "tomaran": [
@@ -6135,6 +6585,72 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3. Normas sobre personal estatutario."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title2",
+      "art-29",
+      "Artículo 29. Contenido del Documento de Regulación Aero"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title2",
+      "art-30",
+      "Artículo 30. Suspensión de la causa de disolución por p"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-102",
+      "Artículo 102. Libertad de amortización."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-114",
+      "Artículo 114. Determinación de la base imponible por el"
+    ],
+    [
+      "BOE-A-2023-625",
+      "title1",
+      "art-10",
+      "Artículo 10. Cuantías y duración de los beneficios."
+    ],
+    [
+      "BOE-A-2025-17189",
+      "title2",
+      "art-9",
+      "Artículo 9. Las consejerías."
+    ],
+    [
+      "BOE-A-1994-12553",
+      "title3",
+      "art-21",
+      "Artículo 21. Competencias del Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-1994-12553",
+      "title3",
+      "art-23",
+      "Artículo 23. Competencias de la Comisión Ejecutiva."
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-26",
+      "Artículo 26. Principios aplicables en la imposición de "
+    ],
+    [
+      "BOE-A-2015-5288",
+      "title6",
+      "art-36",
+      "Artículo 36. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title7",
+      "art-12-2",
+      "Artículo 12."
     ]
   ],
   "tomadas": [
@@ -6263,6 +6779,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-12",
       "Artículo 12. Protección de la información del Programa "
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-100",
+      "Artículo 100. Imputación de rentas positivas obtenidas "
     ]
   ],
   "toxinas": [
@@ -6529,6 +7051,36 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title9",
       "art-245",
       "Artículo 245. Bonificaciones de las tasas de actividad "
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 66/1997, de 30 de di"
+    ],
+    [
+      "BOE-A-2026-24307",
+      "title3",
+      "art-5",
+      "Artículo 5. Limitación del volumen de capturas."
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title3",
+      "art-15",
+      "Artículo 15. Limitación del volumen de capturas."
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-32",
+      "Artículo 32. Artistas en espectáculos públicos."
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-33",
+      "Artículo 33. Profesionales taurinos."
     ]
   ],
   "toman": [
@@ -6543,6 +7095,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-2779",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido máximo de azufre de los combusti"
     ]
   ],
   "tomadora": [
@@ -6667,6 +7225,54 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-52",
       "Artículo 52. Límite de reducción."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title8",
+      "art-128",
+      "Artículo 128. Retenciones e ingresos a cuenta."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title1",
+      "art-8",
+      "Artículo 8. Estado miembro de origen, Estado miembro de"
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title1",
+      "art-11",
+      "Artículo 11. Grandes riesgos."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title3",
+      "art-42",
+      "Artículo 42. Cooperativas de seguros."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title3",
+      "art-43",
+      "Artículo 43. Mutualidades de previsión social."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title4",
+      "art-96",
+      "Artículo 96. Deber general de información al tomador de"
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title4",
+      "art-99",
+      "Artículo 99. Protección de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title9",
+      "art-196",
+      "Artículo 196. Infracciones leves."
     ]
   ],
   "tomadores": [
@@ -6699,6 +7305,90 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-10",
       "Artículo 10. Ajustes para determinar las ganancias o pé"
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad de la Ley."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title1",
+      "art-15",
+      "Artículo 15. Medidas de saneamiento y procedimientos de"
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title3",
+      "art-21",
+      "Artículo 21. Alcance de la autorización."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title3",
+      "art-30",
+      "Artículo 30. Domicilio social."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title4",
+      "art-67",
+      "Artículo 67. Externalización de funciones."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title4",
+      "art-71",
+      "Artículo 71. Determinación de los fondos propios."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title4",
+      "art-78",
+      "Artículo 78. Capital mínimo obligatorio."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title4",
+      "art-81",
+      "Artículo 81. Dispensa de divulgación de información en "
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title4",
+      "art-97",
+      "Artículo 97. Mecanismos de solución de conflictos."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title4",
+      "art-99",
+      "Artículo 99. Protección de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title5",
+      "art-118",
+      "Artículo 118. Contenido de la supervisión de conductas "
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title5",
+      "art-119",
+      "Artículo 119. Protección administrativa."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title8",
+      "art-179",
+      "Artículo 179. Protección de los créditos por contrato d"
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title9",
+      "art-195",
+      "Artículo 195. Infracciones graves."
     ]
   ],
   "tome": [
@@ -6931,6 +7621,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-91",
       "Artículo 91. Sustitución de órganos."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title9",
+      "art-206",
+      "Artículo 206. Medidas inherentes a la imposición de san"
     ]
   ],
   "toxicomanos": [
@@ -7117,6 +7813,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-90",
       "Artículo 90. Prestación patrimonial pública por servici"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-114",
+      "Artículo 114. Determinación de la base imponible por el"
     ]
   ],
   "torturas": [
@@ -7351,6 +8053,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-55",
       "Artículo 55. Sanciones."
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title3",
+      "art-38",
+      "Artículo 38. Tipos impositivos del Impuesto sobre Hidro"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title5",
+      "art-61",
+      "Artículo 61. Ayudas a los servicios de transporte marít"
     ]
   ],
   "toponimia": [
@@ -7373,6 +8087,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title8",
       "art-92",
       "Artículo 92. Base imponible."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-59",
+      "Artículo 59."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-60",
+      "Artículo 60."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title4",
+      "art-103",
+      "Artículo 103."
     ]
   ],
   "topograficas": [
@@ -7387,6 +8119,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-6",
       "Artículo 6. Definición de riberas."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "torneo": [
@@ -7427,6 +8177,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title12",
       "art-438",
       "Artículo 438. Admisión de la demanda y contestación. Re"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 22/1973, de 21 de j"
     ]
   ],
   "toxicos": [
@@ -7449,6 +8205,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-60",
       "Artículo 60. Complemento de pensiones contributivas par"
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-57",
+      "Artículo 57. Bases de cotización."
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title4",
+      "art-90",
+      "Artículo 90. Liquidación de las prestaciones indebidame"
     ]
   ],
   "totalizar": [
@@ -7465,6 +8233,84 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-148",
       "Artículo 148. Topes máximo y mínimo de la base de cotiz"
+    ],
+    [
+      "BOE-A-2026-24307",
+      "title4",
+      "art-22",
+      "Artículo 22. Topes máximos de captura y desembarque."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas específicas para asegurar la sosten"
+    ],
+    [
+      "BOE-A-2011-6099",
+      "title6",
+      "art-17",
+      "Artículo 17. Autorización de concursos."
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title5",
+      "art-37",
+      "Artículo 37. Mecanismos de racionalización en la gestió"
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-8",
+      "Artículo 8. Bases de cotización."
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-16",
+      "Artículo 16. Período de liquidación."
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-30",
+      "Artículo 30. Jugadores profesionales de fútbol."
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-32",
+      "Artículo 32. Artistas en espectáculos públicos."
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-33",
+      "Artículo 33. Profesionales taurinos."
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-52",
+      "Artículo 52. Bases y tipos de cotización respecto a los"
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-57",
+      "Artículo 57. Bases de cotización."
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-61",
+      "Artículo 61. Remisión a otras normas."
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-69",
+      "Artículo 69. Situaciones de permanencia en alta sin ret"
     ]
   ],
   "toxicidad": [
@@ -7605,6 +8451,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title9",
       "art-223",
       "Artículo 223. Hecho imponible."
+    ],
+    [
+      "BOE-A-2017-2991",
+      "title5",
+      "art-9",
+      "Artículo 9. Obligaciones de los organismos delegados."
+    ],
+    [
+      "BOE-A-2017-2991",
+      "title5",
+      "art-9-bis",
+      "Artículo 9 bis. Obligaciones de las personas físicas de"
+    ],
+    [
+      "BOE-A-2017-2991",
+      "title7",
+      "art-12",
+      "Artículo 12. Funciones de la Dirección General de la In"
     ]
   ],
   "tolerancias": [
@@ -7683,6 +8547,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "articulo-diecinueve",
       "Artículo diecinueve."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-79",
+      "Artículo 79."
     ]
   ],
   "topograficamente": [
@@ -7713,6 +8583,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-48-ter",
       "Artículo 48 ter. Infracciones en relación con la gestió"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "tomarlos": [
@@ -7823,6 +8699,112 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-89",
       "Artículo 89. Importe."
+    ]
+  ],
+  "tonelaje": [
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-113",
+      "Artículo 113. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-114",
+      "Artículo 114. Determinación de la base imponible por el"
+    ]
+  ],
+  "toleren": [
+    [
+      "BOE-A-1985-11578",
+      "title1",
+      "art-19",
+      "Art. 19. Inspección."
+    ]
+  ],
+  "tomate": [
+    [
+      "BOE-A-1984-18430",
+      "title3",
+      "art-3",
+      "Artículo 3. Formas de presentación, conservación y prep"
+    ]
+  ],
+  "toxicomanias": [
+    [
+      "BOE-A-2024-15213",
+      "title1",
+      "art-7",
+      "Artículo 7. Delegación del Gobierno para el Plan Nacion"
+    ]
+  ],
+  "toledo": [
+    [
+      "BOE-A-1982-20820",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2026-23104",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-23104",
+      "title1",
+      "art-8",
+      "Artículo 8. Aspectos financieros."
+    ]
+  ],
+  "tortugas": [
+    [
+      "BOE-A-2023-7052",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "tonos": [
+    [
+      "BOE-A-2005-6970",
+      "title3",
+      "art-19",
+      "Artículo 19. Condiciones exigibles a los operadores que"
+    ]
+  ],
+  "tomos": [
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-30",
+      "Artículo 30. Guías telefónicas."
+    ]
+  ],
+  "toreros": [
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-33",
+      "Artículo 33. Profesionales taurinos."
+    ]
+  ],
+  "toros": [
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-33",
+      "Artículo 33. Profesionales taurinos."
+    ]
+  ],
+  "totalizadas": [
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-57",
+      "Artículo 57. Bases de cotización."
     ]
   ]
 };

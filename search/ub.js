@@ -373,6 +373,60 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title5",
       "art-47-bis",
       "Artículo 47 bis. Infracciones en materia de servidumbre"
+    ],
+    [
+      "BOE-A-2026-24439",
+      "title1",
+      "art-7",
+      "Artículo 7. Adicionalidad."
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-16",
+      "Artículo 16. Procedimiento de aprobación de las ZAR."
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-18",
+      "Artículo 18. Efectos de la designación de ZAR."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title1",
+      "art-2",
+      "Artículo 2. Zonas de pesca marítima."
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title2",
+      "art-10",
+      "Artículo 10. Censos por caladero y modalidad."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-36",
+      "Artículo 36. Requisitos de admisibilidad de las parcela"
+    ],
+    [
+      "BOE-A-2024-9155",
+      "title1",
+      "art-4",
+      "Artículo 4. La Secretaría General de Universidades."
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title3",
+      "art-8",
+      "Artículo 8. Información, comunicación y acceso a la inf"
     ]
   ],
   "ubique": [
@@ -525,6 +579,90 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-35",
       "Artículo 35. Impugnación y revisión de oficio de acuerd"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-23",
+      "Artículo 23. Especialidades de los procedimientos de ev"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title4",
+      "art-47",
+      "Artículo 47. Administración competente para la tramitac"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title5",
+      "art-56",
+      "Artículo 56. Administración competente para la tramitac"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title5",
+      "art-59",
+      "Artículo 59. Administración competente para la tramitac"
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-8",
+      "Artículo 8. Establecimiento de los títulos y los planes"
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-11",
+      "Artículo 11. Plan de estudios."
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios informadores de la autorización "
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title4",
+      "art-12",
+      "Artículo 12. Contenido de la solicitud."
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title4",
+      "art-13",
+      "Artículo 13. Presentación de la solicitud."
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title4",
+      "art-15",
+      "Artículo 15. Informe urbanístico del Ayuntamiento."
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title4",
+      "art-18",
+      "Artículo 18. Informe del Ayuntamiento."
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title4",
+      "art-24",
+      "Artículo 24. Notificación y publicidad."
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title4",
+      "art-27",
+      "Artículo 27. Actividades con efectos negativos intercom"
     ]
   ],
   "ubicados": [
@@ -797,6 +935,30 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title5",
       "art-32",
       "Artículo 32. Cambios de puerto base de buques auxiliare"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-17",
+      "Artículo 17. Catálogo de medidas de mitigación en las Z"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-18",
+      "Artículo 18. Efectos de la designación de ZAR."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-25",
+      "Artículo 25. Procedimiento de selección y aprobación de"
+    ],
+    [
+      "BOE-A-2006-2779",
+      "title3",
+      "art-11",
+      "Artículo 11. Contenido máximo de azufre de los combusti"
     ]
   ],
   "ubicacion": [
@@ -1345,6 +1507,162 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title16",
       "art-304",
       "Artículo 304. Hundimiento de buques."
+    ],
+    [
+      "BOE-A-2026-24439",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-24439",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos de soberanía digital."
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-14",
+      "Artículo 14. Designación de Zonas de Aceleración Renova"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-15",
+      "Artículo 15. Criterios mínimos para la designación de Z"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-20",
+      "Artículo 20. Estándar de excelencia social y territoria"
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title3",
+      "art-19",
+      "Artículo 19. Condiciones exigibles a los operadores que"
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title3",
+      "art-20",
+      "Artículo 20. Condiciones exigibles a los operadores que"
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-27",
+      "Artículo 27. Concepto y delimitación de los servicios q"
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-28",
+      "Artículo 28. Conexión a la red pública y acceso al serv"
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-29",
+      "Artículo 29. Solicitudes de conexión a la red y plazo m"
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-32",
+      "Artículo 32. Teléfonos públicos de pago u otros puntos "
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-36",
+      "Artículo 36. Designación de operador para la prestación"
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-40",
+      "Artículo 40. Componentes de coste neto del servicio uni"
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title6",
+      "art-86",
+      "Artículo 86. Requisitos generales."
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title6",
+      "art-90",
+      "Artículo 90. Información para la interceptación."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-6",
+      "Artículo 6. Operaciones subvencionables."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-23",
+      "Artículo 23. Cálculo de la ayuda."
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title3",
+      "art-7",
+      "Artículo 7. Valores límite de emisión y medidas técnica"
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title4",
+      "art-93",
+      "Artículo 93."
+    ],
+    [
+      "BOE-A-2009-8961",
+      "title2",
+      "art-3",
+      "Artículo 3. Derechos de los usuarios finales."
+    ],
+    [
+      "BOE-A-2009-8961",
+      "title2",
+      "art-4",
+      "Artículo 4. Servicios que se incluyen en el ámbito del "
+    ],
+    [
+      "BOE-A-2009-8961",
+      "title2",
+      "art-6",
+      "Artículo 6. Depósitos de garantía."
+    ],
+    [
+      "BOE-A-2009-8961",
+      "title2",
+      "art-19",
+      "Artículo 19. Suspensión temporal por impago del servici"
+    ],
+    [
+      "BOE-A-2009-8961",
+      "title2",
+      "art-20",
+      "Artículo 20. Interrupción definitiva por impago del ser"
+    ],
+    [
+      "BOE-A-2009-8961",
+      "title2",
+      "art-28",
+      "Artículo 28. Medidas para garantizar la accesibilidad a"
     ]
   ],
   "ubicarse": [
@@ -1413,6 +1731,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title7",
       "art-72",
       "Artículo 72. Usos y actividades permitidas en el domini"
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-71",
+      "Artículo 71."
     ]
   ],
   "ubicaciones": [
@@ -1439,6 +1763,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-25",
       "Artículo 25. Atribuciones de los inspectores."
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-32",
+      "Artículo 32. Teléfonos públicos de pago u otros puntos "
     ]
   ],
   "ubiquen": [
@@ -1603,6 +1933,30 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title7",
       "art-72",
       "Artículo 72. Usos y actividades permitidas en el domini"
+    ],
+    [
+      "BOE-A-2022-19911",
+      "title1",
+      "art-4",
+      "Artículo 4. Comunicación entre las comunidades autónoma"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-16",
+      "Artículo 16. Procedimiento de aprobación de las ZAR."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-49",
+      "Artículo 49. Autorización de destilerías."
+    ],
+    [
+      "BOE-A-2017-2312",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas de control y erradicación."
     ]
   ],
   "ubica": [
@@ -1665,6 +2019,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-50",
       "Artículo 50. Controles cruzados de coherencia entre la "
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-10",
+      "Artículo 10. Incremento de la transparencia sobre las c"
     ]
   ],
   "ubicada": [
@@ -1937,6 +2297,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title5",
       "art-33",
       "Artículo 33. Autorización específica para la utilizació"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-24",
+      "Artículo 24. Presentación de solicitudes de ayuda de in"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-62",
+      "Artículo 62. Presentación de solicitudes de ayuda."
     ]
   ],
   "ubicaran": [
@@ -1979,6 +2351,20 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title5",
       "art-19",
       "Artículo 19. Criterios aplicables a los concursos."
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title4",
+      "art-12",
+      "Artículo 12. Contenido de la solicitud."
+    ]
+  ],
+  "ubicuidad": [
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-40",
+      "Artículo 40. Componentes de coste neto del servicio uni"
     ]
   ]
 };

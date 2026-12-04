@@ -13,6 +13,30 @@ window.BOE_SEARCH_SHARDS["uv"] = {
       "title3",
       "art-95",
       "Artículo 95. Controles específicos adicionales relativo"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-38",
+      "Artículo 38. Requisitos de las solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-44",
+      "Artículo 44. Retirada de orujos de uva y lías de vino m"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-45",
+      "Artículo 45. Ámbito de aplicación de la ayuda a destila"
     ]
   ],
   "uva": [
@@ -27,6 +51,108 @@ window.BOE_SEARCH_SHARDS["uv"] = {
       "title3",
       "art-97",
       "Artículo 97. Controles específicos adicionales relativo"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos de admisibilidad."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-6",
+      "Artículo 6. Operaciones subvencionables."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-13",
+      "Artículo 13. Cálculo de la ayuda."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-35",
+      "Artículo 35. Requisitos de admisibilidad del solicitant"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-36",
+      "Artículo 36. Requisitos de admisibilidad de las parcela"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-38",
+      "Artículo 38. Requisitos de las solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-39",
+      "Artículo 39. Criterios de prioridad."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-41",
+      "Artículo 41. Cálculo de la ayuda."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-42",
+      "Artículo 42. Procedimientos específicos de la intervenc"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-44",
+      "Artículo 44. Retirada de orujos de uva y lías de vino m"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-45",
+      "Artículo 45. Ámbito de aplicación de la ayuda a destila"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-47",
+      "Artículo 47. Entrega de subproductos para destilación."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-48",
+      "Artículo 48. Requisitos de los subproductos entregados "
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-57",
+      "Artículo 57. Productos y países admisibles."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-58",
+      "Artículo 58. Duración de los programas."
     ]
   ]
 };

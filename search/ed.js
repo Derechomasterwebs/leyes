@@ -439,6 +439,420 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "articulo-ciento-noventa-y-seis",
       "Artículo ciento noventa y seis."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-76",
+      "Artículo 76. Seguro de responsabilidad civil por parte "
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title6",
+      "art-29",
+      "Artículo 29. El tipo de gravamen."
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-29",
+      "Artículo 29. Solicitudes de conexión a la red y plazo m"
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-39",
+      "Artículo 39."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-61",
+      "Artículo 61."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-62",
+      "Artículo 62."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-73",
+      "Artículo 73."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-74",
+      "Artículo 74."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-75",
+      "Artículo 75."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-80",
+      "Artículo 80."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title3",
+      "art-88",
+      "Artículo 88."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title3",
+      "art-89",
+      "Artículo 89."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title3",
+      "art-90",
+      "Artículo 90."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title3",
+      "art-92",
+      "Artículo 92."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title3",
+      "art-93",
+      "Artículo 93."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title3",
+      "art-96",
+      "Artículo 96."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title3",
+      "art-97",
+      "Artículo 97."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title3",
+      "art-99",
+      "Artículo 99."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title4",
+      "art-101",
+      "Artículo 101."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title4",
+      "art-102",
+      "Artículo 102."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title4",
+      "art-103",
+      "Artículo 103."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title5",
+      "art-117",
+      "Artículo 117."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title5",
+      "art-118",
+      "Artículo 118."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title7",
+      "art-168",
+      "Artículo 168."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title7",
+      "art-4-2",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title7",
+      "art-9-2",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title7",
+      "art-11-2",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title2",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title2",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title3",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title3",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title3",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title3",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title4",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title4",
+      "art-76",
+      "Artículo 76."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title4",
+      "art-80",
+      "Artículo 80."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title4",
+      "art-82",
+      "Artículo 82."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title4",
+      "art-88",
+      "Artículo 88."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title2",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title3",
+      "art-39",
+      "Artículo 39."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title3",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title3",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title3",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title4",
+      "art-72",
+      "Artículo 72."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title4",
+      "art-88",
+      "Artículo 88."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title4",
+      "art-93",
+      "Artículo 93."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title4",
+      "art-96",
+      "Artículo 96."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title4",
+      "art-104",
+      "Artículo 104."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title6",
+      "art-167",
+      "Artículo 167."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title6",
+      "art-182",
+      "Artículo 182."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title6",
+      "art-186",
+      "Artículo 186."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title7",
+      "art-219",
+      "Artículo 219."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title7",
+      "art-225",
+      "Artículo 225."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title7",
+      "art-227",
+      "Artículo 227."
     ]
   ],
   "edad": [
@@ -5099,6 +5513,42 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-25",
       "Artículo 25. Promoción y permanencia."
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-10",
+      "Artículo 10. Acceso a los estudios de máster en enseñan"
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-43",
+      "Artículo 43. Derechos relativos a la formación académic"
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title3",
+      "art-66",
+      "Artículo 66. Organización de las enseñanzas artísticas "
+    ],
+    [
+      "BOE-A-1982-20820",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-23",
+      "Artículo 23. Base de cotización."
+    ],
+    [
+      "BOE-A-2024-9155",
+      "title1",
+      "art-4",
+      "Artículo 4. La Secretaría General de Universidades."
     ]
   ],
   "education": [
@@ -5107,6 +5557,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-25",
       "Artículo 25. Aseguramiento de la calidad de las enseñan"
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-58",
+      "Artículo 58. Garantía de la calidad de las enseñanzas a"
     ]
   ],
   "educativas": [
@@ -6533,6 +6989,186 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "articulo-ciento-setenta-y-ocho",
       "Artículo ciento setenta y ocho."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title2",
+      "art-29",
+      "Artículo 29. Contenido del Documento de Regulación Aero"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-84",
+      "Artículo 84. Competencia para iniciar, instruir y resol"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title4",
+      "art-12",
+      "Artículo 12. Correcciones de valor: amortizaciones."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title6",
+      "art-35",
+      "Artículo 35. Deducción por actividades de investigación"
+    ],
+    [
+      "BOE-A-1982-635",
+      "title3",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1982-635",
+      "title4",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-1982-20820",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1982-20820",
+      "title5",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-1982-20820",
+      "title5",
+      "art-39",
+      "Artículo 39."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-65",
+      "Artículo 65."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-79",
+      "Artículo 79."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title3",
+      "art-89",
+      "Artículo 89."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title3",
+      "art-98",
+      "Artículo 98."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title3",
+      "art-99",
+      "Artículo 99."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title4",
+      "art-103",
+      "Artículo 103."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title2",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title4",
+      "art-81",
+      "Artículo 81."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title4",
+      "art-83",
+      "Artículo 83."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title4",
+      "art-87",
+      "Artículo 87."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title3",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title3",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title3",
+      "art-60",
+      "Artículo 60."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title4",
+      "art-83",
+      "Artículo 83."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title4",
+      "art-90",
+      "Artículo 90."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title4",
+      "art-91",
+      "Artículo 91."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title6",
+      "art-212",
+      "Artículo 212."
     ]
   ],
   "edades": [
@@ -6717,6 +7353,66 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-45-ter",
       "Artículo 45 ter. Infracciones en relación con la utiliz"
+    ],
+    [
+      "BOE-A-2022-19911",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title3",
+      "art-99",
+      "Artículo 99."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title5",
+      "art-118",
+      "Artículo 118."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title7",
+      "art-168",
+      "Artículo 168."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title2",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title3",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title4",
+      "art-79",
+      "Artículo 79."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title3",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title3",
+      "art-41",
+      "Artículo 41."
     ]
   ],
   "edificados": [
@@ -6773,6 +7469,36 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "articulo-ciento-noventa-y-cinco",
       "Artículo ciento noventa y cinco."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-79",
+      "Artículo 79."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title7",
+      "art-167",
+      "Artículo 167."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title4",
+      "art-81",
+      "Artículo 81."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title4",
+      "art-89",
+      "Artículo 89."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title6",
+      "art-212",
+      "Artículo 212."
     ]
   ],
   "edificar": [
@@ -6865,6 +7591,48 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title8",
       "articulo-doscientos-treinta-y-cuatro",
       "Artículo doscientos treinta y cuatro."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title3",
+      "art-93",
+      "Artículo 93."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title7",
+      "art-167",
+      "Artículo 167."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title4",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title4",
+      "art-70",
+      "Artículo 70."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title3",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title6",
+      "art-167",
+      "Artículo 167."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title6",
+      "art-190",
+      "Artículo 190."
     ]
   ],
   "edificaciones": [
@@ -7203,6 +7971,210 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title8",
       "articulo-doscientos-veintiseis",
       "Artículo doscientos veintiséis."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-21",
+      "Artículo 21. Requisitos de las solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-28",
+      "Artículo 28. Modificación de las operaciones aprobadas."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-29",
+      "Artículo 29. Procedimientos específicos de la intervenc"
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-39",
+      "Artículo 39."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-59",
+      "Artículo 59."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-80",
+      "Artículo 80."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-82",
+      "Artículo 82."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title4",
+      "art-102",
+      "Artículo 102."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title4",
+      "art-103",
+      "Artículo 103."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title2",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title3",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title3",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title4",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title4",
+      "art-81",
+      "Artículo 81."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title4",
+      "art-85",
+      "Artículo 85."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title4",
+      "art-86",
+      "Artículo 86."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title3",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title3",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title4",
+      "art-82",
+      "Artículo 82."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title4",
+      "art-90",
+      "Artículo 90."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title4",
+      "art-93",
+      "Artículo 93."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title4",
+      "art-98",
+      "Artículo 98."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title4",
+      "art-104",
+      "Artículo 104."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title4",
+      "art-118",
+      "Artículo 118."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title4",
+      "art-125",
+      "Artículo 125."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title6",
+      "art-167",
+      "Artículo 167."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title6",
+      "art-202",
+      "Artículo 202."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title7",
+      "art-219",
+      "Artículo 219."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title7",
+      "art-225",
+      "Artículo 225."
     ]
   ],
   "edificables": [
@@ -7265,6 +8237,48 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "articulo-ciento-cincuenta-y-cinco",
       "Artículo ciento cincuenta y cinco."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-65",
+      "Artículo 65."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title3",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title3",
+      "art-62",
+      "Artículo 62."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title3",
+      "art-64",
+      "Artículo 64."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title6",
+      "art-173",
+      "Artículo 173."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title6",
+      "art-212",
+      "Artículo 212."
     ]
   ],
   "editores": [
@@ -7323,6 +8337,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-13",
       "Artículo 13. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2024-15213",
+      "title1",
+      "art-10",
+      "Artículo 10. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2024-9155",
+      "title1",
+      "art-9",
+      "Artículo 9. La Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2024-8193",
+      "title1",
+      "art-10",
+      "Artículo 10. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2009-8961",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "editor": [
@@ -7331,6 +8369,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title8",
       "art-91",
       "Artículo 91. Tipos impositivos reducidos."
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-30",
+      "Artículo 30. Guías telefónicas."
     ]
   ],
   "edulcorantes": [
@@ -7371,6 +8415,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-31",
       "Artículo 31. La Dirección Adjunta."
+    ],
+    [
+      "BOE-A-2024-15213",
+      "title1",
+      "art-10",
+      "Artículo 10. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-30",
+      "Artículo 30. Guías telefónicas."
+    ],
+    [
+      "BOE-A-2024-9155",
+      "title1",
+      "art-9",
+      "Artículo 9. La Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2024-8193",
+      "title1",
+      "art-10",
+      "Artículo 10. Secretaría General Técnica."
     ]
   ],
   "ediciones": [
@@ -7397,6 +8465,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title8",
       "articulo-cincuenta",
       "Artículo cincuenta"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title2",
+      "art-27",
+      "Artículo 27. Devolución de gastos y concesión de ayudas"
     ]
   ],
   "edictal": [
@@ -7479,6 +8553,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "articulo-veinte",
       "Artículo veinte"
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title4",
+      "art-80",
+      "Artículo 80."
     ]
   ],
   "editoras": [
@@ -7501,6 +8587,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-12",
       "Artículo 12. Fomento de la Ciencia Abierta y Ciencia Ci"
+    ],
+    [
+      "BOE-A-2024-8193",
+      "title1",
+      "art-10",
+      "Artículo 10. Secretaría General Técnica."
     ]
   ],
   "editara": [
@@ -7537,6 +8629,48 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "articulo-noventa-y-nueve",
       "Artículo noventa y nueve."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title6",
+      "art-161",
+      "Artículo 161."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title4",
+      "art-84",
+      "Artículo 84."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title3",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title4",
+      "art-72",
+      "Artículo 72."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title4",
+      "art-90",
+      "Artículo 90."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title4",
+      "art-93",
+      "Artículo 93."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title4",
+      "art-97",
+      "Artículo 97."
     ]
   ],
   "editando": [
@@ -7595,6 +8729,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "articulo-ciento-setenta-y-tres",
       "Artículo ciento setenta y tres."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title5",
+      "art-118",
+      "Artículo 118."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title3",
+      "art-40",
+      "Artículo 40."
     ]
   ],
   "edificatorio": [
@@ -7817,6 +8963,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title4",
+      "art-81",
+      "Artículo 81."
     ]
   ],
   "edificaren": [
@@ -7825,6 +8977,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title4",
+      "art-82",
+      "Artículo 82."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title4",
+      "art-84",
+      "Artículo 84."
     ]
   ],
   "edificarse": [
@@ -7833,6 +8997,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "articulo-setenta-y-cuatro",
       "Artículo setenta y cuatro."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title3",
+      "art-39",
+      "Artículo 39."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title3",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title6",
+      "art-167",
+      "Artículo 167."
     ]
   ],
   "edificarlos": [
@@ -7863,6 +9045,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "articulo-noventa-y-nueve",
       "Artículo noventa y nueve."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title7",
+      "art-167",
+      "Artículo 167."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title4",
+      "art-89",
+      "Artículo 89."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title4",
+      "art-92",
+      "Artículo 92."
     ]
   ],
   "edifica": [
@@ -7871,6 +9071,70 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "articulo-ciento-setenta-y-tres",
       "Artículo ciento setenta y tres."
+    ]
+  ],
+  "edafoclimaticas": [
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-6",
+      "Artículo 6. Operaciones subvencionables."
+    ]
+  ],
+  "edafoclimaticamente": [
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-6",
+      "Artículo 6. Operaciones subvencionables."
+    ]
+  ],
+  "edificabilidades": [
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-58",
+      "Artículo 58."
+    ]
+  ],
+  "edificada": [
+    [
+      "BOE-A-1978-23729",
+      "title7",
+      "art-168",
+      "Artículo 168."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title4",
+      "art-84",
+      "Artículo 84."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title4",
+      "art-89",
+      "Artículo 89."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title4",
+      "art-90",
+      "Artículo 90."
+    ]
+  ],
+  "edifico": [
+    [
+      "BOE-A-1978-23852",
+      "title3",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title4",
+      "art-87",
+      "Artículo 87."
     ]
   ]
 };

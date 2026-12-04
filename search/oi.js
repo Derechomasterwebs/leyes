@@ -355,6 +355,72 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-16",
+      "Artículo 16. Procedimiento de aprobación de las ZAR."
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-6",
+      "Artículo 6. Organización de las enseñanzas."
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-8",
+      "Artículo 8. Establecimiento de los títulos y los planes"
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-11",
+      "Artículo 11. Plan de estudios."
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-14",
+      "Artículo 14. Estrategias de innovación docente."
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-34",
+      "Artículo 34. Nombramiento."
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-35",
+      "Artículo 35. Cese."
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-64",
+      "Artículo 64. Expedición."
+    ],
+    [
+      "BOE-A-2026-24307",
+      "title4",
+      "art-23",
+      "Artículo 23. Mecanismo de optimización."
+    ],
+    [
+      "BOE-A-1994-12553",
+      "title3",
+      "art-24",
+      "Artículo 24. Designación de los órganos rectores."
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title5",
+      "art-37",
+      "Artículo 37. Mecanismos de racionalización en la gestió"
     ]
   ],
   "oida": [
@@ -555,6 +621,18 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-1982-635",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1982-635",
+      "title2",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "oidos": [
@@ -779,6 +857,18 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-56",
+      "Artículo 56. Personal de administración y servicios."
+    ],
+    [
+      "BOE-A-1994-12553",
+      "title1",
+      "art-3",
+      "Artículo 3. Disposiciones dictadas por el Banco de Espa"
     ]
   ],
   "oidas": [
@@ -1081,6 +1171,18 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas específicas para asegurar la sosten"
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title5",
+      "art-152",
+      "Artículo 152."
     ]
   ],
   "oicvm": [
@@ -1249,6 +1351,18 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2023-19027",
+      "title3",
+      "art-36",
+      "Artículo 36. Comisiones de reclamaciones."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title6",
+      "art-202",
+      "Artículo 202."
     ]
   ],
   "oiran": [
@@ -1311,6 +1425,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title5",
       "art-229",
       "Artículo 229. Competencias de los órganos económico-adm"
+    ],
+    [
+      "BOE-A-1985-11578",
+      "title2",
+      "art-22",
+      "Art. 22. Profesores eméritos."
     ]
   ],
   "oirle": [
@@ -1353,6 +1473,14 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title1",
       "articulo-duodecimo-modificacion-de-la-ley-1-1996-de-10-de-en",
       "Artículo duodécimo. Modificación de la Ley 1/1996, de 1"
+    ]
+  ],
+  "oiv": [
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-44",
+      "Artículo 44. Retirada de orujos de uva y lías de vino m"
     ]
   ]
 };

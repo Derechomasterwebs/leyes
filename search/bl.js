@@ -85,6 +85,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "articulo-septimo-modificacion-de-la-ley-19-1985-cambiaria-y-",
       "Artículo séptimo. Modificación de la Ley 19/1985, Cambi"
+    ],
+    [
+      "BOE-A-1982-20820",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "blanqueo": [
@@ -705,6 +711,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title4",
+      "art-90",
+      "Artículo 90. Modificaciones estructurales."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title5",
+      "art-128",
+      "Artículo 128. Intercambio de información confidencial."
     ]
   ],
   "bloques": [
@@ -855,6 +873,36 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-3",
       "Artículo 3. Símbolos."
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title5",
+      "art-61",
+      "Artículo 61. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-1982-635",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title4",
+      "art-27",
+      "Artículo 27. Balizamiento de los artes de volanta, pala"
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title5",
+      "art-38",
+      "Artículo 38. Balizamiento de los artes menores."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-39",
+      "Artículo 39. Criterios de prioridad."
     ]
   ],
   "bloqueo": [
@@ -935,6 +983,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title8",
       "art-146",
       "Artículo 146. Conservación de datos."
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-35",
+      "Artículo 35. Concepto y objetivos."
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title6",
+      "art-64",
+      "Artículo 64. Definiciones."
     ]
   ],
   "bloque": [
@@ -1033,6 +1093,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-114",
       "Artículo 114. Concepto."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-76",
+      "Artículo 76. Definiciones."
+    ],
+    [
+      "BOE-A-1984-18430",
+      "title3",
+      "art-3",
+      "Artículo 3. Formas de presentación, conservación y prep"
     ]
   ],
   "bloquear": [
@@ -1059,6 +1131,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title8",
       "art-141",
       "Artículo 141. Sanciones."
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-35",
+      "Artículo 35. Concepto y objetivos."
     ]
   ],
   "blending": [
@@ -1089,6 +1167,52 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title8",
       "art-139",
       "Artículo 139. Infracciones graves."
+    ]
+  ],
+  "blando": [
+    [
+      "BOE-A-2022-10675",
+      "title2",
+      "art-14",
+      "Artículo 14. Sistemas diseñados para su empleo en fondo"
+    ]
+  ],
+  "blandos": [
+    [
+      "BOE-A-2022-10675",
+      "title2",
+      "art-14",
+      "Artículo 14. Sistemas diseñados para su empleo en fondo"
+    ]
+  ],
+  "blancas": [
+    [
+      "BOE-A-2022-10675",
+      "title4",
+      "art-27",
+      "Artículo 27. Balizamiento de los artes de volanta, pala"
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title5",
+      "art-38",
+      "Artículo 38. Balizamiento de los artes menores."
+    ]
+  ],
+  "blandas": [
+    [
+      "BOE-A-1984-18430",
+      "title3",
+      "art-4",
+      "Artículo 4. Partes de los productos de la pesca."
+    ]
+  ],
+  "blancos": [
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-48",
+      "Artículo 48. Requisitos de los subproductos entregados "
     ]
   ]
 };

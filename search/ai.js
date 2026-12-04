@@ -79,6 +79,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title5",
       "art-46",
       "Artículo 46. Infracciones relativas al transporte de me"
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-32",
+      "Artículo 32. Teléfonos públicos de pago u otros puntos "
     ]
   ],
   "aire": [
@@ -489,6 +495,72 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title5",
       "art-45-ter",
       "Artículo 45 ter. Infracciones en relación con la utiliz"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title2",
+      "art-51",
+      "Artículo 51. Modificación de la Ley 48/1960, de 21 de j"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-59",
+      "Artículo 59. Sostenibilidad económica y financiera."
+    ],
+    [
+      "BOE-A-2022-19911",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-19911",
+      "title1",
+      "art-12",
+      "Artículo 12. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title3",
+      "art-6",
+      "Artículo 6. Competencias."
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title4",
+      "art-27",
+      "Artículo 27. Departamento de Seguridad Química y Riesgo"
+    ],
+    [
+      "BOE-A-1984-18430",
+      "title3",
+      "art-3",
+      "Artículo 3. Formas de presentación, conservación y prep"
+    ],
+    [
+      "BOE-A-2024-15213",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de Salud Pública y Equida"
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title4",
+      "art-12",
+      "Artículo 12. Contenido de la solicitud."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title7",
+      "art-7-2",
+      "Artículo 7."
     ]
   ],
   "aislado": [
@@ -887,6 +959,24 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title10",
       "art-299",
       "Artículo 299. Infracciones relativas a las agencias de "
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title1",
+      "art-15",
+      "Artículo 15. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title9",
+      "art-194",
+      "Artículo 194. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title9",
+      "art-195",
+      "Artículo 195. Infracciones graves."
     ]
   ],
   "aisladamente": [
@@ -925,6 +1015,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title3",
       "art-32",
       "Artículo 32. Ámbito de aplicación del método de estimac"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title6",
+      "art-31",
+      "Artículo 31. Deducción para evitar la doble imposición "
     ]
   ],
   "aislada": [
@@ -1113,6 +1209,30 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title3",
       "articulo-ochenta-y-cinco",
       "Artículo ochenta y cinco."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title9",
+      "art-195",
+      "Artículo 195. Infracciones graves."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-84",
+      "Artículo 84."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title3",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "aisladas": [
@@ -1169,6 +1289,60 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title4",
       "articulo-ciento-treinta-y-cinco",
       "Artículo ciento treinta y cinco."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title6",
+      "art-33",
+      "Artículo 33. Bonificación por rentas obtenidas en Ceuta"
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-83",
+      "Artículo 83."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title2",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title2",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title4",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title6",
+      "art-181",
+      "Artículo 181."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title6",
+      "art-194",
+      "Artículo 194."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title6",
+      "art-197",
+      "Artículo 197."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title6",
+      "art-198",
+      "Artículo 198."
     ]
   ],
   "aislando": [
@@ -1331,6 +1505,24 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title4",
       "articulo-ciento-veinticinco",
       "Artículo ciento veinticinco."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-79",
+      "Artículo 79."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title6",
+      "art-154",
+      "Artículo 154."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title3",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "aires": [
@@ -1399,6 +1591,14 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title8",
       "art-95",
       "Artículo 95. Importe de las retenciones sobre rendimien"
+    ]
+  ],
+  "aireacion": [
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-6",
+      "Artículo 6. Operaciones subvencionables."
     ]
   ]
 };

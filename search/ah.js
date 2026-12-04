@@ -871,6 +871,36 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title1",
+      "art-3",
+      "Artículo 3. Cancelación de las operaciones de préstamo "
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-69",
+      "Artículo 69. Creación de un sistema nacional de obligac"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-70",
+      "Artículo 70. Determinación de la tasa anual de ahorro e"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-71",
+      "Artículo 71. Cumplimiento de las obligaciones y Certifi"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-72",
+      "Artículo 72. Fondo Nacional de Eficiencia Energética."
     ]
   ],
   "ahorros": [
@@ -1053,6 +1083,42 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title6",
       "art-58",
       "Artículo 58. Designación e incompatibilidades."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-69",
+      "Artículo 69. Creación de un sistema nacional de obligac"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-79",
+      "Artículo 79. Infracciones en el ámbito del sistema naci"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-116",
+      "Artículo 116. Modificación de la Ley 14/1994, de 1 de j"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-6",
+      "Artículo 6. Flexibilización de contratos de suministro "
+    ],
+    [
+      "BOE-A-1982-20820",
+      "title5",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ahorradores": [
@@ -1067,6 +1133,22 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title2",
       "art-30",
       "Artículo 30. Mercados de seguros y fondos de pensiones."
+    ]
+  ],
+  "ahorrado": [
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-75",
+      "Artículo 75. Obligaciones de aportación al Fondo Nacion"
+    ]
+  ],
+  "ahumado": [
+    [
+      "BOE-A-1984-18430",
+      "title3",
+      "art-3",
+      "Artículo 3. Formas de presentación, conservación y prep"
     ]
   ]
 };

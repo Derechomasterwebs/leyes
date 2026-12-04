@@ -183,6 +183,84 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title2",
+      "art-27",
+      "Artículo 27. Devolución de gastos y concesión de ayudas"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title2",
+      "art-28",
+      "Artículo 28. Seguimiento del mercado de distribución de"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title2",
+      "art-28-quater",
+      "Artículo 28 quater. Estudio de efectividad y traslación"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title4",
+      "art-46",
+      "Artículo 46. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title4",
+      "art-50",
+      "Artículo 50. Ayuda extraordinaria por el incremento de "
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title4",
+      "art-51",
+      "Artículo 51. Ayuda compensatoria a empresas armadoras d"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title4",
+      "art-53",
+      "Artículo 53. Línea de ayudas ICO-MAPA-SAECA."
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title4",
+      "art-54",
+      "Artículo 54. Subvenciones destinadas a la obtención de "
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title5",
+      "art-58",
+      "Artículo 58. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-1984-18430",
+      "title3",
+      "art-3",
+      "Artículo 3. Formas de presentación, conservación y prep"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-70",
+      "Artículo 70. Procedimientos específicos para el pago de"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title3",
+      "art-78",
+      "Artículo 78. Pago de la ayuda."
+    ],
+    [
+      "BOE-A-2017-2312",
+      "title2",
+      "art-9",
+      "Artículo 9. Restricciones a la circulación de vegetales"
     ]
   ],
   "ira": [
@@ -473,6 +551,66 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-32",
       "Artículo 32. Cambios de puerto base de buques auxiliare"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title2",
+      "art-33",
+      "Artículo 33. Determinación del ingreso máximo anual por"
+    ],
+    [
+      "BOE-A-1985-11578",
+      "title1",
+      "art-18",
+      "Art. 18. Otras faltas y sanciones."
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title6",
+      "art-38",
+      "Artículo 38. Régimen de personal."
+    ],
+    [
+      "BOE-A-1984-18430",
+      "title3",
+      "art-4",
+      "Artículo 4. Partes de los productos de la pesca."
+    ],
+    [
+      "BOE-A-2026-23104",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento de concesión y pago de las ay"
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title3",
+      "art-9",
+      "Artículo 9. Estructura del registro."
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-14",
+      "Artículo 14. Presentación de solicitud de modificación "
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title3",
+      "art-38",
+      "Artículo 38. Presentación de la solicitud de modificaci"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-29",
+      "Artículo 29. Procedimientos específicos de la intervenc"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-40",
+      "Artículo 40. Procedimiento de selección y aprobación de"
     ]
   ],
   "irregular": [
@@ -877,6 +1015,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-15",
       "Artículo 15. Regularización de la capacidad de los buqu"
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title3",
+      "art-52",
+      "Artículo 52. Observancia de las disposiciones legales p"
     ]
   ],
   "irrecurrible": [
@@ -1017,6 +1161,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-9-quater",
       "Artículo 9 quater. Medidas dirigidas al control de la t"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-79",
+      "Artículo 79. Infracciones en el ámbito del sistema naci"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title6",
+      "art-61",
+      "Artículo 61. Seguimiento del plan de regulación de la o"
     ]
   ],
   "irregularidades": [
@@ -1325,6 +1481,30 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-63",
       "Artículo 63. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title2",
+      "art-37",
+      "Artículo 37. Supervisión del procedimiento de transpare"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title2",
+      "art-43",
+      "Artículo 43. Infracciones."
+    ],
+    [
+      "BOE-A-2015-5288",
+      "title5",
+      "art-23",
+      "Artículo 23. Delegación de tareas de control oficial."
+    ],
+    [
+      "BOE-A-2015-5288",
+      "title5",
+      "art-25",
+      "Artículo 25. Obligaciones de los operadores, de las ent"
     ]
   ],
   "irrevocables": [
@@ -1541,6 +1721,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-63",
       "Artículo 63. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title7",
+      "art-159",
+      "Artículo 159. Situaciones que pueden dar lugar a la ado"
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-62",
+      "Artículo 62. Profesorado especialista y profesorado vis"
     ]
   ],
   "irrevocable": [
@@ -1645,6 +1837,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-95",
       "Artículo 95. Disposiciones comunes."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title1",
+      "art-2",
+      "Artículo 2. Programa de garantías del Instituto de Créd"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title4",
+      "art-14",
+      "Artículo 14. Provisiones y otros gastos."
     ]
   ],
   "irse": [
@@ -1807,6 +2011,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-178",
       "Artículo 178. Efectos del incumplimiento de las obligac"
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title4",
+      "art-86",
+      "Artículo 86. Efectos del incumplimiento."
+    ],
+    [
+      "BOE-A-2017-2312",
+      "title2",
+      "art-6",
+      "Artículo 6. Confirmación oficial y acciones inmediatas."
     ]
   ],
   "irrecurribles": [
@@ -1847,6 +2063,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "articulo-sesenta-y-dos",
       "Artículo sesenta y dos."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title3",
+      "art-40",
+      "Artículo 40."
     ]
   ],
   "irrespetuosas": [
@@ -2127,6 +2349,22 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-23",
       "Artículo 23. Bajas definitivas en Registro de Flota."
+    ]
+  ],
+  "irr": [
+    [
+      "BOE-A-2014-10517",
+      "title2",
+      "art-20",
+      "Artículo 20. Competencias, deber de colaboración y fina"
+    ]
+  ],
+  "irrogue": [
+    [
+      "BOE-A-1979-2886",
+      "title4",
+      "art-78",
+      "Artículo 78."
     ]
   ]
 };

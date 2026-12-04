@@ -77,6 +77,24 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title19",
       "art-192",
       "Artículo 192. Objeto."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title1",
+      "art-2",
+      "Artículo 2. Programa de garantías del Instituto de Créd"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title4",
+      "art-53",
+      "Artículo 53. Línea de ayudas ICO-MAPA-SAECA."
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title4",
+      "art-54",
+      "Artículo 54. Subvenciones destinadas a la obtención de "
     ]
   ],
   "icom": [
@@ -117,6 +135,18 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-11-bis",
       "Artículo 11 bis. Oficina española para la Reconstrucció"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title2",
+      "art-27",
+      "Artículo 27. Devolución de gastos y concesión de ayudas"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-71",
+      "Artículo 71. Seguimiento de la intervención."
     ]
   ],
   "icts": [
@@ -141,6 +171,14 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General de Inteligencia Económic"
+    ]
+  ],
+  "ices": [
+    [
+      "BOE-A-2022-10675",
+      "title1",
+      "art-5",
+      "Artículo 5. Esfuerzo pesquero."
     ]
   ]
 };

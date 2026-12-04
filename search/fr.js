@@ -55,6 +55,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title9",
       "art-220",
       "Artículo 220. Devengo."
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title4",
+      "art-52",
+      "Artículo 52. Exención de la tasa de la pesca fresca."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "frecuencias": [
@@ -1129,6 +1141,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-76",
       "Artículo 76. Recargo por ruido."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
     ]
   ],
   "fresco": [
@@ -1155,6 +1173,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-9",
       "Artículo 9. Identificación de canales y marcado de piez"
+    ],
+    [
+      "BOE-A-1984-18430",
+      "title3",
+      "art-3",
+      "Artículo 3. Formas de presentación, conservación y prep"
     ]
   ],
   "frondosas": [
@@ -1519,6 +1543,42 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-89",
       "Artículo 89. Importe."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title4",
+      "art-19",
+      "Artículo 19. Cambios de residencia, operaciones realiza"
+    ],
+    [
+      "BOE-A-2026-24301",
+      "title3",
+      "art-14",
+      "Artículo 14. Ingreso de la fracción de cuota por las pe"
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-29",
+      "Artículo 29. Solicitudes de conexión a la red y plazo m"
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-9",
+      "Artículo 9. Límites absolutos, máximo y mínimo, y límit"
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-47",
+      "Artículo 47. Período de liquidación y contenido de la o"
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title3",
+      "art-99",
+      "Artículo 99."
     ]
   ],
   "frescos": [
@@ -1847,6 +1907,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title11",
       "art-65",
       "Artículo 65. Calificación de las sanciones."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title6",
+      "art-38-bis",
+      "Artículo 38 bis. Deducción por inversiones realizadas p"
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title1",
+      "art-2",
+      "Artículo 2. Zonas de pesca marítima."
+    ],
+    [
+      "BOE-A-2011-6099",
+      "title1",
+      "art-2",
+      "Artículo 2. Zonas de pesca marítima de recreo."
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title2",
+      "art-10",
+      "Artículo 10. Censos por caladero y modalidad."
     ]
   ],
   "fraude": [
@@ -2293,6 +2377,78 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-decimo-modificacion-de-la-ley-de-procedimiento-labo",
       "Artículo décimo. Modificación de la Ley de Procedimient"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title3",
+      "art-8",
+      "Artículo 8. Residencia y domicilio fiscal."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-77",
+      "Artículo 77. Régimen de las rentas derivadas de la tran"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-80",
+      "Artículo 80. Régimen fiscal del canje de valores."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-81",
+      "Artículo 81. Tributación de los socios en las operacion"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-89",
+      "Artículo 89. Aplicación del régimen fiscal."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title4",
+      "art-99",
+      "Artículo 99. Protección de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title4",
+      "art-100",
+      "Artículo 100. Lucha contra el fraude en seguros."
+    ],
+    [
+      "BOE-A-2023-625",
+      "title2",
+      "art-38",
+      "Artículo 38. Coordinación."
+    ],
+    [
+      "BOE-A-2015-5288",
+      "title6",
+      "art-29",
+      "Artículo 29. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2024-8193",
+      "title1",
+      "art-9",
+      "Artículo 9. Subsecretaría de Industria y Turismo."
+    ],
+    [
+      "BOE-A-2009-8961",
+      "title2",
+      "art-6",
+      "Artículo 6. Depósitos de garantía."
+    ],
+    [
+      "BOE-A-2009-8961",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho a indemnización por la interrupció"
     ]
   ],
   "fracciones": [
@@ -2391,6 +2547,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos generales de los procedimientos "
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title4",
+      "art-19",
+      "Artículo 19. Cambios de residencia, operaciones realiza"
+    ],
+    [
+      "BOE-A-2026-24301",
+      "title3",
+      "art-14",
+      "Artículo 14. Ingreso de la fracción de cuota por las pe"
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-29",
+      "Artículo 29. Clérigos de la Iglesia Católica y demás Mi"
     ]
   ],
   "fraccionada": [
@@ -2429,6 +2603,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-18",
       "Artículo 18. Porcentajes de reducción aplicables a dete"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title4",
+      "art-19",
+      "Artículo 19. Cambios de residencia, operaciones realiza"
     ]
   ],
   "fraccionaria": [
@@ -2633,6 +2813,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-62",
       "Artículo 62. Pérdida de la condición de conservador."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-79",
+      "Artículo 79. Infracciones en el ámbito del sistema naci"
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title4",
+      "art-100",
+      "Artículo 100. Lucha contra el fraude en seguros."
     ]
   ],
   "fraudes": [
@@ -2695,6 +2887,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-62",
       "Artículo 62. Fraudes."
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-6",
+      "Artículo 6. Flexibilización de contratos de suministro "
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title6",
+      "art-65",
+      "Artículo 65. Datos personales sobre el tráfico y la fac"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title5",
+      "art-55",
+      "Artículo 55. Mesa de coordinación de la calidad diferen"
     ]
   ],
   "frecuencia": [
@@ -3093,6 +3303,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title12",
       "art-280",
       "Artículo 280. Régimen de protección del personal del se"
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-35",
+      "Artículo 35. Concepto y objetivos."
+    ],
+    [
+      "BOE-A-2006-2779",
+      "title1",
+      "art-7",
+      "Artículo 7. Muestreo y análisis."
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title3",
+      "art-8",
+      "Artículo 8. Información, comunicación y acceso a la inf"
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title4",
+      "art-22",
+      "Artículo 22. Contenido de la autorización."
     ]
   ],
   "frecuente": [
@@ -3287,6 +3521,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title8",
       "art-132",
       "Artículo 132. Régimen de prestación."
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title6",
+      "art-73",
+      "Artículo 73. Supresión en origen por línea de la identi"
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title6",
+      "art-75",
+      "Artículo 75. Supresión en destino de la identificación "
     ]
   ],
   "francesa": [
@@ -3303,6 +3549,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Territorialidad."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title1",
+      "art-2",
+      "Artículo 2. Zonas de pesca marítima."
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title1",
+      "art-5",
+      "Artículo 5. Esfuerzo pesquero."
+    ],
+    [
+      "BOE-A-2011-6099",
+      "title1",
+      "art-2",
+      "Artículo 2. Zonas de pesca marítima de recreo."
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title2",
+      "art-10",
+      "Artículo 10. Censos por caladero y modalidad."
     ]
   ],
   "franceses": [
@@ -3379,6 +3649,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-30",
+      "Artículo 30. Guías telefónicas."
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-33",
+      "Artículo 33. Otras medidas para facilitar la accesibili"
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-35",
+      "Artículo 35. Concepto y objetivos."
+    ],
+    [
+      "BOE-A-2009-8961",
+      "title2",
+      "art-29",
+      "Artículo 29. Garantía del carácter asequible del servic"
     ]
   ],
   "frio": [
@@ -3453,6 +3747,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-80",
+      "Artículo 80. Infracciones en materia de auditorías ener"
+    ],
+    [
+      "BOE-A-1984-18430",
+      "title3",
+      "art-3",
+      "Artículo 3. Formas de presentación, conservación y prep"
     ]
   ],
   "fronteriza": [
@@ -3657,6 +3963,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito."
     ]
   ],
   "fragmentacion": [
@@ -3793,6 +4105,96 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-11",
       "Artículo 11. La Dirección General de Política Comercial"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-9",
+      "Artículo 9. Criterios de prioridad."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-10",
+      "Artículo 10. Asignación de fondos."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-12",
+      "Artículo 12. Reasignación de fondos entre comunidades a"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-13",
+      "Artículo 13. Cálculo de la ayuda."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-15",
+      "Artículo 15. Modificaciones de las operaciones de las p"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-17",
+      "Artículo 17. Comunicaciones."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-34",
+      "Artículo 34. Aplicación de la cosecha en verde."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-39",
+      "Artículo 39. Criterios de prioridad."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-40",
+      "Artículo 40. Procedimiento de selección y aprobación de"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-41",
+      "Artículo 41. Cálculo de la ayuda."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-43",
+      "Artículo 43. Comunicaciones."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-48",
+      "Artículo 48. Requisitos de los subproductos entregados "
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-52",
+      "Artículo 52. Cálculo de la ayuda."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-53",
+      "Artículo 53. Pago de la ayuda."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title3",
+      "art-73",
+      "Artículo 73. Gestión de fondos."
     ]
   ],
   "franqueados": [
@@ -4167,6 +4569,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-38",
       "Artículo 38. De las actuaciones en sanidad exterior."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title2",
+      "art-17",
+      "Artículo 17. Gestión directa de los aeropuertos de inte"
+    ],
+    [
+      "BOE-A-2024-15213",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Sanidad."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fronterizo": [
@@ -4397,6 +4817,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-26",
       "Artículo 26. Normativa sancionadora en materia de cría "
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-31",
+      "Artículo 31. Durabilidad de la inversión."
     ]
   ],
   "fraccionados": [
@@ -4477,6 +4903,72 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title12",
       "art-103",
       "Artículo 103. Devolución derivada de la normativa del t"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title3",
+      "art-41",
+      "Artículo 41. Determinación de la base imponible y del i"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title6",
+      "art-40",
+      "Artículo 40. El pago fraccionado."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title6",
+      "art-41",
+      "Artículo 41. Deducción de las retenciones, ingresos a c"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-43",
+      "Artículo 43. Agrupaciones de interés económico española"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-44",
+      "Artículo 44. Agrupaciones europeas de interés económico"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-52",
+      "Artículo 52. Tributación de las Instituciones de Invers"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-74",
+      "Artículo 74. Efectos de la pérdida del régimen de conso"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-75",
+      "Artículo 75. Declaración y autoliquidación del grupo fi"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-105",
+      "Artículo 105. Reserva de nivelación de bases imponibles"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-116",
+      "Artículo 116. Pagos fraccionados."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title8",
+      "art-127",
+      "Artículo 127. Devolución."
     ]
   ],
   "frustrado": [
@@ -4509,6 +5001,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-241",
       "Artículo 241. Recurso de alzada ordinario."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title4",
+      "art-19",
+      "Artículo 19. Cambios de residencia, operaciones realiza"
     ]
   ],
   "fraccionado": [
@@ -4559,6 +5057,36 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title12",
       "art-99",
       "Artículo 99. Obligación de practicar pagos a cuenta."
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title3",
+      "art-41",
+      "Artículo 41. Determinación de la base imponible y del i"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title6",
+      "art-40",
+      "Artículo 40. El pago fraccionado."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-61",
+      "Artículo 61. Aplicación del régimen de consolidación fi"
+    ],
+    [
+      "BOE-A-2026-24301",
+      "title3",
+      "art-13",
+      "Artículo 13. Ingreso del capital coste de la pensión de"
+    ],
+    [
+      "BOE-A-1984-18430",
+      "title3",
+      "art-3",
+      "Artículo 3. Formas de presentación, conservación y prep"
     ]
   ],
   "franjas": [
@@ -4639,6 +5167,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-55",
       "Artículo 55. Sanciones."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title2",
+      "art-53",
+      "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-1982-635",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "frustrar": [
@@ -4859,6 +5399,36 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title4",
+      "art-19",
+      "Artículo 19. Cambios de residencia, operaciones realiza"
+    ],
+    [
+      "BOE-A-2026-24301",
+      "title3",
+      "art-15",
+      "Artículo 15. Garantía de pensión."
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-10",
+      "Artículo 10. Tipos únicos para contingencias comunes y "
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title6",
+      "art-190",
+      "Artículo 190."
     ]
   ],
   "francisco": [
@@ -4933,6 +5503,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title12",
       "art-97",
       "Artículo 97. Autoliquidación."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title4",
+      "art-19",
+      "Artículo 19. Cambios de residencia, operaciones realiza"
     ]
   ],
   "fraccionamientos": [
@@ -4947,6 +5523,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "articulo-ochenta-y-cinco",
       "Artículo ochenta y cinco."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title3",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title4",
+      "art-127",
+      "Artículo 127."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title6",
+      "art-190",
+      "Artículo 190."
     ]
   ],
   "fraudulento": [
@@ -5193,6 +5787,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-72",
       "Artículo 72. Definiciones."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title2",
+      "art-33",
+      "Artículo 33. Determinación del ingreso máximo anual por"
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title5",
+      "art-41",
+      "Artículo 41. Intercambios de posibilidades de pesca con"
     ]
   ],
   "fracturacion": [
@@ -5371,6 +5977,22 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-45",
       "Artículo 45. Infracciones en relación con el transporte"
+    ]
+  ],
+  "fruncirse": [
+    [
+      "BOE-A-2022-10675",
+      "title3",
+      "art-17",
+      "Artículo 17. Definición."
+    ]
+  ],
+  "fraccionaran": [
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-10",
+      "Artículo 10. Tipos únicos para contingencias comunes y "
     ]
   ]
 };

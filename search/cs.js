@@ -7,6 +7,18 @@ window.BOE_SEARCH_SHARDS["cs"] = {
       "title5",
       "art-47",
       "Artículo 47. Organismos Públicos de Investigación de la"
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title2",
+      "art-4",
+      "Artículo 4. Cooperación y coordinación administrativa."
+    ],
+    [
+      "BOE-A-2024-9155",
+      "title1",
+      "art-3",
+      "Artículo 3. La Secretaría General de Investigación."
     ]
   ],
   "csp": [

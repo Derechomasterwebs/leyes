@@ -25,6 +25,30 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title12",
       "art-281",
       "Artículo 281. Responsabilidad."
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title3",
+      "art-38",
+      "Artículo 38. Tipos impositivos del Impuesto sobre Hidro"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title3",
+      "art-39",
+      "Artículo 39. Devolución parcial por el gasóleo de uso p"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title3",
+      "art-40",
+      "Artículo 40. Tipo impositivo del Impuesto Especial sobr"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title3",
+      "art-42",
+      "Artículo 42. Tipo impositivo aplicable del Impuesto sob"
     ]
   ],
   "iprem": [
@@ -75,6 +99,18 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title12",
       "art-441",
       "Artículo 441. Casos especiales en la tramitación inicia"
+    ],
+    [
+      "BOE-A-2026-23604",
+      "title1",
+      "art-3",
+      "Artículo 3. Supuestos protegidos."
+    ],
+    [
+      "BOE-A-2026-23604",
+      "title1",
+      "art-4",
+      "Artículo 4. Categorías de las situaciones familiares en"
     ]
   ],
   "ipeem": [

@@ -1241,6 +1241,30 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-15",
       "Artículo 15. Formación práctica en empresas, estudios y"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-106",
+      "Artículo 106. Medidas y acciones."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-109",
+      "Artículo 109. Contrato para la formación y el aprendiza"
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-15",
+      "Artículo 15. Modalidad semipresencial, virtual y dual."
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title3",
+      "art-66",
+      "Artículo 66. Organización de las enseñanzas artísticas "
     ]
   ],
   "duelo": [
@@ -1395,6 +1419,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title17",
       "art-322",
       "Artículo 322. Medidas cautelares como consecuencia de m"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title2",
+      "art-28-ter",
+      "Artículo 28 ter. Reclamaciones por desviaciones en la t"
+    ],
+    [
+      "BOE-A-1985-151",
+      "title3",
+      "articulo-tercero",
+      "Artículo tercero."
+    ],
+    [
+      "BOE-A-2026-23604",
+      "title1",
+      "art-5",
+      "Artículo 5. Reconocimiento de la condición de situación"
     ]
   ],
   "duplicacion": [
@@ -1605,6 +1647,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-41",
       "Artículo 41."
+    ],
+    [
+      "BOE-A-2026-24439",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos de soberanía digital."
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-41",
+      "Artículo 41. Coste neto de las obligaciones de suminist"
     ]
   ],
   "duplo": [
@@ -1655,6 +1709,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-27",
       "Artículo 27. Régimen sancionador en materia de nutrició"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-106",
+      "Artículo 106. Contratos de arrendamiento financiero."
     ]
   ],
   "dudas": [
@@ -1885,6 +1945,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title8",
+      "art-44",
+      "Artículo 44. Régimen de contratación, encargos y encomi"
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title7",
+      "art-165",
+      "Artículo 165."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title6",
+      "art-209",
+      "Artículo 209."
     ]
   ],
   "durara": [
@@ -1917,6 +1995,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-decimo-modificacion-de-la-ley-de-procedimiento-labo",
       "Artículo décimo. Modificación de la Ley de Procedimient"
+    ],
+    [
+      "BOE-A-1982-635",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title5",
+      "art-128",
+      "Artículo 128."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title5",
+      "art-140",
+      "Artículo 140."
     ]
   ],
   "duradero": [
@@ -2463,6 +2559,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-11",
       "Artículo 11. Normas para la presentación imparcial de l"
+    ],
+    [
+      "BOE-A-2017-2312",
+      "title2",
+      "art-5",
+      "Artículo 5. Actuación en caso de sospecha de presencia "
     ]
   ],
   "duren": [
@@ -2849,6 +2951,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-hipotecaria-de-8-de-",
       "Artículo tercero. Modificación de la Ley Hipotecaria de"
+    ],
+    [
+      "BOE-A-2023-7052",
+      "title2",
+      "art-8",
+      "Artículo 8. Licencia de pesca."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title3",
+      "art-53",
+      "Artículo 53."
     ]
   ],
   "duodecimo": [
@@ -2889,6 +3003,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-103",
       "Artículo 103. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title6",
+      "art-61",
+      "Artículo 61. Seguimiento del plan de regulación de la o"
     ]
   ],
   "duodecima": [
@@ -3029,6 +3149,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title9",
       "art-98",
       "Artículo 98. Requisitos formales de los contratos a dis"
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title1",
+      "art-9",
+      "Artículo 9. Relaciones de participación o control entre"
     ]
   ],
   "dudar": [
@@ -3049,6 +3175,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-54",
       "Artículo 54. Actuación transfronteriza de las sociedade"
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title3",
+      "art-47",
+      "Artículo 47. Condiciones para el establecimiento de suc"
     ]
   ],
   "dulce": [
@@ -3103,6 +3235,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title8",
+      "art-188",
+      "Artículo 188. Junta general de acreedores."
     ]
   ],
   "duplicaran": [
@@ -3343,6 +3481,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-90",
       "Artículo 90. Definiciones relativas al régimen de compr"
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title4",
+      "art-103",
+      "Artículo 103."
     ]
   ],
   "dudoso": [
@@ -3495,6 +3639,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title10",
       "art-127",
       "Artículo 127. Garantías comerciales."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-31",
+      "Artículo 31. Durabilidad de la inversión."
     ]
   ],
   "duraderos": [
@@ -3569,6 +3719,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title8",
       "art-59",
       "Artículo 59. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-48",
+      "Artículo 48. Objetivos y principios de la financiación."
     ]
   ],
   "duplicaciones": [
@@ -3599,6 +3755,20 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title9",
       "art-181",
       "Artículo 181. Bonificaciones."
+    ]
+  ],
+  "durado": [
+    [
+      "BOE-A-2009-8961",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho a indemnización por la interrupció"
+    ],
+    [
+      "BOE-A-2009-8961",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho a compensación por la interrupción"
     ]
   ]
 };

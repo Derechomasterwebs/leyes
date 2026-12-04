@@ -37,6 +37,24 @@ window.BOE_SEARCH_SHARDS["sn"] = {
       "title4",
       "art-18",
       "Artículo 18. Catálogo de medidas estandarizadas de efic"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-69",
+      "Artículo 69. Creación de un sistema nacional de obligac"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-70",
+      "Artículo 70. Determinación de la tasa anual de ahorro e"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-79",
+      "Artículo 79. Infracciones en el ámbito del sistema naci"
     ]
   ],
   "sns": [
@@ -45,6 +63,12 @@ window.BOE_SEARCH_SHARDS["sn"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivo y fines generales."
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title3",
+      "art-6",
+      "Artículo 6. Competencias."
     ]
   ]
 };

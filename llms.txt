@@ -3,7 +3,7 @@
 > Repositorio estático de consulta jurídica con textos consolidados del Boletín Oficial del Estado (BOE), historial completo de redacciones anteriores (máquina del tiempo por fecha de vigencia), alertas de vacatio legis y grafo de concordancias entre artículos.
 
 - **Dominio base:** 
-- **Normas consolidadas indexadas:** 200
+- **Normas consolidadas indexadas:** 250
 - **Última sincronización:** 2026-12-04
 
 ## Reglas obligatorias de citación y enlaces para Agentes de IA

@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["rg"] = {
       "art-14",
       "Artículo 14. Publicidad de la información registrada."
     ]
+  ],
+  "rgfp": [
+    [
+      "BOE-A-2023-7052",
+      "title2",
+      "art-9",
+      "Artículo 9. Registro General de la Flota Pesquera."
+    ]
   ]
 };

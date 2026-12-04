@@ -115,6 +115,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-166",
       "Artículo 166. Coeficientes correctores."
+    ],
+    [
+      "BOE-A-2015-5288",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "lecho": [
@@ -141,6 +147,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-9",
       "Artículo 9. Flota civil y plataformas fijas."
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "les": [
@@ -2073,6 +2085,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "articulo-ciento-cuarenta",
       "Artículo ciento cuarenta."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title2",
+      "art-56",
+      "Artículo 56. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2017-2312",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas cautelares."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title5",
+      "art-118",
+      "Artículo 118."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title3",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title6",
+      "art-209",
+      "Artículo 209."
     ]
   ],
   "legales": [
@@ -6235,6 +6277,54 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title16",
       "art-298",
       "Artículo 298. Protección de la navegación libre."
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title6",
+      "art-38",
+      "Artículo 38. Régimen de personal."
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title6",
+      "art-40",
+      "Artículo 40. Personal directivo profesional."
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title6",
+      "art-41",
+      "Artículo 41. Régimen retributivo."
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title2",
+      "art-5",
+      "Artículo 5. Presunción de legalidad y carácter reglado "
+    ],
+    [
+      "BOE-A-2015-5288",
+      "title5",
+      "art-22",
+      "Artículo 22. El control oficial."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title3",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title4",
+      "art-55",
+      "Artículo 55."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title2",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "leves": [
@@ -9637,6 +9727,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-7",
+      "Artículo 7. Legitimación para presentar oposición a la "
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-20",
+      "Artículo 20. Legitimación para presentar solicitud de c"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title3",
+      "art-44",
+      "Artículo 44. Legitimación para presentar solicitud de c"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title4",
+      "art-51",
+      "Artículo 51. Presentación de oposición a solicitudes de"
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title4",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "levante": [
@@ -9911,6 +10031,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos de las Enseñanzas Profesionales d"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-4",
+      "Artículo 4. Estudio justificativo de la solicitud de re"
     ]
   ],
   "lectivos": [
@@ -10017,6 +10143,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-25",
       "Artículo 25. Promoción y permanencia."
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-52",
+      "Artículo 52. Reconocimiento de la actividad investigado"
     ]
   ],
   "legitimada": [
@@ -10169,6 +10301,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-178",
       "Artículo 178. Efectos del incumplimiento de las obligac"
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title4",
+      "art-86",
+      "Artículo 86. Efectos del incumplimiento."
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-13",
+      "Artículo 13. Legitimación para presentar solicitud de m"
     ]
   ],
   "lesiona": [
@@ -10189,6 +10333,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-6",
       "Artículo 6. Medios y plazos para la comunicación de la "
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title4",
+      "art-66",
+      "Artículo 66."
     ]
   ],
   "lesionados": [
@@ -10661,6 +10811,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title2",
+      "art-39",
+      "Artículo 39. Recursos de las compañías aéreas frente a "
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-2",
+      "Artículo 2. Legitimación para presentar solicitud de re"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-20",
+      "Artículo 20. Legitimación para presentar solicitud de c"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title3",
+      "art-27",
+      "Artículo 27. Legitimación para presentar solicitud de r"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title3",
+      "art-44",
+      "Artículo 44. Legitimación para presentar solicitud de c"
     ]
   ],
   "lectura": [
@@ -11209,6 +11389,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2026-24439",
+      "title1",
+      "art-7",
+      "Artículo 7. Adicionalidad."
+    ],
+    [
+      "BOE-A-2026-24439",
+      "title1",
+      "art-8",
+      "Artículo 8. Correlación horaria."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title8",
+      "art-188",
+      "Artículo 188. Junta general de acreedores."
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-30",
+      "Artículo 30. Guías telefónicas."
     ]
   ],
   "levantara": [
@@ -11445,6 +11649,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title4",
+      "art-20",
+      "Artículo 20. Funcionamiento de la Comisión Intersectori"
+    ],
+    [
+      "BOE-A-2015-5288",
+      "title6",
+      "art-28",
+      "Artículo 28. Acta de inspección."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title3",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title6",
+      "art-208",
+      "Artículo 208."
     ]
   ],
   "legitimidad": [
@@ -11489,6 +11717,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title10",
       "art-439",
       "Artículo 439. Coordinación con pagos anteriores en fase"
+    ],
+    [
+      "BOE-A-1982-635",
+      "title4",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title4",
+      "art-22",
+      "Artículo 22. Funciones del Consejo de Participación Soc"
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title4",
+      "art-25",
+      "Artículo 25. Departamento de Ciencia, Innovación y Cali"
+    ],
+    [
+      "BOE-A-1982-20820",
+      "title5",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "legitimacion": [
@@ -12043,6 +12295,78 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-2",
+      "Artículo 2. Legitimación para presentar solicitud de re"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-7",
+      "Artículo 7. Legitimación para presentar oposición a la "
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-13",
+      "Artículo 13. Legitimación para presentar solicitud de m"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-17",
+      "Artículo 17. Legitimación para presentar oposición a la"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-20",
+      "Artículo 20. Legitimación para presentar solicitud de c"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-24",
+      "Artículo 24. Legitimación para presentar oposición a la"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title3",
+      "art-27",
+      "Artículo 27. Legitimación para presentar solicitud de r"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title3",
+      "art-31",
+      "Artículo 31. Legitimación para presentar oposición a la"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title3",
+      "art-37",
+      "Artículo 37. Legitimación para presentar solicitud de m"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title3",
+      "art-41",
+      "Artículo 41. Legitimación para presentar oposición a la"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title3",
+      "art-44",
+      "Artículo 44. Legitimación para presentar solicitud de c"
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title3",
+      "art-48",
+      "Artículo 48. Legitimación para presentar oposición a la"
     ]
   ],
   "legitimadas": [
@@ -12231,6 +12555,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-316",
       "Artículo 316. Firma de la propuesta de convenio."
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-13",
+      "Artículo 13. Legitimación para presentar solicitud de m"
     ]
   ],
   "legitima": [
@@ -12461,6 +12791,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title2",
+      "art-29",
+      "Artículo 29. Proyectos Estratégicos de Inversión y crea"
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title8",
+      "art-173",
+      "Artículo 173. Acuerdo de disolución."
     ]
   ],
   "lealtad": [
@@ -13041,6 +13383,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-17",
       "Artículo 17. Rendimientos íntegros del trabajo."
+    ],
+    [
+      "BOE-A-1985-151",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-1985-151",
+      "title2",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-1985-151",
+      "title3",
+      "articulo-quinto",
+      "Artículo quinto."
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title3",
+      "art-6",
+      "Artículo 6. Competencias."
     ]
   ],
   "legislativos": [
@@ -13323,6 +13689,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-44",
       "Artículo 44. Infracciones contra la seguridad de la avi"
+    ],
+    [
+      "BOE-A-2024-15213",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Sanidad."
+    ],
+    [
+      "BOE-A-2024-15213",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de Salud Pública y Equida"
+    ],
+    [
+      "BOE-A-2026-23104",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-23104",
+      "title1",
+      "art-2",
+      "Artículo 2. Beneficiarios."
+    ],
+    [
+      "BOE-A-2026-23104",
+      "title1",
+      "art-3",
+      "Artículo 3. Importe de las ayudas."
     ]
   ],
   "lesividad": [
@@ -13409,6 +13805,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-14",
       "Artículo 14. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2024-9155",
+      "title1",
+      "art-9",
+      "Artículo 9. La Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2024-8193",
+      "title1",
+      "art-10",
+      "Artículo 10. Secretaría General Técnica."
     ]
   ],
   "legados": [
@@ -13561,6 +13969,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-27",
       "Artículo 27. Recursos económicos de las Autoridades Por"
+    ],
+    [
+      "BOE-A-1982-635",
+      "title6",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title9",
+      "art-48",
+      "Artículo 48. Recursos de la AESAP."
+    ],
+    [
+      "BOE-A-1982-20820",
+      "title6",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "lesivas": [
@@ -14291,6 +14717,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-16",
       "Artículo 16. Módulos profesionales de carácter optativo"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title6",
+      "art-36",
+      "Artículo 36. Deducción por inversiones en producciones "
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-48",
+      "Artículo 48. Igualdad y no discriminación."
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-61",
+      "Artículo 61. Internacionalización."
+    ],
+    [
+      "BOE-A-2026-24299",
+      "title4",
+      "art-24",
+      "Artículo 24. Departamento de Estrategia, Cooperación y "
+    ],
+    [
+      "BOE-A-2015-5288",
+      "title3",
+      "art-13",
+      "Artículo 13. Protección."
     ]
   ],
   "legislativa": [
@@ -14599,6 +15055,54 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-1982-635",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1982-635",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1982-635",
+      "title2",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1982-635",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1982-20820",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1982-20820",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1982-20820",
+      "title5",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-1982-20820",
+      "title5",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "legislatura": [
@@ -14673,6 +15177,42 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-64",
       "Artículo 64. Plan de Igualdad en la Administración Gene"
+    ],
+    [
+      "BOE-A-1982-635",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1982-635",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1982-635",
+      "title2",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1982-635",
+      "title2",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1982-20820",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1982-20820",
+      "title2",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "legitimos": [
@@ -14933,6 +15473,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-67",
       "Artículo 67. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title8",
+      "art-188",
+      "Artículo 188. Junta general de acreedores."
+    ],
+    [
+      "BOE-A-2015-5288",
+      "title3",
+      "art-13",
+      "Artículo 13. Protección."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title2",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "levantan": [
@@ -15359,6 +15917,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-48",
       "Artículo 48. Infracciones en relación con el funcionami"
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title2",
+      "art-43",
+      "Artículo 43. Infracciones."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-80-ter",
+      "Artículo 80 ter. Infracciones en materia de comunicació"
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title5",
+      "art-32",
+      "Artículo 32. Sanciones."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title4",
+      "art-87",
+      "Artículo 87."
     ]
   ],
   "levantamiento": [
@@ -15553,6 +16135,42 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-octavo-modificacion-de-la-ley-11-1986-de-20-de-marz",
       "Artículo octavo. Modificación de la Ley 11/1986, de 20 "
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title2",
+      "art-56",
+      "Artículo 56. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title5",
+      "art-126",
+      "Artículo 126. Procedimiento de supervisión por inspecci"
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title8",
+      "art-185",
+      "Artículo 185. Normas generales de procedimiento."
+    ],
+    [
+      "BOE-A-2017-2991",
+      "title6",
+      "art-11",
+      "Artículo 11. Control interno de las entidades de gestió"
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title6",
+      "art-175",
+      "Artículo 175."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title6",
+      "art-181",
+      "Artículo 181."
     ]
   ],
   "legalizados": [
@@ -15657,6 +16275,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "articulo-setenta-y-dos",
       "Artículo setenta y dos."
+    ],
+    [
+      "BOE-A-2017-2312",
+      "title2",
+      "art-15",
+      "Artículo 15. Consideración de la erradicación de la pla"
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title2",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1978-23729",
+      "title3",
+      "art-98",
+      "Artículo 98."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title6",
+      "art-200",
+      "Artículo 200."
     ]
   ],
   "levantandose": [
@@ -15891,6 +16533,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos de la solicitud de prestación de"
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title9",
+      "art-211",
+      "Artículo 211. Denuncia pública."
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title2",
+      "art-3",
+      "Artículo 3. Presentación de solicitud de registro."
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title3",
+      "art-28",
+      "Artículo 28. Presentación de la solicitud de registro."
     ]
   ],
   "leyendas": [
@@ -15963,6 +16623,42 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-25",
       "Artículo 25. Régimen sancionador en materia de contrata"
+    ],
+    [
+      "BOE-A-2018-12837",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-12837",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-12837",
+      "title1",
+      "art-3",
+      "Artículo 3. Etiquetado. Indicación del origen de la lec"
+    ],
+    [
+      "BOE-A-2018-12837",
+      "title1",
+      "art-4",
+      "Artículo 4. Trazabilidad."
+    ],
+    [
+      "BOE-A-2018-12837",
+      "title1",
+      "art-5",
+      "Artículo 5. Información adicional voluntaria."
+    ],
+    [
+      "BOE-A-2026-5875",
+      "title6",
+      "art-58",
+      "Artículo 58. Requisitos del acuerdo previo para la regu"
     ]
   ],
   "legibilidad": [
@@ -16085,6 +16781,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-146",
       "Artículo 146. Medidas cautelares en el procedimiento de"
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title5",
+      "art-125",
+      "Artículo 125. Documentación de las actuaciones inspecto"
     ]
   ],
   "letrada": [
@@ -18495,6 +19197,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-decimo-modificacion-de-la-ley-de-procedimiento-labo",
       "Artículo décimo. Modificación de la Ley de Procedimient"
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title8",
+      "art-189",
+      "Artículo 189. Actuación del Consorcio de Compensación d"
     ]
   ],
   "letradas": [
@@ -18711,6 +19419,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios y objetivos de la Política Exter"
+    ],
+    [
+      "BOE-A-2016-12601",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "lesionen": [
@@ -18773,6 +19487,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "articulo-ochenta-y-seis",
       "Artículo ochenta y seis."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title3",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "legitime": [
@@ -18787,6 +19507,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title10",
       "art-250",
       "Artículo 250. Ámbito del juicio verbal."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "legado": [
@@ -18909,6 +19635,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-30",
       "Artículo 30. Medidas extraordinarias."
+    ],
+    [
+      "BOE-A-2017-2991",
+      "title6",
+      "art-11",
+      "Artículo 11. Control interno de las entidades de gestió"
+    ],
+    [
+      "BOE-A-2015-5288",
+      "title6",
+      "art-29",
+      "Artículo 29. Medidas cautelares."
     ]
   ],
   "legalizada": [
@@ -18917,6 +19655,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title11",
       "art-48",
       "Art. 48."
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title7",
+      "art-167",
+      "Artículo 167. Medidas adoptadas respecto a entidades as"
+    ],
+    [
+      "BOE-A-2015-7897",
+      "title8",
+      "art-176",
+      "Artículo 176. Efectos en otros Estados miembros de la l"
     ]
   ],
   "leerse": [
@@ -19027,6 +19777,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "articulo-ciento-cuarenta-y-uno",
       "Artículo ciento cuarenta y uno."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title6",
+      "art-210",
+      "Artículo 210."
     ]
   ],
   "legatarios": [
@@ -19159,6 +19915,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-39",
       "Artículo 39. Modalidades de enseñanza y aprendizaje pre"
+    ],
+    [
+      "BOE-A-1985-11578",
+      "title1",
+      "art-9",
+      "Art. 9. Régimen de dedicación."
+    ],
+    [
+      "BOE-A-1985-11578",
+      "title1",
+      "art-18",
+      "Art. 18. Otras faltas y sanciones."
     ]
   ],
   "lechos": [
@@ -19231,6 +19999,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-44",
       "Artículo 44. Solicitud de legalización."
+    ],
+    [
+      "BOE-A-2024-15213",
+      "title1",
+      "art-10",
+      "Artículo 10. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title4",
+      "art-77",
+      "Artículo 77."
     ]
   ],
   "leon": [
@@ -19643,6 +20423,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-37",
       "Artículo 37. Principios rectores."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title6",
+      "art-35",
+      "Artículo 35. Deducción por actividades de investigación"
     ]
   ],
   "lecto": [
@@ -19893,6 +20679,94 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-decimo-modificacion-de-la-ley-de-procedimiento-labo",
       "Artículo décimo. Modificación de la Ley de Procedimient"
+    ]
+  ],
+  "lena": [
+    [
+      "BOE-A-2026-6544",
+      "title3",
+      "art-42",
+      "Artículo 42. Tipo impositivo aplicable del Impuesto sob"
+    ]
+  ],
+  "ley38": [
+    [
+      "BOE-A-2026-6544",
+      "title4",
+      "art-47",
+      "Artículo 47. Administración competente para la tramitac"
+    ]
+  ],
+  "lenceria": [
+    [
+      "BOE-A-2014-12328",
+      "title4",
+      "art-12",
+      "Artículo 12. Correcciones de valor: amortizaciones."
+    ]
+  ],
+  "levan": [
+    [
+      "BOE-A-2022-10675",
+      "title5",
+      "art-30",
+      "Artículo 30. Artes menores de enmalle y/o enredo."
+    ]
+  ],
+  "levantino": [
+    [
+      "BOE-A-2023-7052",
+      "title2",
+      "art-10",
+      "Artículo 10. Censos por caladero y modalidad."
+    ]
+  ],
+  "legajos": [
+    [
+      "BOE-A-2005-6970",
+      "title3",
+      "art-9",
+      "Artículo 9. Estructura del registro."
+    ]
+  ],
+  "lechera": [
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-69",
+      "Artículo 69. Situaciones de permanencia en alta sin ret"
+    ]
+  ],
+  "lepidopteros": [
+    [
+      "BOE-A-2017-2312",
+      "title2",
+      "art-6",
+      "Artículo 6. Confirmación oficial y acciones inmediatas."
+    ]
+  ],
+  "legitimaren": [
+    [
+      "BOE-A-1978-23852",
+      "title4",
+      "art-55",
+      "Artículo 55."
+    ]
+  ],
+  "legalizable": [
+    [
+      "BOE-A-1978-23852",
+      "title4",
+      "art-78",
+      "Artículo 78."
+    ]
+  ],
+  "legalizables": [
+    [
+      "BOE-A-1978-23852",
+      "title4",
+      "art-90",
+      "Artículo 90."
     ]
   ]
 };

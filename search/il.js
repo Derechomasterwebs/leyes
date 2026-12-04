@@ -43,6 +43,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title16",
       "art-304",
       "Artículo 304. Hundimiento de buques."
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title4",
+      "art-32",
+      "Artículo 32. Teléfonos públicos de pago u otros puntos "
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-32",
+      "Artículo 32. Artistas en espectáculos públicos."
     ]
   ],
   "ilicitas": [
@@ -203,6 +215,42 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-25",
       "Artículo 25. Condiciones para la exportación/transferen"
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos de admisibilidad."
+    ],
+    [
+      "BOE-A-2022-17475",
+      "title2",
+      "art-35",
+      "Artículo 35. Requisitos de admisibilidad del solicitant"
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title4",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title4",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title4",
+      "art-55",
+      "Artículo 55."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title4",
+      "art-62",
+      "Artículo 62."
     ]
   ],
   "ilegibilidad": [
@@ -527,6 +575,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title9",
       "art-171",
       "Artículo 171. Exenciones del pago de las tasas de utili"
+    ],
+    [
+      "BOE-A-2024-15213",
+      "title1",
+      "art-7",
+      "Artículo 7. Delegación del Gobierno para el Plan Nacion"
+    ],
+    [
+      "BOE-A-2015-5288",
+      "title6",
+      "art-34",
+      "Artículo 34. Sanciones."
+    ],
+    [
+      "BOE-A-2015-5288",
+      "title6",
+      "art-36",
+      "Artículo 36. Graduación de las sanciones."
     ]
   ],
   "ilegalidad": [
@@ -565,6 +631,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "articulo-decimocuarto-modificacion-de-la-ley-29-1998-de-13-d",
       "Artículo decimocuarto. Modificación de la Ley 29/1998, "
+    ],
+    [
+      "BOE-A-1996-1579",
+      "title2",
+      "art-5",
+      "Artículo 5. Presunción de legalidad y carácter reglado "
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title4",
+      "art-57",
+      "Artículo 57."
     ]
   ],
   "ilimitada": [
@@ -1471,6 +1549,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-78",
       "Artículo 78. Importes."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-58",
+      "Artículo 58. Listado de operadores al por mayor de GLP "
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title5",
+      "art-61",
+      "Artículo 61. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2022-10675",
+      "title1",
+      "art-5",
+      "Artículo 5. Esfuerzo pesquero."
     ]
   ],
   "ilegales": [
@@ -1605,6 +1701,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title8",
       "articulo-doscientos-treinta-y-cinco",
       "Artículo doscientos treinta y cinco."
+    ],
+    [
+      "BOE-A-2005-6970",
+      "title3",
+      "art-17",
+      "Artículo 17. Condiciones generales."
     ]
   ],
   "ilegitimamente": [
@@ -1819,6 +1921,30 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-19",
       "Artículo 19. Deberes."
+    ]
+  ],
+  "ilimitado": [
+    [
+      "BOE-A-2014-10517",
+      "title4",
+      "art-116",
+      "Artículo 116. Modificación de la Ley 14/1994, de 1 de j"
+    ]
+  ],
+  "iluminadores": [
+    [
+      "BOE-A-1996-1579",
+      "title3",
+      "art-32",
+      "Artículo 32. Artistas en espectáculos públicos."
+    ]
+  ],
+  "ilegitima": [
+    [
+      "BOE-A-2015-5288",
+      "title4",
+      "art-16",
+      "Artículo 16. Funciones."
     ]
   ]
 };

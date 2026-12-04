@@ -131,6 +131,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title14",
       "art-52",
       "Artículo 52. Liquidación provisional."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title5",
+      "art-123",
+      "Artículo 123. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title8",
+      "art-126",
+      "Artículo 126. Liquidación provisional."
     ]
   ],
   "giros": [
@@ -275,6 +287,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title5",
       "art-32",
       "Artículo 32. Impuesto sobre Hidrocarburos."
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title3",
+      "art-38",
+      "Artículo 38. Tipos impositivos del Impuesto sobre Hidro"
     ]
   ],
   "giraran": [
@@ -295,6 +313,24 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title4",
       "articulo-ciento-veintinueve",
       "Artículo ciento veintinueve."
+    ],
+    [
+      "BOE-A-1978-23852",
+      "title2",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title4",
+      "art-130",
+      "Artículo 130."
+    ],
+    [
+      "BOE-A-1979-2886",
+      "title6",
+      "art-171",
+      "Artículo 171."
     ]
   ],
   "gimnasio": [
@@ -493,6 +529,22 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title6",
       "art-89",
       "Artículo 89. Importe."
+    ]
+  ],
+  "giran": [
+    [
+      "BOE-A-2022-10675",
+      "title2",
+      "art-14",
+      "Artículo 14. Sistemas diseñados para su empleo en fondo"
+    ]
+  ],
+  "girasol": [
+    [
+      "BOE-A-1984-18430",
+      "title3",
+      "art-3",
+      "Artículo 3. Formas de presentación, conservación y prep"
     ]
   ]
 };

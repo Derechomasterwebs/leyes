@@ -81,6 +81,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-4",
       "Artículo 4. Complementos específicos."
+    ],
+    [
+      "BOE-A-2014-10517",
+      "title3",
+      "art-68",
+      "Artículo 68. Modificación de la Ley 22/1973, de 21 de j"
     ]
   ],
   "iberico": [
@@ -167,6 +173,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title10",
       "art-248",
       "Artículo 248. Secreto profesional."
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-6",
+      "Artículo 6. Flexibilización de contratos de suministro "
     ]
   ],
   "ibericas": [
@@ -399,6 +411,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title4",
       "art-58",
       "Artículo 58. De la formación del personal del Servicio "
+    ],
+    [
+      "BOE-A-2024-9155",
+      "title1",
+      "art-2",
+      "Artículo 2. La Secretaría de Estado de Ciencia, Innovac"
     ]
   ],
   "iberoamerica": [
@@ -467,6 +485,26 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-6",
       "Artículo 6. Dirección General del Agua."
+    ],
+    [
+      "BOE-A-2014-12328",
+      "title6",
+      "art-36",
+      "Artículo 36. Deducción por inversiones en producciones "
+    ],
+    [
+      "BOE-A-2024-11613",
+      "title2",
+      "art-61",
+      "Artículo 61. Internacionalización."
+    ]
+  ],
+  "iba": [
+    [
+      "BOE-A-2026-6544",
+      "title2",
+      "art-27",
+      "Artículo 27. Devolución de gastos y concesión de ayudas"
     ]
   ]
 };

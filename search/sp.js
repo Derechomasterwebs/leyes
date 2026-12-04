@@ -30,5 +30,13 @@ window.BOE_SEARCH_SHARDS["sp"] = {
       "art-2",
       "Artículo 2. Ámbito de aplicación."
     ]
+  ],
+  "spp": [
+    [
+      "BOE-A-2022-10675",
+      "title1",
+      "art-5",
+      "Artículo 5. Esfuerzo pesquero."
+    ]
   ]
 };

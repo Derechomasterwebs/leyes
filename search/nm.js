@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["nm"] = {
       "art-26",
       "Artículo 26. Títulos de Técnico Superior y Técnico Depo"
     ]
+  ],
+  "nm3": [
+    [
+      "BOE-A-2006-2779",
+      "title1",
+      "art-4",
+      "Artículo 4. Especificaciones técnicas de fuelóleos."
+    ]
   ]
 };

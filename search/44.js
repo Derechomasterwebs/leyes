@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["44"] = {
       "title13",
       "art-155",
       "Artículo 155. Prórroga de las ayudas a los servicios de"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title5",
+      "art-61",
+      "Artículo 61. Ayudas a los servicios de transporte marít"
     ]
   ],
   "441m": [

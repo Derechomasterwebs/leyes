@@ -79,6 +79,24 @@ window.BOE_SEARCH_SHARDS["mw"] = {
       "title17",
       "art-187",
       "Artículo 187. Previsiones relativas a la actualización "
+    ],
+    [
+      "BOE-A-2026-24439",
+      "title1",
+      "art-9",
+      "Artículo 9. Compensación por desviaciones respecto de l"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-6",
+      "Artículo 6. Flexibilización de contratos de suministro "
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title3",
+      "art-40",
+      "Artículo 40. Tipo impositivo del Impuesto Especial sobr"
     ]
   ],
   "mw2": [

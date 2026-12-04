@@ -54,5 +54,13 @@ window.BOE_SEARCH_SHARDS["rl"] = {
       "art-17-ter",
       "Artículo 17 ter. RLG 3. Recolección mecánica nocturna."
     ]
+  ],
+  "rl4": [
+    [
+      "BOE-A-2026-6544",
+      "title1",
+      "art-6",
+      "Artículo 6. Flexibilización de contratos de suministro "
+    ]
   ]
 };

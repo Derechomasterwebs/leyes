@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["c2"] = {
       "art-22",
       "Artículo 22. Estimación del precio de mercado y ajuste "
     ]
+  ],
+  "c244": [
+    [
+      "BOE-A-2014-12328",
+      "title7",
+      "art-113",
+      "Artículo 113. Ámbito de aplicación."
+    ]
   ]
 };

@@ -36,5 +36,19 @@ window.BOE_SEARCH_SHARDS["cm"] = {
       "art-25",
       "Artículo 25. Transformación."
     ]
+  ],
+  "cm2": [
+    [
+      "BOE-A-2017-2312",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2017-2312",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas de control y erradicación."
+    ]
   ]
 };

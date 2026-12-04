@@ -22,5 +22,13 @@ window.BOE_SEARCH_SHARDS["vl"] = {
       "art-26",
       "Artículo 26. Cálculo del valor de la inversión reconoci"
     ]
+  ],
+  "vll": [
+    [
+      "BOE-A-2006-2779",
+      "title1",
+      "art-5",
+      "Artículo 5. Especificaciones técnicas de los gases licu"
+    ]
   ]
 };

@@ -380,5 +380,13 @@ window.BOE_SEARCH_SHARDS["ei"] = {
       "art-75-bis",
       "Artículo 75 bis. Precomercialización de ECR y EICC gest"
     ]
+  ],
+  "eis": [
+    [
+      "BOE-A-2026-24299",
+      "title3",
+      "art-6",
+      "Artículo 6. Competencias."
+    ]
   ]
 };

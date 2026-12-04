@@ -15,6 +15,12 @@ window.BOE_SEARCH_SHARDS["ia"] = {
       "title3",
       "art-37",
       "Artículo 37. Control de la afiliación a la Seguridad So"
+    ],
+    [
+      "BOE-A-2026-6544",
+      "title5",
+      "art-58",
+      "Artículo 58. Ayuda extraordinaria y temporal para sufra"
     ]
   ]
 };

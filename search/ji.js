@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["ji"] = {
       "art-9",
       "Artículo 9. Secretaría de Estado de Comercio."
     ]
+  ],
+  "jibiera": [
+    [
+      "BOE-A-2022-10675",
+      "title5",
+      "art-30",
+      "Artículo 30. Artes menores de enmalle y/o enredo."
+    ]
   ]
 };

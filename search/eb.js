@@ -54,5 +54,13 @@ window.BOE_SEARCH_SHARDS["eb"] = {
       "art-2",
       "Artículo 2. Especificaciones técnicas de las emisiones "
     ]
+  ],
+  "ebullicion": [
+    [
+      "BOE-A-1984-18430",
+      "title3",
+      "art-3",
+      "Artículo 3. Formas de presentación, conservación y prep"
+    ]
   ]
 };
