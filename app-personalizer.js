@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const PROFILE_KEY = "lex_user_profile_v1";
+  const PROFILE_KEY = "lex_user_profile_v2";
   const TOUR_SEEN_KEY = "lex_tour_seen_v1";
   const HALF_LIFE_DAYS = 21; // Decaimiento temporal: lo reciente pesa más
 
@@ -9,23 +9,46 @@
     "penal", "civil", "mercantil", "laboral", "trabajo", "administrativo",
     "tributario", "fiscal", "constitucional", "procesal", "enjuiciamiento",
     "hipotecario", "concursal", "consumidores", "datos", "seguridad social",
-    "extranjeria", "trafico", "urbanismo", "contratos", "sociedades"
+    "extranjeria", "trafico", "urbanismo", "contratos", "sociedades", "sucesiones",
+    "arrendamientos", "propiedad", "penitenciario", "jurisdiccion", "contencioso"
   ];
+
+  const STOPWORDS_SEMANTICAS = new Set([
+    "ley", "organica", "real", "decreto", "legislativo", "reglamento", "norma",
+    "titulo", "capitulo", "seccion", "libro", "disposiciones", "generales",
+    "preliminar", "finales", "adicionales", "transitorias", "derogatorias",
+    "del", "las", "los", "por", "para", "con", "sin", "sobre", "entre", "hasta",
+    "desde", "que", "cual", "como", "donde", "cuando", "este", "esta", "estos",
+    "estas", "ese", "esa", "unos", "unas", "otro", "otra", "otros", "otras",
+    "todo", "toda", "todos", "todas", "cada", "mismo", "misma", "articulado",
+    "espana", "espanola", "estado", "comunidad", "autonoma", "medidas", "regimen",
+    "juridico", "publico", "publica", "procedimiento", "administracion", "modifica"
+  ]);
 
   function loadProfile() {
     try {
       const raw = JSON.parse(localStorage.getItem(PROFILE_KEY) || "null");
       if (raw && typeof raw === "object") {
         return {
-          version: 1,
+          version: 2,
           updatedAt: raw.updatedAt || Date.now(),
-          laws: raw.laws || {},       // { idBoe: { score, lastTs, hits } }
-          topics: raw.topics || {},   // { rama: score }
-          ambitos: raw.ambitos || {}, // { ambito: score }
+          laws: raw.laws || {},               // { idBoe: { score, lastTs, hits } }
+          relatedLaws: raw.relatedLaws || {}, // { idBoe: { score, lastTs, reason } }
+          topics: raw.topics || {},           // { rama: score }
+          terms: raw.terms || {},             // { tokenJuridico: score }
+          ambitos: raw.ambitos || {},         // { ambito: score }
         };
       }
     } catch {}
-    return { version: 1, updatedAt: Date.now(), laws: {}, topics: {}, ambitos: {} };
+    return {
+      version: 2,
+      updatedAt: Date.now(),
+      laws: {},
+      relatedLaws: {},
+      topics: {},
+      terms: {},
+      ambitos: {},
+    };
   }
 
   function saveProfile(profile) {
@@ -39,16 +62,126 @@
     return Math.pow(0.5, days / HALF_LIFE_DAYS);
   }
 
-  function extractTopics(text) {
-    if (!text) return [];
-    const norm = text
+  function normalizeText(text) {
+    return (text || "")
       .normalize("NFD")
       .replace(/[\u0300-\u036f]/g, "")
       .toLowerCase();
+  }
+
+  function extractTopics(text) {
+    if (!text) return [];
+    const norm = normalizeText(text);
     return RAMAS_KEYWORDS.filter((kw) => norm.includes(kw));
   }
 
-  function recordInteraction(idBoe, metaNorma = null, weight = 1) {
+  function extractSemanticTokens(text) {
+    if (!text) return [];
+    const norm = normalizeText(text);
+    const rawWords = norm.match(/[a-z0-9]{4,}/g) || [];
+    const unique = [];
+    const seen = new Set();
+    for (const w of rawWords) {
+      if (STOPWORDS_SEMANTICAS.has(w) || /^\d+$/.test(w)) continue;
+      if (!seen.has(w)) {
+        seen.add(w);
+        unique.push(w);
+      }
+    }
+    return unique.slice(0, 6);
+  }
+
+  function loadShardSilent(prefix) {
+    window.BOE_SEARCH_SHARDS = window.BOE_SEARCH_SHARDS || {};
+    if (window.BOE_SEARCH_SHARDS[prefix]) {
+      return Promise.resolve(window.BOE_SEARCH_SHARDS[prefix]);
+    }
+    return new Promise((resolve) => {
+      const src = `search/${prefix}.js`;
+      if (document.querySelector(`script[src="${src}"]`)) {
+        setTimeout(() => resolve(window.BOE_SEARCH_SHARDS[prefix] || {}), 120);
+        return;
+      }
+      const s = document.createElement("script");
+      s.src = src;
+      s.async = true;
+      s.onload = () => resolve(window.BOE_SEARCH_SHARDS[prefix] || {});
+      s.onerror = () => resolve({});
+      document.head.appendChild(s);
+    });
+  }
+
+  /**
+   * Consulta silenciosamente los shards del buscador para encontrar otras leyes
+   * que comparten los mismos conceptos jurídicos que la ley o el Título visitado,
+   * y les asigna puntuación por cercanía semántica.
+   */
+  async function expandAffinityViaSearchIndex(sourceIdBoe, tokens, weight) {
+    if (!tokens.length) return;
+    const targetTokens = tokens.slice(0, 4);
+    const prefixes = [...new Set(targetTokens.map((t) => t.slice(0, 2)))];
+
+    await Promise.all(prefixes.map((p) => loadShardSilent(p)));
+
+    const neighborCounts = new Map(); // idBoe -> hits ponderados
+
+    for (const tok of targetTokens) {
+      const bucket = (window.BOE_SEARCH_SHARDS && window.BOE_SEARCH_SHARDS[tok.slice(0, 2)]) || {};
+      const matchedRefs = [];
+
+      for (const [indexTok, refs] of Object.entries(bucket)) {
+        if (indexTok === tok || indexTok.startsWith(tok)) {
+          matchedRefs.push(...refs);
+        }
+      }
+
+      const seenLawsInToken = new Map();
+      for (const ref of matchedRefs) {
+        const refIdBoe = ref[0];
+        if (!refIdBoe || refIdBoe === sourceIdBoe) continue;
+        seenLawsInToken.set(refIdBoe, (seenLawsInToken.get(refIdBoe) || 0) + 1);
+      }
+
+      // Afinidad tipo IDF suave: cuantos más artículos coincidentes tenga esa ley en el concepto, más cercana es
+      for (const [otherId, count] of seenLawsInToken.entries()) {
+        const contribution = Math.min(2.5, 0.4 + Math.log2(count + 1) * 0.6);
+        neighborCounts.set(otherId, (neighborCounts.get(otherId) || 0) + contribution);
+      }
+    }
+
+    if (!neighborCounts.size) return;
+
+    const profile = loadProfile();
+    const now = Date.now();
+
+    const topNeighbors = [...neighborCounts.entries()]
+      .sort((a, b) => b[1] - a[1])
+      .slice(0, 15);
+
+    for (const [otherId, rawAffinity] of topNeighbors) {
+      const prev = profile.relatedLaws[otherId] || { score: 0, lastTs: now };
+      const decayed = prev.score * decayFactor(prev.lastTs);
+      const boost = Math.min(1.8, rawAffinity * 0.28 * weight);
+      profile.relatedLaws[otherId] = {
+        score: Number((decayed + boost).toFixed(3)),
+        lastTs: now,
+      };
+    }
+
+    // Mantener top 150 leyes relacionadas para no engordar localStorage
+    const trimmedRelated = Object.entries(profile.relatedLaws)
+      .sort((a, b) => b[1].score - a[1].score)
+      .slice(0, 150);
+    profile.relatedLaws = Object.fromEntries(trimmedRelated);
+
+    saveProfile(profile);
+  }
+
+  /**
+   * Registra una interacción del usuario (visita a ley, visita a Título concreto, cita o favorita)
+   * y lanza en segundo plano la expansión por cercanía usando el buscador.
+   */
+  function recordInteraction(idBoe, metaNorma = null, weight = 1, bloqueNombre = "") {
     if (!idBoe) return;
     const profile = loadProfile();
     const now = Date.now();
@@ -61,33 +194,59 @@
       hits: prevLaw.hits + 1,
     };
 
-    if (metaNorma) {
-      const topics = extractTopics(metaNorma.titulo || "");
-      for (const t of topics) {
-        profile.topics[t] = Number(((profile.topics[t] || 0) * 0.96 + weight * 0.5).toFixed(3));
-      }
-      const amb = (metaNorma.ambito || "").toLowerCase();
-      if (amb) {
-        profile.ambitos[amb] = Number(((profile.ambitos[amb] || 0) * 0.96 + weight * 0.4).toFixed(3));
-      }
+    const textoCombinado = [
+      metaNorma ? metaNorma.titulo : "",
+      bloqueNombre || "",
+    ].filter(Boolean).join(" ");
+
+    const topics = extractTopics(textoCombinado);
+    for (const t of topics) {
+      profile.topics[t] = Number(((profile.topics[t] || 0) * 0.96 + weight * 0.5).toFixed(3));
     }
 
-    // Limitar tamaño del perfil a las 120 normas con mayor afinidad
+    const semanticTokens = extractSemanticTokens(textoCombinado);
+    for (const tok of semanticTokens) {
+      profile.terms[tok] = Number(((profile.terms[tok] || 0) * 0.95 + weight * 0.4).toFixed(3));
+    }
+
+    if (metaNorma && metaNorma.ambito) {
+      const amb = metaNorma.ambito.toLowerCase();
+      profile.ambitos[amb] = Number(((profile.ambitos[amb] || 0) * 0.96 + weight * 0.4).toFixed(3));
+    }
+
+    // Limitar tamaño del perfil a las 120 normas con mayor afinidad directa
     const sortedEntries = Object.entries(profile.laws)
       .sort((a, b) => b[1].score - a[1].score)
       .slice(0, 120);
     profile.laws = Object.fromEntries(sortedEntries);
 
+    const sortedTerms = Object.entries(profile.terms)
+      .sort((a, b) => b[1] - a[1])
+      .slice(0, 60);
+    profile.terms = Object.fromEntries(sortedTerms);
+
     saveProfile(profile);
+
+    // Expansión asíncrona en el índice invertido (cero impacto en el renderizado)
+    const tokensParaExpandir = [
+      ...extractSemanticTokens(bloqueNombre),
+      ...extractSemanticTokens(metaNorma ? metaNorma.titulo : ""),
+    ];
+    const dedupTokens = [...new Set(tokensParaExpandir)].slice(0, 4);
+    if (dedupTokens.length) {
+      expandAffinityViaSearchIndex(idBoe, dedupTokens, weight).catch(() => {});
+    }
   }
 
   /**
-   * Devuelve hasta `limit` normas recomendadas combinando uso directo
-   * y afinidad temática/ámbito, rellenando con los códigos clásicos si aún hay pocos datos.
+   * Devuelve hasta `limit` normas recomendadas combinando:
+   * 1. Uso directo reciente
+   * 2. Cercanía semántica calculada vía índice invertido (relatedLaws)
+   * 3. Coincidencia con ramas y términos aprendidos en Títulos visitados
    */
   function getPersonalizedLaws(normasMap, fallbackIds = [], limit = 8) {
     const profile = loadProfile();
-    const allNormas = Object.values(normasMap || {}).filter((n) => !n && false || (n && !n.sinArticulado));
+    const allNormas = Object.values(normasMap || {}).filter((n) => n && !n.sinArticulado);
     if (!allNormas.length) return { items: [], isPersonalized: false };
 
     const scored = [];
@@ -97,6 +256,7 @@
       const id = n.idBoe;
       let totalScore = 0;
 
+      // 1. Afinidad directa por visitas/citas del usuario
       const lawEntry = profile.laws[id];
       if (lawEntry) {
         const eff = lawEntry.score * decayFactor(lawEntry.lastTs);
@@ -106,15 +266,32 @@
         }
       }
 
-      // Bonus por afinidad temática aprendida
-      const topics = extractTopics(n.titulo || "");
-      for (const t of topics) {
-        if (profile.topics[t]) {
-          totalScore += Math.min(4, profile.topics[t] * 0.35);
+      // 2. Afinidad por cercanía en el buscador respecto a leyes/Títulos visitados
+      const relEntry = profile.relatedLaws[id];
+      if (relEntry) {
+        const effRel = relEntry.score * decayFactor(relEntry.lastTs);
+        if (effRel > 0.2) {
+          totalScore += Math.min(7.5, effRel * 2.2);
+          hasUserSignal = true;
         }
       }
 
-      if (totalScore > 0.4) {
+      // 3. Bonus por ramas y términos jurídicos aprendidos
+      const normTitle = normalizeText(n.titulo || "");
+      const topics = extractTopics(normTitle);
+      for (const t of topics) {
+        if (profile.topics[t]) {
+          totalScore += Math.min(3.5, profile.topics[t] * 0.35);
+        }
+      }
+
+      for (const [term, termScore] of Object.entries(profile.terms)) {
+        if (termScore > 0.3 && normTitle.includes(term)) {
+          totalScore += Math.min(3.0, termScore * 0.45);
+        }
+      }
+
+      if (totalScore > 0.45) {
         scored.push({ norma: n, score: totalScore });
       }
     }
@@ -229,7 +406,7 @@
           {
             selector: "#global-search",
             title: "1. Buscador Jurídico Instantáneo (Atajo: /)",
-            text: "Busca por ley, identificador BOE o términos dentro del articulado. A medida que consultas normas, la portada aprende tus ramas favoritas."
+            text: "Busca por ley, identificador BOE o términos dentro del articulado. A medida que consultas normas y Títulos, la portada aprende leyes afines automáticamente."
           },
           {
             selector: "#case-date-input",
