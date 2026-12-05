@@ -162,5 +162,13 @@ window.BOE_SEARCH_SHARDS["pn"] = {
       "art-31",
       "Artículo 31. Requisitos de titulación del personal de l"
     ]
+  ],
+  "pncofic": [
+    [
+      "BOE-A-2013-1337",
+      "title7",
+      "art-40",
+      "Artículo 40. Inspecciones o controles."
+    ]
   ]
 };

@@ -589,6 +589,78 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-29",
       "Artículo 29. Oferta."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-164",
+      "Artículo 164."
+    ],
+    [
+      "BOE-A-2007-22437",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-16387",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-9994",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-9994",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-9994",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-9994",
+      "title2",
+      "art-4",
+      "Artículo 4. Procedimiento de obtención de la homologaci"
+    ],
+    [
+      "BOE-A-1986-26182",
+      "title1",
+      "art-1",
+      "Art. 1."
+    ],
+    [
+      "BOE-A-1986-26182",
+      "title1",
+      "art-3",
+      "Art. 3."
     ]
   ],
   "pieza": [
@@ -1313,6 +1385,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-29",
       "Artículo 29. Sistema Coordinado de Intercambio Rápido d"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-163",
+      "Artículo 163."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title2",
+      "art-5",
+      "Artículo 5. Finalidad de los procedimientos."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-93",
+      "Artículo 93. Objeto y ámbito."
     ]
   ],
   "pienso": [
@@ -1745,6 +1835,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-17",
+      "Artículo 17. Baja del socio."
     ]
   ],
   "piden": [
@@ -2797,6 +2893,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-10",
       "Artículo 10. Bases y tipos."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-159",
+      "Artículo 159."
     ]
   ],
   "pinos": [
@@ -3231,6 +3333,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-25-bis",
       "Artículo 25 bis. Servicio de provisión de productos de "
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title1",
+      "art-3",
+      "Artículo 3. Naturaleza y Régimen Jurídico de la Obra Pí"
     ]
   ],
   "pirineos": [
@@ -3679,6 +3787,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-139",
       "Artículo 139. Alcance de la cesión y punto de conexión "
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title1",
+      "art-8",
+      "Artículo 8. Revisión cuatrienal del ámbito subjetivo de"
     ]
   ],
   "piva2004m": [
@@ -3703,6 +3817,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-120",
       "Artículo 120. Regla para determinar la participación en"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title1",
+      "art-8",
+      "Artículo 8. Revisión cuatrienal del ámbito subjetivo de"
     ]
   ],
   "pirpf2004m": [
@@ -4801,6 +4921,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 29/1987, de 18 de di"
+    ],
+    [
+      "BOE-A-2007-1221",
+      "title5",
+      "art-17",
+      "Artículo 17. Lenguas de los documentos básicos."
+    ],
+    [
+      "BOE-A-2007-2956",
+      "title5",
+      "art-17",
+      "Artículo 17. Lenguas de los documentos básicos."
     ]
   ],
   "pide": [
@@ -5179,6 +5311,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-310",
       "Artículo 310. Circunstancias de la inscripción de la em"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-56",
+      "Artículo 56. Fondo de educación y promoción."
     ]
   ],
   "pidiere": [
@@ -5355,6 +5493,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title16",
       "art-396",
       "Artículo 396."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-55",
+      "Artículo 55."
     ]
   ],
   "pii": [
@@ -5589,6 +5739,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-44",
       "Artículo 44. Definición y clasificación."
+    ],
+    [
+      "BOE-A-2007-1221",
+      "title1",
+      "art-4",
+      "Artículo 4. Especialidades de las enseñanzas profesiona"
+    ],
+    [
+      "BOE-A-2007-1221",
+      "title2",
+      "art-6",
+      "Artículo 6. Asignaturas que constituyen el currículo."
     ]
   ],
   "pilar": [
@@ -5863,6 +6025,54 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-29",
       "Artículo 29. Tasa por inspecciones y controles veterina"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-94",
+      "Artículo 94."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-161",
+      "Artículo 161."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-164",
+      "Artículo 164."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-170",
+      "Artículo 170."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-216",
+      "Artículo 216."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-235",
+      "Artículo 235."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-318",
+      "Artículo 318."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-333",
+      "Artículo 333."
     ]
   ],
   "pintado": [
@@ -5989,6 +6199,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title17",
       "art-189",
       "Artículo 189. Incentivos fiscales en el Impuesto sobre "
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-171",
+      "Artículo 171."
     ]
   ],
   "pino": [
@@ -6295,6 +6511,30 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-6",
       "Artículo 6. Sospecha de la enfermedad."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-231",
+      "Artículo 231."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-236",
+      "Artículo 236."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-333",
+      "Artículo 333."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-352",
+      "Artículo 352."
     ]
   ],
   "picadas": [
@@ -6333,6 +6573,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-33",
       "Artículo 33. Profesionales taurinos."
+    ],
+    [
+      "BOE-A-2002-4099",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "pianeamiento": [
@@ -6461,6 +6707,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title19",
       "art-526",
       "Artículo 526."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-121",
+      "Artículo 121."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-242",
+      "Artículo 242."
     ]
   ],
   "pita": [
@@ -6705,6 +6963,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title15",
       "art-21-11",
       "Artículo 21. Sistema Júcar."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-80",
+      "Artículo 80. Subvención para financiar prestaciones bás"
     ]
   ],
   "pinedo": [
@@ -6731,6 +6995,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title21",
       "art-14-11",
       "Artículo 14. Restricciones ambientales al uso de caudal"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-80",
+      "Artículo 80. Subvención para financiar prestaciones bás"
     ]
   ],
   "picanya": [
@@ -6739,6 +7009,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-51",
       "Artículo 51. Habilitación al Real Patronato sobre Disca"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-80",
+      "Artículo 80. Subvención para financiar prestaciones bás"
     ]
   ],
   "pirotecnica": [
@@ -8013,6 +8289,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title25",
       "art-1002",
       "Artículo 1002."
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title3",
+      "art-15",
+      "Artículo 15. Composición."
     ]
   ],
   "piadosas": [
@@ -8315,6 +8597,108 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-20",
       "Artículo 20. Detección de tecnologías emergentes."
+    ]
+  ],
+  "piva2024m": [
+    [
+      "BOE-A-2024-12944",
+      "title1",
+      "art-8",
+      "Artículo 8. Revisión cuatrienal del ámbito subjetivo de"
+    ]
+  ],
+  "pie2024m": [
+    [
+      "BOE-A-2024-12944",
+      "title1",
+      "art-8",
+      "Artículo 8. Revisión cuatrienal del ámbito subjetivo de"
+    ]
+  ],
+  "piva2023m": [
+    [
+      "BOE-A-2024-12944",
+      "title1",
+      "art-8",
+      "Artículo 8. Revisión cuatrienal del ámbito subjetivo de"
+    ]
+  ],
+  "pirpf2024m": [
+    [
+      "BOE-A-2024-12944",
+      "title1",
+      "art-8",
+      "Artículo 8. Revisión cuatrienal del ámbito subjetivo de"
+    ]
+  ],
+  "pie2023m": [
+    [
+      "BOE-A-2024-12944",
+      "title1",
+      "art-8",
+      "Artículo 8. Revisión cuatrienal del ámbito subjetivo de"
+    ]
+  ],
+  "pirpf2023m": [
+    [
+      "BOE-A-2024-12944",
+      "title1",
+      "art-8",
+      "Artículo 8. Revisión cuatrienal del ámbito subjetivo de"
+    ]
+  ],
+  "piroplasmosis": [
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ]
+  ],
+  "pilones": [
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-15",
+      "Artículo 15."
+    ]
+  ],
+  "piaras": [
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-255",
+      "Artículo 255."
+    ]
+  ],
+  "piano": [
+    [
+      "BOE-A-2007-1221",
+      "title1",
+      "art-4",
+      "Artículo 4. Especialidades de las enseñanzas profesiona"
+    ],
+    [
+      "BOE-A-2007-1221",
+      "title2",
+      "art-6",
+      "Artículo 6. Asignaturas que constituyen el currículo."
+    ]
+  ],
+  "pigmeo": [
+    [
+      "BOE-A-2013-1337",
+      "title4",
+      "art-21",
+      "Artículo 21. Primates."
+    ]
+  ],
+  "piroforicos": [
+    [
+      "BOE-A-2015-9527",
+      "title3",
+      "art-13",
+      "Artículo 13. Clasificación de los equipos a presión."
     ]
   ]
 };

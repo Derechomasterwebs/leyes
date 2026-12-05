@@ -4259,6 +4259,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-117",
+      "Artículo 117."
     ]
   ],
   "anclado": [
@@ -7467,6 +7479,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-14",
       "Artículo 14. La Gerencia."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/1988, de 5 de abr"
     ]
   ],
   "anuales": [
@@ -9755,6 +9773,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-36",
       "Artículo 36. Concepto de gestión."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "anteproyecto": [
@@ -12787,6 +12811,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del Texto Refundido de l"
     ]
   ],
   "anulacion": [
@@ -13587,6 +13617,48 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "articulo-sesenta-y-seis",
       "Artículo sesenta y seis"
+    ],
+    [
+      "BOE-A-1995-19848",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de los Equipos de Valoración de I"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-209",
+      "Artículo 209."
+    ],
+    [
+      "BOE-A-2017-15367",
+      "title4",
+      "art-8",
+      "Artículo 8. Documentos de evaluación."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title2",
+      "art-5",
+      "Artículo 5. Resolución y suspensión temporal de los con"
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title4",
+      "art-22",
+      "Artículo 22. Cuestionamiento de la competencia de organ"
     ]
   ],
   "antijuridicidad": [
@@ -14013,6 +14085,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-8-ter",
       "Artículo 8 ter. Dirección General de Protección Civil y"
+    ],
+    [
+      "BOE-A-2006-12687",
+      "title4",
+      "art-11",
+      "Artículo 11. Anticipación de los requisitos para realiz"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-96",
+      "Artículo 96. Cesión del uso y aprovechamiento de bienes"
     ]
   ],
   "analizar": [
@@ -15073,6 +15157,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-10",
       "Artículo 10. Obligaciones de acceso a recursos específi"
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title2",
+      "art-16",
+      "Artículo 16. Modificación de la Ley 56/2003, de 16 de d"
     ]
   ],
   "animo": [
@@ -16307,6 +16397,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-99",
       "Artículo 99."
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title4",
+      "art-11",
+      "Artículo 11. El tutor. Concepto, funciones y nombramien"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-21",
+      "Artículo 21. Actuaciones previas."
     ]
   ],
   "anticipar": [
@@ -16633,6 +16735,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-15",
       "Artículo 15. Configuración previa de la sesión de juego"
+    ],
+    [
+      "BOE-A-2006-12687",
+      "title2",
+      "art-3",
+      "Artículo 3. Enseñanzas mínimas e implantación."
+    ],
+    [
+      "BOE-A-2006-12687",
+      "title4",
+      "art-12",
+      "Artículo 12. Programas de cualificación profesional ini"
+    ],
+    [
+      "BOE-A-2006-12687",
+      "title7",
+      "art-20",
+      "Artículo 20. Implantación de las enseñanzas elementales"
     ]
   ],
   "animales": [
@@ -18661,6 +18781,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title12",
       "art-216",
       "Artículo 216. Modificación del Reglamento del Impuesto "
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-28",
+      "Artículo 28. Comercialización efectiva."
     ]
   ],
   "anomalias": [
@@ -18993,6 +19119,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-33",
       "Artículo 33. Obligaciones del operador en relación con "
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title2",
+      "art-5",
+      "Artículo 5. Finalidad de los procedimientos."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title4",
+      "art-26",
+      "Artículo 26. Obligaciones de los organismos de control "
     ]
   ],
   "anuncios": [
@@ -22777,6 +22921,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-34",
       "Artículo 34. Asistencia jurídica."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación del artículo 32 de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title1",
+      "art-8",
+      "Artículo 8. Creación del organismo público ANECA."
     ]
   ],
   "and": [
@@ -22827,6 +22983,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-24838",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisito previo para la venta de los produ"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-82",
+      "Artículo 82. Subvenciones de concesión directa a las en"
     ]
   ],
   "anexos": [
@@ -26563,6 +26731,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-342",
       "Artículo 342. Recusación del experto."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title3",
+      "art-40",
+      "Artículo 40. Material de acondicionamiento de las muest"
     ]
   ],
   "anticipos": [
@@ -28483,6 +28657,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-136",
       "Artículo 136. Obligaciones generales y prohibiciones ap"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2007-1221",
+      "title2",
+      "art-6",
+      "Artículo 6. Asignaturas que constituyen el currículo."
+    ],
+    [
+      "BOE-A-2007-2956",
+      "title2",
+      "art-6",
+      "Artículo 6. Asignaturas que constituyen el currículo."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-9",
+      "Artículo 9. Sociedad cooperativa en constitución."
     ]
   ],
   "anulabilidad": [
@@ -28611,6 +28809,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-116",
       "Artículo 116. Causas de anulabilidad derivadas del dere"
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title4",
+      "art-30",
+      "Artículo 30. Modificación de la Ley 38/2003, de 17 de n"
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title3",
+      "art-23",
+      "Artículo 23. Modificaciones registrales."
     ]
   ],
   "aneja": [
@@ -28685,6 +28895,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-39",
       "Artículo 39. Título habilitante para el uso del dominio"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "analogica": [
@@ -28887,6 +29103,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-15",
       "Artículo 15. La Secretaría General."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-24",
+      "Artículo 24. Condiciones de prescripción y dispensación"
     ]
   ],
   "anualidades": [
@@ -29393,6 +29615,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title4",
+      "art-30",
+      "Artículo 30. Modificación de la Ley 38/2003, de 17 de n"
     ]
   ],
   "antecedentes": [
@@ -30387,6 +30615,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-23",
       "Artículo 23. Obligaciones de las entidades desarrollado"
+    ],
+    [
+      "BOE-A-2022-12015",
+      "title4",
+      "art-11",
+      "Artículo 11. Estructura para la docencia en el área de "
     ]
   ],
   "analogas": [
@@ -33541,6 +33775,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-184",
       "Artículo 184."
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "anuncien": [
@@ -34969,6 +35209,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-29",
       "Artículo 29. Oferta."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "antiguo": [
@@ -35313,6 +35565,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-septimo",
       "Artículo séptimo"
+    ],
+    [
+      "BOE-A-2004-21914",
+      "title3",
+      "art-8",
+      "Artículo 8. El Consejo de Administración."
     ]
   ],
   "analoga": [
@@ -37439,6 +37697,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-23",
       "Artículo 23. Resolución de contratos."
+    ],
+    [
+      "BOE-A-2006-12687",
+      "title2",
+      "art-3",
+      "Artículo 3. Enseñanzas mínimas e implantación."
     ]
   ],
   "analogo": [
@@ -38251,6 +38515,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "articulo-sesenta-y-ocho",
       "Artículo sesenta y ocho"
+    ],
+    [
+      "BOE-A-2009-18731",
+      "title5",
+      "art-22",
+      "Artículo 22. Obligaciones de información de los prestad"
     ]
   ],
   "anticiparse": [
@@ -39125,6 +39395,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-216",
       "Artículo 216."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title10",
+      "art-70",
+      "Artículo 70. Concesión directa de subvenciones para tit"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title10",
+      "art-71",
+      "Artículo 71. Concesión directa de subvenciones para tit"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title10",
+      "art-72",
+      "Artículo 72. Concesión directa de subvenciones a entida"
     ]
   ],
   "anadiendose": [
@@ -39169,6 +39457,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-51",
       "Artículo 51. Modificación del texto articulado de la Le"
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title4",
+      "art-30",
+      "Artículo 30. Modificación de la Ley 38/2003, de 17 de n"
     ]
   ],
   "anonimas": [
@@ -40065,6 +40359,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-7",
       "Artículo 7. Obligaciones de transparencia."
+    ],
+    [
+      "BOE-A-2004-21914",
+      "title3",
+      "art-9",
+      "Artículo 9. Competencias del Consejo de Administración."
     ]
   ],
   "analogia": [
@@ -41029,6 +41329,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-7",
       "Artículo 7. Estructura orgánica."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-83",
+      "Artículo 83. Jornada, descanso semanal, fiestas, vacaci"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-83-bis",
+      "Artículo 83 bis. Planes de igualdad cooperativos."
     ]
   ],
   "anotara": [
@@ -41433,6 +41745,36 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title12",
       "art-216",
       "Artículo 216. Modificación del Reglamento del Impuesto "
+    ],
+    [
+      "BOE-A-2022-12015",
+      "title5",
+      "art-26",
+      "Artículo 26. Reconocimiento de periodos formativos prev"
+    ],
+    [
+      "BOE-A-1981-12774",
+      "title3",
+      "articulo-diecisiete",
+      "Artículo diecisiete."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-78",
+      "Artículo 78. Grupo cooperativo."
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title4",
+      "art-28",
+      "Artículo 28. Depósito de cuentas."
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title4",
+      "art-29",
+      "Artículo 29. Designación de auditor de cuentas."
     ]
   ],
   "anejas": [
@@ -42785,6 +43127,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-8",
       "Artículo 8. Aspectos generales de la evaluación clínica"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-111",
+      "Artículo 111."
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title5",
+      "art-31",
+      "Artículo 31. Aparatos que presenten un riesgo a nivel n"
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title5",
+      "art-30",
+      "Artículo 30. Procedimiento en el caso de recipientes qu"
+    ],
+    [
+      "BOE-A-2016-4443",
+      "title4",
+      "art-19",
+      "Artículo 19. Procedimiento en el caso de material eléct"
     ]
   ],
   "antieconomica": [
@@ -42897,6 +43263,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-10",
       "Artículo 10. La Presidencia."
+    ],
+    [
+      "BOE-A-1974-289",
+      "title1",
+      "art-8",
+      "Articulo 8."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-31",
+      "Artículo 31. Impugnación de acuerdos de la Asamblea Gen"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-37",
+      "Artículo 37. Impugnación de los acuerdos del Consejo Re"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-42",
+      "Artículo 42. Conflicto de intereses con la cooperativa."
     ]
   ],
   "anormalmente": [
@@ -43231,6 +43621,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-39",
       "Artículo 39. Subasta al alza y con proposición económic"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-24",
+      "Artículo 24. Forma y contenido de la convocatoria."
     ]
   ],
   "anadido": [
@@ -44183,6 +44579,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-69",
       "Artículo 69. Ofertas anormalmente bajas."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-230",
+      "Artículo 230."
     ]
   ],
   "antigua": [
@@ -44535,6 +44937,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-106",
       "Artículo 106. Obligaciones relativas a las disposicione"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title5",
+      "art-62",
+      "Artículo 62. Obligaciones del titular de la autorizació"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-252",
+      "Artículo 252."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-263",
+      "Artículo 263."
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title4",
+      "art-22",
+      "Artículo 22. Sistema financiero."
     ]
   ],
   "anadirse": [
@@ -44651,6 +45077,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-17",
       "Artículo 17. Características de los créditos, préstamos"
+    ],
+    [
+      "BOE-A-2025-24838",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisito previo para la venta de los produ"
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del Texto Refundido de l"
     ]
   ],
   "anunciados": [
@@ -44695,6 +45133,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-59",
       "Art. 59."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-89",
+      "Artículo 89. Garantía de acceso a bienes o servicios es"
     ]
   ],
   "anunciarse": [
@@ -45201,6 +45645,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-201",
       "Artículo 201. Publicación de sanciones y de otras medid"
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title6",
+      "art-29",
+      "Artículo 29. Evaluación y control de calidad de la estr"
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido de las convocatorias."
+    ],
+    [
+      "BOE-A-2016-7337",
+      "title1",
+      "art-9",
+      "Artículo 9. Calificación de las pruebas."
+    ],
+    [
+      "BOE-A-2016-7337",
+      "title1",
+      "art-11",
+      "Artículo 11. Difusión de los resultados."
     ]
   ],
   "anualizado": [
@@ -46299,6 +46767,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Etiquetado de los zumos de frutas concentra"
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title6",
+      "art-23",
+      "Artículo 23. Publicación de las evaluaciones anuales y "
     ]
   ],
   "anticonceptivos": [
@@ -46459,6 +46933,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-8",
       "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-2016-7337",
+      "title1",
+      "art-7",
+      "Artículo 7. Organización de las pruebas."
+    ],
+    [
+      "BOE-A-2017-15367",
+      "title3",
+      "art-7",
+      "Artículo 7. Certificación de los niveles Intermedio y A"
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio",
+      "Artículo primero. Modificación del Código de Comercio."
     ]
   ],
   "anatomia": [
@@ -46503,6 +46995,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Profesionales del área sanitaria de formaci"
+    ],
+    [
+      "BOE-A-2007-2956",
+      "title2",
+      "art-6",
+      "Artículo 6. Asignaturas que constituyen el currículo."
     ]
   ],
   "anadira": [
@@ -47147,6 +47645,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "andorra": [
@@ -47773,6 +48277,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-137",
       "Artículo 137. Colaboradores externos de los mediadores "
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2022-12015",
+      "title4",
+      "art-14",
+      "Artículo 14. Diploma de área de capacitación específica"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title4",
+      "art-198",
+      "Artículo 198."
     ]
   ],
   "anotada": [
@@ -48053,6 +48575,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-50",
       "Artículo 50. Numeración de abonado."
+    ],
+    [
+      "BOE-A-1974-289",
+      "title1",
+      "art-9",
+      "Articulo 9."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio",
+      "Artículo primero. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del Texto Refundido de l"
     ]
   ],
   "andalucia": [
@@ -49005,6 +49545,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-6",
       "Artículo 6. Banco de datos."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title9",
+      "art-85",
+      "Artículo 85. Funcionamiento del Nodo SNSFarma."
     ]
   ],
   "anularse": [
@@ -49301,6 +49847,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-60",
       "Artículo 60. Inadmisibilidad de respuestas en las comun"
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title3",
+      "art-16",
+      "Artículo 16. Plazos de presentación."
     ]
   ],
   "anteiglesias": [
@@ -49315,6 +49867,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-24-bis",
       "Artículo 24 bis."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "anexionado": [
@@ -49787,6 +50345,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2007-1221",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales de las enseñanzas profe"
+    ],
+    [
+      "BOE-A-2007-2956",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales de las enseñanzas profe"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title10",
+      "art-69",
+      "Artículo 69. Ampliación de plazos para películas benefi"
     ]
   ],
   "anule": [
@@ -50481,6 +51057,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-8",
       "Artículo 8. Comité Ejecutivo del Fondo para la Promoció"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-83-bis",
+      "Artículo 83 bis. Planes de igualdad cooperativos."
     ]
   ],
   "anticipen": [
@@ -51977,6 +52559,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-98",
       "Artículo 98."
+    ],
+    [
+      "BOE-A-2015-5854",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de tráfico no permitido."
     ]
   ],
   "anclados": [
@@ -52213,6 +52801,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación del ámbito objetivo del Impues"
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title3",
+      "art-9",
+      "Artículo 9. Convocatorias."
     ]
   ],
   "anadiendo": [
@@ -52323,6 +52917,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-91",
       "Artículo 91."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-6",
+      "Artículo 6. Clases de cooperativas."
     ]
   ],
   "antieconomicos": [
@@ -52381,6 +52981,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-diez",
       "Artículo diez"
+    ],
+    [
+      "BOE-A-2007-1221",
+      "title5",
+      "art-16",
+      "Artículo 16. Contenido de las certificaciones académica"
+    ],
+    [
+      "BOE-A-2007-2956",
+      "title5",
+      "art-16",
+      "Artículo 16. Contenido de las certificaciones académica"
     ]
   ],
   "analiticos": [
@@ -52671,6 +53283,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-7",
       "Artículo 7. Funciones de la Agencia Estatal Comisión Es"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-41",
+      "Artículo 41. Autorización previa de lotes de fabricació"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-43",
+      "Artículo 43. Autorización previa de lotes de fabricació"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-83-bis",
+      "Artículo 83 bis. Planes de igualdad cooperativos."
     ]
   ],
   "analcoholica": [
@@ -53089,6 +53719,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title10",
       "art-122",
       "Artículo 122. Consideraciones generales de la autorizac"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-111",
+      "Artículo 111."
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title3",
+      "art-9",
+      "Artículo 9. Actos registrables."
     ]
   ],
   "antedicho": [
@@ -53207,6 +53849,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "articulo-cuarenta-y-seis",
       "Artículo cuarenta y seis"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-24",
+      "Artículo 24. Forma y contenido de la convocatoria."
     ]
   ],
   "anunciadores": [
@@ -53871,6 +54519,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-15",
       "Artículo 15. Contenido de la historia clínica de cada p"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title5",
+      "art-26",
+      "Artículo 26. Anestesia y analgesia durante el procedimi"
     ]
   ],
   "analizandolos": [
@@ -54857,6 +55523,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-15",
       "Artículo 15. Responsabilidad de la empresa frigorista."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-54",
+      "Artículo 54. etirada del mercado."
     ]
   ],
   "ancla": [
@@ -55165,6 +55837,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-25",
       "Artículo 25. Especialidades en el caso de servicios anó"
+    ],
+    [
+      "BOE-A-2016-7337",
+      "title1",
+      "art-5",
+      "Artículo 5. Cuestionarios de contexto."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title5",
+      "art-36",
+      "Artículo 36. Resúmenes no técnicos de los proyectos."
     ]
   ],
   "anglosajon": [
@@ -55573,6 +56257,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-21",
       "Artículo 21. Publicidad."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-45",
+      "Artículo 45. Capital social."
     ]
   ],
   "anulase": [
@@ -55595,6 +56285,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-10",
       "Artículo 10. Definiciones."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-137",
+      "Artículo 137."
     ]
   ],
   "anchoa": [
@@ -55651,6 +56347,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-31",
       "Artículo 31. Artes menores de parada."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title2",
+      "art-9",
+      "Artículo 9. Transporte de los animales."
     ]
   ],
   "antropologia": [
@@ -55809,6 +56511,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-189",
       "Artículo 189. El Registro de Aguas del Organismo de cue"
+    ],
+    [
+      "BOE-A-2010-9994",
+      "title2",
+      "art-5",
+      "Artículo 5. Aplicaciones particulares."
     ]
   ],
   "anverso": [
@@ -56207,6 +56915,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-9",
       "Artículo 9. Obras audiovisuales europeas objeto de la o"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "anuencia": [
@@ -56307,6 +57021,102 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Exclusiones."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title2",
+      "art-4",
+      "Artículo 4. Principio de reemplazo, reducción y refinam"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones generales de alojamiento y cuid"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title2",
+      "art-7",
+      "Artículo 7. Métodos de eutanasia."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos generales."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title4",
+      "art-22",
+      "Artículo 22. Animales capturados en la naturaleza."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title5",
+      "art-24",
+      "Artículo 24. Elección de los métodos."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title5",
+      "art-25",
+      "Artículo 25. Condiciones generales de los procedimiento"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title5",
+      "art-26",
+      "Artículo 26. Anestesia y analgesia durante el procedimi"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title5",
+      "art-27",
+      "Artículo 27. Clasificación de la severidad de los proce"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title5",
+      "art-28",
+      "Artículo 28. Fin del procedimiento."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title5",
+      "art-29",
+      "Artículo 29. Reutilización de animales en procedimiento"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title5",
+      "art-32",
+      "Artículo 32. Condiciones generales de los proyectos."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title5",
+      "art-34",
+      "Artículo 34. Evaluación de proyectos."
     ]
   ],
   "anfibios": [
@@ -56337,6 +57147,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-61",
       "Artículo 61. Animales de compañía procedentes de la Uni"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-91",
+      "Artículo 91."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-350",
+      "Artículo 350."
     ]
   ],
   "anime": [
@@ -56383,6 +57205,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-263",
+      "Artículo 263."
     ]
   ],
   "antiincrustante": [
@@ -56499,6 +57327,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-9",
       "Artículo 9. Derecho a la igualdad de trato y no discrim"
+    ],
+    [
+      "BOE-A-2016-7337",
+      "title1",
+      "art-3",
+      "Artículo 3. Realización material de las pruebas."
     ]
   ],
   "antorcha": [
@@ -57053,6 +57887,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-11",
       "Artículo 11. Prohibición de tratamientos y control de a"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "antibrucelares": [
@@ -57099,6 +57939,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-40",
       "Artículo 40. Sacrificio."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-150",
+      "Artículo 150."
     ]
   ],
   "antiencastramiento": [
@@ -57343,6 +58189,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-7",
       "Artículo 7. Acceso al banco de datos."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title9",
+      "art-85",
+      "Artículo 85. Funcionamiento del Nodo SNSFarma."
     ]
   ],
   "antisocial": [
@@ -57465,6 +58317,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-22",
       "Artículo 22. Cheque."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio",
+      "Artículo primero. Modificación del Código de Comercio."
     ]
   ],
   "anotantes": [
@@ -57659,6 +58517,186 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-31",
       "Artículo 31. Acogida de los solicitantes de protección "
+    ]
+  ],
+  "anticolerica": [
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "antitoxina": [
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "antivariolica": [
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "antilinfocitica": [
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "antipoliomelitica": [
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "anaplasmosis": [
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ]
+  ],
+  "antiepizooticas": [
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ]
+  ],
+  "antisarnicos": [
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-25",
+      "Artículo 25."
+    ]
+  ],
+  "anilinas": [
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-122",
+      "Artículo 122."
+    ]
+  ],
+  "antiseptica": [
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-160",
+      "Artículo 160."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-300",
+      "Artículo 300."
+    ]
+  ],
+  "antisepticas": [
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-174",
+      "Artículo 174."
+    ]
+  ],
+  "antigenico": [
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-236",
+      "Artículo 236."
+    ]
+  ],
+  "antibrucelar": [
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-266",
+      "Artículo 266."
+    ]
+  ],
+  "antirrabicas": [
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-347",
+      "Artículo 347."
+    ]
+  ],
+  "antirrabico": [
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-347",
+      "Artículo 347."
+    ]
+  ],
+  "analgesia": [
+    [
+      "BOE-A-2013-1337",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title5",
+      "art-26",
+      "Artículo 26. Anestesia y analgesia durante el procedimi"
+    ]
+  ],
+  "analgesicos": [
+    [
+      "BOE-A-2013-1337",
+      "title5",
+      "art-26",
+      "Artículo 26. Anestesia y analgesia durante el procedimi"
+    ]
+  ],
+  "analgesico": [
+    [
+      "BOE-A-2013-1337",
+      "title5",
+      "art-26",
+      "Artículo 26. Anestesia y analgesia durante el procedimi"
+    ]
+  ],
+  "angels": [
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-82",
+      "Artículo 82. Subvenciones de concesión directa a las en"
+    ]
+  ],
+  "antierupcion": [
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ]
+  ],
+  "anexaran": [
+    [
+      "BOE-A-2010-9994",
+      "title3",
+      "art-7",
+      "Artículo 7. Actas de ensayo."
     ]
   ]
 };

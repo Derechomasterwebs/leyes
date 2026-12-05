@@ -601,6 +601,36 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios de la investigación empírica apl"
+    ],
+    [
+      "BOE-A-1974-289",
+      "title1",
+      "art-15",
+      "Articulo 15. Igualdad de trato y no discriminación."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title2",
+      "art-17",
+      "Artículo 17. Modificación de la Ley 16/1983, de 24 de o"
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title2",
+      "art-18",
+      "Artículo 18. Modificación de la Ley 62/2003, de 30 de d"
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title3",
+      "art-4",
+      "Artículo 4. Finalidad y objetivos."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-17",
+      "Artículo 17. La Subdirección General de Información, Pr"
     ]
   ],
   "etiquetado": [
@@ -2375,6 +2405,36 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-15",
       "Artículo 15. Selección de operador llamada a llamada."
+    ],
+    [
+      "BOE-A-2006-12687",
+      "title4",
+      "art-10",
+      "Artículo 10. Implantación de los requisitos de obtenció"
+    ],
+    [
+      "BOE-A-2006-12687",
+      "title4",
+      "art-11",
+      "Artículo 11. Anticipación de los requisitos para realiz"
+    ],
+    [
+      "BOE-A-2006-12687",
+      "title5",
+      "art-15",
+      "Artículo 15. Enseñanzas mínimas e implantación."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title4",
+      "art-21",
+      "Artículo 21. Pruebas de la fase de oposición."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title7",
+      "art-58",
+      "Artículo 58. Sistema selectivo."
     ]
   ],
   "etiqueta": [
@@ -2869,6 +2929,36 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-3",
       "Artículo 3. Etiquetado de los zumos de frutas concentra"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-56",
+      "Artículo 56. Criterios que han de cumplir los medicamen"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-217",
+      "Artículo 217."
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title3",
+      "art-19",
+      "Artículo 19. Reglas y condiciones para la colocación de"
     ]
   ],
   "etapas": [
@@ -3633,6 +3723,42 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-128",
       "Artículo 128."
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title2",
+      "art-12",
+      "Artículo 12. Instrumentos."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title4",
+      "art-21",
+      "Artículo 21. Pruebas de la fase de oposición."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title7",
+      "art-61",
+      "Artículo 61. Prueba de la fase de oposición."
+    ],
+    [
+      "BOE-A-2009-17431",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2009-17431",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos."
+    ],
+    [
+      "BOE-A-2016-7337",
+      "title1",
+      "art-2",
+      "Artículo 2. Determinación de las características, diseñ"
     ]
   ],
   "etiquetada": [
@@ -4635,6 +4761,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-13",
       "Artículo 13. Obligaciones de los adjudicatarios."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title5",
+      "art-34",
+      "Artículo 34. Evaluación de proyectos."
     ]
   ],
   "etnologico": [
@@ -5137,6 +5269,24 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-12",
       "Artículo 12. Evaluación de los aspectos no clínicos."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-6",
+      "Artículo 6. Solicitud de autorización de comercializaci"
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title4",
+      "art-12",
+      "Artículo 12. Evaluación, incentivación y mejora de comp"
+    ],
+    [
+      "BOE-A-2016-7337",
+      "title2",
+      "art-12",
+      "Artículo 12. Objeto."
     ]
   ],
   "etiquetas": [
@@ -5583,6 +5733,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-199",
       "Artículo 199."
+    ],
+    [
+      "BOE-A-2009-18731",
+      "title5",
+      "art-20",
+      "Artículo 20. Fomento de la calidad de los servicios."
     ]
   ],
   "etico": [
@@ -6011,6 +6167,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios de actuación."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title5",
+      "art-33",
+      "Artículo 33. Solicitud y autorización de proyectos."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title6",
+      "art-39",
+      "Artículo 39. Composición."
     ]
   ],
   "etnicas": [
@@ -6555,6 +6723,30 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2021-11046",
+      "title1",
+      "art-7",
+      "Artículo 7. Proporcionalidad."
+    ],
+    [
+      "BOE-A-1974-289",
+      "title1",
+      "art-5",
+      "Articulo 5."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title6",
+      "art-37",
+      "Artículo 37. Creación de los órganos encargados del bie"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title6",
+      "art-38",
+      "Artículo 38. Funciones del OEBA."
     ]
   ],
   "etiquetados": [
@@ -6691,6 +6883,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-7",
       "Artículo 7. Motivos de persecución."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title2",
+      "art-18",
+      "Artículo 18. Modificación de la Ley 62/2003, de 30 de d"
     ]
   ],
   "etnicidad": [
@@ -6797,6 +6995,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "articulo-dieciseis",
       "Artículo dieciséis."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-356",
+      "Artículo 356."
     ]
   ],
   "etanol": [
@@ -6969,6 +7173,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2009-17431",
+      "title4",
+      "art-7",
+      "Artículo 7. Principios generales."
     ]
   ],
   "etarias": [
@@ -7053,6 +7263,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-11",
       "Artículo 11. Especificaciones técnicas de las emisiones"
+    ],
+    [
+      "BOE-A-2008-16387",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "etrs": [
@@ -7313,6 +7529,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-59",
       "Artículo 59. Condiciones generales de transporte."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones generales de alojamiento y cuid"
     ]
   ],
   "etologia": [
@@ -7383,6 +7605,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "articulo-veintiseis-normas-particulares-para-la-silicosis",
       "Artículo veintiséis. Normas particulares para la silico"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "etileno": [
@@ -7447,6 +7675,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos específicos de la autorización d"
     ]
   ],
   "etiologico": [
@@ -7455,6 +7689,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-14",
       "Artículo 14. Vacunación."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-132",
+      "Artículo 132."
     ]
   ],
   "etilometros": [
@@ -7543,6 +7783,30 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-24",
       "Artículo 24. Licencia Global de Proyecto de Transferenc"
+    ]
+  ],
+  "etirada": [
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-54",
+      "Artículo 54. etirada del mercado."
+    ]
+  ],
+  "etologicos": [
+    [
+      "BOE-A-2013-1337",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos adicionales para perros, gatos "
+    ]
+  ],
+  "etologica": [
+    [
+      "BOE-A-2013-1337",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos adicionales para perros, gatos "
     ]
   ]
 };

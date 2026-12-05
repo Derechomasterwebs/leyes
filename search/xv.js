@@ -109,6 +109,18 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title3",
       "art-38",
       "Artículo 38. Objeto y requisitos generales."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-315",
+      "Artículo 315."
+    ],
+    [
+      "BOE-A-2010-9994",
+      "title4",
+      "art-10",
+      "Artículo 10. Número de homologación."
     ]
   ],
   "xvi": [
@@ -201,6 +213,24 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-99",
+      "Artículo 99."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-236",
+      "Artículo 236."
     ]
   ],
   "xviii": [

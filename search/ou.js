@@ -64,5 +64,13 @@ window.BOE_SEARCH_SHARDS["ou"] = {
       "art-16",
       "Artículo 16. Capitalidad y circunscripción de los Regis"
     ]
+  ],
+  "out": [
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ]
   ]
 };

@@ -73,6 +73,12 @@ window.BOE_SEARCH_SHARDS["bd"] = {
       "title2",
       "art-6",
       "Artículo 6. Reducción del precio del Pase Interrail par"
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title4",
+      "art-30",
+      "Artículo 30. Modificación de la Ley 38/2003, de 17 de n"
     ]
   ],
   "bda": [

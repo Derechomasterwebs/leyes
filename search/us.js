@@ -1925,6 +1925,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación del artículo 32 de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title1",
+      "art-8",
+      "Artículo 8. Creación del organismo público ANECA."
     ]
   ],
   "uso": [
@@ -4911,6 +4923,30 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "articulo-veintidos",
       "Artículo veintidós."
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-4",
+      "Artículo 4. Amortización según la tabla de amortización"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-5",
+      "Artículo 5. Amortización según porcentaje constante."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-6",
+      "Artículo 6. Amortización según números dígitos."
     ]
   ],
   "usuario": [
@@ -5935,6 +5971,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-8",
       "Artículo 8. Principios relativos a la calidad de los da"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "usando": [
@@ -6593,6 +6635,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-363",
       "Artículo 363. Nombramiento de auditores para determinar"
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title1",
+      "art-10",
+      "Artículo 10. Extinción del Organismo «Obra Asistencial "
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title5",
+      "art-35",
+      "Artículo 35. Destino de las viviendas."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-96",
+      "Artículo 96. Cesión del uso y aprovechamiento de bienes"
     ]
   ],
   "usualmente": [
@@ -6695,6 +6755,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-62-quinquies",
       "Artículo 62 quinquies. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-1990-23337",
+      "title2",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "usuaria": [
@@ -7011,6 +7077,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "usufructuario": [
@@ -7753,6 +7825,30 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-40",
       "Artículo 40. Procedimiento de enajenación directa."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos específicos de la autorización d"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title3",
+      "art-35",
+      "Artículo 35. Garantía de correcta identificación: nombr"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-97",
+      "Artículo 97. Régimen económico."
     ]
   ],
   "usura": [
@@ -7887,6 +7983,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-76",
       "Artículo 76. Otras operaciones de endeudamiento."
+    ],
+    [
+      "BOE-A-2015-5854",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de tráfico no permitido."
+    ],
+    [
+      "BOE-A-2015-5854",
+      "title1",
+      "art-4",
+      "Artículo 4. Identificación de tráfico no permitido y tr"
+    ],
+    [
+      "BOE-A-2015-5854",
+      "title1",
+      "art-5",
+      "Artículo 5. Actuaciones ante el tráfico no permitido qu"
     ]
   ],
   "usara": [
@@ -7931,6 +8045,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-7",
       "Artículo 7. Señalización interior accesible."
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title3",
+      "art-13",
+      "Artículo 13. Evaluación de la conformidad."
     ]
   ],
   "usurarios": [
@@ -8155,6 +8275,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-198",
       "Artículo 198. Escritura de aumento de capital social."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title1",
+      "art-10",
+      "Artículo 10. Extinción del Organismo «Obra Asistencial "
     ]
   ],
   "usufructuarias": [
@@ -8201,6 +8327,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title19",
       "art-492",
       "Artículo 492."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title5",
+      "art-36",
+      "Artículo 36. Requisitos que han de acreditar los damnif"
     ]
   ],
   "usarlo": [

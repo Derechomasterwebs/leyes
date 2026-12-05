@@ -13,6 +13,12 @@ window.BOE_SEARCH_SHARDS["dv"] = {
       "title3",
       "art-18",
       "Artículo 18. Otras obligaciones del conductor."
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos y actividades subvencionables."
     ]
   ],
   "dvb": [

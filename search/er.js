@@ -2773,6 +2773,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title5",
       "art-24",
       "Artículo 24. Medidas en favor del sector primario."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title4",
+      "art-25",
+      "Artículo 25. Medidas de recuperación del potencial prod"
     ]
   ],
   "erradicar": [
@@ -2931,6 +2937,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-33",
       "Artículo 33. Promoción del derecho a la igualdad de tra"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-44-bis",
+      "Artículo 44 bis. La Comisión de Igualdad."
     ]
   ],
   "eran": [
@@ -3133,6 +3145,24 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title1",
+      "art-5",
+      "Artículo 5. Prórroga de los beneficios fiscales estable"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title5",
+      "art-35",
+      "Artículo 35. Prórroga del aplazamiento del pago de cuot"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title5",
+      "art-36",
+      "Artículo 36. Prórroga de las medidas extraordinarias de"
     ]
   ],
   "erario": [
@@ -3527,6 +3557,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-117",
       "Artículo 117."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-65",
+      "Artículo 65. Derecho de separación del socio."
     ]
   ],
   "erasmus": [
@@ -3553,6 +3589,30 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-34",
       "Artículo 34. Movilidad de la comunidad universitaria."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title3",
+      "art-4",
+      "Artículo 4. Finalidad y objetivos."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-14",
+      "Artículo 14. Funciones de la Dirección General."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-16",
+      "Artículo 16. La Subdirección General de Programas Europ"
     ]
   ],
   "erroneo": [
@@ -3761,6 +3821,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-7-bis",
       "Artículo 7 bis. Borrador de declaración."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-19",
+      "Articulo 19. Causas y procedimiento de denegación."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title7",
+      "art-68",
+      "Artículo 68. Causas de suspensión y revocación."
     ]
   ],
   "erupcion": [
@@ -3913,6 +3985,24 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title9",
       "art-50",
       "Artículo 50. Subvención para financiar prestaciones bás"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title5",
+      "art-36",
+      "Artículo 36. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title5",
+      "art-37",
+      "Artículo 37. Prórroga de las exenciones en la cotizació"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title5",
+      "art-38",
+      "Artículo 38. Prórroga de los expedientes de regulación "
     ]
   ],
   "erigidos": [
@@ -4159,6 +4249,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title5",
       "art-23",
       "Artículo 23. Normas sobre disponibilidad excepcional de"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title7",
+      "art-51",
+      "Artículo 51. Disponibilidad excepcional de derechos con"
     ]
   ],
   "eras": [

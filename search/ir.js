@@ -639,6 +639,72 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title3",
+      "art-34",
+      "Artículo 34. Obligación de declarar determinados excipi"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-109",
+      "Artículo 109."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title10",
+      "art-70",
+      "Artículo 70. Concesión directa de subvenciones para tit"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title10",
+      "art-71",
+      "Artículo 71. Concesión directa de subvenciones para tit"
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad de las ayudas."
+    ],
+    [
+      "BOE-A-2002-4099",
+      "title2",
+      "art-21",
+      "Artículo 21. Excepción a los procedimientos de evaluaci"
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title3",
+      "art-18",
+      "Artículo 18. Información sobre la utilización del apara"
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title3",
+      "art-16",
+      "Artículo 16. Reglas y condiciones para la colocación de"
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title7",
+      "art-37",
+      "Artículo 37. Excepción a los procedimientos de evaluaci"
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title7",
+      "art-40",
+      "Artículo 40. Excepción a los procedimientos de evaluaci"
+    ],
+    [
+      "BOE-A-2008-16387",
+      "title7",
+      "art-24",
+      "Artículo 24. Excepción a los procedimientos de evaluaci"
     ]
   ],
   "ira": [
@@ -1523,6 +1589,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title10",
       "art-290",
       "Artículo 290. Iniciativa del procedimiento de reforma e"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-52",
+      "Artículo 52. Procedimiento de registro simplificado par"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-57",
+      "Artículo 57. Procedimiento de registro simplificado esp"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-102",
+      "Artículo 102."
     ]
   ],
   "irregular": [
@@ -2233,6 +2317,36 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-4",
       "Artículo 4. Dirección General de la Guardia Civil."
+    ],
+    [
+      "BOE-A-2015-5854",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-5854",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de tráfico irregular con fines fra"
+    ],
+    [
+      "BOE-A-2015-5854",
+      "title1",
+      "art-4",
+      "Artículo 4. Identificación de tráfico no permitido y tr"
+    ],
+    [
+      "BOE-A-2015-5854",
+      "title1",
+      "art-6",
+      "Artículo 6. Actuaciones ante el tráfico no permitido qu"
+    ],
+    [
+      "BOE-A-2015-5854",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas y actuaciones por requerimiento de "
     ]
   ],
   "irrecurrible": [
@@ -2535,6 +2649,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-4",
       "Artículo 4. Dirección General de la Guardia Civil."
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-13",
+      "Artículo 13. Inspección, incumplimientos y reintegro."
     ]
   ],
   "irregularidades": [
@@ -3185,6 +3305,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title9",
       "art-209",
       "Artículo 209. Observancia de las disposiciones legales "
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio",
+      "Artículo primero. Modificación del Código de Comercio."
     ]
   ],
   "irrevocables": [
@@ -3755,6 +3881,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-8",
       "Artículo 8. Agua."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-174",
+      "Artículo 174."
     ]
   ],
   "irreparable": [
@@ -3879,6 +4011,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-60",
       "Artículo 60. Cómputo de plazos."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del Texto Refundido de l"
     ]
   ],
   "irroguen": [
@@ -3935,6 +4073,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-14",
       "Artículo 14. Contenido y características del derecho mo"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-347",
+      "Artículo 347."
     ]
   ],
   "irregularmente": [
@@ -4185,6 +4329,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio",
+      "Artículo primero. Modificación del Código de Comercio."
     ]
   ],
   "irrogarian": [
@@ -4551,6 +4701,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-68",
       "Artículo 68. Modificación de la Ley 21/2001, de 27 de d"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title5",
+      "art-36",
+      "Artículo 36. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title4",
+      "art-24",
+      "Artículo 24. Ayuda extraordinaria para compensar la pér"
     ]
   ],
   "irrogase": [
@@ -4585,6 +4747,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title17",
       "art-303",
       "Artículo 303. Ejecución provisional de sentencias dicta"
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio",
+      "Artículo primero. Modificación del Código de Comercio."
     ]
   ],
   "irrecuperable": [
@@ -4651,6 +4819,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-92",
       "Artículo 92."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-30",
+      "Artículo 30."
     ]
   ],
   "irun": [
@@ -4743,6 +4917,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-427",
       "Artículo 427."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-106",
+      "Artículo 106."
     ]
   ],
   "irnportacion": [
@@ -4759,6 +4939,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-297",
       "Artículo 297 (1)."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-214",
+      "Artículo 214."
     ]
   ],
   "irradiado": [
@@ -4955,6 +5141,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-8",
       "Artículo 8. Faltas muy graves."
+    ],
+    [
+      "BOE-A-1990-23337",
+      "title2",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "irrevocablemente": [
@@ -5081,6 +5273,46 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-117",
       "Artículo 117."
+    ]
+  ],
+  "irlandes": [
+    [
+      "BOE-A-2017-15367",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ]
+  ],
+  "irrepartible": [
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-55",
+      "Artículo 55. Fondo de reserva obligatorio."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-56",
+      "Artículo 56. Fondo de educación y promoción."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-57",
+      "Artículo 57. Ejercicio económico y determinación de res"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-58",
+      "Artículo 58. Aplicación de los excedentes."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-67",
+      "Artículo 67. Fusión especial."
     ]
   ]
 };

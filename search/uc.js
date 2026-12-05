@@ -379,6 +379,36 @@ window.BOE_SEARCH_SHARDS["uc"] = {
       "title6",
       "art-24",
       "Artículo 24. Composición del Comité del FIEM."
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title1",
+      "art-8",
+      "Artículo 8. Revisión cuatrienal del ámbito subjetivo de"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title2",
+      "art-19",
+      "Artículo 19. Modificación del Real Decreto-ley 5/2023, "
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title5",
+      "art-36",
+      "Artículo 36. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title5",
+      "art-39",
+      "Artículo 39. Prórroga de medidas laborales vinculadas c"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title4",
+      "art-27",
+      "Artículo 27. Línea de ayudas DANA/ICO-MAPA-SAECA destin"
     ]
   ],
   "ucranianas": [

@@ -6323,6 +6323,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title10",
       "art-121",
       "Artículo 121. Inmovilización de ficheros."
+    ],
+    [
+      "BOE-A-1974-289",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2007-22437",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad de la Ley."
+    ],
+    [
+      "BOE-A-2002-4099",
+      "title1",
+      "art-4",
+      "Artículo 4. Puesta en el mercado."
     ]
   ],
   "garantizara": [
@@ -10287,6 +10305,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-78",
       "Artículo 78. Convenio de adscripción."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title2",
+      "art-20",
+      "Artículo 20. Creación del Consejo Español de Drogodepen"
     ]
   ],
   "garantizando": [
@@ -12435,6 +12459,90 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-109",
+      "Artículo 109."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-153",
+      "Artículo 153."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title4",
+      "art-194",
+      "Artículo 194."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title4",
+      "art-195",
+      "Artículo 195."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title4",
+      "art-196",
+      "Artículo 196."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title4",
+      "art-199",
+      "Artículo 199."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-213",
+      "Artículo 213."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-260",
+      "Artículo 260."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-262",
+      "Artículo 262."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-270",
+      "Artículo 270."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-273",
+      "Artículo 273."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title4",
+      "art-24",
+      "Artículo 24. Ayuda extraordinaria para compensar la pér"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title4",
+      "art-25",
+      "Artículo 25. Medidas de recuperación del potencial prod"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-93",
+      "Artículo 93. Objeto y ámbito."
     ]
   ],
   "ganado": [
@@ -13927,6 +14035,96 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-24",
       "Artículo 24. Medidas en favor del sector primario."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-111",
+      "Artículo 111."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-118",
+      "Artículo 118."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-119",
+      "Artículo 119."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-126",
+      "Artículo 126."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-137",
+      "Artículo 137."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-155",
+      "Artículo 155."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-173",
+      "Artículo 173."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title4",
+      "art-196",
+      "Artículo 196."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-207",
+      "Artículo 207."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-212",
+      "Artículo 212."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-213",
+      "Artículo 213."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-225",
+      "Artículo 225."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-314",
+      "Artículo 314."
     ]
   ],
   "garanticen": [
@@ -15311,6 +15509,54 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-24",
       "Artículo 24. Medidas en favor del sector primario."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-64",
+      "Artículo 64."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-113",
+      "Artículo 113."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-126",
+      "Artículo 126."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-129",
+      "Artículo 129."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-130",
+      "Artículo 130."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-145",
+      "Artículo 145."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-153",
+      "Artículo 153."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title4",
+      "art-24",
+      "Artículo 24. Ayuda extraordinaria para compensar la pér"
     ]
   ],
   "garantiza": [
@@ -16851,6 +17097,42 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-94",
       "Artículo 94."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido de las convocatorias."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-83-bis",
+      "Artículo 83 bis. Planes de igualdad cooperativos."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title3",
+      "art-17",
+      "Artículo 17. Marcado CE."
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title3",
+      "art-17",
+      "Artículo 17. Reglas y condiciones para la colocación de"
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title3",
+      "art-16",
+      "Artículo 16. Reglas y condiciones para la colocación de"
+    ],
+    [
+      "BOE-A-2016-4443",
+      "title3",
+      "art-17",
+      "Artículo 17. Reglas y condiciones para la colocación de"
     ]
   ],
   "garantizado": [
@@ -17651,6 +17933,72 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-105",
       "Artículo 105."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2007-22437",
+      "title2",
+      "art-4",
+      "Artículo 4. Exigencia de autorización."
+    ],
+    [
+      "BOE-A-2002-4099",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-4099",
+      "title1",
+      "art-4",
+      "Artículo 4. Puesta en el mercado."
+    ],
+    [
+      "BOE-A-2002-4099",
+      "title1",
+      "art-5",
+      "Artículo 5. Vigilancia del mercado."
+    ],
+    [
+      "BOE-A-2002-4099",
+      "title1",
+      "art-6",
+      "Artículo 6. Libre circulación."
+    ],
+    [
+      "BOE-A-2002-4099",
+      "title1",
+      "art-8",
+      "Artículo 8. Presunción de conformidad."
+    ],
+    [
+      "BOE-A-2002-4099",
+      "title1",
+      "art-10",
+      "Artículo 10. Marcado."
+    ],
+    [
+      "BOE-A-2002-4099",
+      "title1",
+      "art-11",
+      "Artículo 11. Máquinas sujetas a límites de potencia acú"
+    ],
+    [
+      "BOE-A-2002-4099",
+      "title1",
+      "art-12",
+      "Artículo 12. Máquinas sujetas únicamente a marcado de e"
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title3",
+      "art-18",
+      "Artículo 18. Información sobre la utilización del apara"
     ]
   ],
   "galerias": [
@@ -17809,6 +18157,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-14-bis",
       "Artículo 14 bis. Precio del agua."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "ganaderia": [
@@ -20403,6 +20757,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-5",
       "Artículo 5. Derechos garantizados con el asilo y la pro"
+    ],
+    [
+      "BOE-A-2009-18731",
+      "title6",
+      "art-32",
+      "Artículo 32. Información sobre la honorabilidad del pre"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-66",
+      "Artículo 66. Derecho de oposición de los acreedores."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-74",
+      "Artículo 74. Balance final."
     ]
   ],
   "gas": [
@@ -21769,6 +22141,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-27",
       "Artículo 27. Vigencia y ejecución de garantías."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-36",
+      "Artículo 36. Funcionamiento."
     ]
   ],
   "garante": [
@@ -22107,6 +22485,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-121",
       "Artículo 121."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-15",
+      "Artículo 15. La Secretaría General."
     ]
   ],
   "garantes": [
@@ -22211,6 +22595,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General de Patrimonio Cultural y "
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-9",
+      "Artículo 9. Cobertura del riesgo de crédito."
     ]
   ],
   "gaciones": [
@@ -24349,6 +24739,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-118",
       "Artículo 118. Participación de las Comunidades Autónoma"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title1",
+      "art-7",
+      "Artículo 7. Actualización de entregas a cuenta de comun"
     ]
   ],
   "gallego": [
@@ -24459,6 +24855,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title26",
       "art-11-12",
       "Artículo 11. Asignación y reserva de recursos."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-106",
+      "Artículo 106."
     ]
   ],
   "gallega": [
@@ -24633,6 +25035,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-106",
+      "Artículo 106."
     ]
   ],
   "galleguidad": [
@@ -24709,6 +25117,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title4",
+      "art-21",
+      "Artículo 21. Pruebas de la fase de oposición."
     ]
   ],
   "garantista": [
@@ -25081,6 +25495,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-7",
       "Artículo 7. Señalización interior accesible."
+    ],
+    [
+      "BOE-A-2009-18731",
+      "title2",
+      "art-11",
+      "Artículo 11. Requisitos de aplicación excepcional sujet"
     ]
   ],
   "gananciales": [
@@ -25445,6 +25865,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de patrimonio cultural inmaterial."
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos y actividades subvencionables."
     ]
   ],
   "ganados": [
@@ -25621,6 +26047,192 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-32",
       "Artículo 32. Suspensión de cuentas de juego por autoexc"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-39",
+      "Artículo 39."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-64",
+      "Artículo 64."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-79",
+      "Artículo 79."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-82",
+      "Artículo 82."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-83",
+      "Artículo 83."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-97",
+      "Artículo 97."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-99",
+      "Artículo 99."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-100",
+      "Artículo 100."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-101",
+      "Artículo 101."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-103",
+      "Artículo 103."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-110",
+      "Artículo 110."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-119",
+      "Artículo 119."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-136",
+      "Artículo 136."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-145",
+      "Artículo 145."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-169",
+      "Artículo 169."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-173",
+      "Artículo 173."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-206",
+      "Artículo 206."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-209",
+      "Artículo 209."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-210",
+      "Artículo 210."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-212",
+      "Artículo 212."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-217",
+      "Artículo 217."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-220",
+      "Artículo 220."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-221",
+      "Artículo 221."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-321",
+      "Artículo 321."
     ]
   ],
   "garantizarlo": [
@@ -27337,6 +27949,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-42",
       "Artículo 42. Prohibiciones."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos adicionales para perros, gatos "
     ]
   ],
   "gardunas": [
@@ -27369,6 +27987,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-14",
       "Artículo 14. Sistemas diseñados para su empleo en fondo"
+    ],
+    [
+      "BOE-A-2007-1221",
+      "title1",
+      "art-4",
+      "Artículo 4. Especialidades de las enseñanzas profesiona"
+    ],
+    [
+      "BOE-A-2007-1221",
+      "title2",
+      "art-6",
+      "Artículo 6. Asignaturas que constituyen el currículo."
     ]
   ],
   "gadus": [
@@ -28113,6 +28743,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-38",
       "Artículo 38. Distribución y dispensación de medicamento"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-91",
+      "Artículo 91."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-152",
+      "Artículo 152."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-347",
+      "Artículo 347."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos adicionales para perros, gatos "
     ]
   ],
   "gala": [
@@ -28505,6 +29159,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-51",
       "Artículo 51. Medicamentos de plantas medicinales."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ganar": [
@@ -28539,6 +29199,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-22",
       "Artículo 22. Tipos de certámenes de ganado selecto."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-129",
+      "Artículo 129."
     ]
   ],
   "galgas": [
@@ -28677,6 +29361,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "galisancho": [
@@ -28741,6 +29431,60 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-27-bis",
       "Artículo 27 bis. Deducción por inversiones en territori"
+    ]
+  ],
+  "gastrointestinal": [
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ]
+  ],
+  "gangrenosa": [
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ]
+  ],
+  "gangrenoso": [
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ]
+  ],
+  "gallineros": [
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-379",
+      "Artículo 379."
+    ]
+  ],
+  "gaita": [
+    [
+      "BOE-A-2007-1221",
+      "title1",
+      "art-4",
+      "Artículo 4. Especialidades de las enseñanzas profesiona"
+    ],
+    [
+      "BOE-A-2007-1221",
+      "title2",
+      "art-6",
+      "Artículo 6. Asignaturas que constituyen el currículo."
+    ]
+  ],
+  "galgos": [
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-82",
+      "Artículo 82. Subvenciones de concesión directa a las en"
     ]
   ]
 };

@@ -3015,6 +3015,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title10",
       "art-212",
       "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-10",
+      "Artículo 10. Procedimiento de concesión del Bono Cultur"
+    ],
+    [
+      "BOE-A-2007-22437",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ayuntamiento": [
@@ -4087,6 +4099,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title6",
       "art-194",
       "Artículo 194. Escalas."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title3",
+      "art-8",
+      "Artículo 8. Reglas adicionales sobre composición y func"
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title3",
+      "art-15",
+      "Artículo 15. Composición."
     ]
   ],
   "ayudarse": [
@@ -4203,6 +4227,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-110",
       "Artículo 110. Sistema de alertas y controles preliminar"
+    ],
+    [
+      "BOE-A-2007-5441",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y naturaleza."
     ]
   ],
   "ayude": [
@@ -4247,6 +4277,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title5",
       "art-24",
       "Artículo 24. Medidas en favor del sector primario."
+    ],
+    [
+      "BOE-A-2009-17431",
+      "title4",
+      "art-7",
+      "Artículo 7. Principios generales."
     ]
   ],
   "ayudara": [

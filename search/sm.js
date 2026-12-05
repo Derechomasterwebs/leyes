@@ -589,6 +589,12 @@ window.BOE_SEARCH_SHARDS["sm"] = {
       "title1",
       "art-1",
       "Artículo 1. Integración del Servicio Militar de Constru"
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title1",
+      "art-1",
+      "Artículo 1. Integración del Servicio Militar de Constru"
     ]
   ]
 };

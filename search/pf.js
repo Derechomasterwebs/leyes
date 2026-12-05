@@ -21,6 +21,12 @@ window.BOE_SEARCH_SHARDS["pf"] = {
       "title4",
       "art-120",
       "Artículo 120. Regla para determinar la participación en"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title1",
+      "art-8",
+      "Artículo 8. Revisión cuatrienal del ámbito subjetivo de"
     ]
   ],
   "pfanuali": [
@@ -69,6 +75,22 @@ window.BOE_SEARCH_SHARDS["pf"] = {
       "title3",
       "art-24",
       "Artículo 24. Fondo de Cooperación."
+    ]
+  ],
+  "pfc2024m": [
+    [
+      "BOE-A-2024-12944",
+      "title1",
+      "art-8",
+      "Artículo 8. Revisión cuatrienal del ámbito subjetivo de"
+    ]
+  ],
+  "pfc2023m": [
+    [
+      "BOE-A-2024-12944",
+      "title1",
+      "art-8",
+      "Artículo 8. Revisión cuatrienal del ámbito subjetivo de"
     ]
   ]
 };

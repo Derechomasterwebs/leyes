@@ -4133,6 +4133,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title9",
       "art-281",
       "Artículo 281. Funciones de la Comisión Electoral Centra"
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title3",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 10/1990, de 15 de o"
     ]
   ],
   "cesion": [
@@ -10033,6 +10039,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-30",
       "Artículo 30. Adjudicación."
+    ],
+    [
+      "BOE-A-2009-18731",
+      "title5",
+      "art-26",
+      "Artículo 26. Acciones de cesación."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-84",
+      "Artículo 84. Suspensión y excedencias."
     ]
   ],
   "certificado": [
@@ -12301,6 +12319,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-29",
       "Artículo 29. Sistema Coordinado de Intercambio Rápido d"
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 47/2003, de 26 de n"
     ]
   ],
   "cerdas": [
@@ -12439,6 +12469,72 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-9",
       "Artículo 9. Traslado de animales entre explotaciones de"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-169",
+      "Artículo 169."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-239",
+      "Artículo 239."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-242",
+      "Artículo 242."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-244",
+      "Artículo 244."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-245",
+      "Artículo 245."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-329",
+      "Artículo 329."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-330",
+      "Artículo 330."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-347",
+      "Artículo 347."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-352",
+      "Artículo 352."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-384",
+      "Artículo 384."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-385",
+      "Artículo 385."
     ]
   ],
   "certificacion": [
@@ -13517,6 +13613,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-44",
       "Artículo 44. Ecorrégimen de Agroecología: espacios de b"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title1",
+      "art-1",
+      "Artículo 1. Tipo impositivo aplicable temporalmente del"
     ]
   ],
   "cebo": [
@@ -13645,6 +13747,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-90",
       "Artículo 90. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-384",
+      "Artículo 384."
     ]
   ],
   "censo": [
@@ -16713,6 +16821,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title3",
+      "art-16",
+      "Artículo 16. Plazos de presentación."
     ]
   ],
   "certificar": [
@@ -17141,6 +17255,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-9",
       "Artículo 9. Competencias."
+    ],
+    [
+      "BOE-A-2017-15367",
+      "title3",
+      "art-7",
+      "Artículo 7. Certificación de los niveles Intermedio y A"
+    ],
+    [
+      "BOE-A-2002-4099",
+      "title1",
+      "art-7",
+      "Artículo 7. Declaración CE de conformidad."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title3",
+      "art-15",
+      "Artículo 15. Aprobación europea de materiales."
+    ],
+    [
+      "BOE-A-2008-16387",
+      "title4",
+      "art-12",
+      "Artículo 12. Procedimientos de evaluación de la conform"
     ]
   ],
   "celebradas": [
@@ -17323,6 +17461,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-46",
       "Artículo 46. Deducciones por inversiones."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-30",
+      "Artículo 30. Asamblea General de Delegados."
     ]
   ],
   "cedidas": [
@@ -17547,6 +17691,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-24",
       "Artículo 24. Base imponible."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title2",
+      "art-2",
+      "Artículo 2. Flexibilización de los contratos de suminis"
     ]
   ],
   "celebrar": [
@@ -19225,6 +19375,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-176",
       "Artículo 176."
+    ],
+    [
+      "BOE-A-2004-21914",
+      "title3",
+      "art-9",
+      "Artículo 9. Competencias del Consejo de Administración."
+    ],
+    [
+      "BOE-A-2004-21914",
+      "title3",
+      "art-16",
+      "Artículo 16. El Presidente."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-60",
+      "Artículo 60."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-214",
+      "Artículo 214."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-21",
+      "Artículo 21. Régimen de funcionamiento del Consejo Inte"
     ]
   ],
   "celebrado": [
@@ -21493,6 +21673,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "articulo-dieciocho",
       "Artículo dieciocho."
+    ],
+    [
+      "BOE-A-1974-289",
+      "title1",
+      "art-9",
+      "Articulo 9."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-24-bis",
+      "Artículo 24 bis. Lugar de celebración de la Asamblea."
     ]
   ],
   "cedida": [
@@ -21663,6 +21855,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title9",
       "art-148",
       "Artículo 148. Acuerdos de cesión de redes de agentes de"
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title4",
+      "art-30",
+      "Artículo 30. Modificación de la Ley 38/2003, de 17 de n"
     ]
   ],
   "celeridad": [
@@ -22037,6 +22235,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title3",
+      "art-25",
+      "Artículo 25. Modificación de la Ley 30/1992, de 26 de n"
     ]
   ],
   "cesionaria": [
@@ -22923,6 +23127,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-197",
       "Artículo 197."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-96",
+      "Artículo 96. Cesión del uso y aprovechamiento de bienes"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-97",
+      "Artículo 97. Régimen económico."
     ]
   ],
   "cederlos": [
@@ -22961,6 +23177,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-5",
       "Artículo 5. Conciertos de colaboración en la gestión re"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-96",
+      "Artículo 96. Cesión del uso y aprovechamiento de bienes"
     ]
   ],
   "cesionario": [
@@ -23907,6 +24129,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-noveno-grupos-de-trabajo",
       "Artículo noveno. Grupos de Trabajo."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-24-bis",
+      "Artículo 24 bis. Lugar de celebración de la Asamblea."
     ]
   ],
   "cesar": [
@@ -24641,6 +24869,54 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-diecinueve",
       "Artículo diecinueve"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title6",
+      "art-64",
+      "Artículo 64. Procedimiento de notificación para las mod"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title7",
+      "art-70",
+      "Artículo 70. Procedimiento de suspensión y revocación a"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title5",
+      "art-36",
+      "Artículo 36. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2022-12015",
+      "title4",
+      "art-9",
+      "Artículo 9. Comités de área de capacitación específica."
+    ],
+    [
+      "BOE-A-2007-5441",
+      "title1",
+      "art-4",
+      "Artículo 4. Funcionamiento."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title7",
+      "art-51",
+      "Artículo 51. Disponibilidad excepcional de derechos con"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-84",
+      "Artículo 84. Suspensión y excedencias."
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title1",
+      "art-5",
+      "Artículo 5. Libre circulación de los equipos."
     ]
   ],
   "ceses": [
@@ -24823,6 +25099,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-45",
       "Artículo 45. Procedimientos para el cese y la revocació"
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title3",
+      "art-8",
+      "Artículo 8. Funciones."
     ]
   ],
   "cerradas": [
@@ -26515,6 +26797,42 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-198",
       "Artículo 198."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-160",
+      "Artículo 160."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-229",
+      "Artículo 229."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-240",
+      "Artículo 240."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-339",
+      "Artículo 339."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cesados": [
@@ -27587,6 +27905,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-26",
       "Artículo 26. Garantías de transparencia y conflicto de "
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title8",
+      "art-71-bis",
+      "Artículo 71 bis. Grupo de coordinación."
     ]
   ],
   "cedentes": [
@@ -27697,6 +28021,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-25",
       "Artículo 25. Incentivos a la inversión."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-26",
+      "Artículo 26. Derecho de voto."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-95",
+      "Artículo 95. Régimen de los socios."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-96",
+      "Artículo 96. Cesión del uso y aprovechamiento de bienes"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-97",
+      "Artículo 97. Régimen económico."
     ]
   ],
   "cesionarias": [
@@ -28133,6 +28481,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-21",
       "Artículo 21. Canon arrendaticio de uso."
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "celebra": [
@@ -28261,6 +28615,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-29",
+      "Artículo 29. Acta de la Asamblea."
     ]
   ],
   "celebrarlo": [
@@ -28741,6 +29101,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-116",
       "Artículo 116. Moción de censura."
+    ],
+    [
+      "BOE-A-1981-12774",
+      "title3",
+      "articulo-veintiuno",
+      "Artículo veintiuno."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-28",
+      "Artículo 28. Adopción de acuerdos."
     ]
   ],
   "cesara": [
@@ -29283,6 +29655,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-59",
       "Artículo 59. Destinos."
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title2",
+      "art-17",
+      "Artículo 17. Confidencialidad."
+    ],
+    [
+      "BOE-A-1990-23337",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-9",
+      "Artículo 9. Sociedad cooperativa en constitución."
     ]
   ],
   "cesante": [
@@ -29549,6 +29939,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-16",
       "Artículo 16. Adjuntía a la Presidencia de la Agencia Es"
+    ],
+    [
+      "BOE-A-2009-18731",
+      "title2",
+      "art-8",
+      "Artículo 8. Limitación del número de autorizaciones."
+    ],
+    [
+      "BOE-A-2007-5441",
+      "title1",
+      "art-4",
+      "Artículo 4. Funcionamiento."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-96",
+      "Artículo 96. Cesión del uso y aprovechamiento de bienes"
     ]
   ],
   "cesa": [
@@ -29785,6 +30193,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-18",
       "Artículo 18. Determinación de la base imponible."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-97",
+      "Artículo 97. Régimen económico."
     ]
   ],
   "cedido": [
@@ -30303,6 +30717,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-179",
       "Artículo 179."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-96",
+      "Artículo 96. Cesión del uso y aprovechamiento de bienes"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-97",
+      "Artículo 97. Régimen económico."
     ]
   ],
   "cede": [
@@ -32191,6 +32617,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-28",
       "Artículo 28. Licencia General para Transferencias Intra"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title1",
+      "art-1",
+      "Artículo 1. Tipo impositivo aplicable temporalmente del"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-16-bis",
+      "Artículo 16 bis. Derechos de información y participació"
     ]
   ],
   "celebrando": [
@@ -32315,6 +32753,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-112",
       "Artículo 112. Contenido de la certificación."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-12",
+      "Artículo 12. Solicitudes de autorización de medicamento"
     ]
   ],
   "centralizados": [
@@ -33041,6 +33485,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-7",
       "Artículo 7. Acceso al banco de datos."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-94",
+      "Artículo 94. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-95",
+      "Artículo 95. Régimen de los socios."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-96",
+      "Artículo 96. Cesión del uso y aprovechamiento de bienes"
     ]
   ],
   "cesiones": [
@@ -33679,6 +34141,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-12",
       "Artículo 12. Hecho imponible."
+    ],
+    [
+      "BOE-A-2007-22437",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "centralizar": [
@@ -33917,6 +34385,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-2",
       "Artículo 2. Objeto del Registro Mercantil."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 47/2003, de 26 de n"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title4",
+      "art-30",
+      "Artículo 30. Medidas para facilitar el apoyo logístico "
     ]
   ],
   "celebro": [
@@ -34325,6 +34805,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-38",
       "Artículo 38. Límite y clase de la autorización."
+    ],
+    [
+      "BOE-A-1981-12774",
+      "title3",
+      "articulo-veinticuatro",
+      "Artículo veinticuatro."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-61",
+      "Artículo 61. Excepciones a la obligación de retener y d"
     ]
   ],
   "cedula": [
@@ -35069,6 +35561,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-9-bis",
       "Artículo 9 bis. Limitaciones a los usos en la zona de f"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title4",
+      "art-25",
+      "Artículo 25. Medidas de recuperación del potencial prod"
     ]
   ],
   "cerveza": [
@@ -35395,6 +35893,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-106",
       "Artículo 106. Tipos impositivos de los Impuestos Especi"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title1",
+      "art-7",
+      "Artículo 7. Actualización de entregas a cuenta de comun"
     ]
   ],
   "ceremonias": [
@@ -35561,6 +36065,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-157",
+      "Artículo 157."
     ]
   ],
   "centralicen": [
@@ -36013,6 +36529,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-56",
       "Artículo 56. Convenios urbanísticos y patrimoniales."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-39",
+      "Artículo 39. Inicio del procedimiento."
     ]
   ],
   "cedan": [
@@ -36105,6 +36627,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-43",
       "Artículo 43. Soluciones técnicas y administrativas."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-95",
+      "Artículo 95. Régimen de los socios."
     ]
   ],
   "cero": [
@@ -36911,6 +37439,48 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-14",
       "Artículo 14. Límites a los importes destinados a la rea"
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title4",
+      "art-21",
+      "Artículo 21. Pruebas de la fase de oposición."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title4",
+      "art-22",
+      "Artículo 22. Calificaciones."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title5",
+      "art-36",
+      "Artículo 36. Sistema selectivo."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title5",
+      "art-51",
+      "Artículo 51. Sistema selectivo."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title7",
+      "art-61",
+      "Artículo 61. Prueba de la fase de oposición."
+    ],
+    [
+      "BOE-A-2016-7337",
+      "title1",
+      "art-9",
+      "Artículo 9. Calificación de las pruebas."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-61",
+      "Artículo 61. Excepciones a la obligación de retener y d"
     ]
   ],
   "ceramica": [
@@ -36937,6 +37507,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-8",
       "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title9",
+      "art-67",
+      "Artículo 67. Medidas en materia de enseñanzas artística"
     ]
   ],
   "certifiquen": [
@@ -37271,6 +37847,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-16",
       "Artículo 16. Otorgamiento de licencias generales."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-6",
+      "Artículo 6. Solicitud de autorización de comercializaci"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title5",
+      "art-34",
+      "Artículo 34. Obligaciones de SEPES y régimen de justifi"
     ]
   ],
   "centesima": [
@@ -37369,6 +37957,42 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-22",
       "Artículo 22. Título de Bachiller."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-56",
+      "Artículo 56. Criterios que han de cumplir los medicamen"
+    ],
+    [
+      "BOE-A-2007-1221",
+      "title4",
+      "art-11",
+      "Artículo 11. Evaluación."
+    ],
+    [
+      "BOE-A-2007-2956",
+      "title4",
+      "art-11",
+      "Artículo 11. Evaluación."
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-10",
+      "Artículo 10. Procedimiento de concesión del Bono Cultur"
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-15",
+      "Artículo 15. Protección de datos de carácter personal y"
     ]
   ],
   "celebraran": [
@@ -37575,6 +38199,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-9",
       "Artículo 9. Funcionamiento del Pleno, de la Comisión Pe"
+    ],
+    [
+      "BOE-A-2016-7337",
+      "title1",
+      "art-6",
+      "Artículo 6. Convocatorias y calendario escolar."
     ]
   ],
   "censal": [
@@ -39311,6 +39941,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-38",
       "Artículo 38. Declaraciones censales."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-57",
+      "Artículo 57.Índice de entidades."
     ]
   ],
   "centrarse": [
@@ -39465,6 +40101,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "cesan": [
@@ -40525,6 +41167,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-372",
+      "Artículo 372."
     ]
   ],
   "cervezas": [
@@ -41067,6 +41715,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-6",
       "Artículo 6. Tecnologías objeto de la evaluación."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos específicos de la autorización d"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-45",
+      "Artículo 45. Recomendaciones de uso."
     ]
   ],
   "celestes": [
@@ -41561,6 +42221,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-29",
       "Artículo 29. Devengo."
+    ],
+    [
+      "BOE-A-2010-9994",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-63",
+      "Artículo 63. Calificación de los activos financieros y "
     ]
   ],
   "certificat": [
@@ -41667,6 +42339,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-81",
+      "Artículo 81."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-80",
+      "Artículo 80. Subvención para financiar prestaciones bás"
     ]
   ],
   "certificable": [
@@ -41748,6 +42432,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
     ],
     [
       "BOE-A-2011-14252",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-16387",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -42409,6 +43099,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-57",
+      "Artículo 57. Procedimiento de registro simplificado esp"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-58",
+      "Artículo 58. Etiquetado de los medicamentos homeopático"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title6",
+      "art-66",
+      "Artículo 66. Modificaciones especiales."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-236",
+      "Artículo 236."
     ]
   ],
   "centra": [
@@ -42851,6 +43571,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-4",
       "Artículo 4. Partes de los productos de la pesca."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "celulas": [
@@ -42925,6 +43651,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Disposiciones específicas sobre etiquetado,"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación y exclusiones."
     ]
   ],
   "ceguera": [
@@ -43147,6 +43885,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "articulo-treinta-y-siete",
       "Artículo treinta y siete."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-322",
+      "Artículo 322."
     ]
   ],
   "cestas": [
@@ -43337,6 +44081,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Condiciones de cría en las explotaciones de"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-328",
+      "Artículo 328."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-384",
+      "Artículo 384."
     ]
   ],
   "cerciorado": [
@@ -43430,6 +44186,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
     ],
     [
       "BOE-A-2011-14252",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-16387",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -43611,6 +44373,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-23",
       "Artículo 23. Requisitos."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-59",
+      "Artículo 59."
     ]
   ],
   "cebados": [
@@ -43651,6 +44419,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-65",
       "Artículo 65. Instalación de fábricas."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-351",
+      "Artículo 351."
     ]
   ],
   "cepario": [
@@ -44009,6 +44783,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "cenira": [
@@ -44083,6 +44863,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-9-2",
       "Artículo 9. La Asamblea General."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-74",
+      "Artículo 74. Balance final."
     ]
   ],
   "cesase": [
@@ -44113,6 +44899,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title23",
       "art-612",
       "Artículo 612."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-159",
+      "Artículo 159."
     ]
   ],
   "centigramos": [
@@ -44627,6 +45419,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza jurídica y adscripción."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title1",
+      "art-2",
+      "Artículo 2. Integración en el Instituto Nacional de Téc"
     ]
   ],
   "cerraduras": [
@@ -44805,6 +45603,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-87",
       "Artículo 87. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-169",
+      "Artículo 169."
     ]
   ],
   "cepa": [
@@ -44819,6 +45623,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-22",
       "Artículo 22. Movimiento y reposición."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-57",
+      "Artículo 57. Procedimiento de registro simplificado esp"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-58",
+      "Artículo 58. Etiquetado de los medicamentos homeopático"
     ]
   ],
   "cercioraran": [
@@ -44979,6 +45795,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-9",
       "Artículo 9. Registro Público de Concesiones."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-94",
+      "Artículo 94. Objeto y ámbito."
     ]
   ],
   "centrar": [
@@ -45551,6 +46373,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2007-5441",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
     ]
   ],
   "cepco": [
@@ -45653,6 +46481,66 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-8-ter",
       "Artículo 8 ter. Dirección General de Protección Civil y"
+    ]
+  ],
+  "cenurosis": [
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ]
+  ],
+  "ceulaj": [
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-19",
+      "Artículo 19. Composición del Consejo Interterritorial d"
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-22",
+      "Artículo 22. El Centro Eurolatinoamericano de Juventud."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title8",
+      "art-29",
+      "Artículo 29. Personal directivo."
+    ]
+  ],
+  "centralice": [
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-3",
+      "Artículo 3. Domicilio."
+    ]
+  ],
+  "censurados": [
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-39",
+      "Artículo 39. Informe de las cuentas anuales."
+    ]
+  ],
+  "cetareas": [
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-99",
+      "Artículo 99. Objeto y ámbito."
+    ]
+  ],
+  "cepe": [
+    [
+      "BOE-A-2010-9994",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

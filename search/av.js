@@ -1097,6 +1097,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-43",
       "Artículo 43. Forma de constitución de las garantías."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title4",
+      "art-28",
+      "Artículo 28. Subvenciones destinadas a la obtención de "
     ]
   ],
   "aval": [
@@ -2379,6 +2385,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-46",
       "Artículo 46. Régimen general de protección."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación y exclusiones."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title3",
+      "art-24",
+      "Artículo 24. Modificación de la Ley 11/2007, de 22 de j"
     ]
   ],
   "aviso": [
@@ -3131,6 +3149,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-199",
       "Artículo 199."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title7",
+      "art-40",
+      "Artículo 40. Inspecciones o controles."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-83",
+      "Artículo 83. Jornada, descanso semanal, fiestas, vacaci"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title2",
+      "art-116",
+      "Artículo 116. Descalificación de cooperativas."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title3",
+      "art-14",
+      "Artículo 14. Evaluación de la conformidad."
     ]
   ],
   "avalen": [
@@ -3151,6 +3193,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-74",
       "Artículo 74."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title4",
+      "art-22",
+      "Artículo 22. Filiales y subcontratación."
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title4",
+      "art-24",
+      "Artículo 24. Filiales y subcontratación de organismos n"
     ]
   ],
   "avocacion": [
@@ -3517,6 +3571,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-25",
       "Artículo 25. Colaboración público-privada y fondo de vi"
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title5",
+      "art-15",
+      "Artículo 15. La responsabilidad progresiva del resident"
     ]
   ],
   "avaladas": [
@@ -3615,6 +3675,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-30-bis",
       "Artículo 30 bis. Novación de las operaciones de financi"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-6",
+      "Artículo 6. Solicitud de autorización de comercializaci"
     ]
   ],
   "avalar": [
@@ -4385,6 +4451,54 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-17",
       "Artículo 17. Actualización y revisión de las evaluacion"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title3",
+      "art-34",
+      "Artículo 34. Obligación de declarar determinados excipi"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title6",
+      "art-63-ter",
+      "Artículo 63 ter. Obligaciones de comunicación de las mo"
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title6",
+      "art-17",
+      "Artículo 17. La evaluación formativa."
+    ],
+    [
+      "BOE-A-2021-11046",
+      "title1",
+      "art-7",
+      "Artículo 7. Proporcionalidad."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title6",
+      "art-38",
+      "Artículo 38. Funciones del OEBA."
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de los importadores."
     ]
   ],
   "averias": [
@@ -4725,6 +4839,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-107",
       "Artículo 107. Tasas y Tributos Parafiscales."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-83",
+      "Artículo 83."
     ]
   ],
   "avion": [
@@ -4811,6 +4931,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-20",
       "Artículo 20. Tasa por prestación de servicios y realiza"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-56",
+      "Artículo 56."
     ]
   ],
   "aviacion": [
@@ -5563,6 +5689,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-107",
       "Artículo 107. Tasas y Tributos Parafiscales."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "avanzado": [
@@ -5775,6 +5913,66 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-153",
+      "Artículo 153."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-330",
+      "Artículo 330."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-390",
+      "Artículo 390."
+    ],
+    [
+      "BOE-A-2006-12687",
+      "title8",
+      "art-24",
+      "Artículo 24. Implantación de las enseñanzas de idiomas."
+    ],
+    [
+      "BOE-A-2017-15367",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-15367",
+      "title1",
+      "art-2",
+      "Artículo 2. Acceso a las Enseñanzas de idiomas."
+    ],
+    [
+      "BOE-A-2017-15367",
+      "title3",
+      "art-5",
+      "Artículo 5. Currículo de los niveles Intermedio y Avanz"
+    ],
+    [
+      "BOE-A-2017-15367",
+      "title3",
+      "art-6",
+      "Artículo 6. Ordenación de los niveles Intermedio y Avan"
+    ],
+    [
+      "BOE-A-2017-15367",
+      "title3",
+      "art-7",
+      "Artículo 7. Certificación de los niveles Intermedio y A"
+    ],
+    [
+      "BOE-A-2017-15367",
+      "title4",
+      "art-8",
+      "Artículo 8. Documentos de evaluación."
     ]
   ],
   "avanzar": [
@@ -6815,6 +7013,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-13",
       "Artículo 13. Presidencia."
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "avanzados": [
@@ -7957,6 +8161,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-59",
       "Artículo 59."
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title6",
+      "art-23",
+      "Artículo 23. Publicación de las evaluaciones anuales y "
     ]
   ],
   "avisado": [
@@ -8273,6 +8483,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-197",
       "Artículo 197."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "avanzaran": [
@@ -8739,6 +8961,96 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-74",
+      "Artículo 74."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-92",
+      "Artículo 92."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-103",
+      "Artículo 103."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-117",
+      "Artículo 117."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-169",
+      "Artículo 169."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-240",
+      "Artículo 240."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-272",
+      "Artículo 272."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-322",
+      "Artículo 322."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-323",
+      "Artículo 323."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-339",
+      "Artículo 339."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-340",
+      "Artículo 340."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-378",
+      "Artículo 378."
     ]
   ],
   "avocarlas": [
@@ -9593,6 +9905,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-17",
       "Artículo 17. Modificación del Real Decreto 637/2021, de"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-174",
+      "Artículo 174."
     ]
   ],
   "avant": [
@@ -9843,6 +10167,46 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-44",
       "Artículo 44. Ecorrégimen de Agroecología: espacios de b"
+    ]
+  ],
+  "aviar": [
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-240",
+      "Artículo 240."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-322",
+      "Artículo 322."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-378",
+      "Artículo 378."
+    ]
+  ],
+  "avicola": [
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-322",
+      "Artículo 322."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-339",
+      "Artículo 339."
     ]
   ]
 };

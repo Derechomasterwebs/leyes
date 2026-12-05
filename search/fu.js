@@ -2321,6 +2321,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-17",
+      "Artículo 17. La Subdirección General de Información, Pr"
     ]
   ],
   "fuera": [
@@ -6135,6 +6141,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title10",
       "art-153",
       "Artículo 153. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title5",
+      "art-34",
+      "Artículo 34. Obligaciones de SEPES y régimen de justifi"
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title4",
+      "art-22",
+      "Artículo 22. Cuestionamiento de la competencia de organ"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-3",
+      "Artículo 3. Amortización de elementos patrimoniales del"
     ]
   ],
   "futuro": [
@@ -12463,6 +12487,36 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-181",
       "Artículo 181."
+    ],
+    [
+      "BOE-A-2007-1221",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales de las enseñanzas profe"
+    ],
+    [
+      "BOE-A-2007-2956",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales de las enseñanzas profe"
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-15",
+      "Artículo 15. Protección de datos de carácter personal y"
+    ],
+    [
+      "BOE-A-2008-16387",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-16",
+      "Artículo 16. Documentación específica del contribuyente"
     ]
   ],
   "fuere": [
@@ -15097,6 +15151,36 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-1",
       "Artículo 1. Definición de la Universidad Nacional de Ed"
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title6",
+      "art-20",
+      "Artículo 20. La evaluación anual."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-350",
+      "Artículo 350."
+    ],
+    [
+      "BOE-A-2009-17431",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title2",
+      "art-5",
+      "Artículo 5. Finalidad de los procedimientos."
     ]
   ],
   "fuese": [
@@ -18375,6 +18459,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "articulo-setenta-y-ocho",
       "Artículo setenta y ocho"
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title7",
+      "art-31",
+      "Artículo 31. Cambios excepcionales de especialidad."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title3",
+      "art-120",
+      "Artículo 120. Normas comunes a las uniones, federacione"
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio",
+      "Artículo primero. Modificación del Código de Comercio."
     ]
   ],
   "fundadas": [
@@ -19223,6 +19325,42 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-65",
       "Artículo 65."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-85",
+      "Artículo 85."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-112",
+      "Artículo 112."
+    ],
+    [
+      "BOE-A-1974-289",
+      "title1",
+      "art-15",
+      "Articulo 15. Igualdad de trato y no discriminación."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title3",
+      "art-7",
+      "Artículo 7. Composición."
+    ],
+    [
+      "BOE-A-2016-7337",
+      "title1",
+      "art-9",
+      "Artículo 9. Calificación de las pruebas."
+    ],
+    [
+      "BOE-A-1981-12774",
+      "title3",
+      "articulo-dieciseis",
+      "Artículo dieciséis."
     ]
   ],
   "fusion": [
@@ -21003,6 +21141,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-44",
       "Artículo 44. Obligaciones y procedimientos."
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title2",
+      "art-12",
+      "Artículo 12. Instrumentos."
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title4",
+      "art-26",
+      "Artículo 26. Coordinación de los organismos notificados"
     ]
   ],
   "fundado": [
@@ -21341,6 +21491,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title8",
       "articulo-ochenta-y-cinco",
       "Artículo ochenta y cinco"
+    ],
+    [
+      "BOE-A-2004-21914",
+      "title3",
+      "art-12",
+      "Artículo 12. Convocatoria y quórum del Consejo de Admin"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-140",
+      "Artículo 140."
     ]
   ],
   "fundamentada": [
@@ -21439,6 +21601,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-65",
       "Artículo 65. Responsabilidades."
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title3",
+      "art-24",
+      "Artículo 24. Inscripción de asociaciones de cooperativa"
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title3",
+      "art-25",
+      "Artículo 25. Personalidad jurídica de las asociaciones "
     ]
   ],
   "fundamento": [
@@ -22317,6 +22491,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-22",
       "Artículo 22. Fundamento, ejercicio y garantía de la inv"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-39",
+      "Artículo 39. Inicio del procedimiento."
     ]
   ],
   "fundase": [
@@ -24037,6 +24217,36 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-17",
       "Artículo 17. Estructura orgánica del INVIED O.A."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title1",
+      "art-1",
+      "Artículo 1. Integración del Servicio Militar de Constru"
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title1",
+      "art-2",
+      "Artículo 2. Integración en el Instituto Nacional de Téc"
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title4",
+      "art-23",
+      "Artículo 23. Régimen presupuestario."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-22",
+      "Artículo 22. El Centro Eurolatinoamericano de Juventud."
+    ],
+    [
+      "BOE-A-2007-22437",
+      "title2",
+      "art-13",
+      "Artículo 13. Composición."
     ]
   ],
   "funcionario": [
@@ -26695,6 +26905,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title11",
       "art-35",
       "Artículo 35. Determinación del umbral de aplicación de "
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "fusionarse": [
@@ -26751,6 +26967,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-15",
       "Artículo 15. Contratos mixtos."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-67",
+      "Artículo 67. Fusión especial."
     ]
   ],
   "futuros": [
@@ -29059,6 +29281,36 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-112",
       "Artículo 112."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-45",
+      "Artículo 45. Capital social."
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-16387",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fumando": [
@@ -29409,6 +29661,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-55",
       "Artículo 55. Contribución financiera del Estado para la"
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "fuero": [
@@ -29489,6 +29747,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-57",
       "Artículo 57. Documentación acreditativa del cumplimient"
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación de este Reglamento."
     ]
   ],
   "funcionara": [
@@ -29791,6 +30055,36 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title2",
+      "art-12",
+      "Artículo 12. Instrumentos."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title2",
+      "art-19",
+      "Artículo 19. Modificación de la Ley 16/2003, de 28 de m"
+    ],
+    [
+      "BOE-A-2007-5441",
+      "title1",
+      "art-4",
+      "Artículo 4. Funcionamiento."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-12",
+      "Artículo 12. Funcionamiento del Consejo Rector."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-21",
+      "Artículo 21. Régimen de funcionamiento del Consejo Inte"
     ]
   ],
   "fuesen": [
@@ -30809,6 +31103,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-duodecimo",
       "Artículo duodécimo."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-29",
+      "Artículo 29. Modificación del acuerdo previo de valorac"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-43",
+      "Artículo 43. Modificación del acuerdo previo de valorac"
     ]
   ],
   "funciona": [
@@ -31275,6 +31581,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title8",
       "art-272",
       "Artículo 272. Potestad y requisitos de creación y parti"
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "fundar": [
@@ -31861,6 +32173,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Modalidades de participación."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title7",
+      "art-44",
+      "Artículo 44. Comité español para la protección de anima"
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-9",
+      "Artículo 9. Composición del Consejo Rector."
     ]
   ],
   "funerario": [
@@ -32153,6 +32477,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-23",
       "Artículo 23. Obligaciones de las entidades desarrollado"
+    ],
+    [
+      "BOE-A-2007-1221",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales de las enseñanzas profe"
+    ],
+    [
+      "BOE-A-2007-2956",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales de las enseñanzas profe"
+    ],
+    [
+      "BOE-A-2007-2956",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos específicos de las enseñanzas pro"
     ]
   ],
   "funde": [
@@ -32703,6 +33045,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title9",
       "art-190",
       "Artículo 190. Cancelación de la inscripción del registr"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-370",
+      "Artículo 370."
     ]
   ],
   "fundamente": [
@@ -33755,6 +34103,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-1981-12774",
+      "title3",
+      "articulo-veinte",
+      "Artículo veinte."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-57",
+      "Artículo 57. Ejercicio económico y determinación de res"
     ]
   ],
   "funcionalidad": [
@@ -34287,6 +34647,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-59",
       "Artículo 59. Inscripción a petición de tercero interesa"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-22",
+      "Artículo 22. Inicio del procedimiento."
     ]
   ],
   "funerales": [
@@ -35301,6 +35667,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "articulo-setenta-y-cinco-quater",
       "Artículo setenta y cinco quater"
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title5",
+      "art-41",
+      "Artículo 41. Colaboración con los Registros de Cooperat"
+    ],
+    [
+      "BOE-A-2002-4099",
+      "title1",
+      "art-18",
+      "Artículo 18. Motivación y notificación de actos y dispo"
     ]
   ],
   "funcionaran": [
@@ -35407,6 +35785,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-20",
       "Artículo 20. Diseño y ejecución de las Instalaciones fr"
+    ],
+    [
+      "BOE-A-2021-11046",
+      "title1",
+      "art-4",
+      "Artículo 4. Evaluación previa de nuevas medidas y segui"
     ]
   ],
   "fundamenten": [
@@ -36073,6 +36457,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title9",
       "art-275",
       "Artículo 275. Sufragio activo y pasivo."
+    ],
+    [
+      "BOE-A-1974-289",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title3",
+      "art-7",
+      "Artículo 7. Composición."
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title3",
+      "art-15",
+      "Artículo 15. Composición."
     ]
   ],
   "fundarse": [
@@ -36477,6 +36879,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-13",
       "Artículo 13. Programas operativos resultantes de una fu"
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "fusionen": [
@@ -36533,6 +36941,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-13",
       "Artículo 13. Programas operativos resultantes de una fu"
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-63",
+      "Artículo 63. Fusión."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-64",
+      "Artículo 64. Acuerdo de fusión."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-65",
+      "Artículo 65. Derecho de separación del socio."
     ]
   ],
   "funcionen": [
@@ -36655,6 +37087,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "funerarias": [
@@ -36693,6 +37131,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "funcionariales": [
@@ -36733,6 +37177,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-91",
       "Artículo 91. Acuerdos previos de valoración."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-38",
+      "Artículo 38. Valoración previa de gastos correspondient"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-41",
+      "Artículo 41. Terminación y efectos del acuerdo."
     ]
   ],
   "futbol": [
@@ -36899,6 +37355,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-27",
       "Artículo 27. Inventario."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-82",
+      "Artículo 82. Subvenciones de concesión directa a las en"
     ]
   ],
   "fusiones": [
@@ -37189,6 +37651,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-44",
       "Artículo 44. Impuesto sobre Sociedades. Determinación d"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-67",
+      "Artículo 67. Fusión especial."
     ]
   ],
   "funcionariado": [
@@ -37227,6 +37695,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-192",
       "Artículo 192. Composición y funciones."
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title2",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "fundo": [
@@ -37907,6 +38381,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-155",
       "Artículo 155."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-89",
+      "Artículo 89. Garantía de acceso a bienes o servicios es"
     ]
   ],
   "fuertes": [
@@ -38339,6 +38819,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-38",
       "Artículo 38. Inventario."
+    ],
+    [
+      "BOE-A-2007-22437",
+      "title2",
+      "art-5",
+      "Artículo 5. Exención de autorización."
     ]
   ],
   "fumadoras": [
@@ -38825,6 +39311,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-62-quinquies",
       "Artículo 62 quinquies. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "fuerte": [
@@ -38985,6 +39477,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-34",
       "Artículo 34. Laboratorios oficiales."
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "fusiona": [
@@ -39307,6 +39805,78 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-197",
       "Artículo 197."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-122",
+      "Artículo 122."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-160",
+      "Artículo 160."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-174",
+      "Artículo 174."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-239",
+      "Artículo 239."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-250",
+      "Artículo 250."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-253",
+      "Artículo 253."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-288",
+      "Artículo 288."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-326",
+      "Artículo 326."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-383",
+      "Artículo 383."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-388",
+      "Artículo 388."
+    ],
+    [
+      "BOE-A-2007-22437",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-16387",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "furgones": [
@@ -39433,6 +40003,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-51",
       "Artículo 51. Habilitación al Real Patronato sobre Disca"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-80",
+      "Artículo 80. Subvención para financiar prestaciones bás"
     ]
   ],
   "funboard": [
@@ -39693,6 +40269,14 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title10",
       "art-157",
       "Artículo 157. Iniciación del procedimiento."
+    ]
+  ],
+  "fundacio": [
+    [
+      "BOE-A-2024-23422",
+      "title10",
+      "art-72",
+      "Artículo 72. Concesión directa de subvenciones a entida"
     ]
   ]
 };

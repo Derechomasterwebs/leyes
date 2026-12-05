@@ -3761,6 +3761,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "articulo-decimo",
       "Artículo décimo."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-59",
+      "Artículo 59. Autorización de comercialización de los ga"
     ]
   ],
   "ajena": [
@@ -5253,6 +5259,36 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title5",
       "art-27",
       "Artículo 27. Financiación del Sistema para la evaluació"
+    ],
+    [
+      "BOE-A-1974-289",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2007-1221",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos específicos de las enseñanzas pro"
+    ],
+    [
+      "BOE-A-2007-2956",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos específicos de las enseñanzas pro"
+    ],
+    [
+      "BOE-A-2007-11450",
+      "title1",
+      "art-7",
+      "Artículo 7. Extinción del contrato."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-63",
+      "Artículo 63. Calificación de los activos financieros y "
     ]
   ],
   "ajustan": [
@@ -5699,6 +5735,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-7",
       "Artículo 7. Simbología."
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title4",
+      "art-26",
+      "Artículo 26. Régimen de tesorería y créditos."
     ]
   ],
   "ajusta": [
@@ -6121,6 +6163,36 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-112",
       "Artículo 112."
+    ],
+    [
+      "BOE-A-2009-18731",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos prohibidos."
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title4",
+      "art-27",
+      "Artículo 27. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2016-4443",
+      "title3",
+      "art-13",
+      "Artículo 13. Presunción de conformidad en virtud de nor"
+    ],
+    [
+      "BOE-A-2016-4443",
+      "title3",
+      "art-14",
+      "Artículo 14. Presunción de conformidad en virtud de nor"
+    ],
+    [
+      "BOE-A-1986-26182",
+      "title1",
+      "art-1",
+      "Art. 1."
     ]
   ],
   "ajustes": [
@@ -9203,6 +9275,30 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-8",
       "Artículo 8. Funciones."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title8",
+      "art-32",
+      "Artículo 32. Provisión de puestos de trabajo."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-16-bis",
+      "Artículo 16 bis. Derechos de información y participació"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-64",
+      "Artículo 64. Acuerdo de fusión."
     ]
   ],
   "ajusten": [
@@ -10081,6 +10177,30 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-112",
       "Artículo 112."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title7",
+      "art-68",
+      "Artículo 68. Causas de suspensión y revocación."
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title3",
+      "art-7",
+      "Artículo 7. Carácter de las inscripciones."
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title1",
+      "art-5",
+      "Artículo 5. Libre circulación de los equipos."
+    ],
+    [
+      "BOE-A-2010-9994",
+      "title4",
+      "art-9",
+      "Artículo 9. Procedimiento de conformidad de la producci"
     ]
   ],
   "ajenas": [
@@ -10959,6 +11079,30 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-23",
       "Artículo 23. Resolución de contratos."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-117",
+      "Artículo 117."
+    ],
+    [
+      "BOE-A-2007-5441",
+      "title1",
+      "art-4",
+      "Artículo 4. Funcionamiento."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-57",
+      "Artículo 57. Ejercicio económico y determinación de res"
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio",
+      "Artículo primero. Modificación del Código de Comercio."
     ]
   ],
   "ajustado": [
@@ -11351,6 +11495,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-17",
       "Artículo 17. Revocación del consentimiento."
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title3",
+      "art-20",
+      "Artículo 20. Resolución registral."
     ]
   ],
   "ajeno": [
@@ -12041,6 +12191,14 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ]
+  ],
+  "ajustase": [
+    [
+      "BOE-A-2002-3019",
+      "title3",
+      "art-20",
+      "Artículo 20. Resolución registral."
     ]
   ]
 };

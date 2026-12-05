@@ -301,6 +301,48 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title9",
       "art-165",
       "Artículo 165. Requisitos y organización de los cursos d"
+    ],
+    [
+      "BOE-A-2002-4099",
+      "title1",
+      "art-12",
+      "Artículo 12. Máquinas sujetas únicamente a marcado de e"
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimientos de evaluación de la conform"
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title3",
+      "art-17",
+      "Artículo 17. Declaración UE de conformidad."
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title3",
+      "art-19",
+      "Artículo 19. Reglas y condiciones para la colocación de"
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title4",
+      "art-23",
+      "Artículo 23. Organismos de control notificados."
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title4",
+      "art-24",
+      "Artículo 24. Filiales y subcontratación de organismos n"
+    ],
+    [
+      "BOE-A-2010-9994",
+      "title5",
+      "art-12",
+      "Artículo 12. Tarjetas de inspección técnica de vehículo"
     ]
   ],
   "xiv": [
@@ -531,6 +573,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-296",
+      "Artículo 296."
     ]
   ],
   "xiii": [
@@ -895,6 +943,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title15",
       "art-20-11",
       "Artículo 20. Sistema Turia."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-80",
+      "Artículo 80. Subvención para financiar prestaciones bás"
     ]
   ],
   "xilophilus": [

@@ -3991,6 +3991,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-2",
       "Artículo 2. Objeto y fines."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-26",
+      "Artículo 26. Derecho de voto."
     ]
   ],
   "iglesia": [
@@ -4499,6 +4505,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title7",
       "art-137",
       "Artículo 137."
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "igualacion": [
@@ -4827,6 +4839,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-17",
       "Artículo 17. Legitimación para el pago."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title3",
+      "art-25",
+      "Artículo 25. Modificación de la Ley 30/1992, de 26 de n"
     ]
   ],
   "ignorarse": [
@@ -5441,6 +5459,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title5",
+      "art-36",
+      "Artículo 36. Prórroga de las medidas extraordinarias de"
     ]
   ],
   "igea": [

@@ -1355,6 +1355,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-23",
       "Artículo 23. Formación profesional."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title1",
+      "art-2",
+      "Artículo 2. Integración en el Instituto Nacional de Téc"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title9",
+      "art-63",
+      "Artículo 63. Estancia formativa en empresa y módulo de "
     ]
   ],
   "duelo": [
@@ -1881,6 +1893,72 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-116",
       "Artículo 116."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-240",
+      "Artículo 240."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-339",
+      "Artículo 339."
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title6",
+      "art-31",
+      "Artículo 31. Aplicación de los procedimientos de emerge"
+    ],
+    [
+      "BOE-A-2002-4099",
+      "title2",
+      "art-19",
+      "Artículo 19. Aplicación de los procedimientos de emerge"
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title7",
+      "art-36",
+      "Artículo 36. Aplicación de los procedimientos de emerge"
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title7",
+      "art-35",
+      "Artículo 35. Aplicación de los procedimientos de emerge"
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title7",
+      "art-35",
+      "Artículo 35. Aplicación de los procedimientos de emerge"
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title7",
+      "art-35",
+      "Artículo 35. Aplicación de los procedimientos de emerge"
+    ],
+    [
+      "BOE-A-2016-4443",
+      "title6",
+      "art-24",
+      "Artículo 24. Aplicación de los procedimientos de emerge"
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title7",
+      "art-38",
+      "Artículo 38. Aplicación de los procedimientos de emerge"
+    ],
+    [
+      "BOE-A-2008-16387",
+      "title7",
+      "art-22",
+      "Artículo 22. Aplicación de los procedimientos de emerge"
     ]
   ],
   "duplicacion": [
@@ -1979,6 +2057,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-43",
       "Artículo 43. Actuación policial especializada."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "duplicidad": [
@@ -2337,6 +2421,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "duplo": [
@@ -2459,6 +2549,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-97",
       "Artículo 97. Modificación de la Ley 10/1975, de 12 de m"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-207",
+      "Artículo 207."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-217",
+      "Artículo 217."
     ]
   ],
   "dudas": [
@@ -3001,6 +3103,30 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-220",
       "Artículo 220. Derechos de la representación del estudia"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-85",
+      "Artículo 85."
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title4",
+      "art-22",
+      "Artículo 22. Cuestionamiento de la competencia de organ"
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title4",
+      "art-26",
+      "Artículo 26. Cambios en la notificación."
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title4",
+      "art-27",
+      "Artículo 27. Cambios en la notificación."
     ]
   ],
   "durara": [
@@ -3665,6 +3791,78 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title9",
       "art-183",
       "Artículo 183. Modalidad de transmisión de información e"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title2",
+      "art-4",
+      "Artículo 4. Principio de reemplazo, reducción y refinam"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones generales de alojamiento y cuid"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos generales."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title4",
+      "art-22",
+      "Artículo 22. Animales capturados en la naturaleza."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title5",
+      "art-24",
+      "Artículo 24. Elección de los métodos."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title5",
+      "art-25",
+      "Artículo 25. Condiciones generales de los procedimiento"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title5",
+      "art-27",
+      "Artículo 27. Clasificación de la severidad de los proce"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title5",
+      "art-28",
+      "Artículo 28. Fin del procedimiento."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title5",
+      "art-32",
+      "Artículo 32. Condiciones generales de los proyectos."
     ]
   ],
   "duplicados": [
@@ -4221,6 +4419,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-7",
       "Artículo 7. Denegación de las solicitudes de autorizaci"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-115",
+      "Artículo 115."
     ]
   ],
   "duren": [
@@ -4289,6 +4493,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-96",
       "Artículo 96."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title6",
+      "art-42",
+      "Artículo 42. Ausencias justificadas y Plan Mecuida extr"
     ]
   ],
   "dueno": [
@@ -5825,6 +6035,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title4",
+      "art-28",
+      "Artículo 28. Depósito de cuentas."
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title4",
+      "art-32",
+      "Artículo 32. Calificación previa."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-63",
+      "Artículo 63. Calificación de los activos financieros y "
     ]
   ],
   "duodecimo": [
@@ -6197,6 +6425,42 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title4",
+      "art-17",
+      "Artículo 17. Sistema selectivo."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title5",
+      "art-33",
+      "Artículo 33. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title5",
+      "art-37",
+      "Artículo 37. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title5",
+      "art-49",
+      "Artículo 49. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del Texto Refundido de l"
     ]
   ],
   "duplicadas": [
@@ -6563,6 +6827,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-3",
       "Artículo 3. Información precontractual."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio",
+      "Artículo primero. Modificación del Código de Comercio."
     ]
   ],
   "dudar": [
@@ -7051,6 +7321,48 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-110",
+      "Artículo 110."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-123",
+      "Artículo 123."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-212",
+      "Artículo 212."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-215",
+      "Artículo 215."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-347",
+      "Artículo 347."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-351",
+      "Artículo 351."
     ]
   ],
   "duplicaran": [
@@ -7319,6 +7631,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-11",
       "Artículo 11. Toma de muestras y métodos de diagnóstico."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-9",
+      "Artículo 9. Cobertura del riesgo de crédito."
     ]
   ],
   "dudosa": [
@@ -7345,6 +7663,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "articulo-setenta",
       "Artículo setenta"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-90",
+      "Artículo 90."
     ]
   ],
   "dudoso": [
@@ -7469,6 +7793,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title19",
       "art-519",
       "Artículo 519."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-84",
+      "Artículo 84. Suspensión y excedencias."
     ]
   ],
   "dura": [
@@ -7525,6 +7855,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title33",
       "art-1680",
       "Artículo 1680."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title8",
+      "art-59",
+      "Artículo 59. Medidas de gestión de residuos."
     ]
   ],
   "durabilidad": [
@@ -7909,6 +8245,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-41",
       "Artículo 41. Información pública sobre la declaración d"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title5",
+      "art-25",
+      "Artículo 25. Condiciones generales de los procedimiento"
     ]
   ],
   "duros": [
@@ -7981,6 +8323,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-25",
       "Artículo 25. Suspensión del reconocimiento."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-88",
+      "Artículo 88. Compensación automática por la interrupció"
     ]
   ],
   "dulces": [
@@ -8197,6 +8545,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-64",
       "Artículo 64. Limitaciones a la expedición, revalidación"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-210",
+      "Artículo 210."
     ]
   ],
   "duchar": [
@@ -8341,6 +8695,72 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-31",
       "Artículo 31. Acogida de los solicitantes de protección "
+    ]
+  ],
+  "durina": [
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-113",
+      "Artículo 113."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-133",
+      "Artículo 133."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-146",
+      "Artículo 146."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-148",
+      "Artículo 148."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-149",
+      "Artículo 149."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-208",
+      "Artículo 208."
+    ]
+  ],
+  "dulzaina": [
+    [
+      "BOE-A-2007-1221",
+      "title1",
+      "art-4",
+      "Artículo 4. Especialidades de las enseñanzas profesiona"
+    ],
+    [
+      "BOE-A-2007-1221",
+      "title2",
+      "art-6",
+      "Artículo 6. Asignaturas que constituyen el currículo."
+    ]
+  ],
+  "dude": [
+    [
+      "BOE-A-2011-16174",
+      "title4",
+      "art-22",
+      "Artículo 22. Cuestionamiento de la competencia de organ"
     ]
   ]
 };

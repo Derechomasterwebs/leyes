@@ -134,5 +134,31 @@ window.BOE_SEARCH_SHARDS["sn"] = {
       "art-25",
       "Artículo 25. Tasas por los Servicios de Inspección y Co"
     ]
+  ],
+  "snsfarma": [
+    [
+      "BOE-A-2007-19249",
+      "title9",
+      "art-84",
+      "Artículo 84. Establecimiento del Nodo SNSFarma y su int"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title9",
+      "art-85",
+      "Artículo 85. Funcionamiento del Nodo SNSFarma."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title9",
+      "art-86",
+      "Artículo 86. Gestión del Nodo SNSFarma."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title9",
+      "art-87",
+      "Artículo 87. Funciones de seguimiento del Nodo SNSFarma"
+    ]
   ]
 };

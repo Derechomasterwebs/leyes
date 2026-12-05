@@ -391,6 +391,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title9",
       "art-176",
       "Artículo 176. Deber general de información previa sobre"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title3",
+      "art-39",
+      "Artículo 39. Material de acondicionamiento de los envas"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-28",
+      "Artículo 28. Adopción de acuerdos."
     ]
   ],
   "blanqueo": [
@@ -1541,6 +1553,24 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title5",
       "art-63",
       "Artículo 63. Registro público de numeración."
+    ],
+    [
+      "BOE-A-2016-7337",
+      "title2",
+      "art-14",
+      "Artículo 14. Requisitos de participación."
+    ],
+    [
+      "BOE-A-2016-7337",
+      "title3",
+      "art-19",
+      "Artículo 19. Requisitos de participación."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-91",
+      "Artículo 91. Auditoría de cuentas en las cooperativas d"
     ]
   ],
   "bloqueada": [
@@ -1925,6 +1955,36 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-28",
       "Artículo 28. La Subdirección General de Promoción y Aut"
+    ],
+    [
+      "BOE-A-2015-5854",
+      "title1",
+      "art-5",
+      "Artículo 5. Actuaciones ante el tráfico no permitido qu"
+    ],
+    [
+      "BOE-A-2015-5854",
+      "title1",
+      "art-6",
+      "Artículo 6. Actuaciones ante el tráfico no permitido qu"
+    ],
+    [
+      "BOE-A-2015-5854",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas y actuaciones por requerimiento de "
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title4",
+      "art-30",
+      "Artículo 30. Modificación de la Ley 38/2003, de 17 de n"
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-13",
+      "Artículo 13. Inspección, incumplimientos y reintegro."
     ]
   ],
   "bloque": [
@@ -2889,6 +2949,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-17",
       "Artículo 17. Revocación del consentimiento."
+    ],
+    [
+      "BOE-A-2015-5854",
+      "title1",
+      "art-5",
+      "Artículo 5. Actuaciones ante el tráfico no permitido qu"
+    ],
+    [
+      "BOE-A-2015-5854",
+      "title1",
+      "art-6",
+      "Artículo 6. Actuaciones ante el tráfico no permitido qu"
     ]
   ],
   "blending": [
@@ -3161,6 +3233,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title2",
       "art-23",
       "Artículo 23. Comunicaciones comerciales en servicios de"
+    ],
+    [
+      "BOE-A-2015-5854",
+      "title1",
+      "art-4",
+      "Artículo 4. Identificación de tráfico no permitido y tr"
     ]
   ],
   "blanqueamiento": [
@@ -3185,6 +3263,22 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-38",
       "Artículo 38. Bases y tipos."
+    ]
+  ],
+  "blu": [
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos y actividades subvencionables."
+    ]
+  ],
+  "blow": [
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ]
 };

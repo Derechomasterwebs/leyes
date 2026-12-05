@@ -139,6 +139,24 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title2",
       "art-15",
       "Artículo 15. Derecho a la igualdad de trato y no discri"
+    ],
+    [
+      "BOE-A-1974-289",
+      "title1",
+      "art-15",
+      "Articulo 15. Igualdad de trato y no discriminación."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title3",
+      "art-4",
+      "Artículo 4. Finalidad y objetivos."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-17",
+      "Artículo 17. La Subdirección General de Información, Pr"
     ]
   ],
   "lgtbifobia": [

@@ -6915,6 +6915,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title9",
       "art-175",
       "Artículo 175. Información y asesoramiento previos que d"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-73",
+      "Artículo 73. Funciones de los liquidadores."
     ]
   ],
   "atribuciones": [
@@ -10105,6 +10111,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "articulo-sesenta-y-tres",
       "Artículo sesenta y tres"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title2",
+      "art-11",
+      "Artículo 11. Objetivo."
     ]
   ],
   "atienden": [
@@ -10227,6 +10239,42 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-73",
       "Artículo 73."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title4",
+      "art-17",
+      "Artículo 17. Sistema selectivo."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title4",
+      "art-21",
+      "Artículo 21. Pruebas de la fase de oposición."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title5",
+      "art-36",
+      "Artículo 36. Sistema selectivo."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title5",
+      "art-51",
+      "Artículo 51. Sistema selectivo."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title6",
+      "art-54",
+      "Artículo 54. Adquisición de nuevas especialidades por e"
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title7",
+      "art-61",
+      "Artículo 61. Prueba de la fase de oposición."
     ]
   ],
   "atiendan": [
@@ -10475,6 +10523,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-197",
       "Artículo 197."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-2006-12687",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos de los centros de primer ciclo d"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title9",
+      "art-63",
+      "Artículo 63. Estancia formativa en empresa y módulo de "
     ]
   ],
   "atribucion": [
@@ -11781,6 +11847,66 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-91",
       "Artículo 91."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title6",
+      "art-34",
+      "Artículo 34. Priorización de las actividades de vigilan"
+    ],
+    [
+      "BOE-A-2002-4099",
+      "title2",
+      "art-22",
+      "Artículo 22. Priorización de las actividades de vigilan"
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title7",
+      "art-40",
+      "Artículo 40. Priorización de las actividades de vigilan"
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title7",
+      "art-37",
+      "Artículo 37. Priorización de las actividades de vigilan"
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title7",
+      "art-39",
+      "Artículo 39. Priorización de las actividades de vigilan"
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title7",
+      "art-39",
+      "Artículo 39. Priorización de las actividades de vigilan"
+    ],
+    [
+      "BOE-A-2016-4443",
+      "title6",
+      "art-26",
+      "Artículo 26. Priorización de las actividades de vigilan"
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title7",
+      "art-42",
+      "Artículo 42. Priorización de las actividades de vigilan"
+    ],
+    [
+      "BOE-A-2008-16387",
+      "title7",
+      "art-26",
+      "Artículo 26. Priorización de las actividades de vigilan"
     ]
   ],
   "atenuar": [
@@ -12307,6 +12433,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-diez",
       "Artículo diez"
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-26",
+      "Artículo 26. Derecho de voto."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-78",
+      "Artículo 78. Grupo cooperativo."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio",
+      "Artículo primero. Modificación del Código de Comercio."
     ]
   ],
   "atribuyendose": [
@@ -12327,6 +12477,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "articulo-cincuenta-y-seis",
       "Artículo cincuenta y seis"
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "atribuiran": [
@@ -12467,6 +12623,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-42",
       "Artículo 42. Enajenación de viviendas ocupadas."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "atribuira": [
@@ -12727,6 +12889,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-150",
       "Artículo 150. Junta Rectora."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title3",
+      "art-7",
+      "Artículo 7. Composición."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-107",
+      "Artículo 107. Objeto y normas aplicables."
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title5",
+      "art-39",
+      "Artículo 39. Documentación del Registro."
     ]
   ],
   "atribuyen": [
@@ -13617,6 +13797,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo"
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title6",
+      "art-42",
+      "Artículo 42. Ausencias justificadas y Plan Mecuida extr"
     ]
   ],
   "atribuirse": [
@@ -13811,6 +14003,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-diez",
       "Artículo diez"
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title3",
+      "art-13",
+      "Artículo 13. Las Delegaciones Provinciales."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title3",
+      "art-118",
+      "Artículo 118. Uniones de cooperativas."
     ]
   ],
   "atendera": [
@@ -15965,6 +16169,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-44",
       "Artículo 44. Presupuestos."
+    ],
+    [
+      "BOE-A-2009-17431",
+      "title4",
+      "art-7",
+      "Artículo 7. Principios generales."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del Texto Refundido de l"
     ]
   ],
   "atribuirle": [
@@ -15997,6 +16213,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-199",
       "Artículo 199."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-83-bis",
+      "Artículo 83 bis. Planes de igualdad cooperativos."
     ]
   ],
   "atendidas": [
@@ -16719,6 +16941,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-36",
       "Artículo 36. Disposiciones comunes a los concursos y la"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title2",
+      "art-14",
+      "Artículo 14. Gestión y funcionamiento del Fondo."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-76",
+      "Artículo 76."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-106",
+      "Artículo 106. Objeto y normas aplicables."
     ]
   ],
   "atente": [
@@ -16855,6 +17095,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-20",
       "Artículo 20. Diseño y ejecución de las Instalaciones fr"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title6",
+      "art-46",
+      "Artículo 46. Prohibición del despido y otras medidas de"
     ]
   ],
   "atestigua": [
@@ -16907,6 +17153,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-35",
       "Artículo 35. Menores no acompañados."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio",
+      "Artículo primero. Modificación del Código de Comercio."
     ]
   ],
   "atmosfera": [
@@ -17329,6 +17581,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-105",
       "Artículo 105. Condiciones de ejecución del contrato de "
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "atendido": [
@@ -17859,6 +18123,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-91",
       "Artículo 91."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-333",
+      "Artículo 333."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title7",
+      "art-44",
+      "Artículo 44. Comité español para la protección de anima"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-23",
+      "Artículo 23. Convocatoria."
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title3",
+      "art-20",
+      "Artículo 20. Resolución registral."
     ]
   ],
   "atengan": [
@@ -17915,6 +18203,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-11",
       "Artículo 11. Obligaciones sobre control de precios y co"
+    ],
+    [
+      "BOE-A-2007-22437",
+      "title2",
+      "art-4",
+      "Artículo 4. Exigencia de autorización."
     ]
   ],
   "atiende": [
@@ -18025,6 +18319,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-266",
       "Artículo 266. Procedimiento de intervención en instalac"
+    ],
+    [
+      "BOE-A-2009-17431",
+      "title3",
+      "art-5",
+      "Artículo 5. Principios generales."
     ]
   ],
   "atribuibles": [
@@ -18899,6 +19199,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-99",
       "Artículo 99."
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title2",
+      "art-14",
+      "Artículo 14. Gestión y funcionamiento del Fondo."
     ]
   ],
   "atraido": [
@@ -19095,6 +19401,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-107",
       "Artículo 107."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title2",
+      "art-2",
+      "Artículo 2. Flexibilización de los contratos de suminis"
     ]
   ],
   "atribuyendola": [
@@ -19375,6 +19687,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-105",
       "Artículo 105. Condiciones de ejecución del contrato de "
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos técnicos."
     ]
   ],
   "athos": [
@@ -19517,6 +19847,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-18",
       "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-106",
+      "Artículo 106."
     ]
   ],
   "atomica": [
@@ -19833,6 +20169,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title4",
+      "art-20",
+      "Artículo 20. Animales de especies amenazadas."
     ]
   ],
   "atribuyese": [
@@ -19923,6 +20265,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-25-bis",
       "Artículo 25 bis. Tipos de visado."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-79",
+      "Artículo 79."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-126",
+      "Artículo 126."
     ]
   ],
   "atenderan": [
@@ -20321,6 +20675,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-7",
       "Artículo 7. Estudios comprendidos y cuantías."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title2",
+      "art-2",
+      "Artículo 2. Flexibilización de los contratos de suminis"
     ]
   ],
   "atribuyendoles": [
@@ -20329,6 +20689,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "atribuyendole": [
@@ -20917,6 +21283,36 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-21",
       "Artículo 21. Comunicación de instalaciones"
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title3",
+      "art-16",
+      "Artículo 16. Reglas y condiciones para la colocación de"
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title7",
+      "art-37",
+      "Artículo 37. Excepción a los procedimientos de evaluaci"
     ]
   ],
   "atenerse": [
@@ -21929,6 +22325,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-16387",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "atarjeas": [
@@ -22603,6 +23005,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-123",
       "Artículo 123. Límites a respetar para el movimiento de "
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title2",
+      "art-11",
+      "Artículo 11. Objetivo."
     ]
   ],
   "atenuacion": [
@@ -23713,6 +24121,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-31",
       "Artículo 31. Artes menores de parada."
+    ],
+    [
+      "BOE-A-2025-24838",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y contenido."
     ]
   ],
   "atocha": [
@@ -23861,6 +24275,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-27",
       "Artículo 27. Prohibiciones específicas respecto de los "
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-347",
+      "Artículo 347."
     ]
   ],
   "atacados": [
@@ -23881,6 +24301,90 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-9",
       "Artículo 9. Envasado."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-109",
+      "Artículo 109."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-110",
+      "Artículo 110."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-112",
+      "Artículo 112."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-148",
+      "Artículo 148."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-173",
+      "Artículo 173."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-209",
+      "Artículo 209."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-214",
+      "Artículo 214."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-258",
+      "Artículo 258."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-288",
+      "Artículo 288."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-296",
+      "Artículo 296."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-326",
+      "Artículo 326."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-337",
+      "Artículo 337."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-383",
+      "Artículo 383."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-397",
+      "Artículo 397."
     ]
   ],
   "ategorrieta": [
@@ -24437,6 +24941,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-decimotercero",
       "Artículo decimotercero."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-117",
+      "Artículo 117."
     ]
   ],
   "atravesados": [
@@ -24551,6 +25061,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-89",
       "Art. 89. Propiedades."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "atrayentes": [
@@ -24637,6 +25153,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-181",
       "Artículo 181. Medidas cautelares."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-347",
+      "Artículo 347."
     ]
   ],
   "atendibles": [
@@ -24893,6 +25415,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "atomos": [
@@ -25021,6 +25555,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-137",
       "Artículo 137. Revisión de los mecanismos de vigilancia "
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-6",
+      "Artículo 6. Solicitud de autorización de comercializaci"
     ]
   ],
   "atc5": [
@@ -25037,6 +25577,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-10",
       "Artículo 10. Principio de juego seguro."
+    ],
+    [
+      "BOE-A-2016-7337",
+      "title1",
+      "art-4",
+      "Artículo 4. Pruebas, unidades de evaluación y tipos de "
     ]
   ],
   "atropello": [
@@ -25269,6 +25815,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-15",
       "Artículo 15. Procedimientos y tramitación."
+    ],
+    [
+      "BOE-A-2007-22437",
+      "title2",
+      "art-14",
+      "Artículo 14. Funciones."
     ]
   ],
   "ateas": [
@@ -25277,6 +25829,76 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-7",
       "Artículo 7. Motivos de persecución."
+    ]
+  ],
+  "atacadas": [
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-148",
+      "Artículo 148."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title4",
+      "art-190",
+      "Artículo 190."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-267",
+      "Artículo 267."
+    ]
+  ],
+  "atacado": [
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-85",
+      "Artículo 85."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-110",
+      "Artículo 110."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-347",
+      "Artículo 347."
+    ]
+  ],
+  "atacada": [
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-111",
+      "Artículo 111."
+    ]
+  ],
+  "atenpro": [
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-77",
+      "Artículo 77. Medidas excepcionales para otorgar protecc"
+    ]
+  ],
+  "atrae": [
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-87",
+      "Artículo 87. Cuestiones contenciosas."
     ]
   ]
 };

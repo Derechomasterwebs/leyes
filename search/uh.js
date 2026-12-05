@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["uh"] = {
       "title8",
       "art-91",
       "Artículo 91. Tipos impositivos reducidos."
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title1",
+      "art-1",
+      "Artículo 1. Tipo impositivo aplicable temporalmente del"
     ]
   ],
   "uhd": [

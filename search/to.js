@@ -169,6 +169,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title8",
       "art-73-bis",
       "Artículo 73 bis. Requisitos y límites."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title4",
+      "art-52",
+      "Artículo 52. Ámbito de aplicación: explotación de buque"
     ]
   ],
   "totalidad": [
@@ -4479,6 +4485,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-25",
       "Artículo 25. Grupos de investigación."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "torax": [
@@ -6051,6 +6063,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-30",
       "Artículo 30. Acuerdo entre el Reino de España, la Repúb"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title5",
+      "art-28",
+      "Artículo 28. Fin del procedimiento."
     ]
   ],
   "tomo": [
@@ -8449,6 +8467,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "articulo-diecisiete",
       "Artículo diecisiete"
+    ],
+    [
+      "BOE-A-2009-18731",
+      "title3",
+      "art-15",
+      "Artículo 15. Procedimiento aplicable para la adopción d"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title5",
+      "art-30",
+      "Artículo 30. Puesta en libertad y realojamiento de anim"
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title1",
+      "art-5",
+      "Artículo 5. Libre circulación de los equipos."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-4",
+      "Artículo 4. Amortización según la tabla de amortización"
     ]
   ],
   "tomaran": [
@@ -9887,6 +9929,42 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-42",
       "Artículo 42. Enajenación de viviendas ocupadas."
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title7",
+      "art-30",
+      "Artículo 30. Estancias formativas en centros y unidades"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos generales."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title6",
+      "art-37",
+      "Artículo 37. Creación de los órganos encargados del bie"
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-38",
+      "Artículo 38. Valoración previa de gastos correspondient"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-39",
+      "Artículo 39. Inicio del procedimiento."
     ]
   ],
   "toxinas": [
@@ -9907,6 +9985,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-2",
       "Artículo 2. Exigencia de autorización."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "toxinicas": [
@@ -10239,6 +10323,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-23",
       "Artículo 23. El Comité Científico. Composición."
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title3",
+      "art-15",
+      "Artículo 15. Composición."
     ]
   ],
   "toponimos": [
@@ -10591,6 +10681,126 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title10",
       "art-212",
       "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title8",
+      "art-71-bis",
+      "Artículo 71 bis. Grupo de coordinación."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title6",
+      "art-33",
+      "Artículo 33. Excepción a los procedimientos de evaluaci"
+    ],
+    [
+      "BOE-A-2002-4099",
+      "title2",
+      "art-21",
+      "Artículo 21. Excepción a los procedimientos de evaluaci"
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-3",
+      "Artículo 3. Comercialización y puesta en servicio."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title7",
+      "art-38",
+      "Artículo 38. Excepción a los procedimientos de evaluaci"
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title3",
+      "art-18",
+      "Artículo 18. Información sobre la utilización del apara"
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title3",
+      "art-19",
+      "Artículo 19. Instalaciones fijas."
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title7",
+      "art-37",
+      "Artículo 37. Excepción a los procedimientos de evaluaci"
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title1",
+      "art-3",
+      "Artículo 3. Comercialización y puesta en servicio."
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title7",
+      "art-37",
+      "Artículo 37. Excepción a los procedimientos de evaluaci"
+    ],
+    [
+      "BOE-A-2016-4443",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title1",
+      "art-3",
+      "Artículo 3. Libre circulación."
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title7",
+      "art-40",
+      "Artículo 40. Excepción a los procedimientos de evaluaci"
+    ],
+    [
+      "BOE-A-2008-16387",
+      "title7",
+      "art-24",
+      "Artículo 24. Excepción a los procedimientos de evaluaci"
     ]
   ],
   "toman": [
@@ -11329,6 +11539,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title9",
       "art-192",
       "Artículo 192. Infracciones."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-61",
+      "Artículo 61. Excepciones a la obligación de retener y d"
     ]
   ],
   "tomadores": [
@@ -12113,6 +12329,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-66",
       "Artículo 66. Criterios de adjudicación del contrato."
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title5",
+      "art-35",
+      "Artículo 35. Ascensores, o componentes de seguridad par"
+    ],
+    [
+      "BOE-A-2008-16387",
+      "title3",
+      "art-10",
+      "Artículo 10. Procedimiento de impugnación de una norma "
     ]
   ],
   "tomen": [
@@ -12385,6 +12613,42 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "articulo-dieciseis",
       "Artículo dieciséis"
+    ],
+    [
+      "BOE-A-1974-289",
+      "title1",
+      "art-9",
+      "Articulo 9."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title3",
+      "art-16",
+      "Artículo 16. Autorización de criadores, suministradores"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title4",
+      "art-22",
+      "Artículo 22. Animales capturados en la naturaleza."
+    ],
+    [
+      "BOE-A-2002-4099",
+      "title1",
+      "art-6",
+      "Artículo 6. Libre circulación."
+    ],
+    [
+      "BOE-A-2010-9994",
+      "title4",
+      "art-9",
+      "Artículo 9. Procedimiento de conformidad de la producci"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-61",
+      "Artículo 61. Excepciones a la obligación de retener y d"
     ]
   ],
   "toxicomanos": [
@@ -12557,6 +12821,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-52",
       "Artículo 52. Proyecto técnico."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title11",
+      "art-75",
+      "Artículo 75. Medidas de apoyo del Instituto Geográfico "
     ]
   ],
   "toneladas": [
@@ -13113,6 +13383,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-54",
       "Artículo 54. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-24",
+      "Artículo 24. Condiciones de prescripción y dispensación"
     ]
   ],
   "toxicologicas": [
@@ -13151,6 +13427,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-6",
+      "Artículo 6. Solicitud de autorización de comercializaci"
     ]
   ],
   "torres": [
@@ -13299,6 +13581,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-4",
       "Artículo 4. Refrigerantes."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "tormentas": [
@@ -14023,6 +14311,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-5",
       "Artículo 5. Fluidos secundarios."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-14",
+      "Artículo 14. Objetivos del procedimiento de autorizació"
     ]
   ],
   "totalizacion": [
@@ -14227,6 +14521,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title20",
       "art-159",
       "Artículo 159. Estatutos."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title4",
+      "art-24",
+      "Artículo 24. Ayuda extraordinaria para compensar la pér"
     ]
   ],
   "toxicidad": [
@@ -14391,6 +14691,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-4",
       "Artículo 4. Refrigerantes."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title3",
+      "art-13",
+      "Artículo 13. Clasificación de los equipos a presión."
     ]
   ],
   "toxica": [
@@ -14793,6 +15099,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title3",
+      "art-39",
+      "Artículo 39. Material de acondicionamiento de los envas"
     ]
   ],
   "tolerancias": [
@@ -14933,6 +15245,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-362",
+      "Artículo 362."
     ]
   ],
   "tocante": [
@@ -14941,6 +15259,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3. Función y objetivos generales del Sistema d"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title9",
+      "art-63",
+      "Artículo 63. Estancia formativa en empresa y módulo de "
     ]
   ],
   "topografica": [
@@ -14979,6 +15303,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title10",
       "art-122",
       "Artículo 122. Consideraciones generales de la autorizac"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title11",
+      "art-75",
+      "Artículo 75. Medidas de apoyo del Instituto Geográfico "
     ]
   ],
   "topograficamente": [
@@ -15031,6 +15361,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title31",
       "art-1558",
       "Artículo 1558."
+    ],
+    [
+      "BOE-A-1990-23337",
+      "title2",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "torre": [
@@ -15075,6 +15411,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-13",
       "Artículo 13. Obligaciones de las empresas frigoristas."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-80",
+      "Artículo 80. Subvención para financiar prestaciones bás"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-82",
+      "Artículo 82. Subvenciones de concesión directa a las en"
     ]
   ],
   "tomarlos": [
@@ -15445,6 +15793,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title4",
+      "art-52",
+      "Artículo 52. Ámbito de aplicación: explotación de buque"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title4",
+      "art-53",
+      "Artículo 53. Procedimiento de solicitud del régimen."
     ]
   ],
   "toleren": [
@@ -15727,6 +16087,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-5",
       "Artículo 5. Programa nacional voluntario para la preven"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-63",
+      "Artículo 63."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-169",
+      "Artículo 169."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-373",
+      "Artículo 373."
     ]
   ],
   "totalizadas": [
@@ -16559,6 +16937,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-80",
+      "Artículo 80. Subvención para financiar prestaciones bás"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-82",
+      "Artículo 82. Subvenciones de concesión directa a las en"
     ]
   ],
   "torrenciales": [
@@ -16823,6 +17213,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-48",
       "Artículo 48. Radiofármacos."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-47",
+      "Artículo 47. Exenciones."
     ]
   ],
   "tostones": [
@@ -17075,6 +17471,22 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-3",
       "Artículo 3. Títulos habilitantes y operadores de juego."
+    ]
+  ],
+  "toxicodependencia": [
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-24",
+      "Artículo 24. Condiciones de prescripción y dispensación"
+    ]
+  ],
+  "tomadoras": [
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-61",
+      "Artículo 61. Excepciones a la obligación de retener y d"
     ]
   ]
 };

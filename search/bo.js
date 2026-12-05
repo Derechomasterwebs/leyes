@@ -2913,6 +2913,120 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-87",
       "Artículo 87. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-113",
+      "Artículo 113."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-121",
+      "Artículo 121."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-124",
+      "Artículo 124."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-133",
+      "Artículo 133."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-134",
+      "Artículo 134."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-147",
+      "Artículo 147."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-148",
+      "Artículo 148."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-149",
+      "Artículo 149."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-208",
+      "Artículo 208."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-262",
+      "Artículo 262."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-295",
+      "Artículo 295."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-333",
+      "Artículo 333."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-336",
+      "Artículo 336."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-337",
+      "Artículo 337."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-353",
+      "Artículo 353."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-373",
+      "Artículo 373."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-395",
+      "Artículo 395."
     ]
   ],
   "bonos": [
@@ -3347,6 +3461,36 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-35",
       "Artículo 35. Registros de usuario y cuentas de juego."
+    ],
+    [
+      "BOE-A-2004-21914",
+      "title6",
+      "art-26",
+      "Artículo 26. Operaciones financieras."
+    ],
+    [
+      "BOE-A-2015-5854",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de tráfico irregular con fines fra"
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-61",
+      "Artículo 61. Excepciones a la obligación de retener y d"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-63",
+      "Artículo 63. Calificación de los activos financieros y "
     ]
   ],
   "boletines": [
@@ -3685,6 +3829,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-17",
       "Artículo 17. Departamento de Publicaciones y Fomento de"
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title3",
+      "art-9",
+      "Artículo 9. Convocatorias."
     ]
   ],
   "bolsa": [
@@ -3963,6 +4113,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-85",
       "Artículo 85. Procedimiento negociado sin publicidad."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-62",
+      "Artículo 62. Sujetos obligados a retener o a efectuar u"
     ]
   ],
   "bolsas": [
@@ -5733,6 +5889,90 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title3",
+      "art-20",
+      "Artículo 20. Extensión temporal de los descuentos del b"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title3",
+      "art-24",
+      "Artículo 24. Modificación del Real Decreto 897/2017, de"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title10",
+      "art-73",
+      "Artículo 73. Ampliación del plazo de ejecución de las a"
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuantía del Bono Cultural Joven."
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-4",
+      "Artículo 4. Financiación del Bono Cultural Joven."
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-5",
+      "Artículo 5. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-7",
+      "Artículo 7. Entidades adheridas."
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos y actividades subvencionables."
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-9",
+      "Artículo 9. Plazo de ejecución."
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-10",
+      "Artículo 10. Procedimiento de concesión del Bono Cultur"
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-11",
+      "Artículo 11. Pago y justificación."
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-15",
+      "Artículo 15. Protección de datos de carácter personal y"
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-16",
+      "Artículo 16. Colaboración institucional y participación"
     ]
   ],
   "botanicos": [
@@ -5943,6 +6183,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-93",
+      "Artículo 93. Objeto y ámbito."
     ]
   ],
   "botanica": [
@@ -5969,6 +6215,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-12",
       "Artículo 12. Situaciones de riesgo de incumplimiento de"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "botellas": [
@@ -6067,6 +6319,36 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title7",
       "art-136",
       "Artículo 136."
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title3",
+      "art-13",
+      "Artículo 13. Principios generales del marcado Π."
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title3",
+      "art-14",
+      "Artículo 14. Reglas y condiciones para la colocación de"
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos técnicos."
     ]
   ],
   "borja": [
@@ -7511,6 +7793,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-64",
       "Artículo 64."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "boquillas": [
@@ -7915,6 +8203,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "articulo-setenta-y-tres",
       "Artículo setenta y tres"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title1",
+      "art-6",
+      "Artículo 6. Incremento retributivo del personal al serv"
     ]
   ],
   "bovino": [
@@ -8049,6 +8343,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-93",
       "Artículo 93. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-262",
+      "Artículo 262."
     ]
   ],
   "bonn": [
@@ -8095,6 +8395,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-10",
       "Artículo 10. Medios de identificación de los cérvidos."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "bodegas": [
@@ -8179,6 +8485,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-77",
       "Artículo 77. Prórroga de las exenciones en la cotizació"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title5",
+      "art-37",
+      "Artículo 37. Prórroga de las exenciones en la cotizació"
     ]
   ],
   "bodega": [
@@ -8539,6 +8851,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-13",
       "Artículo 13. Prohibiciones."
+    ],
+    [
+      "BOE-A-2025-24838",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y contenido."
     ]
   ],
   "bolos": [
@@ -8635,6 +8953,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-413",
       "Artículo 413."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-106",
+      "Artículo 106."
     ]
   ],
   "bomboneria": [
@@ -9133,6 +9457,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title11",
       "art-58",
       "Artículo 58. Cuantías."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-395",
+      "Artículo 395."
     ]
   ],
   "borbon": [
@@ -9597,6 +9933,42 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-30",
       "Artículo 30. Beneficiarios y descripción de la práctica"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-147",
+      "Artículo 147."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-373",
+      "Artículo 373."
     ]
   ],
   "bote": [
@@ -9891,6 +10263,100 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-33",
       "Artículo 33. Obligaciones del operador en relación con "
+    ]
+  ],
+  "borna": [
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ]
+  ],
+  "bovidos": [
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-89",
+      "Artículo 89."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-239",
+      "Artículo 239."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-251",
+      "Artículo 251."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-347",
+      "Artículo 347."
+    ]
+  ],
+  "bozal": [
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-347",
+      "Artículo 347."
+    ]
+  ],
+  "bolera": [
+    [
+      "BOE-A-2007-2956",
+      "title2",
+      "art-6",
+      "Artículo 6. Asignaturas que constituyen el currículo."
+    ],
+    [
+      "BOE-A-2007-2956",
+      "title4",
+      "art-12",
+      "Artículo 12. Promoción."
+    ]
+  ],
+  "bonobo": [
+    [
+      "BOE-A-2013-1337",
+      "title4",
+      "art-21",
+      "Artículo 21. Primates."
+    ]
+  ],
+  "botellones": [
+    [
+      "BOE-A-2011-16174",
+      "title3",
+      "art-13",
+      "Artículo 13. Principios generales del marcado Π."
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title3",
+      "art-14",
+      "Artículo 14. Reglas y condiciones para la colocación de"
+    ]
+  ],
+  "bop": [
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ]
+  ],
+  "bombeados": [
+    [
+      "BOE-A-2016-2827",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ]
 };

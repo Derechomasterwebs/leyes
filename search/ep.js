@@ -205,6 +205,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title7",
       "art-326-ter",
       "Artículo 326 ter. Valoración de daños al dominio públic"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title4",
+      "art-27",
+      "Artículo 27. Línea de ayudas DANA/ICO-MAPA-SAECA destin"
     ]
   ],
   "epoca": [
@@ -351,6 +357,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-290",
+      "Artículo 290."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-389",
+      "Artículo 389."
     ]
   ],
   "epidemiologica": [
@@ -1045,6 +1063,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-6",
       "Artículo 6. Tecnologías objeto de la evaluación."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-61",
+      "Artículo 61. Excepciones a la obligación de retener y d"
     ]
   ],
   "epigrafe": [
@@ -1833,6 +1857,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-40",
       "Artículo 40."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title10",
+      "art-71",
+      "Artículo 71. Concesión directa de subvenciones para tit"
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio",
+      "Artículo primero. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-61",
+      "Artículo 61. Excepciones a la obligación de retener y d"
     ]
   ],
   "epocas": [
@@ -1913,6 +1955,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2007-1221",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos específicos de las enseñanzas pro"
     ]
   ],
   "epidemiologicas": [
@@ -2201,6 +2249,156 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-23",
       "Artículo 23. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-60",
+      "Artículo 60."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-74",
+      "Artículo 74."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-94",
+      "Artículo 94."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-132",
+      "Artículo 132."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-134",
+      "Artículo 134."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-147",
+      "Artículo 147."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-154",
+      "Artículo 154."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-155",
+      "Artículo 155."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-163",
+      "Artículo 163."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-169",
+      "Artículo 169."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title4",
+      "art-190",
+      "Artículo 190."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title4",
+      "art-192",
+      "Artículo 192."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title4",
+      "art-194",
+      "Artículo 194."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title4",
+      "art-205",
+      "Artículo 205."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-269",
+      "Artículo 269."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-275",
+      "Artículo 275."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-350",
+      "Artículo 350."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-396",
+      "Artículo 396."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-399",
+      "Artículo 399."
     ]
   ],
   "episiotomia": [
@@ -2439,6 +2637,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-10",
       "Artículo 10. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title3",
+      "art-13",
+      "Artículo 13. Devolución de gastos y concesión de ayudas"
     ]
   ],
   "epizootica": [
@@ -2453,6 +2657,72 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title5",
       "art-77",
       "Artículo 77. Medidas cautelares."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-110",
+      "Artículo 110."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-142",
+      "Artículo 142."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-144",
+      "Artículo 144."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-156",
+      "Artículo 156."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-239",
+      "Artículo 239."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-256",
+      "Artículo 256."
     ]
   ],
   "epizootia": [
@@ -2479,6 +2749,204 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-39",
+      "Artículo 39."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-72",
+      "Artículo 72."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-108",
+      "Artículo 108."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-110",
+      "Artículo 110."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-111",
+      "Artículo 111."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-115",
+      "Artículo 115."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-117",
+      "Artículo 117."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-124",
+      "Artículo 124."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-137",
+      "Artículo 137."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-140",
+      "Artículo 140."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title4",
+      "art-191",
+      "Artículo 191."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-209",
+      "Artículo 209."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-240",
+      "Artículo 240."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-242",
+      "Artículo 242."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-246",
+      "Artículo 246."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-298",
+      "Artículo 298."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-301",
+      "Artículo 301."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-313",
+      "Artículo 313."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-315",
+      "Artículo 315."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-324",
+      "Artículo 324."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-328",
+      "Artículo 328."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-329",
+      "Artículo 329."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-333",
+      "Artículo 333."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-336",
+      "Artículo 336."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-337",
+      "Artículo 337."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-338",
+      "Artículo 338."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-339",
+      "Artículo 339."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-341",
+      "Artículo 341."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-355",
+      "Artículo 355."
     ]
   ],
   "epizootico": [
@@ -2505,6 +2973,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-9",
       "Artículo 9. Funciones del veterinario oficial, autoriza"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-102",
+      "Artículo 102."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-239",
+      "Artículo 239."
     ]
   ],
   "epizootiologicos": [
@@ -2583,6 +3069,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-1981-12774",
+      "title2",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "epitome": [
@@ -2749,6 +3241,36 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-28",
       "Artículo 28. Garantías de seguridad."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-60",
+      "Artículo 60."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-65",
+      "Artículo 65."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-109",
+      "Artículo 109."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-175",
+      "Artículo 175."
     ]
   ],
   "epa": [
@@ -2853,6 +3375,58 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title5",
       "art-46",
       "Artículo 46. Deducciones por inversiones."
+    ]
+  ],
+  "epizootologia": [
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title4",
+      "art-200",
+      "Artículo 200."
+    ]
+  ],
+  "epizootologico": [
+    [
+      "BOE-A-1955-4699",
+      "title4",
+      "art-199",
+      "Artículo 199."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title4",
+      "art-200",
+      "Artículo 200."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title4",
+      "art-201",
+      "Artículo 201."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title4",
+      "art-202",
+      "Artículo 202."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title4",
+      "art-203",
+      "Artículo 203."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title4",
+      "art-204",
+      "Artículo 204."
     ]
   ]
 };

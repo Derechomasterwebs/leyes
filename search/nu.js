@@ -6195,6 +6195,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-185",
       "Artículo 185."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-163",
+      "Artículo 163."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-291",
+      "Artículo 291."
     ]
   ],
   "numericos": [
@@ -6251,6 +6269,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-27",
       "Artículo 27. Competencias del Ministerio de Industria, "
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title11",
+      "art-75",
+      "Artículo 75. Medidas de apoyo del Instituto Geográfico "
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-6",
+      "Artículo 6. Amortización según números dígitos."
     ]
   ],
   "numerica": [
@@ -6523,6 +6553,48 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2007-1221",
+      "title3",
+      "art-8",
+      "Artículo 8. Calificación de las pruebas de acceso."
+    ],
+    [
+      "BOE-A-2007-1221",
+      "title4",
+      "art-11",
+      "Artículo 11. Evaluación."
+    ],
+    [
+      "BOE-A-2007-2956",
+      "title3",
+      "art-8",
+      "Artículo 8. Calificación de las pruebas de acceso."
+    ],
+    [
+      "BOE-A-2007-2956",
+      "title4",
+      "art-11",
+      "Artículo 11. Evaluación."
+    ],
+    [
+      "BOE-A-2009-17431",
+      "title3",
+      "art-6",
+      "Artículo 6. Requisitos."
+    ],
+    [
+      "BOE-A-2016-7337",
+      "title1",
+      "art-9",
+      "Artículo 9. Calificación de las pruebas."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title9",
+      "art-63",
+      "Artículo 63. Estancia formativa en empresa y módulo de "
     ]
   ],
   "nulo": [
@@ -7071,6 +7143,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-12",
       "Artículo 12. Principios generales."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-274",
+      "Artículo 274."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title6",
+      "art-46",
+      "Artículo 46. Prohibición del despido y otras medidas de"
     ]
   ],
   "nula": [
@@ -7463,6 +7547,30 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-44",
       "Artículo 44. Deducciones de la cuota."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-87",
+      "Artículo 87."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title6",
+      "art-42",
+      "Artículo 42. Ausencias justificadas y Plan Mecuida extr"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-41",
+      "Artículo 41. Incompatibilidades, incapacidades y prohib"
     ]
   ],
   "nulas": [
@@ -8301,6 +8409,36 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "articulo-setenta-y-cinco",
       "Artículo setenta y cinco"
+    ],
+    [
+      "BOE-A-1974-289",
+      "title1",
+      "art-8",
+      "Articulo 8."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-28",
+      "Artículo 28. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-31",
+      "Artículo 31. Impugnación de acuerdos de la Asamblea Gen"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-37",
+      "Artículo 37. Impugnación de los acuerdos del Consejo Re"
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title2",
+      "art-5",
+      "Artículo 5. Eficacia del Registro."
     ]
   ],
   "numerosa": [
@@ -8519,6 +8657,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-29",
       "Artículo 29. Oferta."
+    ],
+    [
+      "BOE-A-2009-17431",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos."
     ]
   ],
   "nuclear": [
@@ -10083,6 +10227,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-11",
       "Artículo 11. Aspectos específicos de la evaluación clín"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title5",
+      "art-35",
+      "Artículo 35. Prórroga del aplazamiento del pago de cuot"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-64",
+      "Artículo 64. Acuerdo de fusión."
     ]
   ],
   "numerosas": [
@@ -10325,6 +10481,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-154",
       "Artículo 154."
+    ],
+    [
+      "BOE-A-2009-17431",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos."
     ]
   ],
   "nucleo": [
@@ -11025,6 +11187,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title4",
+      "art-27",
+      "Artículo 27. Legalización de libros societarios."
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title5",
+      "art-39",
+      "Artículo 39. Documentación del Registro."
     ]
   ],
   "numismatico": [
@@ -12039,6 +12213,36 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-399",
       "Artículo 399. Signos de la denominación."
+    ],
+    [
+      "BOE-A-2016-7337",
+      "title2",
+      "art-16",
+      "Artículo 16. Obtención del título."
+    ],
+    [
+      "BOE-A-2016-7337",
+      "title3",
+      "art-21",
+      "Artículo 21. Obtención del título de Bachiller."
+    ],
+    [
+      "BOE-A-2016-7337",
+      "title4",
+      "art-22",
+      "Artículo 22. Evaluaciones finales de Educación Básica y"
+    ],
+    [
+      "BOE-A-2016-7337",
+      "title4",
+      "art-23",
+      "Artículo 23. Pruebas para la obtención directa del títu"
+    ],
+    [
+      "BOE-A-2016-7337",
+      "title4",
+      "art-24",
+      "Artículo 24. Pruebas para la obtención directa del títu"
     ]
   ],
   "nupcias": [
@@ -12403,6 +12607,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-43",
       "Artículo 43. Cese de la protección subsidiaria."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación del artículo 32 de la Ley Orgá"
     ]
   ],
   "nucleares": [
@@ -12849,6 +13059,30 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-28",
       "Artículo 28. Licencia General para Transferencias Intra"
+    ],
+    [
+      "BOE-A-2022-12015",
+      "title5",
+      "art-21",
+      "Artículo 21. Prueba selectiva."
+    ],
+    [
+      "BOE-A-2007-22437",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-22437",
+      "title3",
+      "art-17",
+      "Artículo 17. Otras medidas de transparencia."
+    ],
+    [
+      "BOE-A-2008-16387",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "numerico": [
@@ -12917,6 +13151,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-6",
+      "Artículo 6. Amortización según números dígitos."
     ]
   ],
   "num": [
@@ -14065,6 +14305,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-3",
       "Artículo 3. Encomienda del servicio público de radio y "
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "nube": [
@@ -14103,6 +14349,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos y actividades subvencionables."
     ]
   ],
   "nutritiva": [
@@ -14833,6 +15085,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-410",
       "Artículo 410. Entrada de solicitudes."
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title5",
+      "art-39",
+      "Artículo 39. Documentación del Registro."
     ]
   ],
   "nuestros": [
@@ -14867,6 +15125,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-295",
       "Artículo 295 (1)."
+    ],
+    [
+      "BOE-A-2015-5854",
+      "title1",
+      "art-6",
+      "Artículo 6. Actuaciones ante el tráfico no permitido qu"
     ]
   ],
   "nucleoelectrica": [
@@ -15089,6 +15353,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title7",
       "art-29",
       "Artículo 29. Competencias."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "nutriran": [

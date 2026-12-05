@@ -717,6 +717,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-109",
       "Artículo 109. Modificación de la Ley 41/1995, de 22 de "
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title1",
+      "art-5",
+      "Artículo 5. Libre circulación de los equipos."
+    ],
+    [
+      "BOE-A-2010-9994",
+      "title2",
+      "art-5",
+      "Artículo 5. Aplicaciones particulares."
     ]
   ],
   "frente": [
@@ -2719,6 +2737,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-26",
+      "Artículo 26. Derecho de voto."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio",
+      "Artículo primero. Modificación del Código de Comercio."
     ]
   ],
   "frescos": [
@@ -2823,6 +2853,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title4",
+      "art-30",
+      "Artículo 30. Medidas para facilitar el apoyo logístico "
     ]
   ],
   "frontera": [
@@ -3563,6 +3605,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-204",
       "Artículo 204."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-101",
+      "Artículo 101."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-106",
+      "Artículo 106."
     ]
   ],
   "fraude": [
@@ -4805,6 +4865,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-18",
       "Artículo 18. Determinación de la base imponible."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-59-bis",
+      "Artículo 59 bis. Autoliquidaciones rectificativas."
     ]
   ],
   "fraccionaria": [
@@ -5115,6 +5181,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2007-22437",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad de la Ley."
+    ],
+    [
+      "BOE-A-2007-22437",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-22437",
+      "title2",
+      "art-6",
+      "Artículo 6. Resolución."
     ]
   ],
   "fraudulentos": [
@@ -5273,6 +5357,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-8",
       "Artículo 8. Principios relativos a la calidad de los da"
+    ],
+    [
+      "BOE-A-2015-5854",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-5854",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de tráfico irregular con fines fra"
+    ],
+    [
+      "BOE-A-2015-5854",
+      "title1",
+      "art-4",
+      "Artículo 4. Identificación de tráfico no permitido y tr"
+    ],
+    [
+      "BOE-A-2015-5854",
+      "title1",
+      "art-6",
+      "Artículo 6. Actuaciones ante el tráfico no permitido qu"
     ]
   ],
   "francas": [
@@ -5697,6 +5805,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-21",
       "Artículo 21. Solicitudes presentadas en puestos fronter"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-96",
+      "Artículo 96."
     ]
   ],
   "fraudulentas": [
@@ -5917,6 +6031,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-13",
       "Artículo 13. Escepticismo y juicio profesionales."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title2",
+      "art-5",
+      "Artículo 5. Resolución y suspensión temporal de los con"
     ]
   ],
   "frecuencia": [
@@ -7259,6 +7379,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-7",
       "Artículo 7. Descuentos, reducciones y exenciones."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "francesa": [
@@ -8081,6 +8207,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General de Relaciones Internacion"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-96",
+      "Artículo 96."
     ]
   ],
   "franca": [
@@ -9799,6 +9937,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-unico-aprobacion",
       "Artículo único. Aprobación."
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title1",
+      "art-1",
+      "Artículo 1. Tipo impositivo aplicable temporalmente del"
     ]
   ],
   "franqueados": [
@@ -10165,6 +10309,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-28",
       "Artículo 28. Prueba de acceso a la universidad para per"
+    ],
+    [
+      "BOE-A-2017-15367",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "fronteras": [
@@ -10641,6 +10791,42 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General de Relaciones Internacion"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-93",
+      "Artículo 93."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-106",
+      "Artículo 106."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-110",
+      "Artículo 110."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-153",
+      "Artículo 153."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-235",
+      "Artículo 235."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-397",
+      "Artículo 397."
     ]
   ],
   "fronterizo": [
@@ -10811,6 +10997,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-21",
       "Artículo 21. Solicitudes presentadas en puestos fronter"
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-96",
+      "Artículo 96."
     ]
   ],
   "fraudulentamente": [
@@ -11157,6 +11355,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-34",
       "Artículo 34. Intervención en el procedimiento de solici"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-106",
+      "Artículo 106."
     ]
   ],
   "fraudulenta": [
@@ -11713,6 +11923,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-38",
       "Artículo 38. Entidades con presencia en territorio espa"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title1",
+      "art-9",
+      "Artículo 9. Actualización de las entregas a cuenta de l"
     ]
   ],
   "frustrado": [
@@ -11993,6 +12209,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-198",
       "Artículo 198."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title3",
+      "art-11",
+      "Artículo 11. Reducción en 2024 del rendimiento neto cal"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title3",
+      "art-12",
+      "Artículo 12. Renuncia extraordinaria al método de estim"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-26",
+      "Artículo 26. Derecho de voto."
     ]
   ],
   "franjas": [
@@ -12779,6 +13013,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-23",
       "Artículo 23. Resolución de contratos."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-59-bis",
+      "Artículo 59 bis. Autoliquidaciones rectificativas."
     ]
   ],
   "francisco": [
@@ -12793,6 +13039,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Duración de los programas de apoyo."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title1",
+      "art-3",
+      "Artículo 3. Naturaleza y Régimen Jurídico de la Obra Pí"
     ]
   ],
   "fraccionara": [
@@ -13023,6 +13275,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-16",
       "Artículo 16. Contenido del derecho de propiedad del sue"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-69",
+      "Artículo 69. Procedimiento de compensación y abono de c"
     ]
   ],
   "fraudulento": [
@@ -13395,6 +13653,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-23",
       "Artículo 23. Reparación de instalaciones."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-99",
+      "Artículo 99. Objeto y ámbito."
     ]
   ],
   "frenado": [
@@ -13779,6 +14043,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-14-bis",
       "Artículo 14 bis. Precio del agua."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-77",
+      "Artículo 77. Medidas excepcionales para otorgar protecc"
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title5",
+      "art-28",
+      "Artículo 28. Procedimiento de salvaguardia de la Unión "
+    ],
+    [
+      "BOE-A-2002-4099",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "fracturacion": [
@@ -14339,6 +14621,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-29",
       "Artículo 29. Tasa por inspecciones y controles veterina"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-94",
+      "Artículo 94."
     ]
   ],
   "frustracion": [
@@ -15401,6 +15689,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-16",
       "Artículo 16. Requisitos de los vehículos."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title4",
+      "art-25",
+      "Artículo 25. Medidas de recuperación del potencial prod"
     ]
   ],
   "franquearlas": [
@@ -15647,6 +15941,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-59",
       "Artículo 59. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "franquear": [
@@ -15695,6 +15995,14 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ]
+  ],
+  "fragmentadas": [
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

@@ -2481,6 +2481,24 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title2",
       "art-21",
       "Artículo 21. Programa de difusión de la mejora y certám"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-371",
+      "Artículo 371."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "zootecnicos": [
@@ -2543,6 +2561,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-12",
       "Artículo 12. Requisitos zootécnicos y de trazabilidad d"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "zootecnicas": [
@@ -3113,6 +3137,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-10",
       "Artículo 10. Excepciones a los requisitos para la comer"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title5",
+      "art-34",
+      "Artículo 34. Evaluación de proyectos."
     ]
   ],
   "zoosanitaria": [

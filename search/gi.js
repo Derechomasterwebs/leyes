@@ -285,6 +285,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title6",
       "art-46",
       "Artículo 46. Exenciones del Impuesto sobre Transmisione"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-62",
+      "Artículo 62. Sujetos obligados a retener o a efectuar u"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-63",
+      "Artículo 63. Calificación de los activos financieros y "
     ]
   ],
   "girar": [
@@ -413,6 +425,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title10",
       "art-51",
       "Artículo 51. Liquidación provisional."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-112",
+      "Artículo 112."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-113",
+      "Artículo 113."
     ]
   ],
   "giros": [
@@ -569,6 +593,36 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title4",
       "art-25",
       "Artículo 25. Conductores, peatones y animales."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-83",
+      "Artículo 83."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-112",
+      "Artículo 112."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-115",
+      "Artículo 115."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-148",
+      "Artículo 148."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-386",
+      "Artículo 386."
     ]
   ],
   "girarse": [
@@ -1135,6 +1189,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-36",
       "Artículo 36. Efectos de la concesión del derecho de asi"
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1986-26182",
+      "title1",
+      "art-1",
+      "Art. 1."
     ]
   ],
   "ginecologicas": [
@@ -1199,6 +1265,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-8",
       "Artículo 8. Supuestos especiales de aplazamiento y frac"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title2",
+      "art-8",
+      "Artículo 8. Aplazamiento de facturas correspondientes a"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-63",
+      "Artículo 63. Calificación de los activos financieros y "
     ]
   ],
   "girona": [
@@ -1465,6 +1543,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "giese": [

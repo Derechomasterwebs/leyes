@@ -7161,6 +7161,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-14",
       "Artículo 14. Funcionamiento del Pleno y de la Comisión "
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title2",
+      "art-108",
+      "Artículo 108. Fomento del cooperativismo."
     ]
   ],
   "taquillas": [
@@ -7543,6 +7549,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-89",
       "Artículo 89. Quorum."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-230",
+      "Artículo 230."
+    ],
+    [
+      "BOE-A-2009-18731",
+      "title2",
+      "art-5",
+      "Artículo 5. Regímenes de autorización."
     ]
   ],
   "tacita": [
@@ -7857,6 +7875,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "articulo-setenta-y-dos",
       "Artículo setenta y dos"
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido de las convocatorias."
     ]
   ],
   "tablon": [
@@ -8189,6 +8213,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-44",
       "Artículo 44."
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title6",
+      "art-23",
+      "Artículo 23. Publicación de las evaluaciones anuales y "
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title6",
+      "art-24",
+      "Artículo 24. Procedimiento para la revisión de las eval"
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title6",
+      "art-25",
+      "Artículo 25. La evaluación final del periodo de residen"
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title3",
+      "art-25",
+      "Artículo 25. Modificación de la Ley 30/1992, de 26 de n"
     ]
   ],
   "tablones": [
@@ -8287,6 +8335,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-28",
       "Artículo 28. Notificación."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title3",
+      "art-25",
+      "Artículo 25. Modificación de la Ley 30/1992, de 26 de n"
     ]
   ],
   "tasacion": [
@@ -10171,6 +10225,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-11",
       "Artículo 11. Actividades promocionales."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title2",
+      "art-19",
+      "Artículo 19. Modificación de la Ley 16/2003, de 28 de m"
     ]
   ],
   "taxis": [
@@ -11813,6 +11873,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-107",
       "Artículo 107. Subcontratación."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones generales de alojamiento y cuid"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title7",
+      "art-41",
+      "Artículo 41. Coordinación, deber de información y publi"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title7",
+      "art-43",
+      "Artículo 43. Órganos habilitados."
     ]
   ],
   "tablas": [
@@ -12199,6 +12277,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "articulo-veinticuatro-determinacion-inicial-de-haberes-de-cl",
       "Artículo veinticuatro. Determinación inicial de haberes"
+    ],
+    [
+      "BOE-A-2016-7337",
+      "title1",
+      "art-4",
+      "Artículo 4. Pruebas, unidades de evaluación y tipos de "
     ]
   ],
   "taxonomia": [
@@ -12263,6 +12347,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-316",
       "Artículo 316."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-151",
+      "Artículo 151."
     ]
   ],
   "tasadora": [
@@ -13453,6 +13543,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-20",
       "Artículo 20. Derecho de uso de vivienda militar."
+    ],
+    [
+      "BOE-A-2009-18731",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "tasador": [
@@ -13673,6 +13769,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-107",
       "Artículo 107. Tasas y Tributos Parafiscales."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-113",
+      "Artículo 113."
     ]
   ],
   "tanques": [
@@ -14361,6 +14463,36 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-198",
       "Artículo 198."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title10",
+      "art-73",
+      "Artículo 73. Ampliación del plazo de ejecución de las a"
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-11",
+      "Artículo 11. Pago y justificación."
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-15",
+      "Artículo 15. Protección de datos de carácter personal y"
+    ],
+    [
+      "BOE-A-2010-9994",
+      "title2",
+      "art-4",
+      "Artículo 4. Procedimiento de obtención de la homologaci"
+    ],
+    [
+      "BOE-A-2010-9994",
+      "title5",
+      "art-12",
+      "Artículo 12. Tarjetas de inspección técnica de vehículo"
     ]
   ],
   "talones": [
@@ -14907,6 +15039,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title9",
+      "art-66",
+      "Artículo 66. Medidas en materia de enseñanzas profesion"
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos y actividades subvencionables."
+    ],
+    [
+      "BOE-A-1981-12774",
+      "title2",
+      "articulo-once",
+      "Artículo once."
     ]
   ],
   "tabletas": [
@@ -15119,6 +15269,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General de Patrimonio Cultural y "
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos y actividades subvencionables."
     ]
   ],
   "tarjeta": [
@@ -16295,6 +16451,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-198",
       "Artículo 198."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title3",
+      "art-13",
+      "Artículo 13. Requisitos específicos."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title6",
+      "art-54",
+      "Artículo 54. Adquisición de nuevas especialidades por e"
     ]
   ],
   "tableros": [
@@ -17105,6 +17273,36 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-1986-26182",
+      "title1",
+      "art-3",
+      "Art. 3."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-4",
+      "Artículo 4. Amortización según la tabla de amortización"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-5",
+      "Artículo 5. Amortización según porcentaje constante."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-6",
+      "Artículo 6. Amortización según números dígitos."
     ]
   ],
   "talento": [
@@ -17695,6 +17893,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-41",
       "Artículo 41. Procedimientos y calendarios de ventas"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-92",
+      "Artículo 92. Transmisión de derechos."
     ]
   ],
   "tangible": [
@@ -18127,6 +18331,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title9",
       "art-74",
       "Artículo 74. Infracciones consideradas leves."
+    ],
+    [
+      "BOE-A-2009-17431",
+      "title4",
+      "art-7",
+      "Artículo 7. Principios generales."
     ]
   ],
   "tacha": [
@@ -18185,6 +18395,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-245-bis",
       "Artículo 245 bis. Tramitación y decisión de la solicitu"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-150",
+      "Artículo 150."
     ]
   ],
   "tactico": [
@@ -18851,6 +19067,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-49",
       "Artículo 49. Subasignaciones."
+    ],
+    [
+      "BOE-A-2015-5854",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de tráfico irregular con fines fra"
     ]
   ],
   "tarifarios": [
@@ -19119,6 +19341,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-13",
       "Artículo 13. Atención a la diversidad."
+    ],
+    [
+      "BOE-A-2009-17431",
+      "title4",
+      "art-8",
+      "Artículo 8. Aspectos a desarrollar."
     ]
   ],
   "tantum": [
@@ -19845,6 +20073,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-39",
       "Artículo 39. Justificación de la circulación y tenencia"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-98",
+      "Artículo 98."
     ]
   ],
   "tarifacion": [
@@ -21221,6 +21455,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-51",
       "Artículo 51. Habilitación al Real Patronato sobre Disca"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-80",
+      "Artículo 80. Subvención para financiar prestaciones bás"
     ]
   ],
   "tactil": [
@@ -21825,6 +22065,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-10",
       "Artículo 10. Controladores autorizados."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-122",
+      "Artículo 122."
     ]
   ],
   "tazacorte": [
@@ -22061,6 +22307,28 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-20",
       "Artículo 20."
+    ]
+  ],
+  "taponara": [
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-160",
+      "Artículo 160."
+    ]
+  ],
+  "tambori": [
+    [
+      "BOE-A-2007-1221",
+      "title1",
+      "art-4",
+      "Artículo 4. Especialidades de las enseñanzas profesiona"
+    ],
+    [
+      "BOE-A-2007-1221",
+      "title2",
+      "art-6",
+      "Artículo 6. Asignaturas que constituyen el currículo."
     ]
   ]
 };

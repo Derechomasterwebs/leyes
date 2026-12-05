@@ -367,6 +367,18 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title8",
       "art-125",
       "Artículo 125. Registros de Contratos."
+    ],
+    [
+      "BOE-A-2009-18731",
+      "title5",
+      "art-22",
+      "Artículo 22. Obligaciones de información de los prestad"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title2",
+      "art-9",
+      "Artículo 9. Aplazamiento de facturas correspondientes a"
     ]
   ],
   "ive": [
@@ -423,6 +435,14 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title1",
       "art-11",
       "Artículo 11. Procedimiento de inclusión de una sustanci"
+    ]
+  ],
+  "ivap": [
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ]
 };

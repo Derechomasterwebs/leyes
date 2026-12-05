@@ -211,6 +211,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-39",
       "Artículo 39. Exenciones."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-80",
+      "Artículo 80. Subvención para financiar prestaciones bás"
     ]
   ],
   "rol": [
@@ -521,6 +527,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-245",
+      "Artículo 245."
     ]
   ],
   "rotacion": [
@@ -721,6 +733,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "articulo-septimo-la-comision-general",
       "Artículo séptimo. La Comisión General."
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title6",
+      "art-21",
+      "Artículo 21. Rotaciones externas, su autorización y eva"
+    ],
+    [
+      "BOE-A-2022-12015",
+      "title5",
+      "art-20",
+      "Artículo 20. Personas con discapacidad."
+    ],
+    [
+      "BOE-A-2007-5441",
+      "title1",
+      "art-4",
+      "Artículo 4. Funcionamiento."
     ]
   ],
   "roles": [
@@ -807,6 +837,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-9",
       "Artículo 9. Campañas institucionales de prevención e in"
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-7",
+      "Artículo 7. Entidades adheridas."
     ]
   ],
   "rodeado": [
@@ -1257,6 +1293,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "ropas": [
@@ -1349,6 +1391,30 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-62-quinquies",
       "Artículo 62 quinquies. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-117",
+      "Artículo 117."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-169",
+      "Artículo 169."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-253",
+      "Artículo 253."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-333",
+      "Artículo 333."
     ]
   ],
   "ronda": [
@@ -1743,6 +1809,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title9",
       "art-364",
       "Artículo 364. Normas Técnicas de Seguridad de Presas y "
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "rodaje": [
@@ -1805,6 +1877,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-18",
       "Artículo 18. Inversiones en largometrajes y cortometraj"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title10",
+      "art-69",
+      "Artículo 69. Ampliación de plazos para películas benefi"
     ]
   ],
   "rogado": [
@@ -2315,6 +2393,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-26",
       "Artículo 26. Órganos operativos."
+    ],
+    [
+      "BOE-A-2004-21914",
+      "title2",
+      "art-3",
+      "Artículo 3. Objeto de la entidad."
     ]
   ],
   "rodado": [
@@ -2529,6 +2613,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-199",
       "Artículo 199."
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title1",
+      "art-3",
+      "Artículo 3. Libre circulación."
     ]
   ],
   "rotaciones": [
@@ -2573,6 +2663,30 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-74",
       "Artículo 74. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title4",
+      "art-11",
+      "Artículo 11. El tutor. Concepto, funciones y nombramien"
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title6",
+      "art-18",
+      "Artículo 18. El libro del residente. Concepto, caracter"
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title6",
+      "art-20",
+      "Artículo 20. La evaluación anual."
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title6",
+      "art-21",
+      "Artículo 21. Rotaciones externas, su autorización y eva"
     ]
   ],
   "romper": [
@@ -2779,6 +2893,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title4",
+      "art-26",
+      "Artículo 26. Ayuda extraordinaria para renovación de la"
     ]
   ],
   "robustos": [
@@ -2937,6 +3057,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "articulo-setenta-y-dos",
       "Artículo setenta y dos"
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "rombica": [
@@ -3339,6 +3465,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-38",
       "Artículo 38. Distribución y dispensación de medicamento"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "rodenticida": [
@@ -3981,6 +4113,46 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-101",
       "Artículo 101."
+    ]
+  ],
+  "rotando": [
+    [
+      "BOE-A-2008-3176",
+      "title5",
+      "art-15",
+      "Artículo 15. La responsabilidad progresiva del resident"
+    ]
+  ],
+  "roten": [
+    [
+      "BOE-A-2008-3176",
+      "title6",
+      "art-29",
+      "Artículo 29. Evaluación y control de calidad de la estr"
+    ]
+  ],
+  "rociando": [
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-158",
+      "Artículo 158."
+    ]
+  ],
+  "rotativas": [
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ]
+  ],
+  "rosca": [
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

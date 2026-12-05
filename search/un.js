@@ -2245,6 +2245,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-4",
       "Artículo 4. Dirección General de la Guardia Civil."
+    ],
+    [
+      "BOE-A-2010-9994",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio",
+      "Artículo primero. Modificación del Código de Comercio."
     ]
   ],
   "unicamente": [
@@ -4171,6 +4183,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-98",
       "Artículo 98."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title5",
+      "art-39",
+      "Artículo 39. Medidas en materia de suelo."
     ]
   ],
   "universal": [
@@ -6457,6 +6481,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. De los Estados de Gastos e Ingresos de los "
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title7",
+      "art-43",
+      "Artículo 43. Órganos habilitados."
+    ],
+    [
+      "BOE-A-2002-4099",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-9994",
+      "title4",
+      "art-9",
+      "Artículo 9. Procedimiento de conformidad de la producci"
     ]
   ],
   "unidades": [
@@ -13129,6 +13171,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-33",
       "Artículo 33. Obligaciones del operador en relación con "
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-81",
+      "Artículo 81. Socios en situación de prueba."
     ]
   ],
   "unilaterales": [
@@ -13703,6 +13751,72 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-10",
       "Artículo 10. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-79",
+      "Artículo 79. Otras formas de colaboración económica."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title3",
+      "art-117",
+      "Artículo 117. Principio general."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title3",
+      "art-118",
+      "Artículo 118. Uniones de cooperativas."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title3",
+      "art-119",
+      "Artículo 119. Federaciones y confederaciones de coopera"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title3",
+      "art-120",
+      "Artículo 120. Normas comunes a las uniones, federacione"
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title3",
+      "art-24",
+      "Artículo 24. Inscripción de asociaciones de cooperativa"
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title3",
+      "art-26",
+      "Artículo 26. Otras obligaciones de las asociaciones de "
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-13",
+      "Artículo 13. Información y documentación sobre entidade"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title4",
+      "art-46",
+      "Artículo 46. Obligaciones de las agrupaciones de interé"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-61",
+      "Artículo 61. Excepciones a la obligación de retener y d"
     ]
   ],
   "unanimemente": [
@@ -14013,6 +14127,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-116",
       "Artículo 116. Asunción por los Ayuntamientos de la reca"
+    ],
+    [
+      "BOE-A-1999-645",
+      "title1",
+      "art-2",
+      "Artículo 2. Áreas funcionales de Trabajo y Asuntos Soci"
     ]
   ],
   "universalmente": [
@@ -14117,6 +14237,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-78",
+      "Artículo 78. Línea integral de subvenciones para financ"
     ]
   ],
   "unanimidad": [
@@ -14239,6 +14365,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "articulo-cincuenta",
       "Artículo cincuenta"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-23",
+      "Artículo 23. Convocatoria."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-26",
+      "Artículo 26. Derecho de voto."
     ]
   ],
   "unidas": [
@@ -14907,6 +15045,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "articulo-dieciseis",
       "Artículo dieciséis."
+    ],
+    [
+      "BOE-A-2007-22437",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-22437",
+      "title2",
+      "art-8",
+      "Artículo 8. Denegación de las solicitudes de autorizaci"
+    ],
+    [
+      "BOE-A-2007-22437",
+      "title3",
+      "art-17",
+      "Artículo 17. Otras medidas de transparencia."
     ]
   ],
   "undecima": [
@@ -15179,6 +15335,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2004-21914",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 7/1988, de 5 de abr"
+    ],
+    [
+      "BOE-A-2006-12687",
+      "title5",
+      "art-17",
+      "Artículo 17. Prueba de acceso a la universidad."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del Texto Refundido de l"
     ]
   ],
   "universalidad": [
@@ -16295,6 +16475,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-16",
       "Artículo 16. Procedimiento de liquidación de las cantid"
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title2",
+      "art-3",
+      "Artículo 3. Carácter del Registro de Sociedades Coopera"
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title5",
+      "art-36",
+      "Artículo 36. Del Registro de Sociedades Cooperativas."
     ]
   ],
   "unesco": [
@@ -17009,6 +17207,48 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-8",
       "Artículo 8. Comprobación de los requisitos para la apli"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title9",
+      "art-81",
+      "Artículo 81. Otros casos de operaciones de los disposit"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title9",
+      "art-83",
+      "Artículo 83. El repositorio nacional."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title9",
+      "art-86",
+      "Artículo 86. Gestión del Nodo SNSFarma."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title4",
+      "art-29",
+      "Artículo 29. Modificación de la Ley 39/2007, de 19 de n"
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2009-17431",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2009-17431",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos."
     ]
   ],
   "unitaria": [
@@ -17353,6 +17593,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-206",
       "Artículo 206. Órganos de negociación."
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title2",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title2",
+      "art-110",
+      "Artículo 110. Organización y procedimiento registral."
+    ],
+    [
+      "BOE-A-2010-9994",
+      "title2",
+      "art-5",
+      "Artículo 5. Aplicaciones particulares."
     ]
   ],
   "unida": [
@@ -18103,6 +18361,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-5",
       "Artículo 5. El Real Patronato de la Biblioteca Nacional"
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title5",
+      "art-14",
+      "Artículo 14. El deber general de supervisión."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title6",
+      "art-37",
+      "Artículo 37. Creación de los órganos encargados del bie"
     ]
   ],
   "unspsc": [
@@ -21093,6 +21369,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title11",
       "articulo-setenta-y-nueve",
       "Artículo setenta y nueve."
+    ],
+    [
+      "BOE-A-1990-23337",
+      "title2",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-2008-16387",
+      "title4",
+      "art-14",
+      "Artículo 14. Organismos notificados."
+    ],
+    [
+      "BOE-A-2008-16387",
+      "title5",
+      "art-19",
+      "Artículo 19. Cooperación entre los Estados miembros."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio",
+      "Artículo primero. Modificación del Código de Comercio."
     ]
   ],
   "unan": [
@@ -21469,6 +21769,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-185",
       "Artículo 185."
+    ],
+    [
+      "BOE-A-2009-18731",
+      "title4",
+      "art-19",
+      "Artículo 19. Garantías de información a través de la ve"
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido de las convocatorias."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-30",
+      "Artículo 30. Asamblea General de Delegados."
     ]
   ],
   "unificar": [
@@ -21549,6 +21867,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2007-5441",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "unira": [
@@ -21845,6 +22169,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-208",
       "Artículo 208. Inscripción de la separación o de la excl"
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio",
+      "Artículo primero. Modificación del Código de Comercio."
     ]
   ],
   "unidos": [
@@ -22137,6 +22467,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title8",
       "art-20",
       "Artículo 20. Principio de dirección única."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "uniprovincial": [
@@ -22205,6 +22541,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title10",
       "art-127",
       "Artículo 127. Tramitación de las solicitudes de autoriz"
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "unicameral": [
@@ -22921,6 +23263,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-11",
       "Artículo 11. Facturación de los cargos unitarios."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title2",
+      "art-3",
+      "Artículo 3. Flexibilización de los contratos de suminis"
     ]
   ],
   "unificarlos": [
@@ -23297,6 +23645,14 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios de la investigación empírica apl"
+    ]
+  ],
+  "uniendolos": [
+    [
+      "BOE-A-2008-16387",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

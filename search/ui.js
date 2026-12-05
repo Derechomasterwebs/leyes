@@ -103,6 +103,12 @@ window.BOE_SEARCH_SHARDS["ui"] = {
       "title8",
       "art-89",
       "Artículo 89. Duración de los títulos habilitantes para "
+    ],
+    [
+      "BOE-A-2015-5854",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de tráfico no permitido."
     ]
   ],
   "uimp": [

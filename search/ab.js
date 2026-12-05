@@ -133,6 +133,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-174",
+      "Artículo 174."
     ]
   ],
   "abanderamiento": [
@@ -255,6 +261,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-25",
       "Artículo 25. Tasas por los Servicios de Inspección y Co"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title4",
+      "art-53",
+      "Artículo 53. Procedimiento de solicitud del régimen."
     ]
   ],
   "abril": [
@@ -7337,6 +7349,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-97",
       "Artículo 97. Subastas electrónicas."
+    ],
+    [
+      "BOE-A-2015-5854",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de tráfico irregular con fines fra"
     ]
   ],
   "abono": [
@@ -11771,6 +11789,42 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-111",
       "Artículo 111. Modificaciones no previstas en el pliego "
+    ],
+    [
+      "BOE-A-1974-289",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 42/2006, de 28 de di"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-63",
+      "Artículo 63. Fusión."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-70",
+      "Artículo 70. Disolución."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-71",
+      "Artículo 71. Liquidación."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-77",
+      "Artículo 77. Cooperativas de segundo grado."
     ]
   ],
   "abonados": [
@@ -12583,6 +12637,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios de la investigación empírica apl"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-89",
+      "Artículo 89. Garantía de acceso a bienes o servicios es"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-75",
+      "Artículo 75. Adjudicación del haber social."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-61",
+      "Artículo 61. Excepciones a la obligación de retener y d"
     ]
   ],
   "abonaran": [
@@ -13053,6 +13125,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-117",
       "Artículo 117. Entregas a cuenta y liquidaciones definit"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-41",
+      "Artículo 41."
     ]
   ],
   "abonara": [
@@ -15345,6 +15429,30 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title10",
       "art-292",
       "Artículo 292. Tramitación de la iniciativa de reforma e"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title6",
+      "art-65",
+      "Artículo 65. Procedimiento para las modificaciones de i"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-166",
+      "Artículo 166."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-71",
+      "Artículo 71. Liquidación."
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title5",
+      "art-39",
+      "Artículo 39. Documentación del Registro."
     ]
   ],
   "abonando": [
@@ -15557,6 +15665,30 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title6",
+      "art-21",
+      "Artículo 21. Rotaciones externas, su autorización y eva"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-85",
+      "Artículo 85. Medidas de concesión de licencias y abono "
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-86",
+      "Artículo 86. Medidas de concesión de licencias y abono "
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-87",
+      "Artículo 87. Medidas de concesión de licencias y abono "
     ]
   ],
   "abandonar": [
@@ -15979,6 +16111,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-22",
       "Artículo 22. Conservación, reparaciones y gastos reperc"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-168",
+      "Artículo 168."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title6",
+      "art-41",
+      "Artículo 41. Protección de la salud."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-84",
+      "Artículo 84. Suspensión y excedencias."
     ]
   ],
   "abuso": [
@@ -16695,6 +16845,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "articulo-noventa-y-cinco",
       "Artículo noventa y cinco"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-24",
+      "Artículo 24. Condiciones de prescripción y dispensación"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-16-bis",
+      "Artículo 16 bis. Derechos de información y participació"
     ]
   ],
   "absentismo": [
@@ -16915,6 +17077,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-22",
       "Artículo 22. Fundamento, ejercicio y garantía de la inv"
+    ],
+    [
+      "BOE-A-2021-11046",
+      "title1",
+      "art-7",
+      "Artículo 7. Proporcionalidad."
+    ],
+    [
+      "BOE-A-2009-18731",
+      "title3",
+      "art-13",
+      "Artículo 13. Excepciones a la libre prestación de servi"
     ]
   ],
   "abstenerse": [
@@ -17415,6 +17589,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title3",
+      "art-8",
+      "Artículo 8. Reglas adicionales sobre composición y func"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-26",
+      "Artículo 26. Derecho de voto."
     ]
   ],
   "abstencion": [
@@ -18029,6 +18215,48 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "articulo-ochenta",
       "Artículo ochenta"
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title6",
+      "art-24",
+      "Artículo 24. Procedimiento para la revisión de las eval"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title5",
+      "art-33",
+      "Artículo 33. Solicitud y autorización de proyectos."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-7",
+      "Artículo 7. La Presidencia."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-9",
+      "Artículo 9. Composición del Consejo Rector."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-13",
+      "Artículo 13. La Dirección General."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-21",
+      "Artículo 21. Régimen de funcionamiento del Consejo Inte"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-44",
+      "Artículo 44. Funciones y competencias."
     ]
   ],
   "abstengan": [
@@ -18067,6 +18295,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-69",
       "Artículo 69. Especialidades en materia de procedimiento"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-361",
+      "Artículo 361."
     ]
   ],
   "abstendran": [
@@ -18213,6 +18447,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-30",
       "Artículo 30. Comité interno de coordinación y Unidad de"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-63",
+      "Artículo 63. Fusión."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-63",
+      "Artículo 63. Calificación de los activos financieros y "
     ]
   ],
   "abonada": [
@@ -18581,6 +18827,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-16",
       "Artículo 16. Procedimiento de liquidación de las cantid"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title4",
+      "art-24",
+      "Artículo 24. Ayuda extraordinaria para compensar la pér"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-89",
+      "Artículo 89. Garantía de acceso a bienes o servicios es"
     ]
   ],
   "abogacia": [
@@ -19713,6 +19971,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-403",
       "Artículo 403. Indicación de la forma social."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto y denominación."
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title3",
+      "art-7",
+      "Artículo 7. Carácter de las inscripciones."
     ]
   ],
   "absorbido": [
@@ -19933,6 +20203,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-418",
       "Artículo 418. Sucesión en la denominación."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-63",
+      "Artículo 63. Fusión."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-64",
+      "Artículo 64. Acuerdo de fusión."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-67",
+      "Artículo 67. Fusión especial."
     ]
   ],
   "abiertas": [
@@ -20987,6 +21275,42 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-366",
       "Artículo 366. Documentos a depositar."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-80",
+      "Artículo 80. Subvención para financiar prestaciones bás"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-81",
+      "Artículo 81. Subvenciones de concesión directa para ent"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-61",
+      "Artículo 61. Contabilidad y cuentas anuales."
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title4",
+      "art-28",
+      "Artículo 28. Depósito de cuentas."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio",
+      "Artículo primero. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del Texto Refundido de l"
     ]
   ],
   "abiotica": [
@@ -21601,6 +21925,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-47",
       "Artículo 47. Pago a cuenta del Impuesto sobre Sociedade"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-57",
+      "Artículo 57. Procedimiento de registro simplificado esp"
     ]
   ],
   "abonado": [
@@ -22491,6 +22821,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-59",
       "Artículo 59. Condiciones generales para la utilización "
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title4",
+      "art-195",
+      "Artículo 195."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title2",
+      "art-9",
+      "Artículo 9. Aplazamiento de facturas correspondientes a"
     ]
   ],
   "abonarse": [
@@ -22919,6 +23261,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-14",
       "Artículo 14. Dirección General de Apoyo a Víctimas del "
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-51",
+      "Artículo 51. Reembolso de las aportaciones."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-85",
+      "Artículo 85. Baja obligatoria por causas económicas, té"
     ]
   ],
   "absoluto": [
@@ -23325,6 +23679,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-63",
+      "Artículo 63. Fusión."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-77",
+      "Artículo 77. Cooperativas de segundo grado."
     ]
   ],
   "abonos": [
@@ -23921,6 +24287,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-33",
       "Artículo 33. Obligaciones del operador en relación con "
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos y actividades subvencionables."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-93",
+      "Artículo 93. Objeto y ámbito."
     ]
   ],
   "abarcando": [
@@ -24345,6 +24723,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-27",
       "Artículo 27. Financiación del Sistema para la evaluació"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-132",
+      "Artículo 132."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-230",
+      "Artículo 230."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-314",
+      "Artículo 314."
     ]
   ],
   "abran": [
@@ -24655,6 +25051,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-197",
       "Artículo 197."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title2",
+      "art-9",
+      "Artículo 9. Aplazamiento de facturas correspondientes a"
     ]
   ],
   "abstractas": [
@@ -24809,6 +25211,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 47/2003, de 26 de n"
     ]
   ],
   "abonarsele": [
@@ -25197,6 +25605,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-89",
       "Artículo 89."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-61",
+      "Artículo 61. Excepciones a la obligación de retener y d"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-62",
+      "Artículo 62. Sujetos obligados a retener o a efectuar u"
     ]
   ],
   "abonables": [
@@ -25311,6 +25731,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-37",
       "Artículo 37. Obligaciones de publicidad en materia de g"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-28",
+      "Artículo 28. Adopción de acuerdos."
     ]
   ],
   "abandonados": [
@@ -25541,6 +25967,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-136",
       "Artículo 136."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-82",
+      "Artículo 82. Subvenciones de concesión directa a las en"
     ]
   ],
   "abstractos": [
@@ -25939,6 +26371,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-61",
+      "Artículo 61. Contabilidad y cuentas anuales."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del Texto Refundido de l"
     ]
   ],
   "abusivo": [
@@ -26031,6 +26475,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-16",
       "Artículo 16. Incumplimiento de la buena fe procesal."
+    ],
+    [
+      "BOE-A-1974-289",
+      "title1",
+      "art-13",
+      "Articulo 13. Visado."
     ]
   ],
   "absolucion": [
@@ -26317,6 +26767,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Exclusiones."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "abusos": [
@@ -27029,6 +27491,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-37",
+      "Artículo 37. Impugnación de los acuerdos del Consejo Re"
     ]
   ],
   "absueltos": [
@@ -27285,6 +27753,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-20",
       "Artículo 20. Hecho imponible."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "abona": [
@@ -27347,6 +27821,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title9",
       "art-173",
       "Artículo 173. Información general previa a proporcionar"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-62",
+      "Artículo 62. Sujetos obligados a retener o a efectuar u"
     ]
   ],
   "abonandose": [
@@ -27701,6 +28181,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-45",
       "Artículo 45. Gestión de riesgos."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del Texto Refundido de l"
     ]
   ],
   "absorbida": [
@@ -27775,6 +28261,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-193",
       "Artículo 193. Características del aprovechamiento y det"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-68",
+      "Artículo 68. Escisión."
     ]
   ],
   "abreviaturas": [
@@ -27867,6 +28359,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-403",
       "Artículo 403. Indicación de la forma social."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title3",
+      "art-120",
+      "Artículo 120. Normas comunes a las uniones, federacione"
     ]
   ],
   "abrevadero": [
@@ -27917,6 +28415,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-119",
+      "Artículo 119."
     ]
   ],
   "abrevar": [
@@ -27943,6 +28447,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-50",
       "Artículo 50."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-119",
+      "Artículo 119."
     ]
   ],
   "absolutamente": [
@@ -28041,6 +28551,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title9",
       "art-208",
       "Artículo 208. Observancia de las disposiciones legales."
+    ],
+    [
+      "BOE-A-1974-289",
+      "title1",
+      "art-8",
+      "Articulo 8."
     ]
   ],
   "abastezca": [
@@ -29517,6 +30033,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-40",
       "Artículo 40."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "abordar": [
@@ -29789,6 +30311,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-25",
       "Artículo 25. Garantías de participación de pacientes, c"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title4",
+      "art-25",
+      "Artículo 25. Medidas de recuperación del potencial prod"
     ]
   ],
   "absolvire": [
@@ -29963,6 +30491,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-6",
       "Artículo 6. Procedimiento general para el lavado interi"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-160",
+      "Artículo 160."
     ]
   ],
   "abordando": [
@@ -30217,6 +30751,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "articulo-cuarenta",
       "Artículo cuarenta"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-388",
+      "Artículo 388."
     ]
   ],
   "abordarlas": [
@@ -30369,6 +30909,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-decimo-comision-de-coordinacion-con-las-administrac",
       "Artículo décimo. Comisión de Coordinación con las Admin"
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-12",
+      "Artículo 12. Funcionamiento del Consejo Rector."
     ]
   ],
   "abastecer": [
@@ -30971,6 +31517,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-193",
       "Artículo 193. Características del aprovechamiento y det"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title5",
+      "art-62",
+      "Artículo 62. Obligaciones del titular de la autorizació"
     ]
   ],
   "abandonarian": [
@@ -31051,6 +31603,36 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-44",
       "Artículo 44. Ecorrégimen de Agroecología: espacios de b"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-169",
+      "Artículo 169."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-171",
+      "Artículo 171."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-239",
+      "Artículo 239."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-388",
+      "Artículo 388."
     ]
   ],
   "abonarlo": [
@@ -31117,6 +31699,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2021-11046",
+      "title1",
+      "art-7",
+      "Artículo 7. Proporcionalidad."
     ]
   ],
   "abonandoseles": [
@@ -31131,6 +31719,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-9",
       "Artículo 9. Ayuda extraordinaria para compensar la pérd"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title4",
+      "art-24",
+      "Artículo 24. Ayuda extraordinaria para compensar la pér"
     ]
   ],
   "abridora": [
@@ -31581,6 +32175,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-63",
       "Artículo 63. Observatorio de Salud."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title2",
+      "art-19",
+      "Artículo 19. Modificación de la Ley 16/2003, de 28 de m"
     ]
   ],
   "abortos": [
@@ -31607,6 +32207,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "articulo-cuarenta-y-cinco",
       "Artículo cuarenta y cinco."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-252",
+      "Artículo 252."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-263",
+      "Artículo 263."
     ]
   ],
   "abejas": [
@@ -31699,6 +32317,36 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Beneficiarios."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-288",
+      "Artículo 288."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-289",
+      "Artículo 289."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-290",
+      "Artículo 290."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-291",
+      "Artículo 291."
     ]
   ],
   "abordado": [
@@ -32563,6 +33211,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-25",
       "Artículo 25. Terminación convencional."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title5",
+      "art-40",
+      "Artículo 40. Dotación de ayudas para identificar actuac"
     ]
   ],
   "abres": [
@@ -32587,6 +33241,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-236",
       "Artículo 236. Inscripción de la escisión."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-68",
+      "Artículo 68. Escisión."
     ]
   ],
   "abonarseles": [
@@ -32609,6 +33269,28 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title12",
       "articulo-noventa-y-cuatro",
       "Artículo noventa y cuatro."
+    ]
+  ],
+  "abandonare": [
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-216",
+      "Artículo 216."
+    ]
+  ],
+  "abortadas": [
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-252",
+      "Artículo 252."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-263",
+      "Artículo 263."
     ]
   ]
 };

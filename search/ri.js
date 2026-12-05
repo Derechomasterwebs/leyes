@@ -211,6 +211,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-120",
       "Artículo 120. Modificación de la Ley 22/1988, de 28 de "
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-80",
+      "Artículo 80. Subvención para financiar prestaciones bás"
     ]
   ],
   "rias": [
@@ -255,6 +261,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title9",
       "art-28",
       "Artículo 28. Determinaciones en relación con la realiza"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-99",
+      "Artículo 99. Objeto y ámbito."
     ]
   ],
   "ria": [
@@ -967,6 +979,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-9",
       "Artículo 9. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-168",
+      "Artículo 168."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-216",
+      "Artículo 216."
     ]
   ],
   "riesgo": [
@@ -2101,6 +2125,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-1",
       "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-1974-289",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2016-4443",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "rinones": [
@@ -3217,6 +3253,42 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-7",
       "Artículo 7. Acceso al banco de datos."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-326",
+      "Artículo 326."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title4",
+      "art-26",
+      "Artículo 26. Obligaciones de los organismos de control "
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title4",
+      "art-27",
+      "Artículo 27. Obligaciones operativas de los organismos "
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title4",
+      "art-25",
+      "Artículo 25. Obligaciones operativas de los organismos "
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title4",
+      "art-25",
+      "Artículo 25. Obligaciones operativas de los organismos "
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title4",
+      "art-28",
+      "Artículo 28. Obligaciones operativas de los organismos "
     ]
   ],
   "ritmo": [
@@ -4193,6 +4265,48 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-11",
       "Artículo 11. Régimen de propiedad y publicidad de los e"
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-1974-289",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2009-18731",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-12687",
+      "title10",
+      "art-28",
+      "Artículo 28. Pruebas para la obtención del título de gr"
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title4",
+      "art-20",
+      "Artículo 20. Adquisición, administración y disposición "
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title5",
+      "art-39",
+      "Artículo 39. Documentación del Registro."
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "rige": [
@@ -5017,6 +5131,54 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "articulo-quinto",
       "Artículo quinto."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title2",
+      "art-17",
+      "Artículo 17. Modificación de la Ley 16/1983, de 24 de o"
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title4",
+      "art-18",
+      "Artículo 18. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-8",
+      "Artículo 8. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title6",
+      "art-26",
+      "Artículo 26. Régimen de contratación."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title2",
+      "art-111",
+      "Artículo 111. Eficacia."
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title2",
+      "art-3",
+      "Artículo 3. Carácter del Registro de Sociedades Coopera"
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "rijan": [
@@ -5355,6 +5517,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title8",
       "art-254",
       "Artículo 254. Recursos económicos."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-1974-289",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title3",
+      "art-10",
+      "Artículo 10. Suspensión de los plazos para los obligado"
     ]
   ],
   "riego": [
@@ -6149,6 +6329,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-14-bis",
       "Artículo 14 bis. Precio del agua."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title4",
+      "art-25",
+      "Artículo 25. Medidas de recuperación del potencial prod"
     ]
   ],
   "rinde": [
@@ -6163,6 +6349,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-17",
       "Artículo 17. Servicios Provinciales y Servicios de Ceut"
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title4",
+      "art-25",
+      "Artículo 25. Régimen contable."
     ]
   ],
   "rija": [
@@ -6405,6 +6597,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-47",
       "Artículo 47. Enajenación de bienes muebles, armamento, "
+    ],
+    [
+      "BOE-A-2007-22437",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio",
+      "Artículo primero. Modificación del Código de Comercio."
     ]
   ],
   "rite": [
@@ -6751,6 +6955,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-119",
       "Artículo 119. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-119",
+      "Artículo 119."
     ]
   ],
   "rigiendo": [
@@ -6851,6 +7061,54 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "articulo-veintiuno",
       "Artículo veintiuno."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-241",
+      "Artículo 241."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-254",
+      "Artículo 254."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-257",
+      "Artículo 257."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-261",
+      "Artículo 261."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-268",
+      "Artículo 268."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-273",
+      "Artículo 273."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-321",
+      "Artículo 321."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-332",
+      "Artículo 332."
     ]
   ],
   "riqueza": [
@@ -7249,6 +7507,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-12",
       "Artículo 12. Requisitos zootécnicos y de trazabilidad d"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-169",
+      "Artículo 169."
     ]
   ],
   "riberas": [
@@ -8173,6 +8437,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-115",
       "Artículo 115. Modificación de la Ley 10/1990, de 15 de "
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "rigido": [
@@ -8353,6 +8623,42 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-29",
       "Artículo 29. Oferta."
+    ],
+    [
+      "BOE-A-2022-12015",
+      "title5",
+      "art-20",
+      "Artículo 20. Personas con discapacidad."
+    ],
+    [
+      "BOE-A-2022-12015",
+      "title5",
+      "art-25",
+      "Artículo 25. Toma de posesión."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-153",
+      "Artículo 153."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-326",
+      "Artículo 326."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-328",
+      "Artículo 328."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-38",
+      "Artículo 38. Valoración previa de gastos correspondient"
     ]
   ],
   "ritmos": [
@@ -8435,6 +8741,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-44",
       "Artículo 44. Deducciones de la cuota."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "rinv": [
@@ -8649,6 +8961,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-60",
+      "Artículo 60. Rentas sujetas a retención o ingreso a cue"
     ]
   ],
   "rinda": [
@@ -8729,6 +9047,42 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "articulo-dieciseis",
       "Artículo dieciséis."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-117",
+      "Artículo 117."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-166",
+      "Artículo 166."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-251",
+      "Artículo 251."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-322",
+      "Artículo 322."
     ]
   ],
   "rina": [
@@ -9177,6 +9531,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-118",
       "Artículo 118. Participación de las Comunidades Autónoma"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title1",
+      "art-7",
+      "Artículo 7. Actualización de entregas a cuenta de comun"
     ]
   ],
   "rico": [
@@ -9409,6 +9769,108 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title2",
+      "art-5",
+      "Artículo 5. Representantes autorizados."
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de los importadores."
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de los distribuidores."
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de los propietarios."
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de los usuarios."
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title3",
+      "art-12",
+      "Artículo 12. Conformidad de los equipos a presión trans"
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title3",
+      "art-13",
+      "Artículo 13. Principios generales del marcado Π."
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title4",
+      "art-18",
+      "Artículo 18. Requisitos relativos a los organismos noti"
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title4",
+      "art-20",
+      "Artículo 20. Procedimiento de notificación."
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title4",
+      "art-23",
+      "Artículo 23. Obligaciones operativas de los organismos "
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title5",
+      "art-27",
+      "Artículo 27. Procedimiento en el caso de equipos a pres"
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title5",
+      "art-29",
+      "Artículo 29. Equipo a presión transportable conforme qu"
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title5",
+      "art-30",
+      "Artículo 30. Incumplimiento formal."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "rivera": [
@@ -9461,6 +9923,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-80",
+      "Artículo 80. Subvención para financiar prestaciones bás"
     ]
   ],
   "riba": [
@@ -9475,6 +9943,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title15",
       "art-20-11",
       "Artículo 20. Sistema Turia."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-80",
+      "Artículo 80. Subvención para financiar prestaciones bás"
     ]
   ],
   "rigida": [
@@ -9515,6 +9989,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-81",
       "Artículo 81. Instalación de fábricas."
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "riaza": [
@@ -9885,6 +10365,14 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-18",
       "Artículo 18. Funciones."
+    ]
+  ],
+  "rickettsiosis": [
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ]
 };

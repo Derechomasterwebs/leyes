@@ -12617,6 +12617,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "articulo-octavo",
       "Artículo octavo."
+    ],
+    [
+      "BOE-A-2022-12015",
+      "title5",
+      "art-20",
+      "Artículo 20. Personas con discapacidad."
+    ],
+    [
+      "BOE-A-2016-7337",
+      "title1",
+      "art-4",
+      "Artículo 4. Pruebas, unidades de evaluación y tipos de "
+    ],
+    [
+      "BOE-A-2016-7337",
+      "title1",
+      "art-8",
+      "Artículo 8. Desarrollo y aplicación."
     ]
   ],
   "tipificado": [
@@ -13353,6 +13371,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-24",
       "Artículo 24. El Director de la Agencia."
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title2",
+      "art-7",
+      "Artículo 7. Unidades docentes multiprofesionales."
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title5",
+      "art-15",
+      "Artículo 15. La responsabilidad progresiva del resident"
     ]
   ],
   "tituladas": [
@@ -13565,6 +13595,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2022-12015",
+      "title5",
+      "art-18",
+      "Artículo 18. Titulación de las personas aspirantes."
     ]
   ],
   "tipificacion": [
@@ -13795,6 +13831,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-11",
+      "Artículo 11. Contenido de los Estatutos."
     ]
   ],
   "tipicidad": [
@@ -13877,6 +13919,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-102",
       "Artículo 102. Elementos de la concesión."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-93",
+      "Artículo 93. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-99",
+      "Artículo 99. Objeto y ámbito."
     ]
   ],
   "tir": [
@@ -14569,6 +14623,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "articulo-cincuenta-y-seis",
       "Artículo cincuenta y seis"
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-66",
+      "Artículo 66."
     ]
   ],
   "ticu": [
@@ -14807,6 +14873,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-7",
       "Artículo 7. Estudios comprendidos y cuantías."
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title4",
+      "art-32",
+      "Artículo 32. Obligaciones de la Comunidad Autónoma."
     ]
   ],
   "tipologia": [
@@ -15403,6 +15475,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-42",
       "Artículo 42. Enajenación de viviendas ocupadas."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2016-7337",
+      "title1",
+      "art-2",
+      "Artículo 2. Determinación de las características, diseñ"
     ]
   ],
   "tipica": [
@@ -16289,6 +16373,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-2",
       "Artículo 2. Entidades prestadoras de servicios financie"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-8",
+      "Artículo 8. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-61",
+      "Artículo 61. Excepciones a la obligación de retener y d"
     ]
   ],
   "timbrados": [
@@ -16953,6 +17049,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-17",
       "Artículo 17. Financiación de las ayudas."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-94",
+      "Artículo 94. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-96",
+      "Artículo 96. Cesión del uso y aprovechamiento de bienes"
     ]
   ],
   "tirada": [
@@ -17661,6 +17769,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-197",
       "Artículo 197."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2010-9994",
+      "title6",
+      "art-13",
+      "Artículo 13. Infracciones y sanciones."
     ]
   ],
   "tie": [
@@ -18171,6 +18291,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-55",
       "Artículo 55. Reducción del consumo de determinados prod"
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-11",
+      "Artículo 11. Pago y justificación."
     ]
   ],
   "tipologicamente": [
@@ -18601,6 +18727,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-130",
       "Artículo 130. Efectos."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title1",
+      "art-1",
+      "Artículo 1. Integración del Servicio Militar de Constru"
     ]
   ],
   "tireostatico": [
@@ -19127,6 +19259,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-51",
       "Artículo 51. Medicamentos de plantas medicinales."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tipificaran": [
@@ -19213,6 +19351,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-56",
+      "Artículo 56. Criterios que han de cumplir los medicamen"
     ]
   ],
   "tiron": [
@@ -19339,6 +19483,56 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-14",
       "Artículo 14. Contenido mínimo."
+    ]
+  ],
+  "tifosis": [
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ]
+  ],
+  "tinas": [
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-158",
+      "Artículo 158."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-395",
+      "Artículo 395."
+    ]
+  ],
+  "tijera": [
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-372",
+      "Artículo 372."
+    ]
+  ],
+  "tible": [
+    [
+      "BOE-A-2007-1221",
+      "title1",
+      "art-4",
+      "Artículo 4. Especialidades de las enseñanzas profesiona"
+    ],
+    [
+      "BOE-A-2007-1221",
+      "title2",
+      "art-6",
+      "Artículo 6. Asignaturas que constituyen el currículo."
     ]
   ]
 };

@@ -1153,6 +1153,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines del sistema."
+    ],
+    [
+      "BOE-A-2026-11474",
+      "title2",
+      "art-4",
+      "Artículo 4. Importe y efectos de la pensión compatible."
     ]
   ],
   "breve": [
@@ -1713,6 +1719,24 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title6",
       "art-214",
       "Artículo 214."
+    ],
+    [
+      "BOE-A-2009-18731",
+      "title5",
+      "art-23",
+      "Artículo 23. Obligaciones de los prestadores en materia"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones generales de alojamiento y cuid"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-15",
+      "Artículo 15. Documentación específica del grupo al que "
     ]
   ],
   "brasil": [
@@ -2249,6 +2273,24 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-16",
       "Artículo 16. Análisis."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title9",
+      "art-82",
+      "Artículo 82. Notificación y medidas a adoptar en caso d"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-89",
+      "Artículo 89. Garantía de acceso a bienes o servicios es"
+    ],
+    [
+      "BOE-A-2010-9994",
+      "title4",
+      "art-9",
+      "Artículo 9. Procedimiento de conformidad de la producci"
     ]
   ],
   "brigada": [
@@ -2663,6 +2705,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-3",
       "Artículo 3. Títulos habilitantes y operadores de juego."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-14",
+      "Artículo 14. Información país por país."
     ]
   ],
   "bruta": [
@@ -3717,6 +3765,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title28",
       "art-9-10",
       "Artículo 9. Definición, control y seguimiento del régim"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "brandy": [
@@ -3859,6 +3913,90 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title4",
       "art-42",
       "Artículo 42. Movimiento y reposición."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-89",
+      "Artículo 89."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-113",
+      "Artículo 113."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-134",
+      "Artículo 134."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-147",
+      "Artículo 147."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-148",
+      "Artículo 148."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-149",
+      "Artículo 149."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-262",
+      "Artículo 262."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-263",
+      "Artículo 263."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-264",
+      "Artículo 264."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-265",
+      "Artículo 265."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-269",
+      "Artículo 269."
     ]
   ],
   "brucella": [
@@ -3931,6 +4069,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-11",
       "Artículo 11. Transporte colectivo de personas."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title2",
+      "art-9",
+      "Artículo 9. Transporte de los animales."
     ]
   ],
   "brusca": [
@@ -3973,6 +4117,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-81",
       "Artículo 81. Instalación de fábricas."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "bravas": [
@@ -4335,6 +4485,44 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-24",
       "Artículo 24."
+    ]
+  ],
+  "brucelina": [
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "bradsot": [
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-395",
+      "Artículo 395."
+    ]
+  ],
+  "brucelar": [
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-89",
+      "Artículo 89."
+    ]
+  ],
+  "brucelosicas": [
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-147",
+      "Artículo 147."
     ]
   ]
 };

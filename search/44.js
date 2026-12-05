@@ -129,6 +129,12 @@ window.BOE_SEARCH_SHARDS["44"] = {
       "title2",
       "art-6",
       "Artículo 6. Reducción del precio del Pase Interrail par"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title4",
+      "art-33",
+      "Artículo 33. Financiación y pago de las subvenciones."
     ]
   ]
 };

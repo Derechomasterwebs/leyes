@@ -3287,6 +3287,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-42",
       "Artículo 42. Enajenación de viviendas ocupadas."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title1",
+      "art-6",
+      "Artículo 6. Instituto Nacional de las Artes Escénicas y"
     ]
   ],
   "operen": [
@@ -9085,6 +9091,66 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title4",
+      "art-21",
+      "Artículo 21. Requisitos de los organismos de control no"
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title4",
+      "art-26",
+      "Artículo 26. Obligaciones de los organismos de control "
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title4",
+      "art-22",
+      "Artículo 22. Organismos de control notificados."
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title4",
+      "art-27",
+      "Artículo 27. Obligaciones operativas de los organismos "
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title4",
+      "art-20",
+      "Artículo 20. Requisitos relativos a los organismos de c"
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title4",
+      "art-25",
+      "Artículo 25. Obligaciones operativas de los organismos "
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title4",
+      "art-20",
+      "Artículo 20. Requisitos relativos a los organismos de c"
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title4",
+      "art-25",
+      "Artículo 25. Obligaciones operativas de los organismos "
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title4",
+      "art-23",
+      "Artículo 23. Organismos de control notificados."
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title4",
+      "art-28",
+      "Artículo 28. Obligaciones operativas de los organismos "
     ]
   ],
   "operador": [
@@ -13895,6 +13961,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-22",
       "Artículo 22. Título de Bachiller."
+    ],
+    [
+      "BOE-A-2007-1221",
+      "title6",
+      "art-20",
+      "Artículo 20. Correspondencia entre enseñanzas de música"
+    ],
+    [
+      "BOE-A-2007-2956",
+      "title6",
+      "art-20",
+      "Artículo 20. Correspondencia entre enseñanzas de danza "
     ]
   ],
   "oportuna": [
@@ -15949,6 +16027,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-8",
       "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title4",
+      "art-30",
+      "Artículo 30. Modificación de la Ley 38/2003, de 17 de n"
     ]
   ],
   "optara": [
@@ -16053,6 +16137,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-113",
       "Artículo 113. Retirada total o parcial de solicitudes d"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title5",
+      "art-24",
+      "Artículo 24. Elección de los métodos."
     ]
   ],
   "optar": [
@@ -17707,6 +17797,36 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-70",
       "Artículo 70."
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title5",
+      "art-36",
+      "Artículo 36. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2022-12015",
+      "title5",
+      "art-20",
+      "Artículo 20. Personas con discapacidad."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title4",
+      "art-29",
+      "Artículo 29. Nombramiento de funcionarios en prácticas."
+    ],
+    [
+      "BOE-A-2026-11474",
+      "title2",
+      "art-6",
+      "Artículo 6. Compatibilidad e incompatibilidad."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title4",
+      "art-47",
+      "Artículo 47. Aplicación y obligaciones de información d"
     ]
   ],
   "opten": [
@@ -18177,6 +18297,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-23",
       "Artículo 23. Resolución de contratos."
+    ],
+    [
+      "BOE-A-1990-23337",
+      "title2",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title5",
+      "art-51",
+      "Artículo 51. Sistema selectivo."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title7",
+      "art-61",
+      "Artículo 61. Prueba de la fase de oposición."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title9",
+      "art-64",
+      "Artículo 64. Criterios de evaluación, promoción y titul"
     ]
   ],
   "opta": [
@@ -18401,6 +18545,60 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-34",
       "Artículo 34. Disposiciones generales y trámites previos"
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos generales."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title4",
+      "art-17",
+      "Artículo 17. Sistema selectivo."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title4",
+      "art-18",
+      "Artículo 18. Fase de oposición."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title4",
+      "art-21",
+      "Artículo 21. Pruebas de la fase de oposición."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title5",
+      "art-36",
+      "Artículo 36. Sistema selectivo."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title6",
+      "art-53",
+      "Artículo 53. Adquisición de nuevas especialidades por f"
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title6",
+      "art-54",
+      "Artículo 54. Adquisición de nuevas especialidades por e"
+    ],
+    [
+      "BOE-A-2007-11450",
+      "title1",
+      "art-6",
+      "Artículo 6. Acceso al destino."
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title4",
+      "art-20",
+      "Artículo 20. Adquisición, administración y disposición "
     ]
   ],
   "opte": [
@@ -18967,6 +19165,36 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-45",
       "Artículo 45. Enajenación de otros inmuebles."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title4",
+      "art-21",
+      "Artículo 21. Pruebas de la fase de oposición."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title5",
+      "art-51",
+      "Artículo 51. Sistema selectivo."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title7",
+      "art-61",
+      "Artículo 61. Prueba de la fase de oposición."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title9",
+      "art-64",
+      "Artículo 64. Criterios de evaluación, promoción y titul"
     ]
   ],
   "opiniones": [
@@ -19407,6 +19635,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-22",
       "Artículo 22. Instrucciones normativas y directrices met"
+    ],
+    [
+      "BOE-A-1990-23337",
+      "title2",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2021-11046",
+      "title1",
+      "art-8",
+      "Artículo 8. Información y participación de interesados."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos generales."
     ]
   ],
   "oportunidad": [
@@ -20219,6 +20465,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-14",
       "Artículo 14. Plazos de las evaluaciones."
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title2",
+      "art-14",
+      "Artículo 14. Gestión y funcionamiento del Fondo."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2021-11046",
+      "title1",
+      "art-8",
+      "Artículo 8. Información y participación de interesados."
     ]
   ],
   "operativos": [
@@ -22917,6 +23187,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title11",
       "art-213",
       "Artículo 213. Modificación de la Ley 20/2015, de 14 de "
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title2",
+      "art-14",
+      "Artículo 14. Gestión y funcionamiento del Fondo."
     ]
   ],
   "operar": [
@@ -25029,6 +25305,36 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-5",
       "Artículo 5. Oficinas para la evaluación de las tecnolog"
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title4",
+      "art-23",
+      "Artículo 23. Obligaciones operativas de los organismos "
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title4",
+      "art-27",
+      "Artículo 27. Obligaciones operativas de los organismos "
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title4",
+      "art-25",
+      "Artículo 25. Obligaciones operativas de los organismos "
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title4",
+      "art-25",
+      "Artículo 25. Obligaciones operativas de los organismos "
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title4",
+      "art-28",
+      "Artículo 28. Obligaciones operativas de los organismos "
     ]
   ],
   "optimizando": [
@@ -25365,6 +25671,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-15",
+      "Artículo 15. Documentación específica del grupo al que "
     ]
   ],
   "operarse": [
@@ -26053,6 +26365,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "articulo-veintiocho",
       "Artículo veintiocho."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-62",
+      "Artículo 62. Auditoría de cuentas."
     ]
   ],
   "optase": [
@@ -26228,6 +26546,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
     ],
     [
       "BOE-A-2020-1651",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4443",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -26677,6 +27007,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "articulo-sesenta",
       "Artículo sesenta"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-10",
+      "Artículo 10. Escritura de constitución."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-31",
+      "Artículo 31. Impugnación de acuerdos de la Asamblea Gen"
+    ],
+    [
+      "BOE-A-2016-4443",
+      "title3",
+      "art-13",
+      "Artículo 13. Presunción de conformidad en virtud de nor"
     ]
   ],
   "oponga": [
@@ -26991,6 +27339,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2004-21914",
+      "title6",
+      "art-31",
+      "Artículo 31. Variación del presupuesto."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-209",
+      "Artículo 209."
     ]
   ],
   "oponen": [
@@ -27053,6 +27413,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-23",
       "Artículo 23. Licencia Global de Transferencia de Materi"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title3",
+      "art-118",
+      "Artículo 118. Uniones de cooperativas."
     ]
   ],
   "opusiere": [
@@ -27291,6 +27657,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "articulo-cuarenta-y-uno",
       "Artículo cuarenta y uno."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-43",
+      "Artículo 43. Responsabilidad."
     ]
   ],
   "optimizar": [
@@ -27671,6 +28043,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-7",
       "Artículo 7. Comité Técnico Nacional de Coordinación de "
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 47/2003, de 26 de n"
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-20",
+      "Artículo 20. Funciones del Consejo Interterritorial de "
     ]
   ],
   "operatividad": [
@@ -28075,6 +28459,84 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2004-21914",
+      "title1",
+      "articulo-unico-aprobacion-del-estatuto-de-la-entidad-publica",
+      "Artículo único. Aprobación del Estatuto de la entidad p"
+    ],
+    [
+      "BOE-A-2004-21914",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2004-21914",
+      "title2",
+      "art-2",
+      "Artículo 2. Autonomía de gestión."
+    ],
+    [
+      "BOE-A-2004-21914",
+      "title2",
+      "art-3",
+      "Artículo 3. Objeto de la entidad."
+    ],
+    [
+      "BOE-A-2004-21914",
+      "title2",
+      "art-4",
+      "Artículo 4. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2004-21914",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2004-21914",
+      "title2",
+      "art-6",
+      "Artículo 6. Régimen funcional y de actuación."
+    ],
+    [
+      "BOE-A-2004-21914",
+      "title4",
+      "art-20",
+      "Artículo 20. Régimen del personal."
+    ],
+    [
+      "BOE-A-2004-21914",
+      "title5",
+      "art-23",
+      "Artículo 23. Patrimonio de la entidad."
+    ],
+    [
+      "BOE-A-2004-21914",
+      "title6",
+      "art-25",
+      "Artículo 25. Recursos de la entidad."
+    ],
+    [
+      "BOE-A-2004-21914",
+      "title6",
+      "art-26",
+      "Artículo 26. Operaciones financieras."
+    ],
+    [
+      "BOE-A-2004-21914",
+      "title6",
+      "art-29",
+      "Artículo 29. Régimen de control."
+    ],
+    [
+      "BOE-A-2004-21914",
+      "title6",
+      "art-33",
+      "Artículo 33. Aplicación de resultados."
     ]
   ],
   "optima": [
@@ -29059,6 +29521,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-342",
       "Artículo 342. Recusación del experto."
+    ],
+    [
+      "BOE-A-2016-4443",
+      "title3",
+      "art-13",
+      "Artículo 13. Presunción de conformidad en virtud de nor"
     ]
   ],
   "opuestas": [
@@ -29839,6 +30307,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-30",
       "Artículo 30. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title3",
+      "art-7",
+      "Artículo 7. Composición."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio",
+      "Artículo primero. Modificación del Código de Comercio."
     ]
   ],
   "opuestos": [

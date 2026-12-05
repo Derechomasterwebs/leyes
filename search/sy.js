@@ -43,6 +43,12 @@ window.BOE_SEARCH_SHARDS["sy"] = {
       "title2",
       "art-14",
       "Artículo 14. Ultimación del régimen suspensivo."
+    ],
+    [
+      "BOE-A-2025-24838",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisito previo para la venta de los produ"
     ]
   ],
   "symbols": [

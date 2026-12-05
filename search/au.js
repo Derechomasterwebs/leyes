@@ -22399,6 +22399,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-1-bis",
       "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-2007-1221",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos específicos de las enseñanzas pro"
+    ],
+    [
+      "BOE-A-2007-2956",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos específicos de las enseñanzas pro"
     ]
   ],
   "automatico": [
@@ -22881,6 +22893,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-6",
       "Artículo 6. Tecnologías objeto de la evaluación."
+    ],
+    [
+      "BOE-A-2022-12015",
+      "title4",
+      "art-14",
+      "Artículo 14. Diploma de área de capacitación específica"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-13",
+      "Artículo 13. Información y documentación sobre entidade"
     ]
   ],
   "auditoria": [
@@ -31697,6 +31721,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title9",
       "art-98",
       "Artículo 98. Identificación y autenticación."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "aulas": [
@@ -32939,6 +32969,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-161",
       "Artículo 161. Órganos de las aulas UNED en el exterior."
+    ],
+    [
+      "BOE-A-2007-1221",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos específicos de las enseñanzas pro"
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title4",
+      "art-21",
+      "Artículo 21. Pruebas de la fase de oposición."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title7",
+      "art-61",
+      "Artículo 61. Prueba de la fase de oposición."
     ]
   ],
   "automaticas": [
@@ -34085,6 +34133,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title6",
+      "art-42",
+      "Artículo 42. Ausencias justificadas y Plan Mecuida extr"
     ]
   ],
   "ausentarse": [
@@ -34177,6 +34231,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title6",
+      "art-42",
+      "Artículo 42. Ausencias justificadas y Plan Mecuida extr"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-83",
+      "Artículo 83. Jornada, descanso semanal, fiestas, vacaci"
     ]
   ],
   "automatizados": [
@@ -36745,6 +36811,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-12",
       "Artículo 12. Características del REOCE."
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-11",
+      "Artículo 11. Pago y justificación."
     ]
   ],
   "auditadas": [
@@ -37817,6 +37889,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "articulo-dieciocho",
       "Artículo dieciocho."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-45",
+      "Artículo 45. Recomendaciones de uso."
+    ],
+    [
+      "BOE-A-2008-16387",
+      "title2",
+      "art-5",
+      "Artículo 5. Comercialización y puesta en servicio."
     ]
   ],
   "autorice": [
@@ -39091,6 +39175,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-80",
       "Artículo 80. Criterios y modalidades de publicación de "
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title9",
+      "art-82",
+      "Artículo 82. Notificación y medidas a adoptar en caso d"
     ]
   ],
   "autentican": [
@@ -39891,6 +39981,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-105",
       "Artículo 105."
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title7",
+      "art-30",
+      "Artículo 30. Estancias formativas en centros y unidades"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-87",
+      "Artículo 87."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-89",
+      "Artículo 89."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-235",
+      "Artículo 235."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-295",
+      "Artículo 295."
     ]
   ],
   "autogobierno": [
@@ -40677,6 +40797,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-34",
       "Artículo 34. Intervención en el procedimiento de solici"
+    ],
+    [
+      "BOE-A-2021-11046",
+      "title1",
+      "art-8",
+      "Artículo 8. Información y participación de interesados."
     ]
   ],
   "autorizante": [
@@ -41997,6 +42123,66 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-96",
       "Artículo 96."
+    ],
+    [
+      "BOE-A-2021-11046",
+      "title1",
+      "art-7",
+      "Artículo 7. Proporcionalidad."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-255",
+      "Artículo 255."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title3",
+      "art-18",
+      "Artículo 18. Requisitos adicionales para los criadores "
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title6",
+      "art-32",
+      "Artículo 32. Priorización de la evaluación de la confor"
+    ],
+    [
+      "BOE-A-2002-4099",
+      "title2",
+      "art-20",
+      "Artículo 20. Priorización de la evaluación de la confor"
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title7",
+      "art-37",
+      "Artículo 37. Priorización de la evaluación de la confor"
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title7",
+      "art-36",
+      "Artículo 36. Priorización de la evaluación de la confor"
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title7",
+      "art-36",
+      "Artículo 36. Priorización de la evaluación de la confor"
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title7",
+      "art-39",
+      "Artículo 39. Priorización de la evaluación de la confor"
+    ],
+    [
+      "BOE-A-2008-16387",
+      "title7",
+      "art-23",
+      "Artículo 23. Priorización de la evaluación de la confor"
     ]
   ],
   "auditor": [
@@ -43045,6 +43231,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-359",
       "Artículo 359. Nombramiento de auditores de sociedades n"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-5",
+      "Artículo 5. Secciones."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-62",
+      "Artículo 62. Auditoría de cuentas."
     ]
   ],
   "automoviles": [
@@ -43551,6 +43749,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-segundo-modificacion-del-reglamento-general-de-vehi",
       "Artículo segundo. Modificación del Reglamento General d"
+    ],
+    [
+      "BOE-A-2010-9994",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1986-26182",
+      "title1",
+      "art-1",
+      "Art. 1."
+    ],
+    [
+      "BOE-A-1986-26182",
+      "title1",
+      "art-3",
+      "Art. 3."
     ]
   ],
   "aumentos": [
@@ -43733,6 +43949,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-56",
       "Artículo 56. Convenios urbanísticos y patrimoniales."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio",
+      "Artículo primero. Modificación del Código de Comercio."
     ]
   ],
   "auditores": [
@@ -47373,6 +47595,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-23",
       "Artículo 23. Normas sobre disponibilidad excepcional de"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title3",
+      "art-10",
+      "Artículo 10. Suspensión de los plazos para los obligado"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title4",
+      "art-48",
+      "Artículo 48. Comunicación del régimen especial."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-59-bis",
+      "Artículo 59 bis. Autoliquidaciones rectificativas."
     ]
   ],
   "autoturismos": [
@@ -48221,6 +48461,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title7",
+      "art-30",
+      "Artículo 30. Estancias formativas en centros y unidades"
     ]
   ],
   "autorizo": [
@@ -48397,6 +48643,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-62-quinquies",
       "Artículo 62 quinquies. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 47/2003, de 26 de n"
     ]
   ],
   "ausentado": [
@@ -48431,6 +48683,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-10",
       "Artículo 10. Contenido y servicios de las sedes judicia"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title9",
+      "art-88",
+      "Artículo 88. Otras funciones de información de la entid"
     ]
   ],
   "autobus": [
@@ -48725,6 +48983,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza y origen."
+    ],
+    [
+      "BOE-A-2015-5854",
+      "title1",
+      "art-4",
+      "Artículo 4. Identificación de tráfico no permitido y tr"
     ]
   ],
   "autocar": [
@@ -48819,6 +49083,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1995-19848",
+      "title1",
+      "art-5",
+      "Artículo 5. Instrucción del procedimiento."
     ]
   ],
   "auditiva": [
@@ -49355,6 +49625,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-14",
       "Artículo 14. Funcionamiento del Pleno y de la Comisión "
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-17",
+      "Artículo 17. Baja del socio."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-45",
+      "Artículo 45. Capital social."
     ]
   ],
   "autorizare": [
@@ -49837,6 +50119,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-28",
       "Artículo 28. Licencia General para Transferencias Intra"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-59",
+      "Artículo 59. Autorización de comercialización de los ga"
     ]
   ],
   "auditada": [
@@ -50373,6 +50661,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-361",
       "Artículo 361. Emisión del informe."
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title4",
+      "art-29",
+      "Artículo 29. Designación de auditor de cuentas."
     ]
   ],
   "aumentando": [
@@ -50469,6 +50763,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio",
+      "Artículo primero. Modificación del Código de Comercio."
     ]
   ],
   "autoevaluacion": [
@@ -50603,6 +50903,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios de actuación."
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title6",
+      "art-17",
+      "Artículo 17. La evaluación formativa."
     ]
   ],
   "autosuficiencia": [
@@ -50827,6 +51133,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-8",
       "Artículo 8. Configuración de los puestos de atención."
+    ],
+    [
+      "BOE-A-2007-2956",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos específicos de las enseñanzas pro"
     ]
   ],
   "auditora": [
@@ -51179,6 +51491,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-69",
       "Artículo 69. Normas comunes para la presentación y tram"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-20",
+      "Artículo 20. Resolución."
+    ],
+    [
+      "BOE-A-2015-5854",
+      "title1",
+      "art-4",
+      "Artículo 4. Identificación de tráfico no permitido y tr"
+    ],
+    [
+      "BOE-A-2015-5854",
+      "title1",
+      "art-6",
+      "Artículo 6. Actuaciones ante el tráfico no permitido qu"
     ]
   ],
   "autocartera": [
@@ -51381,6 +51711,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-65",
       "Artículo 65."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-2-1995-de-23-de-marz",
+      "Artículo tercero. Modificación de la Ley 2/1995, de 23 "
     ]
   ],
   "auna": [
@@ -52289,6 +52631,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-147-bis",
       "Artículo 147 bis. Autoliquidaciones rectificativas."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-59-bis",
+      "Artículo 59 bis. Autoliquidaciones rectificativas."
     ]
   ],
   "aumentada": [
@@ -52521,6 +52869,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-68",
       "Artículo 68."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-31",
+      "Artículo 31. Impugnación de acuerdos de la Asamblea Gen"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-37",
+      "Artículo 37. Impugnación de los acuerdos del Consejo Re"
     ]
   ],
   "autoproductores": [
@@ -52753,6 +53113,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-224",
       "Artículo 224. Otros supuestos de transformación."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-126",
+      "Artículo 126."
     ]
   ],
   "autoseguimiento": [
@@ -52879,6 +53245,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Directrices de gestión."
+    ],
+    [
+      "BOE-A-2026-11474",
+      "title2",
+      "art-4",
+      "Artículo 4. Importe y efectos de la pensión compatible."
     ]
   ],
   "autenticos": [
@@ -53337,6 +53709,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos de las Enseñanzas Profesionales d"
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title4",
+      "art-11",
+      "Artículo 11. El tutor. Concepto, funciones y nombramien"
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title6",
+      "art-17",
+      "Artículo 17. La evaluación formativa."
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title6",
+      "art-18",
+      "Artículo 18. El libro del residente. Concepto, caracter"
     ]
   ],
   "automatizado": [
@@ -53555,6 +53945,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-56",
       "Artículo 56. Tratamiento de datos en distintos soportes"
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title3",
+      "art-25",
+      "Artículo 25. Modificación de la Ley 30/1992, de 26 de n"
     ]
   ],
   "autocontratacion": [
@@ -53771,6 +54167,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-34",
+      "Artículo 34. Elección."
     ]
   ],
   "autoctonos": [
@@ -53809,6 +54211,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-15",
       "Artículo 15. Características de las estrategias de gest"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-326",
+      "Artículo 326."
     ]
   ],
   "automocion": [
@@ -53889,6 +54297,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Dirección General de la Guardia Civil."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title3",
+      "art-14",
+      "Artículo 14. Moratoria del pago de los préstamos de pro"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title3",
+      "art-16",
+      "Artículo 16. Suspensión de la obligación de destinar lo"
     ]
   ],
   "autoinmunes": [
@@ -53999,6 +54419,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-8",
       "Artículo 8. Configuración de los puestos de atención."
+    ],
+    [
+      "BOE-A-2007-1221",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos específicos de las enseñanzas pro"
     ]
   ],
   "autosuficiente": [
@@ -54173,6 +54599,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-7",
       "Artículo 7. Requisitos que deben cumplir las instalacio"
+    ],
+    [
+      "BOE-A-2002-4099",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "autenticadas": [
@@ -54439,6 +54877,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-56",
       "Artículo 56. Suspensión."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-80",
+      "Artículo 80. Objeto y normas generales."
     ]
   ],
   "australia": [
@@ -54459,6 +54903,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-28",
       "Artículo 28. Licencia General para Transferencias Intra"
+    ],
+    [
+      "BOE-A-2007-22437",
+      "title3",
+      "art-17",
+      "Artículo 17. Otras medidas de transparencia."
     ]
   ],
   "autoadministrara": [
@@ -54577,6 +55027,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-121",
       "Artículo 121. Expedientes de infracción."
+    ],
+    [
+      "BOE-A-2010-9994",
+      "title2",
+      "art-5",
+      "Artículo 5. Aplicaciones particulares."
     ]
   ],
   "autocamiones": [
@@ -55155,6 +55611,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-143",
       "Artículo 143. Cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title2",
+      "art-116",
+      "Artículo 116. Descalificación de cooperativas."
     ]
   ],
   "audiodescripcion": [
@@ -55987,6 +56449,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-14",
       "Artículo 14. Empleo."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title3",
+      "art-32",
+      "Artículo 32. Garantías de autenticidad y trazabilidad d"
     ]
   ],
   "auditivos": [
@@ -56029,6 +56497,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-52",
       "Artículo 52."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-149",
+      "Artículo 149."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-150",
+      "Artículo 150."
     ]
   ],
   "autopsias": [
@@ -56149,6 +56629,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-37",
       "Artículo 37. Prescripción de medicamentos veterinarios."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-252",
+      "Artículo 252."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-258",
+      "Artículo 258."
     ]
   ],
   "autologas": [
@@ -56163,6 +56655,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-48",
       "Artículo 48. Radiofármacos."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-47",
+      "Artículo 47. Exenciones."
     ]
   ],
   "autoprohibicion": [
@@ -56313,6 +56817,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-16",
       "Artículo 16. Marcado de animales positivos."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "autorreposicion": [
@@ -56883,6 +57393,70 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ]
+  ],
+  "autosostenida": [
+    [
+      "BOE-A-2013-1337",
+      "title4",
+      "art-21",
+      "Artículo 21. Primates."
+    ]
+  ],
+  "autosostenidas": [
+    [
+      "BOE-A-2013-1337",
+      "title4",
+      "art-21",
+      "Artículo 21. Primates."
+    ]
+  ],
+  "audiolibros": [
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos y actividades subvencionables."
+    ]
+  ],
+  "audiolectura": [
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos y actividades subvencionables."
+    ]
+  ],
+  "autorrealizacion": [
+    [
+      "BOE-A-2025-15940",
+      "title3",
+      "art-4",
+      "Artículo 4. Finalidad y objetivos."
+    ]
+  ],
+  "autorreguladora": [
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-107",
+      "Artículo 107. Objeto y normas aplicables."
+    ]
+  ],
+  "autorreactivas": [
+    [
+      "BOE-A-2015-9527",
+      "title3",
+      "art-13",
+      "Artículo 13. Clasificación de los equipos a presión."
+    ]
+  ],
+  "automotora": [
+    [
+      "BOE-A-2008-16387",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

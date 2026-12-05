@@ -7499,6 +7499,42 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-21",
       "Artículo 21. Solicitudes presentadas en puestos fronter"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos específicos de la autorización d"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title4",
+      "art-202",
+      "Artículo 202."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title7",
+      "art-51",
+      "Artículo 51. Disponibilidad excepcional de derechos con"
+    ],
+    [
+      "BOE-A-2007-22437",
+      "title2",
+      "art-4",
+      "Artículo 4. Exigencia de autorización."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio",
+      "Artículo primero. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del Texto Refundido de l"
     ]
   ],
   "ambientales": [
@@ -10845,6 +10881,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-66",
       "Artículo 66. Criterios de adjudicación del contrato."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-144",
+      "Artículo 144."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-162",
+      "Artículo 162."
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos de los documentos presentados p"
     ]
   ],
   "ampliando": [
@@ -11283,6 +11337,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-19",
       "Artículo 19. Efectos de la presentación de la solicitud"
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title4",
+      "art-26",
+      "Artículo 26. Régimen de tesorería y créditos."
     ]
   ],
   "ampare": [
@@ -12217,6 +12277,42 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "articulo-setenta-y-ocho",
       "Artículo setenta y ocho"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-4",
+      "Artículo 4. Carácter de la autorización de comercializa"
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2022-12015",
+      "title5",
+      "art-20",
+      "Artículo 20. Personas con discapacidad."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title3",
+      "art-17",
+      "Artículo 17. Registro de criadores, suministradores y u"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title10",
+      "art-69",
+      "Artículo 69. Ampliación de plazos para películas benefi"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-3",
+      "Artículo 3. Amortización de elementos patrimoniales del"
     ]
   ],
   "ampliaran": [
@@ -12279,6 +12375,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-15",
       "Artículo 15. Autorización de los costes de personal de "
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "ambulancias": [
@@ -12781,6 +12883,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-198",
       "Artículo 198."
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title4",
+      "art-29",
+      "Artículo 29. Designación de auditor de cuentas."
     ]
   ],
   "ampliarse": [
@@ -13113,6 +13221,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-108",
       "Artículo 108. Pagos a subcontratistas y suministradores"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-17",
+      "Artículo 17. Evaluación de la documentación farmacéutic"
+    ],
+    [
+      "BOE-A-2017-15367",
+      "title3",
+      "art-6",
+      "Artículo 6. Ordenación de los niveles Intermedio y Avan"
     ]
   ],
   "amortizacion": [
@@ -14077,6 +14197,36 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-154",
       "Artículo 154."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio",
+      "Artículo primero. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-3",
+      "Artículo 3. Amortización de elementos patrimoniales del"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-4",
+      "Artículo 4. Amortización según la tabla de amortización"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-5",
+      "Artículo 5. Amortización según porcentaje constante."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-6",
+      "Artículo 6. Amortización según números dígitos."
     ]
   ],
   "ampliado": [
@@ -14391,6 +14541,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-23",
       "Artículo 23. Obligaciones de las entidades desarrollado"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-78",
+      "Artículo 78. Línea integral de subvenciones para financ"
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title4",
+      "art-33",
+      "Artículo 33. Certificaciones sobre denominaciones."
     ]
   ],
   "amortizar": [
@@ -14501,6 +14663,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-38",
       "Artículo 38. Límite y clase de la autorización."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-5",
+      "Artículo 5. Amortización según porcentaje constante."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-6",
+      "Artículo 6. Amortización según números dígitos."
     ]
   ],
   "ambulancia": [
@@ -14667,6 +14841,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-14",
       "Artículo 14. Plazos de las evaluaciones."
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title2",
+      "art-12",
+      "Artículo 12. Instrumentos."
     ]
   ],
   "amortizaciones": [
@@ -14921,6 +15101,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-77",
       "Artículo 77. Información de la evolución de la Deuda al"
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio",
+      "Artículo primero. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-4",
+      "Artículo 4. Amortización según la tabla de amortización"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-7",
+      "Artículo 7. Planes de amortización."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-61",
+      "Artículo 61. Excepciones a la obligación de retener y d"
     ]
   ],
   "ampliada": [
@@ -15483,6 +15687,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "articulo-treinta-y-siete",
       "Artículo treinta y siete"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-111",
+      "Artículo 111."
     ]
   ],
   "amparandose": [
@@ -15515,6 +15725,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title9",
       "art-204",
       "Artículo 204. Otras normas de protección de datos."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-209",
+      "Artículo 209."
     ]
   ],
   "amplia": [
@@ -15907,6 +16123,66 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-9",
       "Artículo 9. Capacidad legal."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title9",
+      "art-78",
+      "Artículo 78. Ampliación del ámbito de aplicación del id"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title6",
+      "art-44",
+      "Artículo 44. Suspensiones totales o parciales de la act"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title10",
+      "art-73",
+      "Artículo 73. Ampliación del plazo de ejecución de las a"
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title6",
+      "art-33",
+      "Artículo 33. Excepción a los procedimientos de evaluaci"
+    ],
+    [
+      "BOE-A-2002-4099",
+      "title2",
+      "art-21",
+      "Artículo 21. Excepción a los procedimientos de evaluaci"
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title7",
+      "art-38",
+      "Artículo 38. Excepción a los procedimientos de evaluaci"
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title7",
+      "art-37",
+      "Artículo 37. Excepción a los procedimientos de evaluaci"
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title7",
+      "art-37",
+      "Artículo 37. Excepción a los procedimientos de evaluaci"
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title7",
+      "art-40",
+      "Artículo 40. Excepción a los procedimientos de evaluaci"
+    ],
+    [
+      "BOE-A-2008-16387",
+      "title7",
+      "art-24",
+      "Artículo 24. Excepción a los procedimientos de evaluaci"
     ]
   ],
   "amplie": [
@@ -16543,6 +16819,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-197",
       "Artículo 197."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-102",
+      "Artículo 102."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-123",
+      "Artículo 123."
     ]
   ],
   "amparara": [
@@ -16697,6 +16985,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-154",
       "Artículo 154."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-4",
+      "Artículo 4. Amortización según la tabla de amortización"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-8",
+      "Artículo 8. Ámbito de aplicación."
     ]
   ],
   "ampliatorio": [
@@ -17477,6 +17777,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-156",
       "Artículo 156."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "amenazada": [
@@ -17541,6 +17847,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-7",
       "Artículo 7. Señalización interior accesible."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title10",
+      "art-69",
+      "Artículo 69. Ampliación de plazos para películas benefi"
     ]
   ],
   "amparen": [
@@ -18663,6 +18975,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-29",
       "Artículo 29. Licencia Global de Transferencia de Compon"
+    ],
+    [
+      "BOE-A-1974-289",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-60",
+      "Artículo 60. Rentas sujetas a retención o ingreso a cue"
     ]
   ],
   "amplios": [
@@ -18857,6 +19181,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title13",
       "art-218",
       "Artículo 218. Modificación de la Ley 29/1998, de 13 de "
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-19",
+      "Artículo 19. Comprobación de las operaciones vinculadas"
     ]
   ],
   "ambulantes": [
@@ -18877,6 +19207,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligaciones de las almazaras."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-212",
+      "Artículo 212."
     ]
   ],
   "amparar": [
@@ -19089,6 +19425,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-199",
       "Artículo 199."
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title4",
+      "art-13",
+      "Artículo 13. Otras figuras docentes."
     ]
   ],
   "amenace": [
@@ -19115,6 +19457,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-38",
       "Artículo 38. Protección contra las amenazas."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1981-12774",
+      "title4",
+      "articulo-treinta-y-dos",
+      "Artículo treinta y dos."
     ]
   ],
   "amigo": [
@@ -19731,6 +20085,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-20",
       "Artículo 20. No admisión de solicitudes presentadas den"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title4",
+      "art-20",
+      "Artículo 20. Animales de especies amenazadas."
     ]
   ],
   "america": [
@@ -19841,6 +20201,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-24",
       "Artículo 24. Composición del Comité del FIEM."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-22",
+      "Artículo 22. El Centro Eurolatinoamericano de Juventud."
     ]
   ],
   "amperios": [
@@ -20041,6 +20407,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-8",
       "Artículo 8. Suspensión de los plazos para los obligados"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title4",
+      "art-30",
+      "Artículo 30. Medidas para facilitar el apoyo logístico "
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-83",
+      "Artículo 83. Medidas en materia de subvenciones y ayuda"
     ]
   ],
   "amistosas": [
@@ -20577,6 +20955,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-10",
       "Artículo 10. Daños graves."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title4",
+      "art-23",
+      "Artículo 23. Animales asilvestrados y animales vagabund"
     ]
   ],
   "amparan": [
@@ -20899,6 +21283,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-19",
       "Artículo 19. Aplazamiento y moratoria en el pago de la "
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-3",
+      "Artículo 3. Amortización de elementos patrimoniales del"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-5",
+      "Artículo 5. Amortización según porcentaje constante."
     ]
   ],
   "amortizando": [
@@ -21063,6 +21459,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-27",
       "Artículo 27. Reserva para inversiones en Canarias."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-3",
+      "Artículo 3. Amortización de elementos patrimoniales del"
     ]
   ],
   "amiga": [
@@ -21941,6 +22343,44 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-110",
       "Artículo 110."
+    ]
+  ],
+  "amparando": [
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ]
+  ],
+  "amortizandose": [
+    [
+      "BOE-A-2014-9467",
+      "title1",
+      "art-3",
+      "Artículo 3. Naturaleza y Régimen Jurídico de la Obra Pí"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-3",
+      "Artículo 3. Amortización de elementos patrimoniales del"
+    ]
+  ],
+  "amovibles": [
+    [
+      "BOE-A-2008-16387",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ]
+  ],
+  "amovible": [
+    [
+      "BOE-A-2008-16387",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

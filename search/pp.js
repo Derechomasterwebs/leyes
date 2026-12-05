@@ -148,5 +148,13 @@ window.BOE_SEARCH_SHARDS["pp"] = {
       "art-62",
       "Artículo 62. Participación de las Comunidades Autónomas"
     ]
+  ],
+  "ppd": [
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
   ]
 };

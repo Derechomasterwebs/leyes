@@ -217,6 +217,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title4",
       "art-36",
       "Artículo 36. Disposiciones comunes a los concursos y la"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-58",
+      "Artículo 58. Devolución."
     ]
   ],
   "cheques": [
@@ -433,6 +439,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title3",
       "art-44",
       "Artículo 44. Ecorrégimen de Agroecología: espacios de b"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-388",
+      "Artículo 388."
     ]
   ],
   "champinon": [
@@ -559,6 +571,18 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-7",
       "Artículo 7. Escala de tropa."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-350",
+      "Artículo 350."
     ]
   ],
   "chocolaterias": [
@@ -1055,6 +1079,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title4",
       "art-108",
       "Art. 108. Emergencias."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-253",
+      "Artículo 253."
     ]
   ],
   "chispas": [
@@ -1145,6 +1175,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title6",
       "art-51",
       "Artículo 51. Habilitación al Real Patronato sobre Disca"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-80",
+      "Artículo 80. Subvención para financiar prestaciones bás"
     ]
   ],
   "cheste": [
@@ -1159,6 +1195,18 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title15",
       "art-20-11",
       "Artículo 20. Sistema Turia."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-80",
+      "Artículo 80. Subvención para financiar prestaciones bás"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-82",
+      "Artículo 82. Subvenciones de concesión directa a las en"
     ]
   ],
   "chiva": [
@@ -1173,6 +1221,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title15",
       "art-20-11",
       "Artículo 20. Sistema Turia."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-80",
+      "Artículo 80. Subvención para financiar prestaciones bás"
     ]
   ],
   "chalecos": [
@@ -1801,6 +1855,28 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-3",
       "Artículo 3. Sujetos pasivos y responsables."
+    ]
+  ],
+  "chino": [
+    [
+      "BOE-A-2017-15367",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-15367",
+      "title3",
+      "art-6",
+      "Artículo 6. Ordenación de los niveles Intermedio y Avan"
+    ]
+  ],
+  "chimpance": [
+    [
+      "BOE-A-2013-1337",
+      "title4",
+      "art-21",
+      "Artículo 21. Primates."
     ]
   ]
 };

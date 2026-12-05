@@ -2581,6 +2581,90 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title10",
+      "art-73",
+      "Artículo 73. Ampliación del plazo de ejecución de las a"
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad de las ayudas."
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuantía del Bono Cultural Joven."
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-4",
+      "Artículo 4. Financiación del Bono Cultural Joven."
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-5",
+      "Artículo 5. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-7",
+      "Artículo 7. Entidades adheridas."
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos y actividades subvencionables."
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-9",
+      "Artículo 9. Plazo de ejecución."
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-10",
+      "Artículo 10. Procedimiento de concesión del Bono Cultur"
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-11",
+      "Artículo 11. Pago y justificación."
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-15",
+      "Artículo 15. Protección de datos de carácter personal y"
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-16",
+      "Artículo 16. Colaboración institucional y participación"
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title3",
+      "art-4",
+      "Artículo 4. Finalidad y objetivos."
     ]
   ],
   "joyas": [

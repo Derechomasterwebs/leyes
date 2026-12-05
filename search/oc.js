@@ -1239,6 +1239,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-dieciseis",
       "Artículo dieciséis"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-118",
+      "Artículo 118."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-328",
+      "Artículo 328."
     ]
   ],
   "oceanografia": [
@@ -3829,6 +3841,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-66",
       "Artículo 66."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title4",
+      "art-52",
+      "Artículo 52. Ámbito de aplicación: explotación de buque"
     ]
   ],
   "ocasion": [
@@ -5093,6 +5111,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-198",
       "Artículo 198."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-208",
+      "Artículo 208."
     ]
   ],
   "ocupada": [
@@ -5871,6 +5895,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "articulo-cincuenta-y-seis",
       "Artículo cincuenta y seis"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "ocupabilidad": [
@@ -6067,6 +6103,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-36",
       "Artículo 36. Efectos de la concesión del derecho de asi"
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title2",
+      "art-18",
+      "Artículo 18. Modificación de la Ley 62/2003, de 30 de d"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-83-bis",
+      "Artículo 83 bis. Planes de igualdad cooperativos."
     ]
   ],
   "ocupaciones": [
@@ -6711,6 +6759,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-72",
       "Artículo 72. Comisión Laboral Tripartita de Inmigración"
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title2",
+      "art-16",
+      "Artículo 16. Modificación de la Ley 56/2003, de 16 de d"
     ]
   ],
   "ocupadas": [
@@ -7103,6 +7157,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-42",
       "Artículo 42. Enajenación de viviendas ocupadas."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title5",
+      "art-33",
+      "Artículo 33. Actuaciones financiables, compatibilidad, "
     ]
   ],
   "octies": [
@@ -7809,6 +7869,90 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-186",
       "Artículo 186."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-55",
+      "Artículo 55."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-56",
+      "Artículo 56."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-124",
+      "Artículo 124."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-137",
+      "Artículo 137."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-172",
+      "Artículo 172."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-209",
+      "Artículo 209."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-263",
+      "Artículo 263."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-292",
+      "Artículo 292."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-321",
+      "Artículo 321."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-324",
+      "Artículo 324."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-332",
+      "Artículo 332."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-341",
+      "Artículo 341."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-356",
+      "Artículo 356."
     ]
   ],
   "ocasional": [
@@ -9711,6 +9855,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title8",
       "art-59",
       "Artículo 59. Destinos."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title7",
+      "art-44",
+      "Artículo 44. Comité español para la protección de anima"
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title3",
+      "art-12",
+      "Artículo 12. La Secretaría General de la Mutualidad."
     ]
   ],
   "ocasionales": [
@@ -11605,6 +11767,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "articulo-octavo",
       "Artículo octavo."
+    ],
+    [
+      "BOE-A-1981-12774",
+      "title2",
+      "articulo-octavo",
+      "Artículo octavo."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-24",
+      "Artículo 24. Forma y contenido de la convocatoria."
     ]
   ],
   "ocupen": [
@@ -12417,6 +12591,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-31",
       "Artículo 31. Pérdida del derecho de uso."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-1974-289",
+      "title1",
+      "art-15",
+      "Articulo 15. Igualdad de trato y no discriminación."
     ]
   ],
   "ocupar": [
@@ -13277,6 +13463,42 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title9",
       "articulo-cien",
       "Artículo cien"
+    ],
+    [
+      "BOE-A-1974-289",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title1",
+      "art-10",
+      "Artículo 10. Extinción del Organismo «Obra Asistencial "
+    ],
+    [
+      "BOE-A-1981-12774",
+      "title2",
+      "articulo-once",
+      "Artículo once."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-10",
+      "Artículo 10. Escritura de constitución."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-81",
+      "Artículo 81. Socios en situación de prueba."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-84",
+      "Artículo 84. Suspensión y excedencias."
     ]
   ],
   "ocupaban": [
@@ -13779,6 +14001,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-39",
       "Artículo 39. Subasta al alza y con proposición económic"
+    ],
+    [
+      "BOE-A-2009-18731",
+      "title6",
+      "art-31",
+      "Artículo 31. Mecanismo de alerta."
     ]
   ],
   "ocurridas": [
@@ -13835,6 +14063,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-16",
       "Artículo 16. Pérdidas en la circulación."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-105",
+      "Artículo 105."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-111",
+      "Artículo 111."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title4",
+      "art-190",
+      "Artículo 190."
     ]
   ],
   "ocasiono": [
@@ -14057,6 +14309,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-42",
       "Artículo 42. Enajenación de viviendas ocupadas."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title1",
+      "art-3",
+      "Artículo 3. Naturaleza y Régimen Jurídico de la Obra Pí"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos generales."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title6",
+      "art-38",
+      "Artículo 38. Funciones del OEBA."
     ]
   ],
   "ocupando": [
@@ -14275,6 +14545,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title9",
       "art-65",
       "Artículo 65. Titulares de viviendas militares enajenabl"
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title4",
+      "art-31",
+      "Artículo 31. Evaluación de la fase de prácticas."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title5",
+      "art-36",
+      "Artículo 36. Sistema selectivo."
     ]
   ],
   "oculten": [
@@ -14995,6 +15283,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-19",
       "Artículo 19. Promoción turística."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-78",
+      "Artículo 78. Línea integral de subvenciones para financ"
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de los propietarios."
     ]
   ],
   "octava": [
@@ -15537,6 +15837,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2023-6967",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title2",
+      "art-17",
+      "Artículo 17. Modificación de la Ley 16/1983, de 24 de o"
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del Texto Refundido de l"
     ]
   ],
   "ochocientos": [
@@ -15617,6 +15941,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del Texto Refundido de l"
     ]
   ],
   "occitana": [
@@ -15793,6 +16123,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-20",
       "Artículo 20. Derecho de uso de vivienda militar."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title1",
+      "art-10",
+      "Artículo 10. Extinción del Organismo «Obra Asistencial "
     ]
   ],
   "ocde": [
@@ -16017,6 +16353,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-15",
       "Artículo 15. Procedimientos y tramitación."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-61",
+      "Artículo 61. Excepciones a la obligación de retener y d"
     ]
   ],
   "ocurrencia": [
@@ -16349,6 +16691,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title9",
       "art-55",
       "Artículo 55. Recursos económicos."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación y exclusiones."
     ]
   ],
   "octiesdecies": [
@@ -16709,6 +17057,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title1",
+      "art-10",
+      "Artículo 10. Extinción del Organismo «Obra Asistencial "
     ]
   ],
   "ocuparan": [
@@ -16825,6 +17179,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-121",
       "Artículo 121. Mandato y sustitución."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title5",
+      "art-39",
+      "Artículo 39. Sistema selectivo."
     ]
   ],
   "ocuparen": [
@@ -17251,6 +17611,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-123",
       "Artículo 123."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title8",
+      "art-58",
+      "Artículo 58. Exención del canon de regulación y de la t"
     ]
   ],
   "ocasionada": [
@@ -17455,6 +17821,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-33",
       "Artículo 33. Reducción o retirada de las condiciones de"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-153",
+      "Artículo 153."
     ]
   ],
   "ocurrira": [
@@ -17481,6 +17853,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-8",
       "Artículo 8. Recursos y obligaciones del Fondo."
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title2",
+      "art-13",
+      "Artículo 13. Recursos y obligaciones del Fondo."
     ]
   ],
   "ocurridos": [
@@ -17663,6 +18041,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-126",
       "Artículo 126."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-214",
+      "Artículo 214."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del Texto Refundido de l"
     ]
   ],
   "ocean": [
@@ -18001,6 +18391,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "articulo-noventa-y-seis",
       "Artículo noventa y seis."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-263",
+      "Artículo 263."
     ]
   ],
   "octanaje": [
@@ -18293,6 +18689,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-14",
       "Artículo 14. Inversiones realizadas para reparar los da"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title11",
+      "art-74",
+      "Artículo 74. Medidas de apoyo y cooperación para el res"
     ]
   ],
   "ocurrio": [
@@ -19577,6 +19979,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title31",
       "art-1559",
       "Artículo 1559."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-206",
+      "Artículo 206."
     ]
   ],
   "ocasionarseles": [
@@ -19617,6 +20025,22 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-27",
       "Artículo 27. Beneficiarios."
+    ]
+  ],
+  "ocurriesen": [
+    [
+      "BOE-A-1955-4699",
+      "title4",
+      "art-191",
+      "Artículo 191."
+    ]
+  ],
+  "ocurren": [
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-260",
+      "Artículo 260."
     ]
   ]
 };

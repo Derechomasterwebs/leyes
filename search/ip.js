@@ -351,6 +351,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title2",
       "art-3",
       "Artículo 3. Definición de consumidor vulnerable."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title7",
+      "art-51",
+      "Artículo 51. Disponibilidad excepcional de derechos con"
     ]
   ],
   "ipeem": [
@@ -419,6 +425,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title1",
+      "art-6",
+      "Artículo 6. Incremento retributivo del personal al serv"
     ]
   ],
   "ipm": [

@@ -2701,6 +2701,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-27",
       "Artículo 27. Beneficiarios."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-52",
+      "Artículo 52. Procedimiento de registro simplificado par"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-53",
+      "Artículo 53. Causas de denegación."
     ]
   ],
   "laborales": [
@@ -5071,6 +5083,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-17",
       "Artículo 17. Exclusión de actividades sometidas directa"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-372",
+      "Artículo 372."
     ]
   ],
   "lavado": [
@@ -5289,6 +5307,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-6",
       "Artículo 6. Procedimiento general para el lavado interi"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-55",
+      "Artículo 55."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-174",
+      "Artículo 174."
     ]
   ],
   "laboratorios": [
@@ -6385,6 +6421,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-1974-289",
+      "title1",
+      "art-5",
+      "Articulo 5."
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title3",
+      "art-9",
+      "Artículo 9. Actos registrables."
     ]
   ],
   "laudos": [
@@ -6579,6 +6627,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title3",
+      "art-14",
+      "Artículo 14. Inscripciones de oficio."
     ]
   ],
   "lactancia": [
@@ -7091,6 +7145,36 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-58",
       "Artículo 58. Modificación del artículo 30 de la Ley 30/"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-271",
+      "Artículo 271."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-85",
+      "Artículo 85. Medidas de concesión de licencias y abono "
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-86",
+      "Artículo 86. Medidas de concesión de licencias y abono "
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-87",
+      "Artículo 87. Medidas de concesión de licencias y abono "
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-84",
+      "Artículo 84. Suspensión y excedencias."
     ]
   ],
   "lactante": [
@@ -8921,6 +9005,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-13",
       "Artículo 13. Programación y gestión de las ofertas form"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-99",
+      "Artículo 99. Objeto y ámbito."
     ]
   ],
   "laboratorio": [
@@ -10073,6 +10163,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "articulo-unico-aprobacion-de-la-norma-de-calidad-para-determ",
       "Artículo único. Aprobación de la Norma de calidad para "
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-271",
+      "Artículo 271."
     ]
   ],
   "laser": [
@@ -10183,6 +10285,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-5",
       "Artículo 5. Reglas relativas al origen y transformación"
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "lanzarote": [
@@ -11783,6 +11891,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-7",
       "Artículo 7. Denegación de las solicitudes de autorizaci"
+    ],
+    [
+      "BOE-A-2007-22437",
+      "title2",
+      "art-8",
+      "Artículo 8. Denegación de las solicitudes de autorizaci"
     ]
   ],
   "latina": [
@@ -11827,6 +11941,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-24",
       "Artículo 24. Medidas en favor del sector primario."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-22",
+      "Artículo 22. El Centro Eurolatinoamericano de Juventud."
     ]
   ],
   "lacteo": [
@@ -12257,6 +12377,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-8",
       "Artículo 8. Órganos colegiados."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title10",
+      "art-69",
+      "Artículo 69. Ampliación de plazos para películas benefi"
     ]
   ],
   "lacustres": [
@@ -12443,6 +12569,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-57",
       "Artículo 57. Prohibiciones y garantía de conservación p"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "lazaretos": [
@@ -12457,6 +12589,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-340",
       "Artículo 340."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-77",
+      "Artículo 77."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-88",
+      "Artículo 88."
     ]
   ],
   "lazareto": [
@@ -12483,6 +12633,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "articulo-diecinueve",
       "Artículo diecinueve."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-80",
+      "Artículo 80."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-86",
+      "Artículo 86."
     ]
   ],
   "lapiz": [
@@ -12575,6 +12737,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-312",
       "Artículo 312 (1)."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-313",
+      "Artículo 313."
     ]
   ],
   "lavandera": [
@@ -12591,6 +12765,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-219",
       "Artículo 219 (1)."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-94",
+      "Artículo 94."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-235",
+      "Artículo 235."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-333",
+      "Artículo 333."
     ]
   ],
   "latin": [
@@ -12751,6 +12943,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-15",
       "Artículo 15. Controles obligatorios en el centro lácteo"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-263",
+      "Artículo 263."
     ]
   ],
   "laboratorial": [
@@ -12777,6 +12975,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-9",
       "Artículo 9. Laboratorios autorizados."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-271",
+      "Artículo 271."
     ]
   ],
   "laicas": [
@@ -13059,6 +13263,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "articulo-doce",
       "Artículo doce."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-28",
+      "Artículo 28. Comercialización efectiva."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title7",
+      "art-70",
+      "Artículo 70. Procedimiento de suspensión y revocación a"
     ]
   ],
   "lanos": [
@@ -13565,6 +13781,60 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-131",
       "Artículo 131."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-118",
+      "Artículo 118."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-119",
+      "Artículo 119."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-126",
+      "Artículo 126."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-173",
+      "Artículo 173."
+    ]
+  ],
+  "laringotraqueitis": [
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ]
+  ],
+  "lavandolos": [
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-171",
+      "Artículo 171."
+    ]
+  ],
+  "laven": [
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-300",
+      "Artículo 300."
     ]
   ]
 };

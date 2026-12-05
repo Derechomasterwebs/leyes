@@ -5625,6 +5625,24 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "articulo-unico-aprobacion-de-la-norma-de-calidad-para-determ",
       "Artículo único. Aprobación de la Norma de calidad para "
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-12687",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos de los centros de primer ciclo d"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-78",
+      "Artículo 78. Línea integral de subvenciones para financ"
     ]
   ],
   "nino": [
@@ -5965,6 +5983,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-45",
       "Artículo 45. Agroecología: Ecorrégimen de espacios de b"
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title4",
+      "art-22",
+      "Artículo 22. Sistema financiero."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title4",
+      "art-46",
+      "Artículo 46. Obligaciones de las agrupaciones de interé"
     ]
   ],
   "niquel": [
@@ -6299,6 +6329,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-11",
       "Artículo 11. Relación de titulares."
+    ],
+    [
+      "BOE-A-2025-24838",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento para determinar las denominac"
     ]
   ],
   "nie": [
@@ -6445,6 +6481,24 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title6",
       "art-74",
       "Artículo 74. El Registro Electrónico de Apoderamientos "
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-6",
+      "Artículo 6. Solicitud de autorización de comercializaci"
+    ],
+    [
+      "BOE-A-2017-15367",
+      "title2",
+      "art-4",
+      "Artículo 4. Enseñanzas y certificación de nivel Básico."
+    ],
+    [
+      "BOE-A-2017-15367",
+      "title3",
+      "art-7",
+      "Artículo 7. Certificación de los niveles Intermedio y A"
     ]
   ],
   "nietos": [
@@ -7217,6 +7271,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos de la Educación primaria."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-78",
+      "Artículo 78. Línea integral de subvenciones para financ"
     ]
   ],
   "nina": [
@@ -8091,6 +8151,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-94",
       "Artículo 94. Modificación de la Ley 25/1990, de 20 de d"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "niif": [
@@ -8305,6 +8377,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-74",
       "Art. 74. Clasificación."
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "nitritos": [
@@ -8519,6 +8597,14 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-38",
       "Artículo 38. Bases y tipos."
+    ]
+  ],
+  "nidales": [
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-174",
+      "Artículo 174."
     ]
   ]
 };

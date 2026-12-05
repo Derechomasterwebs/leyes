@@ -8931,6 +8931,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-89",
       "Artículo 89. Quorum."
+    ],
+    [
+      "BOE-A-2004-21914",
+      "title3",
+      "art-12",
+      "Artículo 12. Convocatoria y quórum del Consejo de Admin"
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title3",
+      "art-9",
+      "Artículo 9. Convocatoria y régimen jurídico."
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title3",
+      "art-17",
+      "Artículo 17. Convocatoria y régimen jurídico."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-25",
+      "Artículo 25. Constitución de la Asamblea."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-29",
+      "Artículo 29. Acta de la Asamblea."
     ]
   ],
   "quejas": [
@@ -9743,6 +9773,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-247",
       "Artículo 247. Centro de Atención al Estudiantado."
+    ],
+    [
+      "BOE-A-1974-289",
+      "title1",
+      "art-11",
+      "Articulo 11. Memoria Anual."
+    ],
+    [
+      "BOE-A-1974-289",
+      "title1",
+      "art-12",
+      "Articulo 12. Servicio de atención a los colegiados y a "
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title3",
+      "art-19",
+      "Artículo 19. Instalaciones fijas."
     ]
   ],
   "quater": [
@@ -11421,6 +11469,60 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "articulo-setenta-y-cinco-quinquies",
       "Artículo setenta y cinco quinquies"
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title7",
+      "art-36",
+      "Artículo 36. Aplicación de los procedimientos de emerge"
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title7",
+      "art-39",
+      "Artículo 39. Presunción de conformidad basada en normas"
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title7",
+      "art-35",
+      "Artículo 35. Aplicación de los procedimientos de emerge"
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title7",
+      "art-38",
+      "Artículo 38. Presunción de conformidad basada en normas"
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title7",
+      "art-35",
+      "Artículo 35. Aplicación de los procedimientos de emerge"
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title7",
+      "art-38",
+      "Artículo 38. Presunción de conformidad basada en normas"
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title7",
+      "art-38",
+      "Artículo 38. Aplicación de los procedimientos de emerge"
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title7",
+      "art-41",
+      "Artículo 41. Presunción de conformidad basada en normas"
+    ],
+    [
+      "BOE-A-2008-16387",
+      "title7",
+      "art-24",
+      "Artículo 24. Excepción a los procedimientos de evaluaci"
     ]
   ],
   "quimicas": [
@@ -11915,6 +12017,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-31",
       "Artículo 31. Modelos de documentos de control aplicable"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title7",
+      "art-44",
+      "Artículo 44. Comité español para la protección de anima"
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "quioscos": [
@@ -12087,6 +12201,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-18",
       "Artículo 18. Determinación de la base imponible."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-28",
+      "Artículo 28. Adopción de acuerdos."
     ]
   ],
   "queja": [
@@ -12389,6 +12509,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-26",
       "Artículo 26. Interacción específica con la persona incu"
+    ],
+    [
+      "BOE-A-1974-289",
+      "title1",
+      "art-11",
+      "Articulo 11. Memoria Anual."
+    ],
+    [
+      "BOE-A-1974-289",
+      "title1",
+      "art-12",
+      "Articulo 12. Servicio de atención a los colegiados y a "
     ]
   ],
   "quinto": [
@@ -14235,6 +14367,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-85",
       "Artículo 85."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-35",
+      "Artículo 35. Duración, cese y vacantes."
     ]
   ],
   "quedado": [
@@ -15113,6 +15251,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-104",
       "Artículo 104."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-140",
+      "Artículo 140."
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title6",
+      "art-33",
+      "Artículo 33. Excepción a los procedimientos de evaluaci"
+    ],
+    [
+      "BOE-A-2002-4099",
+      "title2",
+      "art-21",
+      "Artículo 21. Excepción a los procedimientos de evaluaci"
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title7",
+      "art-38",
+      "Artículo 38. Excepción a los procedimientos de evaluaci"
     ]
   ],
   "quincuagesima": [
@@ -15277,6 +15439,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-2-2",
       "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 35/2006, de 28 de no"
+    ],
+    [
+      "BOE-A-2023-6967",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title1",
+      "art-1",
+      "Artículo 1. Integración del Servicio Militar de Constru"
     ]
   ],
   "quedo": [
@@ -16011,6 +16191,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-16",
       "Artículo 16. Subdirecciones generales."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-87",
+      "Artículo 87."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-250",
+      "Artículo 250."
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de los propietarios."
     ]
   ],
   "quesos": [
@@ -16031,6 +16235,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title1",
+      "art-1",
+      "Artículo 1. Tipo impositivo aplicable temporalmente del"
     ]
   ],
   "quinque": [
@@ -16137,6 +16347,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "articulo-catorce",
       "Artículo catorce."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-3-bis",
+      "Artículo 3 bis. Página web corporativa y publicaciones."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-24",
+      "Artículo 24. Forma y contenido de la convocatoria."
     ]
   ],
   "quepa": [
@@ -16887,6 +17109,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-10",
       "Artículo 10. Garantías de la financiación reembolsable "
+    ],
+    [
+      "BOE-A-2025-24838",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisito previo para la venta de los produ"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-129",
+      "Artículo 129."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title5",
+      "art-51",
+      "Artículo 51. Sistema selectivo."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-17",
+      "Artículo 17. Baja del socio."
     ]
   ],
   "quisiera": [
@@ -16961,6 +17207,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-18",
       "Artículo 18. Recomendaciones sobre restricciones a la r"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-92",
+      "Artículo 92. Transmisión de derechos."
     ]
   ],
   "querella": [
@@ -17909,6 +18161,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "articulo-once",
       "Artículo once."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-6",
+      "Artículo 6. Solicitud de autorización de comercializaci"
+    ],
+    [
+      "BOE-A-2016-7337",
+      "title2",
+      "art-12",
+      "Artículo 12. Objeto."
     ]
   ],
   "quimico": [
@@ -18355,6 +18619,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-111",
+      "Artículo 111."
     ]
   ],
   "quiebra": [
@@ -18863,6 +19139,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "articulo-sesenta-y-tres-anticipos-a-las-comunidades-autonoma",
       "Artículo sesenta y tres. Anticipos a las Comunidades Au"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-60",
+      "Artículo 60."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title4",
+      "art-204",
+      "Artículo 204."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title4",
+      "art-205",
+      "Artículo 205."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-214",
+      "Artículo 214."
     ]
   ],
   "quirurgicos": [
@@ -19801,6 +20101,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación del ámbito objetivo del Impues"
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 42/2006, de 28 de di"
     ]
   ],
   "quemar": [
@@ -19847,6 +20153,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title12",
       "art-73",
       "Artículo 73. Clases, anotación, prescripción y cancelac"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-209",
+      "Artículo 209."
     ]
   ],
   "quisieren": [
@@ -20091,6 +20403,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-238",
       "Artículo 238. Disolución de pleno derecho."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-35",
+      "Artículo 35. Duración, cese y vacantes."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-59",
+      "Artículo 59. Imputación de pérdidas."
     ]
   ],
   "queso": [
@@ -20221,6 +20545,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-413",
       "Artículo 413."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-24",
+      "Artículo 24. Forma y contenido de la convocatoria."
     ]
   ],
   "quedarian": [
@@ -20287,6 +20617,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-114",
       "Artículo 114."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title4",
+      "art-190",
+      "Artículo 190."
     ]
   ],
   "quehaceres": [
@@ -20433,6 +20769,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title21",
       "art-14-11",
       "Artículo 14. Restricciones ambientales al uso de caudal"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-80",
+      "Artículo 80. Subvención para financiar prestaciones bás"
     ]
   ],
   "queria": [
@@ -20757,6 +21099,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-86",
       "Artículo 86."
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "quemas": [
@@ -20785,6 +21133,46 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-57",
       "Artículo 57. Tasas y tributos parafiscales."
+    ]
+  ],
+  "quemandose": [
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-263",
+      "Artículo 263."
+    ]
+  ],
+  "quemaderos": [
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-384",
+      "Artículo 384."
+    ]
+  ],
+  "quehacer": [
+    [
+      "BOE-A-2026-10882",
+      "title3",
+      "art-12",
+      "Artículo 12. La Secretaría General de la Mutualidad."
+    ]
+  ],
+  "quisiesen": [
+    [
+      "BOE-A-1981-12774",
+      "title3",
+      "articulo-diecisiete",
+      "Artículo diecisiete."
+    ]
+  ],
+  "quintuplicar": [
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-26",
+      "Artículo 26. Derecho de voto."
     ]
   ]
 };

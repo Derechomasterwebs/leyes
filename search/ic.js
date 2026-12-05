@@ -67,6 +67,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title3",
       "art-13",
       "Artículo 13. Conservación de la ICT e inspección técnic"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title3",
+      "art-16",
+      "Artículo 16. Suspensión de la obligación de destinar lo"
     ]
   ],
   "icp": [
@@ -293,6 +299,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title6",
       "art-30",
       "Artículo 30. Gestión de la deuda FIEM."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title4",
+      "art-27",
+      "Artículo 27. Línea de ayudas DANA/ICO-MAPA-SAECA destin"
     ]
   ],
   "icom": [
@@ -375,6 +387,24 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title1",
+      "art-4",
+      "Artículo 4. Integración de fundaciones en organismos pú"
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title1",
+      "art-9",
+      "Artículo 9. Trasferencia de la rama de actividad de med"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title3",
+      "art-13",
+      "Artículo 13. Devolución de gastos y concesión de ayudas"
     ]
   ],
   "icts": [

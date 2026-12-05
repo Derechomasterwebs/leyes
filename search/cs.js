@@ -132,5 +132,13 @@ window.BOE_SEARCH_SHARDS["cs"] = {
       "art-4",
       "Artículo 4. Funciones y ámbito."
     ]
+  ],
+  "csprs": [
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
   ]
 };

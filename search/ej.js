@@ -3367,6 +3367,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-15",
       "Artículo 15. Facultades de los Presidentes del Pleno y "
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-15",
+      "Artículo 15. Documentación específica del grupo al que "
     ]
   ],
   "ejercera": [
@@ -12513,6 +12525,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-199",
       "Artículo 199."
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "ejecutiva": [
@@ -14245,6 +14263,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-8",
       "Artículo 8. Funciones."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title4",
+      "art-25",
+      "Artículo 25. Medidas de recuperación del potencial prod"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title5",
+      "art-34",
+      "Artículo 34. Obligaciones de SEPES y régimen de justifi"
     ]
   ],
   "ejecutivo": [
@@ -18185,6 +18215,48 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-11",
       "Artículo 11. Régimen de propiedad y publicidad de los e"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-61",
+      "Artículo 61. Suministro, entrega o dispensación."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-150",
+      "Artículo 150."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title4",
+      "art-190",
+      "Artículo 190."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-61",
+      "Artículo 61. Contabilidad y cuentas anuales."
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title4",
+      "art-28",
+      "Artículo 28. Depósito de cuentas."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title3",
+      "art-14",
+      "Artículo 14. Evaluación de la conformidad."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio",
+      "Artículo primero. Modificación del Código de Comercio."
     ]
   ],
   "ejerciendo": [
@@ -18931,6 +19003,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-34",
       "Artículo 34. Disposiciones generales y trámites previos"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title2",
+      "art-14",
+      "Artículo 14. Gestión y funcionamiento del Fondo."
+    ],
+    [
+      "BOE-A-1990-23337",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-221",
+      "Artículo 221."
     ]
   ],
   "ejercitado": [
@@ -20105,6 +20201,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-54",
       "Artículo 54. Contenido de la disposición o acuerdo."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-11",
+      "Artículo 11. Contenido de los Estatutos."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-92",
+      "Artículo 92. Transmisión de derechos."
     ]
   ],
   "ejercita": [
@@ -20191,6 +20299,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "articulo-octavo",
       "Artículo octavo."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-78",
+      "Artículo 78. Grupo cooperativo."
     ]
   ],
   "ejercerlos": [
@@ -20327,6 +20441,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title9",
       "art-190",
       "Artículo 190. Cancelación de la inscripción del registr"
+    ],
+    [
+      "BOE-A-2009-18731",
+      "title2",
+      "art-4",
+      "Artículo 4. Libertad de establecimiento."
+    ],
+    [
+      "BOE-A-2009-18731",
+      "title2",
+      "art-7",
+      "Artículo 7. Limitaciones temporales y territoriales."
     ]
   ],
   "ejecutarse": [
@@ -21483,6 +21609,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "articulo-ochenta-y-siete",
       "Artículo ochenta y siete"
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title3",
+      "art-4",
+      "Artículo 4. Órganos de gobierno, ejecutivos y de partic"
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-6",
+      "Artículo 6. Órganos del INJUVE."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-44",
+      "Artículo 44. Funciones y competencias."
     ]
   ],
   "ejercicios": [
@@ -22819,6 +22963,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "articulo-setenta-y-uno",
       "Artículo setenta y uno"
+    ],
+    [
+      "BOE-A-2004-21914",
+      "title3",
+      "art-18",
+      "Artículo 18. El Vicepresidente."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-67",
+      "Artículo 67. Fusión especial."
     ]
   ],
   "ejemplo": [
@@ -23391,6 +23547,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-45",
       "Artículo 45. Procedimientos para el cese y la revocació"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title2",
+      "art-12",
+      "Artículo 12. Instrumentos."
+    ],
+    [
+      "BOE-A-2016-7337",
+      "title1",
+      "art-4",
+      "Artículo 4. Pruebas, unidades de evaluación y tipos de "
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "ejemplares": [
@@ -24179,6 +24353,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "articulo-dieciocho",
       "Artículo dieciocho."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-99",
+      "Artículo 99. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-63",
+      "Artículo 63. Calificación de los activos financieros y "
     ]
   ],
   "ejercitara": [
@@ -24593,6 +24779,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza y objeto."
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title2",
+      "art-14",
+      "Artículo 14. Gestión y funcionamiento del Fondo."
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title2",
+      "art-15",
+      "Artículo 15. Régimen presupuestario, contabilidad y con"
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 42/2006, de 28 de di"
     ]
   ],
   "ejercerse": [
@@ -25087,6 +25291,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-112",
       "Artículo 112. Nombramiento y mandato."
+    ],
+    [
+      "BOE-A-1990-23337",
+      "title2",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-41",
+      "Artículo 41. Incompatibilidades, incapacidades y prohib"
     ]
   ],
   "ejecuten": [
@@ -25653,6 +25869,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-8",
       "Artículo 8. Funciones."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title7",
+      "art-68",
+      "Artículo 68. Causas de suspensión y revocación."
     ]
   ],
   "ejecutado": [
@@ -27399,6 +27621,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title13",
       "articulo-ciento-uno",
       "Artículo ciento uno."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "ejecutarla": [
@@ -27577,6 +27805,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-25",
       "Artículo 25. Encargos a medios propios personificados."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title1",
+      "art-2",
+      "Artículo 2. Integración en el Instituto Nacional de Téc"
     ]
   ],
   "ejecutase": [
@@ -29583,6 +29817,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "ejercerlo": [
@@ -30121,6 +30361,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-141",
       "Artículo 141. Del acceso a la documentación y las actua"
+    ],
+    [
+      "BOE-A-1974-289",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "ejerciente": [
@@ -30317,6 +30563,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title12",
       "art-125",
       "Artículo 125. Certificaciones y copias de las diligenci"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-26",
+      "Artículo 26. Derecho de voto."
     ]
   ],
   "ejercitasen": [
@@ -30399,6 +30651,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-15",
       "Artículo 15. Derecho de acceso."
+    ],
+    [
+      "BOE-A-2009-18731",
+      "title5",
+      "art-22",
+      "Artículo 22. Obligaciones de información de los prestad"
     ]
   ],
   "ejercitase": [
@@ -30455,6 +30713,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-51",
       "Artículo 51. Derecho de oposición."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-89",
+      "Artículo 89. Garantía de acceso a bienes o servicios es"
     ]
   ],
   "ejercitaran": [
@@ -30577,6 +30841,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-23",
       "Artículo 23. Carácter personalísimo."
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-15",
+      "Artículo 15. Protección de datos de carácter personal y"
     ]
   ],
   "ejecutoriados": [
@@ -32431,6 +32701,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-58",
       "Artículo 58. Definición de localidad y área geográfica."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title1",
+      "art-1",
+      "Artículo 1. Integración del Servicio Militar de Constru"
+    ],
+    [
+      "BOE-A-2007-22437",
+      "title2",
+      "art-5",
+      "Artículo 5. Exención de autorización."
     ]
   ],
   "ejercieren": [
@@ -33131,6 +33413,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-62",
       "Artículo 62. Cuantía y naturaleza."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-110",
+      "Artículo 110."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title1",
+      "art-1",
+      "Artículo 1. Integración del Servicio Militar de Constru"
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title1",
+      "art-2",
+      "Artículo 2. Integración en el Instituto Nacional de Téc"
     ]
   ],
   "ejido": [

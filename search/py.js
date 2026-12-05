@@ -253,6 +253,60 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title4",
       "art-12",
       "Artículo 12. Empresas adjudicatarias y estrategia de in"
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title6",
+      "art-34",
+      "Artículo 34. Priorización de las actividades de vigilan"
+    ],
+    [
+      "BOE-A-2002-4099",
+      "title2",
+      "art-22",
+      "Artículo 22. Priorización de las actividades de vigilan"
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title7",
+      "art-40",
+      "Artículo 40. Priorización de las actividades de vigilan"
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title7",
+      "art-37",
+      "Artículo 37. Priorización de las actividades de vigilan"
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title7",
+      "art-39",
+      "Artículo 39. Priorización de las actividades de vigilan"
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title7",
+      "art-39",
+      "Artículo 39. Priorización de las actividades de vigilan"
+    ],
+    [
+      "BOE-A-2016-4443",
+      "title6",
+      "art-26",
+      "Artículo 26. Priorización de las actividades de vigilan"
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title7",
+      "art-42",
+      "Artículo 42. Priorización de las actividades de vigilan"
+    ],
+    [
+      "BOE-A-2008-16387",
+      "title7",
+      "art-26",
+      "Artículo 26. Priorización de las actividades de vigilan"
     ]
   ],
   "pymes": [
@@ -447,6 +501,14 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title1",
       "art-2",
       "Artículo 2. Obligatoriedad del Plan."
+    ]
+  ],
+  "pygmaeus": [
+    [
+      "BOE-A-2013-1337",
+      "title4",
+      "art-21",
+      "Artículo 21. Primates."
     ]
   ]
 };

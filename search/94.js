@@ -85,6 +85,12 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title7",
       "art-115",
       "Artículo 115. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title1",
+      "art-9",
+      "Artículo 9. Actualización de las entregas a cuenta de l"
     ]
   ],
   "942n": [
@@ -185,6 +191,12 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title7",
       "art-127",
       "Artículo 127. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title1",
+      "art-7",
+      "Artículo 7. Actualización de entregas a cuenta de comun"
     ]
   ],
   "941o": [

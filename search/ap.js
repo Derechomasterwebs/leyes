@@ -1095,6 +1095,30 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-38-1992-de-28-de-dici",
       "Artículo cuarto. Modificación de la Ley 38/1992, de 28 "
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title3",
+      "art-13",
+      "Artículo 13. Las Delegaciones Provinciales."
+    ],
+    [
+      "BOE-A-2002-4099",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-16387",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "apoyado": [
@@ -1519,6 +1543,48 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-35",
       "Artículo 35. Calificación de la prueba de acceso para p"
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title4",
+      "art-31",
+      "Artículo 31. Evaluación de la fase de prácticas."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title6",
+      "art-53",
+      "Artículo 53. Adquisición de nuevas especialidades por f"
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title6",
+      "art-54",
+      "Artículo 54. Adquisición de nuevas especialidades por e"
+    ],
+    [
+      "BOE-A-2017-15367",
+      "title4",
+      "art-8",
+      "Artículo 8. Documentos de evaluación."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title9",
+      "art-63",
+      "Artículo 63. Estancia formativa en empresa y módulo de "
+    ],
+    [
+      "BOE-A-2010-9994",
+      "title2",
+      "art-5",
+      "Artículo 5. Aplicaciones particulares."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-39",
+      "Artículo 39. Inicio del procedimiento."
     ]
   ],
   "aprobacion": [
@@ -4665,6 +4731,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-11",
       "Artículo 11. El Contrato de gestión."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-3-bis",
+      "Artículo 3 bis. Página web corporativa y publicaciones."
     ]
   ],
   "aprobar": [
@@ -7323,6 +7401,54 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title8",
+      "art-72",
+      "Artículo 72. Procedimiento de reconocimiento mutuo."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title8",
+      "art-73",
+      "Artículo 73. Procedimiento descentralizado."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2022-12015",
+      "title4",
+      "art-12",
+      "Artículo 12. Acceso y oferta de plazas de formación en "
+    ],
+    [
+      "BOE-A-2022-12015",
+      "title5",
+      "art-22",
+      "Artículo 22. Comisiones calificadoras."
+    ],
+    [
+      "BOE-A-1974-289",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title1",
+      "art-8",
+      "Artículo 8. Creación del organismo público ANECA."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title1",
+      "art-10",
+      "Artículo 10. Extinción del Organismo «Obra Asistencial "
     ]
   ],
   "aplicables": [
@@ -11815,6 +11941,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-8",
       "Artículo 8. Umbrales de renta familiar."
+    ],
+    [
+      "BOE-A-2025-24838",
+      "title1",
+      "art-6",
+      "Artículo 6. Denominaciones comerciales complementarias "
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-1974-289",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "aprovechamiento": [
@@ -13861,6 +14005,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "articulo-cuarenta-y-seis-ter",
       "Artículo cuarenta y seis ter."
+    ],
+    [
+      "BOE-A-2016-4443",
+      "title2",
+      "art-7",
+      "Artículo 7. Representantes autorizados."
     ]
   ],
   "aprecie": [
@@ -17211,6 +17361,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-71",
       "Artículo 71. Decisión de no adjudicar o celebrar el con"
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title4",
+      "art-31",
+      "Artículo 31. Evaluación de la fase de prácticas."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title4",
+      "art-32",
+      "Artículo 32. Nombramiento de funcionarios de carrera."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-41",
+      "Artículo 41. Terminación y efectos del acuerdo."
     ]
   ],
   "aparatos": [
@@ -18235,6 +18403,42 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title3",
+      "art-12",
+      "Artículo 12. Presunción de conformidad."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title3",
+      "art-15",
+      "Artículo 15. Aprobación europea de materiales."
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de los instaladores."
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title2",
+      "art-9",
+      "Artículo 9. Representantes autorizados."
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones de los importadores."
     ]
   ],
   "aprobara": [
@@ -22265,6 +22469,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-5",
       "Artículo 5. Oficinas para la evaluación de las tecnolog"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title8",
+      "art-71-bis",
+      "Artículo 71 bis. Grupo de coordinación."
+    ],
+    [
+      "BOE-A-2008-16387",
+      "title5",
+      "art-20",
+      "Artículo 20. Difusión de la información."
     ]
   ],
   "apresar": [
@@ -24197,6 +24413,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-7",
       "Artículo 7. Efectos jurídicos ligados a la declaración."
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title5",
+      "art-41",
+      "Artículo 41. Colaboración con los Registros de Cooperat"
     ]
   ],
   "aprendizaje": [
@@ -25743,6 +25965,36 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-20",
       "Artículo 20. Contabilidad de costes."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title3",
+      "art-36",
+      "Artículo 36. Requisitos generales del prospecto."
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title2",
+      "art-12",
+      "Artículo 12. Instrumentos."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title2",
+      "art-4",
+      "Artículo 4. Principio de reemplazo, reducción y refinam"
+    ],
+    [
+      "BOE-A-1981-12774",
+      "title3",
+      "articulo-veintisiete",
+      "Artículo veintisiete."
     ]
   ],
   "aplican": [
@@ -26261,6 +26513,54 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-17",
       "Artículo 17. Suministro del conjunto mínimo de líneas s"
+    ],
+    [
+      "BOE-A-2009-17431",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos."
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title2",
+      "art-10",
+      "Artículo 10. Casos en los que las obligaciones de los f"
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title2",
+      "art-10",
+      "Artículo 10. Casos en los que las obligaciones de los f"
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title2",
+      "art-11",
+      "Artículo 11. Casos en los que las obligaciones de los f"
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title2",
+      "art-10",
+      "Artículo 10. Casos en los que las obligaciones de los f"
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title2",
+      "art-10",
+      "Artículo 10. Casos en los que las obligaciones de los f"
+    ],
+    [
+      "BOE-A-2016-4443",
+      "title2",
+      "art-10",
+      "Artículo 10. Casos en los que las obligaciones de los f"
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title2",
+      "art-12",
+      "Artículo 12. Casos en los que las obligaciones de los f"
     ]
   ],
   "apoyar": [
@@ -27073,6 +27373,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-8",
       "Artículo 8. Funciones."
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title2",
+      "art-11",
+      "Artículo 11. Objetivo."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title3",
+      "art-4",
+      "Artículo 4. Finalidad y objetivos."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-75",
+      "Artículo 75. Adjudicación del haber social."
     ]
   ],
   "apreciasen": [
@@ -29983,6 +30301,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-18",
       "Artículo 18. Sistemas de información, uso de datos y da"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-101",
+      "Artículo 101."
     ]
   ],
   "aparezca": [
@@ -30453,6 +30777,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-197",
       "Artículo 197."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del Texto Refundido de l"
     ]
   ],
   "aparecera": [
@@ -30503,6 +30833,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos generales."
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title3",
+      "art-18",
+      "Artículo 18. Información sobre la utilización del apara"
     ]
   ],
   "aptas": [
@@ -32973,6 +33309,30 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-14",
       "Artículo 14. Límites a los importes destinados a la rea"
+    ],
+    [
+      "BOE-A-2009-18731",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-61",
+      "Artículo 61. Excepciones a la obligación de retener y d"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-64",
+      "Artículo 64. Base para el cálculo de la obligación de r"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-66",
+      "Artículo 66. Porcentaje de retención e ingreso a cuenta"
     ]
   ],
   "apuesta": [
@@ -34413,6 +34773,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-unico-aprobacion-de-los-estatutos-de-la-universidad",
       "Artículo único. Aprobación de los Estatutos de la Unive"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title2",
+      "art-15",
+      "Artículo 15. Régimen presupuestario, contabilidad y con"
     ]
   ],
   "apoyos": [
@@ -35243,6 +35609,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-8",
       "Artículo 8. Compromisos de gastos en materia de viviend"
+    ],
+    [
+      "BOE-A-2022-12015",
+      "title5",
+      "art-20",
+      "Artículo 20. Personas con discapacidad."
+    ],
+    [
+      "BOE-A-2009-17431",
+      "title4",
+      "art-7",
+      "Artículo 7. Principios generales."
+    ],
+    [
+      "BOE-A-2016-7337",
+      "title1",
+      "art-8",
+      "Artículo 8. Desarrollo y aplicación."
     ]
   ],
   "aparece": [
@@ -39241,6 +39625,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-12",
       "Artículo 12. Documentos e informes de evaluación."
+    ],
+    [
+      "BOE-A-2016-7337",
+      "title4",
+      "art-22",
+      "Artículo 22. Evaluaciones finales de Educación Básica y"
+    ],
+    [
+      "BOE-A-2016-7337",
+      "title4",
+      "art-23",
+      "Artículo 23. Pruebas para la obtención directa del títu"
     ]
   ],
   "aplicando": [
@@ -41295,6 +41691,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "articulo-cincuenta-y-cinco",
       "Artículo cincuenta y cinco"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-51",
+      "Artículo 51. Criterios que deben de cumplir los medicam"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title3",
+      "art-16",
+      "Artículo 16. Autorización de criadores, suministradores"
     ]
   ],
   "aptitudes": [
@@ -41867,6 +42275,54 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-12",
       "Artículo 12. Dirección General de Tráfico."
+    ],
+    [
+      "BOE-A-2022-12015",
+      "title5",
+      "art-20",
+      "Artículo 20. Personas con discapacidad."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-2007-1221",
+      "title3",
+      "art-7",
+      "Artículo 7. Requisitos académicos y prueba de acceso."
+    ],
+    [
+      "BOE-A-2007-2956",
+      "title3",
+      "art-7",
+      "Artículo 7. Requisitos académicos y prueba de acceso."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title2",
+      "art-5",
+      "Artículo 5. Finalidad de los procedimientos."
+    ],
+    [
+      "BOE-A-2010-9994",
+      "title5",
+      "art-11",
+      "Artículo 11. Servicios técnicos."
     ]
   ],
   "apremios": [
@@ -42543,6 +42999,30 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-29",
       "Artículo 29. Recursos."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title4",
+      "art-26",
+      "Artículo 26. Superación de las fases de oposición y con"
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title5",
+      "art-36",
+      "Artículo 36. Sistema selectivo."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title5",
+      "art-39",
+      "Artículo 39. Sistema selectivo."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title5",
+      "art-51",
+      "Artículo 51. Sistema selectivo."
     ]
   ],
   "aportando": [
@@ -43217,6 +43697,60 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-210",
       "Artículo 210."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title9",
+      "art-79",
+      "Artículo 79. Notificaciones a la Comisión sobre el ries"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title9",
+      "art-82",
+      "Artículo 82. Notificación y medidas a adoptar en caso d"
+    ],
+    [
+      "BOE-A-2015-5854",
+      "title1",
+      "art-6",
+      "Artículo 6. Actuaciones ante el tráfico no permitido qu"
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title3",
+      "art-8",
+      "Artículo 8. Reglas adicionales sobre composición y func"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title5",
+      "art-34",
+      "Artículo 34. Obligaciones de SEPES y régimen de justifi"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title8",
+      "art-56",
+      "Artículo 56. Ayudas directas a las entidades gestoras d"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-81",
+      "Artículo 81. Subvenciones de concesión directa para ent"
+    ],
+    [
+      "BOE-A-2010-9994",
+      "title2",
+      "art-5",
+      "Artículo 5. Aplicaciones particulares."
     ]
   ],
   "aportada": [
@@ -44223,6 +44757,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title9",
+      "art-63",
+      "Artículo 63. Estancia formativa en empresa y módulo de "
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-46",
+      "Artículo 46. Aportaciones obligatorias."
     ]
   ],
   "aportacion": [
@@ -45463,6 +46009,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "articulo-veinticuatro",
       "Artículo veinticuatro."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-41",
+      "Artículo 41."
     ]
   ],
   "aplicativa": [
@@ -46325,6 +46877,42 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-2",
       "Artículo 2. Disposiciones específicas sobre etiquetado,"
+    ],
+    [
+      "BOE-A-2021-11046",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-18731",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-5854",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-4099",
+      "title1",
+      "art-10",
+      "Artículo 10. Marcado."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "aprecia": [
@@ -50205,6 +50793,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title9",
       "art-210",
       "Artículo 210. Medidas de intervención."
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title2",
+      "art-14",
+      "Artículo 14. Gestión y funcionamiento del Fondo."
     ]
   ],
   "aplicandolos": [
@@ -51087,6 +51681,42 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-129",
       "Artículo 129."
+    ],
+    [
+      "BOE-A-2009-18731",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos prohibidos."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title4",
+      "art-21",
+      "Artículo 21. Requisitos de los organismos de control no"
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title4",
+      "art-22",
+      "Artículo 22. Organismos de control notificados."
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title4",
+      "art-20",
+      "Artículo 20. Requisitos relativos a los organismos de c"
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title4",
+      "art-20",
+      "Artículo 20. Requisitos relativos a los organismos de c"
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title4",
+      "art-23",
+      "Artículo 23. Organismos de control notificados."
     ]
   ],
   "aportantes": [
@@ -51895,6 +52525,36 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-107",
       "Artículo 107."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2009-18731",
+      "title2",
+      "art-7",
+      "Artículo 7. Limitaciones temporales y territoriales."
+    ],
+    [
+      "BOE-A-2009-18731",
+      "title4",
+      "art-17",
+      "Artículo 17. Simplificación de procedimientos."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-107",
+      "Artículo 107. Objeto y normas aplicables."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title2",
+      "art-116",
+      "Artículo 116. Descalificación de cooperativas."
     ]
   ],
   "aplicado": [
@@ -54677,6 +55337,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-96",
       "Artículo 96."
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title3",
+      "art-9",
+      "Artículo 9. Convocatoria y régimen jurídico."
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title3",
+      "art-17",
+      "Artículo 17. Convocatoria y régimen jurídico."
     ]
   ],
   "apoderados": [
@@ -55027,6 +55699,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-39",
       "Artículo 39. Obligaciones del operador en relación con "
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-207",
+      "Artículo 207."
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos de los documentos presentados p"
     ]
   ],
   "apoderadas": [
@@ -55295,6 +55979,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-95",
       "Artículo 95. Orientación sobre recursos propios adicion"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title2",
+      "art-11",
+      "Artículo 11. Objetivo."
     ]
   ],
   "aparcamiento": [
@@ -55513,6 +56203,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title8",
       "art-58",
       "Artículo 58. Definición de localidad y área geográfica."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title4",
+      "art-30",
+      "Artículo 30. Medidas para facilitar el apoyo logístico "
     ]
   ],
   "aplicandose": [
@@ -56169,6 +56865,42 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-115",
       "Artículo 115. Régimen de suplencia."
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title1",
+      "art-6",
+      "Artículo 6. Incremento retributivo del personal al serv"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title5",
+      "art-36",
+      "Artículo 36. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-236",
+      "Artículo 236."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 47/2003, de 26 de n"
+    ],
+    [
+      "BOE-A-2026-11474",
+      "title3",
+      "art-10",
+      "Artículo 10. Prestaciones de muerte y supervivencia cau"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title2",
+      "art-5",
+      "Artículo 5. Resolución y suspensión temporal de los con"
     ]
   ],
   "aplazada": [
@@ -56309,6 +57041,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-8",
       "Artículo 8. Aplazamiento de la tributación de una empre"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-59-bis",
+      "Artículo 59 bis. Autoliquidaciones rectificativas."
     ]
   ],
   "aplazado": [
@@ -56611,6 +57349,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-36",
       "Artículo 36. Disposiciones comunes a los concursos y la"
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title4",
+      "art-20",
+      "Artículo 20. Adquisición, administración y disposición "
     ]
   ],
   "apreciar": [
@@ -57141,6 +57885,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "articulo-veintiocho",
       "Artículo veintiocho"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title4",
+      "art-24",
+      "Artículo 24. Ayuda extraordinaria para compensar la pér"
     ]
   ],
   "apropiado": [
@@ -57431,6 +58181,30 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-10",
       "Artículo 10. Aspectos específicos de la evaluación clín"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-217",
+      "Artículo 217."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos generales."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title5",
+      "art-34",
+      "Artículo 34. Evaluación de proyectos."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio",
+      "Artículo primero. Modificación del Código de Comercio."
     ]
   ],
   "apta": [
@@ -58007,6 +58781,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-40",
       "Artículo 40. Procedimiento de enajenación directa."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title2",
+      "art-9",
+      "Artículo 9. Aplazamiento de facturas correspondientes a"
     ]
   ],
   "apreciaran": [
@@ -58141,6 +58921,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-20",
       "Artículo 20. Incompatibilidades derivadas de situacione"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-14",
+      "Artículo 14. Objetivos del procedimiento de autorizació"
     ]
   ],
   "aportara": [
@@ -58617,6 +59403,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-7",
       "Artículo 7. Contenido de las evaluaciones."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title4",
+      "art-55",
+      "Artículo 55. Explotaciones económicas propias de los Pa"
     ]
   ],
   "apreciarse": [
@@ -59161,6 +59953,48 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-segundo-modificacion-del-reglamento-general-de-vehi",
       "Artículo segundo. Modificación del Reglamento General d"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-85",
+      "Artículo 85."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-96",
+      "Artículo 96."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-110",
+      "Artículo 110."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-327",
+      "Artículo 327."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-331",
+      "Artículo 331."
     ]
   ],
   "aprobando": [
@@ -59319,6 +60153,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-49",
       "Artículo 49. Procedimiento para aprobación del proyecto"
+    ],
+    [
+      "BOE-A-2022-12015",
+      "title5",
+      "art-22",
+      "Artículo 22. Comisiones calificadoras."
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title3",
+      "art-11",
+      "Artículo 11. El director o la directora del Organismo A"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-23",
+      "Artículo 23. Convocatoria."
     ]
   ],
   "aproximado": [
@@ -59393,6 +60245,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-110",
       "Artículo 110."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-214",
+      "Artículo 214."
     ]
   ],
   "aparecido": [
@@ -59783,6 +60647,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-19",
       "Artículo 19. Régimen de sustitución."
+    ],
+    [
+      "BOE-A-2025-24838",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento para determinar las denominac"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-32",
+      "Artículo 32. Naturaleza, competencia y representación."
     ]
   ],
   "aparejador": [
@@ -60001,6 +60877,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-25",
       "Artículo 25. Establecimiento de procedimientos de admis"
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title4",
+      "art-30",
+      "Artículo 30. Suspensión de actividades de una sociedad "
     ]
   ],
   "aprovisionamiento": [
@@ -60321,6 +61203,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-24",
       "Artículo 24. Base imponible."
+    ],
+    [
+      "BOE-A-2009-18731",
+      "title3",
+      "art-13",
+      "Artículo 13. Excepciones a la libre prestación de servi"
     ]
   ],
   "aperitivos": [
@@ -61171,6 +62059,42 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-40",
       "Artículo 40. Procedimiento de enajenación directa."
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title5",
+      "art-35",
+      "Artículo 35. Prórroga del aplazamiento del pago de cuot"
+    ],
+    [
+      "BOE-A-2022-12015",
+      "title5",
+      "art-22",
+      "Artículo 22. Comisiones calificadoras."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title2",
+      "art-8",
+      "Artículo 8. Aplazamiento de facturas correspondientes a"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title2",
+      "art-9",
+      "Artículo 9. Aplazamiento de facturas correspondientes a"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title3",
+      "art-14",
+      "Artículo 14. Moratoria del pago de los préstamos de pro"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-59-bis",
+      "Artículo 59 bis. Autoliquidaciones rectificativas."
     ]
   ],
   "aparcamientos": [
@@ -62143,6 +63067,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-57",
       "Artículo 57. Aportaciones a Juntas de Compensación."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title4",
+      "art-49",
+      "Artículo 49. Contenido de la comunicación."
     ]
   ],
   "apreciables": [
@@ -63701,6 +64631,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-211",
       "Artículo 211."
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title5",
+      "art-36",
+      "Artículo 36. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-9",
+      "Artículo 9. Cobertura del riesgo de crédito."
     ]
   ],
   "apatridas": [
@@ -63781,6 +64723,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-16",
       "Artículo 16. Derecho a solicitar protección internacion"
+    ],
+    [
+      "BOE-A-1981-12774",
+      "title3",
+      "articulo-veinticuatro",
+      "Artículo veinticuatro."
     ]
   ],
   "apud": [
@@ -65655,6 +66603,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "articulo-cuarenta-y-nueve",
       "Artículo cuarenta y nueve"
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title4",
+      "art-30",
+      "Artículo 30. Modificación de la Ley 38/2003, de 17 de n"
     ]
   ],
   "aportan": [
@@ -66031,6 +66985,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-236",
       "Artículo 236. Biblioteca."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos específicos de la autorización d"
+    ],
+    [
+      "BOE-A-2022-12015",
+      "title5",
+      "art-20",
+      "Artículo 20. Personas con discapacidad."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio",
+      "Artículo primero. Modificación del Código de Comercio."
     ]
   ],
   "apoyaran": [
@@ -66559,6 +67531,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-16",
       "Artículo 16. Suplencias."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-13",
+      "Artículo 13. La Dirección General."
     ]
   ],
   "aportarlos": [
@@ -66719,6 +67697,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-99",
       "Artículo 99. Modificación de la Ley 27/1992, de 24 de n"
+    ],
+    [
+      "BOE-A-1981-12774",
+      "title3",
+      "articulo-veintiuno",
+      "Artículo veintiuno."
     ]
   ],
   "aproxime": [
@@ -66739,6 +67723,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-56",
       "Artículo 56. Intersecciones señalizadas."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title9",
+      "art-63",
+      "Artículo 63. Estancia formativa en empresa y módulo de "
     ]
   ],
   "apoyando": [
@@ -66849,6 +67839,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-14",
       "Artículo 14. Dirección General de Apoyo a Víctimas del "
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title4",
+      "art-30",
+      "Artículo 30. Medidas para facilitar el apoyo logístico "
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-22",
+      "Artículo 22. El Centro Eurolatinoamericano de Juventud."
     ]
   ],
   "aporofobia": [
@@ -67091,6 +68093,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-43",
       "Artículo 43. Soluciones técnicas y administrativas."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-9",
+      "Artículo 9. Cobertura del riesgo de crédito."
     ]
   ],
   "aplazarse": [
@@ -67421,6 +68429,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-40",
       "Artículo 40. Procedimiento de enajenación directa."
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title5",
+      "art-35",
+      "Artículo 35. Prórroga del aplazamiento del pago de cuot"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-69",
+      "Artículo 69. Procedimiento de compensación y abono de c"
     ]
   ],
   "aplicabilidad": [
@@ -67543,6 +68563,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-25",
+      "Artículo 25. Terminación y efectos del acuerdo."
     ]
   ],
   "aprender": [
@@ -67805,6 +68831,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-179",
       "Artículo 179."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-150",
+      "Artículo 150."
     ]
   ],
   "apeo": [
@@ -67875,6 +68907,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-30",
       "Artículo 30. Beneficiarios y descripción de la práctica"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-352",
+      "Artículo 352."
     ]
   ],
   "aportante": [
@@ -67943,6 +68981,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-87",
+      "Artículo 87. Cuestiones contenciosas."
     ]
   ],
   "apostolico": [
@@ -68467,6 +69511,138 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-197",
       "Artículo 197."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-263",
+      "Artículo 263."
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title1",
+      "art-5",
+      "Artículo 5. Libre circulación de los equipos."
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title2",
+      "art-8",
+      "Artículo 8. Representantes autorizados."
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de los importadores."
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones de los distribuidores."
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title2",
+      "art-11",
+      "Artículo 11. Casos en los que las obligaciones de los f"
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title2",
+      "art-12",
+      "Artículo 12. Identificación de los agentes económicos."
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title3",
+      "art-14",
+      "Artículo 14. Procedimientos de evaluación de la conform"
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title3",
+      "art-15",
+      "Artículo 15. Declaración UE de conformidad."
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title3",
+      "art-17",
+      "Artículo 17. Reglas y condiciones para la colocación de"
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title3",
+      "art-18",
+      "Artículo 18. Información sobre la utilización del apara"
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title3",
+      "art-19",
+      "Artículo 19. Instalaciones fijas."
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title4",
+      "art-27",
+      "Artículo 27. Obligaciones operativas de los organismos "
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title5",
+      "art-31",
+      "Artículo 31. Aparatos que presenten un riesgo a nivel n"
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title5",
+      "art-32",
+      "Artículo 32. Procedimiento de salvaguardia de la Unión "
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title5",
+      "art-33",
+      "Artículo 33. Incumplimiento formal."
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4443",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "aprovechada": [
@@ -68947,6 +70123,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title25",
       "art-997",
       "Artículo 997."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-110",
+      "Artículo 110."
     ]
   ],
   "aproximada": [
@@ -69345,6 +70533,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-111",
       "Artículo 111. Fijación del tipo para la enajenación."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-100",
+      "Artículo 100."
     ]
   ],
   "apercibiendo": [
@@ -69693,6 +70887,30 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-2",
       "Artículo 2. De los Estados de Gastos e Ingresos de los "
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title1",
+      "art-3",
+      "Artículo 3. Naturaleza y Régimen Jurídico de la Obra Pí"
+    ],
+    [
+      "BOE-A-1986-26182",
+      "title1",
+      "art-7",
+      "Art. 7."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-29",
+      "Artículo 29. Modificación del acuerdo previo de valorac"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-43",
+      "Artículo 43. Modificación del acuerdo previo de valorac"
     ]
   ],
   "aprehendidos": [
@@ -69745,6 +70963,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title25",
       "art-1029",
       "Artículo 1029."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-214",
+      "Artículo 214."
     ]
   ],
   "apercibir": [
@@ -69907,6 +71131,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-74",
       "Artículo 74. El Registro Electrónico de Apoderamientos "
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-32",
+      "Artículo 32. Naturaleza, competencia y representación."
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos de los documentos presentados p"
     ]
   ],
   "aportase": [
@@ -70755,6 +71991,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-4",
       "Artículo 4. Mandato-marco a la Corporación RTVE."
+    ],
+    [
+      "BOE-A-1981-12774",
+      "title3",
+      "articulo-trece",
+      "Artículo trece."
     ]
   ],
   "apropiacion": [
@@ -71223,6 +72465,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-121",
       "Artículo 121. Asignaciones financieras indicativas."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-289",
+      "Artículo 289."
     ]
   ],
   "aps": [
@@ -71591,6 +72839,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-22",
       "Artículo 22. Contrato de gestión."
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title3",
+      "art-14",
+      "Artículo 14. Inscripciones de oficio."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-38",
+      "Artículo 38. Valoración previa de gastos correspondient"
     ]
   ],
   "aparecidos": [
@@ -72019,6 +73279,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-47",
       "Artículo 47. Programa de fomento del empleo para el año"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-46",
+      "Artículo 46. Aportaciones obligatorias."
     ]
   ],
   "aprovecharse": [
@@ -72099,6 +73365,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-161",
+      "Artículo 161."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-244",
+      "Artículo 244."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-347",
+      "Artículo 347."
     ]
   ],
   "apilado": [
@@ -72879,6 +74163,30 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title42",
       "art-10-12",
       "Artículo 10. Régimen de caudales ecológicos."
+    ],
+    [
+      "BOE-A-2010-9994",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-9994",
+      "title2",
+      "art-4",
+      "Artículo 4. Procedimiento de obtención de la homologaci"
+    ],
+    [
+      "BOE-A-2010-9994",
+      "title3",
+      "art-7",
+      "Artículo 7. Actas de ensayo."
+    ],
+    [
+      "BOE-A-1986-26182",
+      "title1",
+      "art-2",
+      "Art. 2."
     ]
   ],
   "aplanados": [
@@ -73735,6 +75043,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-21",
       "Artículo 21. Comunicación de instalaciones"
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-9994",
+      "title2",
+      "art-4",
+      "Artículo 4. Procedimiento de obtención de la homologaci"
+    ],
+    [
+      "BOE-A-2010-9994",
+      "title3",
+      "art-7",
+      "Artículo 7. Actas de ensayo."
     ]
   ],
   "apagan": [
@@ -74319,6 +75645,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-8",
       "Artículo 8. Personal de la ITEAF."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-21",
+      "Artículo 21. Inscripción en el registro de medicamentos"
     ]
   ],
   "apq": [
@@ -74339,6 +75671,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-27",
       "Artículo 27. Almacenamientos permitidos en sala de máqu"
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de los propietarios."
     ]
   ],
   "apetencias": [
@@ -74421,6 +75759,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-24",
       "Artículo 24. Diligencias del agente de la autoridad."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "aprovechan": [
@@ -74805,6 +76149,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-31",
       "Artículo 31. Modelos de documentos de control aplicable"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title4",
+      "art-54",
+      "Artículo 54. Renuncia e incumplimiento del régimen."
     ]
   ],
   "apostar": [
@@ -75545,6 +76895,44 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-216",
       "Artículo 216."
+    ]
+  ],
+  "apalancando": [
+    [
+      "BOE-A-2024-12944",
+      "title2",
+      "art-12",
+      "Artículo 12. Instrumentos."
+    ]
+  ],
+  "apriscos": [
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-388",
+      "Artículo 388."
+    ]
+  ],
+  "apoyase": [
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-16-bis",
+      "Artículo 16 bis. Derechos de información y participació"
+    ]
+  ],
+  "ap7": [
+    [
+      "BOE-A-2011-16174",
+      "title3",
+      "art-13",
+      "Artículo 13. Principios generales del marcado Π."
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title3",
+      "art-14",
+      "Artículo 14. Reglas y condiciones para la colocación de"
     ]
   ]
 };

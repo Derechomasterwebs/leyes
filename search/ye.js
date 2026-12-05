@@ -148,5 +148,21 @@ window.BOE_SEARCH_SHARDS["ye"] = {
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
     ]
+  ],
+  "yeguadas": [
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-252",
+      "Artículo 252."
+    ]
+  ],
+  "yeguas": [
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-252",
+      "Artículo 252."
+    ]
   ]
 };

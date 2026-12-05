@@ -187,6 +187,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-31",
       "Artículo 31. División de Innovación Tecnológica."
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "clasificacion": [
@@ -1811,6 +1817,42 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-6",
       "Artículo 6. Tecnologías objeto de la evaluación."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido de las convocatorias."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title5",
+      "art-34",
+      "Artículo 34. Reserva de plazas."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title5",
+      "art-31",
+      "Artículo 31. Tipos de proyectos."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title5",
+      "art-35",
+      "Artículo 35. Evaluación retrospectiva."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title3",
+      "art-14",
+      "Artículo 14. Evaluación de la conformidad."
     ]
   ],
   "clasificarse": [
@@ -1891,6 +1933,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-22",
       "Artículo 22. Ficheros de las Fuerzas y Cuerpos de Segur"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-6",
+      "Artículo 6. Clases de cooperativas."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio",
+      "Artículo primero. Modificación del Código de Comercio."
     ]
   ],
   "clausulas": [
@@ -5327,6 +5381,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-196",
       "Artículo 196."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2022-12015",
+      "title4",
+      "art-11",
+      "Artículo 11. Estructura para la docencia en el área de "
+    ],
+    [
+      "BOE-A-2022-12015",
+      "title5",
+      "art-24",
+      "Artículo 24. Examen médico previo de las personas adjud"
     ]
   ],
   "clandestino": [
@@ -8811,6 +8883,42 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-14",
       "Artículo 14. Rentas exentas."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 47/2003, de 26 de n"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title5",
+      "art-27",
+      "Artículo 27. Clasificación de la severidad de los proce"
+    ],
+    [
+      "BOE-A-2002-4099",
+      "title1",
+      "art-9",
+      "Artículo 9. Falta de conformidad de las máquinas."
+    ],
+    [
+      "BOE-A-2008-16387",
+      "title3",
+      "art-9",
+      "Artículo 9. Medidas particulares destinadas a las máqui"
+    ],
+    [
+      "BOE-A-2008-16387",
+      "title3",
+      "art-11",
+      "Artículo 11. Cláusula de salvaguardia."
     ]
   ],
   "claridad": [
@@ -9527,6 +9635,60 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title8",
       "articulo-ochenta-y-cinco",
       "Artículo ochenta y cinco"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title3",
+      "art-36",
+      "Artículo 36. Requisitos generales del prospecto."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-26",
+      "Artículo 26. Derecho de voto."
+    ],
+    [
+      "BOE-A-2002-4099",
+      "title1",
+      "art-6",
+      "Artículo 6. Libre circulación."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-3",
+      "Artículo 3. Comercialización y puesta en servicio."
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title1",
+      "art-3",
+      "Artículo 3. Comercialización y puesta en servicio."
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title1",
+      "art-3",
+      "Artículo 3. Libre circulación."
+    ],
+    [
+      "BOE-A-2008-16387",
+      "title2",
+      "art-6",
+      "Artículo 6. Libre circulación."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio",
+      "Artículo primero. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del Texto Refundido de l"
     ]
   ],
   "clinica": [
@@ -10779,6 +10941,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-164",
       "Artículo 164. Relación de puestos de trabajo del person"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title5",
+      "art-27",
+      "Artículo 27. Clasificación de la severidad de los proce"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-18",
+      "Artículo 18. Normas de disciplina social."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title3",
+      "art-13",
+      "Artículo 13. Clasificación de los equipos a presión."
+    ],
+    [
+      "BOE-A-2008-16387",
+      "title6",
+      "art-21",
+      "Artículo 21. Infracciones y sanciones."
     ]
   ],
   "clases": [
@@ -12247,6 +12433,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title8",
       "articulo-treinta-y-cuatro",
       "Artículo treinta y cuatro."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-171",
+      "Artículo 171."
     ]
   ],
   "clandestinamente": [
@@ -15099,6 +15291,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-29",
       "Artículo 29. Otorgamiento del acceso."
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-7",
+      "Artículo 7. Entidades adheridas."
     ]
   ],
   "clave": [
@@ -15713,6 +15911,42 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-10",
       "Artículo 10. Obligaciones de acceso a recursos específi"
+    ],
+    [
+      "BOE-A-2007-1221",
+      "title1",
+      "art-4",
+      "Artículo 4. Especialidades de las enseñanzas profesiona"
+    ],
+    [
+      "BOE-A-2007-1221",
+      "title2",
+      "art-6",
+      "Artículo 6. Asignaturas que constituyen el currículo."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title3",
+      "art-4",
+      "Artículo 4. Finalidad y objetivos."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-3-bis",
+      "Artículo 3 bis. Página web corporativa y publicaciones."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio",
+      "Artículo primero. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del Texto Refundido de l"
     ]
   ],
   "clausulado": [
@@ -15933,6 +16167,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title9",
       "art-176",
       "Artículo 176. Deber general de información previa sobre"
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de los fabricantes."
     ]
   ],
   "clasificaciones": [
@@ -16587,6 +16827,36 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-6",
       "Artículo 6. Dirección General de Coordinación y Estudio"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-24",
+      "Artículo 24. Condiciones de prescripción y dispensación"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title5",
+      "art-29",
+      "Artículo 29. Reutilización de animales en procedimiento"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-81",
+      "Artículo 81. Subvenciones de concesión directa para ent"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-98",
+      "Artículo 98. Objeto."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-61",
+      "Artículo 61. Excepciones a la obligación de retener y d"
     ]
   ],
   "clasificado": [
@@ -17009,6 +17279,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-31",
       "Artículo 31. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title5",
+      "art-29",
+      "Artículo 29. Reutilización de animales en procedimiento"
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title3",
+      "art-14",
+      "Artículo 14. Evaluación de la conformidad."
     ]
   ],
   "clasificadoras": [
@@ -17145,6 +17427,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "articulo-dieciocho",
       "Artículo dieciocho."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-24",
+      "Artículo 24. Condiciones de prescripción y dispensación"
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title3",
+      "art-13",
+      "Artículo 13. Clasificación de los equipos a presión."
     ]
   ],
   "claros": [
@@ -17435,6 +17729,60 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title8",
       "art-73",
       "Artículo 73. Contenido."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title3",
+      "art-36",
+      "Artículo 36. Requisitos generales del prospecto."
+    ],
+    [
+      "BOE-A-2009-18731",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimientos de autorización."
+    ],
+    [
+      "BOE-A-2009-18731",
+      "title2",
+      "art-9",
+      "Artículo 9. Principios aplicables a los requisitos exig"
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2016-4443",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de los instaladores."
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de los fabricantes."
     ]
   ],
   "claro": [
@@ -17797,6 +18145,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-22",
       "Artículo 22. Funciones de la Comisión de Control."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title3",
+      "art-29",
+      "Artículo 29. Objetivos del etiquetado y prospecto: Gara"
     ]
   ],
   "clinicos": [
@@ -18315,6 +18669,108 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-6",
+      "Artículo 6. Solicitud de autorización de comercializaci"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos específicos de la autorización d"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos de la autorización d"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos específicos de la autorización d"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos específicos de la autorización "
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-11",
+      "Artículo 11. Solicitudes de nuevas asociaciones de prin"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-12",
+      "Artículo 12. Solicitudes de autorización de medicamento"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-13",
+      "Artículo 13. Periodo de exclusividad para nuevas indica"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-17",
+      "Artículo 17. Evaluación de la documentación farmacéutic"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-22",
+      "Artículo 22. Transparencia y publicidad."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-24",
+      "Artículo 24. Condiciones de prescripción y dispensación"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-26",
+      "Artículo 26. Autorizaciones sometidas a condiciones esp"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title3",
+      "art-39",
+      "Artículo 39. Material de acondicionamiento de los envas"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-41",
+      "Artículo 41. Autorización previa de lotes de fabricació"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title5",
+      "art-62",
+      "Artículo 62. Obligaciones del titular de la autorizació"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title6",
+      "art-63-ter",
+      "Artículo 63 ter. Obligaciones de comunicación de las mo"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "climatizacion": [
@@ -18841,6 +19297,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-20",
       "Artículo 20. Detección de tecnologías emergentes."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-6",
+      "Artículo 6. Solicitud de autorización de comercializaci"
+    ],
+    [
+      "BOE-A-1995-19848",
+      "title1",
+      "art-5",
+      "Artículo 5. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2022-12015",
+      "title5",
+      "art-21",
+      "Artículo 21. Prueba selectiva."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "cliches": [
@@ -19307,6 +19787,36 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-12",
       "Artículo 12. Evaluación de los aspectos no clínicos."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos específicos de la autorización d"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title3",
+      "art-39",
+      "Artículo 39. Material de acondicionamiento de los envas"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title9",
+      "art-81",
+      "Artículo 81. Otros casos de operaciones de los disposit"
+    ],
+    [
+      "BOE-A-1995-19848",
+      "title1",
+      "art-5",
+      "Artículo 5. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-271",
+      "Artículo 271."
     ]
   ],
   "clientelares": [
@@ -19719,6 +20229,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2007-5441",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y naturaleza."
     ]
   ],
   "clientela": [
@@ -21207,6 +21723,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-44",
       "Artículo 44. Condiciones financieras aplicables a los m"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "clasifique": [
@@ -21643,6 +22165,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-19",
       "Artículo 19. Plazos para la solicitud de la suspensión "
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title4",
+      "art-27",
+      "Artículo 27. Línea de ayudas DANA/ICO-MAPA-SAECA destin"
     ]
   ],
   "clarificar": [
@@ -21715,6 +22243,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-18",
       "Artículo 18. Exención de la superación de la prueba de "
+    ],
+    [
+      "BOE-A-2007-2956",
+      "title1",
+      "art-4",
+      "Artículo 4. Especialidades de las enseñanzas profesiona"
+    ],
+    [
+      "BOE-A-2007-2956",
+      "title2",
+      "art-6",
+      "Artículo 6. Asignaturas que constituyen el currículo."
+    ],
+    [
+      "BOE-A-2007-2956",
+      "title4",
+      "art-12",
+      "Artículo 12. Promoción."
     ]
   ],
   "clinicoestadistica": [
@@ -22337,6 +22883,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-10",
       "Artículo 10. Sanciones."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-173",
+      "Artículo 173."
     ]
   ],
   "clemente": [
@@ -22449,6 +23001,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-36",
       "Artículo 36. Disposiciones generales."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-230",
+      "Artículo 230."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-238",
+      "Artículo 238."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-254",
+      "Artículo 254."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-293",
+      "Artículo 293."
     ]
   ],
   "cloracion": [
@@ -22577,6 +23153,28 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title10",
       "art-292",
       "Artículo 292. Tramitación de la iniciativa de reforma e"
+    ]
+  ],
+  "clarinete": [
+    [
+      "BOE-A-2007-1221",
+      "title1",
+      "art-4",
+      "Artículo 4. Especialidades de las enseñanzas profesiona"
+    ],
+    [
+      "BOE-A-2007-1221",
+      "title2",
+      "art-6",
+      "Artículo 6. Asignaturas que constituyen el currículo."
+    ]
+  ],
+  "clt": [
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-15",
+      "Artículo 15. Protección de datos de carácter personal y"
     ]
   ]
 };

@@ -4163,6 +4163,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title8",
       "articulo-treinta-y-dos",
       "Artículo treinta y dos."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title5",
+      "art-35",
+      "Artículo 35. Destino de las viviendas."
     ]
   ],
   "datos": [
@@ -6127,6 +6133,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-85",
       "Artículo 85."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title3",
+      "art-16",
+      "Artículo 16. Suspensión de la obligación de destinar lo"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-78",
+      "Artículo 78. Línea integral de subvenciones para financ"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-82",
+      "Artículo 82. Subvenciones de concesión directa a las en"
     ]
   ],
   "dato": [
@@ -7787,6 +7811,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-89",
       "Artículo 89."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title3",
+      "art-36",
+      "Artículo 36. Requisitos generales del prospecto."
+    ],
+    [
+      "BOE-A-2022-12015",
+      "title5",
+      "art-21",
+      "Artículo 21. Prueba selectiva."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-48",
+      "Artículo 48. Remuneración de las aportaciones."
     ]
   ],
   "darse": [
@@ -8617,6 +8659,54 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-15",
       "Artículo 15. Funciones de la dirección ejecutiva."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-265",
+      "Artículo 265."
+    ],
+    [
+      "BOE-A-2009-18731",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimientos de autorización."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title6",
+      "art-38",
+      "Artículo 38. Funciones del OEBA."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-17",
+      "Artículo 17. Baja del socio."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-45",
+      "Artículo 45. Capital social."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-46",
+      "Artículo 46. Aportaciones obligatorias."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-93",
+      "Artículo 93. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio",
+      "Artículo primero. Modificación del Código de Comercio."
     ]
   ],
   "dado": [
@@ -9827,6 +9917,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-184",
       "Artículo 184."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-87",
+      "Artículo 87."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-34",
+      "Artículo 34. Resolución."
     ]
   ],
   "dada": [
@@ -11179,6 +11281,132 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-23",
       "Artículo 23. Obtención del título de Bachiller desde ot"
+    ],
+    [
+      "BOE-A-2006-12687",
+      "title7",
+      "art-20",
+      "Artículo 20. Implantación de las enseñanzas elementales"
+    ],
+    [
+      "BOE-A-2006-12687",
+      "title7",
+      "art-21",
+      "Artículo 21. Implantación de las enseñanzas artísticas "
+    ],
+    [
+      "BOE-A-2007-2956",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad y organización."
+    ],
+    [
+      "BOE-A-2007-2956",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales de las enseñanzas profe"
+    ],
+    [
+      "BOE-A-2007-2956",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos específicos de las enseñanzas pro"
+    ],
+    [
+      "BOE-A-2007-2956",
+      "title1",
+      "art-4",
+      "Artículo 4. Especialidades de las enseñanzas profesiona"
+    ],
+    [
+      "BOE-A-2007-2956",
+      "title2",
+      "art-5",
+      "Artículo 5. Currículo."
+    ],
+    [
+      "BOE-A-2007-2956",
+      "title2",
+      "art-6",
+      "Artículo 6. Asignaturas que constituyen el currículo."
+    ],
+    [
+      "BOE-A-2007-2956",
+      "title3",
+      "art-7",
+      "Artículo 7. Requisitos académicos y prueba de acceso."
+    ],
+    [
+      "BOE-A-2007-2956",
+      "title4",
+      "art-11",
+      "Artículo 11. Evaluación."
+    ],
+    [
+      "BOE-A-2007-2956",
+      "title4",
+      "art-12",
+      "Artículo 12. Promoción."
+    ],
+    [
+      "BOE-A-2007-2956",
+      "title4",
+      "art-13",
+      "Artículo 13. Límites de permanencia."
+    ],
+    [
+      "BOE-A-2007-2956",
+      "title4",
+      "art-14",
+      "Artículo 14. Titulación."
+    ],
+    [
+      "BOE-A-2007-2956",
+      "title5",
+      "art-15",
+      "Artículo 15. Documentos básicos de evaluación."
+    ],
+    [
+      "BOE-A-2007-2956",
+      "title5",
+      "art-19",
+      "Artículo 19. Procedimiento para la movilidad."
+    ],
+    [
+      "BOE-A-2007-2956",
+      "title6",
+      "art-20",
+      "Artículo 20. Correspondencia entre enseñanzas de danza "
+    ],
+    [
+      "BOE-A-2009-17431",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos."
+    ],
+    [
+      "BOE-A-2016-7337",
+      "title3",
+      "art-19",
+      "Artículo 19. Requisitos de participación."
+    ],
+    [
+      "BOE-A-2016-7337",
+      "title3",
+      "art-21",
+      "Artículo 21. Obtención del título de Bachiller."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title9",
+      "art-66",
+      "Artículo 66. Medidas en materia de enseñanzas profesion"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title9",
+      "art-67",
+      "Artículo 67. Medidas en materia de enseñanzas artística"
     ]
   ],
   "darsele": [
@@ -11827,6 +12055,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-51",
       "Artículo 51. Derecho de oposición."
+    ],
+    [
+      "BOE-A-1999-645",
+      "title1",
+      "art-6",
+      "Artículo 6. Recursos humanos, materiales y presupuestar"
     ]
   ],
   "darles": [
@@ -12599,6 +12833,360 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title2",
+      "art-2",
+      "Artículo 2. Flexibilización de los contratos de suminis"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title2",
+      "art-3",
+      "Artículo 3. Flexibilización de los contratos de suminis"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title2",
+      "art-4",
+      "Artículo 4. Suspensión temporal de los contratos de sum"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title2",
+      "art-5",
+      "Artículo 5. Resolución y suspensión temporal de los con"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title2",
+      "art-7",
+      "Artículo 7. Inversiones para la reconstrucción de las r"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title2",
+      "art-8",
+      "Artículo 8. Aplazamiento de facturas correspondientes a"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title2",
+      "art-9",
+      "Artículo 9. Aplazamiento de facturas correspondientes a"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title3",
+      "art-10",
+      "Artículo 10. Suspensión de los plazos para los obligado"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title3",
+      "art-11",
+      "Artículo 11. Reducción en 2024 del rendimiento neto cal"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title3",
+      "art-12",
+      "Artículo 12. Renuncia extraordinaria al método de estim"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title3",
+      "art-13",
+      "Artículo 13. Devolución de gastos y concesión de ayudas"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title3",
+      "art-18",
+      "Artículo 18. Ampliación de plazos para ejecutar inversi"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title4",
+      "art-23",
+      "Artículo 23. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title4",
+      "art-25",
+      "Artículo 25. Medidas de recuperación del potencial prod"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title4",
+      "art-27",
+      "Artículo 27. Línea de ayudas DANA/ICO-MAPA-SAECA destin"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title4",
+      "art-29",
+      "Artículo 29. Consideración de fuerza mayor."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title4",
+      "art-30",
+      "Artículo 30. Medidas para facilitar el apoyo logístico "
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title5",
+      "art-31",
+      "Artículo 31. Subvención destinada a la adquisición de v"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title5",
+      "art-32",
+      "Artículo 32. Régimen jurídico y persona beneficiaria."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title5",
+      "art-33",
+      "Artículo 33. Actuaciones financiables, compatibilidad, "
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title5",
+      "art-34",
+      "Artículo 34. Obligaciones de SEPES y régimen de justifi"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title5",
+      "art-35",
+      "Artículo 35. Destino de las viviendas."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title5",
+      "art-36",
+      "Artículo 36. Requisitos que han de acreditar los damnif"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title5",
+      "art-39",
+      "Artículo 39. Medidas en materia de suelo."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title5",
+      "art-40",
+      "Artículo 40. Dotación de ayudas para identificar actuac"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title6",
+      "art-41",
+      "Artículo 41. Protección de la salud."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title6",
+      "art-42",
+      "Artículo 42. Ausencias justificadas y Plan Mecuida extr"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title6",
+      "art-43",
+      "Artículo 43. Obligatoriedad del trabajo a distancia."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title6",
+      "art-44",
+      "Artículo 44. Suspensiones totales o parciales de la act"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title6",
+      "art-45",
+      "Artículo 45. Protección por desempleo en el ámbito de l"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title6",
+      "art-46",
+      "Artículo 46. Prohibición del despido y otras medidas de"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title6",
+      "art-48",
+      "Artículo 48. Normas especiales en materia de desempleo."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title6",
+      "art-49",
+      "Artículo 49. Plan de empleo para la contratación de per"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title7",
+      "art-50",
+      "Artículo 50. Consideración excepcional como extraordina"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title7",
+      "art-51",
+      "Artículo 51. Disponibilidad excepcional de derechos con"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title8",
+      "art-56",
+      "Artículo 56. Ayudas directas a las entidades gestoras d"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title8",
+      "art-57",
+      "Artículo 57. Exención del canon de control de vertidos "
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title8",
+      "art-58",
+      "Artículo 58. Exención del canon de regulación y de la t"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title8",
+      "art-59",
+      "Artículo 59. Medidas de gestión de residuos."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title8",
+      "art-60",
+      "Artículo 60. Actuaciones de restauración hidrológico-fo"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title9",
+      "art-61",
+      "Artículo 61. Ámbito y vigencia de las medidas previstas"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title9",
+      "art-62",
+      "Artículo 62. Cómputo del calendario escolar en los cicl"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title9",
+      "art-63",
+      "Artículo 63. Estancia formativa en empresa y módulo de "
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title10",
+      "art-69",
+      "Artículo 69. Ampliación de plazos para películas benefi"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title10",
+      "art-70",
+      "Artículo 70. Concesión directa de subvenciones para tit"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title10",
+      "art-71",
+      "Artículo 71. Concesión directa de subvenciones para tit"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title10",
+      "art-72",
+      "Artículo 72. Concesión directa de subvenciones a entida"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title10",
+      "art-73",
+      "Artículo 73. Ampliación del plazo de ejecución de las a"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title11",
+      "art-74",
+      "Artículo 74. Medidas de apoyo y cooperación para el res"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title11",
+      "art-76",
+      "Artículo 76. Ayudas destinadas a paliar daños materiale"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-77",
+      "Artículo 77. Medidas excepcionales para otorgar protecc"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-78",
+      "Artículo 78. Línea integral de subvenciones para financ"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-80",
+      "Artículo 80. Subvención para financiar prestaciones bás"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-81",
+      "Artículo 81. Subvenciones de concesión directa para ent"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-82",
+      "Artículo 82. Subvenciones de concesión directa a las en"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-83",
+      "Artículo 83. Medidas en materia de subvenciones y ayuda"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-88",
+      "Artículo 88. Compensación automática por la interrupció"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-89",
+      "Artículo 89. Garantía de acceso a bienes o servicios es"
     ]
   ],
   "dandoseles": [
@@ -12947,6 +13535,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-35",
       "Artículo 35. Régimen de ayudas a entidades locales para"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title8",
+      "art-56",
+      "Artículo 56. Ayudas directas a las entidades gestoras d"
     ]
   ],
   "data": [
@@ -13401,6 +13995,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-93",
       "Artículo 93."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title5",
+      "art-36",
+      "Artículo 36. Requisitos que han de acreditar los damnif"
     ]
   ],
   "dactilologico": [
@@ -13549,6 +14149,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-8",
       "Artículo 8. Suspensión de los plazos para los obligados"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-83",
+      "Artículo 83. Medidas en materia de subvenciones y ayuda"
     ]
   ],
   "datados": [
@@ -13727,6 +14333,36 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-18",
       "Artículo 18. Derechos y obligaciones de los solicitante"
+    ]
+  ],
+  "dancistico": [
+    [
+      "BOE-A-2007-2956",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales de las enseñanzas profe"
+    ]
+  ],
+  "dancistica": [
+    [
+      "BOE-A-2007-2956",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales de las enseñanzas profe"
+    ],
+    [
+      "BOE-A-2007-2956",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos específicos de las enseñanzas pro"
+    ]
+  ],
+  "danes": [
+    [
+      "BOE-A-2017-15367",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ]
 };

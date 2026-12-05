@@ -73,6 +73,12 @@ window.BOE_SEARCH_SHARDS["zu"] = {
       "title1",
       "art-3",
       "Artículo 3. Etiquetado de los zumos de frutas concentra"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "zumo": [

@@ -12785,6 +12785,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios de la investigación empírica apl"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-363",
+      "Artículo 363."
     ]
   ],
   "halle": [
@@ -14535,6 +14541,60 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-19",
       "Artículo 19. Consultas científicas."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title7",
+      "art-43",
+      "Artículo 43. Órganos habilitados."
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title6",
+      "art-33",
+      "Artículo 33. Excepción a los procedimientos de evaluaci"
+    ],
+    [
+      "BOE-A-2002-4099",
+      "title2",
+      "art-21",
+      "Artículo 21. Excepción a los procedimientos de evaluaci"
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title4",
+      "art-18",
+      "Artículo 18. Organismos y entidades independientes obje"
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title7",
+      "art-38",
+      "Artículo 38. Excepción a los procedimientos de evaluaci"
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title4",
+      "art-17",
+      "Artículo 17. Notificación."
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title7",
+      "art-37",
+      "Artículo 37. Excepción a los procedimientos de evaluaci"
     ]
   ],
   "hallaren": [
@@ -14705,6 +14765,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2008-16387",
+      "title3",
+      "art-11",
+      "Artículo 11. Cláusula de salvaguardia."
     ]
   ],
   "hacerlo": [
@@ -16589,6 +16655,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-10",
       "Artículo 10. Aspectos específicos de la evaluación clín"
+    ],
+    [
+      "BOE-A-2004-21914",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica."
     ]
   ],
   "haciendo": [
@@ -17991,6 +18063,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-31",
       "Artículo 31. Acogida de los solicitantes de protección "
+    ],
+    [
+      "BOE-A-2022-12015",
+      "title5",
+      "art-20",
+      "Artículo 20. Personas con discapacidad."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-355",
+      "Artículo 355."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-357",
+      "Artículo 357."
     ]
   ],
   "habilitante": [
@@ -21575,6 +21665,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-198",
       "Artículo 198."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-252",
+      "Artículo 252."
+    ],
+    [
+      "BOE-A-1974-289",
+      "title1",
+      "art-3",
+      "Articulo 3. Colegiación."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title6",
+      "art-42",
+      "Artículo 42. Ausencias justificadas y Plan Mecuida extr"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-94",
+      "Artículo 94. Objeto y ámbito."
     ]
   ],
   "hallasen": [
@@ -22077,6 +22191,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-282",
       "Artículo 282. Disolución forzosa."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-143",
+      "Artículo 143."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-150",
+      "Artículo 150."
     ]
   ],
   "habilitadas": [
@@ -22757,6 +22883,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-55",
       "Artículo 55."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-76",
+      "Artículo 76."
+    ],
+    [
+      "BOE-A-2010-9994",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "habiles": [
@@ -25215,6 +25353,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-45",
       "Artículo 45. Contraprestaciones económicas."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-171",
+      "Artículo 171."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title7",
+      "art-43",
+      "Artículo 43. Órganos habilitados."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title5",
+      "art-39",
+      "Artículo 39. Medidas en materia de suelo."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-16-bis",
+      "Artículo 16 bis. Derechos de información y participació"
     ]
   ],
   "hardware": [
@@ -25241,6 +25403,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto y ámbito territorial."
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos y actividades subvencionables."
     ]
   ],
   "habilitados": [
@@ -26385,6 +26553,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title3",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 10/1990, de 15 de o"
     ]
   ],
   "habilidades": [
@@ -28299,6 +28473,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-37",
       "Artículo 37."
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title7",
+      "art-30",
+      "Artículo 30. Estancias formativas en centros y unidades"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title3",
+      "art-13",
+      "Artículo 13. Devolución de gastos y concesión de ayudas"
     ]
   ],
   "habiendolo": [
@@ -28531,6 +28717,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-57",
       "Artículo 57. Documentación acreditativa del cumplimient"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-10",
+      "Artículo 10. Escritura de constitución."
     ]
   ],
   "habil": [
@@ -29843,6 +30035,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-197",
       "Artículo 197."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title4",
+      "art-30",
+      "Artículo 30. Medidas para facilitar el apoyo logístico "
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title5",
+      "art-33",
+      "Artículo 33. Actuaciones financiables, compatibilidad, "
     ]
   ],
   "hacersele": [
@@ -30045,6 +30249,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. La condición de refugiado."
+    ],
+    [
+      "BOE-A-1981-12774",
+      "title3",
+      "articulo-diecisiete",
+      "Artículo diecisiete."
     ]
   ],
   "habituales": [
@@ -30503,6 +30713,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-198",
       "Artículo 198."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-60",
+      "Artículo 60."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-214",
+      "Artículo 214."
+    ],
+    [
+      "BOE-A-2015-5854",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de tráfico irregular con fines fra"
     ]
   ],
   "habiendo": [
@@ -32085,6 +32313,36 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-44",
       "Artículo 44. Obligaciones y procedimientos."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title5",
+      "art-31",
+      "Artículo 31. Equipos a presión o conjuntos que presente"
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title5",
+      "art-31",
+      "Artículo 31. Aparatos que presenten un riesgo a nivel n"
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title5",
+      "art-30",
+      "Artículo 30. Procedimiento en el caso de recipientes qu"
+    ],
+    [
+      "BOE-A-2016-4443",
+      "title4",
+      "art-19",
+      "Artículo 19. Procedimiento en el caso de material eléct"
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title5",
+      "art-33",
+      "Artículo 33. Procedimiento que debe seguirse cuando un "
     ]
   ],
   "haciendolo": [
@@ -32291,6 +32549,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-71",
       "Artículo 71."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title6",
+      "art-42",
+      "Artículo 42. Ausencias justificadas y Plan Mecuida extr"
     ]
   ],
   "habidas": [
@@ -32449,6 +32713,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-noveno",
       "Artículo noveno."
+    ],
+    [
+      "BOE-A-2026-11474",
+      "title2",
+      "art-7",
+      "Artículo 7. Otros efectos."
+    ],
+    [
+      "BOE-A-2026-11474",
+      "title3",
+      "art-10",
+      "Artículo 10. Prestaciones de muerte y supervivencia cau"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-61",
+      "Artículo 61. Contabilidad y cuentas anuales."
     ]
   ],
   "haberle": [
@@ -34409,6 +34691,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2016-7337",
+      "title2",
+      "art-13",
+      "Artículo 13. Convocatorias."
     ]
   ],
   "hallados": [
@@ -35217,6 +35505,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-22",
       "Artículo 22. Principios generales."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title5",
+      "art-34",
+      "Artículo 34. Obligaciones de SEPES y régimen de justifi"
     ]
   ],
   "habitacion": [
@@ -36955,6 +37249,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-33",
       "Artículo 33. Reducción o retirada de las condiciones de"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-17",
+      "Artículo 17. Baja del socio."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-18",
+      "Artículo 18. Normas de disciplina social."
     ]
   ],
   "hallarse": [
@@ -38183,6 +38489,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-29",
       "Artículo 29. Oferta."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title5",
+      "art-33",
+      "Artículo 33. Actuaciones financiables, compatibilidad, "
     ]
   ],
   "habilitara": [
@@ -38653,6 +38965,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "articulo-ochenta-y-ocho",
       "Artículo ochenta y ocho"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-3-ter",
+      "Artículo 3 ter. Comunicaciones electrónicas con las per"
     ]
   ],
   "habido": [
@@ -38955,6 +39273,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "articulo-setenta-y-cinco-quinquies",
       "Artículo setenta y cinco quinquies"
+    ],
+    [
+      "BOE-A-2022-12015",
+      "title5",
+      "art-25",
+      "Artículo 25. Toma de posesión."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-150",
+      "Artículo 150."
     ]
   ],
   "hacerlas": [
@@ -39041,6 +39371,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title28",
       "art-1373",
       "Artículo 1373."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-228",
+      "Artículo 228."
     ]
   ],
   "habersela": [
@@ -39429,6 +39765,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-210",
       "Artículo 210."
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title3",
+      "art-12",
+      "Artículo 12. La Secretaría General de la Mutualidad."
     ]
   ],
   "haberlos": [
@@ -39545,6 +39887,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "articulo-veintisiete-otras-normas-en-materia-de-pensiones-es",
       "Artículo veintisiete. Otras normas en materia de pensio"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-158",
+      "Artículo 158."
     ]
   ],
   "habrian": [
@@ -39763,6 +40111,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-64",
       "Artículo 64."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-17",
+      "Artículo 17. Determinación del valor de mercado de las "
     ]
   ],
   "habida": [
@@ -40571,6 +40925,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title1",
+      "art-1",
+      "Artículo 1. Tipo impositivo aplicable temporalmente del"
     ]
   ],
   "habitualidad": [
@@ -40859,6 +41219,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title5",
+      "art-36",
+      "Artículo 36. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio",
+      "Artículo primero. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-25",
+      "Artículo 25. Terminación y efectos del acuerdo."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-41",
+      "Artículo 41. Terminación y efectos del acuerdo."
     ]
   ],
   "habria": [
@@ -41759,6 +42143,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title4",
+      "art-29",
+      "Artículo 29. Modificación de la Ley 39/2007, de 19 de n"
     ]
   ],
   "habitan": [
@@ -42407,6 +42803,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Dirección General de la Guardia Civil."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title3",
+      "art-35",
+      "Artículo 35. Garantía de correcta identificación: nombr"
+    ],
+    [
+      "BOE-A-2007-2956",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos específicos de las enseñanzas pro"
     ]
   ],
   "habeas": [
@@ -43663,6 +44071,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title9",
       "art-188",
       "Artículo 188."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-9",
+      "Artículo 9. Sociedad cooperativa en constitución."
     ]
   ],
   "haberlas": [
@@ -43965,6 +44379,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-139",
       "Artículo 139. Nombramiento por cooptación."
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title4",
+      "art-28",
+      "Artículo 28. Objeto."
     ]
   ],
   "habitacional": [
@@ -44099,6 +44519,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-24",
       "Artículo 24. Planes estatales en materia de vivienda y "
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title6",
+      "art-42",
+      "Artículo 42. Ausencias justificadas y Plan Mecuida extr"
     ]
   ],
   "habilitare": [
@@ -45063,6 +45489,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "articulo-decimo-modificacion-del-texto-refundido-de-la-ley-d",
       "Artículo décimo. Modificación del Texto Refundido de la"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title5",
+      "art-30",
+      "Artículo 30. Puesta en libertad y realojamiento de anim"
     ]
   ],
   "habitarlas": [
@@ -45213,6 +45651,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-130",
       "Artículo 130. Inmovilización del vehículo y caída de la"
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "halar": [
@@ -45505,6 +45955,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-9",
       "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-164",
+      "Artículo 164."
     ]
   ],
   "hambrunas": [
@@ -45555,6 +46011,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-50",
+      "Artículo 50. Transmisión de las aportaciones."
     ]
   ],
   "habilitase": [
@@ -45773,6 +46235,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-142",
       "Artículo 142. Señalización circunstancial, elementos de"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-161",
+      "Artículo 161."
     ]
   ],
   "hacemos": [
@@ -45851,6 +46319,40 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "articulo-veintisiete",
       "Artículo veintisiete."
+    ]
+  ],
+  "habronemosis": [
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-395",
+      "Artículo 395."
+    ]
+  ],
+  "habituarse": [
+    [
+      "BOE-A-2007-1221",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales de las enseñanzas profe"
+    ],
+    [
+      "BOE-A-2007-2956",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales de las enseñanzas profe"
+    ],
+    [
+      "BOE-A-2007-2956",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos específicos de las enseñanzas pro"
     ]
   ]
 };

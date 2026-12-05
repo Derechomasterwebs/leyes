@@ -199,6 +199,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones básicas de la aceptación en rea"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title5",
+      "art-62",
+      "Artículo 62. Obligaciones del titular de la autorizació"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-110",
+      "Artículo 110."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-126",
+      "Artículo 126."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-129",
+      "Artículo 129."
     ]
   ],
   "razon": [
@@ -1727,6 +1757,54 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title11",
       "art-213",
       "Artículo 213. Modificación de la Ley 20/2015, de 14 de "
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-60",
+      "Artículo 60."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-133",
+      "Artículo 133."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-138",
+      "Artículo 138."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-140",
+      "Artículo 140."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-151",
+      "Artículo 151."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title4",
+      "art-193",
+      "Artículo 193."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title4",
+      "art-204",
+      "Artículo 204."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-293",
+      "Artículo 293."
     ]
   ],
   "razones": [
@@ -2823,6 +2901,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title10",
       "art-109",
       "Artículo 109. Protección activa del dominio público rad"
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-4443",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "radioelectronico": [
@@ -4477,6 +4567,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-7",
       "Artículo 7. Motivos de persecución."
+    ],
+    [
+      "BOE-A-1974-289",
+      "title1",
+      "art-15",
+      "Articulo 15. Igualdad de trato y no discriminación."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title2",
+      "art-17",
+      "Artículo 17. Modificación de la Ley 16/1983, de 24 de o"
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title2",
+      "art-18",
+      "Artículo 18. Modificación de la Ley 62/2003, de 30 de d"
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title3",
+      "art-4",
+      "Artículo 4. Finalidad y objetivos."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-17",
+      "Artículo 17. La Subdirección General de Información, Pr"
     ]
   ],
   "radial": [
@@ -5293,6 +5413,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-20",
       "Artículo 20. No admisión de solicitudes presentadas den"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-121",
+      "Artículo 121."
+    ],
+    [
+      "BOE-A-2009-17431",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "raciales": [
@@ -6073,6 +6205,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-109",
+      "Artículo 109."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-150",
+      "Artículo 150."
+    ],
+    [
+      "BOE-A-2002-4099",
+      "title1",
+      "art-14",
+      "Artículo 14. Organismos notificados. Autorización."
+    ],
+    [
+      "BOE-A-2008-16387",
+      "title4",
+      "art-14",
+      "Artículo 14. Organismos notificados."
     ]
   ],
   "radique": [
@@ -9201,6 +9357,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-70",
       "Artículo 70. Responsabilidad administrativa."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-16",
+      "Artículo 16. Documentación específica del contribuyente"
     ]
   ],
   "razonado": [
@@ -10027,6 +10189,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-1-2",
       "Artículo 1. Naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "razonada": [
@@ -10815,6 +10983,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-5",
       "Artículo 5. Oficinas para la evaluación de las tecnolog"
+    ],
+    [
+      "BOE-A-1995-19848",
+      "title1",
+      "art-4",
+      "Artículo 4. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2015-5854",
+      "title1",
+      "art-6",
+      "Artículo 6. Actuaciones ante el tráfico no permitido qu"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-59-bis",
+      "Artículo 59 bis. Autoliquidaciones rectificativas."
     ]
   ],
   "radicadas": [
@@ -11177,6 +11363,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-27",
       "Artículo 27. Reserva para inversiones en Canarias."
+    ],
+    [
+      "BOE-A-2010-9994",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-9994",
+      "title2",
+      "art-4",
+      "Artículo 4. Procedimiento de obtención de la homologaci"
     ]
   ],
   "ratificados": [
@@ -11611,6 +11809,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2004-21914",
+      "title3",
+      "art-17",
+      "Artículo 17. Adopción excepcional de acuerdos."
+    ],
+    [
+      "BOE-A-2007-11450",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos exigibles."
     ]
   ],
   "razonablemente": [
@@ -12429,6 +12639,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-18",
       "Artículo 18. Determinación de la base imponible."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-26",
+      "Artículo 26. Autorizaciones sometidas a condiciones esp"
+    ],
+    [
+      "BOE-A-2008-16387",
+      "title1",
+      "art-4",
+      "Artículo 4. Vigilancia del mercado."
+    ],
+    [
+      "BOE-A-2008-16387",
+      "title3",
+      "art-11",
+      "Artículo 11. Cláusula de salvaguardia."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-17",
+      "Artículo 17. Determinación del valor de mercado de las "
     ]
   ],
   "ratificacion": [
@@ -12959,6 +13193,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-10",
+      "Artículo 10. Escritura de constitución."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-17",
+      "Artículo 17. Baja del socio."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-18",
+      "Artículo 18. Normas de disciplina social."
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title3",
+      "art-16",
+      "Artículo 16. Plazos de presentación."
     ]
   ],
   "ratificado": [
@@ -13129,6 +13387,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-7",
       "Artículo 7. Denegación de las solicitudes de autorizaci"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-82",
+      "Artículo 82. Régimen disciplinario."
     ]
   ],
   "ratificar": [
@@ -13299,6 +13563,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-17",
       "Artículo 17. Presentación de la solicitud."
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title3",
+      "art-8",
+      "Artículo 8. Funciones."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-45",
+      "Artículo 45. Capital social."
     ]
   ],
   "rastrojeras": [
@@ -13349,6 +13625,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-138",
       "Artículo 138."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-39",
+      "Artículo 39."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-118",
+      "Artículo 118."
     ]
   ],
   "radiodifusion": [
@@ -13909,6 +14197,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-24",
       "Artículo 24. Condiciones relativas a los sistemas de ac"
+    ],
+    [
+      "BOE-A-2009-18731",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "radio": [
@@ -15137,6 +15431,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-44",
       "Artículo 44. Impuesto sobre Sociedades. Determinación d"
+    ],
+    [
+      "BOE-A-2010-9994",
+      "title2",
+      "art-4",
+      "Artículo 4. Procedimiento de obtención de la homologaci"
     ]
   ],
   "racismo": [
@@ -15963,6 +16263,72 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-27",
       "Artículo 27. Financiación del Sistema para la evaluació"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title3",
+      "art-29",
+      "Artículo 29. Objetivos del etiquetado y prospecto: Gara"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-41",
+      "Artículo 41. Autorización previa de lotes de fabricació"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-43",
+      "Artículo 43. Autorización previa de lotes de fabricació"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title5",
+      "art-62",
+      "Artículo 62. Obligaciones del titular de la autorizació"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title9",
+      "art-81",
+      "Artículo 81. Otros casos de operaciones de los disposit"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title9",
+      "art-84",
+      "Artículo 84. Establecimiento del Nodo SNSFarma y su int"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title9",
+      "art-87",
+      "Artículo 87. Funciones de seguimiento del Nodo SNSFarma"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title9",
+      "art-88",
+      "Artículo 88. Otras funciones de información de la entid"
+    ],
+    [
+      "BOE-A-2022-12015",
+      "title2",
+      "art-2",
+      "Artículo 2. Finalidad de la formación transversal."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos generales."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio",
+      "Artículo primero. Modificación del Código de Comercio."
     ]
   ],
   "ratificada": [
@@ -16709,6 +17075,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "ratificase": [
@@ -17191,6 +17563,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-19",
       "Artículo 19. Supuestos especiales."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title1",
+      "art-9",
+      "Artículo 9. Trasferencia de la rama de actividad de med"
     ]
   ],
   "razonadamente": [
@@ -17785,6 +18163,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-105",
       "Artículo 105. Políticas de remuneración."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-16",
+      "Artículo 16. Documentación específica del contribuyente"
     ]
   ],
   "rangos": [
@@ -17907,6 +18291,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2015-5854",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de tráfico no permitido."
     ]
   ],
   "raiz": [
@@ -18125,6 +18515,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-27",
       "Artículo 27. La Subdirección General de Inspección de D"
+    ],
+    [
+      "BOE-A-2015-5854",
+      "title1",
+      "art-6",
+      "Artículo 6. Actuaciones ante el tráfico no permitido qu"
     ]
   ],
   "racionalizar": [
@@ -18555,6 +18951,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-170",
       "Artículo 170. Ejercicio de actividad en régimen de dere"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-101",
+      "Artículo 101. Normativa aplicable."
     ]
   ],
   "radiologicas": [
@@ -19285,6 +19687,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-20",
       "Artículo 20. Exenciones."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "racistas": [
@@ -19673,6 +20081,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-29",
       "Artículo 29. Sistema Coordinado de Intercambio Rápido d"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-129",
+      "Artículo 129."
     ]
   ],
   "racionales": [
@@ -19957,6 +20377,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-18",
       "Artículo 18. Determinación de la base imponible."
+    ],
+    [
+      "BOE-A-2007-22437",
+      "title2",
+      "art-8",
+      "Artículo 8. Denegación de las solicitudes de autorizaci"
     ]
   ],
   "razonar": [
@@ -20509,6 +20935,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-2010-9994",
+      "title2",
+      "art-4",
+      "Artículo 4. Procedimiento de obtención de la homologaci"
     ]
   ],
   "radicara": [
@@ -20553,6 +20985,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-quinto-modificacion-de-la-ley-58-2003-de-17-de-dici",
       "Artículo quinto. Modificación de la Ley 58/2003, de 17 "
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title3",
+      "art-26",
+      "Artículo 26. Modificación de la Ley 58/2003, de 17 de d"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title2",
+      "art-110",
+      "Artículo 110. Organización y procedimiento registral."
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title5",
+      "art-36",
+      "Artículo 36. Del Registro de Sociedades Cooperativas."
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title5",
+      "art-37",
+      "Artículo 37. Secciones registrales en Ceuta y Melilla."
     ]
   ],
   "radioelectrico": [
@@ -22119,6 +22575,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-17",
       "Artículo 17. Actualización y revisión de las evaluacion"
+    ],
+    [
+      "BOE-A-2009-18731",
+      "title5",
+      "art-22",
+      "Artículo 22. Obligaciones de información de los prestad"
     ]
   ],
   "racionalmente": [
@@ -22467,6 +22929,48 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-99",
       "Artículo 99. Composición."
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title6",
+      "art-33",
+      "Artículo 33. Excepción a los procedimientos de evaluaci"
+    ],
+    [
+      "BOE-A-2002-4099",
+      "title2",
+      "art-21",
+      "Artículo 21. Excepción a los procedimientos de evaluaci"
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title7",
+      "art-38",
+      "Artículo 38. Excepción a los procedimientos de evaluaci"
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title7",
+      "art-37",
+      "Artículo 37. Excepción a los procedimientos de evaluaci"
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title7",
+      "art-37",
+      "Artículo 37. Excepción a los procedimientos de evaluaci"
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title7",
+      "art-40",
+      "Artículo 40. Excepción a los procedimientos de evaluaci"
+    ],
+    [
+      "BOE-A-2008-16387",
+      "title7",
+      "art-24",
+      "Artículo 24. Excepción a los procedimientos de evaluaci"
     ]
   ],
   "ratificarla": [
@@ -23479,6 +23983,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "rating": [
@@ -23801,6 +24311,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-9",
       "Artículo 9. Requisitos de los establecimientos de fabri"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-49",
+      "Artículo 49. Cumplimiento de la legislación sobre prote"
     ]
   ],
   "radiacion": [
@@ -23983,6 +24499,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-9",
       "Artículo 9. Objeto de la seguridad."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-48",
+      "Artículo 48. Requisitos específicos de la autorización "
     ]
   ],
   "rastreo": [
@@ -24115,6 +24637,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-42",
       "Artículo 42. Bloqueo de pasos a nivel."
+    ],
+    [
+      "BOE-A-1986-26182",
+      "title1",
+      "art-1",
+      "Art. 1."
     ]
   ],
   "rastrojos": [
@@ -24587,6 +25115,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-2008-16387",
+      "title4",
+      "art-14",
+      "Artículo 14. Organismos notificados."
     ]
   ],
   "raspaduras": [
@@ -26171,6 +26705,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Secretaría de Estado de Seguridad."
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "ralentizaran": [
@@ -26211,6 +26751,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-25",
       "Artículo 25. Autorización individual para el uso especi"
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "radiofrecuencias": [
@@ -26911,6 +27457,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Solicitud y documentación."
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "radon": [
@@ -27095,6 +27647,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-6",
       "Artículo 6. Contenido en sustancias indeseables de los "
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "radioinmunoensayo": [
@@ -27357,6 +27915,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title11",
       "art-116",
       "Artículo 116. Prohibiciones."
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-16387",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "radionucleidos": [
@@ -27395,6 +27965,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-48",
       "Artículo 48. Radiofármacos."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-46",
+      "Artículo 46. Autorización de medicamentos radiofármacos"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-47",
+      "Artículo 47. Exenciones."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-48",
+      "Artículo 48. Requisitos específicos de la autorización "
     ]
   ],
   "rambla": [
@@ -27529,6 +28123,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-17",
       "Art. 17."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "radiologico": [
@@ -27617,6 +28217,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-48",
       "Artículo 48. Radiofármacos."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-48",
+      "Artículo 48. Requisitos específicos de la autorización "
     ]
   ],
   "radioactive": [
@@ -27701,6 +28313,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-48",
       "Artículo 48. Radiofármacos."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-46",
+      "Artículo 46. Autorización de medicamentos radiofármacos"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-47",
+      "Artículo 47. Exenciones."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-48",
+      "Artículo 48. Requisitos específicos de la autorización "
     ]
   ],
   "radiofarmaco": [
@@ -27709,6 +28345,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-48",
       "Artículo 48. Radiofármacos."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-47",
+      "Artículo 47. Exenciones."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-48",
+      "Artículo 48. Requisitos específicos de la autorización "
     ]
   ],
   "radiofarmacia": [
@@ -27717,6 +28371,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-48",
       "Artículo 48. Radiofármacos."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-47",
+      "Artículo 47. Exenciones."
     ]
   ],
   "rancio": [
@@ -27733,6 +28393,60 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-133",
+      "Artículo 133."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-146",
+      "Artículo 146."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-152",
+      "Artículo 152."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-346",
+      "Artículo 346."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-347",
+      "Artículo 347."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-348",
+      "Artículo 348."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-349",
+      "Artículo 349."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-350",
+      "Artículo 350."
     ]
   ],
   "radiooperador": [
@@ -27971,6 +28685,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos y actividades subvencionables."
     ]
   ],
   "ravioles": [
@@ -28115,6 +28835,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-357",
       "Artículo 357. Definiciones."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-174",
+      "Artículo 174."
     ]
   ],
   "radiada": [
@@ -28291,6 +29017,102 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-198",
       "Artículo 198."
+    ]
+  ],
+  "radioactivo": [
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "radioisotopico": [
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "raramente": [
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-26",
+      "Artículo 26. Autorizaciones sometidas a condiciones esp"
+    ]
+  ],
+  "racionamiento": [
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-14",
+      "Artículo 14."
+    ]
+  ],
+  "raspado": [
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-55",
+      "Artículo 55."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-174",
+      "Artículo 174."
+    ]
+  ],
+  "rabioso": [
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-346",
+      "Artículo 346."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-347",
+      "Artículo 347."
+    ]
+  ],
+  "rabicas": [
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-347",
+      "Artículo 347."
+    ]
+  ],
+  "racionar": [
+    [
+      "BOE-A-1981-12774",
+      "title2",
+      "articulo-once",
+      "Artículo once."
+    ]
+  ],
+  "radioelectricidad": [
+    [
+      "BOE-A-2016-4442",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4443",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

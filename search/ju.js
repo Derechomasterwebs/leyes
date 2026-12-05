@@ -15785,6 +15785,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title5",
+      "art-34",
+      "Artículo 34. Obligaciones de SEPES y régimen de justifi"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title7",
+      "art-51",
+      "Artículo 51. Disponibilidad excepcional de derechos con"
     ]
   ],
   "jurisdiccional": [
@@ -24441,6 +24459,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "articulo-ochenta-y-nueve",
       "Artículo ochenta y nueve"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-11",
+      "Artículo 11. Planes especiales de inversiones y gastos "
     ]
   ],
   "jubilacion": [
@@ -26993,6 +27017,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-82",
       "Artículo 82."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-130",
+      "Artículo 130."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-63",
+      "Artículo 63. Calificación de los activos financieros y "
     ]
   ],
   "justificaron": [
@@ -27253,6 +27295,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-108",
       "Artículo 108."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-16",
+      "Artículo 16. Documentación específica del contribuyente"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title4",
+      "art-55",
+      "Artículo 55. Explotaciones económicas propias de los Pa"
     ]
   ],
   "justificado": [
@@ -28295,6 +28349,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-80",
+      "Artículo 80. Subvención para financiar prestaciones bás"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-81",
+      "Artículo 81. Subvenciones de concesión directa para ent"
     ]
   ],
   "juntas": [
@@ -29835,6 +29901,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-199",
       "Artículo 199."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2009-18731",
+      "title2",
+      "art-7",
+      "Artículo 7. Limitaciones temporales y territoriales."
     ]
   ],
   "justificandolo": [
@@ -35003,6 +35081,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "articulo-setenta-y-cinco-quinquies",
       "Artículo setenta y cinco quinquies"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-111",
+      "Artículo 111."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-122",
+      "Artículo 122."
     ]
   ],
   "juvenil": [
@@ -35305,6 +35395,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-105",
       "Artículo 105. Condiciones de ejecución del contrato de "
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title3",
+      "art-4",
+      "Artículo 4. Finalidad y objetivos."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-17",
+      "Artículo 17. La Subdirección General de Información, Pr"
     ]
   ],
   "junta": [
@@ -36949,6 +37057,162 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "articulo-treinta-y-cinco",
       "Artículo treinta y cinco."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title2",
+      "art-21",
+      "Artículo 21. Consejo de la Juventud de España."
+    ],
+    [
+      "BOE-A-2007-5441",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-78",
+      "Artículo 78. Línea integral de subvenciones para financ"
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title1",
+      "articulo-unico-aprobacion-del-estatuto-del-organismo-autonom",
+      "Artículo único. Aprobación del Estatuto del organismo a"
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica y adscripción."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title3",
+      "art-4",
+      "Artículo 4. Finalidad y objetivos."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-6",
+      "Artículo 6. Órganos del INJUVE."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-7",
+      "Artículo 7. La Presidencia."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-8",
+      "Artículo 8. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-9",
+      "Artículo 9. Composición del Consejo Rector."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-11",
+      "Artículo 11. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-13",
+      "Artículo 13. La Dirección General."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-14",
+      "Artículo 14. Funciones de la Dirección General."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-15",
+      "Artículo 15. La Secretaría General."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-16",
+      "Artículo 16. La Subdirección General de Programas Europ"
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-17",
+      "Artículo 17. La Subdirección General de Información, Pr"
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-18",
+      "Artículo 18. El Consejo Interterritorial de Juventud."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-19",
+      "Artículo 19. Composición del Consejo Interterritorial d"
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-20",
+      "Artículo 20. Funciones del Consejo Interterritorial de "
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-21",
+      "Artículo 21. Régimen de funcionamiento del Consejo Inte"
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-22",
+      "Artículo 22. El Centro Eurolatinoamericano de Juventud."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title5",
+      "art-24",
+      "Artículo 24. Régimen presupuestario y económico financi"
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title5",
+      "art-25",
+      "Artículo 25. Contabilidad y control."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title8",
+      "art-29",
+      "Artículo 29. Personal directivo."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title8",
+      "art-30",
+      "Artículo 30. Relación de puestos de trabajo."
     ]
   ],
   "juristas": [
@@ -38337,6 +38601,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-6",
       "Artículo 6. Gestión."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-46",
+      "Artículo 46. Aportaciones obligatorias."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-92",
+      "Artículo 92. Transmisión de derechos."
     ]
   ],
   "justificaran": [
@@ -38699,6 +38975,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-8",
       "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title6",
+      "art-46",
+      "Artículo 46. Prohibición del despido y otras medidas de"
     ]
   ],
   "justificandose": [
@@ -38927,6 +39209,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-146",
       "Artículo 146."
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title5",
+      "art-36",
+      "Artículo 36. Prórroga de las medidas extraordinarias de"
     ]
   ],
   "justificante": [
@@ -40199,6 +40487,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "articulo-cuarenta-y-nueve",
       "Artículo cuarenta y nueve"
+    ],
+    [
+      "BOE-A-2022-12015",
+      "title3",
+      "art-7",
+      "Artículo 7. De la revisión de los títulos de especialis"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos adicionales para perros, gatos "
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio",
+      "Artículo primero. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-16",
+      "Artículo 16. Documentación específica del contribuyente"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-19",
+      "Artículo 19. Comprobación de las operaciones vinculadas"
     ]
   ],
   "justificables": [
@@ -40969,6 +41293,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-182",
       "Artículo 182."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-214",
+      "Artículo 214."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title2",
+      "art-7",
+      "Artículo 7. Métodos de eutanasia."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title5",
+      "art-34",
+      "Artículo 34. Evaluación de proyectos."
     ]
   ],
   "justificaciones": [
@@ -41289,6 +41631,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-45",
       "Artículo 45. Vigencia, cancelación, retención y ejecuci"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-1",
+      "Artículo 1. Aprobación de criterios de imputación tempo"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-7",
+      "Artículo 7. Planes de amortización."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-10",
+      "Artículo 10. Planes de gastos correspondientes a actuac"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-11",
+      "Artículo 11. Planes especiales de inversiones y gastos "
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title4",
+      "art-53",
+      "Artículo 53. Procedimiento de solicitud del régimen."
     ]
   ],
   "justificase": [
@@ -41511,6 +41883,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-44",
       "Artículo 44. Impuesto sobre Sociedades. Determinación d"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-264",
+      "Artículo 264."
     ]
   ],
   "juveniles": [
@@ -41549,6 +41927,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. Capacidad para constituir."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title2",
+      "art-21",
+      "Artículo 21. Consejo de la Juventud de España."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-78",
+      "Artículo 78. Línea integral de subvenciones para financ"
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-9",
+      "Artículo 9. Composición del Consejo Rector."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-22",
+      "Artículo 22. El Centro Eurolatinoamericano de Juventud."
     ]
   ],
   "juridic": [
@@ -42147,6 +42555,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "articulo-cuarenta",
       "Artículo cuarenta"
+    ],
+    [
+      "BOE-A-2009-18731",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "juicios": [
@@ -42683,6 +43097,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-7",
       "Artículo 7. Contenido de las evaluaciones."
+    ],
+    [
+      "BOE-A-1999-645",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias de los Delegados del Gobierno."
     ]
   ],
   "jubilados": [
@@ -43345,6 +43765,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-128",
       "Artículo 128."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-80",
+      "Artículo 80. Objeto y normas generales."
     ]
   ],
   "juzguen": [
@@ -43479,6 +43905,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title11",
       "articulo-ochenta",
       "Artículo ochenta."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-10",
+      "Artículo 10. Escritura de constitución."
     ]
   ],
   "jurados": [
@@ -43631,6 +44063,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-17",
       "Artículo 17. Estructura orgánica del INVIED O.A."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-117",
+      "Artículo 117."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-363",
+      "Artículo 363."
     ]
   ],
   "juan": [
@@ -44957,6 +45401,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-354",
       "Artículo 354."
+    ],
+    [
+      "BOE-A-2009-18731",
+      "title4",
+      "art-17",
+      "Artículo 17. Simplificación de procedimientos."
     ]
   ],
   "junco": [

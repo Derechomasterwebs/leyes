@@ -5219,6 +5219,54 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title6",
       "art-197",
       "Artículo 197."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-26",
+      "Artículo 26. Autorizaciones sometidas a condiciones esp"
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title6",
+      "art-17",
+      "Artículo 17. La evaluación formativa."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title4",
+      "art-21",
+      "Artículo 21. Requisitos de los organismos de control no"
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title4",
+      "art-22",
+      "Artículo 22. Organismos de control notificados."
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title4",
+      "art-20",
+      "Artículo 20. Requisitos relativos a los organismos de c"
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title4",
+      "art-20",
+      "Artículo 20. Requisitos relativos a los organismos de c"
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title4",
+      "art-23",
+      "Artículo 23. Organismos de control notificados."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-61",
+      "Artículo 61. Excepciones a la obligación de retener y d"
     ]
   ],
   "eficiente": [
@@ -11751,6 +11799,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-120",
       "Artículo 120. Transferencias a Comunidades Autónomas co"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos generales."
     ]
   ],
   "efectuara": [
@@ -15263,6 +15317,24 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-320",
+      "Artículo 320."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-18",
+      "Artículo 18. El Consejo Interterritorial de Juventud."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-9",
+      "Artículo 9. Cobertura del riesgo de crédito."
     ]
   ],
   "efectuada": [
@@ -18231,6 +18303,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title16",
       "art-276",
       "Artículo 276. Intervención del Fondo de Garantía Salari"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-126",
+      "Artículo 126."
     ]
   ],
   "efectuadas": [
@@ -21931,6 +22009,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title16",
       "art-273",
       "Artículo 273. Comparecencia para la aprobación de la pr"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-333",
+      "Artículo 333."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-71",
+      "Artículo 71. Liquidación."
     ]
   ],
   "efectuarla": [
@@ -22215,6 +22305,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-10",
       "Artículo 10. Obligaciones de acceso a recursos específi"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title4",
+      "art-48",
+      "Artículo 48. Comunicación del régimen especial."
     ]
   ],
   "eficazmente": [
@@ -22433,6 +22529,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-242",
+      "Artículo 242."
     ]
   ],
   "eficientes": [
@@ -22789,6 +22891,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-8-bis",
       "Artículo 8 bis. Secretaría General de Protección Civil "
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "efectuando": [
@@ -23007,6 +23115,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-17",
+      "Artículo 17. Determinación del valor de mercado de las "
     ]
   ],
   "efectuarlas": [
@@ -23063,6 +23177,36 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "articulo-cincuenta-y-dos",
       "Artículo cincuenta y dos"
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title4",
+      "art-21",
+      "Artículo 21. Requisitos de los organismos de control no"
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title4",
+      "art-22",
+      "Artículo 22. Organismos de control notificados."
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title4",
+      "art-20",
+      "Artículo 20. Requisitos relativos a los organismos de c"
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title4",
+      "art-20",
+      "Artículo 20. Requisitos relativos a los organismos de c"
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title4",
+      "art-23",
+      "Artículo 23. Organismos de control notificados."
     ]
   ],
   "efectuaron": [
@@ -23489,6 +23633,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "articulo-ciento-cincuenta-y-cinco",
       "Artículo ciento cincuenta y cinco."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "eficientemente": [
@@ -23653,6 +23803,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "articulo-noventa-y-cuatro",
       "Artículo noventa y cuatro."
+    ],
+    [
+      "BOE-A-1981-12774",
+      "title3",
+      "articulo-diecisiete",
+      "Artículo diecisiete."
     ]
   ],
   "efectuarlos": [
@@ -23789,6 +23945,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title10",
       "art-92",
       "Artículo 92. Procedimiento para la financiación pública"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos específicos de la autorización d"
     ]
   ],
   "efqm": [

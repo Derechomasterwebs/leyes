@@ -417,6 +417,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General de la Policía."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title2",
+      "art-20",
+      "Artículo 20. Creación del Consejo Español de Drogodepen"
     ]
   ],
   "dramaticos": [
@@ -907,6 +913,18 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-28",
       "Artículo 28. Tasa por homologación, equivalencia a titu"
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title3",
+      "art-13",
+      "Artículo 13. Requisitos específicos."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title9",
+      "art-67",
+      "Artículo 67. Medidas en materia de enseñanzas artística"
     ]
   ],
   "drenajes": [
@@ -989,6 +1007,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-8",
       "Artículo 8. Dirección General de Ejecución Penal y Rein"
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title2",
+      "art-20",
+      "Artículo 20. Creación del Consejo Español de Drogodepen"
     ]
   ],
   "drogodependientes": [

@@ -2147,6 +2147,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-18",
       "Artículo 18. Determinación de la base imponible."
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title4",
+      "art-19",
+      "Artículo 19. Patrimonio."
     ]
   ],
   "afectos": [
@@ -11457,6 +11463,30 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title9",
       "art-194",
       "Artículo 194. Sanciones."
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title2",
+      "art-7",
+      "Artículo 7. Unidades docentes multiprofesionales."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title2",
+      "art-17",
+      "Artículo 17. Modificación de la Ley 16/1983, de 24 de o"
+    ],
+    [
+      "BOE-A-2007-11450",
+      "title1",
+      "art-6",
+      "Artículo 6. Acceso al destino."
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos y actividades subvencionables."
     ]
   ],
   "afinidad": [
@@ -12017,6 +12047,30 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-53",
       "Artículo 53. Creación, modificación o supresión."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title6",
+      "art-42",
+      "Artículo 42. Ausencias justificadas y Plan Mecuida extr"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-41",
+      "Artículo 41. Incompatibilidades, incapacidades y prohib"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-42",
+      "Artículo 42. Conflicto de intereses con la cooperativa."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-83",
+      "Artículo 83. Jornada, descanso semanal, fiestas, vacaci"
     ]
   ],
   "afectara": [
@@ -14039,6 +14093,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-44",
       "Artículo 44. Presupuestos."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-18",
+      "Artículo 18. Normas de disciplina social."
     ]
   ],
   "afiliado": [
@@ -14369,6 +14429,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-29",
       "Artículo 29. Legitimación para la defensa del derecho a"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title5",
+      "art-36",
+      "Artículo 36. Prórroga de las medidas extraordinarias de"
     ]
   ],
   "afirmativo": [
@@ -14993,6 +15059,42 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-63",
       "Artículo 63. Entidades o sistemas de previsión social d"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title5",
+      "art-36",
+      "Artículo 36. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-1995-19848",
+      "title1",
+      "art-5",
+      "Artículo 5. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-1990-23337",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-84",
+      "Artículo 84. Medidas aplicables en el ámbito del régime"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-87",
+      "Artículo 87. Medidas de concesión de licencias y abono "
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title4",
+      "art-55",
+      "Artículo 55. Explotaciones económicas propias de los Pa"
     ]
   ],
   "afectarles": [
@@ -15361,6 +15463,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-2",
       "Artículo 2. Secretaría de Estado de Seguridad."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title4",
+      "art-25",
+      "Artículo 25. Medidas de recuperación del potencial prod"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-61",
+      "Artículo 61. Excepciones a la obligación de retener y d"
     ]
   ],
   "afectaran": [
@@ -15675,6 +15789,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-8",
       "Artículo 8. Compromisos de gastos en materia de viviend"
+    ],
+    [
+      "BOE-A-2008-16387",
+      "title5",
+      "art-18",
+      "Artículo 18. Confidencialidad."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio",
+      "Artículo primero. Modificación del Código de Comercio."
     ]
   ],
   "afectiva": [
@@ -15713,6 +15839,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-53",
       "Artículo 53. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-1221",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos específicos de las enseñanzas pro"
     ]
   ],
   "afloren": [
@@ -15867,6 +15999,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-9",
+      "Artículo 9. Cobertura del riesgo de crédito."
     ]
   ],
   "aficionado": [
@@ -16489,6 +16627,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-122",
       "Artículo 122."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title6",
+      "art-44",
+      "Artículo 44. Suspensiones totales o parciales de la act"
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-5",
+      "Artículo 5. Personas beneficiarias."
     ]
   ],
   "afirmada": [
@@ -16879,6 +17029,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-20",
       "Artículo 20. Documentación que debe acompañar a la soli"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title1",
+      "art-8",
+      "Artículo 8. Revisión cuatrienal del ámbito subjetivo de"
     ]
   ],
   "afirmativos": [
@@ -17249,6 +17405,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-49-sexies",
       "Artículo 49 sexies. Contenido y características del pro"
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "aficiones": [
@@ -18399,6 +18561,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title18",
       "art-434",
       "Artículo 434."
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title3",
+      "art-14",
+      "Artículo 14. Declaración UE de conformidad."
     ]
   ],
   "afiance": [
@@ -18611,6 +18779,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-9",
       "Artículo 9. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-1999-645",
+      "title1",
+      "art-1",
+      "Artículo 1. Integración de las Direcciones Provinciales"
     ]
   ],
   "afianzar": [
@@ -19253,6 +19427,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "articulo-sexto-modificacion-de-la-ley-de-28-de-mayo-de-1862-",
       "Artículo sexto. Modificación de la Ley de 28 de mayo de"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-87",
+      "Artículo 87. Cuestiones contenciosas."
     ]
   ],
   "afectaria": [
@@ -19769,6 +19949,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-34",
       "Artículo 34. Disposiciones generales y trámites previos"
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title4",
+      "art-20",
+      "Artículo 20. Adquisición, administración y disposición "
     ]
   ],
   "afiliaran": [
@@ -19987,6 +20173,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "articulo-setenta-y-tres",
       "Artículo setenta y tres"
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title3",
+      "art-14",
+      "Artículo 14. Declaración UE de conformidad."
     ]
   ],
   "afirmando": [
@@ -20103,6 +20295,42 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-7",
       "Artículo 7. Descuentos, reducciones y exenciones."
+    ]
+  ],
+  "aftosa": [
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-113",
+      "Artículo 113."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-147",
+      "Artículo 147."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-208",
+      "Artículo 208."
+    ]
+  ],
+  "aftizaren": [
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-210",
+      "Artículo 210."
+    ]
+  ],
+  "afinacion": [
+    [
+      "BOE-A-2007-1221",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos específicos de las enseñanzas pro"
     ]
   ]
 };

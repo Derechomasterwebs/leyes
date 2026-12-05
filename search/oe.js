@@ -122,5 +122,25 @@ window.BOE_SEARCH_SHARDS["oe"] = {
       "art-8",
       "Artículo 8. Evaluación."
     ]
+  ],
+  "oeba": [
+    [
+      "BOE-A-2013-1337",
+      "title6",
+      "art-37",
+      "Artículo 37. Creación de los órganos encargados del bie"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title6",
+      "art-38",
+      "Artículo 38. Funciones del OEBA."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title6",
+      "art-39",
+      "Artículo 39. Composición."
+    ]
   ]
 };

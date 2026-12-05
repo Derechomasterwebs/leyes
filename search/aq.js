@@ -40,5 +40,13 @@ window.BOE_SEARCH_SHARDS["aq"] = {
       "art-133",
       "Artículo 133."
     ]
+  ],
+  "aquatic": [
+    [
+      "BOE-A-2025-24838",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisito previo para la venta de los produ"
+    ]
   ]
 };

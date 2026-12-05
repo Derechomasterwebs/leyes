@@ -4065,6 +4065,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-7",
       "Artículo 7. Objetivos."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-13",
+      "Artículo 13. Admisión de nuevos socios."
     ]
   ],
   "equivalencia": [
@@ -5185,6 +5191,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-17",
+      "Artículo 17. Determinación del valor de mercado de las "
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-37",
+      "Artículo 37. Documentación de las operaciones con perso"
     ]
   ],
   "equidad": [
@@ -9895,6 +9913,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title8",
       "art-256",
       "Artículo 256. Presupuesto."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio",
+      "Artículo primero. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del Texto Refundido de l"
     ]
   ],
   "equilibrio": [
@@ -10939,6 +10969,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-61",
       "Artículo 61. Limitaciones para el reconocimiento de com"
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "equitativo": [
@@ -11283,6 +11319,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-66",
       "Artículo 66. Criterios de adjudicación del contrato."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-78",
+      "Artículo 78. Línea integral de subvenciones para financ"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-80",
+      "Artículo 80. Subvención para financiar prestaciones bás"
     ]
   ],
   "equiparada": [
@@ -11491,6 +11539,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-35",
       "Artículo 35. Calificación de la prueba de acceso para p"
+    ],
+    [
+      "BOE-A-2007-1221",
+      "title4",
+      "art-11",
+      "Artículo 11. Evaluación."
+    ],
+    [
+      "BOE-A-2007-2956",
+      "title4",
+      "art-11",
+      "Artículo 11. Evaluación."
     ]
   ],
   "equivalencias": [
@@ -11715,6 +11775,42 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title8",
       "art-62",
       "Artículo 62. Cuantía y naturaleza."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación del artículo 32 de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2006-12687",
+      "title4",
+      "art-14",
+      "Artículo 14. Equivalencias de títulos."
+    ],
+    [
+      "BOE-A-2006-12687",
+      "title7",
+      "art-21",
+      "Artículo 21. Implantación de las enseñanzas artísticas "
+    ],
+    [
+      "BOE-A-2006-12687",
+      "title8",
+      "art-24",
+      "Artículo 24. Implantación de las enseñanzas de idiomas."
+    ],
+    [
+      "BOE-A-2017-15367",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title9",
+      "art-61",
+      "Artículo 61. Ámbito y vigencia de las medidas previstas"
     ]
   ],
   "equiparable": [
@@ -11837,6 +11933,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title7",
       "art-67",
       "Artículo 67. Nivel adecuado de protección acordado por "
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title9",
+      "art-65",
+      "Artículo 65. Medidas en materia del sistema de formació"
     ]
   ],
   "equiparado": [
@@ -12217,6 +12319,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-6",
       "Artículo 6. Título de formación."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title9",
+      "art-64",
+      "Artículo 64. Criterios de evaluación, promoción y titul"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title9",
+      "art-65",
+      "Artículo 65. Medidas en materia del sistema de formació"
     ]
   ],
   "equilibrar": [
@@ -12395,6 +12509,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-5",
       "Artículo 5. Modalidad de educación a distancia."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "equiparara": [
@@ -12837,6 +12957,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title9",
+      "art-63",
+      "Artículo 63. Estancia formativa en empresa y módulo de "
     ]
   ],
   "equiparadas": [
@@ -13685,6 +13811,30 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-31",
       "Artículo 31. Beneficiarios y descripción de la práctica"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-255",
+      "Artículo 255."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-395",
+      "Artículo 395."
     ]
   ],
   "equilibrios": [
@@ -14195,6 +14345,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-11",
       "Artículo 11. Registro de distribuidores."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-90",
+      "Artículo 90."
     ]
   ],
   "equidistribucion": [
@@ -14289,6 +14445,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-125",
       "Artículo 125. Modificaciones de la Ley 25/1990, de 20 d"
+    ],
+    [
+      "BOE-A-1974-289",
+      "title1",
+      "art-9",
+      "Articulo 9."
     ]
   ],
   "equitacion": [
@@ -14507,6 +14669,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-5",
       "Artículo 5. Registro de explotaciones equinas."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "equina": [
@@ -14545,6 +14713,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-8",
       "Artículo 8. Aprobación de los Programas de Cría."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-121",
+      "Artículo 121."
     ]
   ],
   "equidae": [
@@ -14583,6 +14763,28 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-8",
       "Artículo 8. Competencias profesionales, personales y so"
+    ]
+  ],
+  "equinococus": [
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-395",
+      "Artículo 395."
+    ]
+  ],
+  "equilatero": [
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-372",
+      "Artículo 372."
     ]
   ]
 };

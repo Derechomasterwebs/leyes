@@ -877,6 +877,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title8",
       "art-58",
       "Artículo 58. Definición de localidad y área geográfica."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-112",
+      "Artículo 112."
     ]
   ],
   "kilogramo": [
@@ -1275,6 +1281,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-11",
       "Artículo 11. Actividades promocionales."
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "kindelan": [

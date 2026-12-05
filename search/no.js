@@ -3421,6 +3421,138 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-8",
       "Artículo 8. Régimen jurídico y composición del Consejo "
+    ],
+    [
+      "BOE-A-2004-21914",
+      "title6",
+      "art-28",
+      "Artículo 28. Contabilidad."
+    ],
+    [
+      "BOE-A-2015-5854",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de tráfico no permitido."
+    ],
+    [
+      "BOE-A-2009-17431",
+      "title4",
+      "art-7",
+      "Artículo 7. Principios generales."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-80",
+      "Artículo 80. Subvención para financiar prestaciones bás"
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title4",
+      "art-18",
+      "Artículo 18. Requisitos relativos a los organismos noti"
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title4",
+      "art-21",
+      "Artículo 21. Requisitos de los organismos de control no"
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title4",
+      "art-29",
+      "Artículo 29. Coordinación de los organismos de control "
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title5",
+      "art-32",
+      "Artículo 32. Procedimiento de salvaguardia de la Unión "
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title4",
+      "art-22",
+      "Artículo 22. Organismos de control notificados."
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title4",
+      "art-20",
+      "Artículo 20. Requisitos relativos a los organismos de c"
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title4",
+      "art-28",
+      "Artículo 28. Coordinación de los organismos notificados"
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title5",
+      "art-31",
+      "Artículo 31. Procedimiento de salvaguardia de la Unión "
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title4",
+      "art-20",
+      "Artículo 20. Requisitos relativos a los organismos de c"
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title4",
+      "art-28",
+      "Artículo 28. Coordinación de los organismos notificados"
+    ],
+    [
+      "BOE-A-2016-4443",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title4",
+      "art-23",
+      "Artículo 23. Organismos de control notificados."
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title4",
+      "art-31",
+      "Artículo 31. Coordinación de los organismos notificados"
+    ],
+    [
+      "BOE-A-2008-16387",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1986-26182",
+      "title1",
+      "art-7",
+      "Art. 7."
     ]
   ],
   "normas": [
@@ -8529,6 +8661,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-5",
       "Artículo 5. Oficinas para la evaluación de las tecnolog"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title8",
+      "art-71-bis",
+      "Artículo 71 bis. Grupo de coordinación."
+    ],
+    [
+      "BOE-A-2004-21914",
+      "title3",
+      "art-19",
+      "Artículo 19. El Secretario."
+    ],
+    [
+      "BOE-A-2022-12015",
+      "title5",
+      "art-22",
+      "Artículo 22. Comisiones calificadoras."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title4",
+      "art-29",
+      "Artículo 29. Designación de auditor de cuentas."
     ]
   ],
   "notificara": [
@@ -10815,6 +10977,42 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 35/2006, de 28 de no"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title1",
+      "art-6",
+      "Artículo 6. Incremento retributivo del personal al serv"
+    ],
+    [
+      "BOE-A-2023-6967",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title1",
+      "art-4",
+      "Artículo 4. Integración de fundaciones en organismos pú"
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del Texto Refundido de l"
     ]
   ],
   "normativas": [
@@ -11923,6 +12121,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "articulo-diecinueve",
       "Artículo diecinueve."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "notorio": [
@@ -12063,6 +12267,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "articulo-sesenta-y-uno",
       "Artículo sesenta y uno."
+    ],
+    [
+      "BOE-A-2007-11450",
+      "title1",
+      "art-2",
+      "Artículo 2. Disposiciones Legales y Reglamentarias."
     ]
   ],
   "normalidad": [
@@ -12275,6 +12485,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-47",
       "Artículo 47. Obligaciones derivadas de contratos afecta"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-263",
+      "Artículo 263."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-290",
+      "Artículo 290."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title9",
+      "art-65",
+      "Artículo 65. Medidas en materia del sistema de formació"
+    ],
+    [
+      "BOE-A-1981-12774",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-1981-12774",
+      "title2",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "notificado": [
@@ -15793,6 +16033,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Disposiciones específicas sobre etiquetado,"
+    ],
+    [
+      "BOE-A-2025-24838",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisito previo para la venta de los produ"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title5",
+      "art-36",
+      "Artículo 36. Resúmenes no técnicos de los proyectos."
+    ],
+    [
+      "BOE-A-1981-12774",
+      "title3",
+      "articulo-diecisiete",
+      "Artículo diecisiete."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-45",
+      "Artículo 45. Capital social."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-63",
+      "Artículo 63. Fusión."
     ]
   ],
   "notificaran": [
@@ -16677,6 +16947,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "articulo-cincuenta",
       "Artículo cincuenta"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-110",
+      "Artículo 110."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-111",
+      "Artículo 111."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-383",
+      "Artículo 383."
     ]
   ],
   "notificandoselo": [
@@ -20637,6 +20925,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-82",
       "Artículo 82. Advertencia del Notario."
+    ],
+    [
+      "BOE-A-2009-18731",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "notarial": [
@@ -21533,6 +21827,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-378",
       "Artículo 378. Cierre del Registro por falta de depósito"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-29",
+      "Artículo 29. Acta de la Asamblea."
     ]
   ],
   "noticia": [
@@ -21817,6 +22117,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-60",
       "Artículo 60."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-94",
+      "Artículo 94."
     ]
   ],
   "notaria": [
@@ -23865,6 +24171,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-13",
       "Artículo 13. La Dirección de la Agencia Estatal Comisió"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-80",
+      "Artículo 80. Objeto y normas generales."
     ]
   ],
   "noventa": [
@@ -25637,6 +25949,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-14",
       "Artículo 14. Contenido mínimo."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title6",
+      "art-17",
+      "Artículo 17. La evaluación formativa."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-2009-18731",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "notificadas": [
@@ -26167,6 +26503,42 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "articulo-treinta-y-ocho",
       "Artículo treinta y ocho"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-4",
+      "Artículo 4. Carácter de la autorización de comercializa"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title6",
+      "art-63",
+      "Artículo 63. Modificaciones de las condiciones de autor"
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title4",
+      "art-18",
+      "Artículo 18. Organismos y entidades independientes obje"
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title4",
+      "art-21",
+      "Artículo 21. Requisitos de los organismos de control no"
+    ],
+    [
+      "BOE-A-2016-4443",
+      "title3",
+      "art-13",
+      "Artículo 13. Presunción de conformidad en virtud de nor"
     ]
   ],
   "normalizada": [
@@ -27347,6 +27719,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-93",
       "Artículo 93."
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title6",
+      "art-23",
+      "Artículo 23. Publicación de las evaluaciones anuales y "
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 47/2003, de 26 de n"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title8",
+      "art-56",
+      "Artículo 56. Ayudas directas a las entidades gestoras d"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-81",
+      "Artículo 81. Subvenciones de concesión directa para ent"
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title3",
+      "art-20",
+      "Artículo 20. Resolución registral."
     ]
   ],
   "nombrar": [
@@ -28869,6 +29271,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-2",
       "Artículo 2. Objetivos y funciones."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-6",
+      "Artículo 6. Solicitud de autorización de comercializaci"
+    ],
+    [
+      "BOE-A-2025-24838",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento para determinar las denominac"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-16",
+      "Artículo 16. Documentación específica del contribuyente"
     ]
   ],
   "nominativamente": [
@@ -30293,6 +30713,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "articulo-sesenta-y-dos",
       "Artículo sesenta y dos."
+    ],
+    [
+      "BOE-A-1974-289",
+      "title1",
+      "art-15",
+      "Articulo 15. Igualdad de trato y no discriminación."
     ]
   ],
   "nominativas": [
@@ -31625,6 +32051,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-56",
       "Artículo 56."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title5",
+      "art-32",
+      "Artículo 32. Condiciones generales de los proyectos."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title7",
+      "art-40",
+      "Artículo 40. Inspecciones o controles."
     ]
   ],
   "novecientos": [
@@ -31801,6 +32239,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "articulo-dieciseis",
       "Artículo dieciséis."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "notariales": [
@@ -35061,6 +35505,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-61",
       "Artículo 61. Reconocimiento del derecho."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-69",
+      "Artículo 69. Procedimiento de compensación y abono de c"
     ]
   ],
   "nominativos": [
@@ -35571,6 +36021,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "articulo-sesenta-y-ocho",
       "Artículo sesenta y ocho"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title9",
+      "art-82",
+      "Artículo 82. Notificación y medidas a adoptar en caso d"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-208",
+      "Artículo 208."
     ]
   ],
   "normalizados": [
@@ -36035,6 +36497,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-7",
       "Artículo 7. Acceso al banco de datos."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-6",
+      "Artículo 6. Solicitud de autorización de comercializaci"
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title6",
+      "art-17",
+      "Artículo 17. La evaluación formativa."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "normalizadas": [
@@ -36595,6 +37075,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2002-4099",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "novar": [
@@ -37273,6 +37759,396 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "articulo-sesenta-y-cuatro",
       "Artículo sesenta y cuatro"
+    ],
+    [
+      "BOE-A-2015-5854",
+      "title1",
+      "art-4",
+      "Artículo 4. Identificación de tráfico no permitido y tr"
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title3",
+      "art-26",
+      "Artículo 26. Modificación de la Ley 58/2003, de 17 de d"
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title4",
+      "art-16",
+      "Artículo 16. Autoridad notificante."
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title4",
+      "art-17",
+      "Artículo 17. Obligación de información de las autoridad"
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title4",
+      "art-18",
+      "Artículo 18. Requisitos relativos a los organismos noti"
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title4",
+      "art-19",
+      "Artículo 19. Solicitud de notificación."
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title4",
+      "art-20",
+      "Artículo 20. Procedimiento de notificación."
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title4",
+      "art-22",
+      "Artículo 22. Cuestionamiento de la competencia de organ"
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title4",
+      "art-23",
+      "Artículo 23. Obligaciones operativas de los organismos "
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title4",
+      "art-24",
+      "Artículo 24. Obligación de información de los organismo"
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title4",
+      "art-26",
+      "Artículo 26. Coordinación de los organismos notificados"
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title6",
+      "art-32",
+      "Artículo 32. Priorización de la evaluación de la confor"
+    ],
+    [
+      "BOE-A-2002-4099",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-4099",
+      "title1",
+      "art-14",
+      "Artículo 14. Organismos notificados. Autorización."
+    ],
+    [
+      "BOE-A-2002-4099",
+      "title1",
+      "art-15",
+      "Artículo 15. Organismos notificados. Notificación y pub"
+    ],
+    [
+      "BOE-A-2002-4099",
+      "title1",
+      "art-16",
+      "Artículo 16. Organismos notificados. Control de las act"
+    ],
+    [
+      "BOE-A-2002-4099",
+      "title1",
+      "art-18",
+      "Artículo 18. Motivación y notificación de actos y dispo"
+    ],
+    [
+      "BOE-A-2002-4099",
+      "title2",
+      "art-20",
+      "Artículo 20. Priorización de la evaluación de la confor"
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title3",
+      "art-15",
+      "Artículo 15. Aprobación europea de materiales."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title4",
+      "art-18",
+      "Artículo 18. Organismos y entidades independientes obje"
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title4",
+      "art-21",
+      "Artículo 21. Requisitos de los organismos de control no"
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title4",
+      "art-22",
+      "Artículo 22. Filiales y subcontratación."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title4",
+      "art-24",
+      "Artículo 24. Notificación a la Comisión Europea y demás"
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title4",
+      "art-26",
+      "Artículo 26. Obligaciones de los organismos de control "
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title4",
+      "art-27",
+      "Artículo 27. Reclamación frente a las decisiones de los"
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title4",
+      "art-28",
+      "Artículo 28. Obligación de información de los organismo"
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title4",
+      "art-29",
+      "Artículo 29. Coordinación de los organismos de control "
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title7",
+      "art-37",
+      "Artículo 37. Priorización de la evaluación de la confor"
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title4",
+      "art-20",
+      "Artículo 20. Notificación."
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title4",
+      "art-22",
+      "Artículo 22. Organismos de control notificados."
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title4",
+      "art-23",
+      "Artículo 23. Filiales y subcontratación de organismos d"
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title4",
+      "art-25",
+      "Artículo 25. Procedimiento de notificación."
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title4",
+      "art-27",
+      "Artículo 27. Obligaciones operativas de los organismos "
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title4",
+      "art-28",
+      "Artículo 28. Reclamaciones frente a las decisiones de l"
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title4",
+      "art-29",
+      "Artículo 29. Obligación de información de los organismo"
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title4",
+      "art-17",
+      "Artículo 17. Notificación."
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title4",
+      "art-20",
+      "Artículo 20. Requisitos relativos a los organismos de c"
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title4",
+      "art-21",
+      "Artículo 21. Filiales y subcontratación de los organism"
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title4",
+      "art-23",
+      "Artículo 23. Notificación a la Comisión Europea y a los"
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title4",
+      "art-25",
+      "Artículo 25. Obligaciones operativas de los organismos "
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title4",
+      "art-26",
+      "Artículo 26. Reclamación frente a las decisiones de los"
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title4",
+      "art-27",
+      "Artículo 27. Obligación de información de los organismo"
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title4",
+      "art-28",
+      "Artículo 28. Coordinación de los organismos notificados"
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title7",
+      "art-36",
+      "Artículo 36. Priorización de la evaluación de la confor"
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title4",
+      "art-17",
+      "Artículo 17. Notificación."
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title4",
+      "art-20",
+      "Artículo 20. Requisitos relativos a los organismos de c"
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title4",
+      "art-21",
+      "Artículo 21. Filiales y subcontratación de organismos n"
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title4",
+      "art-23",
+      "Artículo 23. Notificación a la Comisión Europea a y los"
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title4",
+      "art-25",
+      "Artículo 25. Obligaciones operativas de los organismos "
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title4",
+      "art-27",
+      "Artículo 27. Obligación de información de los organismo"
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title4",
+      "art-28",
+      "Artículo 28. Coordinación de los organismos notificados"
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title7",
+      "art-36",
+      "Artículo 36. Priorización de la evaluación de la confor"
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title4",
+      "art-20",
+      "Artículo 20. Notificación."
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title4",
+      "art-21",
+      "Artículo 21. Autoridad notificante."
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title4",
+      "art-22",
+      "Artículo 22. Obligación de información de la autoridad "
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title4",
+      "art-23",
+      "Artículo 23. Organismos de control notificados."
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title4",
+      "art-24",
+      "Artículo 24. Filiales y subcontratación de organismos n"
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title4",
+      "art-26",
+      "Artículo 26. Procedimiento de notificación."
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title4",
+      "art-28",
+      "Artículo 28. Obligaciones operativas de los organismos "
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title4",
+      "art-29",
+      "Artículo 29. Reclamaciones contra las decisiones de los"
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title4",
+      "art-30",
+      "Artículo 30. Obligación de información de los organismo"
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title4",
+      "art-31",
+      "Artículo 31. Coordinación de los organismos notificados"
     ]
   ],
   "notifiquen": [
@@ -37383,6 +38259,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-65",
       "Artículo 65. Inscripción y modificación de los datos."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title6",
+      "art-63-bis",
+      "Artículo 63 bis. Agrupación de modificaciones."
     ]
   ],
   "norte": [
@@ -38295,6 +39177,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "articulo-diecinueve",
       "Artículo diecinueve."
+    ],
+    [
+      "BOE-A-2016-7337",
+      "title2",
+      "art-16",
+      "Artículo 16. Obtención del título."
+    ],
+    [
+      "BOE-A-2002-4099",
+      "title1",
+      "art-10",
+      "Artículo 10. Marcado."
     ]
   ],
   "nominativo": [
@@ -38835,6 +39729,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "articulo-noveno",
       "Artículo noveno."
+    ],
+    [
+      "BOE-A-1974-289",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1981-12774",
+      "title2",
+      "articulo-noveno",
+      "Artículo noveno."
     ]
   ],
   "nonies": [
@@ -39033,6 +39939,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-17",
       "Artículo 17. Actualización y revisión de las evaluacion"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-105",
+      "Artículo 105."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title4",
+      "art-191",
+      "Artículo 191."
     ]
   ],
   "notorias": [
@@ -39103,6 +40021,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-15",
       "Artículo 15. Obligaciones del retenedor y del obligado "
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-68",
+      "Artículo 68. Obligaciones del retenedor y del obligado "
     ]
   ],
   "notoria": [
@@ -39321,6 +40245,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-7",
       "Artículo 7. Acceso al banco de datos."
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title6",
+      "art-22",
+      "Artículo 22. Supuestos de evaluaciones anuales negativa"
+    ],
+    [
+      "BOE-A-1974-289",
+      "title1",
+      "art-8",
+      "Articulo 8."
     ]
   ],
   "nombrarse": [
@@ -40041,6 +40977,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-6",
       "Artículo 6. Dirección General de Coordinación y Estudio"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-112",
+      "Artículo 112."
+    ],
+    [
+      "BOE-A-1981-12774",
+      "title4",
+      "articulo-treinta-y-seis",
+      "Artículo treinta y seis."
     ]
   ],
   "nombro": [
@@ -40609,6 +41557,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title3",
+      "art-12",
+      "Artículo 12. La Secretaría General de la Mutualidad."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-13",
+      "Artículo 13. La Dirección General."
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-15",
+      "Artículo 15. La Secretaría General."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-13",
+      "Artículo 13. Información y documentación sobre entidade"
     ]
   ],
   "nombrarlos": [
@@ -40783,6 +41755,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-quince",
       "Artículo quince"
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title3",
+      "art-14",
+      "Artículo 14. El Delegado o la Delegada Provincial."
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title3",
+      "art-15",
+      "Artículo 15. Composición."
     ]
   ],
   "nominas": [
@@ -41015,6 +41999,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title3",
+      "art-8",
+      "Artículo 8. Reglas adicionales sobre composición y func"
+    ],
+    [
+      "BOE-A-1981-12774",
+      "title3",
+      "articulo-veintinueve",
+      "Artículo veintinueve."
     ]
   ],
   "nomenclator": [
@@ -41653,6 +42649,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-61",
       "Artículo 61. Normas aplicables a las comunicaciones."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-80",
+      "Artículo 80. Objeto y normas generales."
     ]
   ],
   "notifica": [
@@ -41909,6 +42911,102 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-40",
       "Artículo 40. Notificación de inclusión."
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title4",
+      "art-16",
+      "Artículo 16. Autoridad notificante."
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title4",
+      "art-18",
+      "Artículo 18. Requisitos relativos a los organismos noti"
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title4",
+      "art-23",
+      "Artículo 23. Obligaciones operativas de los organismos "
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de los distribuidores."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title4",
+      "art-19",
+      "Artículo 19. Autoridad notificante."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title4",
+      "art-20",
+      "Artículo 20. Obligación de información de la autoridad "
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title4",
+      "art-21",
+      "Artículo 21. Autoridad notificante."
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title4",
+      "art-23",
+      "Artículo 23. Filiales y subcontratación de organismos d"
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title4",
+      "art-24",
+      "Artículo 24. Solicitud de notificación."
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title4",
+      "art-18",
+      "Artículo 18. Autoridades notificantes."
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title4",
+      "art-18",
+      "Artículo 18. Autoridad notificante."
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title4",
+      "art-21",
+      "Artículo 21. Autoridad notificante."
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title4",
+      "art-22",
+      "Artículo 22. Obligación de información de la autoridad "
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title4",
+      "art-24",
+      "Artículo 24. Filiales y subcontratación de organismos n"
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title4",
+      "art-25",
+      "Artículo 25. Solicitud de notificación."
     ]
   ],
   "noalcanzara": [
@@ -42759,6 +43857,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-366",
       "Artículo 366. Documentos a depositar."
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos de los documentos presentados p"
     ]
   ],
   "notificase": [
@@ -43025,6 +44129,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-51",
+      "Artículo 51. Criterios que deben de cumplir los medicam"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-52",
+      "Artículo 52. Procedimiento de registro simplificado par"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-53",
+      "Artículo 53. Causas de denegación."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title7",
+      "art-68",
+      "Artículo 68. Causas de suspensión y revocación."
     ]
   ],
   "nociva": [
@@ -43331,6 +44459,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-57",
       "Artículo 57. Tasas y tributos parafiscales."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-24",
+      "Artículo 24. Condiciones de prescripción y dispensación"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title4",
+      "art-190",
+      "Artículo 190."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "novedosas": [
@@ -43807,6 +44965,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-55",
       "Artículo 55. Comunicaciones transfronterizas."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title9",
+      "art-84",
+      "Artículo 84. Establecimiento del Nodo SNSFarma y su int"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title9",
+      "art-85",
+      "Artículo 85. Funcionamiento del Nodo SNSFarma."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title9",
+      "art-86",
+      "Artículo 86. Gestión del Nodo SNSFarma."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title9",
+      "art-87",
+      "Artículo 87. Funciones de seguimiento del Nodo SNSFarma"
     ]
   ],
   "notificare": [
@@ -44089,6 +45271,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-10",
       "Artículo 10. Ejecución del proyecto técnico."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-46",
+      "Artículo 46. Aportaciones obligatorias."
     ]
   ],
   "no2": [
@@ -44569,6 +45757,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-36",
       "Artículo 36. Intercambio de experiencia."
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title4",
+      "art-17",
+      "Artículo 17. Obligación de información de las autoridad"
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title4",
+      "art-18",
+      "Artículo 18. Autoridades notificantes."
+    ],
+    [
+      "BOE-A-2016-2827",
+      "title4",
+      "art-19",
+      "Artículo 19. Obligación de información de las autoridad"
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title4",
+      "art-19",
+      "Artículo 19. Obligación de información de las autoridad"
     ]
   ],
   "noah": [
@@ -44703,6 +45915,14 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-23",
       "Artículo 23."
+    ]
+  ],
+  "nosemosis": [
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ]
 };

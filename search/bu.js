@@ -3375,6 +3375,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-23",
       "Artículo 23. Creación del Banco Estatal de ADN de Vícti"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title2",
+      "art-11",
+      "Artículo 11. Objetivo."
     ]
   ],
   "buenas": [
@@ -5487,6 +5493,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-156",
       "Artículo 156. Gerencia."
+    ],
+    [
+      "BOE-A-2004-21914",
+      "title3",
+      "art-13",
+      "Artículo 13. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2017-15367",
+      "title4",
+      "art-8",
+      "Artículo 8. Documentos de evaluación."
     ]
   ],
   "bulto": [
@@ -7333,6 +7351,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-4",
       "Artículo 4. Dirección General de Agenda Urbana y Arquit"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title2",
+      "art-108",
+      "Artículo 108. Fomento del cooperativismo."
     ]
   ],
   "bucodental": [
@@ -7967,6 +7991,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title8",
       "art-172-ter",
       "Artículo 172 ter."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-80",
+      "Artículo 80."
     ]
   ],
   "buzon": [
@@ -8017,6 +8047,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title6",
       "art-51",
       "Artículo 51. Habilitación al Real Patronato sobre Disca"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-80",
+      "Artículo 80. Subvención para financiar prestaciones bás"
     ]
   ],
   "bunol": [
@@ -8025,6 +8061,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title6",
       "art-51",
       "Artículo 51. Habilitación al Real Patronato sobre Disca"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-80",
+      "Artículo 80. Subvención para financiar prestaciones bás"
     ]
   ],
   "bunkers": [

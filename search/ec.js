@@ -6743,6 +6743,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title6",
       "art-45",
       "Artículo 45. Admisión de estudiantes con estudios unive"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title9",
+      "art-67",
+      "Artículo 67. Medidas en materia de enseñanzas artística"
     ]
   ],
   "ecologia": [
@@ -9243,6 +9249,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-78",
       "Artículo 78. Objeto, ámbito de aplicación y dotación.."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-99",
+      "Artículo 99. Objeto y ámbito."
     ]
   ],
   "economizando": [
@@ -10093,6 +10105,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-24",
       "Artículo 24. Conocimiento y difusión del ecosistema esp"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title2",
+      "art-12",
+      "Artículo 12. Instrumentos."
     ]
   ],
   "ecr": [
@@ -10887,6 +10905,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-32",
       "Artículo 32. Tramitación."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title7",
+      "art-43",
+      "Artículo 43. Órganos habilitados."
     ]
   ],
   "ecoturisticas": [
@@ -11295,6 +11319,28 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title6",
       "articulo-cuarenta-y-ocho",
       "Artículo cuarenta y ocho."
+    ]
+  ],
+  "ectima": [
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-326",
+      "Artículo 326."
+    ]
+  ],
+  "eclosion": [
+    [
+      "BOE-A-2013-1337",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

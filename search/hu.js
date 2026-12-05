@@ -3831,6 +3831,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-65",
       "Artículo 65."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-264",
+      "Artículo 264."
     ]
   ],
   "hundimiento": [
@@ -8463,6 +8469,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-164",
+      "Artículo 164."
     ]
   ],
   "humeral": [
@@ -9461,6 +9473,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-34",
       "Artículo 34. Residencia de apátridas, indocumentados y "
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title1",
+      "art-3",
+      "Artículo 3. Naturaleza y Régimen Jurídico de la Obra Pí"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title5",
+      "art-34",
+      "Artículo 34. Evaluación de proyectos."
     ]
   ],
   "huelgas": [
@@ -9517,6 +9541,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-5",
       "Artículo 5.º"
+    ],
+    [
+      "BOE-A-1981-12774",
+      "title3",
+      "articulo-veintitres",
+      "Artículo veintitrés."
     ]
   ],
   "humanitarias": [
@@ -9699,6 +9729,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-17",
       "Artículo 17. Estructura orgánica del INVIED O.A."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title4",
+      "art-30",
+      "Artículo 30. Medidas para facilitar el apoyo logístico "
+    ],
+    [
+      "BOE-A-2007-22437",
+      "title2",
+      "art-5",
+      "Artículo 5. Exención de autorización."
     ]
   ],
   "huevos": [
@@ -9875,6 +9917,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-9",
       "Artículo 9. Requisitos adicionales en materia de trazab"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title1",
+      "art-1",
+      "Artículo 1. Tipo impositivo aplicable temporalmente del"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-92",
+      "Artículo 92."
     ]
   ],
   "humanidades": [
@@ -10163,6 +10217,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-7",
       "Artículo 7. Denegación de las solicitudes de autorizaci"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title5",
+      "art-25",
+      "Artículo 25. Condiciones generales de los procedimiento"
     ]
   ],
   "humanidad": [
@@ -10355,6 +10415,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "articulo-doce",
       "Artículo doce."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-106",
+      "Artículo 106."
     ]
   ],
   "humedales": [
@@ -10785,6 +10851,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-61",
       "Artículo 61. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title3",
+      "art-30",
+      "Artículo 30. Autorización de la información contenida e"
     ]
   ],
   "humanizacion": [
@@ -10879,6 +10951,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-165",
       "Artículo 165. Dedicación."
+    ],
+    [
+      "BOE-A-2016-7337",
+      "title1",
+      "art-4",
+      "Artículo 4. Pruebas, unidades de evaluación y tipos de "
     ]
   ],
   "humanistica": [
@@ -11337,6 +11415,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-4",
       "Artículo 4. Dirección General de Derechos Culturales."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-80",
+      "Artículo 80. Subvención para financiar prestaciones bás"
     ]
   ],
   "huertos": [
@@ -11531,6 +11615,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title20",
       "art-583",
       "Artículo 583."
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title1",
+      "art-6",
+      "Artículo 6. Edificios o construcciones en los que se in"
     ]
   ],
   "hungria": [
@@ -11693,6 +11783,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-50",
       "Artículo 50. Requisitos para la modificación de retribu"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-106",
+      "Artículo 106."
     ]
   ],
   "huella": [
@@ -12437,6 +12533,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title9",
       "art-32",
       "Artículo 32. Rotulación y etiquetado."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "humanisticas": [
@@ -12467,6 +12569,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-129",
       "Artículo 129. Obligación de auxilio."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-82",
+      "Artículo 82. Subvenciones de concesión directa a las en"
     ]
   ],
   "hurtada": [

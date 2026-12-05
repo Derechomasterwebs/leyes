@@ -169,6 +169,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-120",
       "Artículo 120. Modificación de la Ley 22/1988, de 28 de "
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "ilicitas": [
@@ -297,6 +303,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-23",
       "Artículo 23. Resolución de contratos."
+    ],
+    [
+      "BOE-A-2007-22437",
+      "title2",
+      "art-14",
+      "Artículo 14. Funciones."
     ]
   ],
   "ilegal": [
@@ -1535,6 +1547,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "articulo-quince",
       "Artículo quince."
+    ],
+    [
+      "BOE-A-2007-22437",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad de la Ley."
     ]
   ],
   "ilegalidad": [
@@ -1669,6 +1687,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title7",
       "art-114",
       "Artículo 114. Supuestos de invalidez."
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title4",
+      "art-32",
+      "Artículo 32. Calificación previa."
     ]
   ],
   "ilimitada": [
@@ -1707,6 +1731,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-66",
       "Artículo 66. Criterios de adjudicación del contrato."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-27",
+      "Artículo 27. Plazo de validez y renovación de la autori"
     ]
   ],
   "ilegalidades": [
@@ -1977,6 +2007,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-4",
       "Artículo 4. Dirección General de la Guardia Civil."
+    ],
+    [
+      "BOE-A-2007-22437",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ilustrisima": [
@@ -3201,6 +3237,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-24",
+      "Artículo 24. Condiciones de prescripción y dispensación"
     ]
   ],
   "ilegitimamente": [
@@ -3227,6 +3269,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-31",
+      "Artículo 31. Impugnación de acuerdos de la Asamblea Gen"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-37",
+      "Artículo 37. Impugnación de los acuerdos del Consejo Re"
     ]
   ],
   "ilicitud": [
@@ -3513,6 +3567,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-229",
       "Artículo 229. Participación en la fusión de sociedades "
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio",
+      "Artículo primero. Modificación del Código de Comercio."
     ]
   ],
   "iliquidez": [

@@ -3069,6 +3069,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "articulo-treinta-y-cuatro",
       "Artículo treinta y cuatro."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title6",
+      "art-63-bis",
+      "Artículo 63 bis. Agrupación de modificaciones."
     ]
   ],
   "agente": [
@@ -8673,6 +8679,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-14",
       "Artículo 14. Organización y ejecución de la formación."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del Texto Refundido de l"
     ]
   ],
   "agroalimentaria": [
@@ -9077,6 +9089,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-21",
       "Artículo 21. El Consejo Consultivo. Composición."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title7",
+      "art-44",
+      "Artículo 44. Comité español para la protección de anima"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title4",
+      "art-30",
+      "Artículo 30. Medidas para facilitar el apoyo logístico "
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-93",
+      "Artículo 93. Objeto y ámbito."
     ]
   ],
   "agropecuaria": [
@@ -10231,6 +10261,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-octavo-funciones-de-la-comision-general",
       "Artículo octavo. Funciones de la Comisión General."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-93",
+      "Artículo 93. Objeto y ámbito."
     ]
   ],
   "agrarias": [
@@ -11357,6 +11393,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-6",
       "Artículo 6. El Consejo Asesor."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title4",
+      "art-28",
+      "Artículo 28. Subvenciones destinadas a la obtención de "
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-6",
+      "Artículo 6. Clases de cooperativas."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-17",
+      "Artículo 17. Baja del socio."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-93",
+      "Artículo 93. Objeto y ámbito."
     ]
   ],
   "agricola": [
@@ -12557,6 +12617,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-1974-289",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title4",
+      "art-26",
+      "Artículo 26. Régimen de tesorería y créditos."
     ]
   ],
   "agrupen": [
@@ -12835,6 +12907,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-18",
       "Artículo 18. Imposición de obligaciones."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title3",
+      "art-9",
+      "Artículo 9. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title3",
+      "art-119",
+      "Artículo 119. Federaciones y confederaciones de coopera"
     ]
   ],
   "agoten": [
@@ -12957,6 +13047,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title5",
+      "art-29",
+      "Artículo 29. Recursos y régimen jurisdiccional."
     ]
   ],
   "agrupaciones": [
@@ -13999,6 +14095,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-311",
       "Artículo 311. Constancia de la suscripción."
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title5",
+      "art-29",
+      "Artículo 29. Recursos y régimen jurisdiccional."
     ]
   ],
   "agrupacion": [
@@ -15263,6 +15365,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "articulo-sesenta-y-nueve",
       "Artículo sesenta y nueve"
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-9",
+      "Artículo 9. Plazo de ejecución."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-35",
+      "Artículo 35. Duración, cese y vacantes."
     ]
   ],
   "agota": [
@@ -15511,6 +15625,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title10",
       "art-212",
       "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2025-24838",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento para determinar las denominac"
     ]
   ],
   "agrupadas": [
@@ -15729,6 +15849,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-31",
       "Artículo 31. Agrupaciones de empresarios."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-80",
+      "Artículo 80. Subvención para financiar prestaciones bás"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-78",
+      "Artículo 78. Grupo cooperativo."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del Texto Refundido de l"
     ]
   ],
   "agregada": [
@@ -16319,6 +16457,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-19",
       "Artículo 19. Consultas científicas."
+    ],
+    [
+      "BOE-A-1974-289",
+      "title1",
+      "art-11",
+      "Articulo 11. Memoria Anual."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-14",
+      "Artículo 14. Información país por país."
     ]
   ],
   "agrupando": [
@@ -16647,6 +16797,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title10",
       "art-212",
       "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-9",
+      "Artículo 9. Cobertura del riesgo de crédito."
     ]
   ],
   "agravamiento": [
@@ -16715,6 +16877,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-96",
       "Artículo 96. Declaración y revisión de la gran invalide"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title4",
+      "art-27",
+      "Artículo 27. Línea de ayudas DANA/ICO-MAPA-SAECA destin"
     ]
   ],
   "agrupados": [
@@ -17161,6 +17329,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-36",
       "Artículo 36. Disposiciones comunes a los concursos y la"
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio",
+      "Artículo primero. Modificación del Código de Comercio."
     ]
   ],
   "agiles": [
@@ -18913,6 +19087,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-9",
       "Artículo 9. Cálculo de la renta familiar."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title3",
+      "art-8",
+      "Artículo 8. Reglas adicionales sobre composición y func"
     ]
   ],
   "agropecuarios": [
@@ -19011,6 +19197,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-326-bis",
       "Artículo 326 bis. Valoración de daños al dominio públic"
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title2",
+      "art-5",
+      "Artículo 5. Finalidad de los procedimientos."
     ]
   ],
   "agraria": [
@@ -20813,6 +21005,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title43",
       "art-1968",
       "Artículo 1968."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-74",
+      "Artículo 74. Balance final."
     ]
   ],
   "agresor": [
@@ -20889,6 +21087,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-62-ter",
       "Artículo 62 ter. Deberes de los extranjeros internados."
+    ],
+    [
+      "BOE-A-1981-12774",
+      "title3",
+      "articulo-veintidos",
+      "Artículo veintidós."
     ]
   ],
   "agotaren": [
@@ -21019,6 +21223,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-8",
       "Artículo 8. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title3",
+      "art-18",
+      "Artículo 18. Ampliación de plazos para ejecutar inversi"
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-10",
+      "Artículo 10. Procedimiento de concesión del Bono Cultur"
     ]
   ],
   "agresion": [
@@ -21181,6 +21397,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "articulo-setenta",
       "Artículo setenta"
+    ],
+    [
+      "BOE-A-1974-289",
+      "title1",
+      "art-8",
+      "Articulo 8."
     ]
   ],
   "agregarla": [
@@ -21613,6 +21835,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-55",
       "Artículo 55."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title5",
+      "art-39",
+      "Artículo 39. Medidas en materia de suelo."
     ]
   ],
   "agregaciones": [
@@ -22231,6 +22459,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-51",
       "Artículo 51. Tramitación de solicitudes."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-126",
+      "Artículo 126."
+    ],
+    [
+      "BOE-A-2015-5854",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de tráfico irregular con fines fra"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-87",
+      "Artículo 87. Cuestiones contenciosas."
     ]
   ],
   "agrarios": [
@@ -23291,6 +23537,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-13",
       "Artículo 13. Presidencia."
+    ],
+    [
+      "BOE-A-2015-5854",
+      "title1",
+      "art-4",
+      "Artículo 4. Identificación de tráfico no permitido y tr"
+    ],
+    [
+      "BOE-A-2015-5854",
+      "title1",
+      "art-6",
+      "Artículo 6. Actuaciones ante el tráfico no permitido qu"
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title9",
+      "art-33",
+      "Artículo 33. Actos que agotan la vía administrativa."
     ]
   ],
   "agruparan": [
@@ -23499,6 +23763,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-196",
       "Artículo 196. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-1995-19848",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de los Equipos de Valoración de I"
+    ],
+    [
+      "BOE-A-1995-19848",
+      "title1",
+      "art-6",
+      "Artículo 6. Resolución del procedimiento."
     ]
   ],
   "agotar": [
@@ -23627,6 +23903,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title4",
+      "art-32",
+      "Artículo 32. Obligaciones de la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title3",
+      "art-15",
+      "Artículo 15. Composición."
     ]
   ],
   "agricultora": [
@@ -24127,6 +24415,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-81",
       "Artículo 81. Política de modificación de modelos intern"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title9",
+      "art-81",
+      "Artículo 81. Otros casos de operaciones de los disposit"
     ]
   ],
   "agraviada": [
@@ -24633,6 +24927,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-14",
       "Artículo 14. Solicitud y reconocimiento de paraje calif"
+    ],
+    [
+      "BOE-A-2010-9994",
+      "title6",
+      "art-13",
+      "Artículo 13. Infracciones y sanciones."
     ]
   ],
   "agronomico": [
@@ -24855,6 +25155,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-210",
       "Artículo 210. Centros asociados de formación profesiona"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-78",
+      "Artículo 78. Línea integral de subvenciones para financ"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-80",
+      "Artículo 80. Subvención para financiar prestaciones bás"
     ]
   ],
   "agregadurias": [
@@ -25411,6 +25723,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-234",
       "Artículo 234."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "agotando": [
@@ -25463,6 +25781,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-140",
       "Artículo 140. Tramitación. Impugnación de altas médicas"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title5",
+      "art-38",
+      "Artículo 38. Incumplimientos y reintegro de las subvenc"
     ]
   ],
   "agotase": [
@@ -25471,6 +25795,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "articulo-sesenta-y-siete",
       "Artículo sesenta y siete."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title5",
+      "art-31",
+      "Artículo 31. Subvención destinada a la adquisición de v"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title5",
+      "art-34",
+      "Artículo 34. Obligaciones de SEPES y régimen de justifi"
     ]
   ],
   "agruparlos": [
@@ -26069,6 +26405,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-4",
       "Artículo 4. Condiciones generales de almacenamiento de "
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title3",
+      "art-13",
+      "Artículo 13. Clasificación de los equipos a presión."
     ]
   ],
   "agroclimatologicas": [
@@ -26085,6 +26427,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title11",
       "art-58",
       "Artículo 58. Cuantías."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-268",
+      "Artículo 268."
     ]
   ],
   "agravados": [
@@ -26189,6 +26555,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-11",
       "Artículo 11. Ayuda extraordinaria para incrementar la s"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title4",
+      "art-24",
+      "Artículo 24. Ayuda extraordinaria para compensar la pér"
     ]
   ],
   "agregarse": [
@@ -26821,6 +27193,42 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "articulo-cuarenta-y-seis",
       "Artículo cuarenta y seis"
+    ]
+  ],
+  "aguadas": [
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-15",
+      "Artículo 15."
+    ]
+  ],
+  "agalaxia": [
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-124",
+      "Artículo 124."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-133",
+      "Artículo 133."
+    ]
+  ],
+  "aguja": [
+    [
+      "BOE-A-2013-1337",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

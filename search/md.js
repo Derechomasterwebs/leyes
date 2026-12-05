@@ -64,5 +64,13 @@ window.BOE_SEARCH_SHARDS["md"] = {
       "art-25",
       "Artículo 25. Ayuda extraordinaria y temporal para sufra"
     ]
+  ],
+  "mdt": [
+    [
+      "BOE-A-2024-23422",
+      "title11",
+      "art-75",
+      "Artículo 75. Medidas de apoyo del Instituto Geográfico "
+    ]
   ]
 };

@@ -6099,6 +6099,36 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-19",
       "Artículo 19. Viviendas militares."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-82",
+      "Artículo 82."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-163",
+      "Artículo 163."
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title3",
+      "art-11",
+      "Artículo 11. El director o la directora del Organismo A"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-99",
+      "Artículo 99. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title3",
+      "art-12",
+      "Artículo 12. Presunción de conformidad de los productos"
     ]
   ],
   "utilizaran": [
@@ -7983,6 +8013,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-201",
       "Artículo 201. Constitución de la Comunidad de usuarios."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title4",
+      "art-195",
+      "Artículo 195."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-250",
+      "Artículo 250."
     ]
   ],
   "utilizan": [
@@ -8459,6 +8501,30 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title5",
+      "art-31",
+      "Artículo 31. Tipos de proyectos."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-16",
+      "Artículo 16. Documentación específica del contribuyente"
     ]
   ],
   "utilicen": [
@@ -10289,6 +10355,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-43",
       "Artículo 43. Registro de régimen retributivo específico"
+    ],
+    [
+      "BOE-A-2002-3019",
+      "title4",
+      "art-27",
+      "Artículo 27. Legalización de libros societarios."
     ]
   ],
   "utilizada": [
@@ -11277,6 +11349,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-10",
       "Artículo 10. Cálculo de los daños y perjuicios."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos adicionales para perros, gatos "
     ]
   ],
   "utilizadas": [
@@ -14323,6 +14401,48 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-106",
       "Artículo 106. Embargo de empresa."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-169",
+      "Artículo 169."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-174",
+      "Artículo 174."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-236",
+      "Artículo 236."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-251",
+      "Artículo 251."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-253",
+      "Artículo 253."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-257",
+      "Artículo 257."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-258",
+      "Artículo 258."
     ]
   ],
   "utilizo": [
@@ -14349,6 +14469,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-150",
       "Artículo 150."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title11",
+      "art-76",
+      "Artículo 76. Ayudas destinadas a paliar daños materiale"
     ]
   ],
   "utilizarlos": [
@@ -14477,6 +14603,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-98",
       "Artículo 98."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "utiliza": [
@@ -14887,6 +15019,42 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-18731",
+      "title4",
+      "art-17",
+      "Artículo 17. Simplificación de procedimientos."
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-9994",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title4",
+      "art-53",
+      "Artículo 53. Procedimiento de solicitud del régimen."
     ]
   ],
   "utilizandolas": [
@@ -15533,6 +15701,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-80",
+      "Artículo 80. Subvención para financiar prestaciones bás"
     ]
   ],
   "utilizaria": [

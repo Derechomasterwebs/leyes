@@ -2645,6 +2645,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-197",
       "Artículo 197."
+    ],
+    [
+      "BOE-A-2015-5854",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de tráfico irregular con fines fra"
     ]
   ],
   "gestionadas": [
@@ -3373,6 +3379,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-186",
       "Artículo 186."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title3",
+      "art-19",
+      "Artículo 19. Régimen especial de aplicación del artícul"
     ]
   ],
   "gestionados": [
@@ -5491,6 +5503,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-28-bis",
       "Artículo 28 bis. Borrador de declaración."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "gestores": [
@@ -8149,6 +8167,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-14",
       "Artículo 14. Principios generales aplicables a la selec"
+    ],
+    [
+      "BOE-A-2017-15367",
+      "title2",
+      "art-4",
+      "Artículo 4. Enseñanzas y certificación de nivel Básico."
+    ],
+    [
+      "BOE-A-2017-15367",
+      "title3",
+      "art-7",
+      "Artículo 7. Certificación de los niveles Intermedio y A"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-82",
+      "Artículo 82. Subvenciones de concesión directa a las en"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-68",
+      "Artículo 68. Obligaciones del retenedor y del obligado "
     ]
   ],
   "gestionara": [
@@ -8601,6 +8643,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-70",
       "Artículo 70."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title1",
+      "art-8",
+      "Artículo 8. Creación del organismo público ANECA."
     ]
   ],
   "genere": [
@@ -9209,6 +9257,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-202",
       "Artículo 202."
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title3",
+      "art-19",
+      "Artículo 19. Instalaciones fijas."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-63",
+      "Artículo 63. Calificación de los activos financieros y "
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-69",
+      "Artículo 69. Procedimiento de compensación y abono de c"
     ]
   ],
   "gerentes": [
@@ -9289,6 +9355,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "articulo-veintitres",
       "Artículo veintitrés."
+    ],
+    [
+      "BOE-A-2004-21914",
+      "title4",
+      "art-20",
+      "Artículo 20. Régimen del personal."
     ]
   ],
   "geograficos": [
@@ -9597,6 +9669,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-7",
       "Artículo 7. Motivos de persecución."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2009-17431",
+      "title4",
+      "art-7",
+      "Artículo 7. Principios generales."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title5",
+      "art-33",
+      "Artículo 33. Solicitud y autorización de proyectos."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-15",
+      "Artículo 15. Documentación específica del grupo al que "
     ]
   ],
   "generar": [
@@ -14505,6 +14607,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-3",
       "Artículo 3. El Sistema para la evaluación de las tecnol"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title9",
+      "art-62",
+      "Artículo 62. Cómputo del calendario escolar en los cicl"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-39",
+      "Artículo 39. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-69",
+      "Artículo 69. Procedimiento de compensación y abono de c"
     ]
   ],
   "geografico": [
@@ -15493,6 +15613,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "gestionan": [
@@ -15807,6 +15933,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title10",
       "art-212",
       "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title9",
+      "art-85",
+      "Artículo 85. Funcionamiento del Nodo SNSFarma."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-82",
+      "Artículo 82. Subvenciones de concesión directa a las en"
     ]
   ],
   "genitales": [
@@ -17727,6 +17865,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-18",
       "Artículo 18. Determinación de la base imponible."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-85",
+      "Artículo 85. Medidas de concesión de licencias y abono "
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-86",
+      "Artículo 86. Medidas de concesión de licencias y abono "
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-87",
+      "Artículo 87. Medidas de concesión de licencias y abono "
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-69",
+      "Artículo 69. Procedimiento de compensación y abono de c"
     ]
   ],
   "generador": [
@@ -17969,6 +18137,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-115",
       "Artículo 115."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "generalista": [
@@ -18243,6 +18417,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-50",
       "Artículo 50."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title4",
+      "art-55",
+      "Artículo 55. Explotaciones económicas propias de los Pa"
     ]
   ],
   "gestionado": [
@@ -18821,6 +19001,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto y Naturaleza del Fondo para la Inter"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title9",
+      "art-86",
+      "Artículo 86. Gestión del Nodo SNSFarma."
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title4",
+      "art-20",
+      "Artículo 20. Procedimiento de notificación."
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title4",
+      "art-25",
+      "Artículo 25. Procedimiento de notificación."
+    ],
+    [
+      "BOE-A-2016-4953",
+      "title4",
+      "art-26",
+      "Artículo 26. Procedimiento de notificación."
     ]
   ],
   "generan": [
@@ -20841,6 +21045,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-22",
       "Artículo 22. Instrucciones normativas y directrices met"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title5",
+      "art-62",
+      "Artículo 62. Obligaciones del titular de la autorizació"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title3",
+      "art-45",
+      "Artículo 45. Límites de la acumulación de las ayudas al"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-63",
+      "Artículo 63. Calificación de los activos financieros y "
     ]
   ],
   "gestantes": [
@@ -21869,6 +22091,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-16",
       "Artículo 16. La División de Procesos y Servicios Digita"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-19",
+      "Artículo 19. Comprobación de las operaciones vinculadas"
     ]
   ],
   "generos": [
@@ -23159,6 +23387,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Cesión de tributos."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title11",
+      "art-74",
+      "Artículo 74. Medidas de apoyo y cooperación para el res"
     ]
   ],
   "generau": [
@@ -23578,6 +23812,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
     ],
     [
       "BOE-A-2019-2859",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-1337",
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
@@ -25273,6 +25513,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-2",
       "Artículo 2. Objetivos y funciones."
+    ],
+    [
+      "BOE-A-2015-5854",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de tráfico irregular con fines fra"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-68",
+      "Artículo 68. Obligaciones del retenedor y del obligado "
     ]
   ],
   "generadoras": [
@@ -26193,6 +26445,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-8",
       "Artículo 8. Obligaciones de formación."
+    ],
+    [
+      "BOE-A-2016-3539",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "generalmente": [
@@ -26615,6 +26873,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-93",
       "Artículo 93. Delimitación."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title6",
+      "art-63-ter",
+      "Artículo 63 ter. Obligaciones de comunicación de las mo"
+    ],
+    [
+      "BOE-A-2015-5854",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de tráfico irregular con fines fra"
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title2",
+      "art-3",
+      "Artículo 3. Sede."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio",
+      "Artículo primero. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-16",
+      "Artículo 16. Documentación específica del contribuyente"
     ]
   ],
   "gestione": [
@@ -27073,6 +27361,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-17",
       "Artículo 17. Departamento de Publicaciones y Fomento de"
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio",
+      "Artículo primero. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title4",
+      "art-52",
+      "Artículo 52. Ámbito de aplicación: explotación de buque"
     ]
   ],
   "generico": [
@@ -27399,6 +27699,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-general-de-circ",
       "Artículo primero. Modificación del Reglamento General d"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos específicos de la autorización d"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos de la autorización d"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title3",
+      "art-37",
+      "Artículo 37. Omisión de indicaciones terapéuticas."
     ]
   ],
   "geotecnico": [
@@ -27879,6 +28203,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-9",
       "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-46",
+      "Artículo 46. Autorización de medicamentos radiofármacos"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-47",
+      "Artículo 47. Exenciones."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-48",
+      "Artículo 48. Requisitos específicos de la autorización "
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "gerencia": [
@@ -28601,6 +28949,42 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-3",
       "Artículo 3. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title2",
+      "art-14",
+      "Artículo 14. Gestión y funcionamiento del Fondo."
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title2",
+      "art-5",
+      "Artículo 5. Acreditación de unidades docentes."
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title6",
+      "art-21",
+      "Artículo 21. Rotaciones externas, su autorización y eva"
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title1",
+      "art-1",
+      "Artículo 1. Integración del Servicio Militar de Constru"
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title3",
+      "art-27",
+      "Artículo 27. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-32",
+      "Artículo 32. Naturaleza, competencia y representación."
     ]
   ],
   "gerente": [
@@ -29173,6 +29557,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-61",
       "Artículo 61. Reconocimiento del derecho."
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title6",
+      "art-24",
+      "Artículo 24. Procedimiento para la revisión de las eval"
     ]
   ],
   "genericos": [
@@ -29409,6 +29799,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-32",
       "Artículo 32. Viviendas militares no enajenables vincula"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos específicos de la autorización d"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos específicos de la autorización d"
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title4",
+      "art-13",
+      "Artículo 13. Otras figuras docentes."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title5",
+      "art-32",
+      "Artículo 32. Condiciones generales de los proyectos."
     ]
   ],
   "gestacion": [
@@ -29863,6 +30277,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-247",
       "Artículo 247. Centro de Atención al Estudiantado."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title4",
+      "art-53",
+      "Artículo 53. Procedimiento de solicitud del régimen."
     ]
   ],
   "geograficamente": [
@@ -29963,6 +30383,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-55",
       "Artículo 55. Completa recuperación y garantías de no re"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-263",
+      "Artículo 263."
     ]
   ],
   "genocidio": [
@@ -30287,6 +30713,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-49",
       "Artículo 49. Creación de los Cuerpos Técnicos del Minis"
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title7",
+      "art-30",
+      "Artículo 30. Estancias formativas en centros y unidades"
     ]
   ],
   "gestionaran": [
@@ -30617,6 +31049,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "generaria": [
@@ -30637,6 +31075,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-64",
       "Artículo 64."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "gestionando": [
@@ -32075,6 +32519,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-38-1992-de-28-de-dici",
       "Artículo cuarto. Modificación de la Ley 38/1992, de 28 "
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title6",
+      "art-42",
+      "Artículo 42. Ausencias justificadas y Plan Mecuida extr"
     ]
   ],
   "generaron": [
@@ -32511,6 +32961,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-21",
       "Artículo 21. Evaluación de la formación: Impacto y efic"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title2",
+      "art-12",
+      "Artículo 12. Instrumentos."
     ]
   ],
   "germenes": [
@@ -32561,6 +33017,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-26",
       "Artículo 26. Recuento de gérmenes totales en leche crud"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-132",
+      "Artículo 132."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-266",
+      "Artículo 266."
     ]
   ],
   "generase": [
@@ -33235,6 +33703,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-11",
       "Artículo 11. Materias específicas de la modalidad de Ci"
+    ],
+    [
+      "BOE-A-2016-7337",
+      "title2",
+      "art-12",
+      "Artículo 12. Objeto."
     ]
   ],
   "ged": [
@@ -33429,6 +33903,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-193",
       "Artículo 193. Características del aprovechamiento y det"
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "geoquimicos": [
@@ -33821,6 +34301,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title24",
       "art-16-4",
       "Artículo 16. Definición del Registro de Zonas Protegida"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title11",
+      "art-75",
+      "Artículo 75. Medidas de apoyo del Instituto Geográfico "
     ]
   ],
   "geoetiquetadas": [
@@ -33915,6 +34401,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-111",
       "Artículo 111. Sistema de comunicación con los beneficia"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title11",
+      "art-75",
+      "Artículo 75. Medidas de apoyo del Instituto Geográfico "
     ]
   ],
   "georreferenciada": [
@@ -34381,6 +34873,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "articulo-doce",
       "Artículo doce."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-106",
+      "Artículo 106."
     ]
   ],
   "georreferenciados": [
@@ -34961,6 +35459,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-106",
       "Artículo 106. Declaración gráfica de superficies."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title11",
+      "art-75",
+      "Artículo 75. Medidas de apoyo del Instituto Geográfico "
     ]
   ],
   "germinales": [
@@ -34989,6 +35493,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-45",
       "Artículo 45. Régimen de control previo aplicable a los "
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title4",
+      "art-28",
+      "Artículo 28. Objeto."
     ]
   ],
   "gestalgar": [
@@ -34997,6 +35507,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-51",
       "Artículo 51. Habilitación al Real Patronato sobre Disca"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-80",
+      "Artículo 80. Subvención para financiar prestaciones bás"
     ]
   ],
   "gestos": [
@@ -35313,6 +35829,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-7",
       "Artículo 7. Comité Técnico Nacional de Coordinación de "
+    ],
+    [
+      "BOE-A-2023-6967",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
     ]
   ],
   "genica": [
@@ -35627,6 +36149,22 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-undecimo",
       "Artículo undécimo."
+    ]
+  ],
+  "gestio": [
+    [
+      "BOE-A-2024-23422",
+      "title10",
+      "art-72",
+      "Artículo 72. Concesión directa de subvenciones a entida"
+    ]
+  ],
+  "geies": [
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-81",
+      "Artículo 81. Subvenciones de concesión directa para ent"
     ]
   ]
 };

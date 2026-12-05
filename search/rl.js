@@ -114,5 +114,13 @@ window.BOE_SEARCH_SHARDS["rl"] = {
       "art-2",
       "Artículo 2. Nueva tarifa de último recurso de gas natur"
     ]
+  ],
+  "rl1": [
+    [
+      "BOE-A-2024-23422",
+      "title2",
+      "art-3",
+      "Artículo 3. Flexibilización de los contratos de suminis"
+    ]
   ]
 };

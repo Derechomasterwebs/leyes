@@ -501,6 +501,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-6",
       "Artículo 6. El Consejo Asesor."
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title1",
+      "art-1",
+      "Artículo 1. Tipo impositivo aplicable temporalmente del"
     ]
   ],
   "olimpicas": [
@@ -1015,6 +1021,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title6",
       "art-51",
       "Artículo 51. Habilitación al Real Patronato sobre Disca"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-80",
+      "Artículo 80. Subvención para financiar prestaciones bás"
     ]
   ],
   "olografo": [
@@ -1251,6 +1263,14 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-6",
       "Artículo 6. El Consejo Asesor."
+    ]
+  ],
+  "ollas": [
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos técnicos."
     ]
   ]
 };

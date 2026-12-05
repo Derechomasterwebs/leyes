@@ -137,6 +137,24 @@ window.BOE_SEARCH_SHARDS["hf"] = {
       "title1",
       "art-8",
       "Artículo 8. De la Comisión Permanente de Selección."
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title2",
+      "art-14",
+      "Artículo 14. Gestión y funcionamiento del Fondo."
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title2",
+      "art-15",
+      "Artículo 15. Régimen presupuestario, contabilidad y con"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title3",
+      "art-11",
+      "Artículo 11. Reducción en 2024 del rendimiento neto cal"
     ]
   ]
 };

@@ -4847,6 +4847,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-15",
       "Artículo 15. Definición del valor del contrato comercia"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-218",
+      "Artículo 218."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title4",
+      "art-53",
+      "Artículo 53. Procedimiento de solicitud del régimen."
     ]
   ],
   "naviera": [
@@ -10445,6 +10463,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-12",
       "Artículo 12. Nacimiento de la obligación de retener y d"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-65",
+      "Artículo 65. Nacimiento de la obligación de retener y d"
     ]
   ],
   "navidad": [
@@ -10459,6 +10483,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-67",
       "Artículo 67. Hecho imponible y cuantías."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "natividad": [
@@ -10473,6 +10503,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-45",
       "Art. 45."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-83",
+      "Artículo 83. Jornada, descanso semanal, fiestas, vacaci"
     ]
   ],
   "nacidas": [
@@ -10903,6 +10939,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "articulo-noventa-y-tres",
       "Artículo noventa y tres."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-66",
+      "Artículo 66. Derecho de oposición de los acreedores."
     ]
   ],
   "nacion": [
@@ -11643,6 +11685,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "articulo-noventa-y-dos",
       "Artículo noventa y dos"
+    ],
+    [
+      "BOE-A-2004-21914",
+      "title4",
+      "art-21",
+      "Artículo 21. Incompatibilidades."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-102",
+      "Artículo 102."
     ]
   ],
   "natos": [
@@ -12537,6 +12603,36 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "articulo-dieciseis",
       "Artículo dieciséis."
+    ],
+    [
+      "BOE-A-1990-23337",
+      "title2",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1974-289",
+      "title1",
+      "art-9",
+      "Articulo 9."
+    ],
+    [
+      "BOE-A-2007-22437",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-22437",
+      "title2",
+      "art-8",
+      "Artículo 8. Denegación de las solicitudes de autorizaci"
+    ],
+    [
+      "BOE-A-2007-22437",
+      "title3",
+      "art-17",
+      "Artículo 17. Otras medidas de transparencia."
     ]
   ],
   "navarra": [
@@ -13403,6 +13499,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-106",
+      "Artículo 106."
     ]
   ],
   "navarros": [
@@ -13977,6 +14079,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-142",
       "Artículo 142. Definición y mandato."
+    ],
+    [
+      "BOE-A-2016-4443",
+      "title1",
+      "art-4",
+      "Artículo 4. Libre circulación."
     ]
   ],
   "nace": [
@@ -14349,6 +14457,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-8",
       "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-2013-1337",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos adicionales para perros, gatos "
     ]
   ],
   "nave": [
@@ -15499,6 +15613,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-34",
       "Artículo 34. Hecho causante de las pensiones."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-65",
+      "Artículo 65. Nacimiento de la obligación de retener y d"
     ]
   ],
   "name": [
@@ -15571,6 +15691,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-77",
       "Artículo 77. Prórroga de las exenciones en la cotizació"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title5",
+      "art-37",
+      "Artículo 37. Prórroga de las exenciones en la cotizació"
     ]
   ],
   "navarras": [

@@ -1649,6 +1649,30 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title6",
       "art-54",
       "Artículo 54. Adquisición de bienes inmuebles o derechos"
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title4",
+      "art-20",
+      "Artículo 20. Adquisición, administración y disposición "
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-4099",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio",
+      "Artículo primero. Modificación del Código de Comercio."
     ]
   ],
   "onerosas": [
@@ -1855,6 +1879,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title6",
       "art-55",
       "Artículo 55. Adquisición de bienes muebles, armamento y"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-17",
+      "Artículo 17. Baja del socio."
     ]
   ],
   "onzas": [
@@ -2545,6 +2575,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title4",
       "art-130",
       "Artículo 130."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-106",
+      "Artículo 106."
     ]
   ],
   "onis": [
@@ -2731,6 +2767,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-9994",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "onobrychis": [
@@ -2779,6 +2827,14 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-6",
       "Artículo 6. Dirección General de Coordinación y Estudio"
+    ]
+  ],
+  "ondulante": [
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-267",
+      "Artículo 267."
     ]
   ]
 };

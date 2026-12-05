@@ -127,6 +127,12 @@ window.BOE_SEARCH_SHARDS["oy"] = {
       "title7",
       "art-146",
       "Artículo 146."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-126",
+      "Artículo 126."
     ]
   ],
   "oyente": [

@@ -21,6 +21,12 @@ window.BOE_SEARCH_SHARDS["mb"] = {
       "title3",
       "art-65",
       "Artículo 65. Definición de interrupción del suministro."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos técnicos."
     ]
   ],
   "mbps": [

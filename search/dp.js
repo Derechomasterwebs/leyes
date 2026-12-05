@@ -88,5 +88,13 @@ window.BOE_SEARCH_SHARDS["dp"] = {
       "art-61",
       "Artículo 61. Condiciones morfológicas de las masas de a"
     ]
+  ],
+  "dpd": [
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-15",
+      "Artículo 15. Protección de datos de carácter personal y"
+    ]
   ]
 };

@@ -1377,6 +1377,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title5",
       "art-93",
       "Artículo 93. Funcionamiento."
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title3",
+      "art-17",
+      "Artículo 17. Convocatoria y régimen jurídico."
     ]
   ],
   "oidos": [
@@ -1835,6 +1841,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title3",
       "art-32",
       "Artículo 32. Viviendas militares no enajenables vincula"
+    ],
+    [
+      "BOE-A-1974-289",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "oidas": [
@@ -2365,6 +2377,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title1",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title3",
+      "art-15",
+      "Artículo 15. Composición."
     ]
   ],
   "oicvm": [
@@ -2683,6 +2701,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title2",
       "articulo-treinta-y-cinco",
       "Artículo treinta y cinco"
+    ],
+    [
+      "BOE-A-2026-10882",
+      "title3",
+      "art-11",
+      "Artículo 11. El director o la directora del Organismo A"
     ]
   ],
   "oiran": [

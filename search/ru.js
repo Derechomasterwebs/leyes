@@ -193,6 +193,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-107",
       "Artículo 107."
+    ],
+    [
+      "BOE-A-2015-5854",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de tráfico irregular con fines fra"
     ]
   ],
   "rural": [
@@ -1689,6 +1695,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-9",
       "Artículo 9. Vocales."
+    ],
+    [
+      "BOE-A-2007-5441",
+      "title1",
+      "art-8",
+      "Artículo 8. Funciones de los vocales del Observatorio E"
     ]
   ],
   "rubrica": [
@@ -3337,6 +3349,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "articulo-undecimo-modificacion-del-texto-refundido-de-la-ley",
       "Artículo undécimo. Modificación del Texto Refundido de "
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-45",
+      "Artículo 45. Capital social."
     ]
   ],
   "ruedas": [
@@ -3645,6 +3663,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2015-9527",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-16387",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-9994",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "rubi": [
@@ -3977,6 +4013,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-1",
       "Artículo 1. Laboratorios asociados y depositarios de pa"
+    ],
+    [
+      "BOE-A-2002-4099",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2002-4099",
+      "title1",
+      "art-4",
+      "Artículo 4. Puesta en el mercado."
+    ],
+    [
+      "BOE-A-2016-4442",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "rumores": [
@@ -4071,6 +4125,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-60",
+      "Artículo 60. Rentas sujetas a retención o ingreso a cue"
     ]
   ],
   "ruinas": [
@@ -4627,6 +4687,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-8",
       "Artículo 8. Acreditación del tiempo de desempeño de la "
+    ],
+    [
+      "BOE-A-2017-15367",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "rubricandolos": [
@@ -4703,6 +4769,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-96",
       "Artículo 96. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-239",
+      "Artículo 239."
     ]
   ],
   "ruleta": [
@@ -4879,6 +4951,28 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-119",
       "Artículo 119. Declaración de urgente ocupación de deter"
+    ]
+  ],
+  "rubricandose": [
+    [
+      "BOE-A-2023-6967",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+      "Artículo único. Modificación del texto refundido de la "
+    ]
+  ],
+  "ruso": [
+    [
+      "BOE-A-2017-15367",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-15367",
+      "title3",
+      "art-6",
+      "Artículo 6. Ordenación de los niveles Intermedio y Avan"
     ]
   ]
 };

@@ -468,5 +468,21 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "art-48",
       "Artículo 48. Objeto, ámbito de aplicación y dotación."
     ]
+  ],
+  "schick": [
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "sciences": [
+    [
+      "BOE-A-2025-24838",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisito previo para la venta de los produ"
+    ]
   ]
 };

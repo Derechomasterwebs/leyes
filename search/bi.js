@@ -2231,6 +2231,54 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-16",
       "Artículo 16. Subdirecciones generales."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos específicos de la autorización d"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-87",
+      "Artículo 87."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-111",
+      "Artículo 111."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-137",
+      "Artículo 137."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-144",
+      "Artículo 144."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-221",
+      "Artículo 221."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-250",
+      "Artículo 250."
     ]
   ],
   "bilateral": [
@@ -2749,6 +2797,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "articulo-treinta-y-tres",
       "Artículo treinta y tres"
+    ],
+    [
+      "BOE-A-2025-15940",
+      "title4",
+      "art-16",
+      "Artículo 16. La Subdirección General de Programas Europ"
     ]
   ],
   "biodiversidad": [
@@ -5069,6 +5123,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-17",
       "Artículo 17. Departamento de Control del Dopaje."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-6",
+      "Artículo 6. Solicitud de autorización de comercializaci"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-52",
+      "Artículo 52. Procedimiento de registro simplificado par"
     ]
   ],
   "billete": [
@@ -6385,6 +6451,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-29",
       "Artículo 29. Contabilidad."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "bibliotecas": [
@@ -7029,6 +7101,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-16",
       "Artículo 16. La División de Procesos y Servicios Digita"
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos y actividades subvencionables."
     ]
   ],
   "biotica": [
@@ -8155,6 +8233,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-15",
       "Artículo 15. La Dirección Técnica."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos específicos de la autorización "
     ]
   ],
   "bibliograficos": [
@@ -8899,6 +8983,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-53-bis",
       "Artículo 53 bis. Actuaciones de investigación a través "
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-25",
+      "Artículo 25. Constitución de la Asamblea."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-36",
+      "Artículo 36. Funcionamiento."
     ]
   ],
   "biotecnologia": [
@@ -9495,6 +9591,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos específicos de la autorización d"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-239",
+      "Artículo 239."
     ]
   ],
   "bibliografia": [
@@ -9539,6 +9647,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-15",
       "Artículo 15. La Dirección Técnica."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-57",
+      "Artículo 57. Procedimiento de registro simplificado esp"
     ]
   ],
   "bibliotecaria": [
@@ -9611,6 +9725,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-24",
       "Artículo 24. Recursos económicos."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-52",
+      "Artículo 52. Procedimiento de registro simplificado par"
     ]
   ],
   "bibliotecarios": [
@@ -11431,6 +11551,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "articulo-veintitres",
       "Artículo veintitrés."
+    ],
+    [
+      "BOE-A-2007-1221",
+      "title5",
+      "art-17",
+      "Artículo 17. Lenguas de los documentos básicos."
+    ],
+    [
+      "BOE-A-2007-2956",
+      "title5",
+      "art-17",
+      "Artículo 17. Lenguas de los documentos básicos."
     ]
   ],
   "bilingues": [
@@ -11589,6 +11721,42 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-21",
       "Artículo 21. El Consejo Consultivo. Composición."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-111",
+      "Artículo 111."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-113",
+      "Artículo 113."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-236",
+      "Artículo 236."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title6",
+      "art-274",
+      "Artículo 274."
+    ],
+    [
+      "BOE-A-2016-7337",
+      "title2",
+      "art-12",
+      "Artículo 12. Objeto."
     ]
   ],
   "biopsicosocial": [
@@ -11741,6 +11909,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-22",
       "Artículo 22. Uso tutelado."
+    ],
+    [
+      "BOE-A-2022-12015",
+      "title2",
+      "art-2",
+      "Artículo 2. Finalidad de la formación transversal."
     ]
   ],
   "bioliquido": [
@@ -12563,6 +12737,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-16",
       "Artículo 16. La División de Procesos y Servicios Digita"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-52",
+      "Artículo 52. Procedimiento de registro simplificado par"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-57",
+      "Artículo 57. Procedimiento de registro simplificado esp"
     ]
   ],
   "bibliometria": [
@@ -12663,6 +12849,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "biologos": [
@@ -13347,6 +13539,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title9",
       "art-89",
       "Artículo 89. Sustitución por el farmacéutico."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos específicos de la autorización d"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos de la autorización d"
     ]
   ],
   "bioequivalencia": [
@@ -13361,6 +13571,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-58",
       "Artículo 58. Ensayos clínicos y estudios observacionale"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos específicos de la autorización d"
     ]
   ],
   "biosimilares": [
@@ -13477,6 +13699,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-7",
       "Artículo 7. Supervisión de las entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2007-5441",
+      "title1",
+      "art-4",
+      "Artículo 4. Funcionamiento."
     ]
   ],
   "bisabuelo": [
@@ -13617,6 +13845,14 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-15",
       "Artículo 15. La Dirección Técnica."
+    ]
+  ],
+  "binomial": [
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

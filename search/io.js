@@ -277,6 +277,12 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "title12",
       "art-123",
       "Artículo 123. Obligaciones del titular."
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-49",
+      "Artículo 49. Cumplimiento de la legislación sobre prote"
     ]
   ],
   "ion": [

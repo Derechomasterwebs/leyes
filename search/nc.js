@@ -53,6 +53,18 @@ window.BOE_SEARCH_SHARDS["nc"] = {
       "title19",
       "art-63-4",
       "Artículo 63. Organización y procedimiento para hacer ef"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title10",
+      "art-72",
+      "Artículo 72. Concesión directa de subvenciones a entida"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-80",
+      "Artículo 80. Subvención para financiar prestaciones bás"
     ]
   ],
   "nca": [

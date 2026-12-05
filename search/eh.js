@@ -85,6 +85,18 @@ window.BOE_SEARCH_SHARDS["eh"] = {
       "title5",
       "art-45",
       "Artículo 45. Contabilidad."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-80",
+      "Artículo 80. Subvención para financiar prestaciones bás"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title12",
+      "art-81",
+      "Artículo 81. Subvenciones de concesión directa para ent"
     ]
   ]
 };

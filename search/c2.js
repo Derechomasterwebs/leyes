@@ -394,5 +394,13 @@ window.BOE_SEARCH_SHARDS["c2"] = {
       "art-14",
       "Artículo 14. Estructura de los ciclos inicial y final d"
     ]
+  ],
+  "c22": [
+    [
+      "BOE-A-2024-12944",
+      "title2",
+      "art-18",
+      "Artículo 18. Concesión de un crédito extraordinario des"
+    ]
   ]
 };

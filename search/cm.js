@@ -93,6 +93,12 @@ window.BOE_SEARCH_SHARDS["cm"] = {
       "title2",
       "art-9",
       "Artículo 9. Adhesión y acreditación de puntos de venta "
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-124",
+      "Artículo 124."
     ]
   ],
   "cm3": [

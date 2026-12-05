@@ -181,6 +181,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-151",
       "Artículo 151."
+    ],
+    [
+      "BOE-A-2007-22437",
+      "title2",
+      "art-8",
+      "Artículo 8. Denegación de las solicitudes de autorizaci"
     ]
   ],
   "vulnerar": [
@@ -303,6 +309,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-7",
       "Artículo 7. Denegación de las solicitudes de autorizaci"
+    ],
+    [
+      "BOE-A-2007-22437",
+      "title2",
+      "art-8",
+      "Artículo 8. Denegación de las solicitudes de autorizaci"
     ]
   ],
   "vulnerado": [
@@ -547,6 +559,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-24",
       "Artículo 24. Reglas especiales de la residencia en dete"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-63",
+      "Artículo 63. Calificación de los activos financieros y "
     ]
   ],
   "vulnera": [
@@ -591,6 +609,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-13",
       "Artículo 13. Funciones de la Presidencia."
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title5",
+      "art-30",
+      "Artículo 30. Incumplimiento formal."
     ]
   ],
   "vulneracion": [
@@ -1103,6 +1127,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "articulo-setenta-y-cinco-quinquies",
       "Artículo setenta y cinco quinquies"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-25",
+      "Artículo 25. Constitución de la Asamblea."
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-59-bis",
+      "Artículo 59 bis. Autoliquidaciones rectificativas."
     ]
   ],
   "vulneraciones": [
@@ -2279,6 +2315,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-14",
       "Artículo 14. Rentas exentas."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title11",
+      "art-75",
+      "Artículo 75. Medidas de apoyo del Instituto Geográfico "
     ]
   ],
   "vuelo": [
@@ -4043,6 +4085,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-409",
       "Artículo 409. Certificación de denominaciones."
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title2",
+      "art-116",
+      "Artículo 116. Descalificación de cooperativas."
     ]
   ],
   "vuelvan": [
@@ -4481,6 +4529,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-20",
       "Artículo 20. No suspensión del suministro de electricid"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title3",
+      "art-20",
+      "Artículo 20. Extensión temporal de los descuentos del b"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title3",
+      "art-24",
+      "Artículo 24. Modificación del Real Decreto 897/2017, de"
     ]
   ],
   "vui": [
@@ -4787,6 +4847,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 29/1987, de 18 de di"
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-136",
+      "Artículo 136."
     ]
   ]
 };

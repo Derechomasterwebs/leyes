@@ -22,5 +22,19 @@ window.BOE_SEARCH_SHARDS["dt"] = {
       "art-50",
       "Artículo 50. Inventario de pasos a nivel y otras inters"
     ]
+  ],
+  "dtc": [
+    [
+      "BOE-A-2007-19249",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos específicos de la autorización d"
+    ],
+    [
+      "BOE-A-2007-19249",
+      "title4",
+      "art-48",
+      "Artículo 48. Requisitos específicos de la autorización "
+    ]
   ]
 };

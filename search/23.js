@@ -96,5 +96,19 @@ window.BOE_SEARCH_SHARDS["23"] = {
       "art-85",
       "Artículo 85. Tipo Impositivo."
     ]
+  ],
+  "23vf": [
+    [
+      "BOE-A-2024-12944",
+      "title2",
+      "art-13",
+      "Artículo 13. Recursos y obligaciones del Fondo."
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title2",
+      "art-18",
+      "Artículo 18. Concesión de un crédito extraordinario des"
+    ]
   ]
 };

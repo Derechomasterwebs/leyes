@@ -237,6 +237,12 @@ window.BOE_SEARCH_SHARDS["rt"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2014-9467",
+      "title1",
+      "art-6",
+      "Artículo 6. Instituto Nacional de las Artes Escénicas y"
     ]
   ],
   "rtc": [
@@ -267,6 +273,14 @@ window.BOE_SEARCH_SHARDS["rt"] = {
       "title2",
       "art-9",
       "Artículo 9. Transferencia del Fondo de Garantía de Serv"
+    ]
+  ],
+  "rtm": [
+    [
+      "BOE-A-2010-9994",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

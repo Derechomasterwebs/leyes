@@ -25,6 +25,12 @@ window.BOE_SEARCH_SHARDS["cg"] = {
       "title3",
       "art-17",
       "Artículo 17. Documentación de las inspecciones."
+    ],
+    [
+      "BOE-A-2011-16174",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cgu": [
@@ -61,6 +67,12 @@ window.BOE_SEARCH_SHARDS["cg"] = {
       "title1",
       "art-25",
       "Artículo 25. Tasas por los Servicios de Inspección y Co"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title4",
+      "art-53",
+      "Artículo 53. Procedimiento de solicitud del régimen."
     ]
   ]
 };

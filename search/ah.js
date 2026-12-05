@@ -1269,6 +1269,18 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title4",
       "art-274",
       "Artículo 274. Título inscribible."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title2",
+      "art-3",
+      "Artículo 3. Flexibilización de los contratos de suminis"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title2",
+      "art-17",
+      "Artículo 17. Determinación del valor de mercado de las "
     ]
   ],
   "ahorradores": [

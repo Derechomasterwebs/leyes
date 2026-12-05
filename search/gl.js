@@ -103,6 +103,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title3",
       "art-65",
       "Artículo 65."
+    ],
+    [
+      "BOE-A-2007-4372",
+      "title4",
+      "art-21",
+      "Artículo 21. Pruebas de la fase de oposición."
     ]
   ],
   "globales": [
@@ -735,6 +741,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title3",
       "art-22",
       "Artículo 22. Licencia Individual de Transferencia de Ma"
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title1",
+      "art-6",
+      "Artículo 6. Incremento retributivo del personal al serv"
     ]
   ],
   "global": [
@@ -2243,6 +2255,28 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title3",
       "art-48",
       "Artículo 48. Objeto, ámbito de aplicación y dotación."
+    ]
+  ],
+  "globulina": [
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "glosopeda": [
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-124",
+      "Artículo 124."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-133",
+      "Artículo 133."
     ]
   ]
 };

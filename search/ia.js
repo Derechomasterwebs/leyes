@@ -104,5 +104,13 @@ window.BOE_SEARCH_SHARDS["ia"] = {
       "articulo-cincuenta-y-nueve-participacion-de-las-comunidades-",
       "Artículo cincuenta y nueve. Participación de las Comuni"
     ]
+  ],
+  "iain": [
+    [
+      "BOE-A-2007-19249",
+      "title6",
+      "art-64",
+      "Artículo 64. Procedimiento de notificación para las mod"
+    ]
   ]
 };

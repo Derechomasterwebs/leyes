@@ -709,6 +709,18 @@ window.BOE_SEARCH_SHARDS["um"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title5",
+      "art-36",
+      "Artículo 36. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-12",
+      "Artículo 12. Compatibilidad con otras ayudas."
     ]
   ],
   "umbral": [
@@ -1431,6 +1443,12 @@ window.BOE_SEARCH_SHARDS["um"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title2",
+      "art-2",
+      "Artículo 2. Flexibilización de los contratos de suminis"
     ]
   ],
   "umts": [

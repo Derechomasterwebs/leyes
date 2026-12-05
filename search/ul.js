@@ -6109,6 +6109,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title7",
       "art-56",
       "Artículo 56."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-137",
+      "Artículo 137."
     ]
   ],
   "ultramar": [

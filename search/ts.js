@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["ts"] = {
       "art-48",
       "Art. 48. Manipulación."
     ]
+  ],
+  "tsl": [
+    [
+      "BOE-A-2014-9467",
+      "title3",
+      "art-24",
+      "Artículo 24. Modificación de la Ley 11/2007, de 22 de j"
+    ]
   ]
 };

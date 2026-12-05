@@ -2169,6 +2169,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title10",
       "art-108",
       "Artículo 108. Constitución de limitaciones y servidumbr"
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del Texto Refundido de l"
     ]
   ],
   "omitido": [
@@ -2717,6 +2723,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-6",
       "Artículo 6. Circulares de la Agencia Española de Protec"
+    ],
+    [
+      "BOE-A-2010-9994",
+      "title2",
+      "art-4",
+      "Artículo 4. Procedimiento de obtención de la homologaci"
+    ],
+    [
+      "BOE-A-2007-13023",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio",
+      "Artículo primero. Modificación del Código de Comercio."
     ]
   ],
   "omfn": [
@@ -2905,6 +2923,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-153",
       "Artículo 153. Control de presentación de declaraciones,"
+    ],
+    [
+      "BOE-A-2015-7771",
+      "title5",
+      "art-57",
+      "Artículo 57.Índice de entidades."
     ]
   ],
   "omnivoros": [
@@ -2943,6 +2967,22 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-21",
       "Artículo 21. Registros."
+    ]
+  ],
+  "omitiese": [
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-209",
+      "Artículo 209."
+    ]
+  ],
+  "omitieren": [
+    [
+      "BOE-A-1955-4699",
+      "title5",
+      "art-211",
+      "Artículo 211."
     ]
   ]
 };

@@ -338,5 +338,13 @@ window.BOE_SEARCH_SHARDS["bc"] = {
       "art-3",
       "Artículo 3. Definiciones."
     ]
+  ],
+  "bcg": [
+    [
+      "BOE-A-2007-19249",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
   ]
 };

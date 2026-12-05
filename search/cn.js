@@ -223,6 +223,18 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title2",
       "art-6",
       "Artículo 6. Actividades excluidas."
+    ],
+    [
+      "BOE-A-2024-12944",
+      "title5",
+      "art-36",
+      "Artículo 36. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title10",
+      "art-71",
+      "Artículo 71. Concesión directa de subvenciones para tit"
     ]
   ],
   "cnig": [
@@ -237,6 +249,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title1",
       "art-16",
       "Artículo 16. Dirección General del Instituto Geográfico"
+    ],
+    [
+      "BOE-A-2024-23422",
+      "title11",
+      "art-75",
+      "Artículo 75. Medidas de apoyo del Instituto Geográfico "
     ]
   ],
   "cnmv": [

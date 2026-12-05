@@ -12101,6 +12101,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2013-13756",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
+      "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
     ]
   ],
   "urna": [
@@ -12261,6 +12267,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-3",
       "Artículo 3. Competencias y funciones del Instituto Soci"
+    ],
+    [
+      "BOE-A-2008-3176",
+      "title5",
+      "art-15",
+      "Artículo 15. La responsabilidad progresiva del resident"
     ]
   ],
   "urbanizado": [
@@ -12639,6 +12651,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title10",
       "art-61",
       "Artículo 61. Carácter de los actos y convenios regulado"
+    ],
+    [
+      "BOE-A-1999-15681",
+      "title1",
+      "art-89",
+      "Artículo 89. Objeto y ámbito."
     ]
   ],
   "urbanizador": [
@@ -12773,6 +12791,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-1955-4699",
+      "title3",
+      "art-148",
+      "Artículo 148."
     ]
   ],
   "urda": [

@@ -13,6 +13,12 @@ window.BOE_SEARCH_SHARDS["rg"] = {
       "title5",
       "art-41",
       "Artículo 41. Información a la persona deportista."
+    ],
+    [
+      "BOE-A-2026-10885",
+      "title1",
+      "art-15",
+      "Artículo 15. Protección de datos de carácter personal y"
     ]
   ],
   "rgfp": [

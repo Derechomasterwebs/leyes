@@ -79,6 +79,12 @@ window.BOE_SEARCH_SHARDS["ji"] = {
       "title3",
       "art-32",
       "Artículo 32. Tramitación."
+    ],
+    [
+      "BOE-A-2007-22437",
+      "title2",
+      "art-13",
+      "Artículo 13. Composición."
     ]
   ],
   "jibiera": [
