@@ -5581,6 +5581,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-69",
       "Artículo 69. Normas aplicables a supuestos especiales."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title5",
+      "art-80",
+      "Artículo 80. Sanciones y criterios de graduación."
     ]
   ],
   "bellas": [
@@ -9497,6 +9503,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-41",
       "Artículo 41. Instrumentos garantizados en la prestación"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title1",
+      "art-4",
+      "Artículo 4. Penalizaciones."
     ]
   ],
   "beneficiado": [
@@ -10073,6 +10085,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-69",
       "Artículo 69. Tipos impositivos reducidos."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre infraestructuras, equipam"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de bienestar animal de las explo"
     ]
   ],
   "belico": [
@@ -10215,6 +10245,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-6",
       "Artículo 6. Medios y régimen económico, presupuestario "
+    ],
+    [
+      "BOE-A-2023-7937",
+      "title1",
+      "articulo-unico-presentacion-de-nuevas-coberturas-para-la-exe",
+      "Artículo único. Presentación de nuevas coberturas para "
     ]
   ],
   "becada": [
@@ -10393,6 +10429,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-3",
       "Artículo 3. Fines y funciones del Colegio."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "benefician": [
@@ -10533,6 +10581,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-15",
+      "Artículo 15. Ámbitos de inversión."
     ]
   ],
   "beneficiara": [
@@ -10627,6 +10681,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-51",
       "Artículo 51. Actividades esenciales de la vida ordinari"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "beneficiados": [
@@ -11246,6 +11306,48 @@ window.BOE_SEARCH_SHARDS["be"] = {
     ],
     [
       "BOE-A-2024-3787",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2023-9045",
+      "title5",
+      "art-13",
+      "Artículo 13. Régimen general y régimen intensivo."
+    ],
+    [
+      "BOE-A-2023-4652",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2023-4652",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2023-4652",
+      "title2",
+      "art-5",
+      "Artículo 5. Cuantía variable."
+    ],
+    [
+      "BOE-A-2023-4652",
+      "title4",
+      "art-8",
+      "Artículo 8. Umbrales de renta familiar."
+    ],
+    [
+      "BOE-A-2023-4652",
+      "title4",
+      "art-9",
+      "Artículo 9. Cálculo de la renta familiar."
+    ],
+    [
+      "BOE-A-2023-4652",
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
@@ -12605,6 +12707,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-322",
       "Artículo 322."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
     ]
   ],
   "beneficiarlos": [
@@ -12626,6 +12734,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
   "berrenda": [
     [
       "BOE-A-2011-4817",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23053",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."

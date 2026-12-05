@@ -823,6 +823,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-14",
       "Artículo 14. Itinerario o plan de actuación."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "etiquetado": [
@@ -5803,6 +5809,36 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-5",
       "Artículo 5. Deberes de las personas cooperantes."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title7",
+      "art-30",
+      "Artículo 30. Investigaciones clínicas realizadas para d"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-14",
+      "Artículo 14. Igualdad de trato y de oportunidades de la"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-26",
+      "Artículo 26. Deporte, actividad física y educación depo"
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title2",
+      "art-5",
+      "Artículo 5. Calidad y servicio público de justicia."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title3",
+      "art-8",
+      "Artículo 8. La dirección del instituto."
     ]
   ],
   "etiquetas": [
@@ -6309,6 +6345,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-14",
       "Artículo 14. Franqueo y pago de los servicios postales."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title7",
+      "art-30",
+      "Artículo 30. Investigaciones clínicas realizadas para d"
     ]
   ],
   "etico": [
@@ -6785,6 +6827,30 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-43",
       "Artículo 43. Canal presencial o digital alternativo."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-27",
+      "Artículo 27. Mecanismos para reducir el riesgo de fraud"
+    ],
+    [
+      "BOE-A-2023-11073",
+      "title2",
+      "art-13",
+      "Artículo 13. Deber de confidencialidad."
+    ],
+    [
+      "BOE-A-2023-11073",
+      "title2",
+      "art-28",
+      "Artículo 28. Competencias de la División de Promoción d"
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title4",
+      "art-17",
+      "Artículo 17. Las unidades de valoración forense integra"
     ]
   ],
   "etnicas": [
@@ -7629,6 +7695,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-11",
       "Artículo 11. Investigación clínica."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title7",
+      "art-30",
+      "Artículo 30. Investigaciones clínicas realizadas para d"
     ]
   ],
   "etiquetados": [
@@ -7763,6 +7835,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-23",
       "Artículo 23. Exportación."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title6",
+      "art-29",
+      "Artículo 29. Exportación."
     ]
   ],
   "etnica": [
@@ -8781,6 +8859,30 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-119",
       "Artículo 119. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-8",
+      "Artículo 8. Puntos de muestreo."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-26",
+      "Artículo 26. Incidencia tipo O."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-36",
+      "Artículo 36. Tratamiento de potabilización."
     ]
   ],
   "etilvainillina": [

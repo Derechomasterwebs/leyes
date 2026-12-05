@@ -1039,6 +1039,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "dragados": [
@@ -1163,6 +1169,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos específicos de la solicitud par"
     ]
   ],
   "dramatico": [
@@ -1651,6 +1663,22 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-43",
       "Artículo 43."
+    ]
+  ],
+  "dryi": [
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas ante la presencia de organismos vec"
+    ]
+  ],
+  "drena": [
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

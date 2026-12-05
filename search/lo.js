@@ -1275,6 +1275,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-14",
       "Artículo 14. Racionalización de las fechas de consumo p"
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-15",
+      "Artículo 15. Ámbitos de inversión."
     ]
   ],
   "lograr": [
@@ -5353,6 +5359,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-23",
       "Artículo 23. Exigencias de funcionamiento."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title5",
+      "art-19",
+      "Artículo 19. Identificación y trazabilidad de los produ"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas ante la presencia de HLB sin presen"
     ]
   ],
   "longitudinalmente": [
@@ -5503,6 +5521,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-7",
       "Artículo 7. Simbología."
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-3",
+      "Artículo 3. Elementos básicos de la imagen corporativa "
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimiento de autorización de uso de los"
     ]
   ],
   "lotes": [
@@ -6087,6 +6117,42 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title7",
+      "art-30",
+      "Artículo 30. Investigaciones clínicas realizadas para d"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-5",
+      "Artículo 5. Confirmación oficial y acciones inmediatas."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas ante la presencia de HLB sin presen"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-10",
+      "Artículo 10. Prohibición de la circulación de vegetales"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-11",
+      "Artículo 11. Registro de explotaciones afectadas."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
     ]
   ],
   "lonchas": [
@@ -6319,6 +6385,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-13",
       "Artículo 13. Facultades."
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-3",
+      "Artículo 3. Elementos básicos de la imagen corporativa "
     ]
   ],
   "localizara": [
@@ -6449,6 +6521,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-23",
       "Artículo 23. Gestión de seguridad por los operadores 5G"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-5",
+      "Artículo 5. Características y requisitos específicos de"
     ]
   ],
   "logicos": [
@@ -8439,6 +8517,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-10",
       "Artículo 10. Funciones y estructura de la Dirección téc"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "logistico": [
@@ -10927,6 +11011,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y fines de la ley."
+    ],
+    [
+      "BOE-A-2023-7937",
+      "title1",
+      "articulo-unico-presentacion-de-nuevas-coberturas-para-la-exe",
+      "Artículo único. Presentación de nuevas coberturas para "
     ]
   ],
   "longitudinal": [
@@ -11115,6 +11205,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-39",
       "Artículo 39. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title2",
+      "art-8",
+      "Artículo 8. Objeto y superficies delimitadoras de las s"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title6",
+      "art-20",
+      "Artículo 20. Iniciativa para para la aprobación de las "
     ]
   ],
   "logros": [
@@ -11463,6 +11565,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title2",
+      "art-9",
+      "Artículo 9. Fabricación de productos por hospitales par"
     ]
   ],
   "longitud": [
@@ -12059,6 +12167,36 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-41",
       "Artículo 41. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación de pistas a efectos de servid"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-33",
+      "Artículo 33. Conducciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-38",
+      "Artículo 38. Red de distribución."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de bienestar animal de las explo"
     ]
   ],
   "logrados": [
@@ -12233,6 +12371,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-40",
       "Artículo 40. Exacción de los tributos y normativa aplic"
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "losas": [
@@ -12929,6 +13073,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-9",
       "Artículo 9. Instrucción, resolución, justificación, con"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-15",
+      "Artículo 15. Resolución."
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-8",
+      "Artículo 8. Convocatoria, instrucción, resolución y pag"
     ]
   ],
   "logos": [
@@ -13225,6 +13381,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación de pistas a efectos de servid"
     ]
   ],
   "localmente": [
@@ -13787,6 +13949,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-10",
       "Art. 10º. Manipulaciones y prácticas de seguridad."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-10",
+      "Artículo 10. Prohibición de la circulación de vegetales"
     ]
   ],
   "localizaran": [
@@ -14613,6 +14781,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-18",
       "Artículo 18. Modificación de la resolución de concesión"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-21",
+      "Artículo 21. Modificación de la resolución de otorgamie"
     ]
   ],
   "loa": [

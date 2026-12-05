@@ -2460,5 +2460,13 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "art-6",
       "Artículo 6. Restricciones al uso de antimicrobianos."
     ]
+  ],
+  "chillida": [
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-3",
+      "Artículo 3. Elementos básicos de la imagen corporativa "
+    ]
   ]
 };

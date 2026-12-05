@@ -223,6 +223,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-22",
       "Artículo 22. Requisitos de instalaciones."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title5",
+      "art-15",
+      "Artículo 15. Obstáculos de gran altura e instalaciones "
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-25",
+      "Artículo 25. Eliminación de obstáculos y limitación o p"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones sobre ubicación y separación sa"
     ]
   ],
   "ilicitas": [
@@ -1109,6 +1127,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-16",
       "Artículo 16. Deberes con el Colegio."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-4",
+      "Artículo 4. Agrupaciones beneficiarias y requisitos de "
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-5",
+      "Artículo 5. Presentación de solicitudes."
     ]
   ],
   "ilegibilidad": [
@@ -2105,6 +2141,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-13",
       "Artículo 13. Director técnico y personal adicional."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title5",
+      "art-76",
+      "Artículo 76. Objeto y ámbito de aplicación de este títu"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-23",
+      "Artículo 23. Actuaciones generales ante incidencias."
     ]
   ],
   "ilegalidad": [
@@ -2381,6 +2429,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title10",
       "art-332",
       "Artículo 332. Oficina Independiente de Regulación y Sup"
+    ],
+    [
+      "BOE-A-2023-11073",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2023-11073",
+      "title3",
+      "art-31",
+      "Artículo 31. La Estrategia Nacional de Contratación Púb"
     ]
   ],
   "ilegalmente": [
@@ -4155,6 +4215,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-59",
       "Artículo 59. Deberes de las personas colegiadas."
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-16",
+      "Artículo 16. Características del inversor."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-74",
+      "Artículo 74. Personas intersexuales."
     ]
   ],
   "ilegitimamente": [
@@ -5251,6 +5323,14 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-25",
       "Artículo 25. Casilleros domiciliarios."
+    ]
+  ],
+  "iluminarlos": [
+    [
+      "BOE-A-2023-13092",
+      "title2",
+      "art-10",
+      "Artículo 10. Limitación de alturas."
     ]
   ]
 };

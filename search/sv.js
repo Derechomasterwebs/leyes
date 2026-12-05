@@ -44,5 +44,19 @@ window.BOE_SEARCH_SHARDS["sv"] = {
       "art-18",
       "Artículo 18. Implantación de un sistema de valoración d"
     ]
+  ],
+  "svhc": [
+    [
+      "BOE-A-2023-10051",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-10051",
+      "title1",
+      "art-3",
+      "Artículo 3. Supuestos bajo los que se pueden conceder e"
+    ]
   ]
 };

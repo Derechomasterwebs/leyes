@@ -333,6 +333,12 @@ window.BOE_SEARCH_SHARDS["uv"] = {
       "title1",
       "art-7",
       "Artículo 7. Materias primas e ingredientes facultativos"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-48",
+      "Artículo 48. Reducciones de la ayuda en la intervención"
     ]
   ]
 };

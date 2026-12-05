@@ -93,6 +93,12 @@ window.BOE_SEARCH_SHARDS["tp"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-43",
+      "Artículo 43. Sustancias y medios filtrantes para el tra"
     ]
   ],
   "tp3": [
@@ -169,6 +175,14 @@ window.BOE_SEARCH_SHARDS["tp"] = {
       "title1",
       "art-6",
       "Artículo 6. Cálculo de los precios de los términos de p"
+    ]
+  ],
+  "tp5": [
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-43",
+      "Artículo 43. Sustancias y medios filtrantes para el tra"
     ]
   ]
 };

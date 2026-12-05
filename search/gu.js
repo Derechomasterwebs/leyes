@@ -4207,6 +4207,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-33",
       "Artículo 33. Prescripción y uso de medicamentos antimic"
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title2",
+      "art-5",
+      "Artículo 5. Accesibilidad."
     ]
   ],
   "guardadoras": [
@@ -7817,6 +7823,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-13",
       "Artículo 13. Seguro colectivo."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-4",
+      "Artículo 4. Agrupaciones beneficiarias y requisitos de "
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-5",
+      "Artículo 5. Características y requisitos específicos de"
     ]
   ],
   "guerra": [
@@ -8799,6 +8823,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-67",
       "Artículo 67. Grupo consolidable de entidades asegurador"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-9",
+      "Artículo 9. Gastos subvencionables."
     ]
   ],
   "guion": [
@@ -11699,6 +11729,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-119",
       "Artículo 119. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2023-1380",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de la revisión y actualización d"
     ]
   ],
   "guadalquivir": [
@@ -12043,6 +12079,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-119",
       "Artículo 119. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2023-1380",
+      "title1",
+      "art-1",
+      "Artículo 1. Aprobación de la revisión y actualización d"
     ]
   ],
   "guardan": [
@@ -12613,6 +12655,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-36",
       "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2023-6731",
+      "title1",
+      "art-2",
+      "Artículo 2. Formación militar y concesión de empleos ev"
     ]
   ],
   "guardase": [

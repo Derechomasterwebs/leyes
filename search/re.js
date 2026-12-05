@@ -10001,6 +10001,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-20",
       "Artículo 20. Infracciones."
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title4",
+      "art-24",
+      "Artículo 24. Tramitación del procedimiento."
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title5",
+      "art-33",
+      "Artículo 33. Control de los requisitos de inscripción e"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title5",
+      "art-26",
+      "Artículo 26. Establecimientos de venta al público de pr"
     ]
   ],
   "recreo": [
@@ -43625,6 +43643,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-17",
       "Artículo 17. Recursos administrativos y acciones ante l"
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title5",
+      "art-29",
+      "Artículo 29. Régimen de recursos."
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title2",
+      "art-3",
+      "Artículo 3. Impugnación de actos."
     ]
   ],
   "representacion": [
@@ -74039,6 +74069,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-7",
       "Artículo 7. Órganos ejecutivos del FEGA."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones del registro central."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-26",
+      "Artículo 26. Tesorería."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-27",
+      "Artículo 27. Contaduría."
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title4",
+      "art-13",
+      "Artículo 13. La secretaría del Consejo."
     ]
   ],
   "responsable": [
@@ -82029,6 +82083,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title16",
       "art-328",
       "Artículo 328."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-6",
+      "Artículo 6. Forma de acceso a la información contenida "
     ]
   ],
   "renovable": [
@@ -83545,6 +83605,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-20",
       "Artículo 20. Funciones."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-14",
+      "Artículo 14. Competencias."
     ]
   ],
   "representen": [
@@ -92247,6 +92313,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-24",
       "Artículo 24. Procedimiento de valoración y concesión de"
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-15",
+      "Artículo 15. Convocatorias y sesiones."
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title4",
+      "art-11",
+      "Artículo 11. Funcionamiento del Consejo Rector."
     ]
   ],
   "representativos": [
@@ -94395,6 +94473,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-22",
       "Artículo 22. Garantías de protección de los titulares d"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "renunciar": [
@@ -95201,6 +95285,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-19",
       "Artículo 19. Renuncia voluntaria."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-4",
+      "Artículo 4. Agrupaciones beneficiarias y requisitos de "
     ]
   ],
   "responsabilidad": [
@@ -141111,6 +141201,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-8",
       "Artículo 8. Incorporación al Colegio."
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title5",
+      "art-13",
+      "Artículo 13. Medidas de carácter provisional relativas "
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title5",
+      "art-15",
+      "Artículo 15. Destino de los bienes, medios e instrument"
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title5",
+      "art-16",
+      "Artículo 16. Enajenación."
     ]
   ],
   "reclamaciones": [
@@ -146271,6 +146379,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-40",
       "Artículo 40. Uso prudente de medicamentos."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title4",
+      "art-14",
+      "Artículo 14. Los servicios."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas ante la presencia de HLB sin presen"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas ante la presencia de HLB y de los o"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "reclamacion": [
@@ -148559,6 +148691,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-13",
       "Artículo 13. Información al paciente."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title2",
+      "art-10",
+      "Artículo 10. Limitación de alturas."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-23",
+      "Artículo 23. Actuaciones generales ante incidencias."
     ]
   ],
   "reglamentos": [
@@ -169769,6 +169913,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title5",
+      "art-80",
+      "Artículo 80. Sanciones y criterios de graduación."
     ]
   ],
   "revelen": [
@@ -173261,6 +173411,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-36",
       "Artículo 36. Sistemas de emisión de la receta veterinar"
+    ],
+    [
+      "BOE-A-2023-11073",
+      "title2",
+      "art-27",
+      "Artículo 27. Competencias en el ámbito de la Oficina Na"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-24",
+      "Artículo 24. Incidencias tipo AB."
     ]
   ],
   "reduccion": [
@@ -176703,6 +176865,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-13",
       "Artículo 13. Tutorización individual, asesoramiento con"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-7",
+      "Artículo 7. Coordinador o coordinadora del proyecto."
+    ],
+    [
+      "BOE-A-2023-11073",
+      "title2",
+      "art-11",
+      "Artículo 11. Estructura orgánica."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de bienestar animal de las explo"
     ]
   ],
   "realizan": [
@@ -181347,6 +181527,42 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-20",
+      "Artículo 20. Régimen de autorización previa a las adqui"
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title3",
+      "art-5",
+      "Artículo 5. Procedimiento para el inicio de la tramitac"
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title3",
+      "art-7",
+      "Artículo 7. Reglas comunes a los procedimientos de inic"
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title4",
+      "art-9",
+      "Artículo 9. Procedimiento para el establecimiento del n"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-15",
+      "Artículo 15. Resolución."
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-8",
+      "Artículo 8. Convocatoria, instrucción, resolución y pag"
     ]
   ],
   "registraran": [
@@ -181727,6 +181943,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Datos estadísticos."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
     ]
   ],
   "respetando": [
@@ -189955,6 +190177,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-10",
       "Artículo 10. Fines y funciones."
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title2",
+      "art-5",
+      "Artículo 5. Accesibilidad."
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title3",
+      "art-7",
+      "Artículo 7. Sistemas informáticos del REA."
     ]
   ],
   "referido": [
@@ -195973,6 +196207,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-17",
       "Artículo 17. Reetiquetado, reembalado y traducciones."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title5",
+      "art-20",
+      "Artículo 20. Reetiquetado, reembalado y traducciones."
     ]
   ],
   "recintos": [
@@ -198947,6 +199187,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-7",
       "Artículo 7. Coordinación de los procedimientos de conce"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-31",
+      "Artículo 31. Incumplimiento de los requisitos de subven"
     ]
   ],
   "reunan": [
@@ -202445,6 +202691,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-24",
       "Artículo 24. Formación en el trabajo acorde a las neces"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-8",
+      "Artículo 8. Puntos de muestreo."
     ]
   ],
   "remitiran": [
@@ -206061,6 +206313,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-74",
       "Artículo 74. Recursos contra sentencias y autos."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-5",
+      "Artículo 5. Personas legitimadas para acceder a la info"
     ]
   ],
   "reconoceran": [
@@ -214797,6 +215055,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-41",
       "Artículo 41. Comunicaciones o requerimientos."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title8",
+      "art-35",
+      "Artículo 35. Sistema de vigilancia."
     ]
   ],
   "resenados": [
@@ -218693,6 +218957,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-31",
       "Artículo 31. Condiciones de suministro a distancia de m"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "refiera": [
@@ -220461,6 +220737,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-17",
       "Artículo 17. Programa de mantenimiento."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-11",
+      "Artículo 11. Acceso al agua y población vulnerable."
     ]
   ],
   "rebanos": [
@@ -220681,6 +220963,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-7",
       "Artículo 7. Empresas de alquiler de motos náuticas por "
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title1",
+      "art-3",
+      "Artículo 3. Reglas generales."
     ]
   ],
   "rebano": [
@@ -220779,6 +221067,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-24",
+      "Artículo 24. Supuestos de inaplicación de las penalizac"
     ]
   ],
   "retirar": [
@@ -221591,6 +221891,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-18",
       "Artículo 18. Competencias y facultades de la Comisión D"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title1",
+      "art-3",
+      "Artículo 3. Reglas generales."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title1",
+      "art-4",
+      "Artículo 4. Penalizaciones."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-20",
+      "Artículo 20. Principios generales."
     ]
   ],
   "recogen": [
@@ -223197,6 +223515,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-7",
       "Artículo 7. Administraciones de radiofármacos con fines"
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title7",
+      "art-29",
+      "Artículo 29. Sección segunda: Registro de Reclamaciones"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-16",
+      "Artículo 16. Obligaciones de la agrupación beneficiaria"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-7",
+      "Artículo 7. Estadísticas y estudios."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title4",
+      "art-14",
+      "Artículo 14. Registro de las explotaciones de ganado bo"
     ]
   ],
   "registran": [
@@ -223271,6 +223613,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-18",
       "Artículo 18. El libro del residente. Concepto, caracter"
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title3",
+      "art-16",
+      "Artículo 16. Tipos de asientos."
     ]
   ],
   "reuniran": [
@@ -223591,6 +223939,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Funcionamiento del Órgano de coordinación d"
+    ],
+    [
+      "BOE-A-2023-4653",
+      "title4",
+      "art-18",
+      "Artículo 18. Comisiones Ejecutivas Territoriales."
     ]
   ],
   "reconstruir": [
@@ -225503,6 +225857,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-43",
       "Artículo 43. Procedimiento operativo para la coordinaci"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title1",
+      "art-4",
+      "Artículo 4. Penalizaciones."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-29",
+      "Artículo 29. Penalizaciones en los regímenes en favor d"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-31",
+      "Artículo 31. Incumplimiento de los requisitos de subven"
     ]
   ],
   "revisara": [
@@ -226339,6 +226717,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-23",
       "Artículo 23. Revisión del Plan de gestión del riesgo de"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title4",
+      "art-51",
+      "Artículo 51. Evaluación y gestión del riesgo de las zon"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title4",
+      "art-60",
+      "Artículo 60. Plan Sanitario del Agua en las zonas de ab"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title4",
+      "art-61",
+      "Artículo 61. Plan Sanitario del Agua en edificios prior"
     ]
   ],
   "reconocidas": [
@@ -228583,6 +228979,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-13",
       "Artículo 13. Obligaciones generales de los sistemas de "
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title3",
+      "art-9",
+      "Artículo 9. El Cuaderno Digital de Explotación Agrícola"
     ]
   ],
   "realizaron": [
@@ -229529,6 +229931,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-48",
       "Artículo 48. Financiación."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-29",
+      "Artículo 29. Penalizaciones en los regímenes en favor d"
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title3",
+      "art-10",
+      "Artículo 10. Sistemas informáticos del CUE."
     ]
   ],
   "receptor": [
@@ -231173,6 +231587,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2023-4652",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-44",
+      "Artículo 44. Materiales que entren en contacto con el a"
     ]
   ],
   "residente": [
@@ -236605,6 +237031,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-11",
       "Artículo 11. Exclusión de instalaciones que emiten meno"
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title3",
+      "art-16",
+      "Artículo 16. Tipos de asientos."
     ]
   ],
   "reconocer": [
@@ -238319,6 +238751,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-8",
       "Artículo 8. Personal de las Administraciones Públicas y"
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title7",
+      "art-30",
+      "Artículo 30. Endeudamiento y su autorización."
     ]
   ],
   "reemplazado": [
@@ -239695,6 +240133,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-11",
       "Artículo 11. Transporte de medicamentos."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-10",
+      "Artículo 10. Formalización de determinados actos y cont"
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title6",
+      "art-27",
+      "Artículo 27. Extinción de la inscripción."
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title6",
+      "art-16",
+      "Artículo 16. Procedimiento para el establecimiento del "
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title3",
+      "art-11",
+      "Artículo 11. La coordinación de institutos."
     ]
   ],
   "refuercen": [
@@ -239799,6 +240261,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-4",
       "Artículo 4. Objetivos y tipos de intervención."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-12",
+      "Artículo 12. Medidas complementarias."
     ]
   ],
   "reflejarse": [
@@ -241071,6 +241539,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-14",
       "Artículo 14. Modalidades de promoción interna."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title2",
+      "art-3",
+      "Artículo 3. Estructura orgánica."
     ]
   ],
   "reforzar": [
@@ -244463,6 +244937,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-5",
       "Artículo 5. Cuantía variable."
+    ],
+    [
+      "BOE-A-2023-4652",
+      "title2",
+      "art-5",
+      "Artículo 5. Cuantía variable."
     ]
   ],
   "recogido": [
@@ -245799,6 +246279,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Cómputo del tiempo trabajado."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-9",
+      "Artículo 9. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title5",
+      "art-80",
+      "Artículo 80. Sanciones y criterios de graduación."
     ]
   ],
   "refuerce": [
@@ -247799,6 +248291,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-21",
       "Artículo 21. Registro de entidades con Distintivo de Ig"
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title5",
+      "art-14",
+      "Artículo 14. Obligaciones de los organismos acreditados"
+    ],
+    [
+      "BOE-A-2023-7937",
+      "title1",
+      "articulo-unico-presentacion-de-nuevas-coberturas-para-la-exe",
+      "Artículo único. Presentación de nuevas coberturas para "
     ]
   ],
   "renovado": [
@@ -249485,6 +249989,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-13",
       "Artículo 13. Pase a la situación de no ejerciente."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-3",
+      "Artículo 3. Tratamiento de la información almacenada."
     ]
   ],
   "revisiones": [
@@ -252749,6 +253259,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-43",
       "Artículo 43. Informes."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title3",
+      "art-11",
+      "Artículo 11. Funciones generales."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-18",
+      "Artículo 18. Funcionamiento."
     ]
   ],
   "retribuidos": [
@@ -254133,6 +254655,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-34",
+      "Artículo 34. Autorizaciones de obstáculos."
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-8",
+      "Artículo 8. Convocatoria, instrucción, resolución y pag"
     ]
   ],
   "remuneracion": [
@@ -255789,6 +256323,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-7",
       "Artículo 7. Solicitud de autorización para la aplicació"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-9",
+      "Artículo 9. Gastos subvencionables."
     ]
   ],
   "relevo": [
@@ -255995,6 +256535,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-19",
       "Artículo 19. Identificación de las necesidades de las e"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "resultase": [
@@ -264245,6 +264791,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-8",
       "Artículo 8. Administración de radiofármacos con fines t"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title8",
+      "art-35",
+      "Artículo 35. Sistema de vigilancia."
     ]
   ],
   "resumenes": [
@@ -266765,6 +267317,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-98",
       "Artículo 98. Contraposición de intereses en el desempeñ"
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title4",
+      "art-30",
+      "Artículo 30. Depósito de los convenios o acuerdos de co"
     ]
   ],
   "reciprocas": [
@@ -267091,6 +267649,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-5",
+      "Artículo 5. Personas legitimadas para acceder a la info"
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title2",
+      "art-4",
+      "Artículo 4. Acuerdos bilaterales de carácter administra"
     ]
   ],
   "recuperar": [
@@ -267813,6 +268383,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-35",
       "Artículo 35. Depósito y tratamiento de los envíos posta"
+    ],
+    [
+      "BOE-A-2023-7939",
+      "title1",
+      "art-4",
+      "Artículo 4. Bachillerato."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-35",
+      "Artículo 35. Penalización derivada del incumplimiento d"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-47",
+      "Artículo 47. Reversibilidad de la rectificación de la m"
     ]
   ],
   "rescindir": [
@@ -268837,6 +269425,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-24",
       "Artículo 24. Regulación de los procedimientos administr"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-9",
+      "Artículo 9. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2023-8456",
+      "title4",
+      "art-12",
+      "Artículo 12. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-45",
+      "Artículo 45. Reducciones adicionales de la ayuda en la "
     ]
   ],
   "retribuyan": [
@@ -272013,6 +272619,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-18",
       "Artículo 18. Recuperación de las inversiones, o su valo"
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-14",
+      "Artículo 14. Incumplimiento y reintegro."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-45",
+      "Artículo 45. Reducciones adicionales de la ayuda en la "
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-46",
+      "Artículo 46. Reducciones de la ayuda adicionales en la "
     ]
   ],
   "reembolso": [
@@ -273757,6 +274381,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-15",
       "Artículo 15. Actuaciones de la autoridad laboral de no "
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-13",
+      "Artículo 13. Régimen de autorización previa de inversio"
     ]
   ],
   "reclamados": [
@@ -277077,6 +277707,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-34",
       "Artículo 34. Medidas en materia de contratación pública"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-9",
+      "Artículo 9. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-6",
+      "Artículo 6. Cuantía de las subvenciones."
     ]
   ],
   "respetaran": [
@@ -277871,6 +278513,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-9",
       "Artículo 9. Vigencia, seguimiento, evaluación y revisió"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-28",
+      "Artículo 28. Ayudas de Estado."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-27",
+      "Artículo 27. Igualdad de trato y no discriminación en l"
     ]
   ],
   "reconocera": [
@@ -280647,6 +281301,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General de Trabajo."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-69",
+      "Artículo 69. Medidas de protección frente a la violenci"
+    ],
+    [
+      "BOE-A-2023-2025",
+      "title1",
+      "articulo-unico-reordenacion-organica-de-los-archivos-histori",
+      "Artículo único. Reordenación orgánica de los archivos h"
     ]
   ],
   "residan": [
@@ -281336,6 +282002,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
     ],
     [
       "BOE-A-2024-3787",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de cobertura del Registro Estatal de"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-70",
+      "Artículo 70. Personas LGTBI menores de edad."
+    ],
+    [
+      "BOE-A-2023-4652",
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
@@ -282061,6 +282745,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos de desarrollo del periodo de con"
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title3",
+      "art-11",
+      "Artículo 11. Actos y datos inscribibles."
+    ],
+    [
+      "BOE-A-2023-4653",
+      "title4",
+      "art-17",
+      "Artículo 17. El Consejo de Participación."
+    ],
+    [
+      "BOE-A-2023-4653",
+      "title4",
+      "art-18",
+      "Artículo 18. Comisiones Ejecutivas Territoriales."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-35",
+      "Artículo 35. Características de las cisternas o depósit"
     ]
   ],
   "reincorporado": [
@@ -284523,6 +285231,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición del Órgano de coordinación del "
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-15",
+      "Artículo 15. Convocatorias y sesiones."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-22",
+      "Artículo 22. Elección de la Presidencia."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-8",
+      "Artículo 8. Puntos de muestreo."
     ]
   ],
   "representaran": [
@@ -286073,6 +286799,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Comisión tripartita del Mecanismo RED secto"
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title5",
+      "art-21",
+      "Artículo 21. Junta de Inversiones Exteriores."
     ]
   ],
   "respondera": [
@@ -287205,6 +287937,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-17",
       "Artículo 17. Información y asesoramiento sobre la contr"
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-5",
+      "Artículo 5. Personas legitimadas para acceder a la info"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title5",
+      "art-23",
+      "Artículo 23. Obligaciones de los agentes económicos."
     ]
   ],
   "responderan": [
@@ -288869,6 +289613,36 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-19",
+      "Artículo 19. Justificación de los gastos y solicitudes "
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas ante la presencia de HLB y de los o"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-23",
+      "Artículo 23. Actuaciones generales ante incidencias."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title6",
+      "art-69",
+      "Artículo 69. Tipos de análisis y frecuencia de los cont"
     ]
   ],
   "reingreso": [
@@ -300043,6 +300817,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-33",
       "Artículo 33. Prescripción y uso de medicamentos antimic"
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-3",
+      "Artículo 3. Tratamiento de la información almacenada."
     ]
   ],
   "reestructuraciones": [
@@ -300099,6 +300879,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
       "Artículo tercero. Modificación de las Normas para la Fo"
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-14",
+      "Artículo 14. Cuestiones generales."
     ]
   ],
   "repercusion": [
@@ -301219,6 +302005,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title22",
       "art-458",
       "Art. 458."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title7",
+      "art-73",
+      "Artículo 73. Infracciones y sanciones en materia de sal"
     ]
   ],
   "remitiendo": [
@@ -301689,6 +302481,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-11",
       "Artículo 11. Inspecciones."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-27",
+      "Artículo 27. Informes de planes o instrumentos de orden"
     ]
   ],
   "revocaciones": [
@@ -301877,6 +302675,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-21",
       "Artículo 21. Registro de entidades con Distintivo de Ig"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title2",
+      "art-7",
+      "Artículo 7. Licencia previa de funcionamiento de instal"
     ]
   ],
   "replantearse": [
@@ -303305,6 +304109,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-74",
       "Artículo 74. Sustituciones."
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title2",
+      "art-5",
+      "Artículo 5. Declaración de las inversiones extranjeras "
     ]
   ],
   "repartidos": [
@@ -303795,6 +304605,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-30",
       "Artículo 30. Jornada, horario, vacaciones, permisos, li"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-35",
+      "Artículo 35. Verificación, vigilancia y salvaguarda del"
     ]
   ],
   "redactara": [
@@ -306347,6 +307163,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-8",
       "Artículo 8. Resultado de los reconocimientos médicos de"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-38",
+      "Artículo 38. Protección internacional."
     ]
   ],
   "recuento": [
@@ -309323,6 +310145,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-27",
       "Artículo 27. Régimen de responsabilidad en los estudios"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title7",
+      "art-33",
+      "Artículo 33. Régimen de responsabilidad."
     ]
   ],
   "recurrible": [
@@ -309763,6 +310591,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-17",
       "Artículo 17. Diversificación en la cadena de suministro"
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimiento de autorización de uso de los"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-44",
+      "Artículo 44. Procedimiento para la rectificación regist"
     ]
   ],
   "renunciado": [
@@ -311657,6 +312497,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-136",
       "Artículo 136. Mercado objetivo y estrategia de distribu"
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-3",
+      "Artículo 3. Elementos básicos de la imagen corporativa "
     ]
   ],
   "revocable": [
@@ -313491,6 +314337,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-63",
       "Artículo 63. Obligación de relacionarse electrónicament"
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-9",
+      "Artículo 9. Requisitos, forma y lugar de presentación d"
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title4",
+      "art-19",
+      "Artículo 19. Subsanación de defectos."
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title2",
+      "art-6",
+      "Artículo 6. Gestión por medios electrónicos."
     ]
   ],
   "reparos": [
@@ -313853,6 +314717,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-28",
       "Artículo 28. Infracciones en materia de gestión económi"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-27",
+      "Artículo 27. Informes de planes o instrumentos de orden"
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title4",
+      "art-11",
+      "Artículo 11. Funcionamiento del Consejo Rector."
     ]
   ],
   "rectificaciones": [
@@ -314329,6 +315205,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-9",
       "Artículo 9. La secretaría."
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title4",
+      "art-13",
+      "Artículo 13. La secretaría del Consejo."
     ]
   ],
   "revestir": [
@@ -318187,6 +319069,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-36",
       "Artículo 36. Compromisos de las personas demandantes de"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-44",
+      "Artículo 44. Reducciones de la ayuda por ejecución inco"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-45",
+      "Artículo 45. Reducciones adicionales de la ayuda en la "
     ]
   ],
   "reindustrializacion": [
@@ -318833,6 +319727,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimientos en medicina nuclear."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-11",
+      "Artículo 11. Reducción de emisiones en la explotación."
     ]
   ],
   "resulta": [
@@ -322107,6 +323007,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-19",
+      "Artículo 19. Justificación de los gastos y solicitudes "
+    ],
+    [
+      "BOE-A-2023-4652",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "retributivos": [
@@ -323341,6 +324253,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones del Órgano de coordinación del Si"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-11",
+      "Artículo 11. Acceso al agua y población vulnerable."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title4",
+      "art-14",
+      "Artículo 14. Registro de las explotaciones de ganado bo"
     ]
   ],
   "remanentes": [
@@ -326751,6 +327675,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-9",
       "Artículo 9. Actuaciones de la autoridad laboral durante"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de bienestar animal de las explo"
     ]
   ],
   "revestiran": [
@@ -329359,6 +330289,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-58",
       "Artículo 58. Interposición de la cuestión de nulidad."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-36",
+      "Artículo 36. Penalización por incumplimiento del método"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-40",
+      "Artículo 40. Penalizaciones en relación con la cosecha "
     ]
   ],
   "reiteradas": [
@@ -329535,6 +330477,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-28",
       "Artículo 28. Condiciones de venta a distancia de medica"
+    ],
+    [
+      "BOE-A-2023-11073",
+      "title2",
+      "art-28",
+      "Artículo 28. Competencias de la División de Promoción d"
     ]
   ],
   "resistencia": [
@@ -331973,6 +332921,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-del-dominio-pub",
       "Artículo primero. Modificación del Reglamento del Domin"
+    ],
+    [
+      "BOE-A-2023-12204",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2023-8576",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Reglamento General de las "
+    ],
+    [
+      "BOE-A-2023-8576",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación del Reglamento del Impuesto so"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title7",
+      "art-30",
+      "Artículo 30. Investigaciones clínicas realizadas para d"
     ]
   ],
   "residenciales": [
@@ -332383,6 +333355,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-40",
       "Artículo 40. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-73",
+      "Artículo 73. Personas mayores LGTBI."
     ]
   ],
   "reforma": [
@@ -334901,6 +335879,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-6",
       "Artículo 6. Tramitación y requisitos."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-7",
+      "Artículo 7. Estadísticas y estudios."
     ]
   ],
   "refrendo": [
@@ -335661,6 +336645,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-6",
       "Artículo 6. Organización del procedimiento de concesión"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title6",
+      "art-28",
+      "Artículo 28. Circulación en el mercado de la Unión Euro"
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title4",
+      "art-9",
+      "Artículo 9. Régimen de comunicaciones de información."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-38",
+      "Artículo 38. Protección internacional."
     ]
   ],
   "rechazada": [
@@ -336449,6 +337457,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title4",
+      "art-13",
+      "Artículo 13. La secretaría del Consejo."
     ]
   ],
   "representa": [
@@ -340863,6 +341877,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas urgentes para hacer frente a las pe"
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-17",
+      "Artículo 17. Exenciones."
     ]
   ],
   "remover": [
@@ -344449,6 +345469,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-128",
       "Artículo 128. Ordenación y supervisión de entidades ase"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-30",
+      "Artículo 30. Penalizaciones relativas a la ayuda adicio"
     ]
   ],
   "religiosa": [
@@ -345283,6 +346309,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidades de las organizaciones interprof"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-23",
+      "Artículo 23. Material didáctico respetuoso con la diver"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-25",
+      "Artículo 25. Medidas en el ámbito de la cultura y el oc"
     ]
   ],
   "receptoras": [
@@ -346405,6 +347443,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-32",
       "Artículo 32. Receta veterinaria."
+    ],
+    [
+      "BOE-A-2023-5364",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2010-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2010,"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-18",
+      "Artículo 18. Educación sexual y reproductiva."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-58",
+      "Artículo 58. Formación del personal sanitario, investig"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "reciproco": [
@@ -346829,6 +347891,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-23",
+      "Artículo 23. Material didáctico respetuoso con la diver"
     ]
   ],
   "recibirlas": [
@@ -348349,6 +349417,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-9",
       "Artículo 9. Estructura orgánica y funcionamiento."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title7",
+      "art-31",
+      "Artículo 31. Acceso a los ejemplares identificativos de"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title5",
+      "art-26",
+      "Artículo 26. Establecimientos de venta al público de pr"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-32",
+      "Artículo 32. Toma de captación."
     ]
   ],
   "reunido": [
@@ -350801,6 +351887,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-11",
       "Artículo 11. Inspecciones."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title5",
+      "art-79",
+      "Artículo 79. Infracciones."
     ]
   ],
   "respetuosas": [
@@ -351823,6 +352915,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-5",
       "Artículo 5. Exclusión de rentas vinculadas a la sustanc"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-44",
+      "Artículo 44. Procedimiento para la rectificación regist"
     ]
   ],
   "religiosas": [
@@ -352851,6 +353949,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-14",
       "Artículo 14. Venta con pérdida."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-49",
+      "Artículo 49. Adecuación de documentos a la mención regi"
     ]
   ],
   "replicable": [
@@ -353811,6 +354915,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-27",
       "Artículo 27. Procedimiento de aprobación de los Planes "
+    ],
+    [
+      "BOE-A-2023-8456",
+      "title4",
+      "art-11",
+      "Artículo 11. Efectos por variación en las competencias "
+    ],
+    [
+      "BOE-A-2023-7941",
+      "title1",
+      "art-6",
+      "Artículo 6. Revisión del anexo."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-17",
+      "Artículo 17. Vigilancia sanitaria."
     ]
   ],
   "recae": [
@@ -354155,6 +355277,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-9",
       "Artículo 9. Estructura orgánica y funcionamiento."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-16",
+      "Artículo 16. Legitimación para solicitar anotaciones pr"
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title4",
+      "art-7",
+      "Artículo 7. Órganos de gobierno y ejecutivos."
     ]
   ],
   "revalorizacion": [
@@ -357101,6 +358235,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-34",
+      "Artículo 34. Autorizaciones de obstáculos."
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title2",
+      "art-3",
+      "Artículo 3. Objetivos del SIEX."
     ]
   ],
   "remitirla": [
@@ -363999,6 +365145,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-14",
       "Artículo 14. Ejercicio de la profesión."
+    ],
+    [
+      "BOE-A-2023-7939",
+      "title1",
+      "art-4",
+      "Artículo 4. Bachillerato."
     ]
   ],
   "reputacion": [
@@ -365083,6 +366235,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-27",
       "Artículo 27. Gestión de seguridad por los Centros de Op"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title4",
+      "art-54",
+      "Artículo 54. Detección de peligros y eventos peligrosos"
     ]
   ],
   "realizarla": [
@@ -368783,6 +369941,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-37",
       "Artículo 37. Procedimiento a seguir respecto de los obj"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-39",
+      "Artículo 39. Penalizaciones aplicables a los destinatar"
     ]
   ],
   "retiradas": [
@@ -369061,6 +370225,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-15",
+      "Artículo 15. Orden en la aplicación de diferentes penal"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-20",
+      "Artículo 20. Principios generales."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-32",
+      "Artículo 32. Retirada de la ayuda."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-38",
+      "Artículo 38. Penalizaciones derivadas de los controles "
     ]
   ],
   "resultasen": [
@@ -369417,6 +370605,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-21",
       "Artículo 21. Estatuto del alumnado."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-27",
+      "Artículo 27. Informes de planes o instrumentos de orden"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-28",
+      "Artículo 28. Informes favorables en casos de excepción."
     ]
   ],
   "reputaran": [
@@ -370703,6 +371903,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-113",
       "Artículo 113. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title3",
+      "art-12",
+      "Artículo 12. Documentación a depositar."
     ]
   ],
   "requiriendo": [
@@ -371053,6 +372259,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-17",
       "Artículo 17. Composición y funcionamiento de la Comisió"
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-20",
+      "Artículo 20. Funcionamiento."
     ]
   ],
   "reiterada": [
@@ -371655,6 +372867,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-35",
       "Artículo 35. Cese de miembros de la Junta Directiva."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-44",
+      "Artículo 44. Procedimiento para la rectificación regist"
     ]
   ],
   "reducirse": [
@@ -372733,6 +373951,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-6",
       "Artículo 6. Tramitación y requisitos."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title6",
+      "art-22",
+      "Artículo 22. Trámites de información pública y audienci"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title6",
+      "art-23",
+      "Artículo 23. Difusión de las servidumbres aeronáuticas."
     ]
   ],
   "revocada": [
@@ -378065,6 +379295,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-4",
+      "Artículo 4. Manual de identidad corporativa de la Red d"
     ]
   ],
   "reproduzca": [
@@ -380279,6 +381515,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-26",
       "Artículo 26. Planes de fomento de reutilización del agu"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-35",
+      "Artículo 35. Penalización derivada del incumplimiento d"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-32",
+      "Artículo 32. Toma de captación."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-36",
+      "Artículo 36. Tratamiento de potabilización."
     ]
   ],
   "reflejando": [
@@ -381595,6 +382849,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-18",
       "Artículo 18. Causas de inadmisión."
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title3",
+      "art-13",
+      "Artículo 13. Publicidad y forma de acceso a la informac"
     ]
   ],
   "revisten": [
@@ -382097,6 +383357,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-7",
       "Artículo 7. Contenido."
+    ],
+    [
+      "BOE-A-2023-8456",
+      "title4",
+      "art-11",
+      "Artículo 11. Efectos por variación en las competencias "
     ]
   ],
   "redactandose": [
@@ -382473,6 +383739,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-9",
       "Artículo 9. Derecho a un lenguaje claro en los actos, r"
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title5",
+      "art-21",
+      "Artículo 21. Junta de Inversiones Exteriores."
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title3",
+      "art-17",
+      "Artículo 17. Forma de practicar los asientos."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title4",
+      "art-16",
+      "Artículo 16. Organismos notificados."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title4",
+      "art-17",
+      "Artículo 17. Obligaciones de los organismos notificados"
     ]
   ],
   "rechazando": [
@@ -383813,6 +385103,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-6",
       "Artículo 6. Plan de abonado."
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "reponer": [
@@ -386735,6 +388031,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-59",
+      "Artículo 59. Protocolos de actuación en el ámbito de la"
     ]
   ],
   "removidos": [
@@ -388417,6 +389719,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-19",
       "Artículo 19. Análisis de riesgos por los suministradore"
+    ],
+    [
+      "BOE-A-2023-7941",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de las cantidades entre las di"
     ]
   ],
   "retroaccion": [
@@ -389011,6 +390319,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-66",
       "Artículo 66. Rectificación de errores en resoluciones e"
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title6",
+      "art-28",
+      "Artículo 28. Modificación del asiento registral."
     ]
   ],
   "reclamando": [
@@ -389309,6 +390623,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-9",
       "Artículo 9. Comité de Gestión de la Red Estatal de Vigi"
+    ],
+    [
+      "BOE-A-2023-8456",
+      "title5",
+      "art-16",
+      "Artículo 16. Ajuste por el impuesto especial sobre los "
     ]
   ],
   "requirieran": [
@@ -390057,6 +391377,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-64",
       "Artículo 64. Rentas exentas."
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-20",
+      "Artículo 20. Régimen de autorización previa a las adqui"
     ]
   ],
   "revisable": [
@@ -392731,6 +394057,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-6",
       "Artículo 6. Simplificación de la tramitación en el alma"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-27",
+      "Artículo 27. Reducciones aplicables en el cálculo de la"
     ]
   ],
   "remediar": [
@@ -392889,6 +394221,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-117",
       "Artículo 117."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-21",
+      "Artículo 21. Consideraciones específicas en relación co"
     ]
   ],
   "rendira": [
@@ -395963,6 +397301,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-19",
       "Artículo 19. Identificación de las necesidades de las e"
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title4",
+      "art-9",
+      "Artículo 9. Procedimiento para el establecimiento del n"
     ]
   ],
   "recibiera": [
@@ -396413,6 +397757,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-22",
       "Artículo 22. Información resumida de cada jurisdicción."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title5",
+      "art-63",
+      "Artículo 63. Transparencia y acceso a la información."
     ]
   ],
   "repeticion": [
@@ -399869,6 +401219,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios de la prestación de servicios ga"
+    ],
+    [
+      "BOE-A-2023-7939",
+      "title1",
+      "art-3",
+      "Artículo 3. Educación Secundaria Obligatoria."
     ]
   ],
   "renunciara": [
@@ -400077,6 +401433,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-44",
       "Artículo 44. Actas de Inspección."
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title3",
+      "art-17",
+      "Artículo 17. Forma de practicar los asientos."
     ]
   ],
   "replanteado": [
@@ -400963,6 +402325,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "reponiendo": [
@@ -401417,6 +402785,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-31",
       "Artículo 31. Elaboración de las cuentas anuales, plan d"
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title7",
+      "art-27",
+      "Artículo 27. Recursos económicos."
     ]
   ],
   "revertira": [
@@ -401449,6 +402823,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-26",
+      "Artículo 26. Recuperación de derechos de ayuda básica a"
     ]
   ],
   "reparable": [
@@ -402455,6 +403835,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-10",
       "Artículo 10. Obligación de resolución de reclamaciones "
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "redondas": [
@@ -403379,6 +404765,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-25",
       "Artículo 25. Registro de las actuaciones."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title2",
+      "art-4",
+      "Artículo 4. Relaciones con la Administración General de"
     ]
   ],
   "reclame": [
@@ -403753,6 +405145,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-146",
       "Artículo 146."
+    ],
+    [
+      "BOE-A-2023-11073",
+      "title2",
+      "art-22",
+      "Artículo 22. Competencias de la División de Supervisión"
     ]
   ],
   "representara": [
@@ -405457,6 +406855,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición del Órgano de coordinación del "
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-4",
+      "Artículo 4. Agrupaciones beneficiarias y requisitos de "
     ]
   ],
   "redistribucion": [
@@ -405807,6 +407211,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas de buenas prácticas para el sector"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-21",
+      "Artículo 21. Modificación de la resolución de otorgamie"
     ]
   ],
   "regularizaciones": [
@@ -407033,6 +408443,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-26",
       "Artículo 26. Mantenimiento de las instalaciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "recargo": [
@@ -409703,6 +411119,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-10",
       "Artículo 10. Existencia de líneas de defensa."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-10",
+      "Artículo 10. Gestión de estiércoles de la explotación."
     ]
   ],
   "repostar": [
@@ -410816,6 +412238,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
     ],
     [
       "BOE-A-2024-3787",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-22",
+      "Artículo 22. Elección de la Presidencia."
+    ],
+    [
+      "BOE-A-2023-4652",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2023-4652",
       "title2",
       "art-4",
       "Artículo 4. Cuantías de las becas y ayudas al estudio d"
@@ -412417,6 +413857,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-10",
+      "Artículo 10. Prohibición de la circulación de vegetales"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title6",
+      "art-66",
+      "Artículo 66. Punto de cumplimiento en la empresa alimen"
     ]
   ],
   "reactivos": [
@@ -413215,6 +414667,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-5",
       "Artículo 5. Cuantía variable."
+    ],
+    [
+      "BOE-A-2023-4652",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-4652",
+      "title2",
+      "art-5",
+      "Artículo 5. Cuantía variable."
     ]
   ],
   "reexportados": [
@@ -413756,6 +415220,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
     ],
     [
       "BOE-A-2024-3787",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2023-4652",
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
@@ -415979,6 +417449,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto, finalidad y régimen jurídico aplica"
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividad subvencionable."
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
     ]
   ],
   "residencial": [
@@ -417255,6 +418743,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-30",
       "Artículo 30. Pago de las indemnizaciones."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-40",
+      "Artículo 40. Penalizaciones en relación con la cosecha "
     ]
   ],
   "refrescantes": [
@@ -417435,6 +418929,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title31",
       "art-37-7",
       "Artículo 37. Condicionado particular para extracción de"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-34",
+      "Artículo 34. Penalización por importes no subvencionabl"
     ]
   ],
   "recambio": [
@@ -418036,6 +419536,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
     ],
     [
       "BOE-A-2024-3787",
+      "title4",
+      "art-9",
+      "Artículo 9. Cálculo de la renta familiar."
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-6",
+      "Artículo 6. Cuantía de las subvenciones."
+    ],
+    [
+      "BOE-A-2023-4652",
       "title4",
       "art-9",
       "Artículo 9. Cálculo de la renta familiar."
@@ -419419,6 +420931,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-62",
       "Artículo 62. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2023-8456",
+      "title4",
+      "art-12",
+      "Artículo 12. Liquidación definitiva."
     ]
   ],
   "regularizadas": [
@@ -421409,6 +422927,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-24",
       "Artículo 24. Licencia Global de Proyecto de Transferenc"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-49",
+      "Artículo 49. Adecuación de documentos a la mención regi"
     ]
   ],
   "refrigerados": [
@@ -421703,6 +423227,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-11",
       "Artículo 11. Evaluación."
+    ],
+    [
+      "BOE-A-2023-7939",
+      "title1",
+      "art-4",
+      "Artículo 4. Bachillerato."
     ]
   ],
   "repartidas": [
@@ -422073,6 +423603,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-41",
       "Artículo 41. Comunicaciones o requerimientos."
+    ],
+    [
+      "BOE-A-2023-4653",
+      "title2",
+      "art-5",
+      "Artículo 5. La Dirección."
     ]
   ],
   "remunerara": [
@@ -424147,6 +425683,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-39",
       "Artículo 39. Notificación electrónica de prescripciones"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-4652",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2023-4652",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2023-4652",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
     ]
   ],
   "retomar": [
@@ -425085,6 +426645,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-94",
       "Artículo 94. Candidaturas."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-19",
+      "Artículo 19. Justificación de los gastos y solicitudes "
     ]
   ],
   "regidos": [
@@ -425525,6 +427091,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-36",
       "Artículo 36. Otras disposiciones sobre el régimen retri"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title4",
+      "art-57",
+      "Artículo 57. Medidas de gestión de riesgos en las zonas"
     ]
   ],
   "refugio": [
@@ -426077,6 +427649,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-41",
       "Artículo 41. Reagrupación familiar."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-38",
+      "Artículo 38. Protección internacional."
     ]
   ],
   "retorne": [
@@ -426247,6 +427825,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-37",
+      "Artículo 37. Familias del personal LGTBI del servicio e"
     ]
   ],
   "residido": [
@@ -426815,6 +428399,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-81",
       "Artículo 81."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title1",
+      "art-3",
+      "Artículo 3. Reglas generales."
     ]
   ],
   "realizarlas": [
@@ -426997,6 +428587,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-15",
       "Artículo 15. Pruebas de aceptación del equipamiento."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos para el otorgamiento de la licen"
     ]
   ],
   "reuniendo": [
@@ -427365,6 +428961,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-37",
       "Artículo 37. Sustitución."
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title6",
+      "art-16",
+      "Artículo 16. Procedimiento para el establecimiento del "
     ]
   ],
   "reentrada": [
@@ -427875,6 +429477,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-9",
       "Artículo 9. Causas de pérdida de la condición de reside"
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-11",
+      "Artículo 11. Régimen común de las autorizaciones."
     ]
   ],
   "reagrupados": [
@@ -428159,6 +429767,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-44",
       "Artículo 44. Proceso electoral."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title6",
+      "art-28",
+      "Artículo 28. Circulación en el mercado de la Unión Euro"
     ]
   ],
   "residen": [
@@ -430427,6 +432041,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-92",
       "Artículo 92."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-2",
+      "Artículo 2. Organización y funcionamiento del Registro."
     ]
   ],
   "relacionen": [
@@ -430765,6 +432385,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-63",
       "Artículo 63. Obligación de relacionarse electrónicament"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-51",
+      "Artículo 51. Adecuación de documentos al cambio de nomb"
     ]
   ],
   "retornen": [
@@ -432029,6 +433655,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-5",
       "Artículo 5. Alta como residente."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-13",
+      "Artículo 13. Subsanación, inadmisión y desistimiento."
     ]
   ],
   "requisitoria": [
@@ -433579,6 +435211,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-109",
       "Artículo 109. Régimen especial de la firma electrónica "
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-3",
+      "Artículo 3. Tratamiento de la información almacenada."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-5",
+      "Artículo 5. Personas legitimadas para acceder a la info"
     ]
   ],
   "remitiendola": [
@@ -433800,6 +435444,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
     ],
     [
       "BOE-A-2024-7035",
+      "title1",
+      "art-6",
+      "Artículo 6. Representante de la agrupación."
+    ],
+    [
+      "BOE-A-2023-11641",
       "title1",
       "art-6",
       "Artículo 6. Representante de la agrupación."
@@ -435359,6 +437009,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-33",
       "Artículo 33. Reconocimiento del derecho."
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-5",
+      "Artículo 5. Presentación de solicitudes."
     ]
   ],
   "reconociera": [
@@ -435593,6 +437249,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-65",
       "Artículo 65. Rectificación de errores en documentos rem"
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title3",
+      "art-18",
+      "Artículo 18. Rectificación de asientos."
     ]
   ],
   "reproducciones": [
@@ -436675,6 +438337,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-7",
       "Artículo 7. Órganos ejecutivos del FEGA."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-14",
+      "Artículo 14. Condicionalidad."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-15",
+      "Artículo 15. Orden en la aplicación de diferentes penal"
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title3",
+      "art-6",
+      "Artículo 6. El Registro Autonómico de Explotaciones Agr"
     ]
   ],
   "reintegre": [
@@ -438127,6 +439807,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-17",
       "Artículo 17. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title6",
+      "art-31",
+      "Artículo 31. Recursos económicos."
     ]
   ],
   "reproducido": [
@@ -439075,6 +440761,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-14",
       "Artículo 14. Autorización para la disposición inmediata"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-21",
+      "Artículo 21. Modificación de la resolución de otorgamie"
     ]
   ],
   "reordenar": [
@@ -439101,6 +440793,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title4",
+      "art-17",
+      "Artículo 17. Las unidades de valoración forense integra"
     ]
   ],
   "reiteradamente": [
@@ -439321,6 +441019,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title10",
       "art-149",
       "Artículo 149"
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos específicos de la solicitud par"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-19",
+      "Artículo 19. Justificación de los gastos y solicitudes "
     ]
   ],
   "recopilacion": [
@@ -442115,6 +443825,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-5",
       "Artículo 5. Presidencia del FEGA."
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title5",
+      "art-13",
+      "Artículo 13. Medidas de carácter provisional relativas "
     ]
   ],
   "resolutiva": [
@@ -442207,6 +443923,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-24",
       "Artículo 24. Intercambio de información."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-3",
+      "Artículo 3. Tratamiento de la información almacenada."
     ]
   ],
   "referenciado": [
@@ -443443,6 +445165,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-19",
       "Artículo 19. Cuestiones de competencia, incidentes de a"
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-6",
+      "Artículo 6. Forma de acceso a la información contenida "
     ]
   ],
   "reintegros": [
@@ -443925,6 +445653,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-2",
       "Artículo 2. Determinación de los excedentes de las enti"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-25",
+      "Artículo 25. Reintegros."
     ]
   ],
   "recapitulativas": [
@@ -444109,6 +445843,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-10",
       "Artículo 10. Contenido de las convocatorias."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-18",
+      "Artículo 18. Anticipos de pagos."
     ]
   ],
   "reanudandose": [
@@ -444607,6 +446347,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-14",
       "Artículo 14. Itinerario o plan de actuación."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-14",
+      "Artículo 14. Instrucción del procedimiento."
     ]
   ],
   "renunciase": [
@@ -445303,6 +447049,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title9",
       "art-215",
       "Artículo 215."
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title4",
+      "art-24",
+      "Artículo 24. Tramitación del procedimiento."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-46",
+      "Artículo 46. Efectos."
     ]
   ],
   "retribuyendo": [
@@ -450441,6 +452199,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-3",
       "Artículo 3. Exigencias administrativas."
+    ],
+    [
+      "BOE-A-2023-10051",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-10051",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-43",
+      "Artículo 43. Sustancias y medios filtrantes para el tra"
     ]
   ],
   "respetan": [
@@ -450569,6 +452345,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-8",
       "Artículo 8. Etiquetado facultativo."
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title3",
+      "art-5",
+      "Artículo 5. Procedimiento para el inicio de la tramitac"
     ]
   ],
   "recomendada": [
@@ -451439,6 +453221,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title9",
       "art-52",
       "Artículo 52. Gobierno de la Entidad."
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title4",
+      "art-8",
+      "Artículo 8. Consejo Rector."
     ]
   ],
   "resumidas": [
@@ -452693,6 +454481,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-38",
       "Artículo 38. Medidas de protección frente a represalias"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title5",
+      "art-79",
+      "Artículo 79. Infracciones."
     ]
   ],
   "restituidos": [
@@ -456391,6 +458185,42 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-82-2015-de-13",
       "Artículo segundo. Modificación del Real Decreto 82/2015"
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividad subvencionable."
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-5",
+      "Artículo 5. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-10",
+      "Artículo 10. Compatibilidad y acumulación de las subven"
     ]
   ],
   "retornados": [
@@ -459013,6 +460843,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-10",
       "Artículo 10. Sistema de gestión de la producción."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-74",
+      "Artículo 74. Personas intersexuales."
     ]
   ],
   "receta": [
@@ -459447,6 +461283,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-41",
       "Artículo 41. Registro de tratamientos con medicamentos "
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-15",
+      "Artículo 15. Ámbitos de inversión."
     ]
   ],
   "retiro": [
@@ -462305,6 +464147,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "reductores": [
@@ -464211,6 +466059,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-22",
       "Artículo 22. Servicios de los Puntos de Atención al Emp"
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title3",
+      "art-3",
+      "Artículo 3. Inscripción en el Registro de Operadores de"
     ]
   ],
   "reingresa": [
@@ -464305,6 +466159,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-50",
       "Artículo 50. Cancelación y suspensión de la inscripción"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-52",
+      "Artículo 52. Penalizaciones por incumplimiento de los r"
     ]
   ],
   "rederas": [
@@ -464481,6 +466341,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-15",
       "Artículo 15. Reintegro de los gastos suplidos."
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-9",
+      "Artículo 9. Distribución territorial de las subvencione"
     ]
   ],
   "recurre": [
@@ -464573,6 +466439,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title16",
       "art-327",
       "Artículo 327."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-34",
+      "Artículo 34. Suministro de agua mediante cisternas y de"
     ]
   ],
   "reglamenta": [
@@ -464637,6 +466509,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-14-bis",
       "Artículo 14 bis. Limitaciones a los usos del suelo en l"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-37",
+      "Artículo 37. Depósitos."
     ]
   ],
   "rejas": [
@@ -464773,6 +466651,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Conceptos incluidos en la determinación de "
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-6",
+      "Artículo 6. Cuantía de las subvenciones."
     ]
   ],
   "repartira": [
@@ -469371,6 +471255,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-32",
       "Artículo 32. Otras condiciones especiales de entrega de"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-12",
+      "Artículo 12. Presentación de solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-50",
+      "Artículo 50. Adecuación de los documentos expedidos a p"
     ]
   ],
   "rehusar": [
@@ -469737,6 +471633,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-19",
       "Artículo 19. Rectificación de deficiencias e inmoviliza"
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title3",
+      "art-18",
+      "Artículo 18. Rectificación de asientos."
     ]
   ],
   "reanude": [
@@ -470729,6 +472631,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-9",
       "Artículo 9. Cálculo de la renta familiar."
+    ],
+    [
+      "BOE-A-2023-8456",
+      "title3",
+      "art-6",
+      "Artículo 6. Compensaciones."
+    ],
+    [
+      "BOE-A-2023-4652",
+      "title4",
+      "art-9",
+      "Artículo 9. Cálculo de la renta familiar."
     ]
   ],
   "requiriendole": [
@@ -470907,6 +472821,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-65",
       "Artículo 65. Rectificación de errores en documentos rem"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-47",
+      "Artículo 47. Reversibilidad de la rectificación de la m"
     ]
   ],
   "rectificandola": [
@@ -476047,6 +477967,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-16",
       "Artículo 16. Derechos de los internos."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-25",
+      "Artículo 25. Medidas en el ámbito de la cultura y el oc"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
     ]
   ],
   "regulable": [
@@ -476647,6 +478579,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Planificación, información al público y seg"
+    ],
+    [
+      "BOE-A-2023-7941",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de las cantidades entre las di"
     ]
   ],
   "respetada": [
@@ -478085,6 +480023,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-36",
       "Artículo 36. Revisión del clima de negocios a través de"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-54",
+      "Artículo 54. Reducciones de la ayuda en las intervencio"
     ]
   ],
   "registra": [
@@ -478417,6 +480361,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "receptaculo": [
@@ -478629,6 +480579,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-23",
       "Artículo 23. Sistema unificado de información sectorial"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title5",
+      "art-64",
+      "Artículo 64. Intercambio de información."
     ]
   ],
   "reproduciran": [
@@ -479363,6 +481319,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-15",
       "Artículo 15. Solicitudes de pago y documentación a pres"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-19",
+      "Artículo 19. Justificación de los gastos y solicitudes "
     ]
   ],
   "restringira": [
@@ -480177,6 +482139,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-18",
       "Artículo 18. Recuperación de las inversiones, o su valo"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-9",
+      "Artículo 9. Gastos subvencionables."
     ]
   ],
   "recubierta": [
@@ -480279,6 +482247,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-13",
       "Artículo 13. Periodo de mantenimiento de las inversione"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-18",
+      "Artículo 18. Penalización por sobredeclaración de super"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-23",
+      "Artículo 23. Cálculo de las penalizaciones."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-54",
+      "Artículo 54. Reducciones de la ayuda en las intervencio"
     ]
   ],
   "reutilizarse": [
@@ -481775,6 +483761,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-37",
       "Artículo 37. Cuotas con destinos específicos."
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-15",
+      "Artículo 15. Ámbitos de inversión."
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-17",
+      "Artículo 17. Exenciones."
     ]
   ],
   "recomendadas": [
@@ -482885,6 +484883,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-11",
       "Artículo 11. Obligaciones de los importadores."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "reconduccion": [
@@ -483247,6 +485251,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-6",
       "Artículo 6. Elementos críticos de una red 5G."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title5",
+      "art-16",
+      "Artículo 16. Actividades que pueden suponer un foco de "
     ]
   ],
   "recualificadas": [
@@ -483847,6 +485857,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-19",
       "Artículo 19. Finalidad, elaboración y contenido."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-20",
+      "Artículo 20. Principios generales."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-22",
+      "Artículo 22. Flexibilidades respecto al retraso en las "
     ]
   ],
   "responsablemente": [
@@ -483941,6 +485963,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-24",
+      "Artículo 24. Programas de información en el ámbito educ"
     ]
   ],
   "regladas": [
@@ -484233,6 +486261,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "articulo-veintiuno",
       "Artículo veintiuno"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-37",
+      "Artículo 37. Depósitos."
     ]
   ],
   "remociones": [
@@ -484921,6 +486955,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-11",
       "Artículo 11. Sistema de controles."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title4",
+      "art-16",
+      "Artículo 16. Organismos notificados."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title1",
+      "art-6",
+      "Artículo 6. Facilitar datos falsos o información incorr"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-31",
+      "Artículo 31. Incumplimiento de los requisitos de subven"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-38",
+      "Artículo 38. Penalizaciones derivadas de los controles "
     ]
   ],
   "reingresado": [
@@ -485019,6 +487077,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-8",
       "Artículo 8. Obligaciones de información en materia de n"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-15",
+      "Artículo 15. Igualdad y no discriminación LGTBI en las "
     ]
   ],
   "reproductivos": [
@@ -485243,6 +487307,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-13",
       "Artículo 13. Requisitos adicionales para perros, gatos "
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "reproductivo": [
@@ -485389,6 +487459,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-6",
       "Artículo 6. Actuaciones objeto de subvención y gastos s"
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "reversibles": [
@@ -485623,6 +487699,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-76",
       "Artículo 76. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2023-7941",
+      "title1",
+      "art-4",
+      "Artículo 4. Determinación de la compensación equitativa"
     ]
   ],
   "resume": [
@@ -485785,6 +487867,54 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title13",
       "art-123",
       "Artículo 123. Cuantía y particularidades que afectan al"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title1",
+      "art-5",
+      "Artículo 5. Garantías sanitarias de los productos."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title3",
+      "art-11",
+      "Artículo 11. Reprocesamiento de productos de un solo us"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title3",
+      "art-12",
+      "Artículo 12. Actividades del fabricante del producto re"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title3",
+      "art-13",
+      "Artículo 13. Actividades de reprocesamiento en hospital"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title3",
+      "art-14",
+      "Artículo 14. Reprocesadores externos."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title3",
+      "art-15",
+      "Artículo 15. Utilización de productos de un solo uso re"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title5",
+      "art-18",
+      "Artículo 18. Registro de comercialización."
     ]
   ],
   "regulatorias": [
@@ -485913,6 +488043,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-36",
       "Artículo 36. Revisión del clima de negocios a través de"
+    ],
+    [
+      "BOE-A-2023-11073",
+      "title2",
+      "art-29",
+      "Artículo 29. Ejercicio de competencias."
     ]
   ],
   "recaudadora": [
@@ -486187,6 +488323,36 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-28",
       "Artículo 28. Inversiones reales."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-33",
+      "Artículo 33. Conducciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-36",
+      "Artículo 36. Tratamiento de potabilización."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-37",
+      "Artículo 37. Depósitos."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-38",
+      "Artículo 38. Red de distribución."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-39",
+      "Artículo 39. Actuaciones ante la puesta en marcha de un"
     ]
   ],
   "resalten": [
@@ -486521,6 +488687,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-27",
       "Artículo 27. Acuerdo para las dotaciones del Fondo RED "
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title2",
+      "art-4",
+      "Artículo 4. Objeto de las inversiones extranjeras en Es"
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title3",
+      "art-7",
+      "Artículo 7. Objeto de las inversiones españolas en el e"
     ]
   ],
   "recogiese": [
@@ -487905,6 +490083,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-9",
       "Artículo 9. Comunicación Nacional de España e Informe b"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title4",
+      "art-53",
+      "Artículo 53. Caracterización de las zonas de captación."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title4",
+      "art-54",
+      "Artículo 54. Detección de peligros y eventos peligrosos"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title4",
+      "art-55",
+      "Artículo 55. Control adecuado de las aguas en las zonas"
     ]
   ],
   "reforzados": [
@@ -488155,6 +490351,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-125",
       "Artículo 125. Mecanismo de aprovechamiento de fondos."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-27",
+      "Artículo 27. Reducciones aplicables en el cálculo de la"
     ]
   ],
   "residira": [
@@ -488423,6 +490625,42 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title2",
+      "art-4",
+      "Artículo 4. Integración e interoperabilidad de datos y "
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title3",
+      "art-6",
+      "Artículo 6. El Registro Autonómico de Explotaciones Agr"
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title3",
+      "art-7",
+      "Artículo 7. Sistemas informáticos del REA."
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title3",
+      "art-8",
+      "Artículo 8. Solicitudes de alta, baja o modificación de"
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title3",
+      "art-10",
+      "Artículo 10. Sistemas informáticos del CUE."
     ]
   ],
   "regepa": [
@@ -488485,6 +490723,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-34",
       "Artículo 34. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title3",
+      "art-8",
+      "Artículo 8. Solicitudes de alta, baja o modificación de"
     ]
   ],
   "recibio": [
@@ -493423,6 +495667,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-94",
       "Artículo 94. Candidaturas."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title3",
+      "art-7",
+      "Artículo 7. Ordenación."
     ]
   ],
   "recompensaran": [
@@ -493713,6 +495963,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-9",
       "Artículo 9. Fabricación de productos por centros sanita"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title2",
+      "art-9",
+      "Artículo 9. Fabricación de productos por hospitales par"
     ]
   ],
   "recurran": [
@@ -494057,6 +496313,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-15",
+      "Artículo 15. Ámbitos de inversión."
     ]
   ],
   "resumiran": [
@@ -496387,6 +498649,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-30",
       "Artículo 30. Obtención de un certificado de instructor,"
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-17",
+      "Artículo 17. Competencias."
     ]
   ],
   "reintegrarlo": [
@@ -497549,6 +499817,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-280",
       "Artículo 280."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de bienestar animal de las explo"
     ]
   ],
   "reanudarlas": [
@@ -497791,6 +500065,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
     ]
   ],
   "recetas": [
@@ -498555,6 +500835,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Comunicaciones."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-45",
+      "Artículo 45. Reducciones adicionales de la ayuda en la "
     ]
   ],
   "renunciaron": [
@@ -498655,6 +500941,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-15",
       "Artículo 15. Solicitudes de pago y documentación a pres"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-19",
+      "Artículo 19. Justificación de los gastos y solicitudes "
     ]
   ],
   "rebasamiento": [
@@ -498727,6 +501019,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-8",
       "Artículo 8. Medidas de control y erradicación."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas ante la presencia de HLB sin presen"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas ante la presencia de HLB y de los o"
     ]
   ],
   "restringiran": [
@@ -500267,6 +502571,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title11",
       "art-96",
       "Artículo 96."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title3",
+      "art-13",
+      "Artículo 13. Movimiento de los animales de las explotac"
     ]
   ],
   "rebasando": [
@@ -502501,6 +504823,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-22",
       "Artículo 22. Procedimiento para los productos que no cu"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-44",
+      "Artículo 44. Materiales que entren en contacto con el a"
     ]
   ],
   "recuperarlo": [
@@ -502761,6 +505089,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-38",
       "Artículo 38. Actividades de vigilancia del mercado."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-44",
+      "Artículo 44. Materiales que entren en contacto con el a"
     ]
   ],
   "remedio": [
@@ -502825,6 +505159,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title52",
       "art-897",
       "Artículo 897."
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title6",
+      "art-21",
+      "Artículo 21. Retirada y suspensión temporal de la acred"
     ]
   ],
   "recabarlos": [
@@ -504433,6 +506773,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-33",
+      "Artículo 33. Conducciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-34",
+      "Artículo 34. Suministro de agua mediante cisternas y de"
     ]
   ],
   "reprotoxicos": [
@@ -504747,6 +507105,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-43",
+      "Artículo 43. Sustancias y medios filtrantes para el tra"
     ]
   ],
   "rehabilitadas": [
@@ -504959,6 +507323,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-19",
+      "Artículo 19. Atención a la salud integral de las person"
     ]
   ],
   "reventas": [
@@ -505089,6 +507459,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-29",
       "Artículo 29. Comité de Gestión del Fondo RED de Flexibi"
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title2",
+      "art-5",
+      "Artículo 5. Declaración de las inversiones extranjeras "
     ]
   ],
   "reocupacion": [
@@ -505585,6 +507961,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-7",
       "Artículo 7. Estudios comprendidos y cuantías."
+    ],
+    [
+      "BOE-A-2023-4652",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos, cuantías y umbral de"
     ]
   ],
   "reclamos": [
@@ -506441,6 +508823,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-del-dominio-pub",
       "Artículo primero. Modificación del Reglamento del Domin"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-5",
+      "Artículo 5. Características y requisitos específicos de"
     ]
   ],
   "retrocedidos": [
@@ -506571,6 +508959,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-7",
       "Artículo 7. Licencia previa de funcionamiento de instal"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title2",
+      "art-7",
+      "Artículo 7. Licencia previa de funcionamiento de instal"
     ]
   ],
   "revalidaciones": [
@@ -506588,6 +508982,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
     ],
     [
       "BOE-A-2025-21298",
+      "title2",
+      "art-7",
+      "Artículo 7. Licencia previa de funcionamiento de instal"
+    ],
+    [
+      "BOE-A-2023-7416",
       "title2",
       "art-7",
       "Artículo 7. Licencia previa de funcionamiento de instal"
@@ -507071,6 +509471,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-noveno",
       "Artículo noveno"
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-18",
+      "Artículo 18. Funcionamiento."
     ]
   ],
   "rendido": [
@@ -507347,6 +509753,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-36",
       "Artículo 36. Comprobación del contenido de los envíos."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-14",
+      "Artículo 14. Instrucción del procedimiento."
     ]
   ],
   "refractarios": [
@@ -507697,6 +510109,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-22",
       "Artículo 22. Contenido y efectos de los reconocimientos"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-47",
+      "Artículo 47. Reversibilidad de la rectificación de la m"
     ]
   ],
   "respaldos": [
@@ -508821,6 +511239,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-6",
       "Artículo 6. Actuaciones objeto de subvención y gastos s"
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividad subvencionable."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
     ]
   ],
   "restando": [
@@ -508847,6 +511277,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-15",
       "Artículo 15. Facturas rectificativas."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-44",
+      "Artículo 44. Reducciones de la ayuda por ejecución inco"
     ]
   ],
   "reportados": [
@@ -511137,6 +513573,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-28-bis",
       "Artículo 28 bis. Cómputo de las participaciones signifi"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-4",
+      "Artículo 4. Agrupaciones beneficiarias y requisitos de "
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-12",
+      "Artículo 12. Presentación de solicitudes de ayuda."
     ]
   ],
   "recomendatorio": [
@@ -511169,6 +513617,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-17",
       "Artículo 17. Instalaciones nucleares."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title3",
+      "art-11",
+      "Artículo 11. Reprocesamiento de productos de un solo us"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title3",
+      "art-12",
+      "Artículo 12. Actividades del fabricante del producto re"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title3",
+      "art-13",
+      "Artículo 13. Actividades de reprocesamiento en hospital"
     ]
   ],
   "reentrenamiento": [
@@ -511197,6 +513663,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-18",
       "Artículo 18. Causas de inadmisión."
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title3",
+      "art-13",
+      "Artículo 13. Publicidad y forma de acceso a la informac"
     ]
   ],
   "renovarla": [
@@ -511401,6 +513873,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-122",
       "Artículo 122. Incentivos en relación con el análisis."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title3",
+      "art-12",
+      "Artículo 12. Limitaciones de construcción y de alturas."
     ]
   ],
   "reconsideraran": [
@@ -512721,6 +515199,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-103",
       "Artículo 103. Prohibición de publicidad."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title4",
+      "art-14",
+      "Artículo 14. Servidumbre de limitación de actividades."
     ]
   ],
   "resenan": [
@@ -516329,6 +518813,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-106",
       "Artículo 106. Declaración gráfica de superficies."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "reembolsada": [
@@ -516669,6 +519159,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-378",
       "Artículo 378. Cierre del Registro por falta de depósito"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-44",
+      "Artículo 44. Procedimiento para la rectificación regist"
     ]
   ],
   "reenumera": [
@@ -516835,6 +519331,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-19",
+      "Artículo 19. Atención a la salud integral de las person"
     ]
   ],
   "retrocompatibilidad": [
@@ -517815,6 +520317,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-14",
       "Artículo 14. El Delegado o la Delegada Provincial."
+    ],
+    [
+      "BOE-A-2023-11073",
+      "title2",
+      "art-14",
+      "Artículo 14. Nombramiento y cese."
     ]
   ],
   "revitalizar": [
@@ -518093,6 +520601,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "recabadas": [
@@ -518107,6 +520621,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-7",
       "Artículo 7. Inversiones y gastos subvencionables."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-9",
+      "Artículo 9. Gastos subvencionables."
     ]
   ],
   "regulacionmercados": [
@@ -519027,6 +521547,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-9",
       "Artículo 9. Gestión de estiércoles en la explotación."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-10",
+      "Artículo 10. Gestión de estiércoles de la explotación."
     ]
   ],
   "regmaq": [
@@ -521315,6 +523841,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-17",
       "Artículo 17. Reetiquetado, reembalado y traducciones."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title5",
+      "art-20",
+      "Artículo 20. Reetiquetado, reembalado y traducciones."
     ]
   ],
   "recauchutadores": [
@@ -521741,6 +524273,180 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-25",
       "Artículo 25. Gestión financiera y administración del Fo"
+    ]
+  ],
+  "reflectores": [
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "reportarse": [
+    [
+      "BOE-A-2023-7937",
+      "title1",
+      "articulo-unico-presentacion-de-nuevas-coberturas-para-la-exe",
+      "Artículo único. Presentación de nuevas coberturas para "
+    ]
+  ],
+  "remit": [
+    [
+      "BOE-A-2023-7937",
+      "title1",
+      "articulo-unico-presentacion-de-nuevas-coberturas-para-la-exe",
+      "Artículo único. Presentación de nuevas coberturas para "
+    ]
+  ],
+  "reprocesar": [
+    [
+      "BOE-A-2023-7416",
+      "title3",
+      "art-11",
+      "Artículo 11. Reprocesamiento de productos de un solo us"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title3",
+      "art-13",
+      "Artículo 13. Actividades de reprocesamiento en hospital"
+    ]
+  ],
+  "reprocesados": [
+    [
+      "BOE-A-2023-7416",
+      "title3",
+      "art-11",
+      "Artículo 11. Reprocesamiento de productos de un solo us"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title3",
+      "art-12",
+      "Artículo 12. Actividades del fabricante del producto re"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title3",
+      "art-13",
+      "Artículo 13. Actividades de reprocesamiento en hospital"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title3",
+      "art-15",
+      "Artículo 15. Utilización de productos de un solo uso re"
+    ]
+  ],
+  "reprocesadores": [
+    [
+      "BOE-A-2023-7416",
+      "title3",
+      "art-11",
+      "Artículo 11. Reprocesamiento de productos de un solo us"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title3",
+      "art-14",
+      "Artículo 14. Reprocesadores externos."
+    ]
+  ],
+  "reprocesen": [
+    [
+      "BOE-A-2023-7416",
+      "title3",
+      "art-11",
+      "Artículo 11. Reprocesamiento de productos de un solo us"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title5",
+      "art-18",
+      "Artículo 18. Registro de comercialización."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title9",
+      "art-38",
+      "Artículo 38. Inspección."
+    ]
+  ],
+  "reprocesador": [
+    [
+      "BOE-A-2023-7416",
+      "title3",
+      "art-13",
+      "Artículo 13. Actividades de reprocesamiento en hospital"
+    ]
+  ],
+  "relacionas": [
+    [
+      "BOE-A-2023-6084",
+      "title3",
+      "art-5",
+      "Artículo 5. Objeto y funciones de Enaire, E.P.E."
+    ]
+  ],
+  "recloracion": [
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-37",
+      "Artículo 37. Depósitos."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-38",
+      "Artículo 38. Red de distribución."
+    ]
+  ],
+  "referencies": [
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-36",
+      "Artículo 36. Tratamiento de potabilización."
+    ]
+  ],
+  "rebosaderos": [
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-37",
+      "Artículo 37. Depósitos."
+    ]
+  ],
+  "recloraciones": [
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-38",
+      "Artículo 38. Red de distribución."
+    ]
+  ],
+  "reticom": [
+    [
+      "BOE-A-2022-23054",
+      "title3",
+      "art-6",
+      "Artículo 6. El Registro Autonómico de Explotaciones Agr"
+    ]
+  ],
+  "redefinido": [
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
     ]
   ]
 };

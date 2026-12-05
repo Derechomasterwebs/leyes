@@ -4725,6 +4725,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-30",
       "Artículo 30. Contabilidad y gestión económica."
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title6",
+      "art-18",
+      "Artículo 18. Requisitos generales para la acreditación."
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title4",
+      "art-31",
+      "Artículo 31. Depósito de las cuentas anuales."
     ]
   ],
   "luchar": [
@@ -6295,6 +6307,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-43",
       "Artículo 43. Procedimiento operativo para la coordinaci"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title4",
+      "art-14",
+      "Artículo 14. Servidumbre de limitación de actividades."
     ]
   ],
   "lucernarios": [

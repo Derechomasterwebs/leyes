@@ -10599,6 +10599,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-7",
       "Artículo 7. Estudios comprendidos y cuantías."
+    ],
+    [
+      "BOE-A-2023-4652",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos, cuantías y umbral de"
     ]
   ],
   "atiendan": [
@@ -10895,6 +10901,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-4",
       "Artículo 4. Valores esenciales."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-70",
+      "Artículo 70. Personas LGTBI menores de edad."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-71",
+      "Artículo 71. Personas LGTBI con discapacidad o en situa"
     ]
   ],
   "atribucion": [
@@ -13081,6 +13099,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-47",
       "Artículo 47. Administración y gestión ordinaria del per"
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title4",
+      "art-11",
+      "Artículo 11. Funcionamiento del Consejo Rector."
     ]
   ],
   "atribuyendose": [
@@ -18961,6 +18985,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-4",
       "Artículo 4. Elaboración y aprobación del Inventario Nac"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-11",
+      "Artículo 11. Reducción de emisiones en la explotación."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title5",
+      "art-19",
+      "Artículo 19. Régimen sancionador."
     ]
   ],
   "atendido": [
@@ -19731,6 +19767,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-9",
       "Artículo 9. Comisión Evaluadora del Distintivo de Igual"
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-6",
+      "Artículo 6. Forma de acceso a la información contenida "
     ]
   ],
   "atengan": [
@@ -19951,6 +19993,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-25",
       "Artículo 25. Juicio cambiario."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-5",
+      "Artículo 5. Características y requisitos específicos de"
     ]
   ],
   "atribuibles": [
@@ -21745,6 +21793,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-8",
       "Artículo 8. Inversiones que contribuyen a la mejora o a"
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title2",
+      "art-3",
+      "Artículo 3. Objetivos del SIEX."
     ]
   ],
   "athos": [
@@ -23045,6 +23099,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-7",
       "Artículo 7. Estudios comprendidos y cuantías."
+    ],
+    [
+      "BOE-A-2023-4652",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos, cuantías y umbral de"
     ]
   ],
   "atribuyendoles": [
@@ -23419,6 +23479,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title16",
       "art-318",
       "Art. 318."
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title5",
+      "art-21",
+      "Artículo 21. Junta de Inversiones Exteriores."
+    ],
+    [
+      "BOE-A-2023-9045",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación del calendario."
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title2",
+      "art-4",
+      "Artículo 4. Integración e interoperabilidad de datos y "
     ]
   ],
   "atenuando": [
@@ -23627,6 +23705,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-22",
       "Artículo 22. Información y asesoramiento sobre ofertas "
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title5",
+      "art-16",
+      "Artículo 16. Actividades que pueden suponer un foco de "
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "atlas": [
@@ -23735,6 +23825,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title9",
       "art-53",
       "Artículo 53. Recursos económicos de la Entidad."
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title3",
+      "art-5",
+      "Artículo 5. Objeto y funciones de Enaire, E.P.E."
     ]
   ],
   "atmosferas": [
@@ -24429,6 +24525,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-7",
       "Artículo 7. Requisitos Generales."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title5",
+      "art-15",
+      "Artículo 15. Obstáculos de gran altura e instalaciones "
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-31",
+      "Artículo 31. Condiciones para la realización de actuaci"
     ]
   ],
   "atentar": [
@@ -24581,6 +24689,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-28",
       "Artículo 28. Reglas generales."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "atane": [
@@ -24811,6 +24925,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-4",
+      "Artículo 4. Agrupaciones beneficiarias y requisitos de "
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-16",
+      "Artículo 16. Obligaciones de la agrupación beneficiaria"
     ]
   ],
   "atraviesen": [
@@ -25759,6 +25885,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-10",
       "Artículo 10. Mecanismos de información a la Comisión Eu"
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title2",
+      "art-5",
+      "Artículo 5. Accesibilidad."
     ]
   ],
   "atenderlo": [
@@ -25957,6 +26089,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-16",
       "Artículo 16. Principios rectores de las políticas públi"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title4",
+      "art-14",
+      "Artículo 14. Servidumbre de limitación de actividades."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "atenuacion": [
@@ -26091,6 +26235,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-60",
       "Artículo 60. Competencias en la aplicación del Reglamen"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title4",
+      "art-57",
+      "Artículo 57. Medidas de gestión de riesgos en las zonas"
     ]
   ],
   "atenderlas": [
@@ -27583,6 +27733,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-29",
       "Artículo 29. Exenciones ATFM"
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title3",
+      "art-5",
+      "Artículo 5. Objeto y funciones de Enaire, E.P.E."
     ]
   ],
   "atc": [
@@ -30101,6 +30257,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-10",
       "Artículo 10. Régimen general."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de bienestar animal de las explo"
     ]
   ],
   "atz": [

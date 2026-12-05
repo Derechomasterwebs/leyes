@@ -13371,6 +13371,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title11",
       "art-243",
       "Artículo 243."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-44",
+      "Artículo 44. Procedimiento para la rectificación regist"
     ]
   ],
   "formulados": [
@@ -16717,6 +16723,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones del Órgano de coordinación del Si"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-9",
+      "Artículo 9. Consejo de Participación de las Personas LG"
     ]
   ],
   "fondo": [
@@ -25425,6 +25437,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-14",
       "Artículo 14. Actividades de sanidad marítima."
+    ],
+    [
+      "BOE-A-2023-7939",
+      "title1",
+      "art-3",
+      "Artículo 3. Educación Secundaria Obligatoria."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-34",
+      "Artículo 34. Penalización por importes no subvencionabl"
     ]
   ],
   "folletos": [
@@ -25927,6 +25951,36 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-3",
+      "Artículo 3. Elementos básicos de la imagen corporativa "
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title1",
+      "art-5",
+      "Artículo 5. Garantías sanitarias de los productos."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title4",
+      "art-16",
+      "Artículo 16. Las unidades."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title4",
+      "art-17",
+      "Artículo 17. Las unidades de valoración forense integra"
     ]
   ],
   "foro": [
@@ -33537,6 +33591,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-9",
       "Artículo 9. Comisión Evaluadora del Distintivo de Igual"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-4",
+      "Artículo 4. Agrupaciones beneficiarias y requisitos de "
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas ante la presencia de organismos vec"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de bienestar animal de las explo"
     ]
   ],
   "formule": [
@@ -37717,6 +37795,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-31",
       "Artículo 31. Condiciones de suministro a distancia de m"
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title3",
+      "art-17",
+      "Artículo 17. Forma de practicar los asientos."
     ]
   ],
   "formalizarse": [
@@ -38529,6 +38613,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-10",
       "Artículo 10. Acuerdo complementario de destino a un paí"
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title5",
+      "art-11",
+      "Artículo 11. Diligencias."
     ]
   ],
   "formalizacion": [
@@ -41951,6 +42041,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-6",
       "Artículo 6. Comisión representativa de las personas tra"
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title7",
+      "art-30",
+      "Artículo 30. Endeudamiento y su autorización."
     ]
   ],
   "formulando": [
@@ -42199,6 +42295,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-2",
       "Artículo 2. Competencias de la Abogacía General del Est"
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición y funciones de la Comisión de C"
     ]
   ],
   "formadas": [
@@ -45039,6 +45141,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-28",
       "Artículo 28. Denuncia de la oferta pública de adhesión."
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-9",
+      "Artículo 9. Distribución territorial de las subvencione"
     ]
   ],
   "foral": [
@@ -48085,6 +48193,72 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title2",
+      "art-4",
+      "Artículo 4. Relación con el Instituto Nacional de Toxic"
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title3",
+      "art-8",
+      "Artículo 8. La dirección del instituto."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title3",
+      "art-9",
+      "Artículo 9. La subdirección de instituto."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title3",
+      "art-10",
+      "Artículo 10. El consejo de dirección."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title4",
+      "art-13",
+      "Artículo 13. Las áreas."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title4",
+      "art-14",
+      "Artículo 14. Los servicios."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title4",
+      "art-16",
+      "Artículo 16. Las unidades."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title4",
+      "art-17",
+      "Artículo 17. Las unidades de valoración forense integra"
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title6",
+      "art-24",
+      "Artículo 24. Sucesos con víctimas múltiples."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title6",
+      "art-25",
+      "Artículo 25. Colaboración internacional."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title7",
+      "art-28",
+      "Artículo 28. La comisión de docencia."
     ]
   ],
   "foros": [
@@ -48939,6 +49113,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-8",
       "Artículo 8. Dirección General de la Economía Social y d"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-36",
+      "Artículo 36. Acción exterior."
     ]
   ],
   "fomentara": [
@@ -51593,6 +51773,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title9",
       "art-100",
       "Artículo 100. Procedimiento para la protección provisio"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-10",
+      "Artículo 10. Prohibición de la circulación de vegetales"
     ]
   ],
   "formalicen": [
@@ -52479,6 +52665,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-6",
       "Artículo 6. Prescripción, dispensación y control de fár"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-12",
+      "Artículo 12. Presentación de solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title5",
+      "art-11",
+      "Artículo 11. Diligencias."
     ]
   ],
   "formulasen": [
@@ -52903,6 +53101,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-12",
       "Artículo 12. Documentación a presentar en la Jefatura d"
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos específicos de la solicitud par"
     ]
   ],
   "formularse": [
@@ -53793,6 +53997,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-24",
       "Artículo 24. Procedimiento de valoración y concesión de"
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title4",
+      "art-31",
+      "Artículo 31. Depósito de las cuentas anuales."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title6",
+      "art-20",
+      "Artículo 20. Iniciativa para para la aprobación de las "
     ]
   ],
   "fomentan": [
@@ -54231,6 +54447,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-72",
       "Artículo 72. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-49",
+      "Artículo 49. Formación del profesional en labores de fo"
     ]
   ],
   "formularios": [
@@ -54851,6 +55079,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-7",
       "Artículo 7. Solicitud de autorización para la aplicació"
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-4",
+      "Artículo 4. Datos que deben ser facilitados al Registro"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-13",
+      "Artículo 13. Documentación administrativa."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title5",
+      "art-62",
+      "Artículo 62. Sistema de Información Nacional de Agua de"
     ]
   ],
   "fotograficas": [
@@ -54907,6 +55153,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-18",
       "Artículo 18. Recogida de datos."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos específicos de la solicitud par"
     ]
   ],
   "formaba": [
@@ -55201,6 +55453,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-54",
       "Artículo 54. Fondo de Cooperación para Agua y Saneamien"
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title5",
+      "art-11",
+      "Artículo 11. Diligencias."
     ]
   ],
   "forzoso": [
@@ -56891,6 +57149,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-7",
       "Artículo 7. Constancia documental de la inscripción en "
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos específicos de la solicitud par"
     ]
   ],
   "formulase": [
@@ -57637,6 +57901,102 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Datos estadísticos."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento",
+      "Artículo único. Aprobación del Reglamento."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title2",
+      "art-2",
+      "Artículo 2. Creación."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title2",
+      "art-4",
+      "Artículo 4. Relación con el Instituto Nacional de Toxic"
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title2",
+      "art-5",
+      "Artículo 5. Calidad y servicio público de justicia."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title3",
+      "art-8",
+      "Artículo 8. La dirección del instituto."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title3",
+      "art-9",
+      "Artículo 9. La subdirección de instituto."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title3",
+      "art-11",
+      "Artículo 11. La coordinación de institutos."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title4",
+      "art-13",
+      "Artículo 13. Las áreas."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title4",
+      "art-14",
+      "Artículo 14. Los servicios."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title4",
+      "art-15",
+      "Artículo 15. Las secciones."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title5",
+      "art-18",
+      "Artículo 18. Personal destinado en los institutos."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title5",
+      "art-21",
+      "Artículo 21. Condición de autoridad e identificación."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title6",
+      "art-25",
+      "Artículo 25. Colaboración internacional."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title7",
+      "art-26",
+      "Artículo 26. Actividades de formación, docencia e inves"
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title7",
+      "art-29",
+      "Artículo 29. Colaboración con las universidades y otras"
     ]
   ],
   "formasen": [
@@ -58068,6 +58428,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
     ],
     [
       "BOE-A-2024-3787",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2023-4652",
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
@@ -58631,6 +58997,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-15",
       "Artículo 15. Apoyo al retorno."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-19",
+      "Artículo 19. Justificación de los gastos y solicitudes "
     ]
   ],
   "formulo": [
@@ -59583,6 +59961,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Modalidades y límites de impartición."
+    ],
+    [
+      "BOE-A-2023-9045",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación del calendario."
     ]
   ],
   "fotogrametria": [
@@ -61811,6 +62195,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-61",
       "Artículo 61. Tutor o tutora dual de empresa u organismo"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-34",
+      "Artículo 34. Instituto de la Juventud O.A."
     ]
   ],
   "focos": [
@@ -61969,6 +62359,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-331",
       "Artículo 331."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title5",
+      "art-16",
+      "Artículo 16. Actividades que pueden suponer un foco de "
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-32",
+      "Artículo 32. Toma de captación."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-33",
+      "Artículo 33. Conducciones."
     ]
   ],
   "foco": [
@@ -62241,6 +62649,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title5",
+      "art-16",
+      "Artículo 16. Actividades que pueden suponer un foco de "
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-75",
+      "Artículo 75. Personas LGTBI en situación de sinhogarism"
     ]
   ],
   "fortaleciendo": [
@@ -63319,6 +63739,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-17",
       "Artículo 17. Agua de riego."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-10",
+      "Artículo 10. Gestión de estiércoles de la explotación."
     ]
   ],
   "fonograficas": [
@@ -63327,6 +63753,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-12",
       "Artículo 12. Correcciones de valor: amortizaciones."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos específicos de la solicitud par"
     ]
   ],
   "fortalezcan": [
@@ -64231,6 +64663,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-11",
       "Artículo 11. Incentivos a la contratación indefinida."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-75",
+      "Artículo 75. Personas LGTBI en situación de sinhogarism"
     ]
   ],
   "fortaleny": [
@@ -64855,6 +65293,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-10",
       "Artículo 10. Procedimiento de obtención y utilización d"
+    ],
+    [
+      "BOE-A-2023-7941",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fonotecas": [
@@ -64937,6 +65381,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title23",
       "art-200",
       "Artículo 200. Artistas intérpretes o ejecutantes."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos específicos de la solicitud par"
     ]
   ],
   "fonografico": [
@@ -65273,6 +65723,14 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-54",
       "Artículo 54. Adjudicación de los contratos basados en u"
+    ]
+  ],
+  "fotonica": [
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-15",
+      "Artículo 15. Ámbitos de inversión."
     ]
   ]
 };

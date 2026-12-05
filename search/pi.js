@@ -2099,6 +2099,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title8",
       "art-40",
       "Artículo 40. Uso prudente de medicamentos."
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
     ]
   ],
   "pienso": [
@@ -2993,6 +3011,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-25",
       "Artículo 25. Casilleros domiciliarios."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-70",
+      "Artículo 70. Personas LGTBI menores de edad."
     ]
   ],
   "pignoraticios": [
@@ -6283,6 +6307,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-42",
       "Artículo 42. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-9",
+      "Artículo 9. Gastos subvencionables."
     ]
   ],
   "pie": [
@@ -6777,6 +6807,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-6",
       "Artículo 6. Características y descripción del pasaporte"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de bienestar animal de las explo"
     ]
   ],
   "pilas": [
@@ -7045,6 +7081,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title10",
       "art-236",
       "Artículo 236."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-18",
+      "Artículo 18. Funcionamiento."
     ]
   ],
   "pide": [
@@ -7877,6 +7919,30 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-41",
       "Artículo 41. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-6",
+      "Artículo 6. Datos de referencia para la aplicación de l"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title2",
+      "art-8",
+      "Artículo 8. Objeto y superficies delimitadoras de las s"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación de pistas a efectos de servid"
     ]
   ],
   "pipa": [
@@ -8035,6 +8101,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-37",
       "Artículo 37. Incumplimiento formal."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-35",
+      "Artículo 35. Características de las cisternas o depósit"
     ]
   ],
   "pico": [
@@ -8229,6 +8301,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-15",
       "Artículo 15. Regulación de usos que puedan dar lugar a "
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación de pistas a efectos de servid"
     ]
   ],
   "pignorado": [
@@ -9049,6 +9127,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-72",
       "Artículo 72. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title2",
+      "art-7",
+      "Artículo 7. Licencia previa de funcionamiento de instal"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title6",
+      "art-28",
+      "Artículo 28. Circulación en el mercado de la Unión Euro"
     ]
   ],
   "picadas": [
@@ -9545,6 +9641,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-31",
       "Artículo 31. Uso de dispositivos pirotécnicos en aconte"
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-19",
+      "Artículo 19. Régimen de autorización previa para invers"
     ]
   ],
   "piscicidas": [
@@ -11897,6 +11999,14 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-9",
       "Artículo 9. Concepto de modificación."
+    ]
+  ],
+  "pise": [
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-4",
+      "Artículo 4. Manual de identidad corporativa de la Red d"
     ]
   ]
 };

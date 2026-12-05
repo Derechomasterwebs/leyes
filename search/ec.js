@@ -7701,6 +7701,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "economias": [
@@ -7775,6 +7781,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-2",
       "Artículo 2. Objeto y fines."
+    ],
+    [
+      "BOE-A-2023-5704",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "eco": [
@@ -8873,6 +8885,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
     ]
   ],
   "economatos": [
@@ -10037,6 +10055,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-9",
       "Artículo 9. Difusión y sensibilización."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ecoinnovacion": [
@@ -11859,6 +11883,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-19",
       "Artículo 19. Controles oficiales."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-34",
+      "Artículo 34. Suministro de agua mediante cisternas y de"
     ]
   ],
   "ecotoxicologicamente": [
@@ -12143,6 +12173,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-4",
       "Artículo 4. Elaboración y aprobación del Inventario Nac"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-11",
+      "Artículo 11. Reducción de emisiones en la explotación."
     ]
   ],
   "ecfc2024m": [

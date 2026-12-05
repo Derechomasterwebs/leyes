@@ -6601,6 +6601,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-19",
       "Artículo 19. Secretario."
+    ],
+    [
+      "BOE-A-2023-11073",
+      "title2",
+      "art-15",
+      "Artículo 15. La Presidencia."
     ]
   ],
   "naviero": [
@@ -8363,6 +8369,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-26",
       "Artículo 26. Ejecución de garantías reales."
+    ],
+    [
+      "BOE-A-2023-6731",
+      "title1",
+      "art-2",
+      "Artículo 2. Formación militar y concesión de empleos ev"
+    ],
+    [
+      "BOE-A-2023-2025",
+      "title1",
+      "articulo-unico-reordenacion-organica-de-los-archivos-histori",
+      "Artículo único. Reordenación orgánica de los archivos h"
     ]
   ],
   "navieros": [
@@ -8541,6 +8559,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-155",
       "Artículo 155."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-74",
+      "Artículo 74. Personas intersexuales."
     ]
   ],
   "naufragados": [
@@ -11151,6 +11175,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-4",
       "Artículo 4. Compatibilidad del uso del agua regenerada "
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title6",
+      "art-22",
+      "Artículo 22. Trámites de información pública y audienci"
     ]
   ],
   "nacera": [
@@ -11573,6 +11603,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-19",
       "Artículo 19. Régimen especial de fiscalización limitada"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "nacido": [
@@ -14193,6 +14229,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-20",
       "Artículo 20. Funciones."
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title6",
+      "art-18",
+      "Artículo 18. Requisitos generales para la acreditación."
     ]
   ],
   "navarra": [
@@ -17173,6 +17215,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "articulo-treinta-permisos",
       "Artículo treinta. Permisos."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-22",
+      "Artículo 22. Flexibilidades respecto al retraso en las "
     ]
   ],
   "naturalmente": [
@@ -18339,6 +18387,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-9",
       "Artículo 9. Obras audiovisuales europeas objeto de la o"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-4",
+      "Artículo 4. Agrupaciones beneficiarias y requisitos de "
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-12",
+      "Artículo 12. Presentación de solicitudes de ayuda."
     ]
   ],
   "narcotica": [
@@ -19281,6 +19341,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title16",
       "art-341",
       "Art. 341."
+    ],
+    [
+      "BOE-A-2023-6731",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalización de la formación militar."
     ]
   ],
   "navios": [
@@ -19309,6 +19375,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-116",
       "Artículo 116."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "naufragada": [
@@ -19667,6 +19739,46 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ]
+  ],
+  "nanotecnologia": [
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-15",
+      "Artículo 15. Ámbitos de inversión."
+    ]
+  ],
+  "nanoelectronica": [
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-15",
+      "Artículo 15. Ámbitos de inversión."
+    ]
+  ],
+  "nanotecnologias": [
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-15",
+      "Artículo 15. Ámbitos de inversión."
+    ]
+  ],
+  "nabia": [
+    [
+      "BOE-A-2023-628",
+      "title5",
+      "art-64",
+      "Artículo 64. Intercambio de información."
+    ]
+  ],
+  "nasales": [
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de bienestar animal de las explo"
     ]
   ]
 };

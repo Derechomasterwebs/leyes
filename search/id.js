@@ -2495,6 +2495,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7937",
+      "title1",
+      "articulo-unico-presentacion-de-nuevas-coberturas-para-la-exe",
+      "Artículo único. Presentación de nuevas coberturas para "
     ]
   ],
   "identicas": [
@@ -3067,6 +3073,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-17",
       "Artículo 17. Certificaciones del Registro Oficial de Li"
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title4",
+      "art-7",
+      "Artículo 7. Obligaciones contables."
     ]
   ],
   "identificara": [
@@ -3825,6 +3837,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-19",
       "Artículo 19. Identificación de las necesidades de las e"
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title3",
+      "art-19",
+      "Artículo 19. Hoja electrónica registral y asignación de"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "identificados": [
@@ -5461,6 +5485,36 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-19",
       "Artículo 19. Identificación de las necesidades de las e"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-20",
+      "Artículo 20. Pago de la ayuda."
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title3",
+      "art-4",
+      "Artículo 4. Número de operador registrado."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas ante la presencia de organismos vec"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas ante la presencia de HLB sin presen"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title4",
+      "art-53",
+      "Artículo 53. Caracterización de las zonas de captación."
     ]
   ],
   "identificar": [
@@ -7241,6 +7295,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-23",
       "Artículo 23. Gestión de seguridad por los operadores 5G"
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-17",
+      "Artículo 17. Exenciones."
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title3",
+      "art-3",
+      "Artículo 3. Inscripción en el Registro de Operadores de"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-21",
+      "Artículo 21. Consideraciones específicas en relación co"
     ]
   ],
   "identificadas": [
@@ -9575,6 +9653,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-27",
       "Artículo 27. Casilleros concentrados pluridomiciliarios"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title6",
+      "art-29",
+      "Artículo 29. Exportación."
     ]
   ],
   "idioma": [
@@ -10441,6 +10525,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-34",
       "Artículo 34. Comunicaciones aeronáuticas."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos específicos de la solicitud par"
     ]
   ],
   "identico": [
@@ -12559,6 +12649,36 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-29",
       "Artículo 29. Requisitos del sitio web o aplicación móvi"
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-4",
+      "Artículo 4. Datos que deben ser facilitados al Registro"
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-13",
+      "Artículo 13. Requisitos de las solicitudes en supuestos"
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title6",
+      "art-28",
+      "Artículo 28. Modificación del asiento registral."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title7",
+      "art-30",
+      "Artículo 30. Publicidad de los expedientes."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title7",
+      "art-31",
+      "Artículo 31. Acceso a los ejemplares identificativos de"
     ]
   ],
   "ideas": [
@@ -13379,6 +13499,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title4",
+      "art-30",
+      "Artículo 30. Depósito de los convenios o acuerdos de co"
     ]
   ],
   "idoneos": [
@@ -13861,6 +13987,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title9",
       "art-33",
       "Artículo 33. Medidas de protección de la salud."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title9",
+      "art-39",
+      "Artículo 39. Medidas de protección de la salud."
     ]
   ],
   "identica": [
@@ -15167,6 +15305,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2",
       "Artículo 2. Criterios generales y operativos de definic"
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos específicos de la solicitud par"
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title5",
+      "art-11",
+      "Artículo 11. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-43",
+      "Artículo 43. Sustancias y medios filtrantes para el tra"
     ]
   ],
   "identificativa": [
@@ -17183,6 +17339,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-35",
       "Artículo 35. Contenido de la receta veterinaria."
+    ],
+    [
+      "BOE-A-2023-7937",
+      "title1",
+      "articulo-unico-presentacion-de-nuevas-coberturas-para-la-exe",
+      "Artículo único. Presentación de nuevas coberturas para "
     ]
   ],
   "identificable": [
@@ -17401,6 +17563,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-4",
+      "Artículo 4. Manual de identidad corporativa de la Red d"
     ]
   ],
   "idiomas": [
@@ -17985,6 +18153,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-3",
       "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2023-4652",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "idea": [
@@ -18047,6 +18221,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-31",
       "Artículo 31. Fomento de la economía social."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-19",
+      "Artículo 19. Justificación de los gastos y solicitudes "
     ]
   ],
   "identidades": [
@@ -18321,6 +18507,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-19",
       "Artículo 19. Integración de la información."
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-3",
+      "Artículo 3. Elementos básicos de la imagen corporativa "
     ]
   ],
   "identificador": [
@@ -18623,6 +18815,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-7",
       "Artículo 7. Contenido."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-4",
+      "Artículo 4. Datos que deben ser facilitados al Registro"
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-3",
+      "Artículo 3. Elementos básicos de la imagen corporativa "
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title5",
+      "art-18",
+      "Artículo 18. Registro de comercialización."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title5",
+      "art-19",
+      "Artículo 19. Identificación y trazabilidad de los produ"
     ]
   ],
   "identificables": [
@@ -19795,6 +20011,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-24",
       "Artículo 24. Gestión de seguridad por los suministrador"
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title4",
+      "art-23",
+      "Artículo 23. Requisitos de las solicitudes."
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title4",
+      "art-30",
+      "Artículo 30. Depósito de los convenios o acuerdos de co"
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title4",
+      "art-31",
+      "Artículo 31. Depósito de las cuentas anuales."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-11",
+      "Artículo 11. Acceso al agua y población vulnerable."
     ]
   ],
   "identifica": [
@@ -20085,6 +20325,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-46",
       "Artículo 46. Cumplimiento del acuerdo de actividad."
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title3",
+      "art-3",
+      "Artículo 3. Inscripción en el Registro de Operadores de"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-51",
+      "Artículo 51. Adecuación de documentos al cambio de nomb"
     ]
   ],
   "identificandose": [
@@ -20599,6 +20851,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-19",
       "Artículo 19. Dirección de entrega de los envíos postale"
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title3",
+      "art-4",
+      "Artículo 4. Número de operador registrado."
     ]
   ],
   "identification": [
@@ -20657,6 +20915,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-11",
       "Artículo 11. Denominación de la variedad."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-47",
+      "Artículo 47. Control de fugas estructurales."
     ]
   ],
   "identificativas": [
@@ -21385,6 +21649,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-60",
       "Artículo 60. Nuevas actuaciones en relación con el cost"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "idu": [
@@ -21423,6 +21693,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-27",
       "Artículo 27. Centros de referencia estatal."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-9",
+      "Artículo 9. Gastos subvencionables."
     ]
   ],
   "identificaron": [

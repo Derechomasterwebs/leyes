@@ -13917,6 +13917,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-7",
       "Artículo 7. Requisitos Generales."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title7",
+      "art-29",
+      "Artículo 29. Colaboración con las universidades y otras"
     ]
   ],
   "tituladas": [
@@ -14443,6 +14449,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-11",
       "Artículo 11. Inspecciones."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title5",
+      "art-76",
+      "Artículo 76. Objeto y ámbito de aplicación de este títu"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
     ]
   ],
   "tipicidad": [
@@ -14991,6 +15009,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-8",
       "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2023-8456",
+      "title5",
+      "art-15",
+      "Artículo 15. Ajuste por los Impuestos Especiales de Fab"
     ]
   ],
   "tiendas": [
@@ -15707,6 +15731,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-7",
       "Artículo 7. Estudios comprendidos y cuantías."
+    ],
+    [
+      "BOE-A-2023-4652",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos, cuantías y umbral de"
     ]
   ],
   "tipologia": [
@@ -16597,6 +16627,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-40",
       "Artículo 40. Sistema de información e indicadores."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos específicos de la solicitud par"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-7",
+      "Artículo 7. Apantallamiento."
     ]
   ],
   "tipica": [
@@ -17153,6 +17195,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-7",
       "Artículo 7. Órganos ejecutivos del FEGA."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title3",
+      "art-8",
+      "Artículo 8. La dirección del instituto."
     ]
   ],
   "tipifique": [
@@ -18829,6 +18877,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-36",
       "Artículo 36. Redacción de asientos."
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-4",
+      "Artículo 4. Manual de identidad corporativa de la Red d"
     ]
   ],
   "tipificada": [
@@ -19823,6 +19877,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-192",
       "Artículo 192. Contenido del Registro y código de identi"
+    ],
+    [
+      "BOE-A-2023-7941",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "titulado": [
@@ -20599,6 +20659,66 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title11",
       "art-242-bis",
       "Artículo 242 bis."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "articulo-unico-creacion-del-registro-central-de-titularidade",
+      "Artículo único. Creación del Registro Central de Titula"
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-2",
+      "Artículo 2. Organización y funcionamiento del Registro."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-3",
+      "Artículo 3. Tratamiento de la información almacenada."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-4",
+      "Artículo 4. Datos que deben ser facilitados al Registro"
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-5",
+      "Artículo 5. Personas legitimadas para acceder a la info"
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-6",
+      "Artículo 6. Forma de acceso a la información contenida "
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-7",
+      "Artículo 7. Interconexión con la plataforma central eur"
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-8",
+      "Artículo 8. Protección de datos personales."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-9",
+      "Artículo 9. Tratamiento de la información."
     ]
   ],
   "tireostatico": [
@@ -21381,6 +21501,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-12",
       "Artículo 12. Disponibilidad de documentos e impresos."
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-3",
+      "Artículo 3. Elementos básicos de la imagen corporativa "
     ]
   ],
   "tirachinas": [
@@ -21425,6 +21551,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title14",
       "art-129",
       "Artículo 129. Obras inéditas en dominio público y obras"
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-3",
+      "Artículo 3. Elementos básicos de la imagen corporativa "
     ]
   ],
   "titulara": [

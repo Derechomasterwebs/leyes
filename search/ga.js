@@ -6075,6 +6075,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7056",
+      "title1",
+      "articulo-quinto-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo quinto. Modificación del Reglamento técnico de"
     ]
   ],
   "garantizan": [
@@ -6491,6 +6497,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-29",
       "Artículo 29. Solicitud de certificados de aeronavegabil"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title5",
+      "art-76",
+      "Artículo 76. Objeto y ámbito de aplicación de este títu"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title4",
+      "art-17",
+      "Artículo 17. Obligaciones de los titulares de las explo"
     ]
   ],
   "garantizara": [
@@ -10563,6 +10581,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-40",
       "Artículo 40. Reconvención del empresario y modificación"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-10",
+      "Artículo 10. Estrategia estatal para la igualdad de tra"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-52",
+      "Artículo 52. Estrategia estatal para la inclusión socia"
     ]
   ],
   "garantizando": [
@@ -13059,6 +13089,66 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-37",
       "Artículo 37. Prescripción y uso de medicamentos en el e"
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-5",
+      "Artículo 5. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre infraestructuras, equipam"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones sobre ubicación y separación sa"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title4",
+      "art-15",
+      "Artículo 15. Libro de registro."
     ]
   ],
   "ganado": [
@@ -16433,6 +16523,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title8",
       "art-40",
       "Artículo 40. Uso prudente de medicamentos."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-20",
+      "Artículo 20. Principios generales."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
     ]
   ],
   "garantiza": [
@@ -26545,6 +26653,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2023-1381",
+      "title1",
+      "articulo-unico-aprobacion-de-la-revision-y-actualizacion-del",
+      "Artículo único. Aprobación de la revisión y actualizaci"
     ]
   ],
   "gallego": [
@@ -28915,6 +29029,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "garantizaba": [
@@ -29749,6 +29875,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-34",
       "Artículo 34. Tramitación de las modificaciones de insta"
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-17",
+      "Artículo 17. Exenciones."
     ]
   ],
   "galvanica": [
@@ -30203,6 +30335,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-cuarto-modificacion-del-real-decreto-1363-2018-de-2",
       "Artículo cuarto. Modificación del Real Decreto 1363/201"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-54",
+      "Artículo 54. Reducciones de la ayuda en las intervencio"
     ]
   ],
   "galeria": [
@@ -31053,6 +31191,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title2",
+      "art-10",
+      "Artículo 10. Limitación de alturas."
     ]
   ],
   "gaseros": [
@@ -31527,6 +31671,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title10",
       "art-93",
       "Artículo 93."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title3",
+      "art-13",
+      "Artículo 13. Movimiento de los animales de las explotac"
     ]
   ],
   "galgas": [

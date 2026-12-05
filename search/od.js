@@ -297,6 +297,18 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title3",
       "art-16",
       "Artículo 16. Principios rectores de las políticas públi"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-27",
+      "Artículo 27. Igualdad de trato y no discriminación en l"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-75",
+      "Artículo 75. Personas LGTBI en situación de sinhogarism"
     ]
   ],
   "odontologo": [

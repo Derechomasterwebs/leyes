@@ -15749,6 +15749,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones y objetivos."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "porten": [
@@ -29499,6 +29505,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-12",
       "Artículo 12. Dirección General de Europa Occidental, Ce"
+    ],
+    [
+      "BOE-A-2023-7937",
+      "title1",
+      "articulo-unico-presentacion-de-nuevas-coberturas-para-la-exe",
+      "Artículo único. Presentación de nuevas coberturas para "
     ]
   ],
   "porcinos": [
@@ -29651,6 +29663,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto, finalidad y régimen jurídico aplica"
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "post": [
@@ -31921,6 +31939,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title5",
+      "art-18",
+      "Artículo 18. Controles oficiales y mecanismos de coordi"
     ]
   ],
   "potestativo": [
@@ -33623,6 +33647,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-6",
       "Artículo 6. Administración de radiofármacos."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-19",
+      "Artículo 19. Justificación de los gastos y solicitudes "
     ]
   ],
   "potestativamente": [
@@ -41809,6 +41845,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-39",
       "Artículo 39. Notificación electrónica de prescripciones"
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-4",
+      "Artículo 4. Datos que deben ser facilitados al Registro"
     ]
   ],
   "poniendolo": [
@@ -41961,6 +42003,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-7",
       "Artículo 7. Obligaciones de las empresas conservadoras "
+    ],
+    [
+      "BOE-A-2023-628",
+      "title5",
+      "art-63",
+      "Artículo 63. Transparencia y acceso a la información."
     ]
   ],
   "portavoces": [
@@ -47945,6 +47993,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-17",
       "Artículo 17. Planificación de la política de prevención"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-11",
+      "Artículo 11. Acceso al agua y población vulnerable."
     ]
   ],
   "populares": [
@@ -49983,6 +50037,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-8",
       "Artículo 8. Fases del procedimiento de concurrencia com"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-44",
+      "Artículo 44. Materiales que entren en contacto con el a"
     ]
   ],
   "policiales": [
@@ -52189,6 +52249,30 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title6",
+      "art-22",
+      "Artículo 22. Trámites de información pública y audienci"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title1",
+      "art-5",
+      "Artículo 5. Garantías sanitarias de los productos."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title5",
+      "art-27",
+      "Artículo 27. Exhibiciones."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title6",
+      "art-28",
+      "Artículo 28. Circulación en el mercado de la Unión Euro"
     ]
   ],
   "poseer": [
@@ -54679,6 +54763,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-24",
       "Artículo 24. Reequilibrio económico de los contratos de"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-23",
+      "Artículo 23. Material didáctico respetuoso con la diver"
     ]
   ],
   "ponderarse": [
@@ -54711,6 +54801,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-17",
+      "Artículo 17. Exenciones."
     ]
   ],
   "posee": [
@@ -57283,6 +57379,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-26",
       "Artículo 26. Bienes y servicios de carácter medioambien"
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-15",
+      "Artículo 15. Ámbitos de inversión."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title6",
+      "art-71",
+      "Artículo 71. Exenciones en el ámbito de la empresa alim"
     ]
   ],
   "ponerlo": [
@@ -58103,6 +58217,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-44",
       "Artículo 44. Actas de Inspección."
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-15",
+      "Artículo 15. Ámbitos de inversión."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title4",
+      "art-53",
+      "Artículo 53. Caracterización de las zonas de captación."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title4",
+      "art-54",
+      "Artículo 54. Detección de peligros y eventos peligrosos"
     ]
   ],
   "postal": [
@@ -60269,6 +60401,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-5",
       "Artículo 5. Realización del mantenimiento."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-21",
+      "Artículo 21. Modificación de la resolución de otorgamie"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-34",
+      "Artículo 34. Penalización por importes no subvencionabl"
     ]
   ],
   "ponderaciones": [
@@ -64411,6 +64555,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-72",
       "Artículo 72. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2023-7941",
+      "title1",
+      "art-4",
+      "Artículo 4. Determinación de la compensación equitativa"
     ]
   ],
   "portes": [
@@ -64721,6 +64871,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-101",
       "Artículo 101. Tipos impositivos en el Impuesto sobre el"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de bienestar animal de las explo"
     ]
   ],
   "porrata": [
@@ -65845,6 +66007,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
       "Artículo único. Modificaciones de la Ley 54/1997, de 27"
+    ],
+    [
+      "BOE-A-2023-7937",
+      "title1",
+      "articulo-unico-presentacion-de-nuevas-coberturas-para-la-exe",
+      "Artículo único. Presentación de nuevas coberturas para "
     ]
   ],
   "polivalente": [
@@ -67791,6 +67959,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-23",
       "Artículo 23. Estudios en centros docentes de otros país"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-46",
+      "Artículo 46. Aparatos de tratamiento en instalaciones i"
     ]
   ],
   "potencialmente": [
@@ -68483,6 +68657,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "articulo-tercero-modificacion-del-real-decreto-9-2005-de-14-",
       "Artículo tercero. Modificación del Real Decreto 9/2005,"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-20",
+      "Artículo 20. Principios generales."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-22",
+      "Artículo 22. Flexibilidades respecto al retraso en las "
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-23",
+      "Artículo 23. Cálculo de las penalizaciones."
     ]
   ],
   "podre": [
@@ -69277,6 +69469,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-46",
       "Artículo 46. Compensación temporal de determinados gast"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas ante la presencia de organismos vec"
     ]
   ],
   "ponen": [
@@ -70077,6 +70275,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-12",
       "Artículo 12. Impugnación y reclamaciones contra actos d"
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title6",
+      "art-37",
+      "Artículo 37. Régimen de recursos."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title2",
+      "art-7",
+      "Artículo 7. Licencia previa de funcionamiento de instal"
     ]
   ],
   "poblada": [
@@ -70147,6 +70357,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-9",
       "Artículo 9. Instrucción, resolución, justificación, con"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-15",
+      "Artículo 15. Resolución."
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-8",
+      "Artículo 8. Convocatoria, instrucción, resolución y pag"
     ]
   ],
   "poseedor": [
@@ -72191,6 +72413,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-100",
       "Artículo 100."
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title6",
+      "art-16",
+      "Artículo 16. Procedimiento para el establecimiento del "
     ]
   ],
   "potenciados": [
@@ -72475,6 +72703,66 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-4",
+      "Artículo 4. Responsabilidades y competencias."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-14",
+      "Artículo 14. Protocolo de Autocontrol."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-32",
+      "Artículo 32. Toma de captación."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-36",
+      "Artículo 36. Tratamiento de potabilización."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-37",
+      "Artículo 37. Depósitos."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-43",
+      "Artículo 43. Sustancias y medios filtrantes para el tra"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-48",
+      "Artículo 48. Formación del personal de las zonas de aba"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title4",
+      "art-59",
+      "Artículo 59. Plan Sanitario del Agua."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
     ]
   ],
   "poco": [
@@ -73027,6 +73315,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title9",
       "art-56",
       "Artículo 56. Servidumbre de paso."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title5",
+      "art-15",
+      "Artículo 15. Obstáculos de gran altura e instalaciones "
     ]
   ],
   "poblados": [
@@ -74157,6 +74451,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title4",
+      "art-10",
+      "Artículo 10. Funciones del Consejo Rector."
     ]
   ],
   "poseyera": [
@@ -75639,6 +75939,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-36",
+      "Artículo 36. Tratamiento de potabilización."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-43",
+      "Artículo 43. Sustancias y medios filtrantes para el tra"
     ]
   ],
   "polimericos": [
@@ -76615,6 +76927,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-33",
       "Artículo 33. Prescripción y uso de medicamentos antimic"
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title3",
+      "art-6",
+      "Artículo 6. Baja del Registro de Operadores de Tabaco C"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-52",
+      "Artículo 52. Penalizaciones por incumplimiento de los r"
     ]
   ],
   "poderdantes": [
@@ -77579,6 +77903,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-14",
+      "Artículo 14. Condicionalidad."
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title3",
+      "art-6",
+      "Artículo 6. El Registro Autonómico de Explotaciones Agr"
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title3",
+      "art-8",
+      "Artículo 8. Solicitudes de alta, baja o modificación de"
     ]
   ],
   "pormenores": [
@@ -78349,6 +78691,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-39",
       "Artículo 39. Notificación electrónica de prescripciones"
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-8",
+      "Artículo 8. Protección de datos personales."
     ]
   ],
   "portarlas": [
@@ -80949,6 +81297,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-9",
       "Artículo 9. Tipos de asientos y efectos."
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title3",
+      "art-12",
+      "Artículo 12. Documentación a depositar."
     ]
   ],
   "portadora": [
@@ -81831,6 +82185,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-15",
       "Artículo 15. Regulación de usos que puedan dar lugar a "
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas ante la presencia de organismos vec"
     ]
   ],
   "poseerlas": [
@@ -82949,6 +83309,34 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-9",
       "Artículo 9. Concepto de modificación."
+    ]
+  ],
+  "postadoptivos": [
+    [
+      "BOE-A-2023-15553",
+      "title5",
+      "art-12",
+      "Artículo 12. Funciones en España de los organismos acre"
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title6",
+      "art-24",
+      "Artículo 24. Contenido del modelo del contrato."
+    ]
+  ],
+  "postadoptivo": [
+    [
+      "BOE-A-2023-15553",
+      "title5",
+      "art-12",
+      "Artículo 12. Funciones en España de los organismos acre"
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title7",
+      "art-28",
+      "Artículo 28. Sección primera: Registro de Organismos Ac"
     ]
   ]
 };

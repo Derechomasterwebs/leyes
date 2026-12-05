@@ -6285,6 +6285,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-21",
       "Artículo 21. Dirección General del Servicio Exterior."
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title5",
+      "art-20",
+      "Artículo 20. Innecesariedad de bienes."
     ]
   ],
   "utilizaran": [
@@ -8873,6 +8879,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones del Órgano de coordinación del Si"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
     ]
   ],
   "utilicen": [
@@ -15673,6 +15685,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-23",
       "Artículo 23. Formalización del convenio arbitral."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-36",
+      "Artículo 36. Tratamiento de potabilización."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title6",
+      "art-66",
+      "Artículo 66. Punto de cumplimiento en la empresa alimen"
     ]
   ],
   "utilizandolas": [
@@ -16339,6 +16363,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-27",
       "Artículo 27. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre infraestructuras, equipam"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
     ]
   ],
   "uterinos": [
@@ -16427,6 +16463,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
     ]
   ],
   "utilizaron": [

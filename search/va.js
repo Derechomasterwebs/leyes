@@ -11963,6 +11963,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-17",
       "Artículo 17. Manual de procedimientos del sistema."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-9",
+      "Artículo 9. Gastos subvencionables."
     ]
   ],
   "vayan": [
@@ -13581,6 +13587,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-6",
       "Artículo 6. Administración de radiofármacos."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-9",
+      "Artículo 9. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title4",
+      "art-8",
+      "Artículo 8. Documentos de circulación del tabaco crudo."
     ]
   ],
   "validada": [
@@ -22175,6 +22193,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-75",
       "Artículo 75. Desarrollo."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title4",
+      "art-55",
+      "Artículo 55. Control adecuado de las aguas en las zonas"
     ]
   ],
   "valoraciones": [
@@ -24931,6 +24955,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-70",
+      "Artículo 70. Personas LGTBI menores de edad."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-40",
+      "Artículo 40. Instalaciones interiores."
     ]
   ],
   "vagones": [
@@ -26883,6 +26919,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-13",
       "Artículo 13. Obligaciones generales de los sistemas de "
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-5",
+      "Artículo 5. Características y requisitos específicos de"
     ]
   ],
   "valoren": [
@@ -27463,6 +27505,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Tipos de aceitunas según el color."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
     ]
   ],
   "valorativas": [
@@ -29417,6 +29465,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-16",
       "Artículo 16. Proyecto."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-6",
+      "Artículo 6. Forma de acceso a la información contenida "
     ]
   ],
   "valorados": [
@@ -30405,6 +30459,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-42",
       "Artículo 42. Gestión de los residuos de medicamentos ve"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vaciados": [
@@ -32305,6 +32371,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-9",
       "Artículo 9. Comisión Evaluadora del Distintivo de Igual"
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title4",
+      "art-9",
+      "Artículo 9. Composición del Consejo Rector."
     ]
   ],
   "valora": [
@@ -32965,6 +33037,42 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-82-2015-de-13",
       "Artículo segundo. Modificación del Real Decreto 82/2015"
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-5",
+      "Artículo 5. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-37",
+      "Artículo 37. Depósitos."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-40",
+      "Artículo 40. Instalaciones interiores."
     ]
   ],
   "varie": [
@@ -34627,6 +34735,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-6",
       "Artículo 6. Actos sujetos a inscripción de la Sección a"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "variante": [
@@ -35197,6 +35311,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-39",
       "Artículo 39. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre infraestructuras, equipam"
     ]
   ],
   "valorizar": [
@@ -37507,6 +37633,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-10",
       "Artículo 10. Acuerdo complementario de destino a un paí"
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-5",
+      "Artículo 5. Presentación de solicitudes."
     ]
   ],
   "varsovia": [
@@ -37923,6 +38061,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones del Órgano de coordinación del Si"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-20",
+      "Artículo 20. Muestreos, laboratorios y métodos de análi"
     ]
   ],
   "valladolid": [
@@ -38173,6 +38317,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
     ]
   ],
   "varilla": [
@@ -39279,6 +39429,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-25",
       "Artículo 25. Condiciones de los productos que se introd"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-37",
+      "Artículo 37. Depósitos."
     ]
   ],
   "vaso": [
@@ -39785,6 +39941,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-372",
       "Artículo 372."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de bienestar animal de las explo"
     ]
   ],
   "vaciar": [
@@ -39867,6 +40029,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-9",
       "Artículo 9. Concepto de modificación."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-35",
+      "Artículo 35. Características de las cisternas o depósit"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-38",
+      "Artículo 38. Red de distribución."
     ]
   ],
   "varar": [
@@ -40027,6 +40201,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre infraestructuras, equipam"
     ]
   ],
   "variarlas": [
@@ -40665,6 +40845,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-18",
       "Artículo 18. Modificación de la resolución de concesión"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-21",
+      "Artículo 21. Modificación de la resolución de otorgamie"
     ]
   ],
   "valorase": [
@@ -40903,6 +41089,40 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "valvuleria": [
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-35",
+      "Artículo 35. Características de las cisternas o depósit"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-37",
+      "Artículo 37. Depósitos."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-38",
+      "Artículo 38. Red de distribución."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-40",
+      "Artículo 40. Instalaciones interiores."
+    ]
+  ],
+  "vasectomia": [
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de bienestar animal de las explo"
     ]
   ]
 };

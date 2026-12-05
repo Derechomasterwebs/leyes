@@ -10239,6 +10239,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-11",
       "Artículo 11. Funciones de la Oficina de Integridad Cien"
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-17",
+      "Artículo 17. Competencias."
     ]
   ],
   "elaboraran": [
@@ -24681,6 +24687,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-11073",
+      "title1",
+      "art-7",
+      "Artículo 7. Transparencia."
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "elegir": [
@@ -25933,6 +25951,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-5",
       "Artículo 5. Subcontratación."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-9",
+      "Artículo 9. Gastos subvencionables."
     ]
   ],
   "elegiran": [
@@ -36813,6 +36837,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-13",
       "Artículo 13. Seguro colectivo."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-9",
+      "Artículo 9. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-36",
+      "Artículo 36. Penalización por incumplimiento del método"
     ]
   ],
   "elevaran": [
@@ -37277,6 +37313,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. Funcionamiento del Órgano de coordinación d"
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-11",
+      "Artículo 11. Régimen común de las autorizaciones."
     ]
   ],
   "elevado": [
@@ -38489,6 +38531,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-37",
       "Artículo 37. Sustitución."
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title6",
+      "art-16",
+      "Artículo 16. Procedimiento para el establecimiento del "
     ]
   ],
   "electivos": [
@@ -38879,6 +38927,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-8",
       "Artículo 8. Procesos de selección."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas ante la presencia de HLB sin presen"
     ]
   ],
   "elementales": [
@@ -40775,6 +40829,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-15",
       "Artículo 15. Regulación de usos que puedan dar lugar a "
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title5",
+      "art-15",
+      "Artículo 15. Obstáculos de gran altura e instalaciones "
+    ],
+    [
+      "BOE-A-2023-7056",
+      "title1",
+      "articulo-sexto-modificacion-del-reglamento-sobre-condiciones",
+      "Artículo sexto. Modificación del Reglamento sobre condi"
+    ],
+    [
+      "BOE-A-2023-7056",
+      "title1",
+      "articulo-septimo-modificacion-del-reglamento-sobre-condicion",
+      "Artículo séptimo. Modificación del Reglamento sobre con"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de bienestar animal de las explo"
     ]
   ],
   "electromagneticos": [
@@ -41449,6 +41527,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-9",
       "Artículo 9. Estructura orgánica y funcionamiento."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-16",
+      "Artículo 16. Composición."
     ]
   ],
   "elevados": [
@@ -44407,6 +44491,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-37",
       "Artículo 37. Simplificación de cargas administrativas."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas ante la presencia de HLB sin presen"
     ]
   ],
   "elevaciones": [
@@ -44689,6 +44779,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-17",
       "Artículo 17. Información y asesoramiento sobre la contr"
+    ],
+    [
+      "BOE-A-2023-7937",
+      "title1",
+      "articulo-unico-presentacion-de-nuevas-coberturas-para-la-exe",
+      "Artículo único. Presentación de nuevas coberturas para "
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-35",
+      "Artículo 35. Características de las cisternas o depósit"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-38",
+      "Artículo 38. Red de distribución."
     ]
   ],
   "elegibilidad": [
@@ -45021,6 +45129,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-37",
       "Artículo 37. Sustitución."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-5",
+      "Artículo 5. Características y requisitos específicos de"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-9",
+      "Artículo 9. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-34",
+      "Artículo 34. Penalización por importes no subvencionabl"
     ]
   ],
   "elusion": [
@@ -45137,6 +45263,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-39",
       "Artículo 39. Elusión fiscal mediante sociedades."
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "elevadas": [
@@ -45445,6 +45577,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-20",
       "Artículo 20. Definición y competencias de la Subdirecci"
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title3",
+      "art-11",
+      "Artículo 11. La coordinación de institutos."
     ]
   ],
   "eliminarse": [
@@ -45595,6 +45733,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Duración de los programas de apoyo."
+    ],
+    [
+      "BOE-A-2023-2025",
+      "title1",
+      "articulo-unico-reordenacion-organica-de-los-archivos-histori",
+      "Artículo único. Reordenación orgánica de los archivos h"
     ]
   ],
   "elaborador": [
@@ -45849,6 +45993,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-18",
       "Artículo 18. Modificación de la Ley 24/2013, de 26 de d"
+    ],
+    [
+      "BOE-A-2023-7056",
+      "title1",
+      "articulo-tercero-modificacion-del-reglamento-electrotecnico-",
+      "Artículo tercero.Modificación del Reglamento electrotéc"
     ]
   ],
   "electrodependencia": [
@@ -45979,6 +46129,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-7",
       "Artículo 7. Funciones."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-17",
+      "Artículo 17. Competencias."
     ]
   ],
   "elevarla": [
@@ -46363,6 +46519,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-5",
       "Artículo 5. Propuesta de modificación de los límites."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-34",
+      "Artículo 34. Autorizaciones de obstáculos."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-48",
+      "Artículo 48. Reducciones de la ayuda en la intervención"
     ]
   ],
   "elor": [
@@ -46636,6 +46804,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
     ],
     [
       "BOE-A-2025-21298",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-7416",
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
@@ -47169,6 +47343,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title3",
+      "art-12",
+      "Artículo 12. Limitaciones de construcción y de alturas."
     ]
   ],
   "elaboradores": [
@@ -48529,6 +48709,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-del-dominio-pub",
       "Artículo primero. Modificación del Reglamento del Domin"
+    ],
+    [
+      "BOE-A-2023-7940",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-347-2019-de-17-",
+      "Artículo único. Modificación del Real Decreto 347/2019,"
     ]
   ],
   "eligio": [

@@ -241,6 +241,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-8",
       "Artículo 8. Resultado de los reconocimientos médicos de"
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title4",
+      "art-9",
+      "Artículo 9. Régimen de comunicaciones de información."
     ]
   ],
   "rural": [
@@ -1571,6 +1577,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-148",
       "Artículo 148. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title4",
+      "art-8",
+      "Artículo 8. Documentos de circulación del tabaco crudo."
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title4",
+      "art-9",
+      "Artículo 9. Régimen de comunicaciones de información."
     ]
   ],
   "ruct": [
@@ -1881,6 +1905,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-26",
       "Artículo 26. Orden del día de la reunión del último tri"
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-15",
+      "Artículo 15. Convocatorias y sesiones."
     ]
   ],
   "rubrica": [
@@ -2195,6 +2225,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-6",
       "Artículo 6. Tramitación y requisitos."
+    ],
+    [
+      "BOE-A-2023-7935",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2023-5364",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-2-2010-de-3-d",
+      "Artículo único. Modificación de la Ley Orgánica 2/2010,"
     ]
   ],
   "rurales": [
@@ -4611,6 +4653,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-18",
       "Artículo 18. Número y placas de matrícula."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre infraestructuras, equipam"
     ]
   ],
   "rubi": [
@@ -4785,6 +4833,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-154",
       "Artículo 154."
+    ],
+    [
+      "BOE-A-2023-7935",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ruido": [
@@ -5277,6 +5331,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2023-4652",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "ruinas": [
@@ -5487,6 +5547,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones sobre ubicación y separación sa"
     ]
   ],
   "rumania": [

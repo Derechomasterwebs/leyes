@@ -5875,6 +5875,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones del Órgano de coordinación del Si"
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-15",
+      "Artículo 15. Ámbitos de inversión."
     ]
   ],
   "euromediterranea": [
@@ -5903,6 +5909,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title4",
       "art-17",
       "Artículo 17. Estructuras de espacio aéreo asociadas a l"
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title4",
+      "art-17",
+      "Artículo 17. Otros órganos ejecutivos."
     ]
   ],
   "eurorregion": [
@@ -6155,6 +6167,18 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-7",
       "Artículo 7. Compromiso con la calidad de las estadístic"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-26",
+      "Artículo 26. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title2",
+      "art-3",
+      "Artículo 3. Objetivos del SIEX."
     ]
   ],
   "eurogrupo": [
@@ -6637,6 +6661,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title4",
       "art-308-2",
       "Artículo 308 sexties. Información sobre sucursales de s"
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-4",
+      "Artículo 4. Datos que deben ser facilitados al Registro"
     ]
   ],
   "eurosur": [

@@ -279,6 +279,36 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title5",
       "art-52",
       "Artículo 52. Asunción de deuda del Ente Público Radiote"
+    ],
+    [
+      "BOE-A-2023-7935",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title2",
+      "art-7",
+      "Artículo 7. Licencia previa de funcionamiento de instal"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title5",
+      "art-19",
+      "Artículo 19. Identificación y trazabilidad de los produ"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title5",
+      "art-24",
+      "Artículo 24. Distribución y venta."
     ]
   ],
   "xviii": [

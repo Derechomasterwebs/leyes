@@ -69,6 +69,32 @@ window.BOE_SEARCH_SHARDS["ug"] = {
       "title3",
       "art-15",
       "Artículo 15. Autorización de nuevas explotaciones, ampl"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
+    ]
+  ],
+  "ugms": [
+    [
+      "BOE-A-2022-23053",
+      "title4",
+      "art-16",
+      "Artículo 16. Autorización de nuevas explotaciones o amp"
     ]
   ]
 };

@@ -6869,6 +6869,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-25",
       "Artículo 25. Moción de censura."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-15",
+      "Artículo 15. Convocatorias y sesiones."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-28",
+      "Artículo 28. Informes favorables en casos de excepción."
     ]
   ],
   "favorecer": [
@@ -14969,6 +14981,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-15",
       "Artículo 15. Apoyo al retorno."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-55",
+      "Artículo 55. Integración sociolaboral de las personas t"
     ]
   ],
   "familiar": [
@@ -23047,6 +23065,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-5",
       "Artículo 5. Coordinación y cooperación en la aplicación"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title4",
+      "art-14",
+      "Artículo 14. Servidumbre de limitación de actividades."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title5",
+      "art-16",
+      "Artículo 16. Actividades que pueden suponer un foco de "
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
     ]
   ],
   "facilitara": [
@@ -26519,6 +26555,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-41",
       "Artículo 41. Instrumentos garantizados en la prestación"
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-6",
+      "Artículo 6. Forma de acceso a la información contenida "
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-9",
+      "Artículo 9. Consulta voluntaria."
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title5",
+      "art-21",
+      "Artículo 21. Junta de Inversiones Exteriores."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title8",
+      "art-35",
+      "Artículo 35. Sistema de vigilancia."
     ]
   ],
   "facilitado": [
@@ -27259,6 +27325,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-11",
       "Artículo 11. Inspecciones."
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title5",
+      "art-26",
+      "Artículo 26. Tratamiento de los datos personales y conf"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title1",
+      "art-3",
+      "Artículo 3. Reglas generales."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title1",
+      "art-6",
+      "Artículo 6. Facilitar datos falsos o información incorr"
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title3",
+      "art-8",
+      "Artículo 8. Solicitudes de alta, baja o modificación de"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de bienestar animal de las explo"
     ]
   ],
   "familia": [
@@ -29727,6 +29823,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-1",
       "Artículo 1. Plantilla reglamentaria."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title4",
+      "art-14",
+      "Artículo 14. Los servicios."
     ]
   ],
   "facultadas": [
@@ -31317,6 +31419,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-54",
       "Artículo 54. Importe de los Avales del Estado."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title2",
+      "art-8",
+      "Artículo 8. Del soporte y la conservación de los asient"
     ]
   ],
   "falsa": [
@@ -31805,6 +31913,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-27",
       "Artículo 27. Otras prácticas engañosas."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-28",
+      "Artículo 28. Penalizaciones en supuestos distintos de l"
     ]
   ],
   "falseados": [
@@ -32475,6 +32589,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title1",
+      "art-3",
+      "Artículo 3. Reglas generales."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title1",
+      "art-6",
+      "Artículo 6. Facilitar datos falsos o información incorr"
     ]
   ],
   "favorecida": [
@@ -34367,6 +34493,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-7",
       "Artículo 7. Instalaciones y medios básicos."
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title5",
+      "art-13",
+      "Artículo 13. Funciones en los países de origen de los o"
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title7",
+      "art-39",
+      "Artículo 39. Colaboración del Registro Estatal de Asoci"
     ]
   ],
   "facilmente": [
@@ -36263,6 +36401,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Enseñanza militar."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title4",
+      "art-14",
+      "Artículo 14. Servidumbre de limitación de actividades."
     ]
   ],
   "facil": [
@@ -37045,6 +37189,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-29",
       "Artículo 29. Requisitos del sitio web o aplicación móvi"
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-5",
+      "Artículo 5. Señalética informativa de los parques nacio"
     ]
   ],
   "faculta": [
@@ -38475,6 +38625,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-42",
       "Artículo 42. Expediente laboral personalizado único."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-43",
+      "Artículo 43. Sustancias y medios filtrantes para el tra"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-44",
+      "Artículo 44. Materiales que entren en contacto con el a"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-46",
+      "Artículo 46. Aparatos de tratamiento en instalaciones i"
     ]
   ],
   "fabricas": [
@@ -43235,6 +43403,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title9",
       "art-32",
       "Artículo 32. Inspección."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title6",
+      "art-29",
+      "Artículo 29. Exportación."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title9",
+      "art-38",
+      "Artículo 38. Inspección."
     ]
   ],
   "fabricado": [
@@ -43513,6 +43693,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-29",
       "Artículo 29. Solicitud de certificados de aeronavegabil"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title2",
+      "art-9",
+      "Artículo 9. Fabricación de productos por hospitales par"
     ]
   ],
   "facturacion": [
@@ -46841,6 +47027,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-12",
       "Artículo 12. Elaboración de un perfil individualizado."
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title5",
+      "art-21",
+      "Artículo 21. Junta de Inversiones Exteriores."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-28",
+      "Artículo 28. Informes favorables en casos de excepción."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "farmacia": [
@@ -51537,6 +51741,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-11",
       "Artículo 11. Inspecciones."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-4",
+      "Artículo 4. Datos que deben ser facilitados al Registro"
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones del registro central."
     ]
   ],
   "fallado": [
@@ -52569,6 +52785,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-48",
       "Artículo 48. Objeto del Visado."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title7",
+      "art-30",
+      "Artículo 30. Investigaciones clínicas realizadas para d"
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title4",
+      "art-14",
+      "Artículo 14. Los servicios."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title4",
+      "art-15",
+      "Artículo 15. Las secciones."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title5",
+      "art-18",
+      "Artículo 18. Personal destinado en los institutos."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title7",
+      "art-29",
+      "Artículo 29. Colaboración con las universidades y otras"
     ]
   ],
   "faltaren": [
@@ -54409,6 +54655,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-30",
       "Artículo 30. Información de centros registrados para la"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title5",
+      "art-23",
+      "Artículo 23. Obligaciones de los agentes económicos."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title5",
+      "art-24",
+      "Artículo 24. Distribución y venta."
     ]
   ],
   "fallecimientos": [
@@ -56519,6 +56777,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-32",
       "Artículo 32. Receta veterinaria."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title2",
+      "art-9",
+      "Artículo 9. Fabricación de productos por hospitales par"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title3",
+      "art-11",
+      "Artículo 11. Reprocesamiento de productos de un solo us"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title5",
+      "art-24",
+      "Artículo 24. Distribución y venta."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title7",
+      "art-30",
+      "Artículo 30. Investigaciones clínicas realizadas para d"
     ]
   ],
   "fabricadas": [
@@ -56965,6 +57247,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-22",
       "Artículo 22. Circulación en el mercado de la Unión Euro"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title6",
+      "art-28",
+      "Artículo 28. Circulación en el mercado de la Unión Euro"
     ]
   ],
   "fallezca": [
@@ -58683,6 +58971,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-10051",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "farmaceutico": [
@@ -59975,6 +60269,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-19",
       "Artículo 19. Proceso de Derecho colaborativo."
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-15",
+      "Artículo 15. Ámbitos de inversión."
     ]
   ],
   "fao": [
@@ -60321,6 +60621,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-6",
       "Artículo 6. Prescripción, dispensación y control de fár"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title5",
+      "art-79",
+      "Artículo 79. Infracciones."
     ]
   ],
   "favorecedora": [
@@ -60661,6 +60967,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-13",
       "Artículo 13. Tutorización individual, asesoramiento con"
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title2",
+      "art-5",
+      "Artículo 5. Declaración de las inversiones extranjeras "
     ]
   ],
   "facilitarlos": [
@@ -60705,6 +61017,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-150",
       "Artículo 150. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-11073",
+      "title1",
+      "art-8",
+      "Artículo 8. Deber de colaboración en la remisión de inf"
     ]
   ],
   "faltara": [
@@ -61399,6 +61717,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-20",
       "Artículo 20. Análisis de riesgos por los usuarios corpo"
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title5",
+      "art-21",
+      "Artículo 21. Condición de autoridad e identificación."
     ]
   ],
   "facto": [
@@ -63483,6 +63807,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-13",
       "Artículo 13. Aplicación del régimen de servidumbres aer"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title4",
+      "art-14",
+      "Artículo 14. Servidumbre de limitación de actividades."
     ]
   ],
   "facilitarsela": [

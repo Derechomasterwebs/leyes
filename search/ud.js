@@ -27,6 +27,24 @@ window.BOE_SEARCH_SHARDS["ud"] = {
       "title5",
       "art-16",
       "Artículo 16. Identificación y trazabilidad de los produ"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title5",
+      "art-18",
+      "Artículo 18. Registro de comercialización."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title5",
+      "art-19",
+      "Artículo 19. Identificación y trazabilidad de los produ"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title8",
+      "art-36",
+      "Artículo 36. Productos implantables, tarjeta de implant"
     ]
   ],
   "udes": [

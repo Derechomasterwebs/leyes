@@ -9717,6 +9717,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-43",
       "Artículo 43. Procedimiento operativo para la coordinaci"
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title4",
+      "art-17",
+      "Artículo 17. Otros órganos ejecutivos."
     ]
   ],
   "planeamiento": [
@@ -14133,6 +14139,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-30",
       "Artículo 30. Atribuciones del Decano o Decana."
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title6",
+      "art-16",
+      "Artículo 16. Procedimiento para el establecimiento del "
     ]
   ],
   "plenamente": [
@@ -17461,6 +17473,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-4",
       "Artículo 4. Planificación, información al público y seg"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title1",
+      "art-4",
+      "Artículo 4. Penalizaciones."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-32",
+      "Artículo 32. Retirada de la ayuda."
     ]
   ],
   "plantillas": [
@@ -17997,6 +18027,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos de desarrollo del periodo de con"
+    ],
+    [
+      "BOE-A-2023-7937",
+      "title1",
+      "articulo-unico-presentacion-de-nuevas-coberturas-para-la-exe",
+      "Artículo único. Presentación de nuevas coberturas para "
+    ],
+    [
+      "BOE-A-2023-4653",
+      "title3",
+      "art-14",
+      "Artículo 14. De las Gerencias de Atención Sanitaria de "
+    ],
+    [
+      "BOE-A-2023-4653",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones de las Gerencias de Atención San"
     ]
   ],
   "plantee": [
@@ -19411,6 +19459,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-89",
       "Artículo 89. Actuación del Abogado del Estado ante el T"
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title6",
+      "art-16",
+      "Artículo 16. Procedimiento para el establecimiento del "
+    ],
+    [
+      "BOE-A-2023-628",
+      "title4",
+      "art-59",
+      "Artículo 59. Plan Sanitario del Agua."
     ]
   ],
   "planteada": [
@@ -19773,6 +19833,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-15",
       "Artículo 15. Abstención y recusación de los órganos arb"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-21",
+      "Artículo 21. Modificación de la resolución de otorgamie"
     ]
   ],
   "pluralidad": [
@@ -20567,6 +20633,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Celebración conjunta de dos o más Conferenc"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-63",
+      "Artículo 63. Actuación administrativa contra la discrim"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-65",
+      "Artículo 65. Legitimación para la defensa del derecho a"
     ]
   ],
   "plantear": [
@@ -21241,6 +21319,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-39",
       "Artículo 39. Moción de censura."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición y funciones de la Comisión de C"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title4",
+      "art-54",
+      "Artículo 54. Detección de peligros y eventos peligrosos"
     ]
   ],
   "pluriprovinciales": [
@@ -22143,6 +22233,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-5",
       "Artículo 5. Convocatoria y desarrollo de las sesiones."
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title5",
+      "art-21",
+      "Artículo 21. Junta de Inversiones Exteriores."
     ]
   ],
   "plenas": [
@@ -25127,6 +25223,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-27",
       "Artículo 27. Gestión de seguridad por los Centros de Op"
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title3",
+      "art-8",
+      "Artículo 8. La dirección del instituto."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title3",
+      "art-10",
+      "Artículo 10. El consejo de dirección."
     ]
   ],
   "plurales": [
@@ -26741,6 +26849,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-82",
       "Artículo 82. Impuesto sobre Hidrocarburos."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-45",
+      "Artículo 45. Tuberías de plomo."
     ]
   ],
   "plasticos": [
@@ -27445,6 +27559,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-18",
       "Artículo 18. Número y placas de matrícula."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title5",
+      "art-79",
+      "Artículo 79. Infracciones."
     ]
   ],
   "plastico": [
@@ -27825,6 +27945,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-8",
       "Artículo 8. Obligaciones específicas para las empresas "
+    ],
+    [
+      "BOE-A-2023-8456",
+      "title5",
+      "art-16",
+      "Artículo 16. Ajuste por el impuesto especial sobre los "
     ]
   ],
   "plaguicidas": [
@@ -28513,6 +28639,36 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-4",
       "Artículo 4. Comunicaciones."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-31",
+      "Artículo 31. Condiciones para la realización de actuaci"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-45",
+      "Artículo 45. Reducciones adicionales de la ayuda en la "
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas ante la presencia de organismos vec"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas ante la presencia de HLB sin presen"
     ]
   ],
   "plantaciones": [
@@ -29211,6 +29367,60 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-4",
       "Artículo 4. Comunicaciones."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title4",
+      "art-14",
+      "Artículo 14. Servidumbre de limitación de actividades."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-31",
+      "Artículo 31. Condiciones para la realización de actuaci"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-45",
+      "Artículo 45. Reducciones adicionales de la ayuda en la "
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de los agentes implicados."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-4",
+      "Artículo 4. Prospecciones y controles sistemáticos."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-5",
+      "Artículo 5. Confirmación oficial y acciones inmediatas."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas ante la presencia de organismos vec"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas ante la presencia de HLB sin presen"
     ]
   ],
   "plantas": [
@@ -30905,6 +31115,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos específicos de la solicitud par"
     ]
   ],
   "platicas": [
@@ -32791,6 +33007,60 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-44",
       "Artículo 44. Proceso electoral."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-7",
+      "Artículo 7. Apantallamiento."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-31",
+      "Artículo 31. Condiciones para la realización de actuaci"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-13",
+      "Artículo 13. Subsanación, inadmisión y desistimiento."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-32",
+      "Artículo 32. Toma de captación."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-33",
+      "Artículo 33. Conducciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-36",
+      "Artículo 36. Tratamiento de potabilización."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-37",
+      "Artículo 37. Depósitos."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-38",
+      "Artículo 38. Red de distribución."
     ]
   ],
   "planificara": [
@@ -33831,6 +34101,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-7",
       "Artículo 7. Actos sujetos a inscripción de la Sección b"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title3",
+      "art-17",
+      "Artículo 17. Vigencia del Programa."
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "plasmara": [
@@ -35117,6 +35405,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de los agentes implicados."
     ]
   ],
   "placenta": [
@@ -35989,6 +36283,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Criterios generales y operativos de definic"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-19",
+      "Artículo 19. Justificación de los gastos y solicitudes "
     ]
   ],
   "pleamar": [
@@ -36491,6 +36791,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-43",
       "Artículo 43. Descripción de la práctica de cubiertas in"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-10",
+      "Artículo 10. Prohibición de la circulación de vegetales"
     ]
   ],
   "plasmen": [
@@ -36807,6 +37119,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-8",
       "Artículo 8. Actuaciones a cargo del Ministerio de Defen"
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-15",
+      "Artículo 15. Ámbitos de inversión."
     ]
   ],
   "plasmacion": [
@@ -36827,6 +37145,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-111",
       "Artículo 111. Formalización de negocios jurídicos a dis"
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos específicos de la solicitud par"
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-3",
+      "Artículo 3. Elementos básicos de la imagen corporativa "
     ]
   ],
   "planificado": [
@@ -36937,6 +37267,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-14",
       "Artículo 14. Itinerario o plan de actuación."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-15",
+      "Artículo 15. Igualdad y no discriminación LGTBI en las "
     ]
   ],
   "plasencia": [
@@ -37201,6 +37537,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title8",
       "art-31",
       "Artículo 31. Régimen de personal."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title7",
+      "art-28",
+      "Artículo 28. La comisión de docencia."
     ]
   ],
   "placards": [
@@ -37925,6 +38267,14 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-31",
       "Artículo 31. Entrega de envíos postales en entornos esp"
+    ]
+  ],
+  "plurirregionales": [
+    [
+      "BOE-A-2023-7940",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-347-2019-de-17-",
+      "Artículo único. Modificación del Real Decreto 347/2019,"
     ]
   ]
 };

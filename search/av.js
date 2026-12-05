@@ -2517,6 +2517,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-11",
       "Artículo 11. Características de la tarjeta soporte."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-17",
+      "Artículo 17. Competencias."
     ]
   ],
   "aviso": [
@@ -3905,6 +3911,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-71",
       "Artículo 71. Autorización de residencia para profesiona"
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-8",
+      "Artículo 8. Convocatoria, instrucción, resolución y pag"
     ]
   ],
   "avanza": [
@@ -5183,6 +5195,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-7",
       "Artículo 7. Realización de los reconocimientos médicos "
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-4",
+      "Artículo 4. Responsabilidades en materia de formación, "
     ]
   ],
   "averias": [
@@ -8567,6 +8585,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-18",
       "Artículo 18. Publicidad y transparencia."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-11",
+      "Artículo 11. Reducción de emisiones en la explotación."
     ]
   ],
   "avanzados": [
@@ -8809,6 +8839,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos para el acceso al espacio contro"
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-15",
+      "Artículo 15. Ámbitos de inversión."
+    ],
+    [
+      "BOE-A-2023-11073",
+      "title2",
+      "art-18",
+      "Artículo 18. Competencias de la División de Regulación "
     ]
   ],
   "avisar": [
@@ -10093,6 +10135,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-23",
       "Artículo 23. Avisos de llegada."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-3",
+      "Artículo 3. Tratamiento de la información almacenada."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-4",
+      "Artículo 4. Datos que deben ser facilitados al Registro"
     ]
   ],
   "avisado": [
@@ -12177,6 +12231,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-7",
       "Artículo 7. Licencia previa de funcionamiento de instal"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title2",
+      "art-7",
+      "Artículo 7. Licencia previa de funcionamiento de instal"
     ]
   ],
   "avd": [
@@ -12727,6 +12787,20 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-7",
       "Artículo 7. Documentación."
+    ]
+  ],
+  "aversion": [
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-17",
+      "Artículo 17. Prohibición de terapias de conversión."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title5",
+      "art-79",
+      "Artículo 79. Infracciones."
     ]
   ]
 };

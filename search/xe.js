@@ -277,6 +277,12 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "title10",
       "art-90",
       "Artículo 90. Retirada del distintivo."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-26",
+      "Artículo 26. Deporte, actividad física y educación depo"
     ]
   ],
   "xenofobos": [

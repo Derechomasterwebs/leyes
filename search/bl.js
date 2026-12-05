@@ -499,6 +499,24 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title2",
       "art-14",
       "Artículo 14. Características y descripción de salvocond"
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-4",
+      "Artículo 4. Manual de identidad corporativa de la Red d"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-74",
+      "Artículo 74. Personas intersexuales."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-35",
+      "Artículo 35. Características de las cisternas o depósit"
     ]
   ],
   "blanqueo": [
@@ -1709,6 +1727,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title4",
       "art-27",
       "Artículo 27. Casilleros concentrados pluridomiciliarios"
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title3",
+      "art-5",
+      "Artículo 5. Objeto y funciones de Enaire, E.P.E."
     ]
   ],
   "bloqueada": [
@@ -3487,6 +3511,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-22",
       "Artículo 22. Conservación de los datos por el encargado"
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-3",
+      "Artículo 3. Tratamiento de la información almacenada."
     ]
   ],
   "blockchain": [

@@ -235,6 +235,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-24",
       "Artículo 24. Objetos prohibidos para circular como enví"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-28",
+      "Artículo 28. Informes favorables en casos de excepción."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-64",
+      "Artículo 64. Nulidad de los contratos y negocios jurídi"
     ]
   ],
   "vulnerar": [
@@ -393,6 +405,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title8",
       "art-40",
       "Artículo 40. De las faltas."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title6",
+      "art-20",
+      "Artículo 20. Iniciativa para para la aprobación de las "
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-34",
+      "Artículo 34. Autorizaciones de obstáculos."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-38",
+      "Artículo 38. Protección internacional."
     ]
   ],
   "vulnerado": [
@@ -1517,6 +1547,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-18",
       "Artículo 18. Funciones de la Comisión de Juntas Arbitra"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-7",
+      "Artículo 7. Apantallamiento."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title9",
+      "art-38",
+      "Artículo 38. Inspección."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title5",
+      "art-79",
+      "Artículo 79. Infracciones."
     ]
   ],
   "vulneraciones": [
@@ -1579,6 +1627,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-12",
       "Artículo 12. Protección del derecho de defensa."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-35",
+      "Artículo 35. Verificación, vigilancia y salvaguarda del"
     ]
   ],
   "vulnerables": [
@@ -2951,6 +3005,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-38",
       "Artículo 38. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "vuelo": [
@@ -5333,6 +5393,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "vuelvan": [
@@ -5933,6 +5999,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-4",
       "Artículo 4. Garantía de suministro de agua y energía a "
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-11",
+      "Artículo 11. Acceso al agua y población vulnerable."
     ]
   ],
   "vui": [
@@ -6169,6 +6241,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title8",
       "art-41",
       "Artículo 41. Centro de Operaciones de Seguridad 5G de r"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-38",
+      "Artículo 38. Protección internacional."
     ]
   ],
   "vuelven": [

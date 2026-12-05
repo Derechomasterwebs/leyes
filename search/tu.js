@@ -235,6 +235,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-38",
+      "Artículo 38. Red de distribución."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-40",
+      "Artículo 40. Instalaciones interiores."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-45",
+      "Artículo 45. Tuberías de plomo."
     ]
   ],
   "turismo": [
@@ -8897,6 +8921,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-20",
       "Artículo 20. Bienes y servicios de carácter social, asi"
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-15",
+      "Artículo 15. Convocatorias y sesiones."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title3",
+      "art-8",
+      "Artículo 8. La dirección del instituto."
     ]
   ],
   "tuviese": [
@@ -9685,6 +9721,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-5",
       "Artículo 5. Exclusión de rentas vinculadas a la sustanc"
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-16",
+      "Artículo 16. Legitimación para solicitar anotaciones pr"
     ]
   ],
   "turno": [
@@ -11779,6 +11821,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-19",
       "Artículo 19. Renuncia voluntaria."
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tuviesen": [
@@ -12759,6 +12807,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-88",
       "Artículo 88"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-70",
+      "Artículo 70. Personas LGTBI menores de edad."
     ]
   ],
   "turistico": [
@@ -14539,6 +14593,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-15",
       "Artículo 15. Condiciones para el arrendamiento de inmue"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-42",
+      "Artículo 42. Promoción del turismo LGTBI."
     ]
   ],
   "tuberia": [
@@ -14745,6 +14805,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-70",
       "Artículo 70. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-38",
+      "Artículo 38. Red de distribución."
     ]
   ],
   "tutorias": [
@@ -16697,6 +16769,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title18",
       "art-22-6",
       "Artículo 22. Medidas relativas a la alteración de las c"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-36",
+      "Artículo 36. Tratamiento de potabilización."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title4",
+      "art-58",
+      "Artículo 58. Modificación del control de la calidad de "
     ]
   ],
   "turbinados": [
@@ -17181,6 +17265,22 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-13",
       "Artículo 13. Funciones del profesorado titular."
+    ]
+  ],
+  "turbulencias": [
+    [
+      "BOE-A-2023-13092",
+      "title4",
+      "art-14",
+      "Artículo 14. Servidumbre de limitación de actividades."
+    ]
+  ],
+  "tumbarse": [
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de bienestar animal de las explo"
     ]
   ]
 };

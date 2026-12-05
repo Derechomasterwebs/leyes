@@ -999,6 +999,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General de Política Exterior y de"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-44",
+      "Artículo 44. Reducciones de la ayuda por ejecución inco"
     ]
   ],
   "global": [
@@ -2315,6 +2321,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title4",
+      "art-14",
+      "Artículo 14. Servidumbre de limitación de actividades."
     ]
   ],
   "globalizador": [

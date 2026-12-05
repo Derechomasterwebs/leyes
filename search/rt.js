@@ -323,6 +323,12 @@ window.BOE_SEARCH_SHARDS["rt"] = {
       "title3",
       "art-13",
       "Artículo 13. Convalidaciones."
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title3",
+      "art-4",
+      "Artículo 4. Número de operador registrado."
     ]
   ],
   "rte": [

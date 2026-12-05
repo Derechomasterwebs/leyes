@@ -10685,6 +10685,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones específicas para las empresas "
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title4",
+      "art-7",
+      "Artículo 7. Obligaciones contables."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-5",
+      "Artículo 5. Confirmación oficial y acciones inmediatas."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-10",
+      "Artículo 10. Prohibición de la circulación de vegetales"
     ]
   ],
   "sancionadora": [
@@ -13087,6 +13105,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-36",
       "Artículo 36. Comprobación del contenido de los envíos."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-20",
+      "Artículo 20. Principios generales."
     ]
   ],
   "salvaguardar": [
@@ -13971,6 +13995,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-7",
       "Artículo 7. Obligaciones generales de los operadores po"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title4",
+      "art-57",
+      "Artículo 57. Medidas de gestión de riesgos en las zonas"
     ]
   ],
   "sancionadas": [
@@ -16533,6 +16563,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-70",
       "Artículo 70. Cancelación de la anotación de las sancion"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title5",
+      "art-76",
+      "Artículo 76. Objeto y ámbito de aplicación de este títu"
     ]
   ],
   "sancionado": [
@@ -18987,6 +19023,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-11",
       "Artículo 11. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title9",
+      "art-38",
+      "Artículo 38. Inspección."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title5",
+      "art-19",
+      "Artículo 19. Régimen sancionador."
     ]
   ],
   "salazones": [
@@ -19279,6 +19327,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-6",
       "Artículo 6. Animales subvencionables y requisitos."
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividad subvencionable."
     ]
   ],
   "sacrificio": [
@@ -20133,6 +20187,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-38",
       "Artículo 38. Gases medicinales."
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-6",
+      "Artículo 6. Cuantía de las subvenciones."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title5",
+      "art-19",
+      "Artículo 19. Régimen sancionador."
     ]
   ],
   "sacrificado": [
@@ -25751,6 +25829,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-11",
       "Artículo 11. Contenido mínimo y condiciones esenciales "
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-9",
+      "Artículo 9. Gastos subvencionables."
     ]
   ],
   "salarial": [
@@ -28007,6 +28091,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-17",
       "Artículo 17. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-25",
+      "Artículo 25. Reintegros."
     ]
   ],
   "salario": [
@@ -33535,6 +33625,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-57",
       "Artículo 57. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title5",
+      "art-76",
+      "Artículo 76. Objeto y ámbito de aplicación de este títu"
     ]
   ],
   "satisfactoria": [
@@ -33783,6 +33879,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-31",
       "Artículo 31. Exámenes de conocimientos teóricos y evalu"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-24",
+      "Artículo 24. Criterios de graduación de posibles incump"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title1",
+      "art-5",
+      "Artículo 5. Supuestos de inaplicación de las penalizaci"
     ]
   ],
   "sancionaran": [
@@ -34415,6 +34523,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-14",
       "Artículo 14. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title7",
+      "art-72",
+      "Artículo 72. Infracciones."
     ]
   ],
   "sancionada": [
@@ -34969,6 +35083,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title5",
+      "art-80",
+      "Artículo 80. Sanciones y criterios de graduación."
     ]
   ],
   "sanguesa": [
@@ -38631,6 +38751,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "satisfacerlas": [
@@ -39183,6 +39309,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title4",
+      "art-16",
+      "Artículo 16. Organismos notificados."
     ]
   ],
   "satisfagan": [
@@ -39911,6 +40043,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-25",
       "Artículo 25. Garantías exigibles en el marco del proced"
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title3",
+      "art-10",
+      "Artículo 10. Socios individuales de pleno derecho."
     ]
   ],
   "sanguineo": [
@@ -40273,6 +40411,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-24",
       "Artículo 24. Conservación del salvamento."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-21",
+      "Artículo 21. Modificación de la resolución de otorgamie"
     ]
   ],
   "salgan": [
@@ -41177,6 +41321,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title9",
       "art-25",
       "Artículo 25. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title7",
+      "art-72",
+      "Artículo 72. Infracciones."
     ]
   ],
   "satisfara": [
@@ -43235,6 +43385,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-4",
       "Artículo 4. Obligaciones del o la titular."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-21",
+      "Artículo 21. Modificación de la resolución de otorgamie"
+    ],
+    [
+      "BOE-A-2023-7937",
+      "title1",
+      "articulo-unico-presentacion-de-nuevas-coberturas-para-la-exe",
+      "Artículo único. Presentación de nuevas coberturas para "
     ]
   ],
   "salientes": [
@@ -43857,6 +44019,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-7",
       "Artículo 7. Órganos ejecutivos del FEGA."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title3",
+      "art-15",
+      "Artículo 15. Utilidad pública."
     ]
   ],
   "salubridad": [
@@ -44063,6 +44231,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-21",
       "Artículo 21. Almacenamiento y traslado de neumáticos al"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "salvaguardarse": [
@@ -46621,6 +46795,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-43",
+      "Artículo 43. Sustancias y medios filtrantes para el tra"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-44",
+      "Artículo 44. Materiales que entren en contacto con el a"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-46",
+      "Artículo 46. Aparatos de tratamiento en instalaciones i"
     ]
   ],
   "sanciona": [
@@ -47757,6 +47949,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-13",
       "Artículo 13. Derechos sociales."
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-5",
+      "Artículo 5. Presentación de solicitudes."
     ]
   ],
   "satisfacen": [
@@ -49835,6 +50039,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-63",
       "Artículo 63."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-7",
+      "Artículo 7. Punto de cumplimiento."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
     ]
   ],
   "sahara": [
@@ -51609,6 +51825,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-3",
       "Artículo 3. Principio de desarrollo territorial y urban"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-5",
+      "Artículo 5. Calidad del agua de consumo."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-14",
+      "Artículo 14. Protocolo de Autocontrol."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-22",
+      "Artículo 22. Tipos de incidencia."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title4",
+      "art-59",
+      "Artículo 59. Plan Sanitario del Agua."
     ]
   ],
   "sars": [
@@ -52365,6 +52611,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-243-quinquies",
       "Artículo 243 quinquies. Zonificación de los perímetros "
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "satelital": [

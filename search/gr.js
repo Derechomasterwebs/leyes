@@ -5755,6 +5755,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos específicos de la solicitud par"
     ]
   ],
   "gravemente": [
@@ -7409,6 +7415,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-41",
       "Artículo 41. De las sanciones."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-24",
+      "Artículo 24. Criterios de graduación de posibles incump"
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title5",
+      "art-11",
+      "Artículo 11. Diligencias."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title5",
+      "art-80",
+      "Artículo 80. Sanciones y criterios de graduación."
     ]
   ],
   "gratuito": [
@@ -10191,6 +10215,36 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-8",
       "Artículo 8. Préstamos."
+    ],
+    [
+      "BOE-A-2023-9045",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación del calendario."
+    ],
+    [
+      "BOE-A-2023-9045",
+      "title4",
+      "art-9",
+      "Artículo 9. Ofertas formativas de Grados A y de Grados "
+    ],
+    [
+      "BOE-A-2023-9045",
+      "title4",
+      "art-10",
+      "Artículo 10. Oferta de Grados C."
+    ],
+    [
+      "BOE-A-2023-9045",
+      "title4",
+      "art-11",
+      "Artículo 11. Oferta de Grados D."
+    ],
+    [
+      "BOE-A-2023-9045",
+      "title4",
+      "art-12",
+      "Artículo 12. Oferta de Grados E."
     ]
   ],
   "grafica": [
@@ -10853,6 +10907,66 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title11",
       "art-241",
       "Artículo 241."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos específicos de la solicitud par"
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-3",
+      "Artículo 3. Elementos básicos de la imagen corporativa "
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-4",
+      "Artículo 4. Manual de identidad corporativa de la Red d"
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-7",
+      "Artículo 7. Autorizaciones de uso de los elementos bási"
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimiento de autorización de uso de los"
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-9",
+      "Artículo 9. Defensa del uso de la imagen corporativa."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-19",
+      "Artículo 19. Aplicación de reducciones y penalizaciones"
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "grosor": [
@@ -11621,6 +11735,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-41",
       "Artículo 41. Audiencia."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos específicos de la solicitud par"
     ]
   ],
   "graduado": [
@@ -12693,6 +12813,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-16",
       "Artículo 16. Finalidad, elaboración y contenido."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title1",
+      "art-4",
+      "Artículo 4. Penalizaciones."
     ]
   ],
   "grados": [
@@ -16625,6 +16751,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10. Reintegro, infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title7",
+      "art-73",
+      "Artículo 73. Infracciones y sanciones en materia de sal"
     ]
   ],
   "grandes": [
@@ -20137,6 +20269,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4. Análisis territorial."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos específicos de la solicitud par"
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-3",
+      "Artículo 3. Elementos básicos de la imagen corporativa "
     ]
   ],
   "gratuitos": [
@@ -21643,6 +21787,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-10",
       "Artículo 10. Derechos ante los tribunales y en sus rela"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title7",
+      "art-30",
+      "Artículo 30. Investigaciones clínicas realizadas para d"
     ]
   ],
   "grabados": [
@@ -23823,6 +23973,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-11",
       "Artículo 11. Transmisión parcial de explotaciones y de "
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-49",
+      "Artículo 49. Adecuación de documentos a la mención regi"
     ]
   ],
   "granalla": [
@@ -24725,6 +24881,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10. Reintegro, infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-14",
+      "Artículo 14. Incumplimiento y reintegro."
     ]
   ],
   "grabado": [
@@ -25545,6 +25707,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-15",
+      "Artículo 15. Orden en la aplicación de diferentes penal"
     ]
   ],
   "granjas": [
@@ -25667,6 +25835,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3. Marcado de los huevos."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title5",
+      "art-18",
+      "Artículo 18. Controles oficiales y mecanismos de coordi"
     ]
   ],
   "gravan": [
@@ -26189,6 +26363,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-7",
       "Artículo 7. Contenido."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-15",
+      "Artículo 15. Resolución."
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-8",
+      "Artículo 8. Convocatoria, instrucción, resolución y pag"
     ]
   ],
   "grande": [
@@ -26263,6 +26449,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-4",
       "Artículo 4. Servicios de asesoramiento independiente."
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-5",
+      "Artículo 5. Señalética informativa de los parques nacio"
     ]
   ],
   "graneles": [
@@ -27173,6 +27365,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-7",
       "Artículo 7. Autovacunas de uso veterinario."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de bienestar animal de las explo"
     ]
   ],
   "graciosa": [
@@ -27859,6 +28057,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-11",
       "Artículo 11. Control de la calidad."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-7",
+      "Artículo 7. Punto de cumplimiento."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-8",
+      "Artículo 8. Puntos de muestreo."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-46",
+      "Artículo 46. Aparatos de tratamiento en instalaciones i"
     ]
   ],
   "graso": [
@@ -28091,6 +28307,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-26",
       "Artículo 26. Medidas específicas que deben cumplir los "
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "grosellas": [
@@ -28315,6 +28543,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-7",
       "Artículo 7. Elegibilidad."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title1",
+      "art-4",
+      "Artículo 4. Penalizaciones."
     ]
   ],
   "gravasen": [
@@ -28831,6 +29065,98 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-6",
       "Artículo 6. Actos sujetos a inscripción de la Sección a"
+    ]
+  ],
+  "grifo": [
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-4",
+      "Artículo 4. Responsabilidades y competencias."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-8",
+      "Artículo 8. Puntos de muestreo."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-10",
+      "Artículo 10. Promoción del agua de grifo."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-13",
+      "Artículo 13. Tipos de controles y vigilancia."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-15",
+      "Artículo 15. Vigilancia municipal."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-16",
+      "Artículo 16. Control en edificios prioritarios."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-20",
+      "Artículo 20. Muestreos, laboratorios y métodos de análi"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-35",
+      "Artículo 35. Características de las cisternas o depósit"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-36",
+      "Artículo 36. Tratamiento de potabilización."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-40",
+      "Artículo 40. Instalaciones interiores."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-44",
+      "Artículo 44. Materiales que entren en contacto con el a"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-46",
+      "Artículo 46. Aparatos de tratamiento en instalaciones i"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title4",
+      "art-61",
+      "Artículo 61. Plan Sanitario del Agua en edificios prior"
     ]
   ]
 };

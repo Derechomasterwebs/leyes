@@ -253,6 +253,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-13",
       "Artículo 13. Accidentes e incidentes."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title9",
+      "art-39",
+      "Artículo 39. Medidas de protección de la salud."
     ]
   ],
   "razon": [
@@ -3345,6 +3351,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title3",
+      "art-13",
+      "Artículo 13. Emisiones radioeléctricas."
     ]
   ],
   "radioelectronico": [
@@ -5233,6 +5251,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios de la prestación de servicios ga"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "radial": [
@@ -5621,6 +5645,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-13",
       "Artículo 13. Deber de información."
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "raza": [
@@ -6331,6 +6367,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-13",
       "Artículo 13. Deber de información."
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "raciales": [
@@ -11701,6 +11749,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2023-11073",
+      "title2",
+      "art-24",
+      "Artículo 24. Informe anual de supervisión de la contrat"
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title3",
+      "art-8",
+      "Artículo 8. La dirección del instituto."
     ]
   ],
   "razonada": [
@@ -13537,6 +13597,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-23",
       "Artículo 23. Duración de los mandatos, reelección limit"
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title2",
+      "art-1",
+      "Artículo 1. Definición y objeto del Registro."
     ]
   ],
   "razonablemente": [
@@ -15343,6 +15409,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-9",
       "Artículo 9. Base imponible."
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios generales de actuación."
     ]
   ],
   "ratificar": [
@@ -18013,6 +18085,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title10",
       "art-90",
       "Artículo 90. Retirada del distintivo."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-26",
+      "Artículo 26. Deporte, actividad física y educación depo"
     ]
   ],
   "racional": [
@@ -19079,6 +19157,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-147",
       "Artículo 147. Suspensión de servicios."
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title3",
+      "art-6",
+      "Artículo 6. Procedimiento de suspensión de la tramitaci"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-44",
+      "Artículo 44. Procedimiento para la rectificación regist"
     ]
   ],
   "ratifican": [
@@ -19755,6 +19845,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-23",
       "Artículo 23. Comunicación de eventos de carácter urgent"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "ratificadas": [
@@ -21683,6 +21779,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-4",
       "Artículo 4. Obligaciones del o la titular."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-20",
+      "Artículo 20. Principios generales."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas ante la presencia de HLB sin presen"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas ante la presencia de HLB y de los o"
     ]
   ],
   "racionalizar": [
@@ -22877,6 +22991,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-71",
       "Artículo 71. Ejercicio de acciones."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-3",
+      "Artículo 3. Tratamiento de la información almacenada."
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title4",
+      "art-23",
+      "Artículo 23. Requisitos de las solicitudes."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-44",
+      "Artículo 44. Procedimiento para la rectificación regist"
     ]
   ],
   "radiactivas": [
@@ -23509,6 +23641,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-6",
+      "Artículo 6. Calificación sanitaria de las muestras de a"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-17",
+      "Artículo 17. Vigilancia sanitaria."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-22",
+      "Artículo 22. Tipos de incidencia."
     ]
   ],
   "racistas": [
@@ -25455,6 +25617,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-19",
       "Artículo 19. Naturaleza."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title2",
+      "art-5",
+      "Artículo 5. Domicilio."
     ]
   ],
   "radioelectrico": [
@@ -27115,6 +27283,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-14",
       "Artículo 14. Especialista en radiofísica hospitalaria."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-4653",
+      "title3",
+      "art-9",
+      "Artículo 9. Del Centro Nacional de Dosimetría del INGES"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "radioastronomia": [
@@ -29945,6 +30131,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-13",
       "Artículo 13. Información al paciente."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-4653",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencias del INGESA."
+    ],
+    [
+      "BOE-A-2023-4653",
+      "title3",
+      "art-9",
+      "Artículo 9. Del Centro Nacional de Dosimetría del INGES"
     ]
   ],
   "radiacion": [
@@ -30217,6 +30421,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-14",
       "Artículo 14. Especialista en radiofísica hospitalaria."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title3",
+      "art-11",
+      "Artículo 11. Reprocesamiento de productos de un solo us"
     ]
   ],
   "rastreo": [
@@ -30619,6 +30829,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-19",
       "Artículo 19. Protección de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2023-7056",
+      "title1",
+      "articulo-septimo-modificacion-del-reglamento-sobre-condicion",
+      "Artículo séptimo. Modificación del Reglamento sobre con"
     ]
   ],
   "radicar": [
@@ -30829,6 +31045,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-42",
       "Artículo 42. Procedimientos específicos de la intervenc"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-48",
+      "Artículo 48. Reducciones de la ayuda en la intervención"
     ]
   ],
   "radioactivos": [
@@ -31747,6 +31969,102 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-40",
       "Artículo 40. Facultades del Ministerio para la Transfor"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-5",
+      "Artículo 5. Clases de servidumbres aeronáuticas."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-7",
+      "Artículo 7. Apantallamiento."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title3",
+      "art-11",
+      "Artículo 11. Objeto, zonas y superficies de las servidu"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title3",
+      "art-12",
+      "Artículo 12. Limitaciones de construcción y de alturas."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title3",
+      "art-13",
+      "Artículo 13. Emisiones radioeléctricas."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title4",
+      "art-14",
+      "Artículo 14. Servidumbre de limitación de actividades."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title5",
+      "art-16",
+      "Artículo 16. Actividades que pueden suponer un foco de "
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title6",
+      "art-19",
+      "Artículo 19. Competencias en el procedimiento de aproba"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title6",
+      "art-24",
+      "Artículo 24. Instalaciones del Ministerio de Defensa."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-27",
+      "Artículo 27. Informes de planes o instrumentos de orden"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-30",
+      "Artículo 30. Aeródromos e instalaciones militares."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-31",
+      "Artículo 31. Condiciones para la realización de actuaci"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-35",
+      "Artículo 35. Verificación, vigilancia y salvaguarda del"
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title3",
+      "art-5",
+      "Artículo 5. Objeto y funciones de Enaire, E.P.E."
     ]
   ],
   "rasantes": [
@@ -32469,6 +32787,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-7",
+      "Artículo 7. Apantallamiento."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title3",
+      "art-11",
+      "Artículo 11. Objeto, zonas y superficies de las servidu"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title3",
+      "art-12",
+      "Artículo 12. Limitaciones de construcción y de alturas."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title3",
+      "art-13",
+      "Artículo 13. Emisiones radioeléctricas."
     ]
   ],
   "radiocomunicaciones": [
@@ -33797,6 +34145,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "radiofaros": [
@@ -33912,6 +34266,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
     ],
     [
       "BOE-A-2025-21298",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-7416",
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
@@ -34545,6 +34905,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-segundo-definiciones",
       "Artículo segundo. Definiciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-32",
+      "Artículo 32. Toma de captación."
     ]
   ],
   "radionucleidos": [
@@ -34631,6 +34997,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title14",
       "articulo-ochenta-y-nueve-sanciones",
       "Artículo ochenta y nueve. Sanciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "rambla": [
@@ -34917,6 +35289,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-14",
       "Artículo 14. Especialista en radiofísica hospitalaria."
+    ],
+    [
+      "BOE-A-2023-4653",
+      "title3",
+      "art-9",
+      "Artículo 9. Del Centro Nacional de Dosimetría del INGES"
     ]
   ],
   "radionucleido": [
@@ -35303,6 +35681,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-16",
       "Artículo 16. Control de calidad."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title3",
+      "art-11",
+      "Artículo 11. Reprocesamiento de productos de un solo us"
     ]
   ],
   "radiofarmaco": [
@@ -36539,6 +36923,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-83",
       "Artículo 83."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de bienestar animal de las explo"
     ]
   ],
   "rallado": [
@@ -36761,6 +37151,74 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-14",
       "Artículo 14. Especialista en radiofísica hospitalaria."
+    ]
+  ],
+  "radiadas": [
+    [
+      "BOE-A-2023-13092",
+      "title3",
+      "art-12",
+      "Artículo 12. Limitaciones de construcción y de alturas."
+    ]
+  ],
+  "raspen": [
+    [
+      "BOE-A-2023-7416",
+      "title3",
+      "art-11",
+      "Artículo 11. Reprocesamiento de productos de un solo us"
+    ]
+  ],
+  "racor": [
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-8",
+      "Artículo 8. Puntos de muestreo."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-15",
+      "Artículo 15. Vigilancia municipal."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-16",
+      "Artículo 16. Control en edificios prioritarios."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-40",
+      "Artículo 40. Instalaciones interiores."
+    ]
+  ],
+  "rampe": [
+    [
+      "BOE-A-2022-23750",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-23750",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-23750",
+      "title1",
+      "art-3",
+      "Artículo 3. Directrices para la planificación y conserv"
     ]
   ]
 };

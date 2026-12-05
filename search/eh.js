@@ -121,6 +121,12 @@ window.BOE_SEARCH_SHARDS["eh"] = {
       "title1",
       "art-3",
       "Artículo 3. Destino del superávit de las entidades loca"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-19",
+      "Artículo 19. Justificación de los gastos y solicitudes "
     ]
   ]
 };

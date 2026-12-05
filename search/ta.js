@@ -3687,6 +3687,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-80",
       "Artículo 80. Modificación de la Ley 16/1987, de 30 de j"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-11",
+      "Artículo 11. Acceso al agua y población vulnerable."
     ]
   ],
   "tarifario": [
@@ -7401,6 +7407,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-60",
       "Artículo 60. Competencias en la aplicación del Reglamen"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title2",
+      "art-4",
+      "Artículo 4. Integración e interoperabilidad de datos y "
     ]
   ],
   "taquillas": [
@@ -8867,6 +8885,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-91",
       "Artículo 91. Clasificación de las sanciones."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-13",
+      "Artículo 13. Subsanación, inadmisión y desistimiento."
     ]
   ],
   "tablones": [
@@ -11593,6 +11617,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-20",
       "Artículo 20. Gestión compartida de servicios comunes."
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title3",
+      "art-3",
+      "Artículo 3. Inscripción en el Registro de Operadores de"
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title5",
+      "art-12",
+      "Artículo 12. Destrucción del tabaco crudo aprehendido."
     ]
   ],
   "tarifaria": [
@@ -14697,6 +14733,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-15",
       "Artículo 15. Solicitudes de pago y documentación a pres"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-19",
+      "Artículo 19. Justificación de los gastos y solicitudes "
     ]
   ],
   "talonarios": [
@@ -15741,6 +15783,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-14",
       "Artículo 14. Franqueo y pago de los servicios postales."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title8",
+      "art-35",
+      "Artículo 35. Sistema de vigilancia."
     ]
   ],
   "talones": [
@@ -16409,6 +16457,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title11",
       "art-250",
       "Artículo 250."
+    ],
+    [
+      "BOE-A-2023-7941",
+      "title1",
+      "art-4",
+      "Artículo 4. Determinación de la compensación equitativa"
     ]
   ],
   "tala": [
@@ -16943,6 +16997,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-24",
       "Artículo 24. Bienes y servicios deportivos, recreativos"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
     ]
   ],
   "tarjeta": [
@@ -21275,6 +21335,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title6",
+      "art-20",
+      "Artículo 20. Iniciativa para para la aprobación de las "
     ]
   ],
   "tarifarios": [
@@ -21935,6 +22001,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-119",
       "Artículo 119. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2023-1380",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de la revisión y actualización d"
     ]
   ],
   "taibilla": [
@@ -23155,6 +23227,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-46",
       "Artículo 46. Calificación de España como libre de enfer"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas ante la presencia de organismos vec"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas ante la presencia de HLB sin presen"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas ante la presencia de HLB y de los o"
     ]
   ],
   "tarifican": [
@@ -24369,6 +24465,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-9",
       "Artículo 9. Estructura de ciclo de grado superior de ba"
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title3",
+      "art-5",
+      "Artículo 5. Objeto y funciones de Enaire, E.P.E."
     ]
   ],
   "talentos": [
@@ -24815,6 +24917,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-5",
+      "Artículo 5. Señalética informativa de los parques nacio"
     ]
   ],
   "tanatopraxis": [
@@ -24963,6 +25071,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-122",
       "Artículo 122."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title2",
+      "art-7",
+      "Artículo 7. Licencia previa de funcionamiento de instal"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title6",
+      "art-28",
+      "Artículo 28. Circulación en el mercado de la Unión Euro"
     ]
   ],
   "tazacorte": [
@@ -25333,6 +25459,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title3",
+      "art-11",
+      "Artículo 11. Reprocesamiento de productos de un solo us"
     ]
   ],
   "tabiques": [
@@ -25487,6 +25619,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-72",
       "Artículo 72."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-40",
+      "Artículo 40. Instalaciones interiores."
     ]
   ],
   "tarrinas": [
@@ -25575,6 +25713,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-41",
       "Artículo 41. Zonas geográficas de UAS generales por raz"
+    ]
+  ],
+  "tardias": [
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-21",
+      "Artículo 21. Consideraciones específicas en relación co"
+    ]
+  ],
+  "tamarixia": [
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas ante la presencia de organismos vec"
+    ]
+  ],
+  "tangentes": [
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-38",
+      "Artículo 38. Red de distribución."
     ]
   ]
 };

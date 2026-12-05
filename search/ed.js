@@ -2457,6 +2457,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title3",
+      "art-9",
+      "Artículo 9. Coordinación."
     ]
   ],
   "educacion": [
@@ -8179,6 +8185,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-16",
       "Artículo 16. Edades mínimas de los operadores de UAS y "
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-23",
+      "Artículo 23. Material didáctico respetuoso con la diver"
     ]
   ],
   "edificio": [
@@ -9191,6 +9203,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
       "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-9",
+      "Artículo 9. Gastos subvencionables."
     ]
   ],
   "edificar": [
@@ -10537,6 +10555,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-4",
       "Artículo 4. Distribución de la compensación en cada mod"
+    ],
+    [
+      "BOE-A-2023-7941",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "editorial": [
@@ -10953,6 +10977,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-10",
       "Artículo 10. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos específicos de la solicitud par"
     ]
   ],
   "editor": [
@@ -11709,6 +11739,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-10",
       "Artículo 10. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-3",
+      "Artículo 3. Elementos básicos de la imagen corporativa "
     ]
   ],
   "ediciones": [
@@ -12277,6 +12313,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-20",
       "Artículo 20. El Departamento Editorial BOE."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos específicos de la solicitud par"
     ]
   ],
   "editara": [
@@ -12735,6 +12777,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-74",
       "Artículo 74."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-13",
+      "Artículo 13. Requisitos de las solicitudes en supuestos"
     ]
   ],
   "edafologicas": [
@@ -12929,6 +12977,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-17",
       "Artículo 17. Electorado."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title7",
+      "art-26",
+      "Artículo 26. Actividades de formación, docencia e inves"
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title7",
+      "art-29",
+      "Artículo 29. Colaboración con las universidades y otras"
     ]
   ],
   "ede": [
@@ -13601,6 +13661,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-11",
       "Artículo 11. Obligaciones específicas para las administ"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-34",
+      "Artículo 34. Instituto de la Juventud O.A."
     ]
   ],
   "edu": [
@@ -13949,6 +14015,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-46",
       "Artículo 46. Composición de la Comisión Asesora."
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-3",
+      "Artículo 3. Elementos básicos de la imagen corporativa "
     ]
   ],
   "edita": [
@@ -14015,6 +14087,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-5",
       "Artículo 5. Información sobre el uso del contenido de l"
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-13",
+      "Artículo 13. Requisitos de las solicitudes en supuestos"
     ]
   ],
   "edafoclimatico": [
@@ -14143,6 +14221,14 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-13",
       "Artículo 13. Perros de asistencia."
+    ]
+  ],
+  "edipsa": [
+    [
+      "BOE-A-2023-628",
+      "title4",
+      "art-59",
+      "Artículo 59. Plan Sanitario del Agua."
     ]
   ]
 };

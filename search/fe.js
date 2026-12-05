@@ -3761,6 +3761,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-9",
       "Artículo 9. Inscripción, actualización y baja en el reg"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title4",
+      "art-14",
+      "Artículo 14. Servidumbre de limitación de actividades."
     ]
   ],
   "fermentacion": [
@@ -6085,6 +6091,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-8",
       "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-10",
+      "Artículo 10. Promoción del agua de grifo."
     ]
   ],
   "fenomenos": [
@@ -6513,6 +6525,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas urgentes para resolver problemas es"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-9",
+      "Artículo 9. Gastos subvencionables."
     ]
   ],
   "fechadas": [
@@ -10095,6 +10113,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-46",
       "Artículo 46. Naturaleza y dependencia del Registro."
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-18",
+      "Artículo 18. Régimen de autorización previa para invers"
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title3",
+      "art-14",
+      "Artículo 14. Certificaciones."
     ]
   ],
   "ferias": [
@@ -10925,6 +10955,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-11",
       "Artículo 11. Inspecciones."
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-7",
+      "Artículo 7. Autorizaciones de uso de los elementos bási"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title5",
+      "art-27",
+      "Artículo 27. Exhibiciones."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
     ]
   ],
   "ferrocarriles": [
@@ -14407,6 +14455,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición del Órgano de coordinación del "
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fermentada": [
@@ -14567,6 +14621,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title11",
       "art-95",
       "Artículo 95."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
     ]
   ],
   "feder": [
@@ -15457,6 +15517,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-4",
       "Artículo 4. Marco específico de promoción de la igualda"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "federativa": [
@@ -15701,6 +15767,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-26",
       "Artículo 26. Creación de la Fundación España Deporte Gl"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-26",
+      "Artículo 26. Deporte, actividad física y educación depo"
     ]
   ],
   "federados": [
@@ -15935,6 +16007,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-20",
       "Artículo 20. Otros requisitos generales de los aspirant"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-46",
+      "Artículo 46. Efectos."
     ]
   ],
   "fehacientes": [
@@ -17713,6 +17791,78 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-12",
       "Artículo 12. Impugnación y reclamaciones contra actos d"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-10",
+      "Artículo 10. Límite máximo, intensidad y financiación d"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-11",
+      "Artículo 11. Inicio del procedimiento de concesión de a"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-12",
+      "Artículo 12. Presentación de solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-13",
+      "Artículo 13. Subsanación, inadmisión y desistimiento."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-14",
+      "Artículo 14. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-15",
+      "Artículo 15. Resolución."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-16",
+      "Artículo 16. Obligaciones de la agrupación beneficiaria"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-19",
+      "Artículo 19. Justificación de los gastos y solicitudes "
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-20",
+      "Artículo 20. Pago de la ayuda."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-21",
+      "Artículo 21. Modificación de la resolución de otorgamie"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-24",
+      "Artículo 24. Criterios de graduación de posibles incump"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-27",
+      "Artículo 27. Mecanismos para reducir el riesgo de fraud"
     ]
   ],
   "fempa": [
@@ -18203,6 +18353,72 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones del Órgano de coordinación del Si"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-5",
+      "Artículo 5. Características y requisitos específicos de"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-10",
+      "Artículo 10. Límite máximo, intensidad y financiación d"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-16",
+      "Artículo 16. Obligaciones de la agrupación beneficiaria"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-25",
+      "Artículo 25. Reintegros."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-18",
+      "Artículo 18. Penalización por sobredeclaración de super"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-50",
+      "Artículo 50. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title2",
+      "art-3",
+      "Artículo 3. Objetivos del SIEX."
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title3",
+      "art-6",
+      "Artículo 6. El Registro Autonómico de Explotaciones Agr"
     ]
   ],
   "feaga": [
@@ -18475,6 +18691,36 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones del Órgano de coordinación del Si"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title2",
+      "art-3",
+      "Artículo 3. Objetivos del SIEX."
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title3",
+      "art-6",
+      "Artículo 6. El Registro Autonómico de Explotaciones Agr"
     ]
   ],
   "fep": [
@@ -18663,6 +18909,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-22",
       "Artículo 22. Seguimiento del asesoramiento en fertiliza"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-10",
+      "Artículo 10. Gestión de estiércoles de la explotación."
     ]
   ],
   "ferreteria": [
@@ -18797,6 +19049,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title8",
       "art-132",
       "Artículo 132. Régimen de prestación."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "ferries": [

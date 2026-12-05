@@ -7941,6 +7941,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimientos en radioterapia."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-14",
+      "Artículo 14. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2023-11073",
+      "title2",
+      "art-19",
+      "Artículo 19. Instrucciones."
+    ],
+    [
+      "BOE-A-2023-11073",
+      "title2",
+      "art-20",
+      "Artículo 20. Recomendaciones."
     ]
   ],
   "emitir": [
@@ -10191,6 +10209,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-29",
       "Artículo 29. Funciones de la Presidencia."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-18",
+      "Artículo 18. Funcionamiento."
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title4",
+      "art-15",
+      "Artículo 15. Funciones de la persona titular de la pres"
     ]
   ],
   "emergencias": [
@@ -21429,6 +21459,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-36",
       "Artículo 36. Compromisos de las personas demandantes de"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "empleadores": [
@@ -21647,6 +21683,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-119",
       "Artículo 119. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-69",
+      "Artículo 69. Medidas de protección frente a la violenci"
     ]
   ],
   "empresarios": [
@@ -22947,6 +22989,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-8",
       "Artículo 8. Obligaciones específicas para las empresas "
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-3",
+      "Artículo 3. Elementos básicos de la imagen corporativa "
+    ],
+    [
+      "BOE-A-2023-7937",
+      "title1",
+      "articulo-unico-presentacion-de-nuevas-coberturas-para-la-exe",
+      "Artículo único. Presentación de nuevas coberturas para "
     ]
   ],
   "embutida": [
@@ -23149,6 +23203,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-5",
       "Artículo 5. Facultades."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-14",
+      "Artículo 14. Instrucción del procedimiento."
     ]
   ],
   "empleen": [
@@ -23751,6 +23811,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-38",
       "Artículo 38. Gases medicinales."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-35",
+      "Artículo 35. Características de las cisternas o depósit"
     ]
   ],
   "empleadas": [
@@ -24479,6 +24545,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-6",
       "Artículo 6. Comisión representativa de las personas tra"
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title4",
+      "art-8",
+      "Artículo 8. Criterios para el establecimiento del númer"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-9",
+      "Artículo 9. Gastos subvencionables."
     ]
   ],
   "emas": [
@@ -25949,6 +26027,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-3",
       "Artículo 3. Puesta en servicio de los ascensores."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-8",
+      "Artículo 8. Protección de datos personales."
+    ],
+    [
+      "BOE-A-2023-7937",
+      "title1",
+      "articulo-unico-presentacion-de-nuevas-coberturas-para-la-exe",
+      "Artículo único. Presentación de nuevas coberturas para "
     ]
   ],
   "emplean": [
@@ -27883,6 +27973,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-16",
       "Artículo 16. Tasas consulares."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-15",
+      "Artículo 15. Resolución."
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-8",
+      "Artículo 8. Convocatoria, instrucción, resolución y pag"
+    ],
+    [
+      "BOE-A-2022-23750",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "emitidos": [
@@ -29267,6 +29375,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-44",
       "Artículo 44. Actas de Inspección."
+    ],
+    [
+      "BOE-A-2023-7937",
+      "title1",
+      "articulo-unico-presentacion-de-nuevas-coberturas-para-la-exe",
+      "Artículo único. Presentación de nuevas coberturas para "
     ]
   ],
   "empleando": [
@@ -29677,6 +29791,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-17",
       "Artículo 17. Derechos y deberes del personal docente."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-10",
+      "Artículo 10. Prohibición de la circulación de vegetales"
     ]
   ],
   "emitio": [
@@ -30449,6 +30569,36 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-23",
       "Artículo 23. Composición y régimen electoral."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-7",
+      "Artículo 7. Apantallamiento."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title6",
+      "art-19",
+      "Artículo 19. Competencias en el procedimiento de aproba"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-27",
+      "Artículo 27. Informes de planes o instrumentos de orden"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-28",
+      "Artículo 28. Informes favorables en casos de excepción."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-32",
+      "Artículo 32. Toma de captación."
     ]
   ],
   "empleador": [
@@ -32441,6 +32591,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-37",
       "Artículo 37. Compromisos de las personas, empresas y de"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-62",
+      "Artículo 62. Medidas de protección frente a la discrimi"
     ]
   ],
   "embarazadas": [
@@ -33335,6 +33491,36 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-9",
       "Artículo 9. Comisión Evaluadora del Distintivo de Igual"
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-18",
+      "Artículo 18. Funcionamiento."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-19",
+      "Artículo 19. Composición y competencias."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-14",
+      "Artículo 14. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2023-11073",
+      "title2",
+      "art-30",
+      "Artículo 30. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title4",
+      "art-11",
+      "Artículo 11. Funcionamiento del Consejo Rector."
     ]
   ],
   "emisiones": [
@@ -37255,6 +37441,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Reducción del precio del billete para jóven"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title3",
+      "art-11",
+      "Artículo 11. Reprocesamiento de productos de un solo us"
     ]
   ],
   "emanan": [
@@ -41039,6 +41231,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-12",
       "Artículo 12. Solicitudes de asignación gratuita de dere"
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title5",
+      "art-20",
+      "Artículo 20. Dependencia orgánica y funcional."
     ]
   ],
   "embargables": [
@@ -41871,6 +42069,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-25",
       "Artículo 25. Inscripción de centros y entidades de form"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-19",
+      "Artículo 19. Lista de observación."
     ]
   ],
   "emisoras": [
@@ -46133,6 +46337,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title5",
+      "art-16",
+      "Artículo 16. Enajenación."
     ]
   ],
   "emitirlo": [
@@ -46567,6 +46777,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-9",
+      "Artículo 9. Gastos subvencionables."
     ]
   ],
   "emprestitos": [
@@ -46629,6 +46845,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-33",
       "Artículo 33. Tipo de interés aplicable para el cálculo "
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title4",
+      "art-10",
+      "Artículo 10. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title7",
+      "art-27",
+      "Artículo 27. Recursos económicos."
     ]
   ],
   "embarcar": [
@@ -47531,6 +47759,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-17-bis",
       "Artículo 17 bis. Comisión Estatal Estratégica de la For"
+    ],
+    [
+      "BOE-A-2023-4653",
+      "title4",
+      "art-17",
+      "Artículo 17. El Consejo de Participación."
+    ],
+    [
+      "BOE-A-2023-4653",
+      "title4",
+      "art-18",
+      "Artículo 18. Comisiones Ejecutivas Territoriales."
     ]
   ],
   "empezada": [
@@ -47967,6 +48207,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-10",
       "Artículo 10. Incidencias."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-10",
+      "Artículo 10. Formalización de determinados actos y cont"
     ]
   ],
   "empezando": [
@@ -48053,6 +48299,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-4",
       "Artículo 4. Marcas de nacionalidad y matrícula."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title4",
+      "art-57",
+      "Artículo 57. Medidas de gestión de riesgos en las zonas"
     ]
   ],
   "emancipadas": [
@@ -48079,6 +48331,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligación de inscribirse."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-70",
+      "Artículo 70. Personas LGTBI menores de edad."
     ]
   ],
   "empadronamiento": [
@@ -48897,6 +49155,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-19",
+      "Artículo 19. Lista de observación."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-4",
+      "Artículo 4. Responsabilidades en materia de formación, "
     ]
   ],
   "emblematicos": [
@@ -49253,6 +49523,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-37",
+      "Artículo 37. Depósitos."
     ]
   ],
   "emeritas": [
@@ -50335,6 +50611,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "embarcaderos": [
@@ -51337,6 +51619,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-40",
+      "Artículo 40. Instalaciones interiores."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-44",
+      "Artículo 44. Materiales que entren en contacto con el a"
     ]
   ],
   "emplazandoles": [
@@ -53781,6 +54075,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre infraestructuras, equipam"
     ]
   ],
   "emolumentos": [
@@ -53989,6 +54289,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-77",
       "Artículo 77. Contenido de la solicitud de inscripción d"
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-10",
+      "Artículo 10. Formalización de determinados actos y cont"
     ]
   ],
   "emitiesen": [
@@ -55529,6 +55835,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-43",
+      "Artículo 43. Sustancias y medios filtrantes para el tra"
     ]
   ],
   "empiricos": [
@@ -56245,6 +56557,44 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-25",
       "Artículo 25. Casilleros domiciliarios."
+    ]
+  ],
+  "emprendidos": [
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-9",
+      "Artículo 9. Gastos subvencionables."
+    ]
+  ],
+  "emir": [
+    [
+      "BOE-A-2023-7937",
+      "title1",
+      "articulo-unico-presentacion-de-nuevas-coberturas-para-la-exe",
+      "Artículo único. Presentación de nuevas coberturas para "
+    ]
+  ],
+  "empeoren": [
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-44",
+      "Artículo 44. Materiales que entren en contacto con el a"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-46",
+      "Artículo 46. Aparatos de tratamiento en instalaciones i"
+    ]
+  ],
+  "emparrillado": [
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de bienestar animal de las explo"
     ]
   ]
 };

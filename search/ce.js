@@ -163,6 +163,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
     ]
   ],
   "ceuta": [
@@ -12601,6 +12607,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-30",
       "Artículo 30. Sistema de vigilancia."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title8",
+      "art-35",
+      "Artículo 35. Sistema de vigilancia."
+    ],
+    [
+      "BOE-A-2023-4653",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencias del INGESA."
+    ],
+    [
+      "BOE-A-2023-4653",
+      "title2",
+      "art-7",
+      "Artículo 7. La Subdirección General de Asuntos Generale"
     ]
   ],
   "cerdas": [
@@ -14245,6 +14269,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
     ]
   ],
   "censo": [
@@ -17125,6 +17155,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title11",
       "art-249",
       "Artículo 249."
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title3",
+      "art-6",
+      "Artículo 6. Procedimiento de suspensión de la tramitaci"
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title3",
+      "art-7",
+      "Artículo 7. Reglas comunes a los procedimientos de inic"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-28",
+      "Artículo 28. Declaración de situación de excepción."
     ]
   ],
   "certificara": [
@@ -17421,6 +17469,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title10",
       "art-230",
       "Artículo 230."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title3",
+      "art-13",
+      "Artículo 13. Actividades de reprocesamiento en hospital"
     ]
   ],
   "certificar": [
@@ -17987,6 +18041,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-19",
       "Artículo 19. La Secretaría del Patronato, de la Comisió"
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title3",
+      "art-14",
+      "Artículo 14. Certificaciones."
     ]
   ],
   "celebradas": [
@@ -22939,6 +22999,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-16",
       "Artículo 16. Convocatorias ordinarias."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-15",
+      "Artículo 15. Convocatorias y sesiones."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-18",
+      "Artículo 18. Funcionamiento."
     ]
   ],
   "cedida": [
@@ -23657,6 +23729,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-10",
       "Artículo 10. Obligación de resolución de reclamaciones "
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios generales de actuación."
     ]
   ],
   "cesionaria": [
@@ -25801,6 +25879,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-23",
       "Artículo 23. Secretaría General."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-10",
+      "Artículo 10. Formalización de determinados actos y cont"
     ]
   ],
   "celebrada": [
@@ -29359,6 +29443,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-11",
       "Artículo 11. Inspecciones."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-10",
+      "Artículo 10. Prohibición de la circulación de vegetales"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre infraestructuras, equipam"
     ]
   ],
   "cesados": [
@@ -31295,6 +31391,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-9",
       "Artículo 9. Concepto de modificación."
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-10",
+      "Artículo 10. Sujetos de la inversión extranjera sometid"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-33",
+      "Artículo 33. Conducciones."
     ]
   ],
   "celebra": [
@@ -35903,6 +36011,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-18",
       "Artículo 18. Obligaciones de los agentes económicos."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title5",
+      "art-23",
+      "Artículo 23. Obligaciones de los agentes económicos."
     ]
   ],
   "certificada": [
@@ -36475,6 +36589,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-64",
       "Artículo 64. Normas sobre procedimiento administrativo "
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title7",
+      "art-31",
+      "Artículo 31. Acceso a los ejemplares identificativos de"
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title4",
+      "art-32",
+      "Artículo 32. Otras obligaciones de las asociaciones ins"
     ]
   ],
   "celebrando": [
@@ -36763,6 +36889,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-6",
       "Art. 6."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-3",
+      "Artículo 3. Tratamiento de la información almacenada."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-5",
+      "Artículo 5. Personas legitimadas para acceder a la info"
     ]
   ],
   "cederan": [
@@ -37703,6 +37841,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-37",
       "Artículo 37. Prescripción y uso de medicamentos en el e"
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-18",
+      "Artículo 18. Régimen de autorización previa para invers"
     ]
   ],
   "cesiones": [
@@ -38521,6 +38665,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-9",
       "Artículo 9. Subsecretaría de Trabajo y Economía Social."
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "centralizar": [
@@ -38601,6 +38751,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-7",
       "Artículo 7. Funciones de la Subdirección General de Dir"
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title2",
+      "art-5",
+      "Artículo 5. Declaración de las inversiones extranjeras "
     ]
   ],
   "centralizacion": [
@@ -40915,6 +41071,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-99",
       "Artículo 99. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2023-8456",
+      "title5",
+      "art-15",
+      "Artículo 15. Ajuste por los Impuestos Especiales de Fab"
     ]
   ],
   "ceremonias": [
@@ -41495,6 +41657,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-8",
       "Artículo 8. Resolución del procedimiento de autorizació"
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title7",
+      "art-31",
+      "Artículo 31. Acceso a los ejemplares identificativos de"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-42",
+      "Artículo 42. Certificaciones."
     ]
   ],
   "cesionarios": [
@@ -42865,6 +43039,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "certifiquen": [
@@ -43495,6 +43675,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-101",
       "Artículo 101. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-5",
+      "Artículo 5. Personas legitimadas para acceder a la info"
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-8",
+      "Artículo 8. Protección de datos personales."
+    ],
+    [
+      "BOE-A-2023-7939",
+      "title1",
+      "art-4",
+      "Artículo 4. Bachillerato."
     ]
   ],
   "celebraran": [
@@ -44943,6 +45141,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-8",
       "Artículo 8. El Patronato."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-31",
+      "Artículo 31. Condiciones para la realización de actuaci"
     ]
   ],
   "cervantes": [
@@ -45263,6 +45467,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title22",
       "art-464",
       "Art. 464."
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title7",
+      "art-38",
+      "Artículo 38. Colaboración del Registro Estatal de Asoci"
     ]
   ],
   "cesaren": [
@@ -45885,6 +46095,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-6",
       "Artículo 6. Derecho de información."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas ante la presencia de HLB y de los o"
     ]
   ],
   "censales": [
@@ -46349,6 +46565,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-veintitres",
       "Artículo veintitrés"
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title3",
+      "art-8",
+      "Artículo 8. Solicitudes de alta, baja o modificación de"
     ]
   ],
   "centralizara": [
@@ -46405,6 +46627,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-51",
       "Artículo 51. Refuerzo de las obligaciones de suministro"
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "celulares": [
@@ -46823,6 +47051,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-7",
       "Artículo 7. Proporcionalidad de la obligación de realiz"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-22",
+      "Artículo 22. Controles."
     ]
   ],
   "celebran": [
@@ -46985,6 +47219,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-9",
       "Artículo 9. Régimen presupuestario y de financiación y "
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title4",
+      "art-17",
+      "Artículo 17. Las unidades de valoración forense integra"
     ]
   ],
   "cederse": [
@@ -47253,6 +47493,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-29",
       "Artículo 29. Limitaciones del buceo profesional en técn"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones sobre ubicación y separación sa"
     ]
   ],
   "centenario": [
@@ -48905,6 +49151,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-46",
       "Artículo 46. Liquidación de la medida y traslado del me"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas ante la presencia de HLB sin presen"
     ]
   ],
   "cerramiento": [
@@ -49057,6 +49309,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-20",
       "Artículo 20. Obras y mejoras a cargo del arrendatario."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-33",
+      "Artículo 33. Conducciones."
     ]
   ],
   "certificadoras": [
@@ -49311,6 +49569,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-43",
       "Artículo 43. Canal presencial o digital alternativo."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas ante la presencia de organismos vec"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas ante la presencia de HLB sin presen"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas ante la presencia de HLB y de los o"
     ]
   ],
   "certificable": [
@@ -49653,6 +49929,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-9",
       "Artículo 9. Tipos de asientos y efectos."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-15",
+      "Artículo 15. Convocatorias y sesiones."
     ]
   ],
   "cesadas": [
@@ -50337,6 +50619,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-11",
       "Artículo 11. La Comisión de Seguimiento."
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-16",
+      "Artículo 16. Características del inversor."
     ]
   ],
   "cebos": [
@@ -50953,6 +51241,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-14",
       "Artículo 14. Información para la vigilancia."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-19",
+      "Artículo 19. Atención a la salud integral de las person"
     ]
   ],
   "ceguera": [
@@ -51765,6 +52059,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-59",
       "Artículo 59."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
     ]
   ],
   "cebados": [
@@ -52277,6 +52577,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de bienestar animal de las explo"
     ]
   ],
   "cenira": [
@@ -53073,6 +53379,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-24",
       "Artículo 24. Estudios intervencionistas del funcionamie"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title7",
+      "art-30",
+      "Artículo 30. Investigaciones clínicas realizadas para d"
     ]
   ],
   "certificativos": [
@@ -53203,6 +53515,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
     ]
   ],
   "cebaderos": [
@@ -53271,6 +53589,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-169",
       "Artículo 169."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
     ]
   ],
   "cepa": [
@@ -54591,6 +54915,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-172",
       "Artículo 172."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-27",
+      "Artículo 27. Informes de planes o instrumentos de orden"
     ]
   ],
   "celebrarla": [
@@ -54869,6 +55199,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-21",
       "Artículo 21. Modalidades."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cervical": [
@@ -55021,6 +55357,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-10",
       "Artículo 10. Secretaría General Técnica."
+    ]
+  ],
+  "centren": [
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-5",
+      "Artículo 5. Características y requisitos específicos de"
+    ]
+  ],
+  "cedio": [
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-3",
+      "Artículo 3. Elementos básicos de la imagen corporativa "
+    ]
+  ],
+  "cementosos": [
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

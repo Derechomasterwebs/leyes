@@ -7289,6 +7289,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-140",
       "Artículo 140. Funciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-40",
+      "Artículo 40. Instalaciones interiores."
     ]
   ],
   "viaria": [
@@ -8487,6 +8493,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title3",
+      "art-8",
+      "Artículo 8. La dirección del instituto."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-37",
+      "Artículo 37. Depósitos."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-38",
+      "Artículo 38. Red de distribución."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-4",
+      "Artículo 4. Responsabilidades en materia de formación, "
     ]
   ],
   "vicepresidente": [
@@ -19545,6 +19575,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-42",
       "Artículo 42. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title4",
+      "art-14",
+      "Artículo 14. Servidumbre de limitación de actividades."
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-5",
+      "Artículo 5. Señalética informativa de los parques nacio"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas ante la presencia de organismos vec"
     ]
   ],
   "vivo": [
@@ -22791,6 +22845,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-26",
       "Artículo 26. Control, seguimiento y evaluación de la ca"
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title3",
+      "art-9",
+      "Artículo 9. Requisitos para las entidades inscribibles."
+    ],
+    [
+      "BOE-A-2023-9045",
+      "title5",
+      "art-14",
+      "Artículo 14. Modalidades de oferta."
     ]
   ],
   "vincule": [
@@ -22925,6 +22991,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-12",
       "Artículo 12. Régimen público de protección social."
+    ],
+    [
+      "BOE-A-2023-7937",
+      "title1",
+      "articulo-unico-presentacion-de-nuevas-coberturas-para-la-exe",
+      "Artículo único. Presentación de nuevas coberturas para "
     ]
   ],
   "virtuales": [
@@ -23155,6 +23227,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-13",
       "Artículo 13. Puntos de Atención al Emprendedor."
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-15",
+      "Artículo 15. Ámbitos de inversión."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de bienestar animal de las explo"
     ]
   ],
   "viabilidad": [
@@ -24947,6 +25031,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-41",
       "Artículo 41. Registro de tratamientos con medicamentos "
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-4",
+      "Artículo 4. Responsabilidades en materia de formación, "
     ]
   ],
   "vivan": [
@@ -25147,6 +25237,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-31",
+      "Artículo 31. Personas menores de edad en familias LGTBI"
     ]
   ],
   "viceversa": [
@@ -31089,6 +31185,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas aplicables."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "violacion": [
@@ -33053,6 +33155,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Funcionamiento del Órgano de coordinación d"
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-12",
+      "Artículo 12. Organización básica."
     ]
   ],
   "visto": [
@@ -34287,6 +34395,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8",
       "Artículo 8. El Patronato."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title3",
+      "art-7",
+      "Artículo 7. Ordenación."
     ]
   ],
   "vinculo": [
@@ -36417,6 +36531,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-30",
       "Artículo 30. Comisión Social de Seguimiento del Fondo R"
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-12",
+      "Artículo 12. Organización básica."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-19",
+      "Artículo 19. Composición y competencias."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-23",
+      "Artículo 23. Las Vicepresidencias."
     ]
   ],
   "vigilara": [
@@ -36641,6 +36773,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-20",
       "Artículo 20. Vigilancia."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-9",
+      "Artículo 9. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-35",
+      "Artículo 35. Características de las cisternas o depósit"
     ]
   ],
   "vinieran": [
@@ -39825,6 +39969,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2023-2025",
+      "title1",
+      "articulo-unico-reordenacion-organica-de-los-archivos-histori",
+      "Artículo único. Reordenación orgánica de los archivos h"
     ]
   ],
   "vicepresidentes": [
@@ -40603,6 +40753,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5"
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title5",
+      "art-28",
+      "Artículo 28. Eficacia de los actos."
     ]
   ],
   "viviendas": [
@@ -45929,6 +46085,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-57",
       "Artículo 57. Carácter de los informes."
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title7",
+      "art-27",
+      "Artículo 27. Creación y organización del Registro Nacio"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title5",
+      "art-16",
+      "Artículo 16. Actividades que pueden suponer un foco de "
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-27",
+      "Artículo 27. Informes de planes o instrumentos de orden"
     ]
   ],
   "visados": [
@@ -47353,6 +47527,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title11",
       "art-74",
       "Artículo 74. Medidas de apoyo y cooperación para el res"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title2",
+      "art-10",
+      "Artículo 10. Limitación de alturas."
     ]
   ],
   "visitas": [
@@ -49407,6 +49587,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-150",
       "Artículo 150. Disposiciones comunes a los sistemas comu"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-9",
+      "Artículo 9. Gastos subvencionables."
     ]
   ],
   "vivas": [
@@ -52407,6 +52593,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2023-7941",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title3",
+      "art-5",
+      "Artículo 5. Objeto y funciones de Enaire, E.P.E."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-5",
+      "Artículo 5. Confirmación oficial y acciones inmediatas."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas ante la presencia de organismos vec"
     ]
   ],
   "vistos": [
@@ -54387,6 +54597,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-55",
       "Artículo 55. Registro de personas colegiadas."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title5",
+      "art-62",
+      "Artículo 62. Sistema de Información Nacional de Agua de"
     ]
   ],
   "viajen": [
@@ -55915,6 +56131,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas ante la presencia de HLB sin presen"
     ]
   ],
   "vinieren": [
@@ -56693,6 +56915,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-57",
       "Artículo 57. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title5",
+      "art-76",
+      "Artículo 76. Objeto y ámbito de aplicación de este títu"
     ]
   ],
   "viese": [
@@ -57393,6 +57621,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Mantenimiento del poder adquisitivo de las "
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-18",
+      "Artículo 18. Educación sexual y reproductiva."
     ]
   ],
   "visibilidad": [
@@ -57995,6 +58229,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-14",
       "Artículo 14. Itinerario o plan de actuación."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title5",
+      "art-15",
+      "Artículo 15. Obstáculos de gran altura e instalaciones "
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-5",
+      "Artículo 5. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-39",
+      "Artículo 39. Igualdad de derechos y oportunidades de la"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-41",
+      "Artículo 41. Visibilización de las personas LGTBI en el"
     ]
   ],
   "viario": [
@@ -58999,6 +59263,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-37",
       "Artículo 37. Sustitución."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-12",
+      "Artículo 12. Organización básica."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-16",
+      "Artículo 16. Composición."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-25",
+      "Artículo 25. Vicesecretaría General."
     ]
   ],
   "vitales": [
@@ -59461,6 +59743,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-48",
       "Artículo 48. Práctica forense disponible, accesible y e"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title5",
+      "art-79",
+      "Artículo 79. Infracciones."
     ]
   ],
   "visibilizando": [
@@ -62771,6 +63059,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-6",
       "Artículo 6. Dirección General de Sanidad de la Producci"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas ante la presencia de HLB sin presen"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas ante la presencia de HLB y de los o"
     ]
   ],
   "vid": [
@@ -63031,6 +63337,48 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-11",
       "Artículo 11. Cooperativas del Mar."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-4",
+      "Artículo 4. Prospecciones y controles sistemáticos."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-5",
+      "Artículo 5. Confirmación oficial y acciones inmediatas."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas ante la presencia de organismos vec"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas ante la presencia de HLB sin presen"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas ante la presencia de HLB y de los o"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-10",
+      "Artículo 10. Prohibición de la circulación de vegetales"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-13",
+      "Artículo 13. Comunicación al Ministerio de Agricultura,"
     ]
   ],
   "visitan": [
@@ -63131,6 +63479,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-72",
       "Artículo 72. Obligaciones de las personas beneficiarias"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "vih": [
@@ -63187,6 +63541,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Mantenimiento del poder adquisitivo de las "
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-18",
+      "Artículo 18. Educación sexual y reproductiva."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-20",
+      "Artículo 20. Diversidad LGTBI en el ámbito educativo."
     ]
   ],
   "visor": [
@@ -63459,6 +63825,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-19",
       "Artículo 19. Observatorio de Gobierno Abierto."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-30",
+      "Artículo 30. Protección frente a la discriminación de l"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-41",
+      "Artículo 41. Visibilización de las personas LGTBI en el"
     ]
   ],
   "viesen": [
@@ -63853,6 +64231,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-38",
       "Artículo 38. Objeto y requisitos generales."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-45",
+      "Artículo 45. Reducciones adicionales de la ayuda en la "
     ]
   ],
   "vitivinicola": [
@@ -64095,6 +64479,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas urgentes para hacer frente a las pe"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-43",
+      "Artículo 43. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-44",
+      "Artículo 44. Reducciones de la ayuda por ejecución inco"
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title3",
+      "art-6",
+      "Artículo 6. El Registro Autonómico de Explotaciones Agr"
     ]
   ],
   "vinedos": [
@@ -64247,6 +64661,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-cuarto-modificacion-del-real-decreto-1363-2018-de-2",
       "Artículo cuarto. Modificación del Real Decreto 1363/201"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-44",
+      "Artículo 44. Reducciones de la ayuda por ejecución inco"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-45",
+      "Artículo 45. Reducciones adicionales de la ayuda en la "
     ]
   ],
   "viticola": [
@@ -64417,6 +64843,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas urgentes para resolver problemas es"
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title3",
+      "art-6",
+      "Artículo 6. El Registro Autonómico de Explotaciones Agr"
     ]
   ],
   "viticolas": [
@@ -64547,6 +64985,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-45",
+      "Artículo 45. Reducciones adicionales de la ayuda en la "
     ]
   ],
   "vitivinicolas": [
@@ -64645,6 +65089,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-11",
       "Artículo 11. Identificación del contenido de los recipi"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-44",
+      "Artículo 44. Reducciones de la ayuda por ejecución inco"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-46",
+      "Artículo 46. Reducciones de la ayuda adicionales en la "
     ]
   ],
   "vigiladas": [
@@ -64897,6 +65353,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-25",
+      "Artículo 25. Medidas en el ámbito de la cultura y el oc"
     ]
   ],
   "vitoria": [
@@ -66079,6 +66541,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-75",
       "Artículo 75. Armonización de la normativa del Impuesto "
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-45",
+      "Artículo 45. Reducciones adicionales de la ayuda en la "
     ]
   ],
   "vinicolas": [
@@ -66821,6 +67289,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-284",
       "Artículo 284."
+    ],
+    [
+      "BOE-A-2023-2025",
+      "title1",
+      "articulo-unico-reordenacion-organica-de-los-archivos-histori",
+      "Artículo único. Reordenación orgánica de los archivos h"
     ]
   ],
   "vilanova": [
@@ -67459,6 +67933,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-14",
       "Artículo 14. Relaciones con las administraciones públic"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-68",
+      "Artículo 68. Derecho de las víctimas de violencia a la "
     ]
   ],
   "vigencias": [
@@ -67623,6 +68103,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-19",
       "Artículo 19. Distribución y venta."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title4",
+      "art-16",
+      "Artículo 16. Organismos notificados."
     ]
   ],
   "viscosidad": [
@@ -67767,6 +68253,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-67",
       "Artículo 67. Supuestos especiales de inscripción de la "
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title4",
+      "art-14",
+      "Artículo 14. Los servicios."
     ]
   ],
   "violando": [
@@ -68433,6 +68925,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-318",
       "Artículo 318."
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vitis": [
@@ -69415,6 +69919,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-10",
       "Artículo 10. Procedimiento de obtención y utilización d"
+    ],
+    [
+      "BOE-A-2023-7941",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vicepresidentas": [
@@ -70461,6 +70971,14 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-15",
       "Artículo 15. Objeto y finalidad."
+    ]
+  ],
+  "visibilice": [
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-42",
+      "Artículo 42. Promoción del turismo LGTBI."
     ]
   ]
 };

@@ -1665,6 +1665,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-6",
       "Artículo 6. Medida de mitigación considerada equivalent"
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ubicados": [
@@ -3947,6 +3953,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-20",
       "Artículo 20. Autorización y registro de establecimiento"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-31",
+      "Artículo 31. Condiciones para la realización de actuaci"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre infraestructuras, equipam"
     ]
   ],
   "ubiquen": [
@@ -4561,6 +4579,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-6",
       "Artículo 6. Elementos críticos de una red 5G."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title4",
+      "art-14",
+      "Artículo 14. Servidumbre de limitación de actividades."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-31",
+      "Artículo 31. Condiciones para la realización de actuaci"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title4",
+      "art-14",
+      "Artículo 14. Registro de las explotaciones de ganado bo"
     ]
   ],
   "ubica": [
@@ -5537,6 +5573,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-18",
       "Artículo 18. Archivo."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-31",
+      "Artículo 31. Condiciones para la realización de actuaci"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title2",
+      "art-7",
+      "Artículo 7. Licencia previa de funcionamiento de instal"
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ubicarla": [
@@ -6215,6 +6269,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title7",
       "art-37",
       "Artículo 37. Prescripción y uso de medicamentos en el e"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title5",
+      "art-24",
+      "Artículo 24. Distribución y venta."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ubicaran": [
@@ -6499,6 +6565,14 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-11",
       "Artículo 11. Solución pública de facturación electrónic"
+    ]
+  ],
+  "ubres": [
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de bienestar animal de las explo"
     ]
   ]
 };

@@ -445,6 +445,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-10",
       "Artículo 10. Informe de la Inspección de Trabajo y Segu"
+    ],
+    [
+      "BOE-A-2023-11073",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones y facultades de la Oficina."
+    ],
+    [
+      "BOE-A-2023-11073",
+      "title2",
+      "art-27",
+      "Artículo 27. Competencias en el ámbito de la Oficina Na"
     ]
   ],
   "evaluacion": [
@@ -3207,6 +3219,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-5",
       "Artículo 5. Tipos de reconocimientos médicos de aptitud"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "evaluar": [
@@ -5761,6 +5779,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimientos en medicina nuclear."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-38",
+      "Artículo 38. Protección internacional."
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title2",
+      "art-3",
+      "Artículo 3. Objetivos del SIEX."
     ]
   ],
   "eventos": [
@@ -6905,6 +6935,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-9",
       "Artículo 9. Apilamiento temporal de estiércoles, produc"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones sobre ubicación y separación sa"
     ]
   ],
   "evaluara": [
@@ -12175,6 +12211,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-9",
       "Artículo 9. Exposiciones accidentales y no intencionada"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-27",
+      "Artículo 27. Mecanismos para reducir el riesgo de fraud"
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title4",
+      "art-14",
+      "Artículo 14. Los servicios."
     ]
   ],
   "evaluaran": [
@@ -12615,6 +12663,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-49",
       "Artículo 49. Evaluación y actualización de los servicio"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-31",
+      "Artículo 31. Incumplimiento de los requisitos de subven"
     ]
   ],
   "evaluaciones": [
@@ -13873,6 +13927,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title8",
       "art-40",
       "Artículo 40. Uso prudente de medicamentos."
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title3",
+      "art-9",
+      "Artículo 9. Requisitos para las entidades inscribibles."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas ante la presencia de organismos vec"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas ante la presencia de HLB sin presen"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-10",
+      "Artículo 10. Prohibición de la circulación de vegetales"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-10",
+      "Artículo 10. Gestión de estiércoles de la explotación."
     ]
   ],
   "evaluada": [
@@ -14773,6 +14857,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-22",
       "Artículo 22. Capacidad disponible en nudos reservados a"
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición y funciones de la Comisión de C"
+    ],
+    [
+      "BOE-A-2023-11073",
+      "title2",
+      "art-27",
+      "Artículo 27. Competencias en el ámbito de la Oficina Na"
     ]
   ],
   "evaluadas": [
@@ -15257,6 +15353,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7939",
+      "title1",
+      "art-3",
+      "Artículo 3. Educación Secundaria Obligatoria."
     ]
   ],
   "evacuados": [
@@ -15815,6 +15917,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-7",
       "Artículo 7. Omisiones engañosas."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-24",
+      "Artículo 24. Criterios de graduación de posibles incump"
     ]
   ],
   "evaporada": [
@@ -17003,6 +17111,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-14",
       "Artículo 14. Franqueo y pago de los servicios postales."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de bienestar animal de las explo"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-10",
+      "Artículo 10. Gestión de estiércoles de la explotación."
     ]
   ],
   "evitarse": [
@@ -19125,6 +19245,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-30",
       "Artículo 30. Obtención de un certificado de instructor,"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-14",
+      "Artículo 14. Instrucción del procedimiento."
     ]
   ],
   "evaluarlos": [
@@ -20711,6 +20837,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "evisceracion": [
@@ -20823,6 +20955,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-47",
+      "Artículo 47. Control de fugas estructurales."
     ]
   ],
   "evacuo": [

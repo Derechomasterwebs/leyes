@@ -11751,6 +11751,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General de Integración y Coordin"
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title6",
+      "art-23",
+      "Artículo 23. Homologación del contrato."
     ]
   ],
   "afinidad": [
@@ -12629,6 +12635,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-9",
       "Artículo 9. Trámites relacionados con la demanda de emp"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-9",
+      "Artículo 9. Gastos subvencionables."
     ]
   ],
   "afectara": [
@@ -15143,6 +15155,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-65",
+      "Artículo 65. Legitimación para la defensa del derecho a"
     ]
   ],
   "afirmativo": [
@@ -15409,6 +15427,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-22",
       "Artículo 22. Patentes de interés para la defensa nacion"
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title3",
+      "art-5",
+      "Artículo 5. Procedimiento para el inicio de la tramitac"
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title4",
+      "art-11",
+      "Artículo 11. Funcionamiento del Consejo Rector."
     ]
   ],
   "afectarse": [
@@ -16561,6 +16591,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-38",
       "Artículo 38. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title6",
+      "art-22",
+      "Artículo 22. Trámites de información pública y audienci"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title6",
+      "art-23",
+      "Artículo 23. Difusión de las servidumbres aeronáuticas."
     ]
   ],
   "afectaran": [
@@ -16959,6 +17001,30 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-22",
       "Artículo 22. Seguridad del suministro."
+    ],
+    [
+      "BOE-A-2023-7937",
+      "title1",
+      "articulo-unico-presentacion-de-nuevas-coberturas-para-la-exe",
+      "Artículo único. Presentación de nuevas coberturas para "
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-43",
+      "Artículo 43. Sustancias y medios filtrantes para el tra"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-44",
+      "Artículo 44. Materiales que entren en contacto con el a"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-46",
+      "Artículo 46. Aparatos de tratamiento en instalaciones i"
     ]
   ],
   "afectiva": [
@@ -17015,6 +17081,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-22",
       "Artículo 22. De la incoación del expediente."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "afloren": [
@@ -18035,6 +18107,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-14",
       "Artículo 14. Garantías del profesional de la abogacía."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-9",
+      "Artículo 9. Gastos subvencionables."
     ]
   ],
   "afluencia": [
@@ -18193,6 +18271,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-22",
       "Artículo 22. Medidas excepcionales en relación con los "
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title3",
+      "art-5",
+      "Artículo 5. Objeto y funciones de Enaire, E.P.E."
     ]
   ],
   "afirmada": [
@@ -18687,6 +18771,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-109",
       "Artículo 109."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-18",
+      "Artículo 18. Funcionamiento."
     ]
   ],
   "aforo": [
@@ -20217,6 +20307,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-31",
       "Artículo 31. Instalaciones renovables marinas ubicadas "
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "afectarla": [
@@ -21265,6 +21361,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos de la Educación primaria."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-24",
+      "Artículo 24. Programas de información en el ámbito educ"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-70",
+      "Artículo 70. Personas LGTBI menores de edad."
     ]
   ],
   "afianzando": [
@@ -22313,6 +22421,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-155",
       "Artículo 155. Enajenación de bienes inmuebles."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title4",
+      "art-14",
+      "Artículo 14. Servidumbre de limitación de actividades."
     ]
   ],
   "afiliaran": [
@@ -22775,6 +22889,14 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-18",
       "Artículo 18. Número y placas de matrícula."
+    ]
+  ],
+  "afilarse": [
+    [
+      "BOE-A-2023-7416",
+      "title3",
+      "art-11",
+      "Artículo 11. Reprocesamiento de productos de un solo us"
     ]
   ]
 };

@@ -6073,6 +6073,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-6",
       "Artículo 6. Demanda de empleo y servicios."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre infraestructuras, equipam"
     ]
   ],
   "ocasione": [
@@ -11591,6 +11597,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-128",
       "Artículo 128. Exhibiciones o subastas ocasionales."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "ochenta": [
@@ -13519,6 +13531,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-octavo",
       "Artículo octavo."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-6",
+      "Artículo 6. Forma de acceso a la información contenida "
+    ],
+    [
+      "BOE-A-2023-7056",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-de-instalaciones",
+      "Artículo octavo. Modificación del Reglamento de instala"
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title3",
+      "art-4",
+      "Artículo 4. Número de operador registrado."
+    ],
+    [
+      "BOE-A-2023-4652",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos, cuantías y umbral de"
+    ],
+    [
+      "BOE-A-2023-4652",
+      "title4",
+      "art-8",
+      "Artículo 8. Umbrales de renta familiar."
     ]
   ],
   "ocupen": [
@@ -15951,6 +15993,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-11",
       "Artículo 11. Inspecciones."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ocurridas": [
@@ -17611,6 +17659,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-40",
       "Artículo 40. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-12",
+      "Artículo 12. Formación del personal al servicio de las "
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-25",
+      "Artículo 25. Medidas en el ámbito de la cultura y el oc"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-73",
+      "Artículo 73. Personas mayores LGTBI."
     ]
   ],
   "octava": [
@@ -18405,6 +18471,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-del-dominio-pub",
       "Artículo primero. Modificación del Reglamento del Domin"
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title9",
+      "art-34",
+      "Artículo 34. Contratación."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-20",
+      "Artículo 20. Muestreos, laboratorios y métodos de análi"
     ]
   ],
   "ochocientos": [
@@ -20251,6 +20329,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-17",
       "Artículo 17. Cargos directivos."
+    ],
+    [
+      "BOE-A-2023-11073",
+      "title2",
+      "art-17",
+      "Artículo 17. Las vocalías."
     ]
   ],
   "ocuparen": [
@@ -21665,6 +21749,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-13",
       "Artículo 13. Accidentes e incidentes."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title3",
+      "art-11",
+      "Artículo 11. Reprocesamiento de productos de un solo us"
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title5",
+      "art-11",
+      "Artículo 11. Diligencias."
     ]
   ],
   "ocean": [
@@ -22177,6 +22273,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title4",
+      "art-14",
+      "Artículo 14. Los servicios."
     ]
   ],
   "octanaje": [
@@ -23655,6 +23757,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-12",
       "Artículo 12. Dirección General de Europa Occidental, Ce"
+    ],
+    [
+      "BOE-A-2023-1380",
+      "title1",
+      "art-1",
+      "Artículo 1. Aprobación de la revisión y actualización d"
     ]
   ],
   "ocupo": [
@@ -23967,6 +24075,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "oct": [

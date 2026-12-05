@@ -14089,6 +14089,30 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-19",
       "Artículo 19. Identificación de las necesidades de las e"
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title4",
+      "art-21",
+      "Artículo 21. Calificación."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title5",
+      "art-23",
+      "Artículo 23. Resolución: Plazo y notificación."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title5",
+      "art-24",
+      "Artículo 24. Vías de impugnación."
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title4",
+      "art-25",
+      "Artículo 25. Resolución del procedimiento."
     ]
   ],
   "acordar": [
@@ -21197,6 +21221,36 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-32",
       "Artículo 32. Presentación de solicitudes de arbitraje."
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title4",
+      "art-23",
+      "Artículo 23. Requisitos de las solicitudes."
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title4",
+      "art-30",
+      "Artículo 30. Depósito de los convenios o acuerdos de co"
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title4",
+      "art-31",
+      "Artículo 31. Depósito de las cuentas anuales."
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-3",
+      "Artículo 3. Elementos básicos de la imagen corporativa "
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "acreditacion": [
@@ -25551,6 +25605,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-9",
       "Artículo 9. Estructura orgánica y funcionamiento."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "activa": [
@@ -30869,6 +30929,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-3",
       "Artículo 3. Aprobación de las estrategias marinas de se"
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title5",
+      "art-19",
+      "Artículo 19. Adscripción de bienes del Ministerio de De"
     ]
   ],
   "aceptables": [
@@ -34931,6 +34997,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title9",
       "articulo-cincuenta-y-cuatro-bis-control-de-actuaciones-en-zo",
       "Artículo cincuenta y cuatro bis. Control de actuaciones"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "aceptacion": [
@@ -38329,6 +38401,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-12",
       "Artículo 12. Pérdida de la condición de persona colegia"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title5",
+      "art-80",
+      "Artículo 80. Sanciones y criterios de graduación."
     ]
   ],
   "accesorias": [
@@ -39057,6 +39135,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-43",
       "Artículo 43. Canal presencial o digital alternativo."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title5",
+      "art-80",
+      "Artículo 80. Sanciones y criterios de graduación."
     ]
   ],
   "acordarlas": [
@@ -42493,6 +42577,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-28",
       "Artículo 28. Disposición de Activos financieros del Fon"
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title3",
+      "art-8",
+      "Artículo 8. La dirección del instituto."
     ]
   ],
   "actualizacion": [
@@ -45477,6 +45567,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-23",
       "Artículo 23. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-6",
+      "Artículo 6. Forma de acceso a la información contenida "
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-26",
+      "Artículo 26. Incorporación de las servidumbres aeronáut"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-36",
+      "Artículo 36. Penalización por incumplimiento del método"
     ]
   ],
   "activamente": [
@@ -53327,6 +53435,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-1",
       "Artículo 1. Denominación, naturaleza, carácter y objeto"
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title3",
+      "art-4",
+      "Artículo 4. Número de operador registrado."
     ]
   ],
   "acreditadas": [
@@ -56089,6 +56203,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-18",
       "Artículo 18. Informes complementarios."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-14",
+      "Artículo 14. Protocolo de Autocontrol."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-9",
+      "Artículo 9. Sistema Integral de Gestión de Explotacione"
     ]
   ],
   "accesible": [
@@ -58507,6 +58633,30 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-28",
       "Artículo 28. Registros."
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title6",
+      "art-16",
+      "Artículo 16. Procedimiento para el establecimiento del "
+    ],
+    [
+      "BOE-A-2023-9045",
+      "title3",
+      "art-7",
+      "Artículo 7. Registro Estatal de Acreditaciones de Compe"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-14",
+      "Artículo 14. Protocolo de Autocontrol."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-4",
+      "Artículo 4. Responsabilidades en materia de formación, "
     ]
   ],
   "actas": [
@@ -61195,6 +61345,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "acondicionado": [
@@ -63269,6 +63425,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title8",
       "art-91",
       "Artículo 91."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-31",
+      "Artículo 31. Condiciones para la realización de actuaci"
     ]
   ],
   "accede": [
@@ -77489,6 +77651,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-7",
       "Artículo 7. Actividades del Instituto Nacional de Estad"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-24",
+      "Artículo 24. Incidencias tipo AB."
     ]
   ],
   "acompane": [
@@ -79191,6 +79359,60 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-10",
       "Artículo 10. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-5",
+      "Artículo 5. Personas legitimadas para acceder a la info"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-15",
+      "Artículo 15. Igualdad y no discriminación LGTBI en las "
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-21",
+      "Artículo 21. Deberes de las Administraciones educativas"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-22",
+      "Artículo 22. Formación en el ámbito docente y educativo"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-34",
+      "Artículo 34. Instituto de la Juventud O.A."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-38",
+      "Artículo 38. Protección internacional."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-61",
+      "Artículo 61. Protocolos de atención al alumnado trans y"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title5",
+      "art-79",
+      "Artículo 79. Infracciones."
     ]
   ],
   "acogimiento": [
@@ -86871,6 +87093,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-29",
       "Artículo 29. Administración."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title2",
+      "art-7",
+      "Artículo 7. Licencia previa de funcionamiento de instal"
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title7",
+      "art-27",
+      "Artículo 27. La comisión de formación e investigación."
     ]
   ],
   "acordadas": [
@@ -95299,6 +95533,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-74",
       "Artículo 74. Consulta a la Dirección General de lo Cont"
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title3",
+      "art-10",
+      "Artículo 10. Socios individuales de pleno derecho."
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title4",
+      "art-23",
+      "Artículo 23. Requisitos de las solicitudes."
     ]
   ],
   "actualizaciones": [
@@ -96539,6 +96785,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-6",
       "Artículo 6. Línea de ayudas directas a empresas ferrovi"
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-14",
+      "Artículo 14. Cuestiones generales."
     ]
   ],
   "actualicen": [
@@ -96967,6 +97219,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-52",
       "Artículo 52. Presentación de ofertas y adjudicación del"
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos específicos de la solicitud par"
     ]
   ],
   "aceptaciones": [
@@ -98533,6 +98791,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-39",
       "Artículo 39. Notificación electrónica de prescripciones"
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "acogida": [
@@ -100141,6 +100405,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2023-6731",
+      "title1",
+      "art-2",
+      "Artículo 2. Formación militar y concesión de empleos ev"
+    ],
+    [
+      "BOE-A-2023-6731",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalización de la formación militar."
     ]
   ],
   "acuatico": [
@@ -100793,6 +101069,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-14",
       "Artículo 14. Obligaciones."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title7",
+      "art-30",
+      "Artículo 30. Publicidad de los expedientes."
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title4",
+      "art-23",
+      "Artículo 23. Requisitos de las solicitudes."
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title4",
+      "art-9",
+      "Artículo 9. Régimen de comunicaciones de información."
     ]
   ],
   "actuariales": [
@@ -102209,6 +102503,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-77",
       "Artículo 77. Normas generales sobre bases técnicas."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title5",
+      "art-17",
+      "Artículo 17. Derecho de acceso."
     ]
   ],
   "actuarios": [
@@ -104759,6 +105059,30 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-32",
       "Artículo 32. Custodia de los bienes."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-10",
+      "Artículo 10. Formalización de determinados actos y cont"
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title4",
+      "art-22",
+      "Artículo 22. Tracto sucesivo."
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title3",
+      "art-11",
+      "Artículo 11. Actos y datos inscribibles."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-12",
+      "Artículo 12. Presentación de solicitudes de ayuda."
     ]
   ],
   "acumuladas": [
@@ -109475,6 +109799,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-16",
       "Artículo 16. Control de calidad."
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-11",
+      "Artículo 11. Régimen común de las autorizaciones."
     ]
   ],
   "acumulaciones": [
@@ -109781,6 +110111,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-37",
       "Artículo 37. Inicio del procedimiento arbitral."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-13",
+      "Artículo 13. Requisitos de las solicitudes en supuestos"
     ]
   ],
   "actor": [
@@ -110587,6 +110923,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-24",
       "Artículo 24. Procedimiento monitorio."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-4",
+      "Artículo 4. Agrupaciones beneficiarias y requisitos de "
     ]
   ],
   "actualizadas": [
@@ -111087,6 +111429,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-2",
       "Artículo 2. Programa de garantía de calidad y seguridad"
+    ],
+    [
+      "BOE-A-2023-7937",
+      "title1",
+      "articulo-unico-presentacion-de-nuevas-coberturas-para-la-exe",
+      "Artículo único. Presentación de nuevas coberturas para "
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-8",
+      "Artículo 8. Convocatoria, instrucción, resolución y pag"
     ]
   ],
   "acreditando": [
@@ -111653,6 +112007,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-5",
       "Artículo 5. Realización del mantenimiento."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos específicos de la solicitud par"
     ]
   ],
   "acogiendose": [
@@ -111963,6 +112323,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-23",
       "Artículo 23. Exigencias de funcionamiento."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-38",
+      "Artículo 38. Red de distribución."
     ]
   ],
   "aclaraciones": [
@@ -112481,6 +112847,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-52",
       "Artículo 52. Presentación de ofertas y adjudicación del"
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title4",
+      "art-21",
+      "Artículo 21. Calificación."
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title4",
+      "art-31",
+      "Artículo 31. Depósito de las cuentas anuales."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-27",
+      "Artículo 27. Mecanismos para reducir el riesgo de fraud"
     ]
   ],
   "acaezcan": [
@@ -113259,6 +113643,60 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-5",
       "Artículo 5. Condiciones generales de aplicación de las "
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-4",
+      "Artículo 4. Responsabilidades y competencias."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-7",
+      "Artículo 7. Punto de cumplimiento."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-38",
+      "Artículo 38. Red de distribución."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-40",
+      "Artículo 40. Instalaciones interiores."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-47",
+      "Artículo 47. Control de fugas estructurales."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title4",
+      "art-50",
+      "Artículo 50. Aspectos generales relativos a la evaluaci"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title6",
+      "art-65",
+      "Artículo 65. Criterios de calidad para el agua de consu"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
     ]
   ],
   "acabadas": [
@@ -117191,6 +117629,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-36",
       "Artículo 36. Comprobación de existencia de convenio arb"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title1",
+      "art-5",
+      "Artículo 5. Supuestos de inaplicación de las penalizaci"
     ]
   ],
   "acampamento": [
@@ -118511,6 +118955,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-19",
       "Artículo 19. Bienes y servicios de carácter sanitario y"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-26",
+      "Artículo 26. Deporte, actividad física y educación depo"
     ]
   ],
   "acondicionamiento": [
@@ -119095,6 +119545,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-19",
       "Artículo 19. Principios generales."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-38",
+      "Artículo 38. Penalizaciones derivadas de los controles "
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-46",
+      "Artículo 46. Aparatos de tratamiento en instalaciones i"
     ]
   ],
   "acondicionados": [
@@ -121687,6 +122149,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-43",
       "Artículo 43. Canal presencial o digital alternativo."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-8",
+      "Artículo 8. Protección de datos personales."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
     ]
   ],
   "acceden": [
@@ -122071,6 +122545,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-38",
       "Artículo 38. Reingreso del interno en el centro por imp"
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title3",
+      "art-6",
+      "Artículo 6. Procedimiento de suspensión de la tramitaci"
     ]
   ],
   "acompanen": [
@@ -122637,6 +123117,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-3",
       "Artículo 3. Ingresos significativos."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-37",
+      "Artículo 37. Familias del personal LGTBI del servicio e"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-38",
+      "Artículo 38. Protección internacional."
     ]
   ],
   "accedido": [
@@ -122927,6 +123419,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-8",
+      "Artículo 8. Protección de datos personales."
     ]
   ],
   "acumulando": [
@@ -126747,6 +127245,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-19",
       "Artículo 19. Actuaciones en caso de incumplimiento."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title4",
+      "art-59",
+      "Artículo 59. Plan Sanitario del Agua."
     ]
   ],
   "academia": [
@@ -127337,6 +127841,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-11",
       "Artículo 11. Funciones y composición del Comité Científ"
+    ],
+    [
+      "BOE-A-2023-6731",
+      "title1",
+      "art-2",
+      "Artículo 2. Formación militar y concesión de empleos ev"
     ]
   ],
   "acepte": [
@@ -128355,6 +128865,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-192",
       "Artículo 192. Contenido del Registro y código de identi"
+    ],
+    [
+      "BOE-A-2023-11073",
+      "title2",
+      "art-20",
+      "Artículo 20. Recomendaciones."
     ]
   ],
   "acepcion": [
@@ -128667,6 +129183,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-9",
       "Artículo 9. Instrucción, resolución, justificación, con"
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title4",
+      "art-32",
+      "Artículo 32. Otras obligaciones de las asociaciones ins"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-19",
+      "Artículo 19. Justificación de los gastos y solicitudes "
     ]
   ],
   "actuante": [
@@ -130809,6 +131337,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-5",
       "Artículo 5. Gestión económica y técnica del mercado de "
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title3",
+      "art-5",
+      "Artículo 5. Objeto y funciones de Enaire, E.P.E."
     ]
   ],
   "accionariado": [
@@ -131651,6 +132185,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-26",
       "Artículo 26. Planes de fomento de reutilización del agu"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "acuifero": [
@@ -131977,6 +132517,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-44-bis",
       "Artículo 44 bis. Composición de la Junta de explotación"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "acomodan": [
@@ -134239,6 +134785,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-30",
       "Artículo 30. Cómputo de las ayudas a efectos de su acum"
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-10",
+      "Artículo 10. Compatibilidad y acumulación de las subven"
     ]
   ],
   "acudan": [
@@ -134337,6 +134889,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-14",
       "Artículo 14. Franqueo y pago de los servicios postales."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-71",
+      "Artículo 71. Personas LGTBI con discapacidad o en situa"
     ]
   ],
   "acosada": [
@@ -134691,6 +135249,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-59",
       "Artículo 59. Inscripción del matrimonio."
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-5",
+      "Artículo 5. Presentación de solicitudes."
     ]
   ],
   "acogiendo": [
@@ -135237,6 +135801,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-78",
       "Artículo 78."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-66",
+      "Artículo 66. Reglas relativas a la carga de la prueba."
     ]
   ],
   "acertadamente": [
@@ -135353,6 +135923,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-119",
       "Artículo 119. Forma, plazos y efectos de la interposici"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-19",
+      "Artículo 19. Justificación de los gastos y solicitudes "
     ]
   ],
   "acompanarles": [
@@ -137029,6 +137605,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title10",
       "art-60",
       "Artículo 60. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-4",
+      "Artículo 4. Responsabilidades y competencias."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-47",
+      "Artículo 47. Control de fugas estructurales."
     ]
   ],
   "actitud": [
@@ -137271,6 +137865,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-36",
       "Artículo 36. Compromisos de las personas demandantes de"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "acometerse": [
@@ -137653,6 +138253,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-35",
       "Artículo 35. Sistema Nacional de Verificación de la Sos"
+    ],
+    [
+      "BOE-A-2023-9045",
+      "title6",
+      "art-15",
+      "Artículo 15. Condiciones de impartición de las ofertas."
     ]
   ],
   "aceptarlo": [
@@ -138367,6 +138973,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación de la Ley 24/2013, de 26 de di"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-35",
+      "Artículo 35. Características de las cisternas o depósit"
     ]
   ],
   "acumulativos": [
@@ -140797,6 +141409,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title10",
       "art-85",
       "Artículo 85. Derecho de rectificación en Internet."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title6",
+      "art-20",
+      "Artículo 20. Iniciativa para para la aprobación de las "
     ]
   ],
   "acordaren": [
@@ -141777,6 +142395,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-3",
       "Artículo 3. Plan de restauración: requisitos generales "
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-35",
+      "Artículo 35. Características de las cisternas o depósit"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-37",
+      "Artículo 37. Depósitos."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-40",
+      "Artículo 40. Instalaciones interiores."
     ]
   ],
   "acidos": [
@@ -141893,6 +142529,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-2",
       "Artículo 2. Requisitos de la instancia de la solicitud "
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-32",
+      "Artículo 32. Toma de captación."
     ]
   ],
   "acarrear": [
@@ -142141,6 +142783,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-25",
       "Artículo 25. Convocatorias."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-15",
+      "Artículo 15. Convocatorias y sesiones."
     ]
   ],
   "actuare": [
@@ -142771,6 +143419,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title8",
       "art-59",
       "Artículo 59. Visitas a los centros de las organizacione"
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title6",
+      "art-16",
+      "Artículo 16. Procedimiento para el establecimiento del "
     ]
   ],
   "acuarios": [
@@ -144275,6 +144929,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "acosos": [
@@ -146143,6 +146803,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-51",
       "Artículo 51. Actividades esenciales de la vida ordinari"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de bienestar animal de las explo"
     ]
   ],
   "acorazada": [
@@ -146233,6 +146899,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-38",
       "Artículo 38. Intervención de los envíos postales."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre infraestructuras, equipam"
     ]
   ]
 };

@@ -579,6 +579,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-6",
       "Artículo 6. Vigilancia de la salud."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title5",
+      "art-79",
+      "Artículo 79. Infracciones."
     ]
   ],
   "psicologica": [
@@ -917,6 +923,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos de las personas cooperantes."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-68",
+      "Artículo 68. Derecho de las víctimas de violencia a la "
     ]
   ],
   "psiquiatricos": [
@@ -1415,6 +1427,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title29",
       "art-372",
       "Artículo 372."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title7",
+      "art-26",
+      "Artículo 26. Actividades de formación, docencia e inves"
     ]
   ],
   "psicologico": [
@@ -1639,6 +1657,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-36",
       "Artículo 36. Sujetos perjudicados."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-19",
+      "Artículo 19. Atención a la salud integral de las person"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-44",
+      "Artículo 44. Procedimiento para la rectificación regist"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-71",
+      "Artículo 71. Personas LGTBI con discapacidad o en situa"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title5",
+      "art-79",
+      "Artículo 79. Infracciones."
     ]
   ],
   "psiquico": [
@@ -3499,6 +3541,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title12",
       "art-78",
       "Artículo 78. Línea integral de subvenciones para financ"
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title5",
+      "art-13",
+      "Artículo 13. Funciones en los países de origen de los o"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-52",
+      "Artículo 52. Estrategia estatal para la inclusión socia"
     ]
   ],
   "psicofisico": [
@@ -4065,6 +4119,42 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-23",
       "Artículo 23. Actuaciones de los órganos médicos y de ps"
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title3",
+      "art-8",
+      "Artículo 8. La dirección del instituto."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title3",
+      "art-10",
+      "Artículo 10. El consejo de dirección."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title4",
+      "art-16",
+      "Artículo 16. Las unidades."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title4",
+      "art-17",
+      "Artículo 17. Las unidades de valoración forense integra"
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title5",
+      "art-18",
+      "Artículo 18. Personal destinado en los institutos."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title7",
+      "art-29",
+      "Artículo 29. Colaboración con las universidades y otras"
     ]
   ],
   "psicofarmacos": [
@@ -4105,6 +4195,42 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-8",
       "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-4",
+      "Artículo 4. Responsabilidades y competencias."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-14",
+      "Artículo 14. Protocolo de Autocontrol."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-17",
+      "Artículo 17. Vigilancia sanitaria."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title4",
+      "art-59",
+      "Artículo 59. Plan Sanitario del Agua."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title4",
+      "art-60",
+      "Artículo 60. Plan Sanitario del Agua en las zonas de ab"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title4",
+      "art-61",
+      "Artículo 61. Plan Sanitario del Agua en edificios prior"
     ]
   ],
   "psiquiatrica": [
@@ -4671,6 +4797,14 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligaciones de los laboratorios farmacéuti"
+    ]
+  ],
+  "psilas": [
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas ante la presencia de organismos vec"
     ]
   ]
 };

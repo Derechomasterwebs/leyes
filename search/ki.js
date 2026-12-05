@@ -603,6 +603,24 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title5",
       "art-40",
       "Artículo 40. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title4",
+      "art-7",
+      "Artículo 7. Obligaciones contables."
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title4",
+      "art-8",
+      "Artículo 8. Documentos de circulación del tabaco crudo."
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title4",
+      "art-9",
+      "Artículo 9. Régimen de comunicaciones de información."
     ]
   ],
   "kilovatio": [
@@ -1111,6 +1129,24 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title5",
       "art-41",
       "Artículo 41. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas ante la presencia de organismos vec"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas ante la presencia de HLB sin presen"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas ante la presencia de HLB y de los o"
     ]
   ],
   "kilogramo": [
@@ -1557,6 +1593,18 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title6",
       "art-80",
       "Artículo 80. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-33",
+      "Artículo 33. Conducciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-38",
+      "Artículo 38. Red de distribución."
     ]
   ],
   "kilotoneladas": [
@@ -1629,6 +1677,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-20",
+      "Artículo 20. Muestreos, laboratorios y métodos de análi"
     ]
   ],
   "kindelan": [
@@ -1720,6 +1774,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
   "kit": [
     [
       "BOE-A-2011-14252",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-628",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."

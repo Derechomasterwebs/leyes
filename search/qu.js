@@ -8603,6 +8603,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-140",
       "Artículo 140. Perjuicio personal particular causado por"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de bienestar animal de las explo"
     ]
   ],
   "quinientos": [
@@ -8785,6 +8791,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-155",
       "Artículo 155."
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de cobertura del Registro Estatal de"
     ]
   ],
   "quorum": [
@@ -9243,6 +9255,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4",
       "Artículo 4. Funcionamiento del Órgano de coordinación d"
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-15",
+      "Artículo 15. Convocatorias y sesiones."
     ]
   ],
   "quejas": [
@@ -12545,6 +12563,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-39",
       "Artículo 39. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2023-10051",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-10051",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones del fabricante, importador o u"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-43",
+      "Artículo 43. Sustancias y medios filtrantes para el tra"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-44",
+      "Artículo 44. Materiales que entren en contacto con el a"
     ]
   ],
   "quioscos": [
@@ -13373,6 +13415,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-61",
       "Artículo 61. Recursos en el orden penal."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title7",
+      "art-36",
+      "Artículo 36. Memoria anual."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title5",
+      "art-79",
+      "Artículo 79. Infracciones."
     ]
   ],
   "quinto": [
@@ -17433,6 +17487,42 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-14",
       "Artículo 14. Información para la vigilancia."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-20",
+      "Artículo 20. Muestreos, laboratorios y métodos de análi"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-22",
+      "Artículo 22. Tipos de incidencia."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-24",
+      "Artículo 24. Incidencias tipo AB."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-28",
+      "Artículo 28. Declaración de situación de excepción."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-43",
+      "Artículo 43. Sustancias y medios filtrantes para el tra"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title4",
+      "art-55",
+      "Artículo 55. Control adecuado de las aguas en las zonas"
     ]
   ],
   "quesos": [
@@ -18137,6 +18227,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas aplicables."
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-9",
+      "Artículo 9. Consulta voluntaria."
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-11",
+      "Artículo 11. Régimen común de las autorizaciones."
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-16",
+      "Artículo 16. Características del inversor."
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title4",
+      "art-11",
+      "Artículo 11. Funcionamiento del Consejo Rector."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title1",
+      "art-4",
+      "Artículo 4. Penalizaciones."
     ]
   ],
   "quaterdecies": [
@@ -18693,6 +18813,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-5",
       "Artículo 5. Realización del mantenimiento."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-44",
+      "Artículo 44. Procedimiento para la rectificación regist"
     ]
   ],
   "quisiera": [
@@ -20351,6 +20477,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-10051",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de bienestar animal de las explo"
     ]
   ],
   "quimico": [
@@ -20857,6 +21007,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-22",
       "Artículo 22. Amenazas que pueden suponer un riesgo para"
+    ],
+    [
+      "BOE-A-2023-10051",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas ante la presencia de organismos vec"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-20",
+      "Artículo 20. Muestreos, laboratorios y métodos de análi"
     ]
   ],
   "quiebra": [
@@ -21153,6 +21321,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-24",
       "Artículo 24. Estudios intervencionistas del funcionamie"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title5",
+      "art-23",
+      "Artículo 23. Obligaciones de los agentes económicos."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title7",
+      "art-30",
+      "Artículo 30. Investigaciones clínicas realizadas para d"
     ]
   ],
   "quieres": [
@@ -21625,6 +21805,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-44",
+      "Artículo 44. Procedimiento para la rectificación regist"
     ]
   ],
   "quirurgicas": [
@@ -21699,6 +21885,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-140",
       "Artículo 140. Perjuicio personal particular causado por"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-58",
+      "Artículo 58. Formación del personal sanitario, investig"
     ]
   ],
   "queriendo": [
@@ -23311,6 +23503,60 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-undecimo",
       "Artículo undécimo."
+    ],
+    [
+      "BOE-A-2023-8456",
+      "title1",
+      "articulo-unico-aprobacion-de-la-metodologia-de-senalamiento-",
+      "Artículo único. Aprobación de la metodología de señalam"
+    ],
+    [
+      "BOE-A-2023-8456",
+      "title2",
+      "art-2",
+      "Artículo 2. Sistemática."
+    ],
+    [
+      "BOE-A-2023-8456",
+      "title3",
+      "art-3",
+      "Artículo 3. Determinación del cupo del año base."
+    ],
+    [
+      "BOE-A-2023-8456",
+      "title3",
+      "art-7",
+      "Artículo 7. Índice de imputación."
+    ],
+    [
+      "BOE-A-2023-8456",
+      "title3",
+      "art-8",
+      "Artículo 8. Cupo líquido."
+    ],
+    [
+      "BOE-A-2023-8456",
+      "title4",
+      "art-9",
+      "Artículo 9. Método de determinación."
+    ],
+    [
+      "BOE-A-2023-8456",
+      "title4",
+      "art-10",
+      "Artículo 10. Índice de actualización."
+    ],
+    [
+      "BOE-A-2023-8456",
+      "title4",
+      "art-11",
+      "Artículo 11. Efectos por variación en las competencias "
+    ],
+    [
+      "BOE-A-2023-8456",
+      "title4",
+      "art-12",
+      "Artículo 12. Liquidación definitiva."
     ]
   ],
   "quedasen": [
@@ -24497,6 +24743,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title23",
       "art-569",
       "Artículo 569."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-47",
+      "Artículo 47. Reversibilidad de la rectificación de la m"
     ]
   ],
   "querelle": [
@@ -24605,6 +24857,14 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-74",
       "Artículo 74. Recursos contra sentencias y autos."
+    ]
+  ],
+  "quemadura": [
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de bienestar animal de las explo"
     ]
   ]
 };

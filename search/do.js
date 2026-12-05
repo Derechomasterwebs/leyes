@@ -5897,6 +5897,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title10",
       "art-60",
       "Artículo 60. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title2",
+      "art-5",
+      "Artículo 5. Declaración de las inversiones extranjeras "
     ]
   ],
   "documentos": [
@@ -7865,6 +7871,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-35",
       "Artículo 35. Depósito y tratamiento de los envíos posta"
+    ],
+    [
+      "BOE-A-2023-2025",
+      "title1",
+      "articulo-unico-reordenacion-organica-de-los-archivos-histori",
+      "Artículo único. Reordenación orgánica de los archivos h"
     ]
   ],
   "donaciones": [
@@ -9483,6 +9495,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-20",
       "Artículo 20. Infracciones."
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title7",
+      "art-27",
+      "Artículo 27. Recursos económicos."
     ]
   ],
   "dolo": [
@@ -19711,6 +19729,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Excepciones relativas al transporte de mate"
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title4",
+      "art-22",
+      "Artículo 22. Tracto sucesivo."
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title3",
+      "art-9",
+      "Artículo 9. Requisitos para las entidades inscribibles."
     ]
   ],
   "documentara": [
@@ -20523,6 +20553,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-23",
       "Artículo 23. Avisos de llegada."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-46",
+      "Artículo 46. Aparatos de tratamiento en instalaciones i"
     ]
   ],
   "dotados": [
@@ -23947,6 +23983,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-7",
       "Artículo 7. Autovacunas de uso veterinario."
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-8",
+      "Artículo 8. Convocatoria, instrucción, resolución y pag"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-25",
+      "Artículo 25. Medidas en el ámbito de la cultura y el oc"
+    ],
+    [
+      "BOE-A-2023-2025",
+      "title1",
+      "articulo-unico-reordenacion-organica-de-los-archivos-histori",
+      "Artículo único. Reordenación orgánica de los archivos h"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title4",
+      "art-17",
+      "Artículo 17. Obligaciones de los titulares de las explo"
     ]
   ],
   "doblaje": [
@@ -24655,6 +24715,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-40",
       "Artículo 40. Uso prudente de medicamentos."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title7",
+      "art-32",
+      "Artículo 32. Indemnización por daños y perjuicios."
     ]
   ],
   "domiciliado": [
@@ -25113,6 +25179,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-38",
       "Artículo 38. Gases medicinales."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-36",
+      "Artículo 36. Acción exterior."
     ]
   ],
   "domiciliados": [
@@ -25451,6 +25523,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title11",
       "art-52",
       "Artículo 52. Segregación."
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-10",
+      "Artículo 10. Sujetos de la inversión extranjera sometid"
     ]
   ],
   "dolencia": [
@@ -26069,6 +26147,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-156",
       "Artículo 156."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-19",
+      "Artículo 19. Justificación de los gastos y solicitudes "
     ]
   ],
   "documentaran": [
@@ -28215,6 +28299,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-43",
       "Artículo 43. Procedimiento operativo para la coordinaci"
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title5",
+      "art-12",
+      "Artículo 12. Destrucción del tabaco crudo aprehendido."
     ]
   ],
   "dotar": [
@@ -28895,6 +28985,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-24",
       "Artículo 24. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-6",
+      "Artículo 6. Vestuario del personal de la Red de Parques"
     ]
   ],
   "documentado": [
@@ -29263,6 +29359,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-11",
       "Artículo 11. Inspecciones."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title5",
+      "art-19",
+      "Artículo 19. Identificación y trazabilidad de los produ"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title5",
+      "art-25",
+      "Artículo 25. Actividad de distribución."
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title4",
+      "art-7",
+      "Artículo 7. Obligaciones contables."
     ]
   ],
   "documentada": [
@@ -30107,6 +30221,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-11",
       "Artículo 11. Puesta en servicio."
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title5",
+      "art-12",
+      "Artículo 12. Destrucción del tabaco crudo aprehendido."
     ]
   ],
   "donativos": [
@@ -30295,6 +30415,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-47",
       "Artículo 47. Recursos del Consejo General."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title6",
+      "art-31",
+      "Artículo 31. Recursos económicos."
     ]
   ],
   "documenten": [
@@ -30453,6 +30579,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-20",
       "Artículo 20. Beneficios fiscales especiales."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-20",
+      "Artículo 20. Muestreos, laboratorios y métodos de análi"
     ]
   ],
   "dominante": [
@@ -31911,6 +32043,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title22",
       "art-544-ter",
       "Artículo 544 ter."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-31",
+      "Artículo 31. Condiciones para la realización de actuaci"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-69",
+      "Artículo 69. Medidas de protección frente a la violenci"
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title4",
+      "art-17",
+      "Artículo 17. Las unidades de valoración forense integra"
     ]
   ],
   "domicilios": [
@@ -32963,6 +33113,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-28",
       "Artículo 28. Régimen en materia disciplinaria."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title5",
+      "art-30",
+      "Artículo 30. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title7",
+      "art-35",
+      "Artículo 35. Registros Centrales de Personas Colegiadas"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-40",
+      "Artículo 40. Instalaciones interiores."
     ]
   ],
   "dora": [
@@ -33531,6 +33699,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-78",
       "Artículo 78."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-26",
+      "Artículo 26. Deporte, actividad física y educación depo"
     ]
   ],
   "dominical": [
@@ -34715,6 +34889,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-11",
+      "Artículo 11. Acceso al agua y población vulnerable."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre infraestructuras, equipam"
     ]
   ],
   "domino": [
@@ -36277,6 +36469,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-17",
       "Artículo 17. Programa de mantenimiento."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-36",
+      "Artículo 36. Tratamiento de potabilización."
     ]
   ],
   "dosificacion": [
@@ -37165,6 +37363,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-37",
       "Artículo 37. Relaciones de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-18",
+      "Artículo 18. Régimen de autorización previa para invers"
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-6",
+      "Artículo 6. Vestuario del personal de la Red de Parques"
     ]
   ],
   "dotacional": [
@@ -38893,6 +39103,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title12",
       "art-114",
       "Artículo 114. Delegación de la representación."
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-3",
+      "Artículo 3. Elementos básicos de la imagen corporativa "
     ]
   ],
   "domiciliaciones": [
@@ -39287,6 +39503,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Autorización de un crédito extraordinario p"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-26",
+      "Artículo 26. Deporte, actividad física y educación depo"
     ]
   ],
   "domesticadas": [
@@ -39709,6 +39931,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-14",
       "Artículo 14. Especialista en radiofísica hospitalaria."
+    ],
+    [
+      "BOE-A-2023-4653",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencias del INGESA."
+    ],
+    [
+      "BOE-A-2023-4653",
+      "title3",
+      "art-8",
+      "Artículo 8. Estructura territorial."
+    ],
+    [
+      "BOE-A-2023-4653",
+      "title3",
+      "art-9",
+      "Artículo 9. Del Centro Nacional de Dosimetría del INGES"
+    ],
+    [
+      "BOE-A-2023-4653",
+      "title3",
+      "art-10",
+      "Artículo 10. De la Gerencia del Centro Nacional de Dosi"
     ]
   ],
   "dosimetros": [
@@ -39779,6 +40025,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-11",
       "Artículo 11. Investigación clínica."
+    ],
+    [
+      "BOE-A-2023-4653",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencias del INGESA."
     ]
   ],
   "dosimetrica": [
@@ -39799,6 +40051,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-19",
       "Artículo 19. Archivo de la documentación."
+    ],
+    [
+      "BOE-A-2023-4653",
+      "title3",
+      "art-9",
+      "Artículo 9. Del Centro Nacional de Dosimetría del INGES"
     ]
   ],
   "dosimetricas": [
@@ -40063,6 +40321,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title12",
       "art-114",
       "Artículo 114. Delegación de la representación."
+    ],
+    [
+      "BOE-A-2023-6731",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "donarse": [

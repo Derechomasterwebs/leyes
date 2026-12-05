@@ -13493,6 +13493,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-48",
       "Artículo 48. Financiación."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-8",
+      "Artículo 8. Incompatibilidad con otras ayudas."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-27",
+      "Artículo 27. Mecanismos para reducir el riesgo de fraud"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title5",
+      "art-24",
+      "Artículo 24. Distribución y venta."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-34",
+      "Artículo 34. Penalización por importes no subvencionabl"
     ]
   ],
   "fijados": [
@@ -22206,6 +22230,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
     ],
     [
       "BOE-A-2024-3787",
+      "title4",
+      "art-8",
+      "Artículo 8. Umbrales de renta familiar."
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title7",
+      "art-26",
+      "Artículo 26. Financiación."
+    ],
+    [
+      "BOE-A-2023-4652",
       "title4",
       "art-8",
       "Artículo 8. Umbrales de renta familiar."
@@ -31139,6 +31175,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-8",
       "Artículo 8. Umbrales de renta familiar."
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-9",
+      "Artículo 9. Distribución territorial de las subvencione"
+    ],
+    [
+      "BOE-A-2023-4652",
+      "title4",
+      "art-8",
+      "Artículo 8. Umbrales de renta familiar."
     ]
   ],
   "fijaran": [
@@ -35409,6 +35457,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-17",
       "Artículo 17. Inclusión de un almacén por contrato en la"
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title6",
+      "art-25",
+      "Artículo 25. Forma y contenido de la inscripción regist"
+    ],
+    [
+      "BOE-A-2023-7937",
+      "title1",
+      "articulo-unico-presentacion-de-nuevas-coberturas-para-la-exe",
+      "Artículo único. Presentación de nuevas coberturas para "
     ]
   ],
   "fileteado": [
@@ -38541,6 +38601,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title8",
       "art-41",
       "Artículo 41. Registro de tratamientos con medicamentos "
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-27",
+      "Artículo 27. Mecanismos para reducir el riesgo de fraud"
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title5",
+      "art-11",
+      "Artículo 11. Diligencias."
     ]
   ],
   "firmada": [
@@ -39667,6 +39739,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title8",
       "art-119",
       "Artículo 119. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2023-7939",
+      "title1",
+      "art-4",
+      "Artículo 4. Bachillerato."
+    ],
+    [
+      "BOE-A-2023-6731",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalización de la formación militar."
     ]
   ],
   "firmeza": [
@@ -44389,6 +44473,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-43",
       "Artículo 43. Métodos estadísticos de cálculo de la prov"
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-3",
+      "Artículo 3. Tratamiento de la información almacenada."
     ]
   ],
   "fiel": [
@@ -47157,6 +47253,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-13",
       "Artículo 13. Títulos jurídicos."
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title4",
+      "art-30",
+      "Artículo 30. Depósito de los convenios o acuerdos de co"
     ]
   ],
   "firmado": [
@@ -54459,6 +54561,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Aprobación de las estrategias marinas de se"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title5",
+      "art-15",
+      "Artículo 15. Obstáculos de gran altura e instalaciones "
     ]
   ],
   "finiquito": [
@@ -55415,6 +55523,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-42",
       "Artículo 42. Requisitos de las personas candidatas."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-10",
+      "Artículo 10. Formalización de determinados actos y cont"
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title6",
+      "art-27",
+      "Artículo 27. Extinción de la inscripción."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title6",
+      "art-33",
+      "Artículo 33. Régimen presupuestario."
     ]
   ],
   "finaliza": [
@@ -56499,6 +56625,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-8",
       "Artículo 8. El Patronato."
+    ],
+    [
+      "BOE-A-2023-11073",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones y facultades de la Oficina."
+    ],
+    [
+      "BOE-A-2023-11073",
+      "title2",
+      "art-18",
+      "Artículo 18. Competencias de la División de Regulación "
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title4",
+      "art-12",
+      "Artículo 12. Comisiones delegadas."
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title7",
+      "art-30",
+      "Artículo 30. Endeudamiento y su autorización."
     ]
   ],
   "firmen": [
@@ -59175,6 +59325,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-7",
       "Artículo 7. Adquisición y mantenimiento de la condición"
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title4",
+      "art-23",
+      "Artículo 23. Requisitos de las solicitudes."
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title4",
+      "art-30",
+      "Artículo 30. Depósito de los convenios o acuerdos de co"
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title4",
+      "art-31",
+      "Artículo 31. Depósito de las cuentas anuales."
     ]
   ],
   "fiscalizacion": [
@@ -60465,6 +60633,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-15",
       "Artículo 15. Recursos del FES-CO2."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-5",
+      "Artículo 5. Características y requisitos específicos de"
     ]
   ],
   "financie": [
@@ -61027,6 +61201,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-19",
       "Artículo 19. Principios generales."
+    ],
+    [
+      "BOE-A-2023-7412",
+      "title1",
+      "art-2",
+      "Artículo 2. Presentación y cumplimentación del formular"
     ]
   ],
   "fiscalizador": [
@@ -61943,6 +62123,36 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-25",
       "Artículo 25. Entidades o agrupaciones ganaderas."
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title2",
+      "art-4",
+      "Artículo 4. Objeto de las inversiones extranjeras en Es"
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title2",
+      "art-5",
+      "Artículo 5. Declaración de las inversiones extranjeras "
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title3",
+      "art-8",
+      "Artículo 8. Declaración de las inversiones españolas en"
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-10",
+      "Artículo 10. Sujetos de la inversión extranjera sometid"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-9",
+      "Artículo 9. Gastos subvencionables."
     ]
   ],
   "fiscalia": [
@@ -64259,6 +64469,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-11",
       "Artículo 11. Inspecciones."
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title3",
+      "art-10",
+      "Artículo 10. Socios individuales de pleno derecho."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-19",
+      "Artículo 19. Justificación de los gastos y solicitudes "
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-24",
+      "Artículo 24. Criterios de graduación de posibles incump"
     ]
   ],
   "fichas": [
@@ -64881,6 +65109,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-5",
       "Artículo 5. Solicitud de exclusión del régimen de comer"
+    ],
+    [
+      "BOE-A-2023-6731",
+      "title1",
+      "art-2",
+      "Artículo 2. Formación militar y concesión de empleos ev"
     ]
   ],
   "fiabilidad": [
@@ -65735,6 +65969,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-11",
       "Artículo 11. Evaluación de la Red."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-3",
+      "Artículo 3. Tratamiento de la información almacenada."
     ]
   ],
   "fijadas": [
@@ -67119,6 +67359,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-25",
       "Artículo 25. Casilleros domiciliarios."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-18",
+      "Artículo 18. Anticipos de pagos."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title1",
+      "art-4",
+      "Artículo 4. Penalizaciones."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title5",
+      "art-80",
+      "Artículo 80. Sanciones y criterios de graduación."
     ]
   ],
   "financiado": [
@@ -67589,6 +67847,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-6",
       "Artículo 6. Actuaciones a realizar para dar cumplimient"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-5",
+      "Artículo 5. Características y requisitos específicos de"
     ]
   ],
   "figurando": [
@@ -67777,6 +68047,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-6",
       "Artículo 6. Características y descripción del pasaporte"
+    ],
+    [
+      "BOE-A-2023-6731",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalización de la formación militar."
     ]
   ],
   "fidelizacion": [
@@ -67995,6 +68271,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title24",
       "art-307-bis",
       "Artículo 307 bis."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-4",
+      "Artículo 4. Datos que deben ser facilitados al Registro"
     ]
   ],
   "fincas": [
@@ -69285,6 +69567,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-4",
       "Artículo 4. Excepciones relativas a la producción de pi"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title2",
+      "art-10",
+      "Artículo 10. Limitación de alturas."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title3",
+      "art-12",
+      "Artículo 12. Limitaciones de construcción y de alturas."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-27",
+      "Artículo 27. Informes de planes o instrumentos de orden"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-30",
+      "Artículo 30. Aeródromos e instalaciones militares."
     ]
   ],
   "financien": [
@@ -72491,6 +72797,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones del Órgano de coordinación del Si"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title2",
+      "art-3",
+      "Artículo 3. Objetivos del SIEX."
     ]
   ],
   "finca": [
@@ -74015,6 +74339,36 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-56",
       "Artículo 56. Examen de la solicitud."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-4",
+      "Artículo 4. Prospecciones y controles sistemáticos."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas ante la presencia de organismos vec"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas ante la presencia de HLB sin presen"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-10",
+      "Artículo 10. Prohibición de la circulación de vegetales"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-13",
+      "Artículo 13. Comunicación al Ministerio de Agricultura,"
     ]
   ],
   "fiscalmente": [
@@ -77995,6 +78349,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title25",
       "art-592",
       "Artículo 592."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-18",
+      "Artículo 18. Anticipos de pagos."
     ]
   ],
   "fiscalizar": [
@@ -78759,6 +79119,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title8",
       "art-24",
       "Artículo 24. Devengo."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-4",
+      "Artículo 4. Datos que deben ser facilitados al Registro"
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-5",
+      "Artículo 5. Personas legitimadas para acceder a la info"
     ]
   ],
   "figurados": [
@@ -79265,6 +79637,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-15",
       "Artículo 15. Requisitos exigibles a los solicitantes de"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-47",
+      "Artículo 47. Reversibilidad de la rectificación de la m"
     ]
   ],
   "filas": [
@@ -80163,6 +80541,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-30",
       "Artículo 30. Inspección y control."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-43",
+      "Artículo 43. Sustancias y medios filtrantes para el tra"
     ]
   ],
   "figurativos": [
@@ -80469,6 +80853,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligaciones de los propietarios o criadore"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "fitogeneticos": [
@@ -81099,6 +81489,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title9",
       "art-26",
       "Artículo 26. Usufructo y otras instituciones."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-4",
+      "Artículo 4. Datos que deben ser facilitados al Registro"
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-5",
+      "Artículo 5. Personas legitimadas para acceder a la info"
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-6",
+      "Artículo 6. Forma de acceso a la información contenida "
     ]
   ],
   "fiduciario": [
@@ -81161,6 +81575,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-35",
       "Artículo 35. Director Gerente."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-4",
+      "Artículo 4. Datos que deben ser facilitados al Registro"
     ]
   ],
   "fideicomitente": [
@@ -81181,6 +81601,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-9",
       "Artículo 9. Identificación del titular real."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-4",
+      "Artículo 4. Datos que deben ser facilitados al Registro"
     ]
   ],
   "fiducias": [
@@ -81189,6 +81615,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-4",
       "Artículo 4. Identificación del titular real."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-4",
+      "Artículo 4. Datos que deben ser facilitados al Registro"
     ]
   ],
   "fideicomitentes": [
@@ -81197,6 +81629,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-4",
       "Artículo 4. Identificación del titular real."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-4",
+      "Artículo 4. Datos que deben ser facilitados al Registro"
     ]
   ],
   "fiducia": [
@@ -82351,6 +82789,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-6",
       "Artículo 6. Dirección General de Sanidad de la Producci"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-38",
+      "Artículo 38. Penalizaciones derivadas de los controles "
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-40",
+      "Artículo 40. Penalizaciones en relación con la cosecha "
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fiae": [
@@ -83481,6 +83937,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-8",
       "Artículo 8. Prácticas permitidas en las diferentes cate"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-36",
+      "Artículo 36. Tratamiento de potabilización."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-10",
+      "Artículo 10. Gestión de estiércoles de la explotación."
     ]
   ],
   "fiduciaria": [
@@ -84019,6 +84493,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-259-quinquies",
       "Artículo 259 quinquies. Plan integral de gestión del si"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-43",
+      "Artículo 43. Sustancias y medios filtrantes para el tra"
     ]
   ],
   "fibrocemento": [
@@ -85025,6 +85505,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title22",
       "art-26-3",
       "Artículo 26. Vertidos domésticos de escasa entidad."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-36",
+      "Artículo 36. Tratamiento de potabilización."
     ]
   ],
   "fichaje": [
@@ -85173,6 +85659,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-32",
       "Artículo 32. Citas y reseñas e ilustración con fines ed"
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-3",
+      "Artículo 3. Elementos básicos de la imagen corporativa "
     ]
   ],
   "fitoplasmas": [
@@ -85641,6 +86133,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title10",
       "art-93",
       "Artículo 93. Tramitación de procedimiento penal por los"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-49",
+      "Artículo 49. Adecuación de documentos a la mención regi"
     ]
   ],
   "fica": [
@@ -85921,6 +86419,14 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-25",
       "Artículo 25. Sistema de gestión."
+    ]
+  ],
+  "filtrar": [
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-36",
+      "Artículo 36. Tratamiento de potabilización."
     ]
   ]
 };

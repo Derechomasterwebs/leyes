@@ -217,6 +217,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-21",
       "Artículo 21. Obligación general. Libro de registro de a"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-59",
+      "Artículo 59. Protocolos de actuación en el ámbito de la"
     ]
   ],
   "epoca": [
@@ -719,6 +725,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-7",
       "Artículo 7. Autovacunas de uso veterinario."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-5",
+      "Artículo 5. Confirmación oficial y acciones inmediatas."
     ]
   ],
   "epigrafes": [
@@ -1327,6 +1339,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-15",
       "Artículo 15. Recursos contra actos censales y liquidato"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-9",
+      "Artículo 9. Gastos subvencionables."
     ]
   ],
   "epigrafe": [
@@ -2321,6 +2339,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-8",
       "Artículo 8. Épocas de peligro."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas ante la presencia de organismos vec"
     ]
   ],
   "epidemiologicas": [
@@ -2991,6 +3015,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-7",
       "Artículo 7. Autovacunas de uso veterinario."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-4",
+      "Artículo 4. Prospecciones y controles sistemáticos."
     ]
   ],
   "epresa": [

@@ -2869,6 +2869,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title3",
+      "art-12",
+      "Artículo 12. Limitaciones de construcción y de alturas."
     ]
   ],
   "ondeara": [

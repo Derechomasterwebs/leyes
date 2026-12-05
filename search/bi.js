@@ -2333,6 +2333,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-19",
       "Artículo 19. Principios generales."
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title5",
+      "art-12",
+      "Artículo 12. Funciones en España de los organismos acre"
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title4",
+      "art-14",
+      "Artículo 14. Los servicios."
     ]
   ],
   "bilateral": [
@@ -5655,6 +5667,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-25",
       "Artículo 25. Dirección General de Diplomacia Económica."
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title2",
+      "art-4",
+      "Artículo 4. Acuerdos bilaterales de carácter administra"
     ]
   ],
   "biologicas": [
@@ -6119,6 +6137,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-24",
       "Artículo 24. Objetos prohibidos para circular como enví"
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title5",
+      "art-14",
+      "Artículo 14. Obligaciones de los organismos acreditados"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "billete": [
@@ -6969,6 +6999,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-24",
       "Artículo 24. Objetos prohibidos para circular como enví"
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-15",
+      "Artículo 15. Ámbitos de inversión."
     ]
   ],
   "bienal": [
@@ -10725,6 +10761,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-30",
       "Artículo 30. Obligaciones y derechos de los productores"
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-15",
+      "Artículo 15. Ámbitos de inversión."
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-17",
+      "Artículo 17. Exenciones."
     ]
   ],
   "bingo": [
@@ -11697,6 +11745,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-7",
       "Artículo 7. Autovacunas de uso veterinario."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas ante la presencia de organismos vec"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-43",
+      "Artículo 43. Sustancias y medios filtrantes para el tra"
     ]
   ],
   "bibliografia": [
@@ -12805,6 +12865,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-16",
+      "Artículo 16. Protección y promoción de la salud de las "
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-39",
+      "Artículo 39. Igualdad de derechos y oportunidades de la"
     ]
   ],
   "bilateralmente": [
@@ -12939,6 +13023,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Líneas de investigación vinculadas a la sob"
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-15",
+      "Artículo 15. Ámbitos de inversión."
     ]
   ],
   "biodegradabilidad": [
@@ -13713,6 +13803,42 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-6",
       "Artículo 6. Dirección General de Sanidad de la Producci"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-37",
+      "Artículo 37. Depósitos."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-43",
+      "Artículo 43. Sustancias y medios filtrantes para el tra"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-48",
+      "Artículo 48. Formación del personal de las zonas de aba"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-49",
+      "Artículo 49. Formación del profesional en labores de fo"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-4",
+      "Artículo 4. Responsabilidades en materia de formación, "
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
     ]
   ],
   "biomedica": [
@@ -14159,6 +14285,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General de Desarrollo Rural, Inno"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "bicicleta": [
@@ -14655,6 +14787,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-27",
       "Artículo 27. Criterios para la designación de LNR."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-4",
+      "Artículo 4. Responsabilidades en materia de formación, "
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
     ]
   ],
   "bifobico": [
@@ -16525,6 +16681,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-8",
       "Artículo 8. Procedimiento de actualización de la carter"
+    ],
+    [
+      "BOE-A-2023-4653",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones de las Gerencias de Atención San"
     ]
   ],
   "bituminosos": [
@@ -16855,6 +17017,44 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-29",
       "Artículo 29. Comité de Gestión del Fondo RED de Flexibi"
+    ]
+  ],
+  "bilateralizada": [
+    [
+      "BOE-A-2023-7937",
+      "title1",
+      "articulo-unico-presentacion-de-nuevas-coberturas-para-la-exe",
+      "Artículo único. Presentación de nuevas coberturas para "
+    ]
+  ],
+  "bisexual": [
+    [
+      "BOE-A-2023-5366",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "bifobia": [
+    [
+      "BOE-A-2023-5366",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-26",
+      "Artículo 26. Deporte, actividad física y educación depo"
+    ]
+  ],
+  "bison": [
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ]
 };

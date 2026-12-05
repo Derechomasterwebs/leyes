@@ -22779,6 +22779,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-154",
       "Artículo 154."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos específicos de la solicitud par"
+    ],
+    [
+      "BOE-A-2023-11073",
+      "title2",
+      "art-30",
+      "Artículo 30. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title5",
+      "art-11",
+      "Artículo 11. Diligencias."
     ]
   ],
   "habilitadas": [
@@ -25029,6 +25047,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-13",
       "Artículo 13. Requisitos y criterios exigibles a las ins"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "habitadas": [
@@ -25879,6 +25903,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-12",
       "Artículo 12. Servicios postales."
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-17",
+      "Artículo 17. Exenciones."
     ]
   ],
   "habilitar": [
@@ -26403,6 +26433,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-52",
       "Artículo 52. Letrados habilitados."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-50",
+      "Artículo 50. Adecuación de los documentos expedidos a p"
     ]
   ],
   "hardware": [
@@ -28885,6 +28921,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-42",
       "Artículo 42. Expediente laboral personalizado único."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-20",
+      "Artículo 20. Diversidad LGTBI en el ámbito educativo."
     ]
   ],
   "habilita": [
@@ -30067,6 +30109,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-59",
       "Artículo 59. Infracciones de los usuarios y centros de "
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-4",
+      "Artículo 4. Agrupaciones beneficiarias y requisitos de "
     ]
   ],
   "habil": [
@@ -34209,6 +34257,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-7",
       "Artículo 7. Autovacunas de uso veterinario."
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title5",
+      "art-35",
+      "Artículo 35. Procedimiento de exclusión del Registro."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-9",
+      "Artículo 9. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-36",
+      "Artículo 36. Tratamiento de potabilización."
     ]
   ],
   "haciendolo": [
@@ -36877,6 +36943,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title5",
+      "art-11",
+      "Artículo 11. Diligencias."
     ]
   ],
   "habilitada": [
@@ -41815,6 +41887,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-5",
       "Artículo 5. Habilitación para la prestación de servicio"
+    ],
+    [
+      "BOE-A-2023-7937",
+      "title1",
+      "articulo-unico-presentacion-de-nuevas-coberturas-para-la-exe",
+      "Artículo único. Presentación de nuevas coberturas para "
     ]
   ],
   "habido": [
@@ -42309,6 +42387,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-12",
       "Artículo 12. Actuaciones de la autoridad laboral en cas"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-40",
+      "Artículo 40. Penalizaciones en relación con la cosecha "
     ]
   ],
   "hacerlas": [
@@ -45511,6 +45595,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-9",
       "Artículo 9. Opción por la inclusión de ganancias o pérd"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-23",
+      "Artículo 23. Cálculo de las penalizaciones."
     ]
   ],
   "habitante": [
@@ -45753,6 +45843,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-95",
       "Artículo 95. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-9",
+      "Artículo 9. Cantidad de agua de consumo suministrada."
     ]
   ],
   "hallada": [
@@ -47307,6 +47403,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-11",
       "Artículo 11. Unidad de seguridad."
+    ],
+    [
+      "BOE-A-2023-7939",
+      "title1",
+      "art-4",
+      "Artículo 4. Bachillerato."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-13",
+      "Artículo 13. Declaración incompleta de superficies de t"
     ]
   ],
   "habilitarlos": [
@@ -48729,6 +48837,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-15",
       "Artículo 15. Información a las víctimas, familiares y a"
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-10",
+      "Artículo 10. Formalización de determinados actos y cont"
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title2",
+      "art-5",
+      "Artículo 5. Declaración de las inversiones extranjeras "
     ]
   ],
   "hablantes": [
@@ -48919,6 +49039,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title34",
       "art-765",
       "Artículo 765."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title4",
+      "art-52",
+      "Artículo 52. Elementos de evaluación de riesgos de las "
     ]
   ],
   "haberlas": [
@@ -49311,6 +49437,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-133",
       "Artículo 133. Duración del perjuicio."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-21",
+      "Artículo 21. Modificación de la resolución de otorgamie"
+    ],
+    [
+      "BOE-A-2023-7937",
+      "title1",
+      "articulo-unico-presentacion-de-nuevas-coberturas-para-la-exe",
+      "Artículo único. Presentación de nuevas coberturas para "
     ]
   ],
   "habitacional": [
@@ -50553,6 +50691,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title15",
       "art-319",
       "Artículo 319."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title3",
+      "art-11",
+      "Artículo 11. Reprocesamiento de productos de un solo us"
     ]
   ],
   "habilitarla": [
@@ -52187,6 +52331,14 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title22",
       "art-466",
       "Art. 466."
+    ]
+  ],
+  "haloaceticos": [
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-32",
+      "Artículo 32. Toma de captación."
     ]
   ]
 };

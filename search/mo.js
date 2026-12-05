@@ -10641,6 +10641,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-57",
       "Artículo 57. Consecuencias jurídicas de la declaración "
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title3",
+      "art-5",
+      "Artículo 5. Modificación de los datos del Registro de O"
     ]
   ],
   "motivo": [
@@ -12415,6 +12421,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-44",
+      "Artículo 44. Reducciones de la ayuda por ejecución inco"
     ]
   ],
   "motivado": [
@@ -15007,6 +15019,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-26",
       "Artículo 26. Fuentes de financiación del Fondo RED de F"
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title3",
+      "art-6",
+      "Artículo 6. El Registro Autonómico de Explotaciones Agr"
     ]
   ],
   "motivacion": [
@@ -15903,6 +15921,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-10",
       "Artículo 10. Fase de diálogo público."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-18",
+      "Artículo 18. Funcionamiento."
     ]
   ],
   "modalidades": [
@@ -19415,6 +19439,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-4",
+      "Artículo 4. Responsabilidades en materia de formación, "
     ]
   ],
   "monitorizacion": [
@@ -19879,6 +19909,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-22",
       "Artículo 22. Requisitos de instalaciones."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-16-bis",
+      "Artículo 16 bis. Incumplimientos detectados en los cont"
     ]
   ],
   "modulos": [
@@ -23261,6 +23297,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-5",
+      "Artículo 5. Personas legitimadas para acceder a la info"
     ]
   ],
   "modificar": [
@@ -31207,6 +31249,36 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-31",
       "Artículo 31. Condiciones de suministro a distancia de m"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-4",
+      "Artículo 4. Responsabilidades y competencias."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-34",
+      "Artículo 34. Suministro de agua mediante cisternas y de"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-35",
+      "Artículo 35. Características de las cisternas o depósit"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title6",
+      "art-65",
+      "Artículo 65. Criterios de calidad para el agua de consu"
     ]
   ],
   "motivan": [
@@ -31557,6 +31629,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-73",
       "Artículo 73. Contenido."
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title5",
+      "art-11",
+      "Artículo 11. Diligencias."
     ]
   ],
   "moderar": [
@@ -33823,6 +33901,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-26",
       "Artículo 26. Contenido del contrato de gestión."
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-17",
+      "Artículo 17. Exenciones."
     ]
   ],
   "modificarse": [
@@ -35027,6 +35111,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-6",
       "Artículo 6. Procedimiento de integración voluntaria par"
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title5",
+      "art-36",
+      "Artículo 36. Consecuencias de la exclusión del Registro"
     ]
   ],
   "motivarlo": [
@@ -39509,6 +39599,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-29",
       "Artículo 29. Infracciones disciplinarias."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title5",
+      "art-80",
+      "Artículo 80. Sanciones y criterios de graduación."
     ]
   ],
   "movimiento": [
@@ -41919,6 +42015,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-24",
       "Artículo 24. Objetos prohibidos para circular como enví"
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-15",
+      "Artículo 15. Ámbitos de inversión."
     ]
   ],
   "mobiliarios": [
@@ -45605,6 +45707,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-11",
       "Artículo 11. De los programas de concienciación y sensi"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-31",
+      "Artículo 31. Condiciones para la realización de actuaci"
     ]
   ],
   "monaco": [
@@ -46233,6 +46341,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "montada": [
@@ -46399,6 +46513,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-20",
       "Artículo 20. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title5",
+      "art-79",
+      "Artículo 79. Infracciones."
     ]
   ],
   "mobiliario": [
@@ -47181,6 +47301,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2023-4652",
+      "title4",
+      "art-9",
+      "Artículo 9. Cálculo de la renta familiar."
+    ],
+    [
+      "BOE-A-2023-4652",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "mortis": [
@@ -47669,6 +47801,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-20",
       "Artículo 20. Transmisión mortis causa de explotaciones "
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-10",
+      "Artículo 10. Formalización de determinados actos y cont"
     ]
   ],
   "motorizados": [
@@ -48769,6 +48907,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-43",
       "Artículo 43. Canal presencial o digital alternativo."
+    ],
+    [
+      "BOE-A-2023-9045",
+      "title2",
+      "art-4",
+      "Artículo 4. Catálogo Modular de Formación Profesional."
+    ],
+    [
+      "BOE-A-2023-9045",
+      "title5",
+      "art-14",
+      "Artículo 14. Modalidades de oferta."
     ]
   ],
   "mostrado": [
@@ -49077,6 +49227,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title10",
       "art-163",
       "Artículo 163. Desplazamiento temporal de menores con fi"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-34",
+      "Artículo 34. Instituto de la Juventud O.A."
     ]
   ],
   "monitora": [
@@ -50213,6 +50369,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-23",
       "Artículo 23. Régimen de supervisión y sanción."
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-5",
+      "Artículo 5. Señalética informativa de los parques nacio"
     ]
   ],
   "modulo": [
@@ -51589,6 +51751,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-19",
+      "Artículo 19. Justificación de los gastos y solicitudes "
     ]
   ],
   "moratorias": [
@@ -52442,6 +52616,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
     ],
     [
       "BOE-A-2024-3787",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2023-4652",
       "title4",
       "art-10",
       "Artículo 10. Deducciones de la renta familiar."
@@ -53371,6 +53551,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-13",
       "Artículo 13. Modificación de los proyectos de inversión"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-9",
+      "Artículo 9. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-22",
+      "Artículo 22. Controles."
     ]
   ],
   "modificaran": [
@@ -53945,6 +54137,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-26",
       "Artículo 26. Ejecución de garantías reales."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-16",
+      "Artículo 16. Legitimación para solicitar anotaciones pr"
     ]
   ],
   "molestia": [
@@ -55111,6 +55309,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-18",
       "Artículo 18. Sistemas de información, uso de datos y da"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-55",
+      "Artículo 55. Integración sociolaboral de las personas t"
     ]
   ],
   "monitorizados": [
@@ -55273,6 +55477,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-95",
       "Artículo 95. Título inscribible."
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title3",
+      "art-12",
+      "Artículo 12. Documentación a depositar."
     ]
   ],
   "modernas": [
@@ -56539,6 +56755,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-30",
       "Artículo 30. Sistema de vigilancia."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title8",
+      "art-35",
+      "Artículo 35. Sistema de vigilancia."
     ]
   ],
   "motivare": [
@@ -56697,6 +56919,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "articulo-once",
       "Artículo once."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de bienestar animal de las explo"
     ]
   ],
   "morro": [
@@ -57053,6 +57281,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-4",
       "Artículo 4. Prospecciones y controles sistemáticos y Pl"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-4",
+      "Artículo 4. Prospecciones y controles sistemáticos."
     ]
   ],
   "morfologia": [
@@ -58727,6 +58961,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-9",
       "Artículo 9. Ajustes en la cantidad de derechos de emisi"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-43",
+      "Artículo 43. Sustancias y medios filtrantes para el tra"
     ]
   ],
   "motivadores": [
@@ -58809,6 +59049,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-7",
       "Artículo 7. Estudios comprendidos y cuantías."
+    ],
+    [
+      "BOE-A-2023-4652",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos, cuantías y umbral de"
     ]
   ],
   "montado": [
@@ -61270,6 +61516,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
   "morucha": [
     [
       "BOE-A-2011-4817",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23053",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."

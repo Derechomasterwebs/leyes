@@ -5967,6 +5967,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title14",
       "art-313",
       "Artículo 313."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "riego": [
@@ -7173,6 +7179,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-2",
       "Artículo 2. Requisitos de la instancia de la solicitud "
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-7",
+      "Artículo 7. Autorizaciones de uso de los elementos bási"
     ]
   ],
   "rite": [
@@ -7749,6 +7761,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-6",
       "Artículo 6. Creación y objeto de la Comisión de Riesgos"
+    ],
+    [
+      "BOE-A-2023-7937",
+      "title1",
+      "articulo-unico-presentacion-de-nuevas-coberturas-para-la-exe",
+      "Artículo único. Presentación de nuevas coberturas para "
     ]
   ],
   "rigurosa": [
@@ -9131,6 +9149,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-39",
       "Artículo 39. Competencias de las Juntas de explotación "
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "riberenos": [
@@ -10062,6 +10086,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
     ],
     [
       "BOE-A-2024-3787",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2023-4652",
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."

@@ -3539,6 +3539,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-14",
       "Artículo 14. Especialista en radiofísica hospitalaria."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "operen": [
@@ -9493,6 +9499,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-4652",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "operador": [
@@ -14399,6 +14411,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2023-7939",
+      "title1",
+      "art-3",
+      "Artículo 3. Educación Secundaria Obligatoria."
+    ],
+    [
+      "BOE-A-2023-7939",
+      "title1",
+      "art-4",
+      "Artículo 4. Bachillerato."
     ]
   ],
   "oportuna": [
@@ -19185,6 +19209,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-4",
       "Artículo 4. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2023-7937",
+      "title1",
+      "articulo-unico-presentacion-de-nuevas-coberturas-para-la-exe",
+      "Artículo único. Presentación de nuevas coberturas para "
+    ],
+    [
+      "BOE-A-2023-4652",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2023-4652",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
     ]
   ],
   "opta": [
@@ -20353,6 +20395,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-34",
       "Artículo 34. Imposibilidad de entrega."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos específicos de la solicitud par"
+    ],
+    [
+      "BOE-A-2023-7939",
+      "title1",
+      "art-3",
+      "Artículo 3. Educación Secundaria Obligatoria."
+    ],
+    [
+      "BOE-A-2023-7939",
+      "title1",
+      "art-4",
+      "Artículo 4. Bachillerato."
     ]
   ],
   "opiniones": [
@@ -20925,6 +20985,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title11",
       "art-50",
       "Artículo 50. Otras disposiciones."
+    ],
+    [
+      "BOE-A-2023-11073",
+      "title2",
+      "art-24",
+      "Artículo 24. Informe anual de supervisión de la contrat"
     ]
   ],
   "oportunidad": [
@@ -24825,6 +24891,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-51",
       "Artículo 51. Cancelación de la inscripción de oficio."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title3",
+      "art-13",
+      "Artículo 13. Emisiones radioeléctricas."
     ]
   ],
   "operar": [
@@ -26521,6 +26593,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title8",
       "art-64",
       "Artículo 64. Normas sobre procedimiento administrativo "
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-25",
+      "Artículo 25. Eliminación de obstáculos y limitación o p"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-12",
+      "Artículo 12. Objeto de control y vigilancia."
     ]
   ],
   "operativas": [
@@ -29069,6 +29159,108 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-40",
       "Artículo 40. Aprobación de material."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title1",
+      "articulo-unico-aprobacion-de-los-estatutos-del-consejo-gener",
+      "Artículo único. Aprobación de los Estatutos del Consejo"
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title2",
+      "art-2",
+      "Artículo 2. Naturaleza y personalidad del Consejo Gener"
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines esenciales."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title2",
+      "art-4",
+      "Artículo 4. Relaciones con la Administración General de"
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title2",
+      "art-5",
+      "Artículo 5. Domicilio."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title3",
+      "art-7",
+      "Artículo 7. Ordenación."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title3",
+      "art-8",
+      "Artículo 8. Representación."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title3",
+      "art-9",
+      "Artículo 9. Coordinación."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-12",
+      "Artículo 12. Organización básica."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-13",
+      "Artículo 13. Composición."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-15",
+      "Artículo 15. Convocatorias y sesiones."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-17",
+      "Artículo 17. Competencias."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title6",
+      "art-32",
+      "Artículo 32. Contribuciones de los colegios."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title7",
+      "art-34",
+      "Artículo 34. Ventanilla única."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title7",
+      "art-35",
+      "Artículo 35. Registros Centrales de Personas Colegiadas"
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title7",
+      "art-36",
+      "Artículo 36. Memoria anual."
     ]
   ],
   "optico": [
@@ -29107,6 +29299,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-13",
       "Artículo 13. Control de la publicidad documental."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title3",
+      "art-8",
+      "Artículo 8. Representación."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-17",
+      "Artículo 17. Competencias."
     ]
   ],
   "opalo": [
@@ -29677,6 +29881,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos comunes de las solicitudes de i"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-36",
+      "Artículo 36. Acción exterior."
     ]
   ],
   "oponga": [
@@ -30153,6 +30369,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-44",
       "Artículo 44. Terminación de actuaciones y emisión del l"
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title6",
+      "art-26",
+      "Artículo 26. Eficacia de la inscripción."
     ]
   ],
   "oponen": [
@@ -31369,6 +31591,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title8",
       "art-41",
       "Artículo 41. Centro de Operaciones de Seguridad 5G de r"
+    ],
+    [
+      "BOE-A-2023-10051",
+      "title1",
+      "art-3",
+      "Artículo 3. Supuestos bajo los que se pueden conceder e"
     ]
   ],
   "optimicen": [
@@ -31917,6 +32145,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 39/2003, de 17 de no"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-10",
+      "Artículo 10. Estrategia estatal para la igualdad de tra"
     ]
   ],
   "oponible": [
@@ -32977,6 +33211,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-13",
       "Artículo 13. De la entrega simplificada."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-7",
+      "Artículo 7. Apantallamiento."
     ]
   ],
   "opuestas": [
@@ -33413,6 +33653,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-19",
       "Artículo 19. Normas de circulación."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title3",
+      "art-7",
+      "Artículo 7. Ordenación."
     ]
   ],
   "opcionales": [
@@ -33765,6 +34011,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
     ]
   ],
   "operada": [
@@ -33827,6 +34079,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-38",
       "Artículo 38. Validez del certificado de revisión de la "
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-51",
+      "Artículo 51. Adecuación de documentos al cambio de nomb"
     ]
   ],
   "operantes": [
@@ -34077,6 +34335,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-35",
       "Artículo 35. Director Gerente."
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios de actuación."
     ]
   ],
   "opi": [
@@ -34229,6 +34493,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title11",
       "art-107",
       "Artículo 107. La planificación estratégica de los recur"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
     ]
   ],
   "operario": [
@@ -34513,6 +34783,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-7",
       "Artículo 7. Diplomados sanitarios."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title3",
+      "art-7",
+      "Artículo 7. Ordenación."
     ]
   ],
   "optometristas": [
@@ -34521,6 +34797,108 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-7",
       "Artículo 7. Diplomados sanitarios."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title1",
+      "articulo-unico-aprobacion-de-los-estatutos-del-consejo-gener",
+      "Artículo único. Aprobación de los Estatutos del Consejo"
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title2",
+      "art-2",
+      "Artículo 2. Naturaleza y personalidad del Consejo Gener"
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines esenciales."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title2",
+      "art-4",
+      "Artículo 4. Relaciones con la Administración General de"
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title2",
+      "art-5",
+      "Artículo 5. Domicilio."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title3",
+      "art-7",
+      "Artículo 7. Ordenación."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title3",
+      "art-8",
+      "Artículo 8. Representación."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title3",
+      "art-9",
+      "Artículo 9. Coordinación."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-12",
+      "Artículo 12. Organización básica."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-13",
+      "Artículo 13. Composición."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-15",
+      "Artículo 15. Convocatorias y sesiones."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-17",
+      "Artículo 17. Competencias."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title6",
+      "art-32",
+      "Artículo 32. Contribuciones de los colegios."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title7",
+      "art-34",
+      "Artículo 34. Ventanilla única."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title7",
+      "art-35",
+      "Artículo 35. Registros Centrales de Personas Colegiadas"
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title7",
+      "art-36",
+      "Artículo 36. Memoria anual."
     ]
   ],
   "opp": [
@@ -34877,6 +35255,44 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimientos en medicina nuclear."
+    ]
+  ],
+  "optometrista": [
+    [
+      "BOE-A-2023-14685",
+      "title3",
+      "art-8",
+      "Artículo 8. Representación."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-17",
+      "Artículo 17. Competencias."
+    ]
+  ],
+  "opinan": [
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-15",
+      "Artículo 15. Convocatorias y sesiones."
+    ]
+  ],
+  "optometrica": [
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-17",
+      "Artículo 17. Competencias."
+    ]
+  ],
+  "optimizaran": [
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-26",
+      "Artículo 26. Incidencia tipo O."
     ]
   ]
 };

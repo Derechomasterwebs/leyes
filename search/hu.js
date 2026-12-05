@@ -3933,6 +3933,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title8",
       "art-41",
       "Artículo 41. Centro de Operaciones de Seguridad 5G de r"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title5",
+      "art-16",
+      "Artículo 16. Actividades que pueden suponer un foco de "
     ]
   ],
   "hundimiento": [
@@ -9457,6 +9463,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-20",
       "Artículo 20. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title4",
+      "art-14",
+      "Artículo 14. Servidumbre de limitación de actividades."
     ]
   ],
   "humos": [
@@ -10031,6 +10043,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-16",
       "Artículo 16. Certificación de las labores realizadas."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title6",
+      "art-25",
+      "Artículo 25. Colaboración internacional."
     ]
   ],
   "huelgas": [
@@ -10721,6 +10739,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-15",
       "Artículo 15. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-21",
+      "Artículo 21. Consideraciones específicas en relación co"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title3",
+      "art-12",
+      "Artículo 12. Identificación de los animales."
     ]
   ],
   "humanidades": [
@@ -12641,6 +12677,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación y criterios de identif"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-4",
+      "Artículo 4. Prospecciones y controles sistemáticos."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas ante la presencia de organismos vec"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas ante la presencia de HLB sin presen"
     ]
   ],
   "hulla": [
@@ -13503,6 +13557,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title17",
       "art-184",
       "Artículo 184."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "huertas": [
@@ -14379,6 +14439,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas ante la presencia de HLB sin presen"
     ]
   ],
   "huercanos": [
@@ -14419,6 +14485,28 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-15",
       "Artículo 15. Derivados cárnicos no sometidos a tratamie"
+    ]
+  ],
+  "huanglongbing": [
+    [
+      "BOE-A-2023-4650",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "humanizada": [
+    [
+      "BOE-A-2023-4653",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones de las Gerencias de Atención San"
     ]
   ]
 };

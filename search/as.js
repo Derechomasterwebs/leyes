@@ -6157,6 +6157,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-37",
       "Artículo 37. Sustitución."
+    ],
+    [
+      "BOE-A-2023-11073",
+      "title2",
+      "art-16",
+      "Artículo 16. Régimen de suplencia."
     ]
   ],
   "asignarse": [
@@ -6489,6 +6495,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-1",
       "Artículo 1. El Registro de Matrícula Consular."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-25",
+      "Artículo 25. Presentación fuera de plazo de una solicit"
     ]
   ],
   "asistencia": [
@@ -8089,6 +8101,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-22",
       "Artículo 22. Dirección Gerencia de la Fundación."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición y funciones de la Comisión de C"
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-15",
+      "Artículo 15. Convocatorias y sesiones."
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title4",
+      "art-16",
+      "Artículo 16. La Dirección General."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-67",
+      "Artículo 67. Derecho a la atención y al asesoramiento j"
     ]
   ],
   "asigna": [
@@ -8655,6 +8691,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title8",
       "art-40",
       "Artículo 40. Facultades del Ministerio para la Transfor"
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "asignados": [
@@ -22063,6 +22105,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-24",
       "Artículo 24. Abogados o Abogadas del Estado coordinador"
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title2",
+      "art-2",
+      "Artículo 2. Organización del Registro."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title3",
+      "art-11",
+      "Artículo 11. Reprocesamiento de productos de un solo us"
     ]
   ],
   "asumidos": [
@@ -26457,6 +26511,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-4",
       "Artículo 4. Marcas de nacionalidad y matrícula."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title6",
+      "art-25",
+      "Artículo 25. Forma y contenido de la inscripción regist"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-7",
+      "Artículo 7. Coordinador o coordinadora del proyecto."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title1",
+      "art-3",
+      "Artículo 3. Reglas generales."
     ]
   ],
   "aspecto": [
@@ -27251,6 +27323,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-9",
       "Artículo 9. Orden Ministerial por la que se aprueban la"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title1",
+      "art-10",
+      "Artículo 10. Planes nacionales de control y normativa a"
     ]
   ],
   "asici": [
@@ -41209,6 +41287,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-37",
       "Artículo 37. Relaciones de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2023-6731",
+      "title1",
+      "art-4",
+      "Artículo 4. Ascensos."
     ]
   ],
   "asumira": [
@@ -44379,6 +44463,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Funcionamiento del Órgano de coordinación d"
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-19",
+      "Artículo 19. Composición y competencias."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-27",
+      "Artículo 27. Mecanismos para reducir el riesgo de fraud"
     ]
   ],
   "asamblea": [
@@ -49643,6 +49739,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-7",
       "Artículo 7. Constancia documental de la inscripción en "
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title2",
+      "art-5",
+      "Artículo 5. Accesibilidad."
     ]
   ],
   "asistentes": [
@@ -55401,6 +55503,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-22",
       "Artículo 22. Dirección Gerencia de la Fundación."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-16",
+      "Artículo 16. Protección y promoción de la salud de las "
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-44",
+      "Artículo 44. Procedimiento para la rectificación regist"
     ]
   ],
   "asimila": [
@@ -56369,6 +56483,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-17",
       "Artículo 17. Información y asesoramiento sobre la contr"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-25",
+      "Artículo 25. Incidencias tipo II."
     ]
   ],
   "asesoria": [
@@ -56899,6 +57019,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones del Órgano de coordinación del Si"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-9",
+      "Artículo 9. Gastos subvencionables."
     ]
   ],
   "aspira": [
@@ -59681,6 +59807,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición del Órgano de coordinación del "
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title3",
+      "art-20",
+      "Artículo 20. Archivo de la documentación."
     ]
   ],
   "asociativa": [
@@ -59911,6 +60043,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-9",
       "Artículo 9. Obligaciones de la autoridad competente."
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title3",
+      "art-19",
+      "Artículo 19. Hoja electrónica registral y asignación de"
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title5",
+      "art-36",
+      "Artículo 36. Consecuencias de la exclusión del Registro"
     ]
   ],
   "asesora": [
@@ -61533,6 +61677,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-34",
+      "Artículo 34. Instituto de la Juventud O.A."
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title2",
+      "art-5",
+      "Artículo 5. Accesibilidad."
     ]
   ],
   "asumirla": [
@@ -66735,6 +66891,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición del Órgano de coordinación del "
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title5",
+      "art-21",
+      "Artículo 21. Junta de Inversiones Exteriores."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-14",
+      "Artículo 14. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2023-4653",
+      "title4",
+      "art-17",
+      "Artículo 17. El Consejo de Participación."
     ]
   ],
   "asignando": [
@@ -67039,6 +67213,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-28",
       "Artículo 28. Designación de los Peritos."
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-17",
+      "Artículo 17. Exenciones."
     ]
   ],
   "asesor": [
@@ -68893,6 +69073,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-24",
       "Artículo 24. Reuniones."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición y funciones de la Comisión de C"
     ]
   ],
   "asientan": [
@@ -69863,6 +70049,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-15",
       "Art. 15. Compatibilidades e incompatibilidades."
+    ],
+    [
+      "BOE-A-2023-7941",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-50",
+      "Artículo 50. Ámbito de aplicación."
     ]
   ],
   "asilados": [
@@ -70361,6 +70559,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del artículo 56 de la Ley 31/2"
+    ],
+    [
+      "BOE-A-2023-6731",
+      "title1",
+      "art-4",
+      "Artículo 4. Ascensos."
     ]
   ],
   "astillado": [
@@ -70755,6 +70959,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-12",
       "Artículo 12. Atención preferente."
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title4",
+      "art-11",
+      "Artículo 11. Funcionamiento del Consejo Rector."
     ]
   ],
   "asentadas": [
@@ -71711,6 +71921,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-49-1960-de-21-de-jul",
       "Artículo segundo. Modificación de la Ley 49/1960, de 21"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de bienestar animal de las explo"
     ]
   ],
   "asilado": [
@@ -71769,6 +71985,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-19-bis",
       "Artículo 19 bis."
+    ],
+    [
+      "BOE-A-2023-8456",
+      "title4",
+      "art-11",
+      "Artículo 11. Efectos por variación en las competencias "
     ]
   ],
   "asturias": [
@@ -72545,6 +72767,42 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2023-6731",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-6731",
+      "title1",
+      "art-2",
+      "Artículo 2. Formación militar y concesión de empleos ev"
+    ],
+    [
+      "BOE-A-2023-6731",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalización de la formación militar."
+    ],
+    [
+      "BOE-A-2023-6731",
+      "title1",
+      "art-4",
+      "Artículo 4. Ascensos."
+    ],
+    [
+      "BOE-A-2023-6731",
+      "title1",
+      "art-5",
+      "Artículo 5. Enseñanza de perfeccionamiento y altos estu"
+    ],
+    [
+      "BOE-A-2023-6731",
+      "title1",
+      "art-6",
+      "Artículo 6. Historial militar."
     ]
   ],
   "asistiran": [
@@ -72919,6 +73177,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-47",
       "Artículo 47. Organización de la Comisión Asesora."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-15",
+      "Artículo 15. Convocatorias y sesiones."
     ]
   ],
   "asistieren": [
@@ -73219,6 +73483,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-31",
       "Artículo 31. Funciones de la Secretaría y Vicesecretarí"
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title6",
+      "art-31",
+      "Artículo 31. Recursos económicos."
     ]
   ],
   "ascienda": [
@@ -76201,6 +76471,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-20",
       "Artículo 20. Beneficios fiscales especiales."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-10",
+      "Artículo 10. Formalización de determinados actos y cont"
     ]
   ],
   "aseguraba": [
@@ -76373,6 +76649,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-43",
+      "Artículo 43. Legitimación."
     ]
   ],
   "asignandoseles": [
@@ -78105,6 +78387,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-8",
       "Artículo 8. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-9",
+      "Artículo 9. Gastos subvencionables."
     ]
   ],
   "asegurese": [
@@ -78279,6 +78567,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-19",
       "Artículo 19. Garantía en la prestación del servicio uni"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-11",
+      "Artículo 11. Acceso al agua y población vulnerable."
     ]
   ],
   "asia": [
@@ -78437,6 +78731,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title34",
       "art-570-quater",
       "Artículo 570 quáter"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ascensor": [
@@ -79719,6 +80019,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-23",
       "Artículo 23. Comisión de coordinación."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title5",
+      "art-79",
+      "Artículo 79. Infracciones."
     ]
   ],
   "aspiracion": [
@@ -79953,6 +80259,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-35",
       "Artículo 35. Cooperativas de segundo grado."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-4",
+      "Artículo 4. Agrupaciones beneficiarias y requisitos de "
     ]
   ],
   "asesoraran": [
@@ -80717,6 +81029,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-9",
       "Artículo 9. Procedimiento de gestión de informaciones."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "asesorias": [
@@ -81227,6 +81545,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-8",
       "Artículo 8. Comités técnicos."
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ascenciendo": [
@@ -81377,6 +81701,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-22",
       "Artículo 22. Lucha contra el fraude."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-27",
+      "Artículo 27. Mecanismos para reducir el riesgo de fraud"
     ]
   ],
   "aspiran": [
@@ -81627,6 +81957,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-17",
       "Artículo 17. Deudas deducibles."
+    ],
+    [
+      "BOE-A-2023-8456",
+      "title4",
+      "art-11",
+      "Artículo 11. Efectos por variación en las competencias "
     ]
   ],
   "asentar": [
@@ -81751,6 +82087,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición del Órgano de coordinación del "
+    ]
+  ],
+  "aseguratoria": [
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-16",
+      "Artículo 16. Legitimación para solicitar anotaciones pr"
+    ]
+  ],
+  "asm": [
+    [
+      "BOE-A-2023-6084",
+      "title3",
+      "art-5",
+      "Artículo 5. Objeto y funciones de Enaire, E.P.E."
+    ]
+  ],
+  "aseverando": [
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-44",
+      "Artículo 44. Procedimiento para la rectificación regist"
     ]
   ]
 };

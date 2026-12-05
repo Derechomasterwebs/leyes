@@ -529,6 +529,24 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title7",
       "art-90",
       "Artículo 90. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-9",
+      "Artículo 9. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-6",
+      "Artículo 6. Cuantía de las subvenciones."
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title4",
+      "art-8",
+      "Artículo 8. Documentos de circulación del tabaco crudo."
     ]
   ],
   "ive": [

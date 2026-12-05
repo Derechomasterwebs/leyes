@@ -3005,6 +3005,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-37",
       "Artículo 37. Zonas geográficas de UAS generales prohibi"
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title3",
+      "art-5",
+      "Artículo 5. Objeto y funciones de Enaire, E.P.E."
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title4",
+      "art-17",
+      "Artículo 17. Otros órganos ejecutivos."
     ]
   ],
   "flora": [
@@ -4145,6 +4157,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "articulo-unico-aprobacion-de-la-revision-y-actualizacion-del",
       "Artículo único. Aprobación de la revisión y actualizaci"
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title4",
+      "art-7",
+      "Artículo 7. Obligaciones contables."
     ]
   ],
   "flujo": [
@@ -4753,6 +4771,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-24",
       "Artículo 24. Información a los consumidores, usuarios, "
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos específicos de la solicitud par"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fluviales": [
@@ -5489,6 +5519,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General de Ordenación Pesquera y"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-22",
+      "Artículo 22. Flexibilidades respecto al retraso en las "
     ]
   ],
   "flexibilizacion": [
@@ -6469,6 +6505,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-37",
       "Artículo 37. Requisitos para el ejercicio de la activid"
+    ],
+    [
+      "BOE-A-2023-8456",
+      "title5",
+      "art-17",
+      "Artículo 17. Ajuste por el Impuesto sobre los Gases Flu"
     ]
   ],
   "fluorado": [
@@ -7555,6 +7597,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fluya": [
@@ -7723,6 +7771,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "florida": [

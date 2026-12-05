@@ -3861,6 +3861,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-28",
       "Artículo 28. Condiciones de venta a distancia de medica"
+    ],
+    [
+      "BOE-A-2023-7939",
+      "title1",
+      "art-4",
+      "Artículo 4. Bachillerato."
     ]
   ],
   "ofrecer": [
@@ -6119,6 +6125,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-4",
       "Artículo 4. Actividades prohibidas."
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title4",
+      "art-10",
+      "Artículo 10. Distribución del número máximo de expedien"
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title6",
+      "art-20",
+      "Artículo 20. Resolución de acreditación."
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title7",
+      "art-29",
+      "Artículo 29. Sección segunda: Registro de Reclamaciones"
     ]
   ],
   "oficiales": [
@@ -14889,6 +14913,60 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-29",
       "Artículo 29. Requisitos del sitio web o aplicación móvi"
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios generales de actuación."
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title5",
+      "art-12",
+      "Artículo 12. Funciones en España de los organismos acre"
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title5",
+      "art-13",
+      "Artículo 13. Funciones en los países de origen de los o"
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title5",
+      "art-14",
+      "Artículo 14. Obligaciones de los organismos acreditados"
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title6",
+      "art-17",
+      "Artículo 17. Traspaso de expedientes entre organismos a"
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title6",
+      "art-23",
+      "Artículo 23. Homologación del contrato."
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title6",
+      "art-24",
+      "Artículo 24. Contenido del modelo del contrato."
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title6",
+      "art-25",
+      "Artículo 25. Funciones de seguimiento y control."
     ]
   ],
   "oferentes": [
@@ -15941,6 +16019,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-19",
       "Artículo 19. Identificación de las necesidades de las e"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-20",
+      "Artículo 20. Principios generales."
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title2",
+      "art-3",
+      "Artículo 3. Objetivos del SIEX."
     ]
   ],
   "ofreciera": [
@@ -16897,6 +16987,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2023-9045",
+      "title5",
+      "art-14",
+      "Artículo 14. Modalidades de oferta."
     ]
   ],
   "ofendido": [
@@ -17859,6 +17955,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-4",
       "Artículo 4. Cláusula general."
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-11",
+      "Artículo 11. Régimen común de las autorizaciones."
     ]
   ],
   "ofreciese": [
@@ -18395,6 +18497,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "off": [
@@ -18471,6 +18579,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-22",
       "Artículo 22. Información y asesoramiento sobre ofertas "
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-9",
+      "Artículo 9. Gastos subvencionables."
     ]
   ],
   "ofrecieran": [
@@ -18813,6 +18927,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-undecimo",
       "Artículo undécimo."
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title3",
+      "art-7",
+      "Artículo 7. Reglas comunes a los procedimientos de inic"
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title4",
+      "art-10",
+      "Artículo 10. Distribución del número máximo de expedien"
     ]
   ],
   "ofrecerlos": [

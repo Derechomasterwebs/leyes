@@ -7937,6 +7937,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title7",
       "art-32",
       "Artículo 32. Autoliquidación."
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-14",
+      "Artículo 14. Cuestiones generales."
     ]
   ],
   "nulas": [
@@ -8323,6 +8329,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-44",
       "Artículo 44. Proceso electoral."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-64",
+      "Artículo 64. Nulidad de los contratos y negocios jurídi"
     ]
   ],
   "nulos": [
@@ -9039,6 +9051,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-56",
       "Artículo 56. Supuestos especiales de nulidad contractua"
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title2",
+      "art-5",
+      "Artículo 5. Eficacia de la inscripción en el Registro."
     ]
   ],
   "numerosa": [
@@ -9368,6 +9386,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
     ],
     [
       "BOE-A-2024-3787",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2023-4652",
       "title4",
       "art-10",
       "Artículo 10. Deducciones de la renta familiar."
@@ -11567,6 +11591,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-10",
       "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2023-4652",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos, cuantías y umbral de"
+    ],
+    [
+      "BOE-A-2023-4652",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
     ]
   ],
   "nucleo": [
@@ -12519,6 +12555,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title11",
       "art-257",
       "Artículo 257."
+    ],
+    [
+      "BOE-A-2023-7935",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "numismatico": [
@@ -13293,6 +13335,30 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-10",
       "Artículo 10. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title7",
+      "art-72",
+      "Artículo 72. Infracciones."
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title3",
+      "art-9",
+      "Artículo 9. El Cuaderno Digital de Explotación Agrícola"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-10",
+      "Artículo 10. Gestión de estiércoles de la explotación."
     ]
   ],
   "numerador": [
@@ -14239,6 +14305,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-23",
       "Artículo 23. Dirección General de Protocolo, Cancillerí"
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title3",
+      "art-5",
+      "Artículo 5. Objeto y funciones de Enaire, E.P.E."
     ]
   ],
   "nucleares": [
@@ -15251,6 +15323,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Estructura de la CNAE-2025."
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "num": [
@@ -15481,6 +15559,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-15",
       "Artículo 15. Sistema de seguimiento, verificación y not"
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title4",
+      "art-17",
+      "Artículo 17. Obligaciones de los titulares de las explo"
     ]
   ],
   "nutren": [
@@ -15527,6 +15623,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-4",
       "Artículo 4. Operación de ultraligeros."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "nutricional": [
@@ -17083,6 +17185,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-23",
       "Artículo 23. Competencias."
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title3",
+      "art-10",
+      "Artículo 10. Sistemas informáticos del CUE."
     ]
   ],
   "numera": [
@@ -17353,6 +17461,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-64",
       "Artículo 64. Rentas exentas."
+    ],
+    [
+      "BOE-A-2023-8576",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Reglamento General de las "
     ]
   ],
   "numerarios": [
@@ -18397,6 +18511,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "nuliparas": [
@@ -18445,6 +18565,14 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-2",
       "Artículo 2. Requisitos de la instancia de la solicitud "
+    ]
+  ],
+  "nutre": [
+    [
+      "BOE-A-2022-23054",
+      "title3",
+      "art-6",
+      "Artículo 6. El Registro Autonómico de Explotaciones Agr"
     ]
   ]
 };

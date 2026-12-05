@@ -6919,6 +6919,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-11",
       "Artículo 11. Inspecciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-42",
+      "Artículo 42. Certificaciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-43",
+      "Artículo 43. Sustancias y medios filtrantes para el tra"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-46",
+      "Artículo 46. Aparatos de tratamiento en instalaciones i"
     ]
   ],
   "unidades": [
@@ -13757,6 +13775,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-14",
       "Artículo 14. Compensación de deudas."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title3",
+      "art-8",
+      "Artículo 8. Representación."
     ]
   ],
   "unanime": [
@@ -13909,6 +13933,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title9",
       "art-217",
       "Artículo 217."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-15",
+      "Artículo 15. Convocatorias y sesiones."
     ]
   ],
   "uniendose": [
@@ -14537,6 +14567,42 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-14",
       "Artículo 14. Reglas específicas en materia de suscripci"
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title2",
+      "art-4",
+      "Artículo 4. Objeto de las inversiones extranjeras en Es"
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title3",
+      "art-7",
+      "Artículo 7. Objeto de las inversiones españolas en el e"
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de cobertura del Registro Estatal de"
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title3",
+      "art-11",
+      "Artículo 11. Actos y datos inscribibles."
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title3",
+      "art-12",
+      "Artículo 12. Documentación a depositar."
     ]
   ],
   "unanimemente": [
@@ -19067,6 +19133,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-45",
       "Artículo 45. Zonas geográficas de UAS particulares por "
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title7",
+      "art-30",
+      "Artículo 30. Publicidad de los expedientes."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-6",
+      "Artículo 6. Datos de referencia para la aplicación de l"
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-5",
+      "Artículo 5. Señalética informativa de los parques nacio"
     ]
   ],
   "unitaria": [
@@ -19543,6 +19627,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-10",
       "Artículo 10. Fines y funciones."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-21",
+      "Artículo 21. Competencias."
     ]
   ],
   "unida": [
@@ -21907,6 +21997,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-11",
       "Artículo 11. De la igualdad de género."
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-6",
+      "Artículo 6. Vestuario del personal de la Red de Parques"
     ]
   ],
   "univoca": [
@@ -23843,6 +23939,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-4",
       "Artículo 4. Condiciones generales para la prestación de"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-44",
+      "Artículo 44. Procedimiento para la rectificación regist"
     ]
   ],
   "uniran": [
@@ -24687,6 +24789,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-36",
       "Artículo 36. Zonas geográficas de UAS generales y parti"
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-6",
+      "Artículo 6. Vestuario del personal de la Red de Parques"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title6",
+      "art-69",
+      "Artículo 69. Tipos de análisis y frecuencia de los cont"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de bienestar animal de las explo"
     ]
   ],
   "unan": [
@@ -25377,6 +25497,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-1",
       "Artículo 1. Constitución y naturaleza."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title2",
+      "art-4",
+      "Artículo 4. Relación con el Instituto Nacional de Toxic"
     ]
   ],
   "unira": [
@@ -26409,6 +26535,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-32",
       "Artículo 32. Funciones de la Tesorería."
+    ],
+    [
+      "BOE-A-2023-10051",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-2025",
+      "title1",
+      "articulo-unico-reordenacion-organica-de-los-archivos-histori",
+      "Artículo único. Reordenación orgánica de los archivos h"
     ]
   ],
   "unipersonal": [
@@ -26675,6 +26813,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-38",
       "Artículo 38. Voto de confianza."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-12",
+      "Artículo 12. Organización básica."
     ]
   ],
   "unifican": [
@@ -27207,6 +27351,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-104",
       "Art. 104. Gases licuados refrigerados."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title6",
+      "art-69",
+      "Artículo 69. Tipos de análisis y frecuencia de los cont"
     ]
   ],
   "unen": [
@@ -27625,6 +27775,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-7",
       "Artículo 7. Transporte y eliminación de material de rie"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "univoco": [
@@ -27865,6 +28021,14 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-42",
       "Artículo 42. Zonas geográficas de UAS generales por raz"
+    ]
+  ],
+  "unf": [
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-36",
+      "Artículo 36. Tratamiento de potabilización."
     ]
   ]
 };

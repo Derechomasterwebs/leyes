@@ -15971,6 +15971,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-64",
       "Artículo 64. Bastanteos."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-16",
+      "Artículo 16. Obligaciones de la agrupación beneficiaria"
     ]
   ],
   "jurisdiccional": [
@@ -24205,6 +24211,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-102",
       "Artículo 102."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-9",
+      "Artículo 9. Gastos subvencionables."
     ]
   ],
   "justifican": [
@@ -25017,6 +25029,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-15",
       "Artículo 15. Declaración de suministradores 5G de alto "
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "jubilacion": [
@@ -29231,6 +29255,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-1",
       "Art. 1. Acreditación de la situación legal de desempleo"
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title7",
+      "art-31",
+      "Artículo 31. Acceso a los ejemplares identificativos de"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-19",
+      "Artículo 19. Justificación de los gastos y solicitudes "
     ]
   ],
   "juntas": [
@@ -30915,6 +30951,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-4",
       "Artículo 4. Actividades prohibidas."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos específicos de la solicitud par"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-9",
+      "Artículo 9. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre infraestructuras, equipam"
     ]
   ],
   "justificandolo": [
@@ -33019,6 +33073,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-9",
       "Artículo 9. Concepto de modificación."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-47",
+      "Artículo 47. Control de fugas estructurales."
     ]
   ],
   "justificados": [
@@ -36859,6 +36919,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. Secretaría de Estado de Trabajo."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-18",
+      "Artículo 18. Educación sexual y reproductiva."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-34",
+      "Artículo 34. Instituto de la Juventud O.A."
     ]
   ],
   "junta": [
@@ -38929,6 +39001,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-unico-subsecretarias-de-los-departamentos-ministeri",
       "Artículo único. Subsecretarías de los departamentos min"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-10",
+      "Artículo 10. Estrategia estatal para la igualdad de tra"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-12",
+      "Artículo 12. Formación del personal al servicio de las "
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-33",
+      "Artículo 33. Formación, información, asesoramiento y ap"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-34",
+      "Artículo 34. Instituto de la Juventud O.A."
     ]
   ],
   "juristas": [
@@ -40799,6 +40895,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-15",
       "Artículo 15. Alcance de la contribución financiera de l"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-19",
+      "Artículo 19. Justificación de los gastos y solicitudes "
+    ],
+    [
+      "BOE-A-2023-628",
+      "title6",
+      "art-69",
+      "Artículo 69. Tipos de análisis y frecuencia de los cont"
     ]
   ],
   "justificandose": [
@@ -42659,6 +42767,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-9",
       "Artículo 9. Concepto de modificación."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title4",
+      "art-22",
+      "Artículo 22. Tracto sucesivo."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title2",
+      "art-8",
+      "Artículo 8. Objeto y superficies delimitadoras de las s"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title6",
+      "art-69",
+      "Artículo 69. Tipos de análisis y frecuencia de los cont"
     ]
   ],
   "justificables": [
@@ -42903,6 +43029,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-11",
       "Artículo 11. Inspecciones."
+    ],
+    [
+      "BOE-A-2023-11073",
+      "title1",
+      "art-5",
+      "Artículo 5. Planificación y programación."
     ]
   ],
   "jurado": [
@@ -44145,6 +44277,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-8",
       "Artículo 8. Resolución del procedimiento de autorizació"
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimiento de autorización de uso de los"
     ]
   ],
   "justificase": [
@@ -44191,6 +44329,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title10",
       "art-332",
       "Artículo 332. Oficina Independiente de Regulación y Sup"
+    ],
+    [
+      "BOE-A-2023-11073",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones y facultades de la Oficina."
     ]
   ],
   "jurisdicciones": [
@@ -44463,6 +44607,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-20",
       "Artículo 20. Funciones."
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title2",
+      "art-5",
+      "Artículo 5. Declaración de las inversiones extranjeras "
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title3",
+      "art-8",
+      "Artículo 8. Declaración de las inversiones españolas en"
+    ],
+    [
+      "BOE-A-2023-11073",
+      "title2",
+      "art-23",
+      "Artículo 23. Informe trienal de supervisión de la contr"
     ]
   ],
   "juveniles": [
@@ -44555,6 +44717,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-8",
       "Artículo 8. Las vocalías."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-34",
+      "Artículo 34. Instituto de la Juventud O.A."
     ]
   ],
   "juridic": [
@@ -46647,6 +46815,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-18",
       "Artículo 18. Obligaciones de los agentes económicos."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title5",
+      "art-23",
+      "Artículo 23. Obligaciones de los agentes económicos."
     ]
   ],
   "jurisprudencial": [
@@ -47449,6 +47623,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-9",
       "Artículo 9. La Subdirección General de Acción Social Ma"
+    ],
+    [
+      "BOE-A-2023-2025",
+      "title1",
+      "articulo-unico-reordenacion-organica-de-los-archivos-histori",
+      "Artículo único. Reordenación orgánica de los archivos h"
     ]
   ],
   "jubilaciones": [
@@ -48509,6 +48689,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-119",
       "Artículo 119. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2023-1380",
+      "title1",
+      "art-1",
+      "Artículo 1. Aprobación de la revisión y actualización d"
     ]
   ],
   "judicatura": [
@@ -50089,6 +50275,20 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-6",
       "Artículo 6. Derecho de información."
+    ],
+    [
+      "BOE-A-2023-6731",
+      "title1",
+      "art-2",
+      "Artículo 2. Formación militar y concesión de empleos ev"
+    ]
+  ],
+  "juantegui": [
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-3",
+      "Artículo 3. Elementos básicos de la imagen corporativa "
     ]
   ]
 };

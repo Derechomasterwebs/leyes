@@ -9591,6 +9591,108 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Excepciones relativas a la producción y uso"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-4",
+      "Artículo 4. Prospecciones y controles sistemáticos."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-5",
+      "Artículo 5. Confirmación oficial y acciones inmediatas."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas ante la presencia de HLB y de los o"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-4",
+      "Artículo 4. Responsabilidades y competencias."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-8",
+      "Artículo 8. Puntos de muestreo."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-14",
+      "Artículo 14. Protocolo de Autocontrol."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-32",
+      "Artículo 32. Toma de captación."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-33",
+      "Artículo 33. Conducciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-35",
+      "Artículo 35. Características de las cisternas o depósit"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-36",
+      "Artículo 36. Tratamiento de potabilización."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-37",
+      "Artículo 37. Depósitos."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-38",
+      "Artículo 38. Red de distribución."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title6",
+      "art-67",
+      "Artículo 67. Punto de muestreo en la empresa alimentari"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title6",
+      "art-69",
+      "Artículo 69. Tipos de análisis y frecuencia de los cont"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title6",
+      "art-70",
+      "Artículo 70. Muestreo, laboratorios y métodos de anális"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title7",
+      "art-73",
+      "Artículo 73. Infracciones y sanciones en materia de sal"
     ]
   ],
   "muestre": [
@@ -10225,6 +10327,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title4",
+      "art-16",
+      "Artículo 16. Las unidades."
     ]
   ],
   "multilingues": [
@@ -10561,6 +10669,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-18",
       "Artículo 18. La Dirección de Seguridad y Planificación."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-59",
+      "Artículo 59. Protocolos de actuación en el ámbito de la"
     ]
   ],
   "mundial": [
@@ -11705,6 +11819,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-78",
       "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos específicos de la solicitud par"
     ]
   ],
   "mutuo": [
@@ -14393,6 +14513,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-6",
+      "Artículo 6. Forma de acceso a la información contenida "
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-31",
+      "Artículo 31. Condiciones para la realización de actuaci"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-10",
+      "Artículo 10. Estrategia estatal para la igualdad de tra"
     ]
   ],
   "multiple": [
@@ -14917,6 +15055,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-209",
       "Artículo 209."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-39",
+      "Artículo 39. Igualdad de derechos y oportunidades de la"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title5",
+      "art-80",
+      "Artículo 80. Sanciones y criterios de graduación."
     ]
   ],
   "muerte": [
@@ -22769,6 +22925,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-32",
       "Artículo 32. Inspección."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title2",
+      "art-7",
+      "Artículo 7. Licencia previa de funcionamiento de instal"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title9",
+      "art-38",
+      "Artículo 38. Inspección."
     ]
   ],
   "mutua": [
@@ -26863,6 +27031,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-9",
       "Artículo 9. Opción por la inclusión de ganancias o pérd"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-18",
+      "Artículo 18. Penalización por sobredeclaración de super"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-23",
+      "Artículo 23. Cálculo de las penalizaciones."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-54",
+      "Artículo 54. Reducciones de la ayuda en las intervencio"
     ]
   ],
   "multiplo": [
@@ -27041,6 +27227,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-43",
       "Artículo 43. Canal presencial o digital alternativo."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos específicos de la solicitud par"
     ]
   ],
   "murales": [
@@ -27887,6 +28079,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-37",
       "Artículo 37. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de bienestar animal de las explo"
     ]
   ],
   "mutualismo": [
@@ -29317,6 +29515,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-7",
       "Artículo 7. Composición del Patronato."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos específicos de la solicitud par"
     ]
   ],
   "municipalizacion": [
@@ -30711,6 +30915,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-41",
       "Artículo 41. Ejecución de obligaciones de hacer, no hac"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "mutualista": [
@@ -32269,6 +32479,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2023-4652",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "mueran": [
@@ -32626,6 +32842,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
     ],
     [
       "BOE-A-2024-3787",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2023-4652",
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
@@ -34429,6 +34651,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-9",
       "Artículo 9. Estructura orgánica y funcionamiento."
+    ],
+    [
+      "BOE-A-2023-2025",
+      "title1",
+      "articulo-unico-reordenacion-organica-de-los-archivos-histori",
+      "Artículo único. Reordenación orgánica de los archivos h"
     ]
   ],
   "museografia": [
@@ -35001,6 +35229,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2023-4652",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "mutilados": [
@@ -35521,6 +35755,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-28",
       "Artículo 28. Coordinación en la aprobación y control de"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-29-bis",
+      "Artículo 29 bis. Penalizaciones en supuestos distintos "
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-34",
+      "Artículo 34. Penalización por importes no subvencionabl"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-51",
+      "Artículo 51. Penalizaciones tras controles de subvencio"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-52",
+      "Artículo 52. Penalizaciones por incumplimiento de los r"
     ]
   ],
   "mutandis": [
@@ -35853,6 +36111,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-28",
       "Artículo 28. Coordinación en la aprobación y control de"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-29-bis",
+      "Artículo 29 bis. Penalizaciones en supuestos distintos "
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-34",
+      "Artículo 34. Penalización por importes no subvencionabl"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-51",
+      "Artículo 51. Penalizaciones tras controles de subvencio"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-52",
+      "Artículo 52. Penalizaciones por incumplimiento de los r"
     ]
   ],
   "muestrear": [
@@ -37049,6 +37331,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Excepciones relativas a la producción de pi"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-20",
+      "Artículo 20. Muestreos, laboratorios y métodos de análi"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-44",
+      "Artículo 44. Materiales que entren en contacto con el a"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title6",
+      "art-69",
+      "Artículo 69. Tipos de análisis y frecuencia de los cont"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title6",
+      "art-70",
+      "Artículo 70. Muestreo, laboratorios y métodos de anális"
     ]
   ],
   "mudas": [
@@ -37733,6 +38039,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-6",
       "Artículo 6. Libro de explotación."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-22",
+      "Artículo 22. Flexibilidades respecto al retraso en las "
     ]
   ],
   "muere": [
@@ -37883,6 +38195,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-10",
       "Artículo 10. Inclusión de una sustancia activa en los a"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-43",
+      "Artículo 43. Sustancias y medios filtrantes para el tra"
     ]
   ],
   "mutagenicos": [

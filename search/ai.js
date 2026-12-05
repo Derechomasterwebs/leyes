@@ -667,6 +667,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-7",
       "Artículo 7. Autovacunas de uso veterinario."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre infraestructuras, equipam"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
     ]
   ],
   "aire": [
@@ -2401,6 +2413,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-11",
       "Artículo 11. Compatibilidad de las subvenciones."
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-10",
+      "Artículo 10. Compatibilidad y acumulación de las subven"
     ]
   ],
   "aislada": [
@@ -3563,6 +3581,24 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title4",
       "art-31",
       "Artículo 31. Entrega de envíos postales en entornos esp"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-4",
+      "Artículo 4. Prospecciones y controles sistemáticos."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas ante la presencia de organismos vec"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas ante la presencia de HLB sin presen"
     ]
   ],
   "aislando": [
@@ -4079,6 +4115,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-7",
       "Artículo 7. Autovacunas de uso veterinario."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-40",
+      "Artículo 40. Instalaciones interiores."
     ]
   ],
   "aires": [
@@ -4209,6 +4251,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-38",
+      "Artículo 38. Red de distribución."
     ]
   ],
   "airef": [
@@ -4335,6 +4383,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title5",
       "art-43",
       "Artículo 43. Procedimiento operativo para la coordinaci"
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title3",
+      "art-5",
+      "Artículo 5. Objeto y funciones de Enaire, E.P.E."
     ]
   ],
   "aida": [
@@ -4453,6 +4507,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre infraestructuras, equipam"
     ]
   ],
   "airbag": [
@@ -4511,6 +4571,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-11",
+      "Artículo 11. Reducción de emisiones en la explotación."
     ]
   ],
   "aip": [
@@ -4597,6 +4663,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title5",
       "art-47",
       "Artículo 47. Disposiciones comunes sobre procedimiento."
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title3",
+      "art-5",
+      "Artículo 5. Objeto y funciones de Enaire, E.P.E."
     ]
   ],
   "aiv": [

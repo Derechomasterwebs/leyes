@@ -2675,6 +2675,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto, adscripción, fines, régimen jurídic"
+    ],
+    [
+      "BOE-A-2023-9045",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación del calendario."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title3",
+      "art-6",
+      "Artículo 6. El Registro Autonómico de Explotaciones Agr"
     ]
   ],
   "gozando": [
@@ -3099,6 +3117,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-42",
       "Artículo 42. Requisitos de las personas candidatas."
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title5",
+      "art-36",
+      "Artículo 36. Consecuencias de la exclusión del Registro"
     ]
   ],
   "gobiernos": [
@@ -4003,6 +4027,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title6",
       "art-75",
       "Artículo 75. Impuesto sobre el Valor Añadido."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "gozara": [
@@ -4569,6 +4599,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-9",
       "Artículo 9. Transmisión de la explotación."
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title7",
+      "art-31",
+      "Artículo 31. Beneficios tributarios."
     ]
   ],
   "gozan": [
@@ -5293,6 +5329,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title2",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
     ]
   ],
   "gocen": [
@@ -6083,6 +6125,42 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-19",
       "Artículo 19. Ayudas de Estado complementarias a empresa"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-12",
+      "Artículo 12. Presentación de solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-13",
+      "Artículo 13. Subsanación, inadmisión y desistimiento."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-14",
+      "Artículo 14. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-15",
+      "Artículo 15. Resolución."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-19",
+      "Artículo 19. Justificación de los gastos y solicitudes "
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-21",
+      "Artículo 21. Modificación de la resolución de otorgamie"
     ]
   ],
   "goya": [
@@ -6928,6 +7006,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
     ],
     [
       "BOE-A-2024-3787",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2023-4652",
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
@@ -8179,6 +8263,14 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title8",
       "art-40",
       "Artículo 40. De las faltas."
+    ]
+  ],
+  "gonadal": [
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-19",
+      "Artículo 19. Atención a la salud integral de las person"
     ]
   ]
 };

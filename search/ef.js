@@ -24123,6 +24123,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-11",
       "Artículo 11. Retirada de la acreditación de los árbitro"
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title5",
+      "art-11",
+      "Artículo 11. Diligencias."
     ]
   ],
   "efluente": [

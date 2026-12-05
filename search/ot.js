@@ -811,6 +811,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-9",
       "Artículo 9. Recursos económicos, patrimonio y participa"
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-44",
+      "Artículo 44. Procedimiento para la rectificación regist"
     ]
   ],
   "otorgado": [
@@ -9563,6 +9575,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-17",
       "Artículo 17. Renovación."
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title7",
+      "art-29",
+      "Artículo 29. Sección segunda: Registro de Reclamaciones"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title2",
+      "art-7",
+      "Artículo 7. Licencia previa de funcionamiento de instal"
     ]
   ],
   "otorgaron": [
@@ -9855,6 +9879,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-14",
       "Artículo 14. Obligaciones adicionales de los sistemas c"
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title7",
+      "art-28",
+      "Artículo 28. Sección primera: Registro de Organismos Ac"
     ]
   ],
   "otorgandole": [
@@ -11037,6 +11067,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-7",
       "Artículo 7. Efectos derivados del procedimiento de conc"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title5",
+      "art-82",
+      "Artículo 82. Prohibición de ayudas a asociaciones que c"
     ]
   ],
   "otorgarlos": [
@@ -11847,6 +11883,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-15",
       "Artículo 15. Instrucción del procedimiento y comisión d"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-14",
+      "Artículo 14. Instrucción del procedimiento."
     ]
   ],
   "otan": [
@@ -12483,6 +12525,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title7",
       "art-152",
       "Artículo 152. Requisitos de difusión y tratamiento de l"
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title3",
+      "art-4",
+      "Artículo 4. Número de operador registrado."
     ]
   ],
   "otorgarlo": [
@@ -12511,6 +12559,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-31",
       "Artículo 31. Renuncia definitiva al régimen retributivo"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "otorgarlas": [

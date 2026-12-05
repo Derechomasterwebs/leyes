@@ -4297,6 +4297,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-27",
       "Artículo 27. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title5",
+      "art-18",
+      "Artículo 18. Personal destinado en los institutos."
     ]
   ],
   "ayudarse": [

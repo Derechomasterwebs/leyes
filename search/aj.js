@@ -3785,6 +3785,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-5",
       "Artículo 5. Personas, empresas y entidades usuarias de "
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title7",
+      "art-29",
+      "Artículo 29. Sección segunda: Registro de Reclamaciones"
     ]
   ],
   "ajena": [
@@ -5999,6 +6005,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title7",
       "art-60",
       "Artículo 60. Competencias en la aplicación del Reglamen"
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "ajusta": [
@@ -6571,6 +6583,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-10",
       "Artículo 10. Informe de la Inspección de Trabajo y Segu"
+    ],
+    [
+      "BOE-A-2023-11073",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, naturaleza y régimen jurídico."
     ]
   ],
   "ajustes": [
@@ -10091,6 +10109,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-25",
       "Artículo 25. Gestión financiera y administración del Fo"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-17",
+      "Artículo 17. Principios generales."
     ]
   ],
   "ajusten": [
@@ -12407,6 +12431,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-9",
       "Artículo 9. Opción por la inclusión de ganancias o pérd"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-49",
+      "Artículo 49. Adecuación de documentos a la mención regi"
     ]
   ],
   "ajeno": [
@@ -12871,6 +12901,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-12",
       "Artículo 12. Explotación de la reputación ajena."
+    ],
+    [
+      "BOE-A-2023-7937",
+      "title1",
+      "articulo-unico-presentacion-de-nuevas-coberturas-para-la-exe",
+      "Artículo único. Presentación de nuevas coberturas para "
     ]
   ],
   "ajuar": [
@@ -13203,6 +13239,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-5",
       "Artículo 5. Condiciones generales de aplicación de las "
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-14",
+      "Artículo 14. Instrucción del procedimiento."
     ]
   ],
   "ajustandolo": [
@@ -13329,6 +13371,40 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-4",
       "Artículo 4. Aceites vegetales comestibles."
+    ]
+  ],
+  "ajardinamientos": [
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-4",
+      "Artículo 4. Prospecciones y controles sistemáticos."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-5",
+      "Artículo 5. Confirmación oficial y acciones inmediatas."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas ante la presencia de organismos vec"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas ante la presencia de HLB sin presen"
+    ]
+  ],
+  "ajardinamiento": [
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas ante la presencia de HLB sin presen"
     ]
   ]
 };

@@ -5509,6 +5509,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-9",
       "Artículo 9. Subsecretaría de Trabajo y Economía Social."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title7",
+      "art-73",
+      "Artículo 73. Infracciones y sanciones en materia de sal"
     ]
   ],
   "circunstancia": [
@@ -7999,6 +8005,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-27",
       "Artículo 27. Botiquines de urgencia."
+    ],
+    [
+      "BOE-A-2023-10051",
+      "title1",
+      "art-3",
+      "Artículo 3. Supuestos bajo los que se pueden conceder e"
     ]
   ],
   "citados": [
@@ -10519,6 +10531,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-39",
       "Artículo 39. Notificación electrónica de prescripciones"
+    ],
+    [
+      "BOE-A-2023-8456",
+      "title3",
+      "art-5",
+      "Artículo 5. Ajustes."
     ]
   ],
   "cincuenta": [
@@ -22099,6 +22117,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-35",
       "Artículo 35. Evaluación de las actitudes y valores del "
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-44",
+      "Artículo 44. Procedimiento para la rectificación regist"
     ]
   ],
   "ciertas": [
@@ -23211,6 +23235,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-70",
       "Artículo 70. Notificaciones, citaciones, emplazamientos"
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title4",
+      "art-13",
+      "Artículo 13. La secretaría del Consejo."
     ]
   ],
   "ciencia": [
@@ -25949,6 +25979,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title5",
+      "art-15",
+      "Artículo 15. Obstáculos de gran altura e instalaciones "
     ]
   ],
   "cine": [
@@ -28475,6 +28511,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-44",
+      "Artículo 44. Procedimiento para la rectificación regist"
     ]
   ],
   "circular": [
@@ -30443,6 +30485,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-31",
       "Artículo 31. Funciones de la Secretaría y Vicesecretarí"
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title3",
+      "art-10",
+      "Artículo 10. Sistemas informáticos del CUE."
     ]
   ],
   "cimentacion": [
@@ -32331,6 +32379,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-20",
       "Artículo 20. Prohibiciones y limitaciones en la utiliza"
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos específicos de la solicitud par"
     ]
   ],
   "ciegos": [
@@ -35423,6 +35477,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-5",
       "Artículo 5. Garantías sanitarias de los productos."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title1",
+      "art-5",
+      "Artículo 5. Garantías sanitarias de los productos."
     ]
   ],
   "circos": [
@@ -36777,6 +36837,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-11",
       "Artículo 11. Placa de Normas Básicas de Seguridad."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "circunstanciada": [
@@ -37353,6 +37419,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-27",
       "Artículo 27. Planes de vuelo."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title6",
+      "art-20",
+      "Artículo 20. Iniciativa para para la aprobación de las "
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title3",
+      "art-5",
+      "Artículo 5. Objeto y funciones de Enaire, E.P.E."
     ]
   ],
   "cifrada": [
@@ -38865,6 +38943,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-24",
       "Artículo 24. Objetos prohibidos para circular como enví"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-10",
+      "Artículo 10. Prohibición de la circulación de vegetales"
     ]
   ],
   "circenses": [
@@ -39389,6 +39473,36 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-34",
       "Artículo 34. Actividades sujetas a liquidación."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-8",
+      "Artículo 8. Puntos de muestreo."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-34",
+      "Artículo 34. Suministro de agua mediante cisternas y de"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-35",
+      "Artículo 35. Características de las cisternas o depósit"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title6",
+      "art-65",
+      "Artículo 65. Criterios de calidad para el agua de consu"
     ]
   ],
   "cisterna": [
@@ -39661,6 +39775,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-18",
       "Artículo 18. Requisitos mínimos para la inscripción en "
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-4",
+      "Artículo 4. Responsabilidades y competencias."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-7",
+      "Artículo 7. Punto de cumplimiento."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-34",
+      "Artículo 34. Suministro de agua mediante cisternas y de"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-35",
+      "Artículo 35. Características de las cisternas o depósit"
     ]
   ],
   "circularan": [
@@ -40885,6 +41023,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-41",
       "Artículo 41. Centro de Operaciones de Seguridad 5G de r"
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-15",
+      "Artículo 15. Ámbitos de inversión."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-29",
+      "Artículo 29. Medidas de protección contra el ciberacoso"
     ]
   ],
   "circulada": [
@@ -41225,6 +41375,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "circunscriba": [
@@ -41689,6 +41845,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-44",
       "Artículo 44. Suministro."
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title5",
+      "art-11",
+      "Artículo 11. Ámbito de actuación."
     ]
   ],
   "cic": [
@@ -41827,6 +41989,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-21",
+      "Artículo 21. Deberes de las Administraciones educativas"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-22",
+      "Artículo 22. Formación en el ámbito docente y educativo"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-29",
+      "Artículo 29. Medidas de protección contra el ciberacoso"
     ]
   ],
   "cinta": [
@@ -42953,6 +43133,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-38",
       "Artículo 38. Prestación de los servicios de seguridad p"
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-5",
+      "Artículo 5. Señalética informativa de los parques nacio"
     ]
   ],
   "citandoles": [
@@ -42993,6 +43179,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-79",
       "Artículo 79. Actuación en el exterior de inmuebles."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cinematograficos": [
@@ -43779,6 +43971,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-74",
       "Artículo 74. Utilización de alcohol totalmente desnatur"
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title5",
+      "art-11",
+      "Artículo 11. Diligencias."
     ]
   ],
   "circulado": [
@@ -44913,6 +45111,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ciruelas": [
@@ -46061,6 +46271,54 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-27",
       "Artículo 27. Gestión de seguridad por los Centros de Op"
+    ]
+  ],
+  "citostaticos": [
+    [
+      "BOE-A-2023-7416",
+      "title3",
+      "art-11",
+      "Artículo 11. Reprocesamiento de productos de un solo us"
+    ]
+  ],
+  "citodiagnostico": [
+    [
+      "BOE-A-2023-5368",
+      "title5",
+      "art-18",
+      "Artículo 18. Personal destinado en los institutos."
+    ]
+  ],
+  "citri": [
+    [
+      "BOE-A-2023-4650",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-4",
+      "Artículo 4. Prospecciones y controles sistemáticos."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas ante la presencia de organismos vec"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-10",
+      "Artículo 10. Prohibición de la circulación de vegetales"
     ]
   ]
 };

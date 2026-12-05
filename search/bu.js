@@ -5919,6 +5919,30 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-24",
       "Artículo 24. Reuniones."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-21",
+      "Artículo 21. Competencias."
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title4",
+      "art-23",
+      "Artículo 23. Requisitos de las solicitudes."
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title4",
+      "art-32",
+      "Artículo 32. Otras obligaciones de las asociaciones ins"
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title4",
+      "art-11",
+      "Artículo 11. Funcionamiento del Consejo Rector."
     ]
   ],
   "bulto": [
@@ -8163,6 +8187,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-26",
       "Artículo 26. Prácticas comerciales encubiertas."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-5",
+      "Artículo 5. Personas legitimadas para acceder a la info"
     ]
   ],
   "bursatiles": [
@@ -8675,6 +8705,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-42",
       "Artículo 42. Principios de actuación de los Abogados de"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "buscaran": [
@@ -8731,6 +8767,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-8",
       "Artículo 8. Principios."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-11",
+      "Artículo 11. Acceso al agua y población vulnerable."
     ]
   ],
   "burunduky": [
@@ -8921,6 +8963,24 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-27",
+      "Artículo 27. Mecanismos para reducir el riesgo de fraud"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-5",
+      "Artículo 5. Confirmación oficial y acciones inmediatas."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas ante la presencia de HLB sin presen"
     ]
   ],
   "burgos": [
@@ -9553,6 +9613,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-19",
       "Artículo 19. Dirección de entrega de los envíos postale"
+    ],
+    [
+      "BOE-A-2023-11073",
+      "title2",
+      "art-11",
+      "Artículo 11. Estructura orgánica."
     ]
   ],
   "buscadores": [
@@ -10275,6 +10341,14 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-36",
       "Artículo 36. Comprobación del contenido de los envíos."
+    ]
+  ],
+  "bubalus": [
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ]
 };

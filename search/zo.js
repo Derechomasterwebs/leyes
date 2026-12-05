@@ -2195,6 +2195,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-15",
       "Artículo 15. Regulación de usos que puedan dar lugar a "
+    ],
+    [
+      "BOE-A-2023-5704",
+      "title1",
+      "art-4",
+      "Artículo 4. Contenido de los planes."
     ]
   ],
   "zonificaran": [
@@ -2539,6 +2545,24 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title4",
+      "art-16",
+      "Artículo 16. Autorización de nuevas explotaciones o amp"
     ]
   ],
   "zootecnico": [
@@ -2791,6 +2815,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto, finalidad y régimen jurídico aplica"
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-10",
+      "Artículo 10. Gestión de estiércoles de la explotación."
     ]
   ],
   "zorro": [
@@ -3011,6 +3047,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
     ]
   ],
   "zoosanitario": [
@@ -3415,6 +3463,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-7",
       "Artículo 7. Obligaciones del titular de la explotación "
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-4",
+      "Artículo 4. Responsabilidades en materia de formación, "
     ]
   ],
   "zoonoticos": [

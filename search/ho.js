@@ -193,6 +193,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos para el acceso al espacio contro"
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición y funciones de la Comisión de C"
     ]
   ],
   "horizonte": [
@@ -639,6 +645,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones del Órgano de coordinación del Si"
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-15",
+      "Artículo 15. Ámbitos de inversión."
     ]
   ],
   "homologaciones": [
@@ -2621,6 +2633,54 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-13",
       "Artículo 13. Información al paciente."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title2",
+      "art-9",
+      "Artículo 9. Fabricación de productos por hospitales par"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title3",
+      "art-11",
+      "Artículo 11. Reprocesamiento de productos de un solo us"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title3",
+      "art-12",
+      "Artículo 12. Actividades del fabricante del producto re"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title3",
+      "art-13",
+      "Artículo 13. Actividades de reprocesamiento en hospital"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title3",
+      "art-14",
+      "Artículo 14. Reprocesadores externos."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title3",
+      "art-15",
+      "Artículo 15. Utilización de productos de un solo uso re"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title7",
+      "art-30",
+      "Artículo 30. Investigaciones clínicas realizadas para d"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title7",
+      "art-32",
+      "Artículo 32. Indemnización por daños y perjuicios."
     ]
   ],
   "hora": [
@@ -5129,6 +5189,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-22",
       "Artículo 22. Funciones del Consejo del Sistema Arbitral"
+    ],
+    [
+      "BOE-A-2023-11073",
+      "title2",
+      "art-27",
+      "Artículo 27. Competencias en el ámbito de la Oficina Na"
+    ],
+    [
+      "BOE-A-2023-11073",
+      "title3",
+      "art-31",
+      "Artículo 31. La Estrategia Nacional de Contratación Púb"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
     ]
   ],
   "homogeneo": [
@@ -5335,6 +5413,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-16",
       "Artículo 16. Comité Técnico del sistema de vigilancia."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición y funciones de la Comisión de C"
+    ],
+    [
+      "BOE-A-2023-8456",
+      "title4",
+      "art-12",
+      "Artículo 12. Liquidación definitiva."
     ]
   ],
   "homogeneidad": [
@@ -5997,6 +6087,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-20",
       "Artículo 20. Funciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title4",
+      "art-51",
+      "Artículo 51. Evaluación y gestión del riesgo de las zon"
     ]
   ],
   "hombre": [
@@ -6937,6 +7033,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-5",
       "Artículo 5. Denominación."
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title5",
+      "art-14",
+      "Artículo 14. Obligaciones de los organismos acreditados"
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title6",
+      "art-23",
+      "Artículo 23. Homologación del contrato."
     ]
   ],
   "homologara": [
@@ -7826,6 +7934,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
     ],
     [
       "BOE-A-2024-3787",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2023-4652",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2023-4652",
       "title2",
       "art-4",
       "Artículo 4. Cuantías de las becas y ayudas al estudio d"
@@ -11149,6 +11269,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-61",
       "Artículo 61. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-74",
+      "Artículo 74. Personas intersexuales."
     ]
   ],
   "horario": [
@@ -12839,6 +12965,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-43",
       "Artículo 43. Canal presencial o digital alternativo."
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title3",
+      "art-9",
+      "Artículo 9. Requisitos para las entidades inscribibles."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-9",
+      "Artículo 9. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos para el otorgamiento de la licen"
     ]
   ],
   "hospitalizacion": [
@@ -13751,6 +13895,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-17",
       "Artículo 17. Programa de mantenimiento."
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-15",
+      "Artículo 15. Ámbitos de inversión."
     ]
   ],
   "hospitalizado": [
@@ -14543,6 +14693,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-15",
       "Artículo 15. Organización de los sistemas de vigilancia"
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title7",
+      "art-35",
+      "Artículo 35. Registros Centrales de Personas Colegiadas"
+    ],
+    [
+      "BOE-A-2023-8456",
+      "title4",
+      "art-12",
+      "Artículo 12. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title5",
+      "art-18",
+      "Artículo 18. Controles oficiales y mecanismos de coordi"
     ]
   ],
   "homogeneizar": [
@@ -15169,6 +15343,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-20",
       "Artículo 20. Infracciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-10",
+      "Artículo 10. Promoción del agua de grifo."
     ]
   ],
   "homofobia": [
@@ -15183,6 +15363,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-37",
       "Artículo 37. Principios rectores."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-26",
+      "Artículo 26. Deporte, actividad física y educación depo"
     ]
   ],
   "hogares": [
@@ -17419,6 +17611,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-31",
       "Artículo 31. Condiciones de suministro a distancia de m"
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title7",
+      "art-29",
+      "Artículo 29. Sección segunda: Registro de Reclamaciones"
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title3",
+      "art-19",
+      "Artículo 19. Hoja electrónica registral y asignación de"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title3",
+      "art-11",
+      "Artículo 11. Reprocesamiento de productos de un solo us"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas ante la presencia de organismos vec"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-10",
+      "Artículo 10. Prohibición de la circulación de vegetales"
     ]
   ],
   "hospitales": [
@@ -17979,6 +18201,42 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-10",
       "Artículo 10. Reintroducción en el régimen de comercio d"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title2",
+      "art-9",
+      "Artículo 9. Fabricación de productos por hospitales par"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title3",
+      "art-11",
+      "Artículo 11. Reprocesamiento de productos de un solo us"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title3",
+      "art-12",
+      "Artículo 12. Actividades del fabricante del producto re"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title3",
+      "art-13",
+      "Artículo 13. Actividades de reprocesamiento en hospital"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title3",
+      "art-15",
+      "Artículo 15. Utilización de productos de un solo uso re"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title7",
+      "art-30",
+      "Artículo 30. Investigaciones clínicas realizadas para d"
     ]
   ],
   "horizontal": [
@@ -18815,6 +19073,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-7",
+      "Artículo 7. Apantallamiento."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title2",
+      "art-8",
+      "Artículo 8. Objeto y superficies delimitadoras de las s"
     ]
   ],
   "honorarios": [
@@ -20717,6 +20993,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas urgentes para resolver problemas es"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-33",
+      "Artículo 33. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "hospedaje": [
@@ -21967,6 +22261,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-24",
       "Artículo 24. Gestión de seguridad por los suministrador"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-38",
+      "Artículo 38. Red de distribución."
     ]
   ],
   "honorario": [
@@ -23161,6 +23461,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-17",
+      "Artículo 17. Exenciones."
     ]
   ],
   "how": [
@@ -23441,6 +23747,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-40",
       "Artículo 40. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-7",
+      "Artículo 7. Apantallamiento."
     ]
   ],
   "hormigon": [
@@ -23951,6 +24263,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title17",
       "art-184",
       "Artículo 184."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "hostiles": [
@@ -24423,6 +24741,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-23",
       "Artículo 23. Fondo de Competitividad."
+    ],
+    [
+      "BOE-A-2023-8456",
+      "title4",
+      "art-10",
+      "Artículo 10. Índice de actualización."
     ]
   ],
   "homogeneizado": [
@@ -25815,6 +26139,44 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ]
+  ],
+  "homosexuales": [
+    [
+      "BOE-A-2023-5366",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "homoparentales": [
+    [
+      "BOE-A-2023-5366",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "homosexual": [
+    [
+      "BOE-A-2023-5366",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "hormonales": [
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-58",
+      "Artículo 58. Formación del personal sanitario, investig"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-59",
+      "Artículo 59. Protocolos de actuación en el ámbito de la"
     ]
   ]
 };

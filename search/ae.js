@@ -2087,6 +2087,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title9",
       "articulo-cincuenta-y-cuatro-ter-exenciones-y-excepciones",
       "Artículo cincuenta y cuatro ter. Exenciones y excepcion"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-31",
+      "Artículo 31. Condiciones para la realización de actuaci"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-33",
+      "Artículo 33. Procedimiento y órgano competente en mater"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-35",
+      "Artículo 35. Verificación, vigilancia y salvaguarda del"
     ]
   ],
   "aereas": [
@@ -2707,6 +2725,36 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title5",
       "art-45",
       "Artículo 45. Zonas geográficas de UAS particulares por "
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title2",
+      "art-8",
+      "Artículo 8. Objeto y superficies delimitadoras de las s"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title4",
+      "art-14",
+      "Artículo 14. Servidumbre de limitación de actividades."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-28",
+      "Artículo 28. Informes favorables en casos de excepción."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-29",
+      "Artículo 29. Exenciones relativas al requisito de infor"
     ]
   ],
   "aeronaves": [
@@ -4331,6 +4379,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-37",
       "Artículo 37. Otros medios de transporte."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title6",
+      "art-20",
+      "Artículo 20. Iniciativa para para la aprobación de las "
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-27",
+      "Artículo 27. Informes de planes o instrumentos de orden"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-29",
+      "Artículo 29. Exenciones relativas al requisito de infor"
     ]
   ],
   "aeroportuarios": [
@@ -4633,6 +4699,30 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-26",
+      "Artículo 26. Incorporación de las servidumbres aeronáut"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-31",
+      "Artículo 31. Condiciones para la realización de actuaci"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-35",
+      "Artículo 35. Verificación, vigilancia y salvaguarda del"
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title3",
+      "art-5",
+      "Artículo 5. Objeto y funciones de Enaire, E.P.E."
     ]
   ],
   "aeroportuarias": [
@@ -4995,6 +5085,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-19",
       "Artículo 19. Oferta de Empleo Público, contratos y nomb"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title6",
+      "art-20",
+      "Artículo 20. Iniciativa para para la aprobación de las "
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-31",
+      "Artículo 31. Condiciones para la realización de actuaci"
     ]
   ],
   "aespj": [
@@ -6291,6 +6393,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-27",
+      "Artículo 27. Informes de planes o instrumentos de orden"
     ]
   ],
   "aeronave": [
@@ -7717,6 +7825,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title7",
       "art-62",
       "Artículo 62. Competencias en materia de U-Space."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title4",
+      "art-14",
+      "Artículo 14. Servidumbre de limitación de actividades."
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title3",
+      "art-5",
+      "Artículo 5. Objeto y funciones de Enaire, E.P.E."
     ]
   ],
   "aeronautica": [
@@ -8169,6 +8289,78 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title7",
       "art-60",
       "Artículo 60. Competencias en la aplicación del Reglamen"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-4",
+      "Artículo 4. Interpretación."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title3",
+      "art-11",
+      "Artículo 11. Objeto, zonas y superficies de las servidu"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title3",
+      "art-12",
+      "Artículo 12. Limitaciones de construcción y de alturas."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title3",
+      "art-13",
+      "Artículo 13. Emisiones radioeléctricas."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title4",
+      "art-14",
+      "Artículo 14. Servidumbre de limitación de actividades."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title6",
+      "art-21",
+      "Artículo 21. Aprobación de las servidumbres aeronáutica"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title6",
+      "art-24",
+      "Artículo 24. Instalaciones del Ministerio de Defensa."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-25",
+      "Artículo 25. Eliminación de obstáculos y limitación o p"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-28",
+      "Artículo 28. Informes favorables en casos de excepción."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-29",
+      "Artículo 29. Exenciones relativas al requisito de infor"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-33",
+      "Artículo 33. Procedimiento y órgano competente en mater"
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title3",
+      "art-5",
+      "Artículo 5. Objeto y funciones de Enaire, E.P.E."
     ]
   ],
   "aerodromo": [
@@ -8375,6 +8567,102 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title5",
       "art-47",
       "Artículo 47. Disposiciones comunes sobre procedimiento."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-5",
+      "Artículo 5. Clases de servidumbres aeronáuticas."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-6",
+      "Artículo 6. Datos de referencia para la aplicación de l"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-7",
+      "Artículo 7. Apantallamiento."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title2",
+      "art-8",
+      "Artículo 8. Objeto y superficies delimitadoras de las s"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación de pistas a efectos de servid"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title2",
+      "art-10",
+      "Artículo 10. Limitación de alturas."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title4",
+      "art-14",
+      "Artículo 14. Servidumbre de limitación de actividades."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title6",
+      "art-20",
+      "Artículo 20. Iniciativa para para la aprobación de las "
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-25",
+      "Artículo 25. Eliminación de obstáculos y limitación o p"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-27",
+      "Artículo 27. Informes de planes o instrumentos de orden"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-29",
+      "Artículo 29. Exenciones relativas al requisito de infor"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-31",
+      "Artículo 31. Condiciones para la realización de actuaci"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-34",
+      "Artículo 34. Autorizaciones de obstáculos."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-35",
+      "Artículo 35. Verificación, vigilancia y salvaguarda del"
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title3",
+      "art-5",
+      "Artículo 5. Objeto y funciones de Enaire, E.P.E."
     ]
   ],
   "aerodromos": [
@@ -8701,6 +8989,90 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title5",
       "art-44",
       "Artículo 44. Excepciones en las zonas geográficas de UA"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title2",
+      "art-8",
+      "Artículo 8. Objeto y superficies delimitadoras de las s"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación de pistas a efectos de servid"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title4",
+      "art-14",
+      "Artículo 14. Servidumbre de limitación de actividades."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title6",
+      "art-19",
+      "Artículo 19. Competencias en el procedimiento de aproba"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title6",
+      "art-20",
+      "Artículo 20. Iniciativa para para la aprobación de las "
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title6",
+      "art-24",
+      "Artículo 24. Instalaciones del Ministerio de Defensa."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-27",
+      "Artículo 27. Informes de planes o instrumentos de orden"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-29",
+      "Artículo 29. Exenciones relativas al requisito de infor"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-30",
+      "Artículo 30. Aeródromos e instalaciones militares."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-31",
+      "Artículo 31. Condiciones para la realización de actuaci"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-33",
+      "Artículo 33. Procedimiento y órgano competente en mater"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-35",
+      "Artículo 35. Verificación, vigilancia y salvaguarda del"
     ]
   ],
   "aesa": [
@@ -9119,6 +9491,186 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title5",
       "art-43",
       "Artículo 43. Procedimiento operativo para la coordinaci"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-5",
+      "Artículo 5. Clases de servidumbres aeronáuticas."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-6",
+      "Artículo 6. Datos de referencia para la aplicación de l"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-7",
+      "Artículo 7. Apantallamiento."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title2",
+      "art-8",
+      "Artículo 8. Objeto y superficies delimitadoras de las s"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación de pistas a efectos de servid"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title3",
+      "art-11",
+      "Artículo 11. Objeto, zonas y superficies de las servidu"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title3",
+      "art-12",
+      "Artículo 12. Limitaciones de construcción y de alturas."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title3",
+      "art-13",
+      "Artículo 13. Emisiones radioeléctricas."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title4",
+      "art-14",
+      "Artículo 14. Servidumbre de limitación de actividades."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title5",
+      "art-15",
+      "Artículo 15. Obstáculos de gran altura e instalaciones "
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title5",
+      "art-16",
+      "Artículo 16. Actividades que pueden suponer un foco de "
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title6",
+      "art-19",
+      "Artículo 19. Competencias en el procedimiento de aproba"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title6",
+      "art-20",
+      "Artículo 20. Iniciativa para para la aprobación de las "
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title6",
+      "art-21",
+      "Artículo 21. Aprobación de las servidumbres aeronáutica"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title6",
+      "art-22",
+      "Artículo 22. Trámites de información pública y audienci"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title6",
+      "art-23",
+      "Artículo 23. Difusión de las servidumbres aeronáuticas."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title6",
+      "art-24",
+      "Artículo 24. Instalaciones del Ministerio de Defensa."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-25",
+      "Artículo 25. Eliminación de obstáculos y limitación o p"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-26",
+      "Artículo 26. Incorporación de las servidumbres aeronáut"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-27",
+      "Artículo 27. Informes de planes o instrumentos de orden"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-28",
+      "Artículo 28. Informes favorables en casos de excepción."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-29",
+      "Artículo 29. Exenciones relativas al requisito de infor"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-30",
+      "Artículo 30. Aeródromos e instalaciones militares."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-31",
+      "Artículo 31. Condiciones para la realización de actuaci"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-32",
+      "Artículo 32. Exenciones al requisito de acuerdo previo "
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-34",
+      "Artículo 34. Autorizaciones de obstáculos."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-35",
+      "Artículo 35. Verificación, vigilancia y salvaguarda del"
     ]
   ],
   "aeroespaciales": [
@@ -9139,6 +9691,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-25",
       "Artículo 25. Escala de técnica."
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-15",
+      "Artículo 15. Ámbitos de inversión."
     ]
   ],
   "aerodinamico": [
@@ -9359,6 +9917,42 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-13",
       "Artículo 13. Requisitos y criterios exigibles a las ins"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-5",
+      "Artículo 5. Clases de servidumbres aeronáuticas."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-7",
+      "Artículo 7. Apantallamiento."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title3",
+      "art-11",
+      "Artículo 11. Objeto, zonas y superficies de las servidu"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-27",
+      "Artículo 27. Informes de planes o instrumentos de orden"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-29",
+      "Artículo 29. Exenciones relativas al requisito de infor"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-32",
+      "Artículo 32. Exenciones al requisito de acuerdo previo "
     ]
   ],
   "aeroespacial": [
@@ -9517,6 +10111,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-30",
       "Artículo 30. Obtención de un certificado de instructor,"
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-15",
+      "Artículo 15. Ámbitos de inversión."
     ]
   ],
   "aerotermica": [
@@ -10261,6 +10861,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 21/2003, de 7 de jul"
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title3",
+      "art-5",
+      "Artículo 5. Objeto y funciones de Enaire, E.P.E."
     ]
   ],
   "aede": [
@@ -11357,6 +11963,48 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title5",
       "art-34",
       "Artículo 34. Comunicaciones aeronáuticas."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title2",
+      "art-8",
+      "Artículo 8. Objeto y superficies delimitadoras de las s"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title5",
+      "art-15",
+      "Artículo 15. Obstáculos de gran altura e instalaciones "
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title5",
+      "art-16",
+      "Artículo 16. Actividades que pueden suponer un foco de "
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title6",
+      "art-20",
+      "Artículo 20. Iniciativa para para la aprobación de las "
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-28",
+      "Artículo 28. Informes favorables en casos de excepción."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-34",
+      "Artículo 34. Autorizaciones de obstáculos."
     ]
   ],
   "aeronavegabilidad": [
@@ -11789,6 +12437,54 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones del Órgano de coordinación del Si"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-4",
+      "Artículo 4. Agrupaciones beneficiarias y requisitos de "
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-5",
+      "Artículo 5. Características y requisitos específicos de"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-9",
+      "Artículo 9. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-14",
+      "Artículo 14. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-17",
+      "Artículo 17. Divulgación de resultados."
     ]
   ],
   "aerotransportado": [

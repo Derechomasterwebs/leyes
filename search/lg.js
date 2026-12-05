@@ -211,6 +211,288 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title1",
       "art-5",
       "Artículo 5. Deberes de las personas cooperantes."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-4",
+      "Artículo 4. Deber de protección."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-5",
+      "Artículo 5. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-7",
+      "Artículo 7. Estadísticas y estudios."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-9",
+      "Artículo 9. Consejo de Participación de las Personas LG"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-10",
+      "Artículo 10. Estrategia estatal para la igualdad de tra"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-11",
+      "Artículo 11. Empleo público."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-12",
+      "Artículo 12. Formación del personal al servicio de las "
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-14",
+      "Artículo 14. Igualdad de trato y de oportunidades de la"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-15",
+      "Artículo 15. Igualdad y no discriminación LGTBI en las "
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-16",
+      "Artículo 16. Protección y promoción de la salud de las "
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-18",
+      "Artículo 18. Educación sexual y reproductiva."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-20",
+      "Artículo 20. Diversidad LGTBI en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-21",
+      "Artículo 21. Deberes de las Administraciones educativas"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-22",
+      "Artículo 22. Formación en el ámbito docente y educativo"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-23",
+      "Artículo 23. Material didáctico respetuoso con la diver"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-24",
+      "Artículo 24. Programas de información en el ámbito educ"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-25",
+      "Artículo 25. Medidas en el ámbito de la cultura y el oc"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-26",
+      "Artículo 26. Deporte, actividad física y educación depo"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-27",
+      "Artículo 27. Igualdad de trato y no discriminación en l"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-28",
+      "Artículo 28. Promoción de la adopción de acuerdos de au"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-29",
+      "Artículo 29. Medidas de protección contra el ciberacoso"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-30",
+      "Artículo 30. Protección frente a la discriminación de l"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-31",
+      "Artículo 31. Personas menores de edad en familias LGTBI"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-32",
+      "Artículo 32. Integración familiar y social de personas "
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-33",
+      "Artículo 33. Formación, información, asesoramiento y ap"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-34",
+      "Artículo 34. Instituto de la Juventud O.A."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-36",
+      "Artículo 36. Acción exterior."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-37",
+      "Artículo 37. Familias del personal LGTBI del servicio e"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-38",
+      "Artículo 38. Protección internacional."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-39",
+      "Artículo 39. Igualdad de derechos y oportunidades de la"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-40",
+      "Artículo 40. Cooperación entre administraciones."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-41",
+      "Artículo 41. Visibilización de las personas LGTBI en el"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-42",
+      "Artículo 42. Promoción del turismo LGTBI."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-63",
+      "Artículo 63. Actuación administrativa contra la discrim"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-65",
+      "Artículo 65. Legitimación para la defensa del derecho a"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-67",
+      "Artículo 67. Derecho a la atención y al asesoramiento j"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-69",
+      "Artículo 69. Medidas de protección frente a la violenci"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-70",
+      "Artículo 70. Personas LGTBI menores de edad."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-71",
+      "Artículo 71. Personas LGTBI con discapacidad o en situa"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-72",
+      "Artículo 72. Personas extranjeras LGTBI."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-73",
+      "Artículo 73. Personas mayores LGTBI."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-75",
+      "Artículo 75. Personas LGTBI en situación de sinhogarism"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title5",
+      "art-77",
+      "Artículo 77. Competencia."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title5",
+      "art-79",
+      "Artículo 79. Infracciones."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title5",
+      "art-82",
+      "Artículo 82. Prohibición de ayudas a asociaciones que c"
     ]
   ],
   "lgtbifobia": [
@@ -237,6 +519,42 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title9",
       "art-51",
       "Artículo 51. Subvención extraordinaria para atender a v"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-21",
+      "Artículo 21. Deberes de las Administraciones educativas"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-26",
+      "Artículo 26. Deporte, actividad física y educación depo"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-40",
+      "Artículo 40. Cooperación entre administraciones."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-68",
+      "Artículo 68. Derecho de las víctimas de violencia a la "
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title5",
+      "art-82",
+      "Artículo 82. Prohibición de ayudas a asociaciones que c"
     ]
   ],
   "lgtbifobica": [
@@ -245,6 +563,18 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title1",
       "art-2",
       "Artículo 2. Secretaría de Estado de Igualdad y para la "
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-10",
+      "Artículo 10. Estrategia estatal para la igualdad de tra"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-36",
+      "Artículo 36. Acción exterior."
     ]
   ],
   "lgp": [
@@ -309,6 +639,30 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-electrotecnico-",
       "Artículo primero. Modificación del Reglamento electroté"
+    ]
+  ],
+  "lgbti": [
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-15",
+      "Artículo 15. Igualdad y no discriminación LGTBI en las "
+    ]
+  ],
+  "lgtbifobico": [
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-37",
+      "Artículo 37. Familias del personal LGTBI del servicio e"
+    ]
+  ],
+  "lgtifobia": [
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-62",
+      "Artículo 62. Medidas de protección frente a la discrimi"
     ]
   ]
 };

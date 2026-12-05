@@ -4343,6 +4343,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-21",
       "Artículo 21. Fines del sistema."
+    ],
+    [
+      "BOE-A-2023-6731",
+      "title1",
+      "art-4",
+      "Artículo 4. Ascensos."
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "datos": [
@@ -12817,6 +12829,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-27",
       "Artículo 27. Base de datos de empresarios adheridos al "
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title3",
+      "art-8",
+      "Artículo 8. Solicitudes de alta, baja o modificación de"
     ]
   ],
   "darles": [
@@ -13321,6 +13339,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-26",
       "Artículo 26. Bienes y servicios de carácter medioambien"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-21",
+      "Artículo 21. Modificación de la resolución de otorgamie"
     ]
   ],
   "danando": [
@@ -14149,6 +14173,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-50",
       "Artículo 50. Derechos de defensa."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title5",
+      "art-21",
+      "Artículo 21. Condición de autoridad e identificación."
     ]
   ],
   "dandole": [
@@ -15505,6 +15535,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-30",
       "Artículo 30. Mecanismos para reducir el riesgo de fraud"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-27",
+      "Artículo 27. Mecanismos para reducir el riesgo de fraud"
     ]
   ],
   "danubio": [
@@ -15795,6 +15831,14 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-4",
       "Artículo 4. Mandatos al operador del sistema en relació"
+    ]
+  ],
+  "dama": [
+    [
+      "BOE-A-2023-6731",
+      "title1",
+      "art-2",
+      "Artículo 2. Formación militar y concesión de empleos ev"
     ]
   ]
 };

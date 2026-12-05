@@ -1551,6 +1551,24 @@ window.BOE_SEARCH_SHARDS["ii"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title2",
+      "art-9",
+      "Artículo 9. Fabricación de productos por hospitales par"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title7",
+      "art-31",
+      "Artículo 31. Procedimiento para la autorización de las "
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title8",
+      "art-36",
+      "Artículo 36. Productos implantables, tarjeta de implant"
     ]
   ],
   "iia": [
@@ -1577,6 +1595,18 @@ window.BOE_SEARCH_SHARDS["ii"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title7",
+      "art-31",
+      "Artículo 31. Procedimiento para la autorización de las "
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title8",
+      "art-36",
+      "Artículo 36. Productos implantables, tarjeta de implant"
     ]
   ],
   "iiib": [

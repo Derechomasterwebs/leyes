@@ -2895,6 +2895,24 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-17",
       "Artículo 17. Recursos administrativos y acciones ante l"
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-2",
+      "Artículo 2. Organización y funcionamiento del Registro."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-5",
+      "Artículo 5. Personas legitimadas para acceder a la info"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-27",
+      "Artículo 27. Mecanismos para reducir el riesgo de fraud"
     ]
   ],
   "jefatura": [
@@ -5443,6 +5461,30 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-9",
       "Artículo 9. Estructura orgánica y funcionamiento."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title3",
+      "art-10",
+      "Artículo 10. El consejo de dirección."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title4",
+      "art-13",
+      "Artículo 13. Las áreas."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title4",
+      "art-14",
+      "Artículo 14. Los servicios."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title4",
+      "art-15",
+      "Artículo 15. Las secciones."
     ]
   ],
   "jerez": [

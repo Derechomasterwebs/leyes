@@ -217,6 +217,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-15",
       "Artículo 15. Reformas permitidas."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
     ]
   ],
   "clasificacion": [
@@ -5837,6 +5843,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-60",
       "Artículo 60. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-5",
+      "Artículo 5. Clases de servidumbres aeronáuticas."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title3",
+      "art-11",
+      "Artículo 11. Objeto, zonas y superficies de las servidu"
     ]
   ],
   "clandestino": [
@@ -11805,6 +11823,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-6",
       "Artículo 6. Restricciones al uso de antimicrobianos."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
     ]
   ],
   "clases": [
@@ -13393,6 +13423,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title10",
       "art-43",
       "Artículo 43. Inspecciones y medidas cautelares."
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title3",
+      "art-12",
+      "Artículo 12. Documentación a depositar."
     ]
   ],
   "clandestinamente": [
@@ -14087,6 +14123,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-11",
       "Artículo 11. Inspecciones."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-26",
+      "Artículo 26. Deporte, actividad física y educación depo"
     ]
   ],
   "clara": [
@@ -15557,6 +15599,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-2",
       "Artículo 2. Solicitudes de asignación gratuita de derec"
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title2",
+      "art-5",
+      "Artículo 5. Accesibilidad."
     ]
   ],
   "claramente": [
@@ -17453,6 +17501,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones del Órgano de coordinación del Si"
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-15",
+      "Artículo 15. Ámbitos de inversión."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación de pistas a efectos de servid"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-49",
+      "Artículo 49. Adecuación de documentos a la mención regi"
     ]
   ],
   "clausulado": [
@@ -17715,6 +17781,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-38",
       "Artículo 38. Impulso a la interoperabilidad."
+    ],
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-8",
+      "Artículo 8. Convocatoria, instrucción, resolución y pag"
     ]
   ],
   "clasificaciones": [
@@ -18113,6 +18185,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-11",
       "Artículo 11. Inspecciones."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title4",
+      "art-14",
+      "Artículo 14. Registro de las explotaciones de ganado bo"
     ]
   ],
   "clemencia": [
@@ -18687,6 +18771,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-21",
       "Artículo 21. Dirección General del Servicio Exterior."
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title5",
+      "art-26",
+      "Artículo 26. Tratamiento de los datos personales y conf"
+    ],
+    [
+      "BOE-A-2023-10051",
+      "title1",
+      "art-3",
+      "Artículo 3. Supuestos bajo los que se pueden conceder e"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title4",
+      "art-16",
+      "Artículo 16. Autorización de nuevas explotaciones o amp"
     ]
   ],
   "clasificado": [
@@ -20371,6 +20473,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-43",
       "Artículo 43. Canal presencial o digital alternativo."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-44",
+      "Artículo 44. Procedimiento para la rectificación regist"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-52",
+      "Artículo 52. Estrategia estatal para la inclusión socia"
     ]
   ],
   "clinicos": [
@@ -21105,6 +21219,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-18",
       "Artículo 18. Archivo."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title7",
+      "art-30",
+      "Artículo 30. Investigaciones clínicas realizadas para d"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title7",
+      "art-32",
+      "Artículo 32. Indemnización por daños y perjuicios."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title4",
+      "art-14",
+      "Artículo 14. Los servicios."
     ]
   ],
   "climatizacion": [
@@ -21811,6 +21943,42 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-19",
       "Artículo 19. Auditoría."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title6",
+      "art-28",
+      "Artículo 28. Circulación en el mercado de la Unión Euro"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title7",
+      "art-30",
+      "Artículo 30. Investigaciones clínicas realizadas para d"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title7",
+      "art-31",
+      "Artículo 31. Procedimiento para la autorización de las "
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title7",
+      "art-32",
+      "Artículo 32. Indemnización por daños y perjuicios."
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title7",
+      "art-34",
+      "Artículo 34. Investigaciones clínicas realizadas con pr"
     ]
   ],
   "cliches": [
@@ -23139,6 +23307,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-11",
       "Artículo 11. Dirección General de Coordinación del Merc"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-29",
+      "Artículo 29. Penalizaciones en los regímenes en favor d"
     ]
   ],
   "clientela": [
@@ -24305,6 +24479,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-10",
       "Artículo 10. Plazos de la autorización de producción y "
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title2",
+      "art-3",
+      "Artículo 3. Objetivos del SIEX."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
     ]
   ],
   "climaticamente": [
@@ -24925,6 +25111,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-4",
       "Artículo 4. Tipos de buceo."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title6",
+      "art-69",
+      "Artículo 69. Tipos de análisis y frecuencia de los cont"
     ]
   ],
   "clasifiquen": [
@@ -25023,6 +25215,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "articulo-veintiuno-promocion-profesional",
       "Artículo veintiuno. Promoción profesional."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "clasifique": [
@@ -25401,6 +25599,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-8",
       "Art. 8. Prácticas obligatorias."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-32",
+      "Artículo 32. Toma de captación."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-36",
+      "Artículo 36. Tratamiento de potabilización."
     ]
   ],
   "clones": [
@@ -26569,6 +26779,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-5",
       "Artículo 5. Fluidos secundarios."
+    ],
+    [
+      "BOE-A-2023-10051",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-10051",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "clinicamente": [
@@ -27039,6 +27261,22 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-4",
       "Artículo 4. Aplicación de la CNAE-2025 en los registros"
+    ]
+  ],
+  "clorito": [
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-32",
+      "Artículo 32. Toma de captación."
+    ]
+  ],
+  "clorato": [
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-32",
+      "Artículo 32. Toma de captación."
     ]
   ]
 };

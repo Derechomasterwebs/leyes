@@ -216,5 +216,13 @@ window.BOE_SEARCH_SHARDS["41"] = {
       "art-8",
       "Artículo 8. Financiación y cuantía de las subvenciones."
     ]
+  ],
+  "412d": [
+    [
+      "BOE-A-2023-6081",
+      "title1",
+      "art-9",
+      "Artículo 9. Distribución territorial de las subvencione"
+    ]
   ]
 };

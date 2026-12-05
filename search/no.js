@@ -9009,6 +9009,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligaciones de la persona titular del cent"
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title4",
+      "art-16",
+      "Artículo 16. La Dirección General."
     ]
   ],
   "notificara": [
@@ -11565,6 +11571,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-del-dominio-pub",
       "Artículo primero. Modificación del Reglamento del Domin"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title4",
+      "art-60",
+      "Artículo 60. Plan Sanitario del Agua en las zonas de ab"
     ]
   ],
   "normativas": [
@@ -13199,6 +13211,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-27",
       "Artículo 27. Administraciones públicas."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-23",
+      "Artículo 23. Actuaciones generales ante incidencias."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-24",
+      "Artículo 24. Incidencias tipo AB."
     ]
   ],
   "notificado": [
@@ -19515,6 +19539,42 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-82",
       "Artículo 82. Procedimiento de inscripción de cesiones, "
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-3",
+      "Artículo 3. Tratamiento de la información almacenada."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-4",
+      "Artículo 4. Datos que deben ser facilitados al Registro"
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title2",
+      "art-5",
+      "Artículo 5. Declaración de las inversiones extranjeras "
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-12",
+      "Artículo 12. Autorización notarial de inversiones sujet"
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title5",
+      "art-23",
+      "Artículo 23. Seguimiento."
     ]
   ],
   "notario": [
@@ -22155,6 +22215,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title12",
       "art-272",
       "Artículo 272."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-3",
+      "Artículo 3. Tratamiento de la información almacenada."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-5",
+      "Artículo 5. Personas legitimadas para acceder a la info"
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title5",
+      "art-23",
+      "Artículo 23. Seguimiento."
     ]
   ],
   "notarial": [
@@ -23661,6 +23739,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-49",
       "Artículo 49. Oposición para el ingreso en el Cuerpo de "
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-10",
+      "Artículo 10. Formalización de determinados actos y cont"
     ]
   ],
   "notificar": [
@@ -28207,6 +28291,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-7",
       "Artículo 7. Arrastre de cuota de emisiones en el period"
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title5",
+      "art-23",
+      "Artículo 23. Resolución: Plazo y notificación."
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title3",
+      "art-7",
+      "Artículo 7. Reglas comunes a los procedimientos de inic"
     ]
   ],
   "normalizada": [
@@ -32661,6 +32757,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-41",
       "Artículo 41. Registro de tratamientos con medicamentos "
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-31",
+      "Artículo 31. Zonas de captación."
     ]
   ],
   "nombraran": [
@@ -32909,6 +33011,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-13",
       "Artículo 13. Composición del Patronato."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-16",
+      "Artículo 16. Composición."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-14",
+      "Artículo 14. Instrucción del procedimiento."
     ]
   ],
   "nominativas": [
@@ -35457,6 +35571,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-2",
       "Artículo 2. Objeto y fines."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-3",
+      "Artículo 3. Tratamiento de la información almacenada."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-4",
+      "Artículo 4. Datos que deben ser facilitados al Registro"
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title2",
+      "art-5",
+      "Artículo 5. Declaración de las inversiones extranjeras "
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-12",
+      "Artículo 12. Autorización notarial de inversiones sujet"
     ]
   ],
   "nombrarle": [
@@ -35611,6 +35749,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title12",
       "art-263",
       "Artículo 263."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-3",
+      "Artículo 3. Tratamiento de la información almacenada."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-5",
+      "Artículo 5. Personas legitimadas para acceder a la info"
     ]
   ],
   "nombren": [
@@ -39021,6 +39171,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-6",
       "Artículo 6. Actuaciones a realizar para dar cumplimient"
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-20",
+      "Artículo 20. Régimen de autorización previa a las adqui"
+    ],
+    [
+      "BOE-A-2023-7416",
+      "title8",
+      "art-35",
+      "Artículo 35. Sistema de vigilancia."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-42",
+      "Artículo 42. Certificaciones."
     ]
   ],
   "normalizados": [
@@ -39599,6 +39767,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-32",
       "Artículo 32. Presentación de solicitudes de arbitraje."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-4",
+      "Artículo 4. Datos que deben ser facilitados al Registro"
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title2",
+      "art-4",
+      "Artículo 4. Relación con el Instituto Nacional de Toxic"
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title3",
+      "art-11",
+      "Artículo 11. La coordinación de institutos."
     ]
   ],
   "normalizadas": [
@@ -40619,6 +40811,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-15",
       "Artículo 15. Documentación técnica de diseño y dimensio"
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-15",
+      "Artículo 15. Convocatorias y sesiones."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-18",
+      "Artículo 18. Funcionamiento."
     ]
   ],
   "notificados": [
@@ -41673,6 +41877,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-15",
       "Artículo 15. Análisis de riesgo y registro y análisis d"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-4",
+      "Artículo 4. Responsabilidades y competencias."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title5",
+      "art-63",
+      "Artículo 63. Transparencia y acceso a la información."
     ]
   ],
   "norte": [
@@ -42879,6 +43095,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-7",
       "Artículo 7. Actividades del Instituto Nacional de Estad"
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title3",
+      "art-16",
+      "Artículo 16. Tipos de asientos."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title5",
+      "art-21",
+      "Artículo 21. Condición de autoridad e identificación."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-6",
+      "Artículo 6. Calificación sanitaria de las muestras de a"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-27",
+      "Artículo 27. Incidencias tipo C, tipo E, tipo F y tipo "
     ]
   ],
   "nominativo": [
@@ -44959,6 +45199,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-4",
       "Artículo 4. Comisión tripartita del Mecanismo RED secto"
+    ],
+    [
+      "BOE-A-2023-4653",
+      "title3",
+      "art-11",
+      "Artículo 11. De las Direcciones Territoriales de Ceuta "
     ]
   ],
   "noticias": [
@@ -45353,6 +45599,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición del Órgano de coordinación del "
+    ],
+    [
+      "BOE-A-2023-4653",
+      "title4",
+      "art-17",
+      "Artículo 17. El Consejo de Participación."
+    ],
+    [
+      "BOE-A-2023-4653",
+      "title4",
+      "art-18",
+      "Artículo 18. Comisiones Ejecutivas Territoriales."
     ]
   ],
   "nombrada": [
@@ -46051,6 +46309,42 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-7",
       "Artículo 7. La Dirección."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-4",
+      "Artículo 4. Datos que deben ser facilitados al Registro"
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title2",
+      "art-7",
+      "Artículo 7. De la persona titular del registro central."
+    ],
+    [
+      "BOE-A-2023-6731",
+      "title1",
+      "art-2",
+      "Artículo 2. Formación militar y concesión de empleos ev"
+    ],
+    [
+      "BOE-A-2023-4653",
+      "title3",
+      "art-10",
+      "Artículo 10. De la Gerencia del Centro Nacional de Dosi"
+    ],
+    [
+      "BOE-A-2023-4653",
+      "title3",
+      "art-14",
+      "Artículo 14. De las Gerencias de Atención Sanitaria de "
+    ],
+    [
+      "BOE-A-2023-4653",
+      "title4",
+      "art-18",
+      "Artículo 18. Comisiones Ejecutivas Territoriales."
     ]
   ],
   "nombrarlos": [
@@ -46601,6 +46895,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-11",
       "Artículo 11. Inclusión, variación o exclusión de oficio"
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title6",
+      "art-15",
+      "Artículo 15. Criterios para el establecimiento del núme"
     ]
   ],
   "nomenclator": [
@@ -46995,6 +47295,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-35",
       "Artículo 35. Admisión e inadmisión de las solicitudes d"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title5",
+      "art-63",
+      "Artículo 63. Transparencia y acceso a la información."
     ]
   ],
   "notificarla": [
@@ -47087,6 +47393,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-62",
       "Artículo 62. Examen de las oposiciones."
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-14",
+      "Artículo 14. Cuestiones generales."
     ]
   ],
   "nocivos": [
@@ -47461,6 +47773,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4653",
+      "title3",
+      "art-9",
+      "Artículo 9. Del Centro Nacional de Dosimetría del INGES"
     ]
   ],
   "notifica": [
@@ -49409,6 +49727,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-68",
       "Artículo 68. Causas de suspensión y revocación."
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de los agentes implicados."
     ]
   ],
   "nociva": [
@@ -49641,6 +49965,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title34",
       "art-577",
       "Artículo 577."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title4",
+      "art-55",
+      "Artículo 55. Control adecuado de las aguas en las zonas"
     ]
   ],
   "novedad": [
@@ -49845,6 +50175,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-2-2",
       "Artículo 2. Tramitación de las solicitudes de autorizac"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "normalizar": [
@@ -49877,6 +50213,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-22",
       "Artículo 22. Características del Libro de Registro de S"
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title4",
+      "art-13",
+      "Artículo 13. Las áreas."
     ]
   ],
   "notificarselo": [
@@ -50457,6 +50799,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Aprobación de las estrategias marinas de se"
+    ],
+    [
+      "BOE-A-2023-5704",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-5704",
+      "title1",
+      "art-3",
+      "Artículo 3. Aprobación de los planes de ordenación del "
+    ],
+    [
+      "BOE-A-2023-5704",
+      "title1",
+      "art-4",
+      "Artículo 4. Contenido de los planes."
     ]
   ],
   "novilleros": [
@@ -50907,6 +51267,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-93",
       "Artículo 93. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
     ]
   ],
   "nodriza": [

@@ -5159,6 +5159,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-2",
       "Artículo 2. Personalidad jurídica."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-10",
+      "Artículo 10. Formalización de determinados actos y cont"
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title3",
+      "art-13",
+      "Artículo 13. Requisitos de las solicitudes en supuestos"
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica y adscripción."
     ]
   ],
   "creditos": [
@@ -8355,6 +8373,84 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-15",
       "Artículo 15. Derivados cárnicos no sometidos a tratamie"
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-que-desarrolla-las-",
+      "Artículo único. Aprobación del Reglamento que desarroll"
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title3",
+      "art-3",
+      "Artículo 3. Inscripción en el Registro de Operadores de"
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title3",
+      "art-4",
+      "Artículo 4. Número de operador registrado."
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title3",
+      "art-5",
+      "Artículo 5. Modificación de los datos del Registro de O"
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title3",
+      "art-6",
+      "Artículo 6. Baja del Registro de Operadores de Tabaco C"
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title4",
+      "art-7",
+      "Artículo 7. Obligaciones contables."
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title4",
+      "art-8",
+      "Artículo 8. Documentos de circulación del tabaco crudo."
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title4",
+      "art-9",
+      "Artículo 9. Régimen de comunicaciones de información."
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title5",
+      "art-11",
+      "Artículo 11. Diligencias."
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title5",
+      "art-12",
+      "Artículo 12. Destrucción del tabaco crudo aprehendido."
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title5",
+      "art-15",
+      "Artículo 15. Destino de los bienes, medios e instrument"
     ]
   ],
   "cruzados": [
@@ -8815,6 +8911,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-19",
       "Artículo 19. Normas de circulación."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-5",
+      "Artículo 5. Personas legitimadas para acceder a la info"
     ]
   ],
   "cruces": [
@@ -9123,6 +9225,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-39",
       "Artículo 39. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title3",
+      "art-38",
+      "Artículo 38. Red de distribución."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cria": [
@@ -10321,6 +10441,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-11",
       "Artículo 11. Inspecciones."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title6",
+      "art-65",
+      "Artículo 65. Criterios de calidad para el agua de consu"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title6",
+      "art-71",
+      "Artículo 71. Exenciones en el ámbito de la empresa alim"
     ]
   ],
   "criticos": [
@@ -13253,6 +13385,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-14",
       "Artículo 14. Separación de actividades."
+    ],
+    [
+      "BOE-A-2023-5704",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "crearse": [
@@ -13825,6 +13963,42 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Sede."
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title7",
+      "art-39",
+      "Artículo 39. Colaboración del Registro Estatal de Asoci"
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title3",
+      "art-11",
+      "Artículo 11. La coordinación de institutos."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title4",
+      "art-13",
+      "Artículo 13. Las áreas."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title4",
+      "art-15",
+      "Artículo 15. Las secciones."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title4",
+      "art-16",
+      "Artículo 16. Las unidades."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title4",
+      "art-17",
+      "Artículo 17. Las unidades de valoración forense integra"
     ]
   ],
   "creen": [
@@ -14301,6 +14475,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-43",
       "Artículo 43. Procedimiento operativo para la coordinaci"
+    ],
+    [
+      "BOE-A-2023-11073",
+      "title2",
+      "art-27",
+      "Artículo 27. Competencias en el ámbito de la Oficina Na"
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title4",
+      "art-14",
+      "Artículo 14. Los servicios."
     ]
   ],
   "cree": [
@@ -15349,6 +15535,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-2",
       "Artículo 2. Colegios de Protésicos Dentales."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title2",
+      "art-2",
+      "Artículo 2. Organización del Registro."
     ]
   ],
   "criminal": [
@@ -17165,6 +17357,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-44",
       "Artículo 44. Excepciones en las zonas geográficas de UA"
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-5",
+      "Artículo 5. Personas legitimadas para acceder a la info"
     ]
   ],
   "crecimiento": [
@@ -18713,6 +18911,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title8",
       "art-41",
       "Artículo 41. Centro de Operaciones de Seguridad 5G de r"
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-15",
+      "Artículo 15. Ámbitos de inversión."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones sobre ubicación y separación sa"
     ]
   ],
   "criados": [
@@ -20777,6 +20987,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-27",
       "Artículo 27. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title4",
+      "art-14",
+      "Artículo 14. Los servicios."
     ]
   ],
   "credenciales": [
@@ -21291,6 +21507,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-22",
       "Artículo 22. Información a las administraciones pública"
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title3",
+      "art-4",
+      "Artículo 4. Número de operador registrado."
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title4",
+      "art-8",
+      "Artículo 8. Documentos de circulación del tabaco crudo."
     ]
   ],
   "creciente": [
@@ -21875,6 +22103,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-35",
       "Artículo 35. El Delegado de Seguridad de la infraestruc"
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-17",
+      "Artículo 17. Exenciones."
     ]
   ],
   "crecidas": [
@@ -22543,6 +22777,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-58",
       "Artículo 58. Devolución."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-22",
+      "Artículo 22. Flexibilidades respecto al retraso en las "
     ]
   ],
   "crucetas": [
@@ -23199,6 +23439,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-3",
       "Artículo 3. Ventanilla única."
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title6",
+      "art-22",
+      "Artículo 22. Acuerdos de cooperación y fusión entre org"
     ]
   ],
   "creativa": [
@@ -24161,6 +24407,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-34",
       "Artículo 34. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
     ]
   ],
   "criadores": [
@@ -25011,6 +25263,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-26",
       "Artículo 26. Planes de fomento de reutilización del agu"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-5",
+      "Artículo 5. Características y requisitos específicos de"
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-21",
+      "Artículo 21. Modificación de la resolución de otorgamie"
+    ],
+    [
+      "BOE-A-2023-628",
+      "title2",
+      "art-29",
+      "Artículo 29. Segunda declaración de situación de excepc"
     ]
   ],
   "creador": [
@@ -25099,6 +25369,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-13",
       "Artículo 13. Terminales de pasajeros."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "creativos": [
@@ -25187,6 +25463,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "crowdfunding": [
@@ -26071,6 +26353,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligaciones de los propietarios o criadore"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones de ganad"
     ]
   ],
   "crecida": [
@@ -26613,6 +26901,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "criarlos": [
@@ -26883,6 +27177,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-5",
       "Artículo 5. Acceso a las Oficinas."
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-5",
+      "Artículo 5. Señalética informativa de los parques nacio"
     ]
   ],
   "cronometrador": [
@@ -27201,6 +27501,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title2",
+      "art-4",
+      "Artículo 4. Integración e interoperabilidad de datos y "
     ]
   ],
   "crt": [
@@ -27217,6 +27523,28 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "criminologos": [
+    [
+      "BOE-A-2023-5368",
+      "title7",
+      "art-29",
+      "Artículo 29. Colaboración con las universidades y otras"
+    ]
+  ],
+  "cromotropicas": [
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas ante la presencia de HLB sin presen"
+    ],
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas ante la presencia de HLB y de los o"
     ]
   ]
 };

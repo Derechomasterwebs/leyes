@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2023-6731 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2023-6731"] = {
+  "idBoe": "BOE-A-2023-6731",
+  "titulo": "Real Decreto 173/2023, de 14 de marzo, por el que se regula la formación y carrera militar de Su Alteza Real la Princesa de Asturias, doña Leonor de Borbón y Ortiz.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20230314",
+  "fechaPublicacion": "20230315",
+  "fechaVigencia": "20230316",
+  "fechaActualizacionBoe": "20251220T163939Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2023/03/14/173",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2023-6731/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Formación militar y concesión de empleos eventuales.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2023-6731/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Finalización de la formación militar.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2023-6731/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Ascensos.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2023-6731/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Enseñanza de perfeccionamiento y altos estudios de la defensa nacional.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2023-6731/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Historial militar.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2023-6731/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

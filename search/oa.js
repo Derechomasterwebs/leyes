@@ -63,6 +63,18 @@ window.BOE_SEARCH_SHARDS["oa"] = {
       "title2",
       "art-14",
       "Artículo 14. Características y descripción de salvocond"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title1",
+      "art-4",
+      "Artículo 4. Interpretación."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-35",
+      "Artículo 35. Verificación, vigilancia y salvaguarda del"
     ]
   ],
   "oamr": [

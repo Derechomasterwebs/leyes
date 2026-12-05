@@ -213,6 +213,12 @@ window.BOE_SEARCH_SHARDS["eb"] = {
       "title5",
       "art-119",
       "Artículo 119. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2023-1380",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de la revisión y actualización d"
     ]
   ],
   "ebu": [

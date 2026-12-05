@@ -8179,6 +8179,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title7",
       "art-87",
       "Artículo 87. Subvenciones a las Entidades Locales por s"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title7",
+      "art-31",
+      "Artículo 31. Condiciones para la realización de actuaci"
     ]
   ],
   "urbanos": [
@@ -11179,6 +11185,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-7",
       "Artículo 7. Ventanilla Única Digital de Arrendamientos."
+    ],
+    [
+      "BOE-A-2023-628",
+      "title5",
+      "art-63",
+      "Artículo 63. Transparencia y acceso a la información."
     ]
   ],
   "urbanizaciones": [

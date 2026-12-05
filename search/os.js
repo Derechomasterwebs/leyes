@@ -4079,6 +4079,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-8",
+      "Artículo 8. Protección de datos personales."
     ]
   ],
   "ostenta": [
@@ -5451,6 +5457,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title6",
       "art-34",
       "Artículo 34. Atribuciones de las personas que ostentan "
+    ],
+    [
+      "BOE-A-2023-11073",
+      "title2",
+      "art-10",
+      "Artículo 10. Composición."
+    ],
+    [
+      "BOE-A-2022-23054",
+      "title2",
+      "art-5",
+      "Artículo 5. Accesibilidad."
     ]
   ],
   "ostentando": [
@@ -5925,6 +5943,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title6",
       "art-94",
       "Artículo 94. Candidaturas."
+    ],
+    [
+      "BOE-A-2023-16159",
+      "title1",
+      "art-5",
+      "Artículo 5. Personas legitimadas para acceder a la info"
     ]
   ],
   "oscilara": [
@@ -6065,6 +6089,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-4",
       "Artículo 4. Tipos de aceitunas según el color."
+    ],
+    [
+      "BOE-A-2023-9415",
+      "title1",
+      "art-4",
+      "Artículo 4. Manual de identidad corporativa de la Red d"
     ]
   ],
   "ostentarse": [
@@ -6667,6 +6697,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de bienestar animal de las explo"
     ]
   ],
   "oseo": [

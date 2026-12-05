@@ -1785,6 +1785,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title12",
       "art-266",
       "Artículo 266."
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title3",
+      "art-8",
+      "Artículo 8. La dirección del instituto."
     ]
   ],
   "oidos": [
@@ -2477,6 +2483,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title2",
       "art-7",
       "Artículo 7. Derecho a ser oídas."
+    ],
+    [
+      "BOE-A-2023-11073",
+      "title2",
+      "art-14",
+      "Artículo 14. Nombramiento y cese."
     ]
   ],
   "oidas": [
@@ -3211,6 +3223,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2023-4652",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
     ]
   ],
   "oicvm": [
@@ -3263,6 +3281,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title10",
       "art-332",
       "Artículo 332. Oficina Independiente de Regulación y Sup"
+    ],
+    [
+      "BOE-A-2023-11073",
+      "title2",
+      "art-14",
+      "Artículo 14. Nombramiento y cese."
     ]
   ],
   "oira": [

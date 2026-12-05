@@ -1397,6 +1397,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2023-9045",
+      "title5",
+      "art-13",
+      "Artículo 13. Régimen general y régimen intensivo."
     ]
   ],
   "duelo": [
@@ -5235,6 +5241,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-28",
       "Artículo 28. Condiciones de venta a distancia de medica"
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title4",
+      "art-11",
+      "Artículo 11. Régimen común de las autorizaciones."
     ]
   ],
   "duren": [
@@ -7055,6 +7067,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-44",
       "Artículo 44. Actas de Inspección."
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title3",
+      "art-49",
+      "Artículo 49. Adecuación de documentos a la mención regi"
     ]
   ],
   "duodecimo": [
@@ -7177,6 +7195,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-duodecimo",
       "Artículo duodécimo."
+    ],
+    [
+      "BOE-A-2023-6732",
+      "title3",
+      "art-4",
+      "Artículo 4. Número de operador registrado."
     ]
   ],
   "duraran": [
@@ -9357,6 +9381,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-13-bis",
       "Artículo 13 bis. Remisión del expediente a la Intervenc"
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-45",
+      "Artículo 45. Reducciones adicionales de la ayuda en la "
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-46",
+      "Artículo 46. Reducciones de la ayuda adicionales en la "
     ]
   ],
   "duraderos": [
@@ -9607,6 +9643,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title7",
       "art-75",
       "Artículo 75. Competencias sobre la Cuenca del Duero y l"
+    ],
+    [
+      "BOE-A-2023-1380",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de la revisión y actualización d"
     ]
   ],
   "dunares": [
@@ -10145,6 +10187,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre infraestructuras, equipam"
     ]
   ],
   "dudara": [

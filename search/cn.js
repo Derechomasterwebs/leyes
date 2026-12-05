@@ -1315,6 +1315,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title2",
       "art-24",
       "Artículo 24. Disolución del Consorcio BSC-CNS y entrada"
+    ],
+    [
+      "BOE-A-2023-6084",
+      "title3",
+      "art-5",
+      "Artículo 5. Objeto y funciones de Enaire, E.P.E."
     ]
   ],
   "cne": [
@@ -2117,6 +2123,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title11",
       "art-109",
       "Artículo 109. Relaciones con otras Administraciones Púb"
+    ],
+    [
+      "BOE-A-2023-15549",
+      "title5",
+      "art-21",
+      "Artículo 21. Junta de Inversiones Exteriores."
     ]
   ],
   "cnpa": [

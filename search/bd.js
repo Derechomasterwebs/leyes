@@ -115,6 +115,18 @@ window.BOE_SEARCH_SHARDS["bd"] = {
       "title1",
       "art-9",
       "Artículo 9. Presentación de solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-12",
+      "Artículo 12. Presentación de solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-15",
+      "Artículo 15. Resolución."
     ]
   ],
   "bda": [
@@ -137,6 +149,12 @@ window.BOE_SEARCH_SHARDS["bd"] = {
       "title1",
       "art-9",
       "Artículo 9. Presentación de solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-12",
+      "Artículo 12. Presentación de solicitudes de ayuda."
     ]
   ],
   "bdgp": [

@@ -183,6 +183,12 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title6",
       "art-141",
       "Artículo 141. Salud, sanidad y farmacia."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "sta": [
@@ -797,6 +803,14 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title2",
       "art-4",
       "Artículo 4. Mandatos al operador del sistema en relació"
+    ]
+  ],
+  "stricto": [
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

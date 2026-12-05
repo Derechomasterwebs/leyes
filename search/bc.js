@@ -121,6 +121,12 @@ window.BOE_SEARCH_SHARDS["bc"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-35",
+      "Artículo 35. Penalización derivada del incumplimiento d"
     ]
   ],
   "bcam8": [

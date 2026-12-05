@@ -5939,6 +5939,24 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General de Derechos de la Infanci"
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios generales de actuación."
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title2",
+      "art-4",
+      "Artículo 4. Acuerdos bilaterales de carácter administra"
+    ],
+    [
+      "BOE-A-2023-15553",
+      "title6",
+      "art-18",
+      "Artículo 18. Requisitos generales para la acreditación."
     ]
   ],
   "nivelacion": [
@@ -6683,6 +6701,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title7",
       "art-37",
       "Artículo 37. Prescripción y uso de medicamentos en el e"
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title3",
+      "art-9",
+      "Artículo 9. Requisitos para las entidades inscribibles."
     ]
   ],
   "nie": [
@@ -8057,6 +8081,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-12",
       "Artículo 12. Productos fertilizantes nitrogenados."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones sobre ubicación y separación sa"
     ]
   ],
   "nieve": [
@@ -8823,6 +8853,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-17",
       "Artículo 17. Agua de riego."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-10",
+      "Artículo 10. Gestión de estiércoles de la explotación."
+    ],
+    [
+      "BOE-A-2022-23053",
+      "title2",
+      "art-11",
+      "Artículo 11. Reducción de emisiones en la explotación."
     ]
   ],
   "niif": [
@@ -9055,6 +9097,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title4",
+      "art-14",
+      "Artículo 14. Servidumbre de limitación de actividades."
     ]
   ],
   "nitritos": [
@@ -9397,6 +9445,14 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-10",
       "Artículo 10. Mecanismos de información a la Comisión Eu"
+    ]
+  ],
+  "ninfas": [
+    [
+      "BOE-A-2023-4650",
+      "title2",
+      "art-4",
+      "Artículo 4. Prospecciones y controles sistemáticos."
     ]
   ]
 };

@@ -11473,6 +11473,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title8",
       "art-43",
       "Artículo 43. Resolución de los expedientes disciplinari"
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-15",
+      "Artículo 15. Convocatorias y sesiones."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title4",
+      "art-18",
+      "Artículo 18. Funcionamiento."
     ]
   ],
   "voten": [
@@ -14403,6 +14415,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2023-4652",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "voluntariedad": [
@@ -15757,6 +15775,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-11",
       "Artículo 11. Investigación clínica."
+    ],
+    [
+      "BOE-A-2023-16215",
+      "title2",
+      "art-1",
+      "Artículo 1. Definición y objeto del Registro."
     ]
   ],
   "volante": [
@@ -18419,6 +18443,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-29",
       "Artículo 29. Comité de Gestión del Fondo RED de Flexibi"
+    ],
+    [
+      "BOE-A-2023-11073",
+      "title2",
+      "art-11",
+      "Artículo 11. Estructura orgánica."
+    ],
+    [
+      "BOE-A-2023-11073",
+      "title2",
+      "art-14",
+      "Artículo 14. Nombramiento y cese."
+    ],
+    [
+      "BOE-A-2023-11073",
+      "title2",
+      "art-16",
+      "Artículo 16. Régimen de suplencia."
+    ],
+    [
+      "BOE-A-2023-11073",
+      "title2",
+      "art-30",
+      "Artículo 30. Composición y funcionamiento."
     ]
   ],
   "voluminosos": [
@@ -18897,6 +18945,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title7",
       "art-36",
       "Artículo 36. Sistemas de emisión de la receta veterinar"
+    ],
+    [
+      "BOE-A-2023-14051",
+      "title3",
+      "art-13",
+      "Artículo 13. Publicidad y forma de acceso a la informac"
     ]
   ],
   "volantillas": [
@@ -19417,6 +19471,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-13",
       "Artículo 13. Aplicación del régimen de servidumbres aer"
+    ],
+    [
+      "BOE-A-2023-13092",
+      "title4",
+      "art-14",
+      "Artículo 14. Servidumbre de limitación de actividades."
     ]
   ],
   "votase": [
@@ -19519,6 +19579,14 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-39",
       "Artículo 39. Zonas geográficas de UAS generales por raz"
+    ]
+  ],
+  "volitiva": [
+    [
+      "BOE-A-2023-5366",
+      "title4",
+      "art-71",
+      "Artículo 71. Personas LGTBI con discapacidad o en situa"
     ]
   ]
 };

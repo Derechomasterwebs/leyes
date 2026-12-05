@@ -2377,6 +2377,18 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title6",
       "art-11",
       "Artículo 11. Inspecciones."
+    ],
+    [
+      "BOE-A-2023-7056",
+      "title1",
+      "articulo-sexto-modificacion-del-reglamento-sobre-condiciones",
+      "Artículo sexto. Modificación del Reglamento sobre condi"
+    ],
+    [
+      "BOE-A-2023-7056",
+      "title1",
+      "articulo-septimo-modificacion-del-reglamento-sobre-condicion",
+      "Artículo séptimo. Modificación del Reglamento sobre con"
     ]
   ],
   "italianos": [

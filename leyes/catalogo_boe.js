@@ -1,7 +1,7 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-05T08:35:40.640837+00:00",
-  "totalNormas": 1280,
+  "actualizado": "2026-12-05T09:05:09.161252+00:00",
+  "totalNormas": 1330,
   "meta": {},
   "normas": {
     "BOE-A-2014-318": {
@@ -175302,6 +175302,4974 @@ window.BOE_CATALOGO = {
           "slug": "art-25",
           "titulo": "Artículo 25. Gestión financiera y administración del Fondo RED de Flexibilidad y Estabilización del Empleo, F.C.P.J.",
           "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-16159": {
+      "idBoe": "BOE-A-2023-16159",
+      "titulo": "Real Decreto 609/2023, de 11 de julio, por el que se crea el Registro Central de Titularidades Reales y se aprueba su Reglamento.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230711",
+      "fechaPublicacion": "20230712",
+      "fechaActualizacionBoe": "20251220T164012Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230919",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/07/11/609",
+      "indiceScript": "leyes/BOE-A-2023-16159/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-creacion-del-registro-central-de-titularidade",
+          "titulo": "Artículo único. Creación del Registro Central de Titularidades Reales y aprobación de su reglamento.",
+          "nota": "Ref. BOE-A-2023-16159 (vigencia 2023-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y finalidad.",
+          "nota": "Ref. BOE-A-2023-16159 (vigencia 2023-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Organización y funcionamiento del Registro.",
+          "nota": "Ref. BOE-A-2023-16159 (vigencia 2023-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Tratamiento de la información almacenada.",
+          "nota": "Ref. BOE-A-2023-16159 (vigencia 2023-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Datos que deben ser facilitados al Registro Central de Titularidades reales.",
+          "nota": "Ref. BOE-A-2023-16159 (vigencia 2023-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Personas legitimadas para acceder a la información del Registro Central de Titularidades Reales.",
+          "nota": "Ref. BOE-A-2023-16159 (vigencia 2023-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Forma de acceso a la información contenida en el Registro.",
+          "nota": "Ref. BOE-A-2023-16159 (vigencia 2023-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Interconexión con la plataforma central europea.",
+          "nota": "Ref. BOE-A-2023-16159 (vigencia 2023-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Protección de datos personales.",
+          "nota": "Ref. BOE-A-2023-16159 (vigencia 2023-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Tratamiento de la información.",
+          "nota": "Ref. BOE-A-2023-16159 (vigencia 2023-09-19)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-16215": {
+      "idBoe": "BOE-A-2023-16215",
+      "titulo": "Real Decreto 611/2023, de 11 de julio, por el que se aprueba el Reglamento del Registro de la Propiedad Intelectual.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230711",
+      "fechaPublicacion": "20230713",
+      "fechaActualizacionBoe": "20251220T164012Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230714",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/07/11/611",
+      "indiceScript": "leyes/BOE-A-2023-16215/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 32,
+      "totalBloques": 7,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 32,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento-del-registro-de-la-",
+          "titulo": "Artículo único. Aprobación del Reglamento del Registro de la Propiedad Intelectual.",
+          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Definición y objeto del Registro.",
+          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Organización del Registro.",
+          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios rectores.",
+          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Funciones de los registros territoriales.",
+          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Funciones del registro central.",
+          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Composición y funciones de la Comisión de Coordinación de los Registros.",
+          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. De la persona titular del registro central.",
+          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Del soporte y la conservación de los asientos registrales.",
+          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Requisitos, forma y lugar de presentación de las solicitudes.",
+          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Formalización de determinados actos y contratos.",
+          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Legitimación para solicitar las inscripciones.",
+          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Requisitos comunes de las solicitudes de inscripción.",
+          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Requisitos de las solicitudes en supuestos especiales.",
+          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Requisitos específicos de la solicitud para la identificación y descripción de las obras, actuaciones o producciones objeto de propiedad intelectual.",
+          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Registro competente para practicar la inscripción.",
+          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Legitimación para solicitar anotaciones preventivas.",
+          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Procedimiento y plazos de caducidad.",
+          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Admisión de la solicitud.",
+          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Subsanación de defectos.",
+          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Solicitudes incompatibles.",
+          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Calificación.",
+          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Tracto sucesivo.",
+          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Resolución: Plazo y notificación.",
+          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Vías de impugnación.",
+          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-15549": {
+      "idBoe": "BOE-A-2023-15549",
+      "titulo": "Real Decreto 571/2023, de 4 de julio, sobre inversiones exteriores.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230704",
+      "fechaPublicacion": "20230705",
+      "fechaActualizacionBoe": "20251220T164011Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230901",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/07/04/571",
+      "indiceScript": "leyes/BOE-A-2023-15549/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 26,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 26,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Sujetos de la inversión extranjera en España.",
+          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Objeto de las inversiones extranjeras en España.",
+          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Declaración de las inversiones extranjeras en España al Registro de Inversiones.",
+          "nota": "Redactado el apartado 1 conforme a la corrección de errores publicada en BOE núm. 18, de 20 de enero de 2024. Ref. BOE-A-2024-1049",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Sujetos de inversiones españolas en el exterior.",
+          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Objeto de las inversiones españolas en el exterior.",
+          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Declaración de las inversiones españolas en el exterior al Registro de Inversiones.",
+          "nota": "Redactado el apartado 1 conforme a la corrección de errores publicada en BOE núm. 18, de 20 de enero de 2024. Ref. BOE-A-2024-1049",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Consulta voluntaria.",
+          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Sujetos de la inversión extranjera sometida a autorización.",
+          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Régimen común de las autorizaciones.",
+          "nota": "Redactados los apartados 1 y 2 conforme a la corrección de errores publicada en BOE núm. 18, de 20 de enero de 2024. Ref. BOE-A-2024-1049",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Autorización notarial de inversiones sujetas a autorización previa.",
+          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Régimen de autorización previa de inversiones exteriores por acuerdo del Consejo de Ministros.",
+          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Cuestiones generales.",
+          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Ámbitos de inversión.",
+          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Características del inversor.",
+          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Exenciones.",
+          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Régimen de autorización previa para inversiones exteriores en España en actividades directamente relacionadas con la Defensa Nacional.",
+          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Régimen de autorización previa para inversiones exteriores en España en actividades directamente relacionadas con armas, cartuchería, artículos pirotécnicos y explosivos de uso civil u otro material de uso por los Cuerpos y Fuerzas de Seguridad del Estado.",
+          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Régimen de autorización previa a las adquisiciones de inmuebles de destino diplomático de Estados no miembros de la Unión Europea.",
+          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Junta de Inversiones Exteriores.",
+          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Informe anual.",
+          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Seguimiento.",
+          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Cambio de domicilio social y traslado de residencia.",
+          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Incumplimiento de las obligaciones establecidas.",
+          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-15553": {
+      "idBoe": "BOE-A-2023-15553",
+      "titulo": "Real Decreto 573/2023, de 4 de julio, por el que se aprueba el Reglamento de Adopción internacional.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230704",
+      "fechaPublicacion": "20230705",
+      "fechaActualizacionBoe": "20251220T164011Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230706",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/07/04/573",
+      "indiceScript": "leyes/BOE-A-2023-15553/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 30,
+      "totalBloques": 7,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 30,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento-de-adopcion-interna",
+          "titulo": "Artículo único. Aprobación del Reglamento de Adopción internacional.",
+          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito subjetivo de aplicación.",
+          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios generales de actuación.",
+          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Acuerdos bilaterales de carácter administrativo en materia de adopción internacional.",
+          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Procedimiento para el inicio de la tramitación de expedientes de adopción con un determinado país.",
+          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Procedimiento de suspensión de la tramitación de expedientes de adopción con un determinado país.",
+          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Reglas comunes a los procedimientos de inicio y de suspensión de la tramitación de expedientes de adopción con un determinado país.",
+          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Criterios para el establecimiento del número máximo de expedientes que se tramitarán anualmente en cada país de origen.",
+          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Procedimiento para el establecimiento del número máximo de expedientes que se tramitarán anualmente en cada país de origen.",
+          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Distribución del número máximo de expedientes a tramitar entre las entidades públicas y los organismos acreditados.",
+          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Ámbito de actuación.",
+          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Funciones en España de los organismos acreditados para la intermediación en adopción internacional.",
+          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Funciones en los países de origen de los organismos acreditados para la intermediación en adopción internacional.",
+          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Obligaciones de los organismos acreditados.",
+          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Criterios para el establecimiento del número máximo de organismos susceptibles de acreditación.",
+          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Procedimiento para el establecimiento del número de organismos susceptibles de acreditación en nuevos países de origen.",
+          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Traspaso de expedientes entre organismos acreditados.",
+          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Requisitos generales para la acreditación.",
+          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Procedimiento de acreditación.",
+          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Resolución de acreditación.",
+          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Retirada y suspensión temporal de la acreditación.",
+          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Acuerdos de cooperación y fusión entre organismos acreditados.",
+          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Homologación del contrato.",
+          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Contenido del modelo del contrato.",
+          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-14685": {
+      "idBoe": "BOE-A-2023-14685",
+      "titulo": "Real Decreto 531/2023, de 20 de junio, por el que se aprueban los Estatutos del Consejo General de Colegios de Ópticos-Optometristas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230620",
+      "fechaPublicacion": "20230621",
+      "fechaActualizacionBoe": "20251220T164009Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230711",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/06/20/531",
+      "indiceScript": "leyes/BOE-A-2023-14685/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 37,
+      "totalBloques": 7,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 37,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-de-los-estatutos-del-consejo-gener",
+          "titulo": "Artículo único. Aprobación de los Estatutos del Consejo General de Colegios de Ópticos-Optometristas.",
+          "nota": "Ref. BOE-A-2023-14685 (vigencia 2023-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2023-14685 (vigencia 2023-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza y personalidad del Consejo General.",
+          "nota": "Ref. BOE-A-2023-14685 (vigencia 2023-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Fines esenciales.",
+          "nota": "Ref. BOE-A-2023-14685 (vigencia 2023-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Relaciones con la Administración General del Estado.",
+          "nota": "Ref. BOE-A-2023-14685 (vigencia 2023-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Domicilio.",
+          "nota": "Ref. BOE-A-2023-14685 (vigencia 2023-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Funciones.",
+          "nota": "Ref. BOE-A-2023-14685 (vigencia 2023-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Ordenación.",
+          "nota": "Ref. BOE-A-2023-14685 (vigencia 2023-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Representación.",
+          "nota": "Ref. BOE-A-2023-14685 (vigencia 2023-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Coordinación.",
+          "nota": "Ref. BOE-A-2023-14685 (vigencia 2023-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Organización.",
+          "nota": "Ref. BOE-A-2023-14685 (vigencia 2023-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Funciones generales.",
+          "nota": "Ref. BOE-A-2023-14685 (vigencia 2023-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Organización básica.",
+          "nota": "Ref. BOE-A-2023-14685 (vigencia 2023-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Composición.",
+          "nota": "Ref. BOE-A-2023-14685 (vigencia 2023-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Competencias.",
+          "nota": "Ref. BOE-A-2023-14685 (vigencia 2023-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Convocatorias y sesiones.",
+          "nota": "Ref. BOE-A-2023-14685 (vigencia 2023-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Composición.",
+          "nota": "Ref. BOE-A-2023-14685 (vigencia 2023-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Competencias.",
+          "nota": "Ref. BOE-A-2023-14685 (vigencia 2023-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Funcionamiento.",
+          "nota": "Ref. BOE-A-2023-14685 (vigencia 2023-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Composición y competencias.",
+          "nota": "Ref. BOE-A-2023-14685 (vigencia 2023-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Funcionamiento.",
+          "nota": "Ref. BOE-A-2023-14685 (vigencia 2023-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Competencias.",
+          "nota": "Ref. BOE-A-2023-14685 (vigencia 2023-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Elección de la Presidencia.",
+          "nota": "Ref. BOE-A-2023-14685 (vigencia 2023-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Las Vicepresidencias.",
+          "nota": "Ref. BOE-A-2023-14685 (vigencia 2023-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Secretaría General.",
+          "nota": "Ref. BOE-A-2023-14685 (vigencia 2023-07-11)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-14051": {
+      "idBoe": "BOE-A-2023-14051",
+      "titulo": "Real Decreto 448/2023, de 13 de junio, por el que se aprueba el Reglamento del Registro Estatal de Asociaciones de Consumidores y Usuarios.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230613",
+      "fechaPublicacion": "20230614",
+      "fechaActualizacionBoe": "20251220T164008Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230615",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/06/13/448",
+      "indiceScript": "leyes/BOE-A-2023-14051/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 40,
+      "totalBloques": 7,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 40,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento",
+          "titulo": "Artículo único. Aprobación del Reglamento.",
+          "nota": "Ref. BOE-A-2023-14051 (vigencia 2023-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2023-14051 (vigencia 2023-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de cobertura del Registro Estatal de Asociaciones de Consumidores y Usuarios.",
+          "nota": "Ref. BOE-A-2023-14051 (vigencia 2023-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Naturaleza y dependencia orgánica.",
+          "nota": "Ref. BOE-A-2023-14051 (vigencia 2023-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios de actuación.",
+          "nota": "Ref. BOE-A-2023-14051 (vigencia 2023-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Eficacia de la inscripción en el Registro.",
+          "nota": "Ref. BOE-A-2023-14051 (vigencia 2023-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Gestión por medios electrónicos.",
+          "nota": "Ref. BOE-A-2023-14051 (vigencia 2023-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Encargado del Registro.",
+          "nota": "Ref. BOE-A-2023-14051 (vigencia 2023-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Funciones del Registro.",
+          "nota": "Ref. BOE-A-2023-14051 (vigencia 2023-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Requisitos para las entidades inscribibles.",
+          "nota": "Ref. BOE-A-2023-14051 (vigencia 2023-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Socios individuales de pleno derecho.",
+          "nota": "Ref. BOE-A-2023-14051 (vigencia 2023-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Actos y datos inscribibles.",
+          "nota": "Ref. BOE-A-2023-14051 (vigencia 2023-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Documentación a depositar.",
+          "nota": "Ref. BOE-A-2023-14051 (vigencia 2023-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Publicidad y forma de acceso a la información depositada.",
+          "nota": "Ref. BOE-A-2023-14051 (vigencia 2023-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Certificaciones.",
+          "nota": "Ref. BOE-A-2023-14051 (vigencia 2023-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Publicidad del listado de las asociaciones inscritas en el Registro.",
+          "nota": "Ref. BOE-A-2023-14051 (vigencia 2023-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Tipos de asientos.",
+          "nota": "Ref. BOE-A-2023-14051 (vigencia 2023-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Forma de practicar los asientos.",
+          "nota": "Ref. BOE-A-2023-14051 (vigencia 2023-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Rectificación de asientos.",
+          "nota": "Ref. BOE-A-2023-14051 (vigencia 2023-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Hoja electrónica registral y asignación de número de inscripción.",
+          "nota": "Ref. BOE-A-2023-14051 (vigencia 2023-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Archivo de la documentación.",
+          "nota": "Ref. BOE-A-2023-14051 (vigencia 2023-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Efectos de la inscripción y cumplimiento de los requisitos.",
+          "nota": "Ref. BOE-A-2023-14051 (vigencia 2023-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Presentación de solicitudes.",
+          "nota": "Ref. BOE-A-2023-14051 (vigencia 2023-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Requisitos de las solicitudes.",
+          "nota": "Ref. BOE-A-2023-14051 (vigencia 2023-06-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Tramitación del procedimiento.",
+          "nota": "Ref. BOE-A-2023-14051 (vigencia 2023-06-15)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-13092": {
+      "idBoe": "BOE-A-2023-13092",
+      "titulo": "Real Decreto 369/2023, de 16 de mayo, por el que se regulan las servidumbres aeronáuticas de protección de la navegación aérea, y se modifica el Real Decreto 2591/1998, de 4 de diciembre, sobre la ordenación de los aeropuertos de interés general y su zona de servicio, en ejecución de lo dispuesto por el artículo 166 de la Ley 13/1996, de 30 de diciembre, de Medidas Fiscales, Administrativas y del Orden Social.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230516",
+      "fechaPublicacion": "20230602",
+      "fechaActualizacionBoe": "20251220T164004Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230701",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/05/16/369",
+      "indiceScript": "leyes/BOE-A-2023-13092/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 35,
+      "totalBloques": 7,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 35,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2023-13092 (vigencia 2023-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2023-13092 (vigencia 2023-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2023-13092 (vigencia 2023-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Interpretación.",
+          "nota": "Ref. BOE-A-2023-13092 (vigencia 2023-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Clases de servidumbres aeronáuticas.",
+          "nota": "Ref. BOE-A-2023-13092 (vigencia 2023-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Datos de referencia para la aplicación de las servidumbres.",
+          "nota": "Ref. BOE-A-2023-13092 (vigencia 2023-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Apantallamiento.",
+          "nota": "Ref. BOE-A-2023-13092 (vigencia 2023-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Objeto y superficies delimitadoras de las servidumbres de aeródromo.",
+          "nota": "Ref. BOE-A-2023-13092 (vigencia 2023-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Clasificación de pistas a efectos de servidumbres aeronáuticas.",
+          "nota": "Ref. BOE-A-2023-13092 (vigencia 2023-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Limitación de alturas.",
+          "nota": "Ref. BOE-A-2023-13092 (vigencia 2023-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Objeto, zonas y superficies de las servidumbres de instalaciones radioeléctricas aeronáuticas.",
+          "nota": "Ref. BOE-A-2023-13092 (vigencia 2023-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Limitaciones de construcción y de alturas.",
+          "nota": "Ref. BOE-A-2023-13092 (vigencia 2023-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Emisiones radioeléctricas.",
+          "nota": "Ref. BOE-A-2023-13092 (vigencia 2023-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Servidumbre de limitación de actividades.",
+          "nota": "Ref. BOE-A-2023-13092 (vigencia 2023-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Obstáculos de gran altura e instalaciones de baja visibilidad.",
+          "nota": "Ref. BOE-A-2023-13092 (vigencia 2023-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Actividades que pueden suponer un foco de atracción de fauna y poner en riesgo la seguridad de la navegación aérea.",
+          "nota": "Ref. BOE-A-2023-13092 (vigencia 2023-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Derecho de acceso.",
+          "nota": "Ref. BOE-A-2023-13092 (vigencia 2023-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Aprobación de las servidumbres.",
+          "nota": "Se deroga por la disposición derogatoria única.j) de la Ley 8/2025, de 29 de septiembre. Ref. BOE-A-2025-19339",
+          "derogado": true
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Competencias en el procedimiento de aprobación de las servidumbres aeronáuticas.",
+          "nota": "Ref. BOE-A-2023-13092 (vigencia 2023-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Iniciativa para para la aprobación de las servidumbres aeronáuticas civiles.",
+          "nota": "Ref. BOE-A-2023-13092 (vigencia 2023-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Aprobación de las servidumbres aeronáuticas de oficio.",
+          "nota": "Ref. BOE-A-2023-13092 (vigencia 2023-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Trámites de información pública y audiencia.",
+          "nota": "Se deroga el apartado 5 por la disposición derogatoria única.j) de la Ley 8/2025, de 29 de septiembre. Ref. BOE-A-2025-19339",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Difusión de las servidumbres aeronáuticas.",
+          "nota": "Se derogan los apartados 1 y 2 por la disposición derogatoria única.j) de la Ley 8/2025, de 29 de septiembre. Ref. BOE-A-2025-19339",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Instalaciones del Ministerio de Defensa.",
+          "nota": "Ref. BOE-A-2023-13092 (vigencia 2023-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Eliminación de obstáculos y limitación o prohibición de actividades existentes por aprobación de servidumbres.",
+          "nota": "Ref. BOE-A-2023-13092 (vigencia 2023-07-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-12204": {
+      "idBoe": "BOE-A-2023-12204",
+      "titulo": "Ley 13/2023, de 24 de mayo, por la que se modifican la Ley 58/2003, de 17 de diciembre, General Tributaria, en transposición de la Directiva (UE) 2021/514 del Consejo de 22 de marzo de 2021, por la que se modifica la Directiva 2011/16/UE relativa a la cooperación administrativa en el ámbito de la fiscalidad, y otras normas tributarias.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230524",
+      "fechaPublicacion": "20230525",
+      "fechaActualizacionBoe": "20251220T164002Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230526",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2023/05/24/13",
+      "indiceScript": "leyes/BOE-A-2023-12204/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+          "titulo": "Artículo único. Modificación de la Ley 58/2003, de 17 de diciembre, General Tributaria.",
+          "nota": "4. Cuando lo establezca la normativa propia del tributo, el obligado tributario deberá presentar una autoliquidación rectificativa, utilizando el modelo normalizado de autoliquidación que se apruebe conforme a lo previsto en el apartado 3 del artículo 98 de esta Ley, con la finalidad de rectificar, completar o modificar otra autoliquidación presentada con anterioridad.»",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-11641": {
+      "idBoe": "BOE-A-2023-11641",
+      "titulo": "Real Decreto 366/2023, de 16 de mayo, por el que se establecen las bases reguladoras para la concesión de subvenciones a la cooperación para la preparación y ejecución de proyectos de innovación de interés general llevados a cabo por grupos operativos supraautonómicos de la Asociación Europea para la Innovación en materia de productividad y sostenibilidad agrícolas (AEI-Agri).",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230516",
+      "fechaPublicacion": "20230517",
+      "fechaActualizacionBoe": "20251220T164000Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230518",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/05/16/366",
+      "indiceScript": "leyes/BOE-A-2023-11641/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 28,
+      "totalBloques": 1,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 28,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2023-11641 (vigencia 2023-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2023-11641 (vigencia 2023-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2023-11641 (vigencia 2023-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Agrupaciones beneficiarias y requisitos de los solicitantes.",
+          "nota": "Se modifica la letra a) del apartado 6 por la disposición final 9.1 del Real Decreto 780/2023, de 10 de octubre. Ref. BOE-A-2023-20995#df-9",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Características y requisitos específicos del proyecto innovador.",
+          "nota": "Ref. BOE-A-2023-11641 (vigencia 2023-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Representante de la agrupación.",
+          "nota": "Ref. BOE-A-2023-11641 (vigencia 2023-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Coordinador o coordinadora del proyecto.",
+          "nota": "Ref. BOE-A-2023-11641 (vigencia 2023-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Incompatibilidad con otras ayudas.",
+          "nota": "Ref. BOE-A-2023-11641 (vigencia 2023-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Gastos subvencionables.",
+          "nota": "Ref. BOE-A-2023-11641 (vigencia 2023-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Límite máximo, intensidad y financiación de las ayudas.",
+          "nota": "Ref. BOE-A-2023-11641 (vigencia 2023-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Inicio del procedimiento de concesión de ayudas.",
+          "nota": "Ref. BOE-A-2023-11641 (vigencia 2023-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Presentación de solicitudes de ayuda.",
+          "nota": "Se modifica el apartado 6 por la disposición final 9.2 del Real Decreto 780/2023, de 10 de octubre. Ref. BOE-A-2023-20995#df-9",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Subsanación, inadmisión y desistimiento.",
+          "nota": "Ref. BOE-A-2023-11641 (vigencia 2023-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Instrucción del procedimiento.",
+          "nota": "Se modifica el párrafo segundo del apartado 8 por la disposición final 9.3 del Real Decreto 780/2023, de 10 de octubre. Ref. BOE-A-2023-20995#df-9",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Resolución.",
+          "nota": "Ref. BOE-A-2023-11641 (vigencia 2023-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Obligaciones de la agrupación beneficiaria.",
+          "nota": "Ref. BOE-A-2023-11641 (vigencia 2023-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Divulgación de resultados.",
+          "nota": "Ref. BOE-A-2023-11641 (vigencia 2023-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Anticipos de pagos.",
+          "nota": "Ref. BOE-A-2023-11641 (vigencia 2023-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Justificación de los gastos y solicitudes de pago.",
+          "nota": "Ref. BOE-A-2023-11641 (vigencia 2023-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Pago de la ayuda.",
+          "nota": "Ref. BOE-A-2023-11641 (vigencia 2023-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Modificación de la resolución de otorgamiento de la subvención.",
+          "nota": "Ref. BOE-A-2023-11641 (vigencia 2023-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Controles.",
+          "nota": "Ref. BOE-A-2023-11641 (vigencia 2023-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Incumplimiento de las obligaciones del beneficiario.",
+          "nota": "Ref. BOE-A-2023-11641 (vigencia 2023-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Criterios de graduación de posibles incumplimientos.",
+          "nota": "Ref. BOE-A-2023-11641 (vigencia 2023-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Reintegros.",
+          "nota": "Ref. BOE-A-2023-11641 (vigencia 2023-05-18)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-11073": {
+      "idBoe": "BOE-A-2023-11073",
+      "titulo": "Real Decreto 342/2023, de 9 de mayo, por el que se aprueban las normas de organización y funcionamiento de la Oficina Independiente de Regulación y Supervisión de la Contratación.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230509",
+      "fechaPublicacion": "20230510",
+      "fechaActualizacionBoe": "20251220T163959Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230511",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/05/09/342",
+      "indiceScript": "leyes/BOE-A-2023-11073/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 31,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 31,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto, naturaleza y régimen jurídico.",
+          "nota": "Ref. BOE-A-2023-11073 (vigencia 2023-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Objetivos.",
+          "nota": "Ref. BOE-A-2023-11073 (vigencia 2023-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones y facultades de la Oficina.",
+          "nota": "Ref. BOE-A-2023-11073 (vigencia 2023-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ámbito de actuación.",
+          "nota": "Ref. BOE-A-2023-11073 (vigencia 2023-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Planificación y programación.",
+          "nota": "Ref. BOE-A-2023-11073 (vigencia 2023-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Informe anual de actuaciones.",
+          "nota": "Ref. BOE-A-2023-11073 (vigencia 2023-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Transparencia.",
+          "nota": "Ref. BOE-A-2023-11073 (vigencia 2023-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Deber de colaboración en la remisión de información.",
+          "nota": "Ref. BOE-A-2023-11073 (vigencia 2023-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Colaboración institucional.",
+          "nota": "Ref. BOE-A-2023-11073 (vigencia 2023-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Composición.",
+          "nota": "Ref. BOE-A-2023-11073 (vigencia 2023-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Estructura orgánica.",
+          "nota": "Ref. BOE-A-2023-11073 (vigencia 2023-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Incompatibilidades.",
+          "nota": "Ref. BOE-A-2023-11073 (vigencia 2023-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Deber de confidencialidad.",
+          "nota": "Ref. BOE-A-2023-11073 (vigencia 2023-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Nombramiento y cese.",
+          "nota": "Ref. BOE-A-2023-11073 (vigencia 2023-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. La Presidencia.",
+          "nota": "Ref. BOE-A-2023-11073 (vigencia 2023-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Régimen de suplencia.",
+          "nota": "Ref. BOE-A-2023-11073 (vigencia 2023-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Las vocalías.",
+          "nota": "Ref. BOE-A-2023-11073 (vigencia 2023-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Competencias de la División de Regulación de la Contratación Pública.",
+          "nota": "Ref. BOE-A-2023-11073 (vigencia 2023-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Instrucciones.",
+          "nota": "Ref. BOE-A-2023-11073 (vigencia 2023-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Recomendaciones.",
+          "nota": "Ref. BOE-A-2023-11073 (vigencia 2023-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Estudios y guías.",
+          "nota": "Ref. BOE-A-2023-11073 (vigencia 2023-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Competencias de la División de Supervisión de la Contratación Pública.",
+          "nota": "Ref. BOE-A-2023-11073 (vigencia 2023-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Informe trienal de supervisión de la contratación pública.",
+          "nota": "Ref. BOE-A-2023-11073 (vigencia 2023-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Informe anual de supervisión de la contratación pública.",
+          "nota": "Ref. BOE-A-2023-11073 (vigencia 2023-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Informes especiales de supervisión.",
+          "nota": "Ref. BOE-A-2023-11073 (vigencia 2023-05-11)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-10213": {
+      "idBoe": "BOE-A-2023-10213",
+      "titulo": "Ley Orgánica 4/2023, de 27 de abril, para la modificación de la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal, en los delitos contra la libertad sexual, la Ley de Enjuiciamiento Criminal y la Ley Orgánica 5/2000, de 12 de enero, reguladora de la responsabilidad penal de los menores.",
+      "rango": "Ley Orgánica",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230427",
+      "fechaPublicacion": "20230428",
+      "fechaActualizacionBoe": "20251220T163956Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230429",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/lo/2023/04/27/4",
+      "indiceScript": "leyes/BOE-A-2023-10213/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+          "titulo": "Artículo único. Modificación de la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal.",
+          "nota": "«2. Se consideran en todo caso agresión sexual los actos de contenido sexual que se realicen empleando violencia, intimidación o abuso de una situación de superioridad o de vulnerabilidad de la víctima, así como los que se ejecuten sobre personas que se hallen privadas de sentido o de cuya situación mental se abusare y los que se realicen cuando la víctima tenga anulada por cualquier causa su voluntad.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-10051": {
+      "idBoe": "BOE-A-2023-10051",
+      "titulo": "Real Decreto 312/2023, de 25 de abril, por el que se regulan las exenciones al cumplimiento de determinada normativa para sustancias, mezclas o artículos que las contengan, por razones de defensa.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230425",
+      "fechaPublicacion": "20230426",
+      "fechaActualizacionBoe": "20251220T163955Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230427",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/04/25/312",
+      "indiceScript": "leyes/BOE-A-2023-10051/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2023-10051 (vigencia 2023-04-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2023-10051 (vigencia 2023-04-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Supuestos bajo los que se pueden conceder exenciones por razón de defensa.",
+          "nota": "Ref. BOE-A-2023-10051 (vigencia 2023-04-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Obligaciones del fabricante, importador o usuario intermedio de una sustancia.",
+          "nota": "Ref. BOE-A-2023-10051 (vigencia 2023-04-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Autoridad competente y procedimiento para la solicitud de la exención.",
+          "nota": "Ref. BOE-A-2023-10051 (vigencia 2023-04-27)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-9045": {
+      "idBoe": "BOE-A-2023-9045",
+      "titulo": "Real Decreto 278/2023, de 11 de abril, por el que se establece el calendario de implantación del Sistema de Formación Profesional establecido por la Ley Orgánica 3/2022, de 31 de marzo, de ordenación e integración de la Formación Profesional.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230411",
+      "fechaPublicacion": "20230412",
+      "fechaActualizacionBoe": "20251220T163953Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230413",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/04/11/278",
+      "indiceScript": "leyes/BOE-A-2023-9045/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 17,
+      "totalBloques": 8,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 17,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2023-9045 (vigencia 2023-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación del calendario.",
+          "nota": "Ref. BOE-A-2023-9045 (vigencia 2023-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Catálogo Nacional de Estándares de Competencias Profesionales.",
+          "nota": "Ref. BOE-A-2023-9045 (vigencia 2023-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Catálogo Modular de Formación Profesional.",
+          "nota": "Ref. BOE-A-2023-9045 (vigencia 2023-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Catálogo Nacional de Ofertas de Formación Profesional.",
+          "nota": "Ref. BOE-A-2023-9045 (vigencia 2023-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Registro Estatal de Formación Profesional.",
+          "nota": "Ref. BOE-A-2023-9045 (vigencia 2023-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Registro Estatal de Acreditaciones de Competencias Profesionales Adquiridas por Experiencia Laboral o Vías no Formales e Informales.",
+          "nota": "Ref. BOE-A-2023-9045 (vigencia 2023-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Registro General de Centros de Formación Profesional.",
+          "nota": "Ref. BOE-A-2023-9045 (vigencia 2023-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Ofertas formativas de Grados A y de Grados B.",
+          "nota": "Ref. BOE-A-2023-9045 (vigencia 2023-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Oferta de Grados C.",
+          "nota": "Ref. BOE-A-2023-9045 (vigencia 2023-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Oferta de Grados D.",
+          "nota": "Ref. BOE-A-2023-9045 (vigencia 2023-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Oferta de Grados E.",
+          "nota": "Ref. BOE-A-2023-9045 (vigencia 2023-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Régimen general y régimen intensivo.",
+          "nota": "Ref. BOE-A-2023-9045 (vigencia 2023-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Modalidades de oferta.",
+          "nota": "Ref. BOE-A-2023-9045 (vigencia 2023-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Condiciones de impartición de las ofertas.",
+          "nota": "Ref. BOE-A-2023-9045 (vigencia 2023-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Estrategia general de orientación profesional.",
+          "nota": "Ref. BOE-A-2023-9045 (vigencia 2023-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Informe sobre el estado del sistema.",
+          "nota": "Ref. BOE-A-2023-9045 (vigencia 2023-04-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-9415": {
+      "idBoe": "BOE-A-2023-9415",
+      "titulo": "Real Decreto 253/2023, de 4 de abril, por el que se establece la imagen corporativa e identidad gráfica de la Red de Parques Nacionales.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230404",
+      "fechaPublicacion": "20230418",
+      "fechaActualizacionBoe": "20251220T163953Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230508",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/04/04/253",
+      "indiceScript": "leyes/BOE-A-2023-9415/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2023-9415 (vigencia 2023-05-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2023-9415 (vigencia 2023-05-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Elementos básicos de la imagen corporativa e identidad gráfica.",
+          "nota": "Ref. BOE-A-2023-9415 (vigencia 2023-05-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Manual de identidad corporativa de la Red de Parques Nacionales.",
+          "nota": "Ref. BOE-A-2023-9415 (vigencia 2023-05-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Señalética informativa de los parques nacionales.",
+          "nota": "Ref. BOE-A-2023-9415 (vigencia 2023-05-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Vestuario del personal de la Red de Parques Nacionales.",
+          "nota": "Ref. BOE-A-2023-9415 (vigencia 2023-05-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Autorizaciones de uso de los elementos básicos de imagen corporativa e identidad gráfica de la Red de Parques Nacionales.",
+          "nota": "Ref. BOE-A-2023-9415 (vigencia 2023-05-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Procedimiento de autorización de uso de los elementos básicos de imagen corporativa e identidad gráfica de la Red de Parques Nacionales.",
+          "nota": "Ref. BOE-A-2023-9415 (vigencia 2023-05-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Defensa del uso de la imagen corporativa.",
+          "nota": "Ref. BOE-A-2023-9415 (vigencia 2023-05-08)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-8456": {
+      "idBoe": "BOE-A-2023-8456",
+      "titulo": "Ley 10/2023, de 3 de abril, por la que se aprueba la metodología de señalamiento del cupo del País Vasco para el quinquenio 2022-2026.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230403",
+      "fechaPublicacion": "20230404",
+      "fechaActualizacionBoe": "20251220T163946Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230405",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2023/04/03/10",
+      "indiceScript": "leyes/BOE-A-2023-8456/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 18,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 18,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-de-la-metodologia-de-senalamiento-",
+          "titulo": "Artículo único. Aprobación de la metodología de señalamiento del cupo del País Vasco para el quinquenio 2022-2026.",
+          "nota": "Ref. BOE-A-2023-8456 (vigencia 2023-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Régimen jurídico y vigencia de la metodología.",
+          "nota": "Ref. BOE-A-2023-8456 (vigencia 2023-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Sistemática.",
+          "nota": "Ref. BOE-A-2023-8456 (vigencia 2023-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Determinación del cupo del año base.",
+          "nota": "Ref. BOE-A-2023-8456 (vigencia 2023-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Cargas del Estado no asumidas por la Comunidad Autónoma.",
+          "nota": "Ref. BOE-A-2023-8456 (vigencia 2023-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Ajustes.",
+          "nota": "Ref. BOE-A-2023-8456 (vigencia 2023-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Compensaciones.",
+          "nota": "Ref. BOE-A-2023-8456 (vigencia 2023-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Índice de imputación.",
+          "nota": "Ref. BOE-A-2023-8456 (vigencia 2023-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Cupo líquido.",
+          "nota": "Ref. BOE-A-2023-8456 (vigencia 2023-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Método de determinación.",
+          "nota": "Ref. BOE-A-2023-8456 (vigencia 2023-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Índice de actualización.",
+          "nota": "Ref. BOE-A-2023-8456 (vigencia 2023-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Efectos por variación en las competencias asumidas.",
+          "nota": "Ref. BOE-A-2023-8456 (vigencia 2023-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Liquidación definitiva.",
+          "nota": "Ref. BOE-A-2023-8456 (vigencia 2023-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Ingreso del cupo.",
+          "nota": "Ref. BOE-A-2023-8456 (vigencia 2023-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Ajuste por el Impuesto sobre el Valor Añadido.",
+          "nota": "Ref. BOE-A-2023-8456 (vigencia 2023-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Ajuste por los Impuestos Especiales de Fabricación.",
+          "nota": "Ref. BOE-A-2023-8456 (vigencia 2023-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Ajuste por el impuesto especial sobre los envases de plástico no reutilizables.",
+          "nota": "Ref. BOE-A-2023-8456 (vigencia 2023-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Ajuste por el Impuesto sobre los Gases Fluorados de Efecto Invernadero.",
+          "nota": "Ref. BOE-A-2023-8456 (vigencia 2023-04-05)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-8576": {
+      "idBoe": "BOE-A-2023-8576",
+      "titulo": "Real Decreto 249/2023, de 4 de abril, por el que se modifican el Reglamento General de Desarrollo de la Ley 58/2003, de 17 de diciembre, General Tributaria, en materia de revisión en vía administrativa, aprobado por el Real Decreto 520/2005, de 13 de mayo; el Reglamento General de Recaudación, aprobado por el Real Decreto 939/2005, de 29 de julio; el Reglamento General de las actuaciones y los procedimientos de gestión e inspección tributaria y de desarrollo de las normas comunes de los procedimientos de aplicación de los tributos, aprobado por el Real Decreto 1065/2007, de 27 de julio; el Reglamento del Impuesto sobre Sucesiones y Donaciones, aprobado por el Real Decreto 1629/1991, de 8 de noviembre; el Reglamento del Impuesto sobre el Valor Añadido, aprobado por el Real Decreto 1624/1992, de 29 de diciembre; el Reglamento del Impuesto sobre la Renta de las Personas Físicas, aprobado por el Real Decreto 439/2007, de 30 de marzo, y el Reglamento del Impuesto sobre Sociedades, aprobado por el Real Decreto 634/2015, de 10 de julio.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230404",
+      "fechaPublicacion": "20230405",
+      "fechaActualizacionBoe": "20251220T163946Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230425",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/04/04/249",
+      "indiceScript": "leyes/BOE-A-2023-8576/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Modificación del Reglamento general de desarrollo de la Ley 58/2003, de 17 de diciembre, General Tributaria, en materia de revisión en vía administrativa, aprobado por el Real Decreto 520/2005, de 13 de mayo.",
+          "nota": "Si la deuda se encontrara en periodo ejecutivo, la solicitud de suspensión no impedirá la continuación de las actuaciones de la Administración, sin perjuicio de que proceda la anulación de las efectuadas con posterioridad a la fecha de solicitud si la suspensión fuese concedida finalmente.»",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modificación del Reglamento General de Recaudación, aprobado por el Real Decreto 939/2005, de 29 de julio.",
+          "nota": "«1. El obligado al pago que pretenda utilizar el pago en especie como medio para satisfacer deudas a la Administración deberá solicitarlo al órgano de recaudación que tenga atribuida la competencia en la correspondiente norma de organización específica. La solicitud contendrá necesariamente los siguientes datos:",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modificación del Reglamento General de las actuaciones y los procedimientos de gestión e inspección tributaria y de desarrollo de las normas comunes de los procedimientos de aplicación de los tributos, aprobado por Real Decreto 1065/2007, de 27 de julio.",
+          "nota": "La inclusión en dicho Registro, que formará parte del Censo de Empresarios, Profesionales y Retenedores, se realizará previa solicitud del interesado, especificando el tipo de producto al que se refiera, en la forma prevista para la declaración de alta o de modificación de datos censales.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Modificación del Reglamento del Impuesto sobre Sucesiones y Donaciones, aprobado por el Real Decreto 1629/1991, de 8 de noviembre.",
+          "nota": "«4. Los contribuyentes por obligación real que no sean residentes en otro Estado miembro de la Unión Europea estarán obligados a nombrar, antes del fin del plazo de declaración de la adquisición de bienes y derechos en España, una persona física o jurídica con residencia en España para que les represente ante la Administración Tributaria en relación con sus obligaciones por este impuesto.",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Modificación del Reglamento del Impuesto sobre el Valor Añadido, aprobado por el Real Decreto 1624/1992, de 29 de diciembre.",
+          "nota": "d) En el caso de facturas rectificativas se deberán identificar como tales e incluirán la referencia a la factura rectificada o, en su caso, las especificaciones que se modifican.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Modificación del Reglamento del Impuesto sobre la Renta de las Personas Físicas, aprobado por el Real Decreto 439/2007, de 30 de marzo.",
+          "nota": "«2. Sin perjuicio de la posibilidad de aplazamiento o fraccionamiento del pago prevista en el artículo 65 de la Ley 58/2003, de 17 de diciembre, General Tributaria, y desarrollado en los artículos 44 y siguientes del Reglamento General de Recaudación, aprobado por el Real Decreto 939/2005, de 29 de julio, el ingreso del importe resultante de la autoliquidación se podrá fraccionar, sin interés o recargo alguno, en dos partes: la primera, del 60 por ciento de su importe, en el momento de presentar la declaración, y la segunda, del 40 por ciento restante, en el plazo que se determine según lo establecido en el apartado anterior. La falta de ingreso en plazo de la primera fracción determinará el inicio del periodo ejecutivo para el importe total autoliquidado.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Modificación del Reglamento del Impuesto sobre Sociedades, aprobado por el Real Decreto 634/2015, de 10 de julio.",
+          "nota": "«y) Las rentas derivadas del reembolso o transmisión de participaciones o acciones emitidas por las siguientes instituciones de inversión colectiva:",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-7937": {
+      "idBoe": "BOE-A-2023-7937",
+      "titulo": "Real Decreto-ley 3/2023, de 28 de marzo, de prórroga del mecanismo de ajuste de costes de producción para la reducción del precio de la electricidad en el mercado mayorista regulado en el Real Decreto-ley 10/2022, de 13 de mayo.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230328",
+      "fechaPublicacion": "20230329",
+      "fechaActualizacionBoe": "20251220T163944Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230330",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2023/03/28/3",
+      "indiceScript": "leyes/BOE-A-2023-7937/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-presentacion-de-nuevas-coberturas-para-la-exe",
+          "titulo": "Artículo único. Presentación de nuevas coberturas para la exención del pago del coste del ajuste correspondiente al mecanismo regulado en el Real Decreto-ley 10/2022, de 13 de mayo.",
+          "nota": "Ref. BOE-A-2023-7937 (vigencia 2023-03-30)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-7939": {
+      "idBoe": "BOE-A-2023-7939",
+      "titulo": "Real Decreto 205/2023, de 28 de marzo, por el que se establecen medidas relativas a la transición entre planes de estudios, como consecuencia de la aplicación de la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230328",
+      "fechaPublicacion": "20230329",
+      "fechaActualizacionBoe": "20251220T163944Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230330",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/03/28/205",
+      "indiceScript": "leyes/BOE-A-2023-7939/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2023-7939 (vigencia 2023-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2023-7939 (vigencia 2023-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Educación Secundaria Obligatoria.",
+          "nota": "Ref. BOE-A-2023-7939 (vigencia 2023-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Bachillerato.",
+          "nota": "Ref. BOE-A-2023-7939 (vigencia 2023-03-30)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-7940": {
+      "idBoe": "BOE-A-2023-7940",
+      "titulo": "Real Decreto 206/2023, de 28 de marzo, por el que se modifica el Real Decreto 347/2019, de 17 de mayo, por el que se establecen las bases reguladoras para la concesión de subvenciones destinadas a programas plurirregionales de formación dirigidos a los profesionales del medio rural.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230328",
+      "fechaPublicacion": "20230329",
+      "fechaActualizacionBoe": "20251220T163944Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230330",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/03/28/206",
+      "indiceScript": "leyes/BOE-A-2023-7940/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-modificacion-del-real-decreto-347-2019-de-17-",
+          "titulo": "Artículo único. Modificación del Real Decreto 347/2019, de 17 de mayo, por el que se establecen las bases reguladoras para la concesión de subvenciones destinadas a programas plurirregionales de formación dirigidos a los profesionales del medio rural.",
+          "nota": "«Artículo 14. Obligaciones de las entidades beneficiarias y modificación de la resolución.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-7941": {
+      "idBoe": "BOE-A-2023-7941",
+      "titulo": "Real Decreto 209/2023, de 28 de marzo, por el que se establecen la relación de equipos, aparatos y soportes materiales sujetos al pago de la compensación equitativa por copia privada, las cantidades aplicables a cada uno de ellos y la distribución entre las distintas modalidades de reproducción, previstas en el artículo 25 del texto refundido de la Ley de Propiedad Intelectual, aprobado por Real Decreto Legislativo 1/1996, de 12 de abril.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230328",
+      "fechaPublicacion": "20230329",
+      "fechaActualizacionBoe": "20251220T163944Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230701",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/03/28/209",
+      "indiceScript": "leyes/BOE-A-2023-7941/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2023-7941 (vigencia 2023-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2023-7941 (vigencia 2023-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Relación de equipos, aparatos y soportes materiales de reproducción sujetos al pago de la compensación y cantidades aplicables.",
+          "nota": "Ref. BOE-A-2023-7941 (vigencia 2023-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Determinación de la compensación equitativa por copia privada.",
+          "nota": "Ref. BOE-A-2023-7941 (vigencia 2023-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Distribución de las cantidades entre las distintas modalidades de reproducción.",
+          "nota": "Ref. BOE-A-2023-7941 (vigencia 2023-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Revisión del anexo.",
+          "nota": "Ref. BOE-A-2023-7941 (vigencia 2023-07-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-7935": {
+      "idBoe": "BOE-A-2023-7935",
+      "titulo": "Ley Orgánica 3/2023, de 28 de marzo, de modificación de la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal, en materia de maltrato animal.",
+      "rango": "Ley Orgánica",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230328",
+      "fechaPublicacion": "20230329",
+      "fechaActualizacionBoe": "20251220T163943Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230418",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/lo/2023/03/28/3",
+      "indiceScript": "leyes/BOE-A-2023-7935/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+          "titulo": "Artículo único. Modificación de la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal.",
+          "nota": "«De los delitos contra la flora y fauna.»",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-7412": {
+      "idBoe": "BOE-A-2023-7412",
+      "titulo": "Real Decreto 188/2023, de 21 de marzo, por el que se aprueba el formulario del boletín estadístico de rendición de cuentas de la administración concursal.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230321",
+      "fechaPublicacion": "20230322",
+      "fechaActualizacionBoe": "20251220T163942Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230411",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/03/21/188",
+      "indiceScript": "leyes/BOE-A-2023-7412/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Aprobación del formulario del boletín estadístico de rendición de cuentas.",
+          "nota": "Ref. BOE-A-2023-7412 (vigencia 2023-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Presentación y cumplimentación del formulario del boletín estadístico de rendición de cuentas.",
+          "nota": "Ref. BOE-A-2023-7412 (vigencia 2023-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Acceso a los datos del boletín estadístico de rendición de cuentas.",
+          "nota": "Ref. BOE-A-2023-7412 (vigencia 2023-04-11)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-7416": {
+      "idBoe": "BOE-A-2023-7416",
+      "titulo": "Real Decreto 192/2023, de 21 de marzo, por el que se regulan los productos sanitarios.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230321",
+      "fechaPublicacion": "20230322",
+      "fechaActualizacionBoe": "20251220T163942Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230323",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/03/21/192",
+      "indiceScript": "leyes/BOE-A-2023-7416/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 41,
+      "totalBloques": 9,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 41,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2023-7416 (vigencia 2023-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2023-7416 (vigencia 2023-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2023-7416 (vigencia 2023-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Autoridad competente.",
+          "nota": "Ref. BOE-A-2023-7416 (vigencia 2023-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Garantías sanitarias de los productos.",
+          "nota": "Ref. BOE-A-2023-7416 (vigencia 2023-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Cooperación administrativa.",
+          "nota": "Ref. BOE-A-2023-7416 (vigencia 2023-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Licencia previa de funcionamiento de instalaciones.",
+          "nota": "Ref. BOE-A-2023-7416 (vigencia 2023-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Requisitos para el otorgamiento de la licencia previa de funcionamiento.",
+          "nota": "Ref. BOE-A-2023-7416 (vigencia 2023-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Fabricación de productos por hospitales para su uso exclusivo por el propio hospital.",
+          "nota": "Ref. BOE-A-2023-7416 (vigencia 2023-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Fabricación de productos a medida.",
+          "nota": "Ref. BOE-A-2023-7416 (vigencia 2023-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Reprocesamiento de productos de un solo uso.",
+          "nota": "Ref. BOE-A-2023-7416 (vigencia 2023-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Actividades del fabricante del producto reprocesado.",
+          "nota": "Ref. BOE-A-2023-7416 (vigencia 2023-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Actividades de reprocesamiento en hospitales.",
+          "nota": "Ref. BOE-A-2023-7416 (vigencia 2023-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Reprocesadores externos.",
+          "nota": "Ref. BOE-A-2023-7416 (vigencia 2023-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Utilización de productos de un solo uso reprocesados.",
+          "nota": "Ref. BOE-A-2023-7416 (vigencia 2023-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Organismos notificados.",
+          "nota": "Ref. BOE-A-2023-7416 (vigencia 2023-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Obligaciones de los organismos notificados establecidos en España.",
+          "nota": "Ref. BOE-A-2023-7416 (vigencia 2023-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Registro de comercialización.",
+          "nota": "Ref. BOE-A-2023-7416 (vigencia 2023-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Identificación y trazabilidad de los productos.",
+          "nota": "Ref. BOE-A-2023-7416 (vigencia 2023-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Reetiquetado, reembalado y traducciones.",
+          "nota": "Ref. BOE-A-2023-7416 (vigencia 2023-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Registro de Responsables de la puesta en el mercado de productos a medida.",
+          "nota": "Ref. BOE-A-2023-7416 (vigencia 2023-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Información a las comunidades autónomas.",
+          "nota": "Ref. BOE-A-2023-7416 (vigencia 2023-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Obligaciones de los agentes económicos.",
+          "nota": "Ref. BOE-A-2023-7416 (vigencia 2023-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Distribución y venta.",
+          "nota": "Ref. BOE-A-2023-7416 (vigencia 2023-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Actividad de distribución.",
+          "nota": "Ref. BOE-A-2023-7416 (vigencia 2023-03-23)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-7476": {
+      "idBoe": "BOE-A-2023-7476",
+      "titulo": "Real Decreto 197/2023, de 21 de marzo, por el que se aprueba la revisión y actualización del plan de gestión del riesgo de inundación de la parte española de la demarcación hidrográfica del Cantábrico Oriental.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230321",
+      "fechaPublicacion": "20230322",
+      "fechaActualizacionBoe": "20251220T163942Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230323",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/03/21/197",
+      "indiceScript": "leyes/BOE-A-2023-7476/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-de-la-revision-y-actualizacion-del",
+          "titulo": "Artículo único. Aprobación de la revisión y actualización del Plan de gestión del riesgo de inundación de la parte española de la demarcación hidrográfica del Cantábrico Oriental.",
+          "nota": "Ref. BOE-A-2023-7476 (vigencia 2023-03-23)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-7477": {
+      "idBoe": "BOE-A-2023-7477",
+      "titulo": "Real Decreto 198/2023, de 21 de marzo, por el que se aprueba la revisión y actualización del plan de gestión del riesgo de inundación de la demarcación hidrográfica de las Illes Balears.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230321",
+      "fechaPublicacion": "20230322",
+      "fechaActualizacionBoe": "20251220T163942Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230323",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/03/21/198",
+      "indiceScript": "leyes/BOE-A-2023-7477/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-de-la-revision-y-actualizacion-del",
+          "titulo": "Artículo único. Aprobación de la revisión y actualización del Plan de gestión del riesgo de inundación de la demarcación hidrográfica de las Illes Balears.",
+          "nota": "Ref. BOE-A-2023-7477 (vigencia 2023-03-23)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-7056": {
+      "idBoe": "BOE-A-2023-7056",
+      "titulo": "Real Decreto 145/2023, de 28 de febrero, por el que se modifican diversas normas reglamentarias en materia de seguridad industrial para su adaptación al principio de reconocimiento mutuo.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230228",
+      "fechaPublicacion": "20230318",
+      "fechaActualizacionBoe": "20251220T163940Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230701",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/02/28/145",
+      "indiceScript": "leyes/BOE-A-2023-7056/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 8,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 8,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-primero-modificacion-del-reglamento-de-instalacione",
+          "titulo": "Artículo primero. Modificación del Reglamento de Instalaciones Petrolíferas, aprobado por el Real Decreto 2085/1994, de 20 de octubre.",
+          "nota": "Se considerarán conformes con este reglamento los productos comercializados legalmente en otro Estado miembro de la Unión Europea, en Turquía, u originarios de un Estado de la Asociación Europea de Libre Comercio signatario del Acuerdo sobre el Espacio Económico Europeo y comercializados legalmente en él, siempre que garanticen un nivel equivalente al exigido en el presente reglamento en cuanto a su seguridad y al uso al que están destinados. La aplicación de la presente medida está sujeta al Reglamento (UE) n.º 2019/515 del Parlamento Europeo y del Consejo, de 19 de marzo de 2019, relativo al reconocimiento mutuo de mercancías comercializadas legalmente en otro Estado miembro y por el que se deroga el Reglamento (CE) n.º 764/2008.»",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo-modificacion-del-real-decreto-2200-1995-de-",
+          "titulo": "Artículo segundo. Modificación del Real Decreto 2200/1995, de 28 de diciembre, por el que se aprueba el Reglamento de la Infraestructura para la Calidad y la Seguridad Industrial.",
+          "nota": "Se considerarán conformes con la reglamentación nacional de seguridad industrial los productos comercializados legalmente en otro Estado miembro de la Unión Europea, en Turquía, u originarios de un Estado de la Asociación Europea de Libre Comercio signatario del Acuerdo sobre el Espacio Económico Europeo y comercializados legalmente en él, siempre que garanticen un nivel equivalente al exigido en dicha reglamentación en cuanto a su seguridad y al uso al que están destinados. La aplicación de la presente medida está sujeta al Reglamento (UE) n.º 2019/515 del Parlamento Europeo y del Consejo, de 19 de marzo de 2019, relativo al reconocimiento mutuo de mercancías comercializadas legalmente en otro Estado miembro y por el que se deroga el Reglamento (CE) n.º 764/2008.»",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-tercero-modificacion-del-reglamento-electrotecnico-",
+          "titulo": "Artículo tercero.Modificación del Reglamento electrotécnico para baja tensión, aprobado por el Real Decreto 842/2002, de 2 de agosto.",
+          "nota": "Sin perjuicio de lo indicado en el artículo 6, se considerarán conformes con este reglamento los productos comercializados legalmente en otro Estado miembro de la Unión Europea, en Turquía, u originarios de un Estado de la Asociación Europea de Libre Comercio signatario del Acuerdo sobre el Espacio Económico Europeo y comercializados legalmente en él, siempre que garanticen un nivel equivalente al exigido en el presente reglamento en cuanto a su seguridad y al uso al que están destinados. La aplicación de la presente medida está sujeta al Reglamento (UE) n.º 2019/515 del Parlamento Europeo y del Consejo, de 19 de marzo de 2019, relativo al reconocimiento mutuo de mercancías comercializadas legalmente en otro Estado miembro y por el que se deroga el Reglamento (CE) n.º 764/2008.»",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-cuarto-modificacion-del-reglamento-de-seguridad-con",
+          "titulo": "Artículo cuarto. Modificación del Reglamento de seguridad contra incendios en los establecimientos industriales, aprobado por el Real Decreto 2267/2004, de 3 de diciembre.",
+          "nota": "«2. Se considerarán conformes con este reglamento los productos comercializados legalmente en otro Estado miembro de la Unión Europea, en Turquía, u originarios de un Estado de la Asociación Europea de Libre Comercio signatario del Acuerdo sobre el Espacio Económico Europeo y comercializados legalmente en él, siempre que garanticen un nivel equivalente al exigido en el presente reglamento en cuanto a su seguridad y al uso al que están destinados. La aplicación de la presente medida está sujeta al Reglamento (UE) n.º 2019/515 del Parlamento Europeo y del Consejo, de 19 de marzo de 2019, relativo al reconocimiento mutuo de mercancías comercializadas legalmente en otro Estado miembro y por el que se deroga el Reglamento (CE) n.º 764/2008.",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-quinto-modificacion-del-reglamento-tecnico-de-distr",
+          "titulo": "Artículo quinto. Modificación del Reglamento técnico de distribución y utilización de combustibles gaseosos, aprobado por el Real Decreto 919/2006, de 28 de julio, por el que se aprueba el Reglamento técnico de distribución y utilización de combustibles gaseosos y sus instrucciones técnicas complementarias ICG 01 a 11.",
+          "nota": "Sin perjuicio de lo indicado en el artículo 4, se considerarán conformes con este reglamento los productos comercializados legalmente en otro Estado miembro de la Unión Europea, en Turquía, u originarios de un Estado de la Asociación Europea de Libre Comercio signatario del Acuerdo sobre el Espacio Económico Europeo y comercializados legalmente en él, siempre que garanticen un nivel equivalente al exigido en el presente reglamento en cuanto a su seguridad y al uso al que están destinados. La aplicación de la presente medida está sujeta al Reglamento (UE) n.º 2019/515 del Parlamento Europeo y del Consejo, de 19 de marzo de 2019, relativo al reconocimiento mutuo de mercancías comercializadas legalmente en otro Estado miembro y por el que se deroga el Reglamento (CE) n.º 764/2008.»",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-sexto-modificacion-del-reglamento-sobre-condiciones",
+          "titulo": "Artículo sexto. Modificación del Reglamento sobre condiciones técnicas y garantías de seguridad en líneas eléctricas de alta tensión, aprobado por el Real Decreto 223/2008, de 15 de febrero, por el que se aprueban el Reglamento sobre condiciones técnicas y garantías de seguridad en líneas eléctricas de alta tensión y sus instrucciones técnicas complementarias ITC-LAT 01 a 09.",
+          "nota": "Sin perjuicio de lo indicado en el artículo 12, se considerarán conformes con este reglamento los productos comercializados legalmente en otro Estado miembro de la Unión Europea, en Turquía, u originarios de un Estado de la Asociación Europea de Libre Comercio signatario del Acuerdo sobre el Espacio Económico Europeo y comercializados legalmente en él, siempre que garanticen un nivel equivalente al exigido en el presente reglamento en cuanto a su seguridad y al uso al que están destinados. La aplicación de la presente medida está sujeta al Reglamento (UE) n.º 2019/515 del Parlamento Europeo y del Consejo, de 19 de marzo de 2019, relativo al reconocimiento mutuo de mercancías comercializadas legalmente en otro Estado miembro y por el que se deroga el Reglamento (CE) n.º 764/2008.»",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-septimo-modificacion-del-reglamento-sobre-condicion",
+          "titulo": "Artículo séptimo. Modificación del Reglamento sobre condiciones técnicas y garantías de seguridad en instalaciones eléctricas de alta tensión, aprobado por el Real Decreto 337/2014, de 9 de mayo, por el que se aprueban el Reglamento sobre condiciones técnicas y garantías de seguridad en instalaciones eléctricas de alta tensión y sus Instrucciones Técnicas Complementarias ITC-RAT 01 a 23.",
+          "nota": "Sin perjuicio de lo indicado en el artículo 11, se considerarán conformes con este reglamento los productos comercializados legalmente en otro Estado miembro de la Unión Europea, en Turquía, u originarios de un Estado de la Asociación Europea de Libre Comercio signatario del Acuerdo sobre el Espacio Económico Europeo y comercializados legalmente en él, siempre que garanticen un nivel equivalente al exigido en el presente reglamento en cuanto a su seguridad y al uso al que están destinados. La aplicación de la presente medida está sujeta al Reglamento (UE) n.º 2019/515 del Parlamento Europeo y del Consejo, de 19 de marzo de 2019, relativo al reconocimiento mutuo de mercancías comercializadas legalmente en otro Estado miembro y por el que se deroga el Reglamento (CE) n.º 764/2008.»",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-octavo-modificacion-del-reglamento-de-instalaciones",
+          "titulo": "Artículo octavo. Modificación del Reglamento de instalaciones de protección contra incendios, aprobado por el Real Decreto 513/2017, de 22 de mayo.",
+          "nota": "Se considerarán conformes con este reglamento los productos comercializados legalmente en otro Estado miembro de la Unión Europea, en Turquía, u originarios de un Estado de la Asociación Europea de Libre Comercio signatario del Acuerdo sobre el Espacio Económico Europeo y comercializados legalmente en él, siempre que garanticen un nivel equivalente al exigido en el presente reglamento en cuanto a su seguridad y al uso al que están destinados. La aplicación de la presente medida está sujeta al Reglamento (UE) n.º 2019/515 del Parlamento Europeo y del Consejo, de 19 de marzo de 2019, relativo al reconocimiento mutuo de mercancías comercializadas legalmente en otro Estado miembro y por el que se deroga el Reglamento (CE) n.º 764/2008.»",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-6081": {
+      "idBoe": "BOE-A-2023-6081",
+      "titulo": "Real Decreto 157/2023, de 7 de marzo, por el que se establecen las bases reguladoras para la concesión directa de subvenciones para la repoblación de las explotaciones en caso de vaciado sanitario en ovino y caprino por medidas de emergencia ante viruela ovina y caprina.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230307",
+      "fechaPublicacion": "20230308",
+      "fechaActualizacionBoe": "20251220T163939Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230309",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/03/07/157",
+      "indiceScript": "leyes/BOE-A-2023-6081/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 14,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 14,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2023-6081 (vigencia 2023-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2023-6081 (vigencia 2023-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Beneficiarios.",
+          "nota": "Ref. BOE-A-2023-6081 (vigencia 2023-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Actividad subvencionable.",
+          "nota": "Ref. BOE-A-2023-6081 (vigencia 2023-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Presentación de solicitudes.",
+          "nota": "Se modifican los apartados h) e i) por la disposición final 8.1 del Real Decreto 780/2023, de 10 de octubre. Ref. BOE-A-2023-20995#df-8",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Cuantía de las subvenciones.",
+          "nota": "Ref. BOE-A-2023-6081 (vigencia 2023-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Procedimiento.",
+          "nota": "Ref. BOE-A-2023-6081 (vigencia 2023-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Convocatoria, instrucción, resolución y pago.",
+          "nota": "Ref. BOE-A-2023-6081 (vigencia 2023-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Distribución territorial de las subvenciones.",
+          "nota": "Ref. BOE-A-2023-6081 (vigencia 2023-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Compatibilidad y acumulación de las subvenciones.",
+          "nota": "Ref. BOE-A-2023-6081 (vigencia 2023-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Deber de información.",
+          "nota": "Ref. BOE-A-2023-6081 (vigencia 2023-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Justificación del cumplimiento.",
+          "nota": "Ref. BOE-A-2023-6081 (vigencia 2023-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Modificación de la resolución.",
+          "nota": "Ref. BOE-A-2023-6081 (vigencia 2023-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Incumplimiento y reintegro.",
+          "nota": "Ref. BOE-A-2023-6081 (vigencia 2023-03-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-6084": {
+      "idBoe": "BOE-A-2023-6084",
+      "titulo": "Real Decreto 160/2023, de 7 de marzo, por el que se aprueba el Estatuto de la entidad pública empresarial Enaire, y se modifica el Estatuto de la Agencia Estatal de Seguridad Aérea, aprobado por Real Decreto 184/2008, de 8 de febrero.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230307",
+      "fechaPublicacion": "20230308",
+      "fechaActualizacionBoe": "20251220T163939Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230309",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/03/07/160",
+      "indiceScript": "leyes/BOE-A-2023-6084/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 35,
+      "totalBloques": 9,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 35,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-estatuto-de-la-entidad-publica",
+          "titulo": "Artículo único. Aprobación del Estatuto de la entidad pública empresarial Enaire.",
+          "nota": "Ref. BOE-A-2023-6084 (vigencia 2023-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza jurídica y adscripción.",
+          "nota": "Ref. BOE-A-2023-6084 (vigencia 2023-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2023-6084 (vigencia 2023-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Impugnación de actos.",
+          "nota": "Ref. BOE-A-2023-6084 (vigencia 2023-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Participación en sociedades.",
+          "nota": "Ref. BOE-A-2023-6084 (vigencia 2023-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Objeto y funciones de Enaire, E.P.E.",
+          "nota": "Ref. BOE-A-2023-6084 (vigencia 2023-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Expropiación forzosa.",
+          "nota": "Ref. BOE-A-2023-6084 (vigencia 2023-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Órganos de gobierno y ejecutivos.",
+          "nota": "Ref. BOE-A-2023-6084 (vigencia 2023-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Consejo Rector.",
+          "nota": "Ref. BOE-A-2023-6084 (vigencia 2023-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Composición del Consejo Rector.",
+          "nota": "Ref. BOE-A-2023-6084 (vigencia 2023-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Funciones del Consejo Rector.",
+          "nota": "Ref. BOE-A-2023-6084 (vigencia 2023-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Funcionamiento del Consejo Rector.",
+          "nota": "Ref. BOE-A-2023-6084 (vigencia 2023-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Comisiones delegadas.",
+          "nota": "Ref. BOE-A-2023-6084 (vigencia 2023-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. La secretaría del Consejo.",
+          "nota": "Ref. BOE-A-2023-6084 (vigencia 2023-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. La presidencia de Enaire, E.P.E.",
+          "nota": "Ref. BOE-A-2023-6084 (vigencia 2023-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Funciones de la persona titular de la presidencia.",
+          "nota": "Ref. BOE-A-2023-6084 (vigencia 2023-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. La Dirección General.",
+          "nota": "Ref. BOE-A-2023-6084 (vigencia 2023-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Otros órganos ejecutivos.",
+          "nota": "Ref. BOE-A-2023-6084 (vigencia 2023-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Patrimonio.",
+          "nota": "Ref. BOE-A-2023-6084 (vigencia 2023-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Adscripción de bienes del Ministerio de Defensa.",
+          "nota": "Ref. BOE-A-2023-6084 (vigencia 2023-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Innecesariedad de bienes.",
+          "nota": "Ref. BOE-A-2023-6084 (vigencia 2023-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Inventario.",
+          "nota": "Ref. BOE-A-2023-6084 (vigencia 2023-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Planificación.",
+          "nota": "Ref. BOE-A-2023-6084 (vigencia 2023-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Régimen de contabilidad, control económico-financiero y control de eficacia y supervisión continua.",
+          "nota": "Ref. BOE-A-2023-6084 (vigencia 2023-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Presupuesto.",
+          "nota": "Ref. BOE-A-2023-6084 (vigencia 2023-03-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-6731": {
+      "idBoe": "BOE-A-2023-6731",
+      "titulo": "Real Decreto 173/2023, de 14 de marzo, por el que se regula la formación y carrera militar de Su Alteza Real la Princesa de Asturias, doña Leonor de Borbón y Ortiz.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230314",
+      "fechaPublicacion": "20230315",
+      "fechaActualizacionBoe": "20251220T163939Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230316",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/03/14/173",
+      "indiceScript": "leyes/BOE-A-2023-6731/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2023-6731 (vigencia 2023-03-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Formación militar y concesión de empleos eventuales.",
+          "nota": "Ref. BOE-A-2023-6731 (vigencia 2023-03-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Finalización de la formación militar.",
+          "nota": "Ref. BOE-A-2023-6731 (vigencia 2023-03-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ascensos.",
+          "nota": "Ref. BOE-A-2023-6731 (vigencia 2023-03-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Enseñanza de perfeccionamiento y altos estudios de la defensa nacional.",
+          "nota": "Ref. BOE-A-2023-6731 (vigencia 2023-03-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Historial militar.",
+          "nota": "Ref. BOE-A-2023-6731 (vigencia 2023-03-16)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-6732": {
+      "idBoe": "BOE-A-2023-6732",
+      "titulo": "Real Decreto 12/2023, de 17 de enero, por el que se aprueba el Reglamento que desarrolla las normas de control sobre el tabaco crudo y su régimen sancionador.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230117",
+      "fechaPublicacion": "20230315",
+      "fechaActualizacionBoe": "20251220T163939Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230404",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/01/17/12",
+      "indiceScript": "leyes/BOE-A-2023-6732/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 17,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 17,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento-que-desarrolla-las-",
+          "titulo": "Artículo único. Aprobación del Reglamento que desarrolla las normas de control sobre el tabaco crudo y su régimen sancionador.",
+          "nota": "Ref. BOE-A-2023-6732 (vigencia 2023-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2023-6732 (vigencia 2023-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2023-6732 (vigencia 2023-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Inscripción en el Registro de Operadores de Tabaco Crudo.",
+          "nota": "Ref. BOE-A-2023-6732 (vigencia 2023-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Número de operador registrado.",
+          "nota": "Ref. BOE-A-2023-6732 (vigencia 2023-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Modificación de los datos del Registro de Operadores de Tabaco Crudo.",
+          "nota": "Ref. BOE-A-2023-6732 (vigencia 2023-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Baja del Registro de Operadores de Tabaco Crudo.",
+          "nota": "Ref. BOE-A-2023-6732 (vigencia 2023-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Obligaciones contables.",
+          "nota": "Ref. BOE-A-2023-6732 (vigencia 2023-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Documentos de circulación del tabaco crudo.",
+          "nota": "Ref. BOE-A-2023-6732 (vigencia 2023-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Régimen de comunicaciones de información.",
+          "nota": "Ref. BOE-A-2023-6732 (vigencia 2023-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Denuncia.",
+          "nota": "Ref. BOE-A-2023-6732 (vigencia 2023-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Diligencias.",
+          "nota": "Ref. BOE-A-2023-6732 (vigencia 2023-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Destrucción del tabaco crudo aprehendido.",
+          "nota": "Ref. BOE-A-2023-6732 (vigencia 2023-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Medidas de carácter provisional relativas a los bienes, medios e instrumentos intervenidos.",
+          "nota": "Ref. BOE-A-2023-6732 (vigencia 2023-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Destino de bienes, efectos e instrumentos intervenidos no decomisados.",
+          "nota": "Ref. BOE-A-2023-6732 (vigencia 2023-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Destino de los bienes, medios e instrumentos decomisados.",
+          "nota": "Ref. BOE-A-2023-6732 (vigencia 2023-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Enajenación.",
+          "nota": "Ref. BOE-A-2023-6732 (vigencia 2023-04-04)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-5704": {
+      "idBoe": "BOE-A-2023-5704",
+      "titulo": "Real Decreto 150/2023, de 28 de febrero, por el que se aprueban los planes de ordenación del espacio marítimo de las cinco demarcaciones marinas españolas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230228",
+      "fechaPublicacion": "20230304",
+      "fechaActualizacionBoe": "20251220T163938Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230305",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/02/28/150",
+      "indiceScript": "leyes/BOE-A-2023-5704/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y finalidad.",
+          "nota": "Ref. BOE-A-2023-5704 (vigencia 2023-03-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2023-5704 (vigencia 2023-03-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Aprobación de los planes de ordenación del espacio marítimo.",
+          "nota": "Ref. BOE-A-2023-5704 (vigencia 2023-03-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Contenido de los planes.",
+          "nota": "Ref. BOE-A-2023-5704 (vigencia 2023-03-05)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-5370": {
+      "idBoe": "BOE-A-2023-5370",
+      "titulo": "Real Decreto 147/2023, de 28 de febrero, por el que se establecen las normas para la aplicación de penalizaciones en las intervenciones contempladas en el Plan Estratégico de la Política Agrícola Común, y se modifican varios reales decretos por los que se regulan distintos aspectos relacionados con la aplicación en España de la Política Agrícola Común para el período 2023-2027.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230228",
+      "fechaPublicacion": "20230301",
+      "fechaActualizacionBoe": "20251220T163937Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230302",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/02/28/147",
+      "indiceScript": "leyes/BOE-A-2023-5370/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 56,
+      "totalBloques": 3,
+      "articulosConHistorial": 13,
+      "modificadosUltimaPasada": 56,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2023-5370 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2023-5370 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Reglas generales.",
+          "nota": "Ref. BOE-A-2023-5370 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Penalizaciones.",
+          "nota": "Se deja sin contenido el apartado 4 por el art. 8.1 del Real Decreto 92/2024, de 23 de enero. Ref. BOE-A-2024-1308",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Supuestos de inaplicación de las penalizaciones.",
+          "nota": "Ref. BOE-A-2023-5370 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Facilitar datos falsos o información incorrecta intencionadamente.",
+          "nota": "Ref. BOE-A-2023-5370 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Casos en que se impide la realización de un control.",
+          "nota": "Se modifica por el art. 5.1 del Real Decreto 1028/2024, de 8 de octubre. Ref. BOE-A-2024-20404",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Creación de condiciones artificiales.",
+          "nota": "Ref. BOE-A-2023-5370 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Suspensión.",
+          "nota": "Ref. BOE-A-2023-5370 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Planes nacionales de control y normativa autonómica.",
+          "nota": "Ref. BOE-A-2023-5370 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2023-5370 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Presentación de la solicitud fuera de plazo.",
+          "nota": "Ref. BOE-A-2023-5370 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Declaración incompleta de superficies de todas las parcelas agrícola.",
+          "nota": "Ref. BOE-A-2023-5370 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Condicionalidad.",
+          "nota": "Ref. BOE-A-2023-5370 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Orden en la aplicación de diferentes penalizaciones.",
+          "nota": "Se modifica la letra f) y se añade la g) por el art. 8.1 del Real Decreto 916/2025, de 14 de octubre. Ref. BOE-A-2025-20583",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Límite individual o límite máximo individual.",
+          "nota": "Ref. BOE-A-2023-5370 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16-bis",
+          "titulo": "Artículo 16 bis. Incumplimientos detectados en los controles por monitorización.",
+          "nota": "Se añade por el art. 8.2 del Real Decreto 92/2024, de 23 de enero. Ref. BOE-A-2024-1308",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Principios generales.",
+          "nota": "Se modifica el apartado 2 por el art. 8.2 del Real Decreto 916/2025, de 14 de octubre. Ref. BOE-A-2025-20583",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Penalización por sobredeclaración de superficies.",
+          "nota": "Se modifican los apartados 2 y 3 por el art. 8.3 del Real Decreto 92/2024, de 23 de enero. Ref. BOE-A-2024-1308",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Aplicación de reducciones y penalizaciones en superficies utilizadas en común.",
+          "nota": "Se modifica por el art. 8.4 del Real Decreto 92/2024, de 23 de enero. Ref. BOE-A-2024-1308",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Principios generales.",
+          "nota": "Ref. BOE-A-2023-5370 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Consideraciones específicas en relación con la detección de incumplimientos en el sistema de identificación y registro de animales de la especie bovina, ovina o caprina.",
+          "nota": "Ref. BOE-A-2023-5370 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Flexibilidades respecto al retraso en las notificaciones de identificación y registro de los animales potencialmente subvencionables.",
+          "nota": "Ref. BOE-A-2023-5370 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Cálculo de las penalizaciones.",
+          "nota": "Ref. BOE-A-2023-5370 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Supuestos de inaplicación de las penalizaciones en casos de circunstancias naturales.",
+          "nota": "Ref. BOE-A-2023-5370 (vigencia 2023-03-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-5364": {
+      "idBoe": "BOE-A-2023-5364",
+      "titulo": "Ley Orgánica 1/2023, de 28 de febrero, por la que se modifica la Ley Orgánica 2/2010, de 3 de marzo, de salud sexual y reproductiva y de la interrupción voluntaria del embarazo.",
+      "rango": "Ley Orgánica",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230228",
+      "fechaPublicacion": "20230301",
+      "fechaActualizacionBoe": "20251220T163936Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230302",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/lo/2023/02/28/1",
+      "indiceScript": "leyes/BOE-A-2023-5364/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-modificacion-de-la-ley-organica-2-2010-de-3-d",
+          "titulo": "Artículo único. Modificación de la Ley Orgánica 2/2010, de 3 de marzo, de salud sexual y reproductiva y de la interrupción voluntaria del embarazo.",
+          "nota": "2. La educación afectivo-sexual, en todas sus dimensiones, forma parte del currículo durante toda la educación obligatoria, y será impartida por personal que habrá recibido la formación adecuada para ello, en consonancia con la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la Ley Orgánica 2/2006, de 3 mayo, de Educación.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-5366": {
+      "idBoe": "BOE-A-2023-5366",
+      "titulo": "Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos de las personas LGTBI.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230228",
+      "fechaPublicacion": "20230301",
+      "fechaActualizacionBoe": "20251220T163936Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230302",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2023/02/28/4",
+      "indiceScript": "leyes/BOE-A-2023-5366/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 82,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 82,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2023-5366 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2023-5366 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2023-5366 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Deber de protección.",
+          "nota": "Ref. BOE-A-2023-5366 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Reconocimiento y apoyo institucional.",
+          "nota": "Ref. BOE-A-2023-5366 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Divulgación y sensibilización.",
+          "nota": "Ref. BOE-A-2023-5366 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Estadísticas y estudios.",
+          "nota": "Ref. BOE-A-2023-5366 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Colaboración entre Administraciones públicas.",
+          "nota": "Ref. BOE-A-2023-5366 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Consejo de Participación de las Personas LGTBI.",
+          "nota": "Ref. BOE-A-2023-5366 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Estrategia estatal para la igualdad de trato y no discriminación de las personas LGTBI.",
+          "nota": "Ref. BOE-A-2023-5366 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Empleo público.",
+          "nota": "Ref. BOE-A-2023-5366 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Formación del personal al servicio de las Administraciones públicas.",
+          "nota": "Ref. BOE-A-2023-5366 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Documentación administrativa.",
+          "nota": "Ref. BOE-A-2023-5366 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Igualdad de trato y de oportunidades de las personas LGTBI en el ámbito laboral.",
+          "nota": "Ref. BOE-A-2023-5366 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Igualdad y no discriminación LGTBI en las empresas.",
+          "nota": "Ref. BOE-A-2023-5366 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Protección y promoción de la salud de las personas LGTBI.",
+          "nota": "Ref. BOE-A-2023-5366 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Prohibición de terapias de conversión.",
+          "nota": "Ref. BOE-A-2023-5366 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Educación sexual y reproductiva.",
+          "nota": "Ref. BOE-A-2023-5366 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Atención a la salud integral de las personas intersexuales.",
+          "nota": "Ref. BOE-A-2023-5366 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Diversidad LGTBI en el ámbito educativo.",
+          "nota": "Ref. BOE-A-2023-5366 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Deberes de las Administraciones educativas.",
+          "nota": "Ref. BOE-A-2023-5366 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Formación en el ámbito docente y educativo.",
+          "nota": "Ref. BOE-A-2023-5366 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Material didáctico respetuoso con la diversidad LGTBI.",
+          "nota": "Ref. BOE-A-2023-5366 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Programas de información en el ámbito educativo.",
+          "nota": "Ref. BOE-A-2023-5366 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Medidas en el ámbito de la cultura y el ocio.",
+          "nota": "Ref. BOE-A-2023-5366 (vigencia 2023-03-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-5368": {
+      "idBoe": "BOE-A-2023-5368",
+      "titulo": "Real Decreto 144/2023, de 28 de febrero, por el que se aprueba el Reglamento de los Institutos de Medicina Legal y Ciencias Forenses.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230228",
+      "fechaPublicacion": "20230301",
+      "fechaActualizacionBoe": "20251220T163936Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230302",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/02/28/144",
+      "indiceScript": "leyes/BOE-A-2023-5368/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 30,
+      "totalBloques": 7,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 30,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento",
+          "titulo": "Artículo único. Aprobación del Reglamento.",
+          "nota": "Ref. BOE-A-2023-5368 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza y funciones.",
+          "nota": "Ref. BOE-A-2023-5368 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Creación.",
+          "nota": "Ref. BOE-A-2023-5368 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Estructura orgánica.",
+          "nota": "Ref. BOE-A-2023-5368 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Relación con el Instituto Nacional de Toxicología y Ciencias Forenses.",
+          "nota": "Ref. BOE-A-2023-5368 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Calidad y servicio público de justicia.",
+          "nota": "Ref. BOE-A-2023-5368 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Transformación digital.",
+          "nota": "Ref. BOE-A-2023-5368 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Órganos directivos.",
+          "nota": "Ref. BOE-A-2023-5368 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. La dirección del instituto.",
+          "nota": "Ref. BOE-A-2023-5368 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. La subdirección de instituto.",
+          "nota": "Ref. BOE-A-2023-5368 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. El consejo de dirección.",
+          "nota": "Ref. BOE-A-2023-5368 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. La coordinación de institutos.",
+          "nota": "Ref. BOE-A-2023-5368 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Organización funcional de los institutos.",
+          "nota": "Ref. BOE-A-2023-5368 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Las áreas.",
+          "nota": "Ref. BOE-A-2023-5368 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Los servicios.",
+          "nota": "Ref. BOE-A-2023-5368 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Las secciones.",
+          "nota": "Ref. BOE-A-2023-5368 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Las unidades.",
+          "nota": "Ref. BOE-A-2023-5368 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Las unidades de valoración forense integral.",
+          "nota": "Ref. BOE-A-2023-5368 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Personal destinado en los institutos.",
+          "nota": "Ref. BOE-A-2023-5368 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Funciones.",
+          "nota": "Ref. BOE-A-2023-5368 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Dependencia orgánica y funcional.",
+          "nota": "Ref. BOE-A-2023-5368 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Condición de autoridad e identificación.",
+          "nota": "Ref. BOE-A-2023-5368 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Los institutos como fuente de información.",
+          "nota": "Ref. BOE-A-2023-5368 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Relaciones con otras instituciones y con particulares.",
+          "nota": "Ref. BOE-A-2023-5368 (vigencia 2023-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Sucesos con víctimas múltiples.",
+          "nota": "Ref. BOE-A-2023-5368 (vigencia 2023-03-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-4650": {
+      "idBoe": "BOE-A-2023-4650",
+      "titulo": "Real Decreto 115/2023, de 21 de febrero, por el que se establecen el Programa nacional de control y erradicación de Trioza erytreae y el Programa nacional de prevención de Diaphorina citri y Candidatus Liberibacter spp.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230221",
+      "fechaPublicacion": "20230222",
+      "fechaActualizacionBoe": "20251220T163934Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230223",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/02/21/115",
+      "indiceScript": "leyes/BOE-A-2023-4650/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 17,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 17,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2023-4650 (vigencia 2023-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2023-4650 (vigencia 2023-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Obligaciones de los agentes implicados.",
+          "nota": "Ref. BOE-A-2023-4650 (vigencia 2023-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Prospecciones y controles sistemáticos.",
+          "nota": "Ref. BOE-A-2023-4650 (vigencia 2023-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Confirmación oficial y acciones inmediatas.",
+          "nota": "Ref. BOE-A-2023-4650 (vigencia 2023-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Medidas ante la presencia de organismos vectores sin presencia de HLB.",
+          "nota": "Ref. BOE-A-2023-4650 (vigencia 2023-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Medidas ante la presencia de HLB sin presencia de los organismos vectores.",
+          "nota": "Ref. BOE-A-2023-4650 (vigencia 2023-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Medidas ante la presencia de HLB y de los organismos vectores.",
+          "nota": "Ref. BOE-A-2023-4650 (vigencia 2023-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Ejecución de las medidas adoptadas.",
+          "nota": "Ref. BOE-A-2023-4650 (vigencia 2023-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Prohibición de la circulación de vegetales y productos vegetales de especies sensibles en y desde las zonas demarcadas.",
+          "nota": "Ref. BOE-A-2023-4650 (vigencia 2023-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Registro de explotaciones afectadas.",
+          "nota": "Ref. BOE-A-2023-4650 (vigencia 2023-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Medidas complementarias.",
+          "nota": "Ref. BOE-A-2023-4650 (vigencia 2023-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Comunicación al Ministerio de Agricultura, Pesca y Alimentación.",
+          "nota": "Ref. BOE-A-2023-4650 (vigencia 2023-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Indemnizaciones.",
+          "nota": "Ref. BOE-A-2023-4650 (vigencia 2023-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Utilidad pública.",
+          "nota": "Ref. BOE-A-2023-4650 (vigencia 2023-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2023-4650 (vigencia 2023-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Vigencia del Programa.",
+          "nota": "Ref. BOE-A-2023-4650 (vigencia 2023-02-23)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-4652": {
+      "idBoe": "BOE-A-2023-4652",
+      "titulo": "Real Decreto 117/2023, de 21 de febrero, por el que se establecen los umbrales de renta y patrimonio familiar y las cuantías de las becas y ayudas al estudio para el curso 2023-2024, y se modifica parcialmente el Real Decreto 1721/2007, de 21 de diciembre, por el que se establece el régimen de las becas y ayudas al estudio personalizadas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230221",
+      "fechaPublicacion": "20230222",
+      "fechaActualizacionBoe": "20251220T163934Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230223",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/02/21/117",
+      "indiceScript": "leyes/BOE-A-2023-4652/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2023-4652 (vigencia 2023-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2023-4652 (vigencia 2023-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Cuantías de las becas y ayudas al estudio de carácter general para las enseñanzas a que se refieren las letras a) a i) del artículo 2.1.",
+          "nota": "Ref. BOE-A-2023-4652 (vigencia 2023-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Cuantías de las becas y ayudas al estudio de carácter general para las enseñanzas a que se refieren las letras j), k) y l) del artículo 2.1.",
+          "nota": "Ref. BOE-A-2023-4652 (vigencia 2023-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Cuantía variable.",
+          "nota": "Ref. BOE-A-2023-4652 (vigencia 2023-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Cuantías adicionales.",
+          "nota": "Ref. BOE-A-2023-4652 (vigencia 2023-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Estudios comprendidos, cuantías y umbral de renta.",
+          "nota": "Ref. BOE-A-2023-4652 (vigencia 2023-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Umbrales de renta familiar.",
+          "nota": "Ref. BOE-A-2023-4652 (vigencia 2023-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Cálculo de la renta familiar.",
+          "nota": "Ref. BOE-A-2023-4652 (vigencia 2023-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Deducciones de la renta familiar.",
+          "nota": "Ref. BOE-A-2023-4652 (vigencia 2023-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Otros umbrales indicativos.",
+          "nota": "Ref. BOE-A-2023-4652 (vigencia 2023-02-23)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-4653": {
+      "idBoe": "BOE-A-2023-4653",
+      "titulo": "Real Decreto 118/2023, de 21 de febrero, por el que se regula la organización y funcionamiento del Instituto Nacional de Gestión Sanitaria.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230221",
+      "fechaPublicacion": "20230222",
+      "fechaActualizacionBoe": "20251220T163934Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230222",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/02/21/118",
+      "indiceScript": "leyes/BOE-A-2023-4653/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 18,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 18,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza y régimen jurídico del INGESA.",
+          "nota": "Ref. BOE-A-2023-4653 (vigencia 2023-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Competencias del INGESA.",
+          "nota": "Ref. BOE-A-2023-4653 (vigencia 2023-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Organización de los servicios centrales del INGESA.",
+          "nota": "Ref. BOE-A-2023-4653 (vigencia 2023-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. La Presidencia.",
+          "nota": "Ref. BOE-A-2023-4653 (vigencia 2023-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. La Dirección.",
+          "nota": "Ref. BOE-A-2023-4653 (vigencia 2023-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. La Subdirección General de Gestión Sanitaria.",
+          "nota": "Ref. BOE-A-2023-4653 (vigencia 2023-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. La Subdirección General de Asuntos Generales y Económico-Presupuestarios.",
+          "nota": "Ref. BOE-A-2023-4653 (vigencia 2023-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Estructura territorial.",
+          "nota": "Ref. BOE-A-2023-4653 (vigencia 2023-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Del Centro Nacional de Dosimetría del INGESA.",
+          "nota": "Ref. BOE-A-2023-4653 (vigencia 2023-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. De la Gerencia del Centro Nacional de Dosimetría.",
+          "nota": "Ref. BOE-A-2023-4653 (vigencia 2023-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. De las Direcciones Territoriales de Ceuta y de Melilla.",
+          "nota": "Ref. BOE-A-2023-4653 (vigencia 2023-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Funciones de las Direcciones Territoriales.",
+          "nota": "Ref. BOE-A-2023-4653 (vigencia 2023-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. De las Áreas de Salud de las ciudades de Ceuta y Melilla.",
+          "nota": "Ref. BOE-A-2023-4653 (vigencia 2023-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. De las Gerencias de Atención Sanitaria de las ciudades de Ceuta y de Melilla.",
+          "nota": "Ref. BOE-A-2023-4653 (vigencia 2023-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Funciones de las Gerencias de Atención Sanitaria.",
+          "nota": "Ref. BOE-A-2023-4653 (vigencia 2023-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Órganos de Participación en el control y vigilancia de la gestión.",
+          "nota": "Ref. BOE-A-2023-4653 (vigencia 2023-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. El Consejo de Participación.",
+          "nota": "Ref. BOE-A-2023-4653 (vigencia 2023-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Comisiones Ejecutivas Territoriales.",
+          "nota": "Ref. BOE-A-2023-4653 (vigencia 2023-02-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-3607": {
+      "idBoe": "BOE-A-2023-3607",
+      "titulo": "Real Decreto 48/2023, de 24 de enero, por el que se aprueba el Plan Hidrológico de la Demarcación Hidrográfica de Galicia-Costa.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230124",
+      "fechaPublicacion": "20230210",
+      "fechaActualizacionBoe": "20251220T163932Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230211",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/01/24/48",
+      "actualizadoLocal": "2026-12-05",
+      "totalArticulos": 0,
+      "sinArticulado": true,
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-3608": {
+      "idBoe": "BOE-A-2023-3608",
+      "titulo": "Real Decreto 49/2023, de 24 de enero, por el que se aprueba el Plan Hidrológico de la Demarcación Hidrográfica de las Illes Balears.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230124",
+      "fechaPublicacion": "20230210",
+      "fechaActualizacionBoe": "20251220T163932Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230211",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/01/24/49",
+      "actualizadoLocal": "2026-12-05",
+      "totalArticulos": 0,
+      "sinArticulado": true,
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-2025": {
+      "idBoe": "BOE-A-2023-2025",
+      "titulo": "Real Decreto 33/2023, de 24 de enero, por el que se reordenan orgánicamente los archivos históricos militares de la Armada.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230124",
+      "fechaPublicacion": "20230125",
+      "fechaActualizacionBoe": "20251220T163926Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230126",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/01/24/33",
+      "indiceScript": "leyes/BOE-A-2023-2025/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-reordenacion-organica-de-los-archivos-histori",
+          "titulo": "Artículo único. Reordenación orgánica de los archivos históricos militares de la Armada.",
+          "nota": "Ref. BOE-A-2023-2025 (vigencia 2023-01-26)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-1380": {
+      "idBoe": "BOE-A-2023-1380",
+      "titulo": "Real Decreto 26/2023, de 17 de enero, por el que se aprueba la revisión y actualización de los planes de gestión del riesgo de inundación de las demarcaciones hidrográficas del Cantábrico Occidental, Guadalquivir, Segura, Júcar y de la parte española de las demarcaciones hidrográficas del Miño-Sil, Duero, Tajo, Guadiana, Ebro, Ceuta y Melilla.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230117",
+      "fechaPublicacion": "20230118",
+      "fechaActualizacionBoe": "20251220T163924Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230119",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/01/17/26",
+      "indiceScript": "leyes/BOE-A-2023-1380/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Aprobación de la revisión y actualización de los planes de gestión del riesgo de inundación de las demarcaciones hidrográficas con cuencas intercomunitarias situadas en territorio español.",
+          "nota": "Ref. BOE-A-2023-1380 (vigencia 2023-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Aprobación de la revisión y actualización de los planes de gestión del riesgo de inundación de la parte española de las demarcaciones hidrográficas correspondientes a las cuencas hidrográficas compartidas con otros países.",
+          "nota": "Ref. BOE-A-2023-1380 (vigencia 2023-01-19)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-1381": {
+      "idBoe": "BOE-A-2023-1381",
+      "titulo": "Real Decreto 27/2023, de 17 de enero, por el que se aprueba la revisión y actualización del plan de gestión del riesgo de inundación de la demarcación hidrográfica de Galicia-Costa.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230117",
+      "fechaPublicacion": "20230118",
+      "fechaActualizacionBoe": "20251220T163924Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230119",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/01/17/27",
+      "indiceScript": "leyes/BOE-A-2023-1381/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-de-la-revision-y-actualizacion-del",
+          "titulo": "Artículo único. Aprobación de la revisión y actualización del Plan de gestión del riesgo de inundación de la demarcación hidrográfica de Galicia-Costa.",
+          "nota": "Ref. BOE-A-2023-1381 (vigencia 2023-01-19)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-628": {
+      "idBoe": "BOE-A-2023-628",
+      "titulo": "Real Decreto 3/2023, de 10 de enero, por el que se establecen los criterios técnico-sanitarios de la calidad del agua de consumo, su control y suministro.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230110",
+      "fechaPublicacion": "20230111",
+      "fechaActualizacionBoe": "20251220T163924Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230112",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/01/10/3",
+      "indiceScript": "leyes/BOE-A-2023-628/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 73,
+      "totalBloques": 7,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 73,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2023-628 (vigencia 2023-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2023-628 (vigencia 2023-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2023-628 (vigencia 2023-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Responsabilidades y competencias.",
+          "nota": "Ref. BOE-A-2023-628 (vigencia 2023-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Calidad del agua de consumo.",
+          "nota": "Ref. BOE-A-2023-628 (vigencia 2023-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Calificación sanitaria de las muestras de agua de consumo.",
+          "nota": "Ref. BOE-A-2023-628 (vigencia 2023-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Punto de cumplimiento.",
+          "nota": "Ref. BOE-A-2023-628 (vigencia 2023-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Puntos de muestreo.",
+          "nota": "Ref. BOE-A-2023-628 (vigencia 2023-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Cantidad de agua de consumo suministrada.",
+          "nota": "Ref. BOE-A-2023-628 (vigencia 2023-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Promoción del agua de grifo.",
+          "nota": "Ref. BOE-A-2023-628 (vigencia 2023-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Acceso al agua y población vulnerable.",
+          "nota": "Ref. BOE-A-2023-628 (vigencia 2023-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Objeto de control y vigilancia.",
+          "nota": "Ref. BOE-A-2023-628 (vigencia 2023-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Tipos de controles y vigilancia.",
+          "nota": "Ref. BOE-A-2023-628 (vigencia 2023-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Protocolo de Autocontrol.",
+          "nota": "Ref. BOE-A-2023-628 (vigencia 2023-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Vigilancia municipal.",
+          "nota": "Ref. BOE-A-2023-628 (vigencia 2023-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Control en edificios prioritarios.",
+          "nota": "Ref. BOE-A-2023-628 (vigencia 2023-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Vigilancia sanitaria.",
+          "nota": "Ref. BOE-A-2023-628 (vigencia 2023-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Vigilancia en las zonas de captación.",
+          "nota": "Ref. BOE-A-2023-628 (vigencia 2023-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Lista de observación.",
+          "nota": "Ref. BOE-A-2023-628 (vigencia 2023-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Muestreos, laboratorios y métodos de análisis.",
+          "nota": "Ref. BOE-A-2023-628 (vigencia 2023-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Inspecciones sanitarias.",
+          "nota": "Ref. BOE-A-2023-628 (vigencia 2023-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Tipos de incidencia.",
+          "nota": "Ref. BOE-A-2023-628 (vigencia 2023-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Actuaciones generales ante incidencias.",
+          "nota": "Ref. BOE-A-2023-628 (vigencia 2023-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Incidencias tipo AB.",
+          "nota": "Ref. BOE-A-2023-628 (vigencia 2023-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Incidencias tipo II.",
+          "nota": "Ref. BOE-A-2023-628 (vigencia 2023-01-12)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-23054": {
+      "idBoe": "BOE-A-2022-23054",
+      "titulo": "Real Decreto 1054/2022, de 27 de diciembre, por el que se establece y regula el Sistema de información de explotaciones agrícolas y ganaderas y de la producción agraria, así como el Registro autonómico de explotaciones agrícolas y el Cuaderno digital de explotación agrícola.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20221227",
+      "fechaPublicacion": "20221229",
+      "fechaActualizacionBoe": "20251220T151430Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230701",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2022/12/27/1054",
+      "indiceScript": "leyes/BOE-A-2022-23054/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 3,
+      "articulosConHistorial": 6,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2022-23054 (vigencia 2023-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Se añaden las letras i) y ) al apartado 1 por el art. 5.1 del Real Decreto 1177/2023, de 27 de diciembre. Ref. BOE-A-2023-26460",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Objetivos del SIEX.",
+          "nota": "Ref. BOE-A-2022-23054 (vigencia 2023-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Integración e interoperabilidad de datos y registros.",
+          "nota": "Se modifica el apartado 3 por el art. 5.2 del Real Decreto 1177/2023, de 27 de diciembre. Ref. BOE-A-2023-26460",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Accesibilidad.",
+          "nota": "Se modifica el apartado 2 por el art. 5.3 del Real Decreto 1177/2023, de 27 de diciembre. Ref. BOE-A-2023-26460",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. El Registro Autonómico de Explotaciones Agrícolas.",
+          "nota": "Se modifica el apartado 5 por el art. 3.1 del Real Decreto 34/2025, de 21 de enero. Ref. BOE-A-2025-998",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Sistemas informáticos del REA.",
+          "nota": "Ref. BOE-A-2022-23054 (vigencia 2023-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Solicitudes de alta, baja o modificación de la información en el REA.",
+          "nota": "Ref. BOE-A-2022-23054 (vigencia 2023-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. El Cuaderno Digital de Explotación Agrícola.",
+          "nota": "Se modifica por el art. 3.2 del Real Decreto 34/2025, de 21 de enero. Ref. BOE-A-2025-998",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Sistemas informáticos del CUE.",
+          "nota": "Se modifica el apartado 2 por el art. 3.3 del Real Decreto 34/2025, de 21 de enero. Ref. BOE-A-2025-998",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-22677": {
+      "idBoe": "BOE-A-2022-22677",
+      "titulo": "Ley Orgánica 15/2022, de 27 de diciembre, de reforma de la Ley Orgánica 5/2007, de 20 de abril, de reforma del Estatuto de Autonomía de Aragón.",
+      "rango": "Ley Orgánica",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20221227",
+      "fechaPublicacion": "20221228",
+      "fechaActualizacionBoe": "20251220T151429Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20221228",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/lo/2022/12/27/15",
+      "indiceScript": "leyes/BOE-A-2022-22677/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-modificacion-del-estatuto-de-autonomia-de-ara",
+          "titulo": "Artículo único. Modificación del Estatuto de Autonomía de Aragón, aprobado por Ley Orgánica 5/2007, de 20 de abril.",
+          "nota": "«Artículo 36. Composición.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-22678": {
+      "idBoe": "BOE-A-2022-22678",
+      "titulo": "Ley 32/2022, de 27 de diciembre, por la que se modifica la Ley 18/2010, de 16 de julio, del régimen de cesión de tributos del Estado a la Comunidad Autónoma de Andalucía y de fijación del alcance y condiciones de dicha cesión.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20221227",
+      "fechaPublicacion": "20221228",
+      "fechaActualizacionBoe": "20251220T151429Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20221229",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2022/12/27/32",
+      "indiceScript": "leyes/BOE-A-2022-22678/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-modificacion-de-la-ley-18-2010-de-16-de-julio",
+          "titulo": "Artículo único. Modificación de la Ley 18/2010, de 16 de julio, del régimen de cesión de tributos del Estado a la Comunidad Autónoma de Andalucía y de fijación del alcance y condiciones de dicha cesión.",
+          "nota": "Se modifica el apartado 1 del artículo 178 de la Ley Orgánica 2/2007, de 19 de marzo, de reforma del Estatuto de Autonomía para Andalucía que queda redactado con el siguiente tenor:",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-19621": {
+      "idBoe": "BOE-A-2022-19621",
+      "titulo": "Ley 24/2022, de 25 de noviembre, para el reconocimiento efectivo del tiempo de prestación del servicio social de la mujer en el acceso a la pensión de jubilación parcial.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20221125",
+      "fechaPublicacion": "20221126",
+      "fechaActualizacionBoe": "20251220T151427Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20221126",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2022/11/25/24",
+      "indiceScript": "leyes/BOE-A-2022-19621/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
+          "titulo": "Artículo único. Modificación del texto refundido de la Ley General de la Seguridad Social, aprobado por Real Decreto Legislativo 8/2015, de 30 de octubre.",
+          "nota": "«d) Acreditar un período de cotización de treinta y tres años en la fecha del hecho causante de la jubilación parcial, sin que a estos efectos se tenga en cuenta la parte proporcional correspondiente por pagas extraordinarias. A estos exclusivos efectos, sólo se computará el período de prestación del servicio militar obligatorio o de la prestación social sustitutoria, o del servicio social femenino obligatorio, con el límite máximo de un año.»",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-23053": {
+      "idBoe": "BOE-A-2022-23053",
+      "titulo": "Real Decreto 1053/2022, de 27 de diciembre, por el que se establecen normas básicas de ordenación de las granjas bovinas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20221227",
+      "fechaPublicacion": "20221229",
+      "fechaActualizacionBoe": "20251220T151427Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20221230",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2022/12/27/1053",
+      "indiceScript": "leyes/BOE-A-2022-23053/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 19,
+      "totalBloques": 5,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 19,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2022-23053 (vigencia 2022-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2022-23053 (vigencia 2022-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Clasificación de las explotaciones de ganado bovino.",
+          "nota": "Ref. BOE-A-2022-23053 (vigencia 2022-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Responsabilidades en materia de formación, bioseguridad, higiene, sanidad y bienestar animal.",
+          "nota": "Redacción anterior:",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Condiciones sobre infraestructuras, equipamiento y manejo.",
+          "nota": "Ref. BOE-A-2022-23053 (vigencia 2022-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Condiciones higiénico-sanitarias y de bioseguridad de las explotaciones bovinas.",
+          "nota": "Se modifica el apartado 1 conforme a la corrección de errores publicada en BOE núm. 12, de 14 de enero de 2023. Ref. BOE-A-2023-947",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Requisitos de bienestar animal de las explotaciones bovinas.",
+          "nota": "Redacción anterior:",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Condiciones sobre ubicación y separación sanitaria para explotaciones de nueva instalación.",
+          "nota": "Ref. BOE-A-2022-23053 (vigencia 2022-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Sistema Integral de Gestión de Explotaciones Bovinas (SIGE).",
+          "nota": "Redacción anterior:",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Gestión de estiércoles de la explotación.",
+          "nota": "Ref. BOE-A-2022-23053 (vigencia 2022-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Reducción de emisiones en la explotación.",
+          "nota": "Ref. BOE-A-2022-23053 (vigencia 2022-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Identificación de los animales.",
+          "nota": "Ref. BOE-A-2022-23053 (vigencia 2022-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Movimiento de los animales de las explotaciones de ganado bovino.",
+          "nota": "Ref. BOE-A-2022-23053 (vigencia 2022-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Registro de las explotaciones de ganado bovino.",
+          "nota": "Ref. BOE-A-2022-23053 (vigencia 2022-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Libro de registro.",
+          "nota": "Ref. BOE-A-2022-23053 (vigencia 2022-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Autorización de nuevas explotaciones o ampliación o cambio de orientación zootécnica de las explotaciones existentes.",
+          "nota": "Ref. BOE-A-2022-23053 (vigencia 2022-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Obligaciones de los titulares de las explotaciones de ganado bovino.",
+          "nota": "Ref. BOE-A-2022-23053 (vigencia 2022-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Controles oficiales y mecanismos de coordinación entre autoridades competentes.",
+          "nota": "Ref. BOE-A-2022-23053 (vigencia 2022-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2022-23053 (vigencia 2022-12-30)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2022-23750": {
+      "idBoe": "BOE-A-2022-23750",
+      "titulo": "Real Decreto 1056/2022, de 27 de diciembre, por el que se aprueba el Plan Director de la Red de Áreas Marinas Protegidas de España y los criterios mínimos comunes de gestión coordinada y coherente de la Red.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20221227",
+      "fechaPublicacion": "20221230",
+      "fechaActualizacionBoe": "20251220T151427Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20221231",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2022/12/27/1056",
+      "indiceScript": "leyes/BOE-A-2022-23750/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2022-23750 (vigencia 2022-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2022-23750 (vigencia 2022-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Directrices para la planificación y conservación de los espacios marinos protegidos incluidos en la Red de Áreas Marinas Protegidas de España.",
+          "nota": "Ref. BOE-A-2022-23750 (vigencia 2022-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Criterios mínimos comunes para la gestión coordinada y coherente de la Red de Áreas Marinas Protegidas de España.",
+          "nota": "Ref. BOE-A-2022-23750 (vigencia 2022-12-31)",
           "derogado": false
         }
       ],

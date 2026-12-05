@@ -4137,6 +4137,30 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-2",
       "Artículo 2. Requisitos de la instancia de la solicitud "
+    ],
+    [
+      "BOE-A-2023-7941",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-7941",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-7941",
+      "title1",
+      "art-4",
+      "Artículo 4. Determinación de la compensación equitativa"
+    ],
+    [
+      "BOE-A-2023-5368",
+      "title3",
+      "art-10",
+      "Artículo 10. El consejo de dirección."
     ]
   ],
   "equivalencia": [
@@ -7605,6 +7629,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2023-5366",
+      "title2",
+      "art-30",
+      "Artículo 30. Protección frente a la discriminación de l"
     ]
   ],
   "equivalentes": [
@@ -8713,6 +8743,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-38",
       "Artículo 38. Voto de confianza."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title2",
+      "art-23",
+      "Artículo 23. Cálculo de las penalizaciones."
+    ],
+    [
+      "BOE-A-2023-5370",
+      "title3",
+      "art-54",
+      "Artículo 54. Reducciones de la ayuda en las intervencio"
     ]
   ],
   "equipajes": [
@@ -10327,6 +10369,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-30",
       "Artículo 30. Presupuestos y cuentas."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title6",
+      "art-33",
+      "Artículo 33. Régimen presupuestario."
     ]
   ],
   "equilibrio": [
@@ -11883,6 +11931,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-4",
       "Artículo 4. Estabilidad y calidad en el empleo."
+    ],
+    [
+      "BOE-A-2023-11641",
+      "title1",
+      "art-9",
+      "Artículo 9. Gastos subvencionables."
     ]
   ],
   "equiparada": [
@@ -13875,6 +13929,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title9",
       "art-63",
       "Artículo 63. Estancia formativa en empresa y módulo de "
+    ],
+    [
+      "BOE-A-2023-9045",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación del calendario."
+    ],
+    [
+      "BOE-A-2023-9045",
+      "title5",
+      "art-14",
+      "Artículo 14. Modalidades de oferta."
+    ],
+    [
+      "BOE-A-2023-9045",
+      "title6",
+      "art-15",
+      "Artículo 15. Condiciones de impartición de las ofertas."
     ]
   ],
   "equiparadas": [
@@ -15747,6 +15819,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-16",
       "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-2023-14685",
+      "title3",
+      "art-10",
+      "Artículo 10. Organización."
     ]
   ],
   "equitacion": [
