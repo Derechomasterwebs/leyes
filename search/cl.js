@@ -11925,6 +11925,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-5",
       "Artículo 5. Clases de vertederos."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-4",
+      "Artículo 4. Comarcas o unidades veterinarias de riesgo "
     ]
   ],
   "clases": [
@@ -15597,6 +15603,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "articulo-unico-condiciones-especiales-de-aplicacion-del-regi",
       "Artículo único. Condiciones especiales de aplicación de"
+    ],
+    [
+      "BOE-A-2019-9513",
+      "title1",
+      "art-5",
+      "Artículo 5. Regulación del proceso de liberación de la "
     ]
   ],
   "climatica": [
@@ -16995,6 +17007,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo tercero. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-5",
+      "Artículo 5. Elaboración de pruebas de certificación."
     ]
   ],
   "clave": [
@@ -18183,6 +18201,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Otorgamiento del régimen económico de energ"
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-5",
+      "Artículo 5. Elaboración de pruebas de certificación."
     ]
   ],
   "clasificaciones": [
@@ -18599,6 +18623,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-16",
       "Artículo 16. Registro de explotaciones avícolas."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos y obligaciones de sanidad animal"
     ]
   ],
   "clemencia": [
@@ -19233,6 +19263,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-11",
       "Artículo 11. Justificación, liquidación del pago y rein"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title3",
+      "art-10",
+      "Artículo 10. Retribuciones del personal del Cuerpo Naci"
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title3",
+      "art-18",
+      "Artículo 18. Protección de datos."
     ]
   ],
   "clasificado": [
@@ -19955,6 +19997,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-5",
       "Artículo 5. Clases de vertederos."
+    ],
+    [
+      "BOE-A-2020-909",
+      "title3",
+      "art-6",
+      "Artículo 6. Retribuciones de los funcionarios del Estad"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title3",
+      "art-8",
+      "Artículo 8. Retribuciones del personal de las Fuerzas A"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title3",
+      "art-9",
+      "Artículo 9. Retribuciones del personal del Cuerpo de la"
     ]
   ],
   "clasificadoras": [
@@ -21073,6 +21133,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-5-2",
       "Artículo 5. Documentación a presentar."
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-5",
+      "Artículo 5. Elaboración de pruebas de certificación."
     ]
   ],
   "clinicos": [
@@ -21909,6 +21975,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-6",
       "Artículo 6. Garantías de transparencia e información."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-3",
+      "Artículo 3. Justificación de las exposiciones médicas."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-11",
+      "Artículo 11. Responsabilidades específicas en las unida"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-16",
+      "Artículo 16. Equipos."
     ]
   ],
   "climatizacion": [
@@ -22693,6 +22777,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-15",
+      "Artículo 15. Procedimientos."
+    ],
+    [
+      "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "cliches": [
@@ -23525,6 +23621,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-23",
       "Artículo 23. Distribución."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-11",
+      "Artículo 11. Responsabilidades específicas en las unida"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-13",
+      "Artículo 13. Formación en protección radiológica."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-16",
+      "Artículo 16. Equipos."
     ]
   ],
   "clientelares": [
@@ -24171,6 +24285,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-12",
       "Artículo 12. Calendario previsto para el acceso a instr"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos y temáticas de las actividades fo"
     ]
   ],
   "clientela": [
@@ -25373,6 +25493,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-13",
       "Artículo 13. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones generales."
     ]
   ],
   "climaticamente": [
@@ -27659,6 +27785,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-173",
       "Artículo 173."
+    ],
+    [
+      "BOE-A-2020-3580",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho básico de alimentación de niños y n"
     ]
   ],
   "clemente": [
@@ -27787,6 +27919,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "clinicamente": [
@@ -27849,6 +27987,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-14",
+      "Artículo 14. Exposiciones accidentales y no intencionad"
     ]
   ],
   "cloracion": [

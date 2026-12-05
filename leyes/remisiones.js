@@ -1,6 +1,6 @@
 // Grafo de remisiones y concordancias entre normas y artículos.
 window.BOE_REMISIONES = {
-  "actualizado": "2026-12-05T11:35:07.957212+00:00",
+  "actualizado": "2026-12-05T12:07:55.623601+00:00",
   "normas": {
     "BOE-A-2014-318": {
       "citasSalientes": [],
@@ -353564,7 +353564,5430 @@ window.BOE_REMISIONES = {
           }
         ]
       }
+    },
+    "BOE-A-2020-4959": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-2020-4959",
+            "articulo": "art-22-d",
+            "texto": "artículo 22 d"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2020-4959",
+            "articulo": "art-23-d",
+            "texto": "artículo 23 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-4959",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          },
+          {
+            "idBoe": "BOE-A-2020-4959",
+            "articulo": "art-22-d",
+            "texto": "artículo 22 d"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2020-4959",
+            "articulo": "art-25-d",
+            "texto": "artículo 25 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-4959",
+            "articulo": "art-25",
+            "texto": "artículo 25"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2020-4959",
+            "articulo": "art-1-d",
+            "texto": "artículo 1 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-4959",
+            "articulo": "art-273",
+            "texto": "artículo 273"
+          },
+          {
+            "idBoe": "BOE-A-2020-4959",
+            "articulo": "art-1-q",
+            "texto": "artículo 1 q"
+          },
+          {
+            "idBoe": "BOE-A-2020-4959",
+            "articulo": "art-20-d",
+            "texto": "artículo 20 d"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2020-4959",
+            "articulo": "art-1-d",
+            "texto": "artículo 1 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-4959",
+            "articulo": "art-348-bis-d",
+            "texto": "artículo 348 bis d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2020-4667": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-15": [
+          {
+            "idBoe": "BOE-A-2020-4667",
+            "articulo": "art-5",
+            "texto": "artículos 5"
+          },
+          {
+            "idBoe": "BOE-A-2020-4667",
+            "articulo": "art-9-y",
+            "texto": "artículo 9 y"
+          }
+        ],
+        "art-19": [
+          {
+            "idBoe": "BOE-A-2020-4667",
+            "articulo": "art-5",
+            "texto": "artículos 5"
+          }
+        ],
+        "art-20": [
+          {
+            "idBoe": "BOE-A-2020-4667",
+            "articulo": "art-43",
+            "texto": "artículo 43"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2020-4667",
+            "articulo": "art-6",
+            "texto": "artículos 6"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2020-4667",
+            "articulo": "art-13",
+            "texto": "artículo 13"
+          }
+        ]
+      }
+    },
+    "BOE-A-2020-4263": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2020-4263",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          },
+          {
+            "idBoe": "BOE-A-2020-4263",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2020-4263",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          },
+          {
+            "idBoe": "BOE-A-2020-4263",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2020-4263",
+            "articulo": "art-66-d",
+            "texto": "artículo 66 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-4263",
+            "articulo": "art-16-d",
+            "texto": "artículo 16 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-4263",
+            "articulo": "art-68-d",
+            "texto": "artículo 68 d"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2020-4263",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          },
+          {
+            "idBoe": "BOE-A-2020-4263",
+            "articulo": "art-121-y",
+            "texto": "artículo 121 y"
+          },
+          {
+            "idBoe": "BOE-A-2020-4263",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2020-4263",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          },
+          {
+            "idBoe": "BOE-A-2020-4263",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2020-4263",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          },
+          {
+            "idBoe": "BOE-A-2020-4263",
+            "articulo": "art-121-y",
+            "texto": "artículo 121 y"
+          }
+        ]
+      }
+    },
+    "BOE-A-2020-3580": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-2020-3580",
+            "articulo": "art-50-d",
+            "texto": "artículo 50 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-3580",
+            "articulo": "art-52",
+            "texto": "artículos 52"
+          },
+          {
+            "idBoe": "BOE-A-2020-3580",
+            "articulo": "art-59-d",
+            "texto": "artículo 59 d"
+          }
+        ],
+        "art-12": [
+          {
+            "idBoe": "BOE-A-2020-3580",
+            "articulo": "art-4-d",
+            "texto": "artículo 4 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-3580",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          }
+        ],
+        "art-13": [
+          {
+            "idBoe": "BOE-A-2020-3580",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          }
+        ],
+        "art-14": [
+          {
+            "idBoe": "BOE-A-2020-3580",
+            "articulo": "art-65-d",
+            "texto": "artículo 65 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-3580",
+            "articulo": "art-82",
+            "texto": "artículo 82"
+          },
+          {
+            "idBoe": "BOE-A-2020-3580",
+            "articulo": "art-65",
+            "texto": "artículo 65"
+          }
+        ],
+        "art-17": [
+          {
+            "idBoe": "BOE-A-2020-3580",
+            "articulo": "art-52",
+            "texto": "artículo 52"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2020-3580",
+            "articulo": "art-12-a",
+            "texto": "artículos 12 a"
+          },
+          {
+            "idBoe": "BOE-A-2020-3580",
+            "articulo": "art-11",
+            "texto": "artículo 11"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2020-3580",
+            "articulo": "art-12-a",
+            "texto": "artículos 12 a"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2020-3580",
+            "articulo": "art-3-y",
+            "texto": "artículos 3 y"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2020-3580",
+            "articulo": "art-94",
+            "texto": "artículo 94"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2020-3580",
+            "articulo": "art-50-d",
+            "texto": "artículo 50 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2020-2613": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-11-d",
+            "texto": "artículo 11 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-16-d",
+            "texto": "artículo 16 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-42-d",
+            "texto": "artículo 42 d"
+          }
+        ],
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-24-d",
+            "texto": "artículo 24 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-29-a",
+            "texto": "artículos 29 a"
+          }
+        ],
+        "art-12": [
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-10",
+            "texto": "artículo 10"
+          }
+        ],
+        "art-13": [
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-10",
+            "texto": "artículos 10"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-123-y",
+            "texto": "artículos 123 y"
+          }
+        ],
+        "art-14": [
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-20",
+            "texto": "artículo 20"
+          }
+        ],
+        "art-15": [
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          }
+        ],
+        "art-16": [
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-15",
+            "texto": "artículo 15"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-21",
+            "texto": "artículo 21"
+          }
+        ],
+        "art-17": [
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          }
+        ],
+        "art-18": [
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-42-y",
+            "texto": "artículos 42 y"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-30",
+            "texto": "artículo 30"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-58-d",
+            "texto": "artículo 58 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-123-y",
+            "texto": "artículos 123 y"
+          }
+        ],
+        "art-19": [
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-18",
+            "texto": "artículo 18"
+          }
+        ],
+        "art-20": [
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-58-d",
+            "texto": "artículo 58 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-123-y",
+            "texto": "artículos 123 y"
+          }
+        ],
+        "art-21": [
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-10-a",
+            "texto": "artículos 10 a"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-10",
+            "texto": "artículo 10"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-29",
+            "texto": "artículo 29"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-22": [
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-18-d",
+            "texto": "artículo 18 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-5-d",
+            "texto": "artículo 5 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-6-d",
+            "texto": "artículo 6 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-19",
+            "texto": "artículo 19"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-20",
+            "texto": "artículo 20"
+          }
+        ],
+        "art-24": [
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-23",
+            "texto": "artículo 23"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-12",
+            "texto": "artículo 12"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-16-d",
+            "texto": "artículo 16 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-17-d",
+            "texto": "artículo 17 d"
+          }
+        ],
+        "art-25": [
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-14-d",
+            "texto": "artículo 14 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-21",
+            "texto": "artículo 21"
+          }
+        ],
+        "art-26": [
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-31",
+            "texto": "artículo 31"
+          }
+        ],
+        "art-27": [
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-29",
+            "texto": "artículo 29"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-34-d",
+            "texto": "artículo 34 d"
+          }
+        ],
+        "art-28": [
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-29",
+            "texto": "artículos 29"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-31-y",
+            "texto": "artículos 31 y"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-7-o",
+            "texto": "artículos 7 o"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-28-a",
+            "texto": "artículos 28 a"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-40-d",
+            "texto": "artículo 40 d"
+          }
+        ],
+        "art-29": [
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-45",
+            "texto": "artículo 45"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-76",
+            "texto": "artículo 76"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-44-y",
+            "texto": "artículos 44 y"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-10",
+            "texto": "artículo 10"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-29-a",
+            "texto": "artículos 29 a"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-5-y",
+            "texto": "artículo 5 y"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-29",
+            "texto": "artículos 29"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-59",
+            "texto": "artículos 59"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-27",
+            "texto": "artículo 27"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-8",
+            "texto": "artículos 8"
+          }
+        ],
+        "art-31": [
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-5",
+            "texto": "artículos 5"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-30",
+            "texto": "artículo 30"
+          }
+        ],
+        "art-33": [
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-59",
+            "texto": "artículos 59"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-54-d",
+            "texto": "artículo 54 d"
+          }
+        ],
+        "art-34": [
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-57-d",
+            "texto": "artículo 57 d"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-6-d",
+            "texto": "artículo 6 d"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-42-d",
+            "texto": "artículo 42 d"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-6-d",
+            "texto": "artículo 6 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-20",
+            "texto": "artículo 20"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-12",
+            "texto": "artículo 12"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-42-d",
+            "texto": "artículo 42 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-2613",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          }
+        ]
+      }
+    },
+    "BOE-A-2020-3434": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "articulo-primero-modificacion-de-la-ley-9-2012-de-14-de-novi": [
+          {
+            "idBoe": "BOE-A-2020-3434",
+            "articulo": "art-348-bis-y",
+            "texto": "artículos 348 bis y"
+          }
+        ],
+        "articulo-quinto-consideracion-excepcional-como-situacion-asi": [
+          {
+            "idBoe": "BOE-A-2020-3434",
+            "articulo": "art-156-d",
+            "texto": "artículo 156 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-3434",
+            "articulo": "art-1-d",
+            "texto": "artículo 1 d"
+          }
+        ],
+        "articulo-segundo-modificacion-de-la-ley-1-2013-de-14-de-mayo": [
+          {
+            "idBoe": "BOE-A-2020-3434",
+            "articulo": "art-1-d",
+            "texto": "artículo 1 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-3434",
+            "articulo": "art-3-d",
+            "texto": "artículo 3 d"
+          }
+        ],
+        "articulo-tercero-modificacion-del-real-decreto-84-2015-de-13": [
+          {
+            "idBoe": "BOE-A-2020-3434",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          },
+          {
+            "idBoe": "BOE-A-2020-3434",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          }
+        ]
+      }
+    },
+    "BOE-A-2020-2837": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2020-2837",
+            "articulo": "art-14",
+            "texto": "artículo 14"
+          },
+          {
+            "idBoe": "BOE-A-2020-2837",
+            "articulo": "art-16",
+            "texto": "artículo 16"
+          }
+        ],
+        "art-13": [
+          {
+            "idBoe": "BOE-A-2020-2837",
+            "articulo": "art-80",
+            "texto": "artículo 80"
+          },
+          {
+            "idBoe": "BOE-A-2020-2837",
+            "articulo": "art-22",
+            "texto": "artículo 22"
+          }
+        ],
+        "art-14": [
+          {
+            "idBoe": "BOE-A-2020-2837",
+            "articulo": "art-375-d",
+            "texto": "artículo 375 d"
+          }
+        ],
+        "art-15": [
+          {
+            "idBoe": "BOE-A-2020-2837",
+            "articulo": "art-374-d",
+            "texto": "artículo 374 d"
+          }
+        ],
+        "art-16": [
+          {
+            "idBoe": "BOE-A-2020-2837",
+            "articulo": "art-374-d",
+            "texto": "artículo 374 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-2837",
+            "articulo": "art-80",
+            "texto": "artículo 80"
+          },
+          {
+            "idBoe": "BOE-A-2020-2837",
+            "articulo": "art-22",
+            "texto": "artículo 22"
+          },
+          {
+            "idBoe": "BOE-A-2020-2837",
+            "articulo": "art-25-d",
+            "texto": "artículo 25 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-2837",
+            "articulo": "art-14",
+            "texto": "artículo 14"
+          },
+          {
+            "idBoe": "BOE-A-2020-2837",
+            "articulo": "art-24",
+            "texto": "artículo 24"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2020-2837",
+            "articulo": "art-374-d",
+            "texto": "artículo 374 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-2837",
+            "articulo": "art-381-y",
+            "texto": "artículos 381 y"
+          },
+          {
+            "idBoe": "BOE-A-2020-2837",
+            "articulo": "art-382-d",
+            "texto": "artículo 382 d"
+          }
+        ],
+        "art-20": [
+          {
+            "idBoe": "BOE-A-2020-2837",
+            "articulo": "art-95",
+            "texto": "artículo 95"
+          },
+          {
+            "idBoe": "BOE-A-2020-2837",
+            "articulo": "art-11-y",
+            "texto": "artículos 11 y"
+          }
+        ],
+        "art-35": [
+          {
+            "idBoe": "BOE-A-2020-2837",
+            "articulo": "art-31-d",
+            "texto": "artículo 31 d"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2020-2837",
+            "articulo": "art-24-y",
+            "texto": "artículos 24 y"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2020-2837",
+            "articulo": "art-14",
+            "texto": "artículo 14"
+          },
+          {
+            "idBoe": "BOE-A-2020-2837",
+            "articulo": "art-16",
+            "texto": "artículo 16"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2020-2837",
+            "articulo": "art-121-y",
+            "texto": "artículos 121 y"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2020-2837",
+            "articulo": "art-374",
+            "texto": "artículo 374"
+          }
+        ]
+      }
+    },
+    "BOE-A-2020-2738": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2020-2738",
+            "articulo": "art-7-d",
+            "texto": "artículo 7 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-2738",
+            "articulo": "art-96",
+            "texto": "artículo 96"
+          },
+          {
+            "idBoe": "BOE-A-2020-2738",
+            "articulo": "art-12",
+            "texto": "artículos 12"
+          },
+          {
+            "idBoe": "BOE-A-2020-2738",
+            "articulo": "art-6-d",
+            "texto": "artículo 6 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-2738",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-13": [
+          {
+            "idBoe": "BOE-A-2020-2738",
+            "articulo": "art-44",
+            "texto": "artículo 44"
+          }
+        ],
+        "art-14": [
+          {
+            "idBoe": "BOE-A-2020-2738",
+            "articulo": "art-39-d",
+            "texto": "artículo 39 d"
+          }
+        ],
+        "art-15": [
+          {
+            "idBoe": "BOE-A-2020-2738",
+            "articulo": "art-126-d",
+            "texto": "artículo 126 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-2738",
+            "articulo": "art-127-d",
+            "texto": "artículo 127 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-2738",
+            "articulo": "art-128-d",
+            "texto": "artículo 128 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-2738",
+            "articulo": "art-131-d",
+            "texto": "artículo 131 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2020-2109": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-2020-2109",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          }
+        ],
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2020-2109",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          },
+          {
+            "idBoe": "BOE-A-2020-2109",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          },
+          {
+            "idBoe": "BOE-A-2020-2109",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ],
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2020-2109",
+            "articulo": "art-4-y",
+            "texto": "artículos 4 y"
+          },
+          {
+            "idBoe": "BOE-A-2020-2109",
+            "articulo": "art-4-d",
+            "texto": "artículo 4 d"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2020-2109",
+            "articulo": "art-3-d",
+            "texto": "artículo 3 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-2109",
+            "articulo": "art-4-d",
+            "texto": "artículo 4 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-2109",
+            "articulo": "art-17-d",
+            "texto": "artículo 17 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-2109",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2020-2109",
+            "articulo": "art-65",
+            "texto": "artículo 65"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2020-2109",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          },
+          {
+            "idBoe": "BOE-A-2020-2109",
+            "articulo": "art-6-d",
+            "texto": "artículo 6 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-2109",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2020-2109",
+            "articulo": "art-33-d",
+            "texto": "artículo 33 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2020-909": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-2006-7899",
+            "articulo": "art-117-y",
+            "texto": "artículo 117 y de la disposición adicional vigesimoséptima de la Ley Orgánica 2/2006"
+          },
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-116",
+            "texto": "artículo 116"
+          },
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-22",
+            "texto": "artículo 22"
+          },
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-117",
+            "texto": "artículo 117"
+          },
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-10-d",
+            "texto": "artículo 10 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          },
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-6-d",
+            "texto": "artículo 6 d"
+          }
+        ],
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          },
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          },
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-624-d",
+            "texto": "artículo 624 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-32",
+            "texto": "artículo 32"
+          }
+        ],
+        "art-12": [
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-6-d",
+            "texto": "artículo 6 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          },
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          },
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          }
+        ],
+        "art-13": [
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-14": [
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-15": [
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-16": [
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-88-d",
+            "texto": "artículo 88 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          },
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-88",
+            "texto": "artículo 88"
+          },
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-7-d",
+            "texto": "artículo 7 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-27",
+            "texto": "artículo 27"
+          }
+        ],
+        "art-17": [
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-101-d",
+            "texto": "artículo 101 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-18": [
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-75-bis-d",
+            "texto": "artículo 75 bis d"
+          },
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-4-d",
+            "texto": "artículo 4 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-19": [
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-26",
+            "texto": "artículo 26"
+          }
+        ],
+        "art-20": [
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          },
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-21": [
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-22": [
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-1-d",
+            "texto": "artículo 1 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-149",
+            "texto": "artículos 149"
+          }
+        ],
+        "art-23": [
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-17-a",
+            "texto": "artículo 17 a"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-72",
+            "texto": "artículo 72"
+          },
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-111",
+            "texto": "artículo 111"
+          },
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-76-d",
+            "texto": "artículo 76 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-25-d",
+            "texto": "artículo 25 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-76-y",
+            "texto": "artículo 76 y"
+          },
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-149",
+            "texto": "artículos 149"
+          },
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-29-d",
+            "texto": "artículo 29 d"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-26",
+            "texto": "artículo 26"
+          },
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          },
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          },
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-33-d",
+            "texto": "artículo 33 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-21",
+            "texto": "artículo 21"
+          },
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-33",
+            "texto": "artículo 33"
+          },
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-24",
+            "texto": "artículo 24"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          },
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-10-d",
+            "texto": "artículo 10 d"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-10-d",
+            "texto": "artículo 10 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-10-d",
+            "texto": "artículo 10 d"
+          },
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          },
+          {
+            "idBoe": "BOE-A-2020-909",
+            "articulo": "art-6-d",
+            "texto": "artículo 6 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2019-18611": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2019-18611",
+            "articulo": "art-31-d",
+            "texto": "artículo 31 d"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2019-18611",
+            "articulo": "art-33",
+            "texto": "artículo 33"
+          },
+          {
+            "idBoe": "BOE-A-2019-18611",
+            "articulo": "art-6",
+            "texto": "artículos 6"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2019-18611",
+            "articulo": "art-122",
+            "texto": "artículo 122"
+          },
+          {
+            "idBoe": "BOE-A-2019-18611",
+            "articulo": "art-124-d",
+            "texto": "artículo 124 d"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2019-18611",
+            "articulo": "art-22-d",
+            "texto": "artículo 22 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-18611",
+            "articulo": "art-19",
+            "texto": "artículos 19"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2019-18611",
+            "articulo": "art-32-d",
+            "texto": "artículo 32 d"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2019-18611",
+            "articulo": "art-2-y",
+            "texto": "artículos 2 y"
+          },
+          {
+            "idBoe": "BOE-A-2019-18611",
+            "articulo": "art-58-d",
+            "texto": "artículos 58 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-18611",
+            "articulo": "art-27-d",
+            "texto": "artículo 27 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-18611",
+            "articulo": "art-35-y",
+            "texto": "artículo 35 y"
+          },
+          {
+            "idBoe": "BOE-A-2019-18611",
+            "articulo": "art-3-d",
+            "texto": "artículo 3 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-18611",
+            "articulo": "art-4-d",
+            "texto": "artículo 4 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-18611",
+            "articulo": "art-5-d",
+            "texto": "artículo 5 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-18611",
+            "articulo": "art-10-d",
+            "texto": "artículo 10 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-18611",
+            "articulo": "art-6-d",
+            "texto": "artículo 6 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-18611",
+            "articulo": "art-7-y",
+            "texto": "artículos 7 y"
+          },
+          {
+            "idBoe": "BOE-A-2019-18611",
+            "articulo": "art-9-d",
+            "texto": "artículo 9 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2019-18614": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2019-18614",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ],
+        "art-14": [
+          {
+            "idBoe": "BOE-A-2019-18614",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ],
+        "art-15": [
+          {
+            "idBoe": "BOE-A-2019-18614",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          },
+          {
+            "idBoe": "BOE-A-2019-18614",
+            "articulo": "art-17",
+            "texto": "artículo 17"
+          },
+          {
+            "idBoe": "BOE-A-2019-18614",
+            "articulo": "art-10",
+            "texto": "artículo 10"
+          },
+          {
+            "idBoe": "BOE-A-2019-18614",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          }
+        ],
+        "art-16": [
+          {
+            "idBoe": "BOE-A-2019-18614",
+            "articulo": "art-83-d",
+            "texto": "artículo 83 d"
+          }
+        ],
+        "art-17": [
+          {
+            "idBoe": "BOE-A-2019-18614",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ],
+        "art-18": [
+          {
+            "idBoe": "BOE-A-2019-18614",
+            "articulo": "art-16",
+            "texto": "artículo 16"
+          },
+          {
+            "idBoe": "BOE-A-2019-18614",
+            "articulo": "art-15",
+            "texto": "artículo 15"
+          },
+          {
+            "idBoe": "BOE-A-2019-18614",
+            "articulo": "art-17",
+            "texto": "artículo 17"
+          }
+        ],
+        "art-19": [
+          {
+            "idBoe": "BOE-A-2019-18614",
+            "articulo": "art-15",
+            "texto": "artículo 15"
+          }
+        ],
+        "art-20": [
+          {
+            "idBoe": "BOE-A-2019-18614",
+            "articulo": "art-15",
+            "texto": "artículo 15"
+          }
+        ],
+        "art-21": [
+          {
+            "idBoe": "BOE-A-2019-18614",
+            "articulo": "art-141-d",
+            "texto": "artículo 141 d"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2019-18614",
+            "articulo": "art-82-d",
+            "texto": "artículo 82 d"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2019-18614",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2019-18614",
+            "articulo": "art-9-y",
+            "texto": "artículo 9 y"
+          },
+          {
+            "idBoe": "BOE-A-2019-18614",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          }
+        ]
+      }
+    },
+    "BOE-A-2019-18361": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-2019-18361",
+            "articulo": "art-4-d",
+            "texto": "artículo 4 d"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2019-18361",
+            "articulo": "art-4-d",
+            "texto": "artículo 4 d"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2019-18361",
+            "articulo": "art-10",
+            "texto": "artículo 10"
+          },
+          {
+            "idBoe": "BOE-A-2019-18361",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2019-18361",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2019-18361",
+            "articulo": "art-10",
+            "texto": "artículo 10"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2019-18361",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2019-18361",
+            "articulo": "art-117",
+            "texto": "artículo 117"
+          },
+          {
+            "idBoe": "BOE-A-2019-18361",
+            "articulo": "art-10-s",
+            "texto": "artículo 10 s"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2019-18361",
+            "articulo": "art-3-y",
+            "texto": "artículos 3 y"
+          }
+        ]
+      }
+    },
+    "BOE-A-2019-16637": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2019-16637",
+            "articulo": "art-5-y",
+            "texto": "artículo 5 y"
+          }
+        ],
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2019-16637",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          },
+          {
+            "idBoe": "BOE-A-2019-16637",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2019-16637",
+            "articulo": "art-3-d",
+            "texto": "artículo 3 d"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2019-16637",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2019-16637",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2019-16637",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          },
+          {
+            "idBoe": "BOE-A-2019-16637",
+            "articulo": "art-8-y",
+            "texto": "artículo 8 y"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2019-16637",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          }
+        ],
+        "art-7-bis": [
+          {
+            "idBoe": "BOE-A-2019-16637",
+            "articulo": "art-7-s",
+            "texto": "artículo 7 s"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2019-16637",
+            "articulo": "art-5",
+            "texto": "artículos 5"
+          }
+        ]
+      }
+    },
+    "BOE-A-2019-16635": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-2019-16635",
+            "articulo": "art-6-d",
+            "texto": "artículo 6 d"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2019-16635",
+            "articulo": "art-6-d",
+            "texto": "artículo 6 d"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2019-16635",
+            "articulo": "art-11",
+            "texto": "artículo 11"
+          },
+          {
+            "idBoe": "BOE-A-2019-16635",
+            "articulo": "art-23",
+            "texto": "artículos 23"
+          },
+          {
+            "idBoe": "BOE-A-2019-16635",
+            "articulo": "art-49-a",
+            "texto": "artículos 49 a"
+          },
+          {
+            "idBoe": "BOE-A-2019-16635",
+            "articulo": "art-52",
+            "texto": "artículos 52"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2019-16635",
+            "articulo": "art-6-d",
+            "texto": "artículo 6 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-16635",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2019-16635",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          },
+          {
+            "idBoe": "BOE-A-2019-16635",
+            "articulo": "art-44-d",
+            "texto": "artículo 44 d"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2019-16635",
+            "articulo": "art-15-a",
+            "texto": "artículos 15 a"
+          }
+        ]
+      }
+    },
+    "BOE-A-2019-15604": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2019-15604",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          },
+          {
+            "idBoe": "BOE-A-2019-15604",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-12": [
+          {
+            "idBoe": "BOE-A-2019-15604",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          }
+        ],
+        "art-13": [
+          {
+            "idBoe": "BOE-A-2019-15604",
+            "articulo": "art-23-d",
+            "texto": "artículo 23 d"
+          }
+        ],
+        "art-15": [
+          {
+            "idBoe": "BOE-A-2019-15604",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          },
+          {
+            "idBoe": "BOE-A-2019-15604",
+            "articulo": "art-62-d",
+            "texto": "artículo 62 d"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2019-15604",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          }
+        ]
+      }
+    },
+    "BOE-A-2019-14482": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2019-14482",
+            "articulo": "art-2-s",
+            "texto": "artículo 2 s"
+          },
+          {
+            "idBoe": "BOE-A-2019-14482",
+            "articulo": "art-40",
+            "texto": "artículo 40"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2019-14482",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2019-14482",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2019-14482",
+            "articulo": "art-1-p",
+            "texto": "artículo 1 p"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2019-14482",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2019-14482",
+            "articulo": "art-5-d",
+            "texto": "artículo 5 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2019-13789": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2019-13789",
+            "articulo": "art-1-s",
+            "texto": "artículo 1 s"
+          }
+        ]
+      }
+    },
+    "BOE-A-2019-14635": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2019-14635",
+            "articulo": "art-12-a",
+            "texto": "artículos 12 a"
+          },
+          {
+            "idBoe": "BOE-A-2019-14635",
+            "articulo": "art-59",
+            "texto": "artículos 59"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2019-14635",
+            "articulo": "art-12-a",
+            "texto": "artículos 12 a"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2019-14635",
+            "articulo": "art-2-y",
+            "texto": "artículos 2 y"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2019-14635",
+            "articulo": "art-111-a",
+            "texto": "artículos 111 a"
+          },
+          {
+            "idBoe": "BOE-A-2019-14635",
+            "articulo": "art-76-a",
+            "texto": "artículos 76 a"
+          },
+          {
+            "idBoe": "BOE-A-2019-14635",
+            "articulo": "art-7-d",
+            "texto": "artículo 7 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-14635",
+            "articulo": "art-125-d",
+            "texto": "artículo 125 d"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2019-14635",
+            "articulo": "art-121-d",
+            "texto": "artículo 121 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-14635",
+            "articulo": "art-20-d",
+            "texto": "artículo 20 d"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2019-14635",
+            "articulo": "art-20-d",
+            "texto": "artículo 20 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-14635",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-14635",
+            "articulo": "art-106-d",
+            "texto": "artículo 106 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-14635",
+            "articulo": "art-107-d",
+            "texto": "artículo 107 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-14635",
+            "articulo": "art-124-d",
+            "texto": "artículo 124 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2019-15229": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2019-15229",
+            "articulo": "art-138",
+            "texto": "artículo 138"
+          }
+        ]
+      }
+    },
+    "BOE-A-2019-13409": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-14": [
+          {
+            "idBoe": "BOE-A-2019-13409",
+            "articulo": "art-120-d",
+            "texto": "artículo 120 d"
+          }
+        ],
+        "art-16": [
+          {
+            "idBoe": "BOE-A-2019-13409",
+            "articulo": "art-120-d",
+            "texto": "artículo 120 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-13409",
+            "articulo": "art-52-d",
+            "texto": "artículo 52 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-13409",
+            "articulo": "art-236",
+            "texto": "artículo 236"
+          }
+        ],
+        "art-17": [
+          {
+            "idBoe": "BOE-A-2019-13409",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2019-13409",
+            "articulo": "art-9-d",
+            "texto": "artículo 9 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-13409",
+            "articulo": "art-28-d",
+            "texto": "artículo 28 d"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2019-13409",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          },
+          {
+            "idBoe": "BOE-A-2019-13409",
+            "articulo": "art-107-y",
+            "texto": "artículos 107 y"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2019-13409",
+            "articulo": "art-1-h",
+            "texto": "artículo 1 h"
+          },
+          {
+            "idBoe": "BOE-A-2019-13409",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2019-13409",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          },
+          {
+            "idBoe": "BOE-A-2019-13409",
+            "articulo": "art-9-d",
+            "texto": "artículo 9 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-13409",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2019-13409",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          },
+          {
+            "idBoe": "BOE-A-2019-13409",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          },
+          {
+            "idBoe": "BOE-A-2019-13409",
+            "articulo": "art-47-y",
+            "texto": "artículos 47 y"
+          },
+          {
+            "idBoe": "BOE-A-2019-13409",
+            "articulo": "art-338-d",
+            "texto": "artículo 338 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-13409",
+            "articulo": "art-1-d",
+            "texto": "artículo 1 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-13409",
+            "articulo": "art-272",
+            "texto": "artículo 272"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2019-13409",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          },
+          {
+            "idBoe": "BOE-A-2019-13409",
+            "articulo": "art-37",
+            "texto": "artículo 37"
+          },
+          {
+            "idBoe": "BOE-A-2019-13409",
+            "articulo": "art-38",
+            "texto": "artículo 38"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2019-13409",
+            "articulo": "art-22-y",
+            "texto": "artículos 22 y"
+          },
+          {
+            "idBoe": "BOE-A-2019-13409",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2019-13409",
+            "articulo": "art-1-q",
+            "texto": "artículo 1 q"
+          },
+          {
+            "idBoe": "BOE-A-2019-13409",
+            "articulo": "art-25",
+            "texto": "artículo 25"
+          }
+        ]
+      }
+    },
+    "BOE-A-2019-9736": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2019-9736",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          }
+        ],
+        "art-13": [
+          {
+            "idBoe": "BOE-A-2019-9736",
+            "articulo": "art-17",
+            "texto": "artículo 17"
+          },
+          {
+            "idBoe": "BOE-A-2019-9736",
+            "articulo": "art-37",
+            "texto": "artículo 37"
+          }
+        ],
+        "art-14": [
+          {
+            "idBoe": "BOE-A-2019-9736",
+            "articulo": "art-90-d",
+            "texto": "artículo 90 d"
+          }
+        ],
+        "art-15": [
+          {
+            "idBoe": "BOE-A-2019-9736",
+            "articulo": "art-18-y",
+            "texto": "artículos 18 y"
+          }
+        ],
+        "art-16": [
+          {
+            "idBoe": "BOE-A-2019-9736",
+            "articulo": "art-88-d",
+            "texto": "artículo 88 d"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2019-9736",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2019-9736",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          },
+          {
+            "idBoe": "BOE-A-2019-9736",
+            "articulo": "art-13-y",
+            "texto": "artículos 13 y"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2019-9736",
+            "articulo": "art-11-a",
+            "texto": "artículo 11 a"
+          },
+          {
+            "idBoe": "BOE-A-2019-9736",
+            "articulo": "art-3-d",
+            "texto": "artículo 3 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-9736",
+            "articulo": "art-107-y",
+            "texto": "artículos 107 y"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2019-9736",
+            "articulo": "art-13",
+            "texto": "artículo 13"
+          },
+          {
+            "idBoe": "BOE-A-2019-9736",
+            "articulo": "art-16",
+            "texto": "artículo 16"
+          },
+          {
+            "idBoe": "BOE-A-2019-9736",
+            "articulo": "art-32-d",
+            "texto": "artículo 32 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-9736",
+            "articulo": "art-23",
+            "texto": "artículo 23"
+          },
+          {
+            "idBoe": "BOE-A-2019-9736",
+            "articulo": "art-22-d",
+            "texto": "artículo 22 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-9736",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          },
+          {
+            "idBoe": "BOE-A-2019-9736",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          },
+          {
+            "idBoe": "BOE-A-2019-9736",
+            "articulo": "art-69-d",
+            "texto": "artículo 69 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-9736",
+            "articulo": "art-11",
+            "texto": "artículo 11"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2019-9736",
+            "articulo": "art-24-d",
+            "texto": "artículo 24 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-9736",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          },
+          {
+            "idBoe": "BOE-A-2019-9736",
+            "articulo": "art-23",
+            "texto": "artículo 23"
+          },
+          {
+            "idBoe": "BOE-A-2019-9736",
+            "articulo": "art-68-d",
+            "texto": "artículo 68 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-9736",
+            "articulo": "art-45",
+            "texto": "artículo 45"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2019-9736",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          },
+          {
+            "idBoe": "BOE-A-2019-9736",
+            "articulo": "art-24-d",
+            "texto": "artículo 24 d"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2019-9736",
+            "articulo": "art-27-d",
+            "texto": "artículo 27 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-9736",
+            "articulo": "art-18-y",
+            "texto": "artículos 18 y"
+          }
+        ]
+      }
+    },
+    "BOE-A-2019-9513": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {}
+    },
+    "BOE-A-2019-10359": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2019-10359",
+            "articulo": "art-9-y",
+            "texto": "artículos 9 y"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2019-10359",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2019-10359",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2019-10359",
+            "articulo": "art-3-y",
+            "texto": "artículos 3 y"
+          },
+          {
+            "idBoe": "BOE-A-2019-10359",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          },
+          {
+            "idBoe": "BOE-A-2019-10359",
+            "articulo": "art-3",
+            "texto": "artículos 3"
+          },
+          {
+            "idBoe": "BOE-A-2019-10359",
+            "articulo": "art-12",
+            "texto": "artículos 12"
+          },
+          {
+            "idBoe": "BOE-A-2019-10359",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2019-10359",
+            "articulo": "art-3-y",
+            "texto": "artículos 3 y"
+          },
+          {
+            "idBoe": "BOE-A-2019-10359",
+            "articulo": "art-138",
+            "texto": "artículo 138"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2019-10359",
+            "articulo": "art-11-d",
+            "texto": "artículo 11 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2019-7782": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-2019-7782",
+            "articulo": "art-25",
+            "texto": "artículo 25"
+          }
+        ],
+        "art-12": [
+          {
+            "idBoe": "BOE-A-2019-7782",
+            "articulo": "art-17-y",
+            "texto": "artículos 17 y"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2019-7782",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          },
+          {
+            "idBoe": "BOE-A-2019-7782",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          },
+          {
+            "idBoe": "BOE-A-2019-7782",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2019-7782",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2019-7782",
+            "articulo": "art-89",
+            "texto": "artículo 89"
+          },
+          {
+            "idBoe": "BOE-A-2019-7782",
+            "articulo": "art-17",
+            "texto": "artículo 17"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2019-7782",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          },
+          {
+            "idBoe": "BOE-A-2019-7782",
+            "articulo": "art-11",
+            "texto": "artículo 11"
+          },
+          {
+            "idBoe": "BOE-A-2019-7782",
+            "articulo": "art-121-y",
+            "texto": "artículos 121 y"
+          }
+        ]
+      }
+    },
+    "BOE-A-2019-7429": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          }
+        ],
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          }
+        ],
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-10",
+            "texto": "artículo 10"
+          }
+        ],
+        "art-13": [
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-22",
+            "texto": "artículo 22"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-41",
+            "texto": "artículo 41"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-25",
+            "texto": "artículo 25"
+          }
+        ],
+        "art-14": [
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-14-d",
+            "texto": "artículo 14 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-10",
+            "texto": "artículo 10"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-19-d",
+            "texto": "artículo 19 d"
+          }
+        ],
+        "art-14-bis": [
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-14",
+            "texto": "artículo 14"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-13",
+            "texto": "artículo 13"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-29-d",
+            "texto": "artículo 29 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-68-d",
+            "texto": "artículo 68 d"
+          }
+        ],
+        "art-15": [
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-42",
+            "texto": "artículo 42"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-18-y",
+            "texto": "artículos 18 y"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-18-d",
+            "texto": "artículo 18 d"
+          }
+        ],
+        "art-16": [
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-30",
+            "texto": "artículo 30"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-76-d",
+            "texto": "artículo 76 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-78-d",
+            "texto": "artículo 78 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-19",
+            "texto": "artículo 19"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-72-d",
+            "texto": "artículo 72 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-72",
+            "texto": "artículo 72"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-12-d",
+            "texto": "artículo 12 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-15",
+            "texto": "artículo 15"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-18",
+            "texto": "artículo 18"
+          }
+        ],
+        "art-18": [
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-13-d",
+            "texto": "artículo 13 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-15-d",
+            "texto": "artículo 15 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-13-l",
+            "texto": "artículo 13 l"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-13",
+            "texto": "artículo 13"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-4-a",
+            "texto": "artículo 4 a"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-37",
+            "texto": "artículo 37"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-15",
+            "texto": "artículo 15"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-14-d",
+            "texto": "artículo 14 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-13-d",
+            "texto": "artículo 13 d"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-57-d",
+            "texto": "artículo 57 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-19",
+            "texto": "artículo 19"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-16",
+            "texto": "artículo 16"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-5-y",
+            "texto": "artículo 5 y"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-16-d",
+            "texto": "artículo 16 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-19-d",
+            "texto": "artículo 19 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-107-y",
+            "texto": "artículos 107 y"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-21-d",
+            "texto": "artículo 21 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-107",
+            "texto": "artículo 107"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-108",
+            "texto": "artículo 108"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-41",
+            "texto": "artículo 41"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-4-y",
+            "texto": "artículos 4 y"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-16-d",
+            "texto": "artículo 16 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-25-d",
+            "texto": "artículo 25 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-13-d",
+            "texto": "artículo 13 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-14-d",
+            "texto": "artículo 14 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-95",
+            "texto": "artículo 95"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-28",
+            "texto": "artículo 28"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-22-d",
+            "texto": "artículo 22 d"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-40-y",
+            "texto": "artículo 40 y"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-41",
+            "texto": "artículo 41"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-23",
+            "texto": "artículo 23"
+          },
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-45",
+            "texto": "artículo 45"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2019-7429",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          }
+        ]
+      }
+    },
+    "BOE-A-2019-7347": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-2019-7347",
+            "articulo": "art-4-d",
+            "texto": "artículo 4 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-7347",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2019-7347",
+            "articulo": "art-6-bis",
+            "texto": "artículo 6 bis"
+          }
+        ]
+      }
+    },
+    "BOE-A-2019-6351": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2019-6351",
+            "articulo": "art-27-d",
+            "texto": "artículo 27 d"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2019-6351",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          },
+          {
+            "idBoe": "BOE-A-2019-6351",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2019-6351",
+            "articulo": "art-29",
+            "texto": "artículo 29"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2019-6351",
+            "articulo": "art-47-d",
+            "texto": "artículo 47 d"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2019-6351",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          },
+          {
+            "idBoe": "BOE-A-2019-6351",
+            "articulo": "art-3-d",
+            "texto": "artículo 3 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-6351",
+            "articulo": "art-6-d",
+            "texto": "artículo 6 d"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2019-6351",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          },
+          {
+            "idBoe": "BOE-A-2019-6351",
+            "articulo": "art-29",
+            "texto": "artículo 29"
+          },
+          {
+            "idBoe": "BOE-A-2019-6351",
+            "articulo": "art-6-d",
+            "texto": "artículo 6 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2019-5816": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-12": [
+          {
+            "idBoe": "BOE-A-2019-5816",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          },
+          {
+            "idBoe": "BOE-A-2019-5816",
+            "articulo": "art-10",
+            "texto": "artículo 10"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2019-5816",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          },
+          {
+            "idBoe": "BOE-A-2019-5816",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2019-5816",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          },
+          {
+            "idBoe": "BOE-A-2019-5816",
+            "articulo": "art-14",
+            "texto": "artículo 14"
+          },
+          {
+            "idBoe": "BOE-A-2019-5816",
+            "articulo": "art-16",
+            "texto": "artículo 16"
+          },
+          {
+            "idBoe": "BOE-A-2019-5816",
+            "articulo": "art-6-y",
+            "texto": "artículo 6 y"
+          },
+          {
+            "idBoe": "BOE-A-2019-5816",
+            "articulo": "art-21",
+            "texto": "artículo 21"
+          },
+          {
+            "idBoe": "BOE-A-2019-5816",
+            "articulo": "art-24-d",
+            "texto": "artículo 24 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-5816",
+            "articulo": "art-112-d",
+            "texto": "artículo 112 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-5816",
+            "articulo": "art-121-d",
+            "texto": "artículo 121 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-5816",
+            "articulo": "art-17-s",
+            "texto": "artículo 17 s"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2019-5816",
+            "articulo": "art-74-ter-d",
+            "texto": "artículo 74 ter d"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2019-5816",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2019-5816",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          },
+          {
+            "idBoe": "BOE-A-2019-5816",
+            "articulo": "art-13",
+            "texto": "artículo 13"
+          }
+        ]
+      }
+    },
+    "BOE-A-2019-5332": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {}
+    },
+    "BOE-A-2019-5243": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-2019-5243",
+            "articulo": "art-18-d",
+            "texto": "artículo 18 d"
+          }
+        ],
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2019-5243",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          },
+          {
+            "idBoe": "BOE-A-2019-5243",
+            "articulo": "art-38",
+            "texto": "artículo 38"
+          }
+        ],
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2019-5243",
+            "articulo": "art-18-d",
+            "texto": "artículo 18 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-5243",
+            "articulo": "art-34-d",
+            "texto": "artículo 34 d"
+          }
+        ],
+        "art-12": [
+          {
+            "idBoe": "BOE-A-2019-5243",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          },
+          {
+            "idBoe": "BOE-A-2019-5243",
+            "articulo": "art-38-d",
+            "texto": "artículo 38 d"
+          }
+        ],
+        "art-13": [
+          {
+            "idBoe": "BOE-A-2019-5243",
+            "articulo": "art-18-d",
+            "texto": "artículo 18 d"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2019-5243",
+            "articulo": "art-18-d",
+            "texto": "artículo 18 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-5243",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2019-5243",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2019-5243",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2019-5243",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-5243",
+            "articulo": "art-45",
+            "texto": "artículo 45"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2019-5243",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          },
+          {
+            "idBoe": "BOE-A-2019-5243",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2019-5243",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2019-5243",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          }
+        ]
+      }
+    },
+    "BOE-A-2019-4151": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-2019-4151",
+            "articulo": "art-4-d",
+            "texto": "artículo 4 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-4151",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2019-4151",
+            "articulo": "art-6-bis",
+            "texto": "artículo 6 bis"
+          }
+        ]
+      }
+    },
+    "BOE-A-2019-4671": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2019-4671",
+            "articulo": "art-3-e",
+            "texto": "artículo 3 e"
+          },
+          {
+            "idBoe": "BOE-A-2019-4671",
+            "articulo": "art-20",
+            "texto": "artículo 20"
+          },
+          {
+            "idBoe": "BOE-A-2019-4671",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          },
+          {
+            "idBoe": "BOE-A-2019-4671",
+            "articulo": "art-13-d",
+            "texto": "artículo 13 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-4671",
+            "articulo": "art-57-d",
+            "texto": "artículo 57 d"
+          }
+        ],
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2019-4671",
+            "articulo": "art-62",
+            "texto": "artículo 62"
+          },
+          {
+            "idBoe": "BOE-A-2019-4671",
+            "articulo": "art-66",
+            "texto": "artículo 66"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2019-4671",
+            "articulo": "art-3-d",
+            "texto": "artículo 3 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-4671",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          },
+          {
+            "idBoe": "BOE-A-2019-4671",
+            "articulo": "art-107-d",
+            "texto": "artículo 107 d"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2019-4671",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-4671",
+            "articulo": "art-82-d",
+            "texto": "artículo 82 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-4671",
+            "articulo": "art-10",
+            "texto": "artículo 10"
+          },
+          {
+            "idBoe": "BOE-A-2019-4671",
+            "articulo": "art-20",
+            "texto": "artículo 20"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2019-4671",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2019-4671",
+            "articulo": "art-45",
+            "texto": "artículo 45"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2019-4671",
+            "articulo": "art-18-y",
+            "texto": "artículos 18 y"
+          },
+          {
+            "idBoe": "BOE-A-2019-4671",
+            "articulo": "art-20",
+            "texto": "artículo 20"
+          },
+          {
+            "idBoe": "BOE-A-2019-4671",
+            "articulo": "art-9-y",
+            "texto": "artículos 9 y"
+          },
+          {
+            "idBoe": "BOE-A-2019-4671",
+            "articulo": "art-14-d",
+            "texto": "artículo 14 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-4671",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          },
+          {
+            "idBoe": "BOE-A-2019-4671",
+            "articulo": "art-4-d",
+            "texto": "artículo 4 d"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2019-4671",
+            "articulo": "art-20",
+            "texto": "artículo 20"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2019-4671",
+            "articulo": "art-20",
+            "texto": "artículo 20"
+          }
+        ]
+      }
+    },
+    "BOE-A-2019-4674": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-32",
+            "texto": "artículo 32"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-30-d",
+            "texto": "artículo 30 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ],
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-3-d",
+            "texto": "artículo 3 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-2-y",
+            "texto": "artículos 2 y"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-13-d",
+            "texto": "artículo 13 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-66-d",
+            "texto": "artículo 66 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-21-d",
+            "texto": "artículo 21 d"
+          }
+        ],
+        "art-12": [
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-3-d",
+            "texto": "artículo 3 d"
+          }
+        ],
+        "art-13": [
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-11",
+            "texto": "artículo 11"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-12",
+            "texto": "artículo 12"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-9-d",
+            "texto": "artículo 9 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          }
+        ],
+        "art-14": [
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-3-d",
+            "texto": "artículo 3 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-13-d",
+            "texto": "artículo 13 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-11-d",
+            "texto": "artículo 11 d"
+          }
+        ],
+        "art-15": [
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-17-d",
+            "texto": "artículo 17 d"
+          }
+        ],
+        "art-16": [
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-11",
+            "texto": "artículo 11"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-12-y",
+            "texto": "artículos 12 y"
+          }
+        ],
+        "art-17": [
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-12",
+            "texto": "artículo 12"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-12-d",
+            "texto": "artículo 12 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-17",
+            "texto": "artículo 17"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-23-y",
+            "texto": "artículos 23 y"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-25",
+            "texto": "artículo 25"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-26-y",
+            "texto": "artículo 26 y"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-27-d",
+            "texto": "artículo 27 d"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-9-d",
+            "texto": "artículo 9 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-17-d",
+            "texto": "artículo 17 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-8-d",
+            "texto": "artículo 8 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-31-y",
+            "texto": "artículos 31 y"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-17",
+            "texto": "artículo 17"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-4-d",
+            "texto": "artículo 4 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-16",
+            "texto": "artículo 16"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-10-d",
+            "texto": "artículo 10 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-10",
+            "texto": "artículo 10"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-25",
+            "texto": "artículo 25"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-24-d",
+            "texto": "artículo 24 d"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-25",
+            "texto": "artículo 25"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-24-d",
+            "texto": "artículo 24 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-33",
+            "texto": "artículos 33"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-15-d",
+            "texto": "artículo 15 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-12",
+            "texto": "artículo 12"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-30-d",
+            "texto": "artículo 30 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-31-d",
+            "texto": "artículo 31 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-32-d",
+            "texto": "artículo 32 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-13-d",
+            "texto": "artículo 13 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-18",
+            "texto": "artículo 18"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-20",
+            "texto": "artículo 20"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-26-y",
+            "texto": "artículo 26 y"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-27-d",
+            "texto": "artículo 27 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-21",
+            "texto": "artículo 21"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-22",
+            "texto": "artículo 22"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-23",
+            "texto": "artículo 23"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-17",
+            "texto": "artículos 17"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-24",
+            "texto": "artículo 24"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-4-d",
+            "texto": "artículo 4 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-26",
+            "texto": "artículo 26"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-27",
+            "texto": "artículo 27"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-10-d",
+            "texto": "artículo 10 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-31-d",
+            "texto": "artículo 31 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-4674",
+            "articulo": "art-18",
+            "texto": "artículo 18"
+          }
+        ]
+      }
+    },
+    "BOE-A-2019-4675": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-2019-4675",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          }
+        ],
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2019-4675",
+            "articulo": "art-11",
+            "texto": "artículo 11"
+          },
+          {
+            "idBoe": "BOE-A-2019-4675",
+            "articulo": "art-6-s",
+            "texto": "artículo 6 s"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2019-4675",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2019-4675",
+            "articulo": "art-9-y",
+            "texto": "artículo 9 y"
+          },
+          {
+            "idBoe": "BOE-A-2019-4675",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          },
+          {
+            "idBoe": "BOE-A-2019-4675",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2019-4675",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2019-4675",
+            "articulo": "art-11-d",
+            "texto": "artículo 11 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-4675",
+            "articulo": "art-8-d",
+            "texto": "artículo 8 d"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2019-4675",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          },
+          {
+            "idBoe": "BOE-A-2019-4675",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          },
+          {
+            "idBoe": "BOE-A-2019-4675",
+            "articulo": "art-4-d",
+            "texto": "artículo 4 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-4675",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          },
+          {
+            "idBoe": "BOE-A-2019-4675",
+            "articulo": "art-4-y",
+            "texto": "artículos 4 y"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2019-4675",
+            "articulo": "art-6-y",
+            "texto": "artículo 6 y"
+          },
+          {
+            "idBoe": "BOE-A-2019-4675",
+            "articulo": "art-7-p",
+            "texto": "artículo 7 p"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2019-4675",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          }
+        ]
+      }
+    },
+    "BOE-A-2019-4248": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {}
+    },
+    "BOE-A-2019-4357": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2019-4357",
+            "articulo": "art-9-d",
+            "texto": "artículo 9 d"
+          }
+        ],
+        "art-12": [
+          {
+            "idBoe": "BOE-A-2019-4357",
+            "articulo": "art-9-d",
+            "texto": "artículo 9 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-4357",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-4357",
+            "articulo": "art-3-d",
+            "texto": "artículo 3 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-4357",
+            "articulo": "art-4-d",
+            "texto": "artículo 4 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-4357",
+            "articulo": "art-3",
+            "texto": "artículos 3"
+          }
+        ],
+        "art-13": [
+          {
+            "idBoe": "BOE-A-2019-4357",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          }
+        ],
+        "art-14": [
+          {
+            "idBoe": "BOE-A-2019-4357",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-15": [
+          {
+            "idBoe": "BOE-A-2019-4357",
+            "articulo": "art-9-d",
+            "texto": "artículo 9 d"
+          }
+        ],
+        "art-17": [
+          {
+            "idBoe": "BOE-A-2019-4357",
+            "articulo": "art-13",
+            "texto": "artículo 13"
+          }
+        ],
+        "art-21": [
+          {
+            "idBoe": "BOE-A-2019-4357",
+            "articulo": "art-16-d",
+            "texto": "artículo 16 d"
+          }
+        ],
+        "art-22": [
+          {
+            "idBoe": "BOE-A-2019-4357",
+            "articulo": "art-19-d",
+            "texto": "artículo 19 d"
+          }
+        ],
+        "art-23": [
+          {
+            "idBoe": "BOE-A-2019-4357",
+            "articulo": "art-13-d",
+            "texto": "artículo 13 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-4357",
+            "articulo": "art-23-a",
+            "texto": "artículo 23 a"
+          }
+        ],
+        "art-24": [
+          {
+            "idBoe": "BOE-A-2019-4357",
+            "articulo": "art-20-y",
+            "texto": "artículos 20 y"
+          },
+          {
+            "idBoe": "BOE-A-2019-4357",
+            "articulo": "art-3-d",
+            "texto": "artículo 3 d"
+          }
+        ],
+        "art-27": [
+          {
+            "idBoe": "BOE-A-2019-4357",
+            "articulo": "art-13-d",
+            "texto": "artículo 13 d"
+          }
+        ],
+        "art-29": [
+          {
+            "idBoe": "BOE-A-2019-4357",
+            "articulo": "art-27",
+            "texto": "artículo 27"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2019-4357",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2019-4357",
+            "articulo": "art-14-d",
+            "texto": "artículo 14 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-4357",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2019-4357",
+            "articulo": "art-7-d",
+            "texto": "artículo 7 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-4357",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          },
+          {
+            "idBoe": "BOE-A-2019-4357",
+            "articulo": "art-8-d",
+            "texto": "artículo 8 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-4357",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          }
+        ]
+      }
+    },
+    "BOE-A-2019-4359": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-29": [
+          {
+            "idBoe": "BOE-A-2019-4359",
+            "articulo": "art-5-d",
+            "texto": "Artículo 5 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2019-3816": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-107-y",
+            "texto": "artículos 107 y"
+          }
+        ],
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-45",
+            "texto": "artículo 45"
+          },
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-42",
+            "texto": "artículo 42"
+          }
+        ],
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-22",
+            "texto": "artículo 22"
+          },
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-24-d",
+            "texto": "artículo 24 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-6-d",
+            "texto": "artículo 6 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-27-d",
+            "texto": "artículo 27 d"
+          }
+        ],
+        "art-12": [
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-25",
+            "texto": "artículo 25"
+          }
+        ],
+        "art-13": [
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-14-d",
+            "texto": "artículo 14 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-19",
+            "texto": "artículo 19"
+          },
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-107-y",
+            "texto": "artículos 107 y"
+          }
+        ],
+        "art-14": [
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-69-y",
+            "texto": "artículos 69 y"
+          },
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-78",
+            "texto": "artículo 78"
+          },
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-72-d",
+            "texto": "artículo 72 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-72",
+            "texto": "artículo 72"
+          },
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-14-bis-d",
+            "texto": "artículo 14 bis d"
+          },
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-74-d",
+            "texto": "artículo 74 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-74",
+            "texto": "artículo 74"
+          },
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-17",
+            "texto": "artículo 17"
+          },
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-16",
+            "texto": "artículo 16"
+          }
+        ],
+        "art-14-bis": [
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-14",
+            "texto": "artículo 14"
+          },
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-1-y",
+            "texto": "artículo 1 y"
+          },
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-15": [
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-34-d",
+            "texto": "artículo 34 d"
+          }
+        ],
+        "art-16": [
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-37",
+            "texto": "artículo 37"
+          },
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          }
+        ],
+        "art-17": [
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-32-d",
+            "texto": "artículo 32 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-16-d",
+            "texto": "artículo 16 d"
+          }
+        ],
+        "art-18": [
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          },
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-1-y",
+            "texto": "artículo 1 y"
+          },
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-46-d",
+            "texto": "artículo 46 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-13",
+            "texto": "artículo 13"
+          },
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-29-d",
+            "texto": "artículo 29 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-68-d",
+            "texto": "artículo 68 d"
+          }
+        ],
+        "art-19": [
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-42",
+            "texto": "artículo 42"
+          },
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-18-y",
+            "texto": "artículos 18 y"
+          },
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-18-d",
+            "texto": "artículo 18 d"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-21": [
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-56-d",
+            "texto": "artículo 56 d"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-13-d",
+            "texto": "artículo 13 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-21-d",
+            "texto": "artículo 21 d"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-57-d",
+            "texto": "artículo 57 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-1-y",
+            "texto": "artículo 1 y"
+          },
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          },
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          },
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-17",
+            "texto": "artículo 17"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-14",
+            "texto": "artículo 14"
+          },
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-28-d",
+            "texto": "artículo 28 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-25-d",
+            "texto": "artículo 25 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-13-d",
+            "texto": "artículo 13 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-19-d",
+            "texto": "artículo 19 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-28",
+            "texto": "artículo 28"
+          },
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-18-d",
+            "texto": "artículo 18 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-68-d",
+            "texto": "artículo 68 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-21-d",
+            "texto": "artículo 21 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-3816",
+            "articulo": "art-68",
+            "texto": "artículo 68"
+          }
+        ]
+      }
+    },
+    "BOE-A-2019-3908": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2019-3908",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          },
+          {
+            "idBoe": "BOE-A-2019-3908",
+            "articulo": "art-4-y",
+            "texto": "artículo 4 y"
+          },
+          {
+            "idBoe": "BOE-A-2019-3908",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          }
+        ]
+      }
+    },
+    "BOE-A-2019-3481": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-2019-3481",
+            "articulo": "art-274",
+            "texto": "artículo 274"
+          },
+          {
+            "idBoe": "BOE-A-2019-3481",
+            "articulo": "art-275",
+            "texto": "artículo 275"
+          },
+          {
+            "idBoe": "BOE-A-2019-3481",
+            "articulo": "art-276",
+            "texto": "artículo 276"
+          },
+          {
+            "idBoe": "BOE-A-2019-3481",
+            "articulo": "art-277",
+            "texto": "artículo 277"
+          },
+          {
+            "idBoe": "BOE-A-2019-3481",
+            "articulo": "art-278",
+            "texto": "artículo 278"
+          },
+          {
+            "idBoe": "BOE-A-2019-3481",
+            "articulo": "art-280",
+            "texto": "artículo 280"
+          },
+          {
+            "idBoe": "BOE-A-2019-3481",
+            "articulo": "art-205",
+            "texto": "artículo 205"
+          },
+          {
+            "idBoe": "BOE-A-2019-3481",
+            "articulo": "art-285",
+            "texto": "artículo 285"
+          }
+        ],
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2019-3481",
+            "articulo": "art-34",
+            "texto": "artículo 34"
+          }
+        ],
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2019-3481",
+            "articulo": "art-7-d",
+            "texto": "artículo 7 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-3481",
+            "articulo": "art-12",
+            "texto": "artículos 12"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2019-3481",
+            "articulo": "art-353",
+            "texto": "artículo 353"
+          },
+          {
+            "idBoe": "BOE-A-2019-3481",
+            "articulo": "art-352",
+            "texto": "artículo 352"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2019-3481",
+            "articulo": "art-14",
+            "texto": "artículo 14"
+          },
+          {
+            "idBoe": "BOE-A-2019-3481",
+            "articulo": "art-24",
+            "texto": "artículo 24"
+          },
+          {
+            "idBoe": "BOE-A-2019-3481",
+            "articulo": "art-318-d",
+            "texto": "artículo 318 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-3481",
+            "articulo": "art-178-d",
+            "texto": "artículo 178 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-3481",
+            "articulo": "art-25-c",
+            "texto": "artículo 25 c"
+          },
+          {
+            "idBoe": "BOE-A-2019-3481",
+            "articulo": "art-25",
+            "texto": "Artículo 25"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2019-3481",
+            "articulo": "art-249-ter-d",
+            "texto": "artículo 249 ter d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2019-3307": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "articulo-unico-medidas-de-mejora-de-la-docencia": [
+          {
+            "idBoe": "BOE-A-2019-3307",
+            "articulo": "art-157",
+            "texto": "artículo 157"
+          }
+        ]
+      }
+    },
+    "BOE-A-2019-3244": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-45",
+            "texto": "artículo 45"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-46",
+            "texto": "artículo 46"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-28",
+            "texto": "artículo 28"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-45-y",
+            "texto": "artículos 45 y"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-46-d",
+            "texto": "artículo 46 d"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-11",
+            "texto": "artículo 11"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-12-c",
+            "texto": "artículo 12 c"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-14-c",
+            "texto": "artículo 14 c"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-48",
+            "texto": "artículo 48"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-22",
+            "texto": "artículo 22"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-28",
+            "texto": "artículo 28"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-34",
+            "texto": "artículo 34"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-37",
+            "texto": "artículo 37"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-139-d",
+            "texto": "artículo 139 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-45",
+            "texto": "artículo 45"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-46",
+            "texto": "artículo 46"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-68-d",
+            "texto": "artículo 68 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-26-d",
+            "texto": "artículo 26 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-53",
+            "texto": "artículo 53"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-55",
+            "texto": "artículo 55"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-64",
+            "texto": "artículo 64"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-48-e",
+            "texto": "artículo 48 e"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-48",
+            "texto": "artículo 48"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-49",
+            "texto": "artículo 49"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-49-d",
+            "texto": "artículo 49 d"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-42",
+            "texto": "artículo 42"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-177",
+            "texto": "artículo 177"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-48-d",
+            "texto": "artículo 48 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-49",
+            "texto": "artículo 49"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-178",
+            "texto": "artículo 178"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-165",
+            "texto": "artículo 165"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-48",
+            "texto": "artículo 48"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-179",
+            "texto": "artículo 179"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-180",
+            "texto": "artículo 180"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-181",
+            "texto": "artículo 181"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-182",
+            "texto": "artículo 182"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-109",
+            "texto": "artículo 109"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-183",
+            "texto": "Artículo 183"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-37",
+            "texto": "artículo 37"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-184",
+            "texto": "Artículo 184"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-185",
+            "texto": "Artículo 185"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-318",
+            "texto": "artículo 318"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-151",
+            "texto": "artículos 151"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-194",
+            "texto": "artículos 194"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-18-d",
+            "texto": "artículo 18 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-4-d",
+            "texto": "artículo 4 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-7-d",
+            "texto": "artículo 7 d"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-11",
+            "texto": "artículo 11"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-16",
+            "texto": "artículo 16"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-26",
+            "texto": "artículo 26"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-38",
+            "texto": "artículo 38"
+          },
+          {
+            "idBoe": "BOE-A-2019-3244",
+            "articulo": "art-38-bis",
+            "texto": "artículo 38 bis"
+          }
+        ]
+      }
+    },
+    "BOE-A-2019-2980": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2019-2980",
+            "articulo": "art-16",
+            "texto": "artículo 16"
+          },
+          {
+            "idBoe": "BOE-A-2019-2980",
+            "articulo": "art-13",
+            "texto": "artículo 13"
+          }
+        ],
+        "art-13": [
+          {
+            "idBoe": "BOE-A-2019-2980",
+            "articulo": "art-14",
+            "texto": "artículo 14"
+          }
+        ],
+        "art-15": [
+          {
+            "idBoe": "BOE-A-2019-2980",
+            "articulo": "art-43-a",
+            "texto": "artículos 43 a"
+          },
+          {
+            "idBoe": "BOE-A-2019-2980",
+            "articulo": "art-190-bis-d",
+            "texto": "artículo 190 bis d"
+          },
+          {
+            "idBoe": "BOE-A-2019-2980",
+            "articulo": "art-69-bis-d",
+            "texto": "artículo 69 bis d"
+          },
+          {
+            "idBoe": "BOE-A-2019-2980",
+            "articulo": "art-69-ter-d",
+            "texto": "artículo 69 ter d"
+          },
+          {
+            "idBoe": "BOE-A-2019-2980",
+            "articulo": "art-124",
+            "texto": "artículos 124"
+          },
+          {
+            "idBoe": "BOE-A-2019-2980",
+            "articulo": "art-458-d",
+            "texto": "artículo 458 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-2980",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          },
+          {
+            "idBoe": "BOE-A-2019-2980",
+            "articulo": "art-71-septies-d",
+            "texto": "artículo 71 septies d"
+          },
+          {
+            "idBoe": "BOE-A-2019-2980",
+            "articulo": "art-87-d",
+            "texto": "artículo 87 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-2980",
+            "articulo": "art-234-bis-d",
+            "texto": "artículo 234 bis d"
+          },
+          {
+            "idBoe": "BOE-A-2019-2980",
+            "articulo": "art-20-d",
+            "texto": "artículo 20 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-2980",
+            "articulo": "art-21-d",
+            "texto": "artículo 21 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-2980",
+            "articulo": "art-117-bis-d",
+            "texto": "artículo 117 bis d"
+          },
+          {
+            "idBoe": "BOE-A-2019-2980",
+            "articulo": "art-45-d",
+            "texto": "artículo 45 d"
+          }
+        ],
+        "art-17": [
+          {
+            "idBoe": "BOE-A-2019-2980",
+            "articulo": "art-141-d",
+            "texto": "artículo 141 d"
+          }
+        ],
+        "art-18": [
+          {
+            "idBoe": "BOE-A-2019-2980",
+            "articulo": "art-13",
+            "texto": "artículo 13"
+          },
+          {
+            "idBoe": "BOE-A-2019-2980",
+            "articulo": "art-12",
+            "texto": "artículo 12"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2019-2980",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2019-2980",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          },
+          {
+            "idBoe": "BOE-A-2019-2980",
+            "articulo": "art-4-a",
+            "texto": "artículo 4 a"
+          },
+          {
+            "idBoe": "BOE-A-2019-2980",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2019-2980",
+            "articulo": "art-20",
+            "texto": "artículo 20"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2019-2980",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          },
+          {
+            "idBoe": "BOE-A-2019-2980",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2019-2980",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          },
+          {
+            "idBoe": "BOE-A-2019-2980",
+            "articulo": "art-13",
+            "texto": "artículo 13"
+          }
+        ]
+      }
+    },
+    "BOE-A-2019-2363": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23": [
+          {
+            "idBoe": "BOE-A-2019-2363",
+            "articulo": "art-127-bis",
+            "texto": "artículo 127 bis"
+          },
+          {
+            "idBoe": "BOE-A-2019-2363",
+            "articulo": "art-156-bis",
+            "texto": "artículo 156 bis"
+          },
+          {
+            "idBoe": "BOE-A-2019-2363",
+            "articulo": "art-31-bis-u",
+            "texto": "artículo 31 bis u"
+          },
+          {
+            "idBoe": "BOE-A-2019-2363",
+            "articulo": "art-66-bis",
+            "texto": "artículo 66 bis"
+          },
+          {
+            "idBoe": "BOE-A-2019-2363",
+            "articulo": "art-33",
+            "texto": "artículo 33"
+          },
+          {
+            "idBoe": "BOE-A-2019-2363",
+            "articulo": "art-177-bis-d",
+            "texto": "artículo 177 bis d"
+          },
+          {
+            "idBoe": "BOE-A-2019-2363",
+            "articulo": "art-284",
+            "texto": "artículo 284"
+          },
+          {
+            "idBoe": "BOE-A-2019-2363",
+            "articulo": "art-285",
+            "texto": "artículo 285"
+          },
+          {
+            "idBoe": "BOE-A-2019-2363",
+            "articulo": "art-285-bis-c",
+            "texto": "artículo 285 bis c"
+          },
+          {
+            "idBoe": "BOE-A-2019-2363",
+            "articulo": "art-285-ter",
+            "texto": "artículo 285 ter"
+          },
+          {
+            "idBoe": "BOE-A-2019-2363",
+            "articulo": "art-285-quater",
+            "texto": "artículo 285 quater"
+          },
+          {
+            "idBoe": "BOE-A-2019-2363",
+            "articulo": "art-284-a",
+            "texto": "artículos 284 a"
+          },
+          {
+            "idBoe": "BOE-A-2019-2363",
+            "articulo": "art-286-bis",
+            "texto": "artículo 286 bis"
+          },
+          {
+            "idBoe": "BOE-A-2019-2363",
+            "articulo": "art-288",
+            "texto": "artículo 288"
+          },
+          {
+            "idBoe": "BOE-A-2019-2363",
+            "articulo": "art-270",
+            "texto": "artículos 270"
+          },
+          {
+            "idBoe": "BOE-A-2019-2363",
+            "articulo": "art-277",
+            "texto": "artículos 277"
+          },
+          {
+            "idBoe": "BOE-A-2019-2363",
+            "articulo": "art-305",
+            "texto": "artículo 305"
+          },
+          {
+            "idBoe": "BOE-A-2019-2363",
+            "articulo": "art-308",
+            "texto": "artículo 308"
+          },
+          {
+            "idBoe": "BOE-A-2019-2363",
+            "articulo": "art-386",
+            "texto": "artículo 386"
+          },
+          {
+            "idBoe": "BOE-A-2019-2363",
+            "articulo": "art-31-bis",
+            "texto": "artículo 31 bis"
+          },
+          {
+            "idBoe": "BOE-A-2019-2363",
+            "articulo": "art-387",
+            "texto": "artículo 387"
+          },
+          {
+            "idBoe": "BOE-A-2019-2363",
+            "articulo": "art-423",
+            "texto": "artículo 423"
+          },
+          {
+            "idBoe": "BOE-A-2019-2363",
+            "articulo": "art-427",
+            "texto": "artículo 427"
+          },
+          {
+            "idBoe": "BOE-A-2019-2363",
+            "articulo": "art-431",
+            "texto": "artículo 431"
+          },
+          {
+            "idBoe": "BOE-A-2019-2363",
+            "articulo": "art-24-y",
+            "texto": "artículos 24 y"
+          }
+        ]
+      }
+    },
+    "BOE-A-2019-2550": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2019-2550",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          }
+        ],
+        "art-20": [
+          {
+            "idBoe": "BOE-A-2019-2550",
+            "articulo": "art-18-d",
+            "texto": "artículo 18 d"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2019-2550",
+            "articulo": "art-125-d",
+            "texto": "artículo 125 d"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2019-2550",
+            "articulo": "art-68",
+            "texto": "artículo 68"
+          },
+          {
+            "idBoe": "BOE-A-2019-2550",
+            "articulo": "art-3-d",
+            "texto": "artículo 3 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2019-2147": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2019-2147",
+            "articulo": "art-121-d",
+            "texto": "artículo 121 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-2147",
+            "articulo": "art-28",
+            "texto": "artículo 28"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2019-2147",
+            "articulo": "art-194-d",
+            "texto": "artículo 194 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2019-1368": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2019-1368",
+            "articulo": "art-54-d",
+            "texto": "artículo 54 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2019-964": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2019-964",
+            "articulo": "art-19-d",
+            "texto": "artículo 19 d"
+          },
+          {
+            "idBoe": "BOE-A-2019-964",
+            "articulo": "art-19",
+            "texto": "artículo 19"
+          },
+          {
+            "idBoe": "BOE-A-2019-964",
+            "articulo": "art-10-bis-d",
+            "texto": "artículo 10 bis d"
+          },
+          {
+            "idBoe": "BOE-A-2019-964",
+            "articulo": "art-4-y",
+            "texto": "artículo 4 y"
+          },
+          {
+            "idBoe": "BOE-A-2019-964",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          },
+          {
+            "idBoe": "BOE-A-2019-964",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2019-964",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          },
+          {
+            "idBoe": "BOE-A-2019-964",
+            "articulo": "art-4-d",
+            "texto": "artículo 4 d"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2019-964",
+            "articulo": "art-10-bis-d",
+            "texto": "artículo 10 bis d"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2019-964",
+            "articulo": "art-19",
+            "texto": "artículo 19"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2019-964",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          },
+          {
+            "idBoe": "BOE-A-2019-964",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2019-964",
+            "articulo": "art-7-y",
+            "texto": "artículo 7 y"
+          },
+          {
+            "idBoe": "BOE-A-2019-964",
+            "articulo": "art-19",
+            "texto": "artículo 19"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2019-964",
+            "articulo": "art-7-q",
+            "texto": "artículo 7 q"
+          },
+          {
+            "idBoe": "BOE-A-2019-964",
+            "articulo": "art-7-n",
+            "texto": "artículo 7 n"
+          }
+        ]
+      }
+    },
+    "BOE-A-2019-317": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2019-317",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          },
+          {
+            "idBoe": "BOE-A-2019-317",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          }
+        ]
+      }
     }
   },
-  "totalNormasIndexadas": 1573
+  "totalNormasIndexadas": 1623
 };

@@ -61,6 +61,12 @@ window.BOE_SEARCH_SHARDS["sy"] = {
       "title2",
       "art-16",
       "Artículo 16. Inversiones elegibles."
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title2",
+      "art-10",
+      "Artículo 10. Seguimiento y análisis."
     ]
   ],
   "symbols": [

@@ -2833,6 +2833,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-10",
       "Artículo 10. Momentos de la transmisión de datos."
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title3",
+      "art-10",
+      "Artículo 10. Declaración de obligación de servicio públ"
     ]
   ],
   "aeronaves": [
@@ -5235,6 +5241,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title18",
       "art-89",
       "Artículo 89. Vehículos excluidos."
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title3",
+      "art-13",
+      "Artículo 13. Tasas y tarifas portuarias y aeroportuaria"
     ]
   ],
   "aespj": [
@@ -10499,6 +10511,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos generales."
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones de seguridad y habitabilidad pa"
     ]
   ],
   "aerotransportados": [

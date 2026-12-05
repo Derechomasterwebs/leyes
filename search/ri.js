@@ -1099,6 +1099,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-13",
       "Artículo 13. Estiércoles: valor agronómico y aplicación"
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "riesgo": [
@@ -9985,6 +9991,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-4-2",
       "Artículo 4. Formalización y presentación de solicitudes"
+    ],
+    [
+      "BOE-A-2019-4671",
+      "title4",
+      "art-8",
+      "Artículo 8. Cesión de los datos contenidos en la BDNS."
     ]
   ],
   "ritmos": [
@@ -10428,6 +10440,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
     ],
     [
       "BOE-A-2020-8297",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2019-10359",
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
@@ -11193,6 +11211,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-5",
       "Artículo 5. Comisión ejecutiva permanente."
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "rico": [

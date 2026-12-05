@@ -429,6 +429,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title4",
+      "art-11",
+      "Artículo 11. Proyecto de extracción."
     ]
   ],
   "les": [
@@ -9041,6 +9047,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-8",
       "Artículo 8. Protección de la salud y atención médica."
+    ],
+    [
+      "BOE-A-2019-2147",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-2147",
+      "title2",
+      "art-6",
+      "Artículo 6. Pensiones de retiro por inutilidad."
+    ],
+    [
+      "BOE-A-2019-2147",
+      "title2",
+      "art-7",
+      "Artículo 7. Pensiones por inutilidad para el servicio."
+    ],
+    [
+      "BOE-A-2019-2147",
+      "title2",
+      "art-8",
+      "Artículo 8. Indemnizaciones por lesiones permanentes."
     ]
   ],
   "legislativo": [
@@ -12735,6 +12765,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-5",
       "Artículo 5. Prestación extraordinaria de cese de activi"
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-10",
+      "Artículo 10. Transmisión de información a la base de da"
     ]
   ],
   "lenguaje": [
@@ -13493,6 +13529,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-7",
       "Artículo 7. Estudios comprendidos, cuantías y umbral de"
+    ],
+    [
+      "BOE-A-2019-10359",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos."
+    ],
+    [
+      "BOE-A-2019-7347",
+      "title1",
+      "art-2",
+      "Artículo 2. Asignaturas que constituyen el currículo."
+    ],
+    [
+      "BOE-A-2019-4151",
+      "title1",
+      "art-2",
+      "Artículo 2. Asignaturas que constituyen el currículo."
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-5",
+      "Artículo 5. Elaboración de pruebas de certificación."
     ]
   ],
   "lectivos": [
@@ -13699,6 +13759,42 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-4",
       "Artículo 4. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2020-3580",
+      "title2",
+      "art-10",
+      "Artículo 10. Calendario escolar en la enseñanza obligat"
+    ],
+    [
+      "BOE-A-2019-10359",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2019-10359",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-19",
+      "Artículo 19. Seguimiento y control."
+    ],
+    [
+      "BOE-A-2019-7347",
+      "title1",
+      "art-4",
+      "Artículo 4. Tiempos lectivos mínimos."
+    ],
+    [
+      "BOE-A-2019-4151",
+      "title1",
+      "art-4",
+      "Artículo 4. Tiempos lectivos mínimos."
     ]
   ],
   "lectiva": [
@@ -13929,6 +14025,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Diseño general de los planes de estudios."
+    ],
+    [
+      "BOE-A-2019-3307",
+      "title1",
+      "articulo-unico-medidas-de-mejora-de-la-docencia",
+      "Artículo único. Medidas de mejora de la docencia."
     ]
   ],
   "legitimada": [
@@ -21773,6 +21875,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2019-5243",
+      "title4",
+      "art-13",
+      "Artículo 13. Funciones."
+    ],
+    [
+      "BOE-A-2019-4671",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito subjetivo de la BDNS."
     ]
   ],
   "legislador": [
@@ -23761,6 +23875,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title11",
       "art-98",
       "Artículo 98. Recursos económicos del Consejo General de"
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title5",
+      "art-18",
+      "Artículo 18. Composición del patrimonio."
     ]
   ],
   "lesivas": [
@@ -29061,6 +29181,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-16",
       "Artículo 16. Obligaciones de la agrupación beneficiaria"
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-9",
+      "Artículo 9. Solicitudes y documentación."
     ]
   ],
   "lege": [
@@ -29337,6 +29463,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos de bienestar animal de las explo"
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-7",
+      "Artículo 7. Rectificación de deficiencias, prohibición "
     ]
   ],
   "levantandose": [
@@ -31073,6 +31205,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-21",
       "Artículo 21. Conservación de las facturas y otros docum"
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-5",
+      "Artículo 5. Elaboración de pruebas de certificación."
     ]
   ],
   "lectora": [
@@ -36259,6 +36397,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title5",
+      "art-17",
+      "Artículo 17. Deber de colaboración."
     ]
   ],
   "legatarios": [
@@ -36985,6 +37129,42 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-3",
       "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2020-3580",
+      "title2",
+      "art-10",
+      "Artículo 10. Calendario escolar en la enseñanza obligat"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title1",
+      "art-1",
+      "Artículo 1. Módulo económico de distribución de fondos "
+    ],
+    [
+      "BOE-A-2019-10359",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de los programas y actividades f"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-16",
+      "Artículo 16. Justificación de los gastos, cuantía de la"
     ]
   ],
   "lechos": [
@@ -39339,6 +39519,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-17",
       "Artículo 17. Acreditación en el certificado fitosanitar"
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title2",
+      "art-10",
+      "Artículo 10. Importaciones de metales."
     ]
   ],
   "leyenda": [
@@ -43495,6 +43681,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-13",
       "Artículo 13. Características básicas de los ejercicios "
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-4",
+      "Artículo 4. Diseño de pruebas de certificación."
     ]
   ],
   "legajo": [
@@ -43701,6 +43893,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-80",
       "Artículo 80."
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-7",
+      "Artículo 7. Rectificación de deficiencias, prohibición "
     ]
   ],
   "letizia": [
@@ -43927,6 +44125,22 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos específicos para los productos d"
+    ]
+  ],
+  "letales": [
+    [
+      "BOE-A-2019-4675",
+      "title4",
+      "art-10",
+      "Artículo 10. Medidas de gestión."
+    ]
+  ],
+  "lexicos": [
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-5",
+      "Artículo 5. Elaboración de pruebas de certificación."
     ]
   ]
 };

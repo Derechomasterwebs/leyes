@@ -343,6 +343,12 @@ window.BOE_SEARCH_SHARDS["fc"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title1",
+      "art-1",
+      "Artículo 1. Módulo económico de distribución de fondos "
     ]
   ],
   "fcas": [

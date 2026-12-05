@@ -5117,6 +5117,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7782",
+      "title3",
+      "art-7",
+      "Artículo 7. Normas comunes de las evaluaciones para det"
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title4",
+      "art-23",
+      "Artículo 23. Notificación de una Inspección OPAQ."
     ]
   ],
   "necesario": [
@@ -12069,6 +12081,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-6",
       "Artículo 6. Régimen especial de la solicitud de declara"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title3",
+      "art-7",
+      "Artículo 7. Personal laboral del sector público estatal"
     ]
   ],
   "necrofaga": [
@@ -13603,6 +13621,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-6",
       "Artículo 6. Competencias de la comisión negociadora."
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley Orgánica 3/2007, de "
     ]
   ],
   "negociadoras": [
@@ -13779,6 +13803,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-9",
       "Artículo 9. Vigencia, seguimiento, evaluación y revisió"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title1",
+      "art-1",
+      "Artículo 1. Módulo económico de distribución de fondos "
     ]
   ],
   "negociacion": [
@@ -16041,6 +16071,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-877-2011-de-2",
       "Artículo primero. Modificación del Real Decreto 877/201"
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales de evaluación de certi"
     ]
   ],
   "negociar": [
@@ -16801,6 +16843,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-102",
       "Artículo 102. Permiso del progenitor diferente de la ma"
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del texto refundido de la Ley "
     ]
   ],
   "negocios": [
@@ -20075,6 +20129,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley Orgánica 3/2007, de "
     ]
   ],
   "negociaran": [
@@ -22369,6 +22429,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-7",
       "Artículo 7. Cálculo de la cuantía de la minoración."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title4",
+      "art-12",
+      "Artículo 12. Estudio económico-financiero."
     ]
   ],
   "necesiten": [
@@ -22953,6 +23019,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2019-18614",
+      "title5",
+      "art-21",
+      "Artículo 21. Intercambio de información."
     ]
   ],
   "netos": [
@@ -27603,6 +27675,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-11",
       "Artículo 11. Diligencias."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title4",
+      "art-37",
+      "Artículo 37. Acta de la inspección."
     ]
   ],
   "neutros": [
@@ -28289,6 +28367,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "articulo-cuarto-modificacion-de-la-ley-41-1999-de-12-de-novi",
       "Artículo cuarto. Modificación de la Ley 41/1999, de 12 "
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title3",
+      "art-30",
+      "Artículo 30. Colchón de liquidez y estructura de fuente"
     ]
   ],
   "necesitase": [
@@ -28541,6 +28625,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-25",
       "Artículo 25. Estructura de los ciclos inicial de grado "
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencia general."
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "net": [
@@ -28573,6 +28669,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-11",
       "Artículo 11. Intercambio de información con Europol."
+    ],
+    [
+      "BOE-A-2019-9513",
+      "title1",
+      "art-5",
+      "Artículo 5. Regulación del proceso de liberación de la "
     ]
   ],
   "nece": [
@@ -29321,6 +29423,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "neutrones": [
@@ -29947,6 +30055,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-6",
       "Artículo 6. Riesgos agrícolas."
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "neae": [

@@ -168,5 +168,33 @@ window.BOE_SEARCH_SHARDS["yo"] = {
       "art-53",
       "Artículo 53. Derogación parcial de la Norma de Calidad "
     ]
+  ],
+  "your": [
+    [
+      "BOE-A-2019-4674",
+      "title1",
+      "art-4",
+      "Artículo 4. Oficina Nacional de Coordinación de la Red "
+    ]
+  ],
+  "young": [
+    [
+      "BOE-A-2019-4359",
+      "title3",
+      "art-6",
+      "Artículo 6. Académicos de Número."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title8",
+      "art-30",
+      "Artículo 30. Global Young Academy."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title8",
+      "art-32",
+      "Artículo 32. Relaciones científicas y culturales."
+    ]
   ]
 };

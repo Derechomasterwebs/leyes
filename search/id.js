@@ -3975,6 +3975,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-25",
       "Artículo 25. Requisitos de información alimentaria y de"
+    ],
+    [
+      "BOE-A-2019-4671",
+      "title2",
+      "art-4",
+      "Artículo 4. Contenido de la información a suministrar a"
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title3",
+      "art-10",
+      "Artículo 10. Análisis de los factores de riesgo sistémi"
     ]
   ],
   "identificados": [
@@ -5713,6 +5725,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-22",
       "Artículo 22. Entrega de piezas de caza por los cazadore"
+    ],
+    [
+      "BOE-A-2019-18614",
+      "title3",
+      "art-5",
+      "Artículo 5. Estructura del Inventario."
+    ],
+    [
+      "BOE-A-2019-9513",
+      "title1",
+      "art-3",
+      "Artículo 3. Utilización de canales radioeléctricos en l"
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title2",
+      "art-5",
+      "Artículo 5. Planes de acción sobre las vías de introduc"
     ]
   ],
   "identificar": [
@@ -9935,6 +9965,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-26",
       "Artículo 26. Provisión de información esencial para la "
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title7",
+      "art-32",
+      "Artículo 32. Protección."
     ]
   ],
   "idioma": [
@@ -13015,6 +13051,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-6",
       "Artículo 6. Identidad y atributos de los titulares de c"
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones de complementariedad y compatib"
     ]
   ],
   "ideas": [
@@ -13191,6 +13233,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-10",
       "Artículo 10. Características de las cualificaciones de "
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y actividades subvencionables."
     ]
   ],
   "identificarse": [
@@ -13925,6 +13973,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-7",
       "Artículo 7. Disposiciones mínimas de seguridad y salud "
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title4",
+      "art-20",
+      "Artículo 20. Inspecciones."
     ]
   ],
   "idoneos": [
@@ -14419,6 +14473,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title9",
       "art-39",
       "Artículo 39. Medidas de protección de la salud."
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos para ejercer la actividad."
     ]
   ],
   "identica": [
@@ -15785,6 +15845,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title8",
       "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
       "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title3",
+      "art-6",
+      "Artículo 6. Académicos de Número."
     ]
   ],
   "identificativa": [
@@ -18215,6 +18281,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de los programas y actividades f"
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenidos y requisitos de las actividades "
     ]
   ],
   "identificable": [
@@ -19125,6 +19203,60 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-10359",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de los miembros y los socios d"
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales de evaluación de certi"
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-4",
+      "Artículo 4. Diseño de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-5",
+      "Artículo 5. Elaboración de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-6",
+      "Artículo 6. Administración de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-7",
+      "Artículo 7. Evaluación y calificación de pruebas de cer"
     ]
   ],
   "idea": [
@@ -19479,6 +19611,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Elementos básicos de la imagen corporativa "
+    ],
+    [
+      "BOE-A-2019-4671",
+      "title4",
+      "art-7",
+      "Artículo 7. Publicidad de las subvenciones y ayudas púb"
     ]
   ],
   "identificador": [
@@ -19865,6 +20003,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Exenciones."
+    ],
+    [
+      "BOE-A-2019-18614",
+      "title4",
+      "art-9",
+      "Artículo 9. Contenido del Inventario."
     ]
   ],
   "identificables": [
@@ -20373,6 +20517,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-5",
       "Artículo 5. Datos del Registro de Nombres de Pasajeros "
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title2",
+      "art-3",
+      "Artículo 3. Permisos para investigación o conservación "
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title3",
+      "art-9",
+      "Artículo 9. Bonificación del transporte aéreo y marítim"
     ]
   ],
   "idoneamente": [
@@ -21133,6 +21289,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-8",
       "Artículo 8. Contenido mínimo de los planes de igualdad."
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "identifica": [
@@ -22943,6 +23111,34 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-5",
       "Artículo 5. Funciones."
+    ]
+  ],
+  "idtb": [
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos y obligaciones de sanidad animal"
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-11",
+      "Artículo 11. Requisitos sanitarios para el traslado de "
+    ]
+  ],
+  "idtbal": [
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos y obligaciones de sanidad animal"
     ]
   ]
 };

@@ -3487,6 +3487,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-3-2",
       "Artículo 3. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title4",
+      "art-34",
+      "Artículo 34. Obtención, manipulación y análisis de mues"
     ]
   ],
   "etapas": [
@@ -5441,6 +5447,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-114",
       "Artículo 114. Régimen jurídico y carácter adicional de "
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title4",
+      "art-19",
+      "Artículo 19. Destino del Factor de Insularidad."
     ]
   ],
   "eticos": [
@@ -7097,6 +7109,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-5",
       "Artículo 5. Pérdida de la distinción de honorario u hon"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-3",
+      "Artículo 3. Justificación de las exposiciones médicas."
     ]
   ],
   "etnicas": [
@@ -7189,6 +7207,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "etilico": [
@@ -8019,6 +8043,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-3",
+      "Artículo 3. Justificación de las exposiciones médicas."
     ]
   ],
   "etiquetados": [
@@ -8671,6 +8701,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-25",
       "Artículo 25. Procedimiento general para la toma de mues"
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title4",
+      "art-34",
+      "Artículo 34. Obtención, manipulación y análisis de mues"
     ]
   ],
   "etsi": [
@@ -9509,6 +9545,14 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-1",
       "Artículo 1. Localización de los dispositivos de los usu"
+    ]
+  ],
+  "etiologica": [
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos y obligaciones de sanidad animal"
     ]
   ]
 };

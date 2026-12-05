@@ -539,6 +539,18 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title2",
       "art-6",
       "Artículo 6. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-3580",
+      "title3",
+      "art-12",
+      "Artículo 12. Ampliación de la línea de financiación Tho"
+    ],
+    [
+      "BOE-A-2019-9736",
+      "title1",
+      "art-4",
+      "Artículo 4. Características."
     ]
   ],
   "icom": [

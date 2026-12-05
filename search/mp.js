@@ -67,6 +67,18 @@ window.BOE_SEARCH_SHARDS["mp"] = {
       "title1",
       "art-3-2",
       "Artículo 3. Especificaciones técnicas de los transmisor"
+    ],
+    [
+      "BOE-A-2019-9513",
+      "title1",
+      "art-5",
+      "Artículo 5. Regulación del proceso de liberación de la "
+    ],
+    [
+      "BOE-A-2019-9513",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Múltiples digitales."
     ]
   ],
   "mpe2": [
@@ -99,6 +111,18 @@ window.BOE_SEARCH_SHARDS["mp"] = {
       "title1",
       "art-3-2",
       "Artículo 3. Especificaciones técnicas de los transmisor"
+    ],
+    [
+      "BOE-A-2019-9513",
+      "title1",
+      "art-5",
+      "Artículo 5. Regulación del proceso de liberación de la "
+    ],
+    [
+      "BOE-A-2019-9513",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Múltiples digitales."
     ]
   ],
   "mpe3": [
@@ -131,6 +155,18 @@ window.BOE_SEARCH_SHARDS["mp"] = {
       "title1",
       "art-3-2",
       "Artículo 3. Especificaciones técnicas de los transmisor"
+    ],
+    [
+      "BOE-A-2019-9513",
+      "title1",
+      "art-5",
+      "Artículo 5. Regulación del proceso de liberación de la "
+    ],
+    [
+      "BOE-A-2019-9513",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Múltiples digitales."
     ]
   ],
   "mpe5": [
@@ -163,6 +199,18 @@ window.BOE_SEARCH_SHARDS["mp"] = {
       "title1",
       "art-3-2",
       "Artículo 3. Especificaciones técnicas de los transmisor"
+    ],
+    [
+      "BOE-A-2019-9513",
+      "title1",
+      "art-5",
+      "Artículo 5. Regulación del proceso de liberación de la "
+    ],
+    [
+      "BOE-A-2019-9513",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Múltiples digitales."
     ]
   ],
   "mpe4": [
@@ -195,6 +243,18 @@ window.BOE_SEARCH_SHARDS["mp"] = {
       "title1",
       "art-3-2",
       "Artículo 3. Especificaciones técnicas de los transmisor"
+    ],
+    [
+      "BOE-A-2019-9513",
+      "title1",
+      "art-5",
+      "Artículo 5. Regulación del proceso de liberación de la "
+    ],
+    [
+      "BOE-A-2019-9513",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Múltiples digitales."
     ]
   ],
   "mpa": [

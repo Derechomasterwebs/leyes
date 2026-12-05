@@ -6943,6 +6943,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones de bienestar de las aves de cor"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-16",
+      "Artículo 16. Equipos."
     ]
   ],
   "oseo": [

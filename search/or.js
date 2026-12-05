@@ -14997,6 +14997,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-14",
       "Artículo 14. Financiación conjunta de las emisiones."
+    ],
+    [
+      "BOE-A-2020-3580",
+      "title1",
+      "art-1",
+      "Artículo 1. Concesión de un crédito extraordinario en e"
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-3",
+      "Artículo 3. Ayudas por daños causados en producciones a"
     ]
   ],
   "organizativos": [
@@ -15755,6 +15767,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Modelo de organización y transformación dig"
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "ordinarios": [
@@ -21625,6 +21643,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-19",
       "Artículo 19. La Fuerza."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title4",
+      "art-18",
+      "Artículo 18. Campañas de recuperación de fuentes huérfa"
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title1",
+      "art-4",
+      "Artículo 4. Oficina Nacional de Coordinación de la Red "
+    ],
+    [
+      "BOE-A-2019-3481",
+      "title3",
+      "art-10",
+      "Artículo 10. Registro de jornada."
     ]
   ],
   "orientara": [
@@ -22791,6 +22827,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-23",
       "Artículo 23. Inversiones elegibles."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title4",
+      "art-16",
+      "Artículo 16. Programa de sensibilización general."
     ]
   ],
   "organolepticas": [
@@ -25077,6 +25119,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title11",
       "art-95",
       "Artículo 95. Acción social."
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales de evaluación de certi"
     ]
   ],
   "organizativas": [
@@ -27365,6 +27413,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. La etapa de Educación Primaria en el marco "
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title8",
+      "art-31",
+      "Artículo 31. Comité Científico Asesor."
     ]
   ],
   "organizan": [
@@ -32529,6 +32583,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-13",
       "Artículo 13. Recursos económicos."
+    ],
+    [
+      "BOE-A-2020-3580",
+      "title4",
+      "art-15",
+      "Artículo 15. Solicitud de aplazamiento extraordinario d"
     ]
   ],
   "organizados": [
@@ -33365,6 +33425,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Elaboración de los planes de estudios."
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos mínimos para la autorización."
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de los programas y actividades f"
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title7",
+      "art-28",
+      "Artículo 28. Cursos."
     ]
   ],
   "orientados": [
@@ -34149,6 +34227,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-4",
       "Artículo 4. Acceso extraordinario a la prestación por d"
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title2",
+      "art-7",
+      "Artículo 7. Comité Técnico de Estabilidad Financiera."
     ]
   ],
   "ordenarle": [
@@ -35821,6 +35905,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-13",
       "Artículo 13. Actuaciones ante incidentes con carácter p"
+    ],
+    [
+      "BOE-A-2019-18614",
+      "title4",
+      "art-9",
+      "Artículo 9. Contenido del Inventario."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title2",
+      "art-3",
+      "Artículo 3. Sustancias y actividades sujetas a control."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title3",
+      "art-8",
+      "Artículo 8. Información a suministrar."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title3",
+      "art-9",
+      "Artículo 9. Plazos."
     ]
   ],
   "organicamente": [
@@ -36477,6 +36585,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-21",
       "Artículo 21. La Unidad Militar de Emergencias."
+    ],
+    [
+      "BOE-A-2020-909",
+      "title3",
+      "art-11",
+      "Artículo 11. Retribuciones de los miembros de las Carre"
     ]
   ],
   "ordenan": [
@@ -37081,6 +37195,36 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title10",
       "art-64",
       "Artículo 64. Formación continuada."
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2019-7347",
+      "title1",
+      "art-2",
+      "Artículo 2. Asignaturas que constituyen el currículo."
+    ],
+    [
+      "BOE-A-2019-4151",
+      "title1",
+      "art-2",
+      "Artículo 2. Asignaturas que constituyen el currículo."
+    ],
+    [
+      "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-7",
+      "Artículo 7. Evaluación y calificación de pruebas de cer"
     ]
   ],
   "originaria": [
@@ -38941,6 +39085,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-24",
       "Artículo 24. Registro electrónico del régimen económico"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-13",
+      "Artículo 13. Formación en protección radiológica."
     ]
   ],
   "orientar": [
@@ -39609,6 +39759,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-4",
       "Artículo 4. El Jefe de Estado Mayor de la Defensa."
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-5",
+      "Artículo 5. Elaboración de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-6",
+      "Artículo 6. Administración de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-7",
+      "Artículo 7. Evaluación y calificación de pruebas de cer"
     ]
   ],
   "originarios": [
@@ -39839,6 +40007,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-53",
       "Artículo 53. Obligación de declaración de los productos"
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title3",
+      "art-11",
+      "Artículo 11. Compensaciones al transporte aéreo y marít"
     ]
   ],
   "oro": [
@@ -42713,6 +42887,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-19",
       "Artículo 19. Derechos colectivos de las personas que tr"
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title4",
+      "art-29",
+      "Artículo 29. Procedimiento de inspección."
     ]
   ],
   "organizativo": [
@@ -43733,6 +43913,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title12",
       "art-62",
       "Artículo 62. Relaciones con los clientes y las clientas"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title3",
+      "art-6",
+      "Artículo 6. Retribuciones de los funcionarios del Estad"
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y finalidad de la AMCESFI."
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title3",
+      "art-9",
+      "Artículo 9. Funciones y facultades."
     ]
   ],
   "organizado": [
@@ -45027,6 +45225,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-17",
       "Artículo 17. Revalorización de las pensiones no contrib"
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2019-2147",
+      "title2",
+      "art-9",
+      "Artículo 9. Pensiones familiares."
     ]
   ],
   "ordene": [
@@ -47081,6 +47291,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-20",
       "Artículo 20. Criterios de selección."
+    ],
+    [
+      "BOE-A-2019-9736",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios de valoración de las solicitudes."
     ]
   ],
   "ornamentacion": [
@@ -48783,6 +48999,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-10",
       "Artículo 10. Junta Directiva."
+    ],
+    [
+      "BOE-A-2020-909",
+      "title3",
+      "art-6",
+      "Artículo 6. Retribuciones de los funcionarios del Estad"
     ]
   ],
   "organizadores": [
@@ -49519,6 +49741,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title8",
       "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
       "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2019-18614",
+      "title4",
+      "art-9",
+      "Artículo 9. Contenido del Inventario."
     ]
   ],
   "originarian": [
@@ -50233,6 +50461,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Exenciones."
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "orfebreria": [
@@ -50681,6 +50915,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title13",
       "art-141",
       "Artículo 141. Régimen aplicable a los profesionales de "
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "ordenante": [
@@ -51317,6 +51557,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-25",
       "Artículo 25. Sanciones."
+    ],
+    [
+      "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "originarias": [
@@ -52401,6 +52647,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-12",
       "Artículo 12. Requisitos para la organización de los cur"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title3",
+      "art-11",
+      "Artículo 11. Retribuciones de los miembros de las Carre"
     ]
   ],
   "orense": [
@@ -52881,6 +53133,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-17",
       "Artículo 17. Dispensa de la utilización de togas."
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales de evaluación de certi"
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-4",
+      "Artículo 4. Diseño de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-5",
+      "Artículo 5. Elaboración de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-7",
+      "Artículo 7. Evaluación y calificación de pruebas de cer"
     ]
   ],
   "originaron": [
@@ -53439,6 +53715,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-24",
       "Artículo 24. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2020-909",
+      "title3",
+      "art-6",
+      "Artículo 6. Retribuciones de los funcionarios del Estad"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title3",
+      "art-8",
+      "Artículo 8. Retribuciones del personal de las Fuerzas A"
     ]
   ],
   "ordenen": [
@@ -54745,6 +55033,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-13",
       "Artículo 13. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "ornamentales": [
@@ -55539,6 +55833,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-10",
       "Artículo 10. Límite máximo, intensidad y financiación d"
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-5",
+      "Artículo 5. Elaboración de pruebas de certificación."
     ]
   ],
   "ortopedica": [
@@ -56195,6 +56495,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-9",
       "Artículo 9. Financiación y costes indirectos imputables"
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-8",
+      "Artículo 8. Mataderos de bajo riesgo."
     ]
   ],
   "orlada": [
@@ -56747,6 +57053,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-10",
       "Artículo 10. Zonas y períodos permitidos de navegación."
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-4",
+      "Artículo 4. Diseño de pruebas de certificación."
     ]
   ],
   "ortoprotesicos": [
@@ -58129,6 +58441,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-18",
+      "Artículo 18. Subcontratación de actividades."
     ]
   ],
   "ordenarlo": [
@@ -58669,6 +58993,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-23",
       "Artículo 23. Garantía de correcta identificación: nombr"
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-7",
+      "Artículo 7. Evaluación y calificación de pruebas de cer"
     ]
   ],
   "ortograficamente": [
@@ -59215,6 +59545,14 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-15",
       "Artículo 15. Conceptos de gasto financiable."
+    ]
+  ],
+  "oraciones": [
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-5",
+      "Artículo 5. Elaboración de pruebas de certificación."
     ]
   ]
 };

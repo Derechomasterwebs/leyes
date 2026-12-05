@@ -5549,6 +5549,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-7",
       "Artículo 7. Aspectos económicos."
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
     ]
   ],
   "beneficioso": [
@@ -11251,6 +11257,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-110",
       "Artículo 110. Rentas exentas."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title7",
+      "art-27",
+      "Artículo 27. Biblioteca."
     ]
   ],
   "benevolos": [
@@ -11819,6 +11831,48 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2020-3580",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho básico de alimentación de niños y n"
+    ],
+    [
+      "BOE-A-2019-10359",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2019-10359",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2019-10359",
+      "title2",
+      "art-5",
+      "Artículo 5. Cuantía variable."
+    ],
+    [
+      "BOE-A-2019-10359",
+      "title4",
+      "art-8",
+      "Artículo 8. Umbrales de renta familiar."
+    ],
+    [
+      "BOE-A-2019-10359",
+      "title4",
+      "art-9",
+      "Artículo 9. Cálculo de la renta familiar."
+    ],
+    [
+      "BOE-A-2019-10359",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "becarios": [
@@ -11908,6 +11962,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
     ],
     [
       "BOE-A-2020-8297",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2019-10359",
+      "title2",
+      "art-5",
+      "Artículo 5. Cuantía variable."
+    ],
+    [
+      "BOE-A-2019-10359",
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
@@ -13289,6 +13355,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos adicionales en comarcas o unidad"
     ]
   ],
   "beneficiarlos": [

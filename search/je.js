@@ -2207,6 +2207,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-31",
       "Artículo 31. Deberes en el desempeño de sus funciones."
+    ],
+    [
+      "BOE-A-2019-5243",
+      "title2",
+      "art-8",
+      "Artículo 8. Dependencia."
     ]
   ],
   "jerarquicamente": [
@@ -2557,6 +2563,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-34",
       "Artículo 34. Relaciones con las autoridades civiles."
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "jerarquico": [

@@ -7997,6 +7997,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "articulo-duodecimo-modificacion-de-ley-45-1999-de-29-de-novi",
       "Artículo duodécimo. Modificación de Ley 45/1999, de 29 "
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del texto refundido de la Ley "
     ]
   ],
   "ambientales": [
@@ -12267,6 +12279,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Aprobación de una Línea para la cobertura p"
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-2",
+      "Artículo 2. Ayudas destinadas a paliar daños personales"
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de ayudas a Entidades locales en si"
     ]
   ],
   "ampare": [
@@ -14709,6 +14733,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-10",
       "Artículo 10. Exámenes y requisitos para acceder a los t"
+    ],
+    [
+      "BOE-A-2019-9736",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitud de las subvenciones, documentació"
     ]
   ],
   "amortizacion": [
@@ -18195,6 +18225,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-24",
       "Artículo 24. Concurso de normas."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-10",
+      "Artículo 10. Requisitos adicionales en comarcas o unida"
     ]
   ],
   "amparandose": [
@@ -18913,6 +18949,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1460-2009-de-",
       "Artículo segundo. Modificación del Real Decreto 1460/20"
+    ],
+    [
+      "BOE-A-2020-3580",
+      "title3",
+      "art-12",
+      "Artículo 12. Ampliación de la línea de financiación Tho"
     ]
   ],
   "amplie": [
@@ -20199,6 +20241,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-19",
       "Artículo 19. Reglas para el establecimiento de las pres"
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title4",
+      "art-10",
+      "Artículo 10. Medidas de gestión."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "ampararan": [
@@ -20763,6 +20817,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Aprobación de una Línea para la cobertura p"
+    ],
+    [
+      "BOE-A-2020-3580",
+      "title1",
+      "art-1",
+      "Artículo 1. Concesión de un crédito extraordinario en e"
     ]
   ],
   "amenazados": [
@@ -22313,6 +22373,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza, ámbito y competencia del Colegi"
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-3",
+      "Artículo 3. Ayudas por daños causados en producciones a"
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-4",
+      "Artículo 4. Ayudas a explotaciones agrícolas y ganadera"
     ]
   ],
   "amortizadas": [
@@ -22851,6 +22923,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-29",
       "Artículo 29. Solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-4",
+      "Artículo 4. Ayudas a explotaciones agrícolas y ganadera"
     ]
   ],
   "amplios": [
@@ -23469,6 +23547,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-58",
       "Artículo 58. Protección de la libertad e independencia "
+    ],
+    [
+      "BOE-A-2020-909",
+      "title3",
+      "art-6",
+      "Artículo 6. Retribuciones de los funcionarios del Estad"
     ]
   ],
   "amenace": [
@@ -24447,6 +24531,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-13",
       "Artículo 13. Criterios objetivos de otorgamiento, ponde"
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-11",
+      "Artículo 11. Actuaciones de restauración forestal y med"
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title3",
+      "art-7",
+      "Artículo 7. Controles oficiales."
     ]
   ],
   "america": [
@@ -24893,6 +24989,90 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-15",
       "Artículo 15. Estructuras de vencimiento prorrogable."
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y finalidad de la AMCESFI."
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title2",
+      "art-2",
+      "Artículo 2. Composición de la AMCESFI."
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title2",
+      "art-3",
+      "Artículo 3. Composición y funcionamiento del Consejo."
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title2",
+      "art-4",
+      "Artículo 4. Presidencia y Vicepresidencia del Consejo."
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title3",
+      "art-9",
+      "Artículo 9. Funciones y facultades."
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title3",
+      "art-11",
+      "Artículo 11. Opiniones."
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title3",
+      "art-12",
+      "Artículo 12. Alertas."
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title3",
+      "art-13",
+      "Artículo 13. Recomendaciones."
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title3",
+      "art-14",
+      "Artículo 14. Publicidad de opiniones, alertas y recomen"
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title4",
+      "art-16",
+      "Artículo 16. Comunicación a la AMCESFI."
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title5",
+      "art-17",
+      "Artículo 17. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title5",
+      "art-18",
+      "Artículo 18. Colaboración con autoridades macroprudenci"
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title6",
+      "art-19",
+      "Artículo 19. Informe anual."
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title6",
+      "art-20",
+      "Artículo 20. Control parlamentario."
     ]
   ],
   "ampliarlo": [
@@ -26451,6 +26631,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-10",
       "Artículo 10. Requisitos y documentación necesaria para "
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title3",
+      "art-12",
+      "Artículo 12. Compensaciones al transporte marítimo de r"
     ]
   ],
   "amplificacion": [
@@ -26787,6 +26973,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-14",
       "Artículo 14. Tipo de proyectos."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title4",
+      "art-35",
+      "Artículo 35. Seguridad."
     ]
   ],
   "ambientacion": [
@@ -27465,6 +27657,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title4",
+      "art-11",
+      "Artículo 11. Reparación de ecosistemas dañados."
     ]
   ],
   "amnistiados": [
@@ -27801,6 +27999,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-14-bis",
       "Artículo 14 bis. Otras prácticas comerciales desleales."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title4",
+      "art-37",
+      "Artículo 37. Acta de la inspección."
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-5",
+      "Artículo 5. Elaboración de pruebas de certificación."
     ]
   ],
   "amc": [
@@ -28045,6 +28255,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-6",
       "Artículo 6. Medida de mitigación considerada equivalent"
+    ],
+    [
+      "BOE-A-2019-6351",
+      "title1",
+      "art-2",
+      "Artículo 2. Medida considerada equivalente a la partici"
     ]
   ],
   "amaestrar": [
@@ -28095,6 +28311,14 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-58",
       "Artículo 58. Protección de la libertad e independencia "
+    ]
+  ],
+  "amparase": [
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-4",
+      "Artículo 4. Ayudas a explotaciones agrícolas y ganadera"
     ]
   ]
 };

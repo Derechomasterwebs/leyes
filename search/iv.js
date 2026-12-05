@@ -679,6 +679,18 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title2",
       "art-5-2",
       "Artículo 5. Documentación a presentar."
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-9",
+      "Artículo 9. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-14-bis",
+      "Artículo 14 bis. Gastos subvencionables."
     ]
   ],
   "ive": [

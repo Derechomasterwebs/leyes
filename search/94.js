@@ -265,6 +265,12 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title7",
       "art-104",
       "Artículo 104. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2019-14635",
+      "title3",
+      "art-9",
+      "Artículo 9. Suplementos de crédito para la actualizació"
     ]
   ],
   "942n": [
@@ -515,6 +521,18 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title7",
       "art-115",
       "Artículo 115. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2020-3580",
+      "title1",
+      "art-6",
+      "Artículo 6. Suplementos de crédito para la actualizació"
+    ],
+    [
+      "BOE-A-2019-14635",
+      "title3",
+      "art-8",
+      "Artículo 8. Suplementos de crédito para la actualizació"
     ]
   ],
   "941o": [

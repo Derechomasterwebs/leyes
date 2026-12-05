@@ -11861,6 +11861,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title13",
       "art-137",
       "Artículo 137. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title4",
+      "art-15",
+      "Artículo 15. Ejecución."
     ]
   ],
   "votado": [
@@ -14401,6 +14407,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y actividades subvencionables."
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-4",
+      "Artículo 4. Cuantía de las ayudas y criterios de distri"
     ]
   ],
   "volcanicas": [
@@ -15167,6 +15185,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-20",
       "Artículo 20. Expedición de certificados fitosanitarios."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title4",
+      "art-14",
+      "Artículo 14. Resolución."
     ]
   ],
   "voluntarios": [

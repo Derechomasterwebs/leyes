@@ -1955,6 +1955,30 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-5",
+      "Artículo 5. Categorización de espacios."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos y obligaciones de sanidad animal"
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-11",
+      "Artículo 11. Requisitos sanitarios para el traslado de "
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos mínimos para la autorización."
     ]
   ],
   "zoologia": [
@@ -3311,6 +3335,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title8",
       "art-25",
       "Artículo 25. Control."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos y temáticas de las actividades fo"
     ]
   ],
   "zoosanitario": [
@@ -3439,6 +3475,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title7",
       "art-22",
       "Artículo 22. Envasado y etiquetado."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos y obligaciones de sanidad animal"
     ]
   ],
   "zoologico": [
@@ -3489,6 +3531,24 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos y obligaciones de sanidad animal"
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-7",
+      "Artículo 7. Justificación de las operaciones de limpiez"
     ]
   ],
   "zoo": [
@@ -4003,6 +4063,14 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "zonificaciones": [
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-10",
+      "Artículo 10. Requisitos adicionales en comarcas o unida"
     ]
   ]
 };

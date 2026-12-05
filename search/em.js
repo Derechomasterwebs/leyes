@@ -10359,6 +10359,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-primero-modificacion-del-estatuto-de-la-agencia-esp",
       "Artículo primero. Modificación del Estatuto de la Agenc"
+    ],
+    [
+      "BOE-A-2019-3908",
+      "title1",
+      "art-6",
+      "Artículo 6. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title2",
+      "art-4",
+      "Artículo 4. Presidencia y Vicepresidencia del Consejo."
     ]
   ],
   "emergencias": [
@@ -15563,6 +15575,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-7",
       "Artículo 7. Responsable de la seguridad de la informaci"
+    ],
+    [
+      "BOE-A-2019-16635",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones de los Vocales de la Comisión."
     ]
   ],
   "embargo": [
@@ -16725,6 +16743,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-4",
       "Artículo 4. El Jefe de Estado Mayor de la Defensa."
+    ],
+    [
+      "BOE-A-2019-9513",
+      "title1",
+      "art-4",
+      "Artículo 4. Regulación del proceso de liberación de la "
     ]
   ],
   "empleados": [
@@ -17755,6 +17779,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de los turistas y presunci"
     ]
   ],
   "embarque": [
@@ -18435,6 +18465,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
       "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de los turistas y presunci"
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones de seguridad y habitabilidad pa"
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-9",
+      "Artículo 9. Seguimiento y control de la actividad de pe"
     ]
   ],
   "empleo": [
@@ -19675,6 +19723,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-31",
       "Artículo 31. Fomento de la economía social."
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "empleabilidad": [
@@ -20789,6 +20843,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-9",
       "Artículo 9. Competencias clave y Perfil de salida del a"
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title4",
+      "art-14",
+      "Artículo 14. Convalidaciones y exenciones."
     ]
   ],
   "emprendedoras": [
@@ -21711,6 +21777,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y actividades subvencionables."
     ]
   ],
   "empleadores": [
@@ -21953,6 +22025,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Real Decreto 870/2007, de "
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title1",
+      "art-4",
+      "Artículo 4. Oficina Nacional de Coordinación de la Red "
     ]
   ],
   "empresarios": [
@@ -23301,6 +23379,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-3",
       "Artículo 3. Características de los estudios observacion"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-4",
+      "Artículo 4. Prácticas especiales."
     ]
   ],
   "embutida": [
@@ -24159,6 +24243,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos mínimos para la autorización."
     ]
   ],
   "empleadas": [
@@ -26483,6 +26573,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title4",
+      "art-10",
+      "Artículo 10. Medidas de gestión."
     ]
   ],
   "emplean": [
@@ -26653,6 +26749,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de los miembros y los socios d"
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title3",
+      "art-14",
+      "Artículo 14. Contenido."
     ]
   ],
   "empleado": [
@@ -28495,6 +28603,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-4",
       "Artículo 4. Cooperación y coordinación de los CSIRT de "
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-9",
+      "Artículo 9. Financiación, cuantía de las ayudas, criter"
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-11",
+      "Artículo 11. Ordenación, instrucción y resolución del p"
     ]
   ],
   "emitidos": [
@@ -30385,6 +30505,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-18",
       "Artículo 18. Retribución de las instalaciones acogidas "
+    ],
+    [
+      "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "emitio": [
@@ -32083,6 +32209,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-31",
       "Artículo 31. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2020-909",
+      "title2",
+      "art-3",
+      "Artículo 3. Bases y coordinación de la planificación ge"
     ]
   ],
   "embarazo": [
@@ -33457,6 +33589,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-32",
       "Artículo 32. Permisos y licencias."
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
     ]
   ],
   "embriaguez": [
@@ -34343,6 +34481,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-9",
       "Artículo 9. Convocatorias y sesiones."
+    ],
+    [
+      "BOE-A-2019-7782",
+      "title4",
+      "art-11",
+      "Artículo 11. Funcionamiento."
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title2",
+      "art-6",
+      "Artículo 6. Convocatoria y sesiones del Consejo."
     ]
   ],
   "emisiones": [
@@ -36349,6 +36499,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
       "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de los turistas y presunci"
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones de seguridad y habitabilidad pa"
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-9",
+      "Artículo 9. Seguimiento y control de la actividad de pe"
     ]
   ],
   "emita": [
@@ -38353,6 +38521,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-4-2",
       "Artículo 4. Formalización y presentación de solicitudes"
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title2",
+      "art-6",
+      "Artículo 6. Financiación de los establecimientos financ"
     ]
   ],
   "emanan": [
@@ -39592,6 +39766,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
     ],
     [
       "BOE-A-2020-8297",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2019-10359",
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
@@ -42293,6 +42473,36 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-5-2",
       "Artículo 5. Documentación a presentar."
+    ],
+    [
+      "BOE-A-2019-6351",
+      "title1",
+      "art-9",
+      "Artículo 9. Aspectos relacionados con la reintroducción"
+    ],
+    [
+      "BOE-A-2019-964",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-964",
+      "title4",
+      "art-7",
+      "Artículo 7. Exclusión de instalaciones que emiten menos"
+    ],
+    [
+      "BOE-A-2019-964",
+      "title4",
+      "art-8",
+      "Artículo 8. Solicitudes de asignación gratuita de derec"
+    ],
+    [
+      "BOE-A-2019-964",
+      "title4",
+      "art-9",
+      "Artículo 9. Obligaciones de las instalaciones que emite"
     ]
   ],
   "embargables": [
@@ -43137,6 +43347,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
       "Artículo único. Modificación del Real Decreto 1060/2015"
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title4",
+      "art-19",
+      "Artículo 19. Destino del Factor de Insularidad."
     ]
   ],
   "emisoras": [
@@ -48215,6 +48431,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-10",
       "Artículo 10. Momentos de la transmisión de datos."
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones de seguridad y habitabilidad pa"
     ]
   ],
   "embarquen": [
@@ -48271,6 +48499,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-265",
       "Artículo 265. Despacho de mercancías en régimen asimila"
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones de seguridad y habitabilidad pa"
     ]
   ],
   "embarcarla": [
@@ -48673,6 +48907,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-7",
       "Artículo 7. Reparaciones."
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-17",
+      "Artículo 17. Seguimiento y evaluación."
     ]
   ],
   "emocional": [
@@ -49051,6 +49291,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-9",
       "Artículo 9. Subsecretaría de Trabajo y Economía Social."
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title1",
+      "art-4",
+      "Artículo 4. Oficina Nacional de Coordinación de la Red "
     ]
   ],
   "empresaria": [
@@ -50181,6 +50427,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Real Decreto-ley 20/2020, "
+    ],
+    [
+      "BOE-A-2020-3434",
+      "title2",
+      "articulo-quinto-consideracion-excepcional-como-situacion-asi",
+      "Artículo quinto. Consideración excepcional como situaci"
     ]
   ],
   "empadronada": [
@@ -50297,6 +50549,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-24",
       "Artículo 24. Plazo y vacantes."
+    ],
+    [
+      "BOE-A-2019-4671",
+      "title4",
+      "art-7",
+      "Artículo 7. Publicidad de las subvenciones y ayudas púb"
     ]
   ],
   "emitiera": [
@@ -50353,6 +50611,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
       "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2019-6351",
+      "title1",
+      "art-8",
+      "Artículo 8. Reintroducción en el régimen de comercio de"
+    ],
+    [
+      "BOE-A-2019-964",
+      "title4",
+      "art-7",
+      "Artículo 7. Exclusión de instalaciones que emiten menos"
     ]
   ],
   "emergente": [
@@ -50835,6 +51105,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-20",
       "Artículo 20. Publicidad."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title2",
+      "art-4",
+      "Artículo 4. Emblemas y distintivos."
     ]
   ],
   "emblema": [
@@ -50939,6 +51215,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-4",
       "Artículo 4. Derechos inherentes a las distinciones de f"
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title2",
+      "art-4",
+      "Artículo 4. Emblemas y distintivos."
     ]
   ],
   "emprestito": [
@@ -51737,6 +52019,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-10",
       "Artículo 10. Aplicación del Régimen Sancionador de la L"
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "embalse": [
@@ -52245,6 +52533,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-217",
       "Artículo 217."
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos mínimos para la autorización."
     ]
   ],
   "embalsadas": [
@@ -52451,6 +52745,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-106",
       "Artículo 106. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2019-18611",
+      "title3",
+      "art-7",
+      "Artículo 7. Medidas en materia de Seguridad Social rela"
     ]
   ],
   "emerito": [
@@ -52689,6 +52989,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-12",
       "Artículo 12. Límite de dosis durante el embarazo y de a"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-5",
+      "Artículo 5. Protección especial durante el embarazo y l"
     ]
   ],
   "empadronado": [
@@ -53377,6 +53683,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-33",
       "Artículo 33. Clasificación de expendedurías."
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-5",
+      "Artículo 5. Elaboración de pruebas de certificación."
     ]
   ],
   "emplazada": [
@@ -54207,6 +54519,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-42",
       "Artículo 42. Recurso de casación para unificación de do"
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-5",
+      "Artículo 5. Elaboración de pruebas de certificación."
     ]
   ],
   "emitieran": [
@@ -54597,6 +54915,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title3",
+      "art-13",
+      "Artículo 13. Recomendaciones."
     ]
   ],
   "empezaran": [
@@ -55265,6 +55589,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-70",
       "Artículo 70. Notificaciones, citaciones, emplazamientos"
+    ],
+    [
+      "BOE-A-2019-5243",
+      "title4",
+      "art-13",
+      "Artículo 13. Funciones."
     ]
   ],
   "empatia": [
@@ -55775,6 +56105,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-1-2",
       "Artículo 1. Vehículos subvencionables."
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-9",
+      "Artículo 9. Seguimiento y control de la actividad de pe"
     ]
   ],
   "embarcada": [

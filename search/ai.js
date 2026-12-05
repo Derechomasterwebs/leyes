@@ -793,6 +793,36 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-14",
       "Artículo 14. Tipo de proyectos."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title2",
+      "art-6",
+      "Artículo 6. Registro de instalaciones."
+    ],
+    [
+      "BOE-A-2020-3580",
+      "title2",
+      "art-11",
+      "Artículo 11. Consideración excepcional como situación a"
+    ],
+    [
+      "BOE-A-2020-3434",
+      "title2",
+      "articulo-quinto-consideracion-excepcional-como-situacion-asi",
+      "Artículo quinto. Consideración excepcional como situaci"
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos y obligaciones de sanidad animal"
     ]
   ],
   "aire": [
@@ -2635,6 +2665,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-1-2",
       "Artículo 1. Vehículos subvencionables."
+    ],
+    [
+      "BOE-A-2019-9736",
+      "title1",
+      "art-12",
+      "Artículo 12. Compatibilidad."
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-7",
+      "Artículo 7. Evaluación y calificación de pruebas de cer"
     ]
   ],
   "aislada": [
@@ -3387,6 +3429,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title4",
       "art-14",
       "Artículo 14. Procedimiento de admisión de residuos."
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "aisladas": [
@@ -4403,6 +4451,24 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-9",
       "Artículo 9. Recogida o eliminación de piensos medicamen"
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos y obligaciones de sanidad animal"
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title2",
+      "art-3",
+      "Artículo 3. Permisos para investigación o conservación "
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title2",
+      "art-4",
+      "Artículo 4. Planificación energética."
     ]
   ],
   "aires": [
@@ -4545,6 +4611,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title3",
       "art-20",
       "Artículo 20. Puntos de Entrada de Viajeros."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title2",
+      "art-8",
+      "Artículo 8. Actuaciones en caso de detección de materia"
     ]
   ],
   "airef": [

@@ -369,6 +369,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "abril": [
@@ -4983,6 +4995,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-6",
       "Artículo 6. Cabotaje insular."
+    ],
+    [
+      "BOE-A-2019-4248",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligación de consignación para los buques "
     ]
   ],
   "abastecimiento": [
@@ -10585,6 +10603,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "articulo-duodecimo-modificacion-de-ley-45-1999-de-29-de-novi",
       "Artículo duodécimo. Modificación de Ley 45/1999, de 29 "
+    ],
+    [
+      "BOE-A-2020-4959",
+      "title1",
+      "art-5",
+      "Artículo 5. Límites relacionados con reparto de dividen"
     ]
   ],
   "abandonarla": [
@@ -16845,6 +16869,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title11",
       "art-56",
       "Artículo 56. De las altas, bajas y registro de colegiad"
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title3",
+      "art-13",
+      "Artículo 13. Estructura."
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
     ]
   ],
   "abonando": [
@@ -17857,6 +17893,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-21",
       "Artículo 21. Exenciones de notificación y entrega de de"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-8",
+      "Artículo 8. Protección radiológica de las personas en c"
     ]
   ],
   "abuso": [
@@ -21605,6 +21647,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title11",
       "art-55",
       "Artículo 55. De las cuotas colegiales."
+    ],
+    [
+      "BOE-A-2020-909",
+      "title1",
+      "art-1",
+      "Artículo 1. Módulo económico de distribución de fondos "
     ]
   ],
   "abogacia": [
@@ -22779,6 +22827,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-decimocuarto",
       "Artículo decimocuarto."
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title2",
+      "art-5",
+      "Artículo 5. Reserva de denominación."
+    ],
+    [
+      "BOE-A-2019-18614",
+      "title4",
+      "art-9",
+      "Artículo 9. Contenido del Inventario."
     ]
   ],
   "absorbido": [
@@ -23047,6 +23107,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-48",
       "Artículo 48. Solicitud."
+    ],
+    [
+      "BOE-A-2019-18614",
+      "title5",
+      "art-14",
+      "Artículo 14. Actos inscribibles."
+    ],
+    [
+      "BOE-A-2019-18614",
+      "title5",
+      "art-16",
+      "Artículo 16. Presentación de solicitud de inscripción."
     ]
   ],
   "abiertas": [
@@ -24191,6 +24263,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-19",
       "Artículo 19. Justificación de las subvenciones."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title3",
+      "art-14",
+      "Artículo 14. Contenido."
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-14",
+      "Artículo 14. Justificación de los gastos y pago."
     ]
   ],
   "abiotica": [
@@ -24465,6 +24549,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-90",
       "Artículo 90. Clasificación de las faltas."
+    ],
+    [
+      "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "absolutos": [
@@ -26881,6 +26971,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-10",
       "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2019-10359",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
     ]
   ],
   "absorbidas": [
@@ -27027,6 +27123,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
       "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2019-18614",
+      "title5",
+      "art-14",
+      "Artículo 14. Actos inscribibles."
     ]
   ],
   "abonos": [
@@ -28491,6 +28593,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
       "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title5",
+      "art-20",
+      "Artículo 20. Presentación de documentación."
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title3",
+      "art-6",
+      "Artículo 6. Sistema de vigilancia de las especies exóti"
     ]
   ],
   "abran": [
@@ -29589,6 +29703,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-9",
       "Artículo 9. Concurrencia de pensiones."
+    ],
+    [
+      "BOE-A-2020-909",
+      "title3",
+      "art-4",
+      "Artículo 4. Retribuciones de los Altos Cargos del Gobie"
     ]
   ],
   "abonables": [
@@ -29745,6 +29865,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-15",
       "Artículo 15. Convocatorias y sesiones."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title4",
+      "art-11",
+      "Artículo 11. Junta General."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title4",
+      "art-12",
+      "Artículo 12. Junta de Gobierno."
     ]
   ],
   "abandonados": [
@@ -30205,6 +30337,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto del sistema de compensaciones."
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title3",
+      "art-11",
+      "Artículo 11. Compensaciones al transporte aéreo y marít"
     ]
   ],
   "absorberan": [
@@ -33657,6 +33795,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-8",
       "Artículo 8. Prestación extraordinaria de cese de activi"
+    ],
+    [
+      "BOE-A-2019-964",
+      "title2",
+      "art-2",
+      "Artículo 2. Solicitudes de asignación gratuita de derec"
     ]
   ],
   "abreviados": [
@@ -34347,6 +34491,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-34",
       "Artículo 34. Aportación de elementos de descargo."
+    ],
+    [
+      "BOE-A-2019-2147",
+      "title2",
+      "art-6",
+      "Artículo 6. Pensiones de retiro por inutilidad."
     ]
   ],
   "abastezca": [
@@ -36749,6 +36899,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-4",
       "Artículo 4. Cooperación y coordinación de los CSIRT de "
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title2",
+      "art-5",
+      "Artículo 5. Planes de acción sobre las vías de introduc"
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y actividades subvencionables."
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title3",
+      "art-9",
+      "Artículo 9. Funciones y facultades."
     ]
   ],
   "absolvire": [
@@ -36877,6 +37045,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-29",
       "Artículo 29. Expedición de productos que circulan al am"
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-12",
+      "Artículo 12. Responsabilidad."
     ]
   ],
   "abr": [
@@ -38815,6 +38989,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-5",
+      "Artículo 5. Protección especial durante el embarazo y l"
     ]
   ],
   "abdomen": [
@@ -38933,6 +39113,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title16",
       "articulo-ciento-treinta-y-siete",
       "Artículo ciento treinta y siete."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "abastezcan": [
@@ -39159,6 +39345,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "abanderarlo": [
@@ -39613,6 +39805,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-5",
       "Artículo 5. Autorización de los transportistas."
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "abordado": [
@@ -40061,6 +40259,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos adicionales en comarcas o unidad"
     ]
   ],
   "abordase": [
@@ -41315,6 +41525,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-22",
       "Artículo 22. Entrega de piezas de caza por los cazadore"
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-10",
+      "Artículo 10. Requisitos adicionales en comarcas o unida"
     ]
   ],
   "abrillantadas": [

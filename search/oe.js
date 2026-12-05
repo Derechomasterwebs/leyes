@@ -105,6 +105,12 @@ window.BOE_SEARCH_SHARDS["oe"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del límite de altura de sobrev"
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "oepm": [

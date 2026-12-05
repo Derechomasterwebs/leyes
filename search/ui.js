@@ -127,6 +127,12 @@ window.BOE_SEARCH_SHARDS["ui"] = {
       "title1",
       "art-5",
       "Artículo 5. Tratamiento integral de la seguridad."
+    ],
+    [
+      "BOE-A-2019-9513",
+      "title1",
+      "art-5-2",
+      "Artículo 5. Coordinación internacional."
     ]
   ],
   "uimp": [

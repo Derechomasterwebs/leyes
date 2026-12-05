@@ -2135,6 +2135,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-41",
       "Artículo 41. Comunicaciones o requerimientos."
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title3",
+      "art-30",
+      "Artículo 30. Colchón de liquidez y estructura de fuente"
     ]
   ],
   "uniformes": [
@@ -2449,6 +2455,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Exenciones."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos y obligaciones de sanidad animal"
     ]
   ],
   "unicamente": [
@@ -14825,6 +14837,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
       "Artículo único. Modificación del Real Decreto 1060/2015"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de los programas y actividades f"
     ]
   ],
   "unanimemente": [
@@ -14857,6 +14875,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title8",
       "art-209",
       "Artículo 209."
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title2",
+      "art-6",
+      "Artículo 6. Convocatoria y sesiones del Consejo."
     ]
   ],
   "uniprovinciales": [
@@ -15405,6 +15429,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-22",
       "Artículo 22. Competencia sancionadora."
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-9",
+      "Artículo 9. Régimen de ayudas a Entidades locales para "
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-17",
+      "Artículo 17. Consorcio de Compensación de Seguros."
     ]
   ],
   "universalmente": [
@@ -23181,6 +23217,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title8",
       "art-8-8",
       "Artículo 8. Reparaciones."
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-5",
+      "Artículo 5. Elaboración de pruebas de certificación."
     ]
   ],
   "undecies": [
@@ -24447,6 +24489,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-14",
       "Artículo 14. Autorización de los costes de personal de "
+    ],
+    [
+      "BOE-A-2020-909",
+      "title1",
+      "art-2",
+      "Artículo 2. Autorización de los costes de personal de l"
     ]
   ],
   "universales": [
@@ -25551,6 +25599,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-20",
       "Artículo 20. Uso y empleo de las condecoraciones."
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title2",
+      "art-9",
+      "Artículo 9. Espacio EURES de los miembros y socios de E"
     ]
   ],
   "unan": [
@@ -26131,6 +26185,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-19",
       "Artículo 19. Principios generales."
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title1",
+      "art-4",
+      "Artículo 4. Oficina Nacional de Coordinación de la Red "
     ]
   ],
   "unificar": [
@@ -26675,6 +26735,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-10",
       "Artículo 10. Análisis y estudio."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title5",
+      "art-18",
+      "Artículo 18. Pliego de condiciones."
     ]
   ],
   "unidos": [
@@ -27647,6 +27713,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-21",
       "Artículo 21. Actuaciones dentro de un mismo centro de d"
+    ],
+    [
+      "BOE-A-2019-3481",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuantías mínimas de las pensiones de incapa"
     ]
   ],
   "unifican": [
@@ -28669,6 +28741,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-23",
       "Artículo 23. Comercialización de carne de ungulados dom"
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-5",
+      "Artículo 5. Categorización de espacios."
     ]
   ],
   "univoco": [

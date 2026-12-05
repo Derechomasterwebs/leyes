@@ -1731,6 +1731,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-28",
       "Artículo 28. Parámetros para el cálculo de la ayuda."
+    ],
+    [
+      "BOE-A-2019-6351",
+      "title1",
+      "art-2",
+      "Artículo 2. Medida considerada equivalente a la partici"
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title4",
+      "art-25",
+      "Artículo 25. Equipo de inspección nacional."
+    ],
+    [
+      "BOE-A-2019-964",
+      "title3",
+      "art-5",
+      "Artículo 5. Solicitud de exclusión del régimen de comer"
     ]
   ],
   "ubicados": [
@@ -5765,6 +5783,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-5",
+      "Artículo 5. Protección especial durante el embarazo y l"
     ]
   ],
   "ubicarla": [
@@ -6485,6 +6509,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-24",
       "Artículo 24. Comercialización de carne de reses lidiada"
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-7",
+      "Artículo 7. Justificación de las operaciones de limpiez"
     ]
   ],
   "ubicaran": [

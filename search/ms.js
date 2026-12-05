@@ -31,6 +31,12 @@ window.BOE_SEARCH_SHARDS["ms"] = {
       "title2",
       "art-2",
       "Artículo 2. Régimen jurídico de la investigación técnic"
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "msv": [

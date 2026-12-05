@@ -5395,6 +5395,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-29",
       "Artículo 29. Condecoraciones."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-4",
+      "Artículo 4. Comarcas o unidades veterinarias de riesgo "
+    ],
+    [
+      "BOE-A-2019-16635",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "lavado": [
@@ -8063,6 +8075,36 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "articulo-cuarto-conversion-de-contratos-eventuales-de-trabaj",
       "Artículo cuarto. Conversión de contratos eventuales de "
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-5",
+      "Artículo 5. Protección especial durante el embarazo y l"
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 20/2007, de 11 de ju"
     ]
   ],
   "lactante": [
@@ -8221,6 +8263,36 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Financiación de las ampliaciones de crédito"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-5",
+      "Artículo 5. Protección especial durante el embarazo y l"
+    ],
+    [
+      "BOE-A-2019-3481",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección social de las personas trabajado"
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 20/2007, de 11 de ju"
     ]
   ],
   "laborables": [
@@ -8385,6 +8457,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-8",
       "Artículo 8. Servicios extraordinarios."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title4",
+      "art-28",
+      "Artículo 28. Duración de la inspección."
     ]
   ],
   "laborable": [
@@ -9837,6 +9915,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-9",
       "Artículo 9. Programas de muestreo y seguimiento de la c"
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "lagunas": [
@@ -11453,6 +11537,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-19",
+      "Artículo 19. Seguimiento y control."
     ]
   ],
   "latas": [
@@ -11730,6 +11820,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
     ],
     [
       "BOE-A-2020-8297",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2019-10359",
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
@@ -12889,6 +12985,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-12-2013-de-2-de-agos",
       "Artículo primero. Modificación de la Ley 12/2013, de 2 "
+    ],
+    [
+      "BOE-A-2020-3434",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2013-de-14-de-mayo",
+      "Artículo segundo. Modificación de la Ley 1/2013, de 14 "
     ]
   ],
   "largas": [
@@ -15173,6 +15275,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-30",
       "Artículo 30. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2020-909",
+      "title4",
+      "art-13",
+      "Artículo 13. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "lactacion": [
@@ -15271,6 +15379,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos para los estómagos de rumiantes "
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-3",
+      "Artículo 3. Limpieza y desinfección."
     ]
   ],
   "laboratorial": [

@@ -7461,6 +7461,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-7",
       "Artículo 7. El deber de información en emergencia nucle"
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de los miembros y los socios d"
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-4",
+      "Artículo 4. Diseño de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-5",
+      "Artículo 5. Elaboración de pruebas de certificación."
     ]
   ],
   "taquillas": [
@@ -9053,6 +9071,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title12",
       "art-113",
       "Artículo 113. Ejecutividad."
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrucción del procedimiento."
     ]
   ],
   "tablones": [
@@ -13567,6 +13591,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
       "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-7",
+      "Artículo 7. Evaluación y calificación de pruebas de cer"
     ]
   ],
   "taxonomia": [
@@ -16809,6 +16851,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "tabletas": [
@@ -20555,6 +20603,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-8-3",
       "Artículo 8. Reparaciones."
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-12",
+      "Artículo 12. Actuaciones en el dominio público hidráuli"
     ]
   ],
   "tarragona": [
@@ -20719,6 +20773,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-48",
       "Artículo 48. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "taximetro": [
@@ -22895,6 +22955,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-17",
+      "Artículo 17. Consorcio de Compensación de Seguros."
     ]
   ],
   "tantalio": [

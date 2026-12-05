@@ -1341,6 +1341,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-5",
       "Artículo 5. Datos del Registro de Nombres de Pasajeros "
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones de seguridad y habitabilidad pa"
     ]
   ],
   "transporte": [
@@ -3531,6 +3537,48 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-18",
       "Artículo 18. Transporte marítimo."
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-3",
+      "Artículo 3. Inspecciones preliminares."
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-4",
+      "Artículo 4. Exenciones a la obligación de la inspección"
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-5",
+      "Artículo 5. Inspecciones periódicas."
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-7",
+      "Artículo 7. Rectificación de deficiencias, prohibición "
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-8",
+      "Artículo 8. Derecho a recurrir."
     ]
   ],
   "trabajo": [
@@ -6359,6 +6407,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-12",
+      "Artículo 12. Protección social de las personas trabajad"
     ]
   ],
   "transparente": [
@@ -17777,6 +17831,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-12",
       "Artículo 12. Tratamiento de los datos PNR."
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-7",
+      "Artículo 7. Rectificación de deficiencias, prohibición "
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de los turistas y presunci"
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones de seguridad y habitabilidad pa"
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-9",
+      "Artículo 9. Seguimiento y control de la actividad de pe"
     ]
   ],
   "treinta": [
@@ -20069,6 +20147,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de los tráficos."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title3",
+      "art-11",
+      "Artículo 11. Puertos marítimos de interés general."
     ]
   ],
   "tramitados": [
@@ -28823,6 +28907,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
       "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-3",
+      "Artículo 3. Limpieza y desinfección."
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title2",
+      "art-3",
+      "Artículo 3. Permisos para investigación o conservación "
     ]
   ],
   "traspasar": [
@@ -35213,6 +35309,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Sistema de formación."
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la disposición adicional se"
     ]
   ],
   "trasladar": [
@@ -37517,6 +37619,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-3",
       "Artículo 3. Requisitos para obtener la distinción de mi"
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos de la solicitud."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title3",
+      "art-6",
+      "Artículo 6. Académicos de Número."
     ]
   ],
   "trabajado": [
@@ -37801,6 +37915,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-3",
       "Artículo 3. Subsidio por desempleo excepcional para per"
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
     ]
   ],
   "tripartito": [
@@ -41871,6 +41991,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-5",
       "Artículo 5. Revocación y suspensión de los certificados"
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tratamiento": [
@@ -49809,6 +49935,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-43",
       "Artículo 43. Prescripción de los depósitos cancelados p"
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title5",
+      "art-16",
+      "Artículo 16. Expediente previo."
     ]
   ],
   "transcurridos": [
@@ -51273,6 +51405,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-3",
       "Artículo 3. Limitaciones a la tenencia de determinados "
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "trasladara": [
@@ -53475,6 +53613,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title3",
+      "art-9",
+      "Artículo 9. Bonificación del transporte aéreo y marítim"
     ]
   ],
   "transferir": [
@@ -54335,6 +54479,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-16",
+      "Artículo 16. Equipos."
+    ],
+    [
+      "BOE-A-2019-14635",
+      "title2",
+      "art-7",
+      "Artículo 7. Actualización extraordinaria de las entrega"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-9",
+      "Artículo 9. Financiación, cuantía de las ayudas, criter"
     ]
   ],
   "transacciones": [
@@ -56109,6 +56271,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-14",
       "Artículo 14. Celebración de actos procesales mediante p"
+    ],
+    [
+      "BOE-A-2019-14482",
+      "title1",
+      "art-10",
+      "Artículo 10. Procedimientos financieros."
     ]
   ],
   "translacion": [
@@ -56691,6 +56859,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-12",
       "Artículo 12. Tratamiento de los datos PNR."
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title2",
+      "art-28",
+      "Artículo 28. Régimen en materia de gobierno corporativo"
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-10",
+      "Artículo 10. Transmisión de información a la base de da"
     ]
   ],
   "transmisor": [
@@ -59237,6 +59417,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del texto refundido de la Ley "
     ]
   ],
   "tramitadora": [
@@ -62743,6 +62941,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
       "Artículo sexto. Modificación del Texto Refundido de la "
+    ],
+    [
+      "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "trabajasen": [
@@ -62915,6 +63119,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-cuarto-conversion-de-contratos-eventuales-de-trabaj",
       "Artículo cuarto. Conversión de contratos eventuales de "
+    ],
+    [
+      "BOE-A-2019-3481",
+      "title1",
+      "art-1",
+      "Artículo 1. Subsidio por desempleo de mayores de 52 año"
     ]
   ],
   "transferirse": [
@@ -63139,6 +63349,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
       "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del texto refundido de la Ley "
     ]
   ],
   "trasladen": [
@@ -64901,6 +65123,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-41",
       "Artículo 41. De las sanciones."
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del texto refundido de la Ley "
     ]
   ],
   "transmisiones": [
@@ -67683,6 +67911,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-25",
       "Artículo 25. Otras sanciones accesorias."
+    ],
+    [
+      "BOE-A-2019-3481",
+      "title3",
+      "art-11",
+      "Artículo 11. Infracciones laborales."
     ]
   ],
   "trabajan": [
@@ -67973,6 +68207,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-23",
       "Artículo 23. Obligación de información."
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title1",
+      "art-4",
+      "Artículo 4. Oficina Nacional de Coordinación de la Red "
     ]
   ],
   "tracto": [
@@ -68245,6 +68485,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2019-18614",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "tramitaran": [
@@ -69371,6 +69617,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Cuantificación del número de personas traba"
+    ],
+    [
+      "BOE-A-2020-4959",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas extraordinarias en materia de cotiz"
     ]
   ],
   "transcurrir": [
@@ -71809,6 +72061,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones de transmisión de datos."
+    ],
+    [
+      "BOE-A-2019-4671",
+      "title3",
+      "art-6",
+      "Artículo 6. Tramitación de la convocatoria."
     ]
   ],
   "transmitidos": [
@@ -75057,6 +75315,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-12",
       "Artículo 12. Constitución de las garantías."
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-14",
+      "Artículo 14. Daños en las demás infraestructuras públic"
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title3",
+      "art-13",
+      "Artículo 13. Requisitos."
     ]
   ],
   "transforme": [
@@ -75753,6 +76023,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title3",
+      "art-11",
+      "Artículo 11. Compensaciones al transporte aéreo y marít"
     ]
   ],
   "transformada": [
@@ -78347,6 +78623,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-5",
       "Artículo 5. Obligaciones relativas a la entrega y recog"
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title2",
+      "art-3",
+      "Artículo 3. Permisos para investigación o conservación "
     ]
   ],
   "tratados": [
@@ -79667,6 +79949,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-18",
       "Artículo 18. Transferencias de datos a terceros países "
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-10",
+      "Artículo 10. Transmisión de información a la base de da"
     ]
   ],
   "tradicional": [
@@ -81451,6 +81739,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-11",
       "Artículo 11. Resolución."
+    ],
+    [
+      "BOE-A-2019-964",
+      "title2",
+      "art-2",
+      "Artículo 2. Solicitudes de asignación gratuita de derec"
+    ],
+    [
+      "BOE-A-2019-964",
+      "title2",
+      "art-4",
+      "Artículo 4. Plan metodológico de seguimiento."
     ]
   ],
   "tributo": [
@@ -84121,6 +84421,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación del convenio concursal."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title3",
+      "art-9",
+      "Artículo 9. Plazos."
+    ],
+    [
+      "BOE-A-2019-3481",
+      "title1",
+      "art-1",
+      "Artículo 1. Subsidio por desempleo de mayores de 52 año"
+    ],
+    [
+      "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "traslada": [
@@ -89309,6 +89627,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-5",
+      "Artículo 5. Inspecciones periódicas."
     ]
   ],
   "transitorio": [
@@ -90079,6 +90403,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-4",
       "Artículo 4. Acceso extraordinario a la prestación por d"
+    ],
+    [
+      "BOE-A-2019-18614",
+      "title4",
+      "art-10",
+      "Artículo 10. Tipos de asientos."
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del texto refundido de la Ley "
     ]
   ],
   "transfronterizas": [
@@ -90519,6 +90861,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-27",
       "Artículo 27. Protección de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title1",
+      "art-4",
+      "Artículo 4. Oficina Nacional de Coordinación de la Red "
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de los miembros y los socios d"
     ]
   ],
   "transposicion": [
@@ -91401,6 +91755,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-17",
       "Artículo 17. Procedimiento."
+    ],
+    [
+      "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "traspasando": [
@@ -92061,6 +92421,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-18",
       "Artículo 18. Transferencias de datos a terceros países "
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-10",
+      "Artículo 10. Transmisión de información a la base de da"
+    ],
+    [
+      "BOE-A-2019-14482",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimiento para el intercambio de inform"
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title3",
+      "art-14",
+      "Artículo 14. Terminación del procedimiento."
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title3",
+      "art-17",
+      "Artículo 17. Revocación de la autorización."
     ]
   ],
   "tributen": [
@@ -93089,6 +93473,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-24",
       "Artículo 24. Comercialización de carne de reses lidiada"
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-9",
+      "Artículo 9. Seguimiento y control de la actividad de pe"
     ]
   ],
   "trayectorias": [
@@ -93485,6 +93875,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-7",
       "Artículo 7. Estudios comprendidos, cuantías y umbral de"
+    ],
+    [
+      "BOE-A-2019-10359",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos."
     ]
   ],
   "transmitido": [
@@ -95245,6 +95641,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2019-15229",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-16",
+      "Artículo 16. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del texto refundido de la Ley "
     ]
   ],
   "trasmitida": [
@@ -97059,6 +97473,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-37",
       "Artículo 37. Seguridad del tratamiento."
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-17",
+      "Artículo 17. Consorcio de Compensación de Seguros."
     ]
   ],
   "tributacion": [
@@ -98437,6 +98857,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
       "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-3",
+      "Artículo 3. Limpieza y desinfección."
     ]
   ],
   "transformados": [
@@ -99135,6 +99561,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-16",
       "Artículo 16. Transporte de carne de ungulados doméstico"
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title3",
+      "art-12",
+      "Artículo 12. Compensaciones al transporte marítimo de r"
     ]
   ],
   "transformado": [
@@ -101433,6 +101865,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title3",
+      "art-9",
+      "Artículo 9. Bonificación del transporte aéreo y marítim"
     ]
   ],
   "transmite": [
@@ -102291,6 +102729,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-del-impuesto-so",
       "Artículo primero. Modificación del Reglamento del Impue"
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "transmitiesen": [
@@ -102759,6 +103203,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-14",
       "Artículo 14. Procedimiento de admisión de residuos."
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title3",
+      "art-6",
+      "Artículo 6. Sistema de vigilancia de las especies exóti"
     ]
   ],
   "transfronterizo": [
@@ -103067,6 +103517,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-10",
       "Artículo 10. Procedimientos de notificación de incident"
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de los miembros y los socios d"
     ]
   ],
   "trasbordo": [
@@ -106067,6 +106523,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-52",
       "Artículo 52. Régimen aplicable a los procedimientos tra"
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-4",
+      "Artículo 4. Ayudas a explotaciones agrícolas y ganadera"
+    ],
+    [
+      "BOE-A-2019-4671",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito subjetivo de la BDNS."
     ]
   ],
   "transitos": [
@@ -106585,6 +107053,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-8",
       "Artículo 8. Notificación previa de traslado."
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-11",
+      "Artículo 11. Comisión de valoración."
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title2",
+      "art-3",
+      "Artículo 3. Permisos para investigación o conservación "
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-11",
+      "Artículo 11. Ordenación, instrucción y resolución del p"
     ]
   ],
   "tramitador": [
@@ -106745,6 +107231,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-3",
       "Artículo 3. Subsidio por desempleo excepcional para per"
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "trasnacional": [
@@ -107089,6 +107581,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-16",
       "Artículo 16. Evaluación de riesgos y planificación de l"
+    ],
+    [
+      "BOE-A-2020-4263",
+      "title1",
+      "art-2",
+      "Artículo 2. Condiciones para el reconocimiento como lon"
     ]
   ],
   "traducida": [
@@ -107547,6 +108045,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-6",
       "Artículo 6. Causas de inadmisión."
+    ],
+    [
+      "BOE-A-2019-4671",
+      "title3",
+      "art-6",
+      "Artículo 6. Tramitación de la convocatoria."
     ]
   ],
   "tramitarla": [
@@ -109765,6 +110269,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Real Decreto-ley 20/2020, "
+    ],
+    [
+      "BOE-A-2019-16635",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "trienio": [
@@ -110973,6 +111483,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-46",
       "Artículo 46. Efectos."
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas laborales y de Seguridad Social."
     ]
   ],
   "tranquilidad": [
@@ -111299,6 +111815,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-4",
+      "Artículo 4. Exenciones a la obligación de la inspección"
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title1",
+      "art-4",
+      "Artículo 4. Oficina Nacional de Coordinación de la Red "
     ]
   ],
   "trasladarlas": [
@@ -112085,6 +112613,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-13",
       "Artículo 13. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2019-5243",
+      "title4",
+      "art-13",
+      "Artículo 13. Funciones."
     ]
   ],
   "transeuropeos": [
@@ -112377,6 +112911,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-388",
       "Artículo 388. Datos relativos a actos posteriores de so"
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "trastornos": [
@@ -112571,6 +113111,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Perfil de los especialistas."
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales de evaluación de certi"
     ]
   ],
   "trascienda": [
@@ -113319,6 +113865,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-26",
       "Artículo 26. Formalización y presentación de solicitude"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title4",
+      "art-17",
+      "Artículo 17. Módulos para la compensación económica por"
+    ],
+    [
+      "BOE-A-2019-14635",
+      "title2",
+      "art-5",
+      "Artículo 5. Liquidación definitiva de la participación "
     ]
   ],
   "traspasarle": [
@@ -114253,6 +114811,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación del Real Decreto-ley 11/2020, "
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title4",
+      "art-10",
+      "Artículo 10. Solicitudes."
     ]
   ],
   "tributara": [
@@ -115123,6 +115687,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "tropa": [
@@ -116001,6 +116571,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-14",
       "Artículo 14. Validación de tiempos."
+    ],
+    [
+      "BOE-A-2019-2147",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "trabaje": [
@@ -116441,6 +117017,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
       "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del texto refundido de la Ley "
     ]
   ],
   "trb": [
@@ -117225,6 +117807,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-10",
       "Artículo 10. Periodo de vigencia de los certificados mé"
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tranquilo": [
@@ -118473,6 +119067,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-2011-de-21-de-julio",
       "Artículo sexto. Modificación de la Ley 20/2011, de 21 d"
+    ],
+    [
+      "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "trabajase": [
@@ -118997,6 +119597,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-102",
       "Artículo 102. Permiso del progenitor diferente de la ma"
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del texto refundido de la Ley "
     ]
   ],
   "transferira": [
@@ -121641,6 +122259,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-84",
       "Artículo 84. Procedimiento de licitación con negociació"
+    ],
+    [
+      "BOE-A-2019-4671",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "trasfiere": [
@@ -124207,6 +124831,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos de temperatura de los productos "
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title2",
+      "art-2",
+      "Artículo 2. Restricciones sobre las especies exóticas i"
     ]
   ],
   "traccionando": [
@@ -124883,6 +125513,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos generales de los traslados."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title3",
+      "art-8",
+      "Artículo 8. Información a suministrar."
     ]
   ],
   "traducidos": [
@@ -125693,6 +126329,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-9513",
+      "title1",
+      "art-3-2",
+      "Artículo 3. Especificaciones técnicas de los transmisor"
     ]
   ],
   "trashumancia": [
@@ -125847,6 +126489,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-63",
       "Artículo 63. Prórroga de los límites excluyentes del mé"
+    ],
+    [
+      "BOE-A-2019-18611",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 35/2006, de 28 de no"
     ]
   ],
   "transmisoras": [
@@ -127053,6 +127701,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "transportador": [
@@ -127626,6 +128280,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
     ],
     [
       "BOE-A-2022-2465",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-18361",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -128269,6 +128935,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones de seguridad y habitabilidad pa"
     ]
   ],
   "trapo": [
@@ -128399,6 +129071,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-49",
       "Artículo 49. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley Orgánica 3/2007, de "
     ]
   ],
   "trla": [
@@ -131497,6 +132175,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title22",
       "art-284",
       "Artículo 284."
+    ],
+    [
+      "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "traficar": [
@@ -132487,6 +133171,22 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-14",
       "Artículo 14. Procedimiento de admisión de residuos."
+    ]
+  ],
+  "transferirlas": [
+    [
+      "BOE-A-2019-4674",
+      "title2",
+      "art-9",
+      "Artículo 9. Espacio EURES de los miembros y socios de E"
+    ]
+  ],
+  "trajo": [
+    [
+      "BOE-A-2019-4675",
+      "title3",
+      "art-7",
+      "Artículo 7. Controles oficiales."
     ]
   ]
 };

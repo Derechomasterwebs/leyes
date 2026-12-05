@@ -367,6 +367,30 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title2",
       "art-4-2",
       "Artículo 4. Formalización y presentación de solicitudes"
+    ],
+    [
+      "BOE-A-2019-9736",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitud de las subvenciones, documentació"
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de los turistas y presunci"
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones de seguridad y habitabilidad pa"
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenidos y requisitos de las actividades "
     ]
   ],
   "dnsh": [

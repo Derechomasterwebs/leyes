@@ -13977,6 +13977,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title11",
       "art-68",
       "Artículo 68. Funciones."
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-6",
+      "Artículo 6. Presentación de solicitudes y documentación"
     ]
   ],
   "tituladas": [
@@ -15965,6 +15971,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-13",
       "Artículo 13. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title3",
+      "art-11",
+      "Artículo 11. Compensaciones al transporte aéreo y marít"
     ]
   ],
   "tipologia": [
@@ -17095,6 +17107,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title2",
+      "art-8",
+      "Artículo 8. Agentes de los establecimientos financieros"
     ]
   ],
   "tipicos": [
@@ -17459,6 +17477,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-15",
       "Artículo 15. Conceptos de gasto financiable."
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de los programas y actividades f"
     ]
   ],
   "tipifique": [
@@ -17505,6 +17529,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-69",
       "Artículo 69. Ejecución del Plan de Recuperación, Transf"
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title2",
+      "art-6",
+      "Artículo 6. Financiación de los establecimientos financ"
     ]
   ],
   "titulizacion": [
@@ -17993,6 +18023,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-27",
       "Artículo 27. Activos de cobertura admisibles para otros"
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title2",
+      "art-6",
+      "Artículo 6. Financiación de los establecimientos financ"
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title3",
+      "art-30",
+      "Artículo 30. Colchón de liquidez y estructura de fuente"
     ]
   ],
   "timbrados": [
@@ -19755,6 +19797,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
       "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2019-6351",
+      "title1",
+      "art-5",
+      "Artículo 5. Incumplimiento de la medida equivalente."
+    ],
+    [
+      "BOE-A-2019-6351",
+      "title1",
+      "art-9",
+      "Artículo 9. Aspectos relacionados con la reintroducción"
     ]
   ],
   "tie": [
@@ -22211,6 +22265,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-3",
       "Artículo 3. Elementos básicos de la imagen corporativa "
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-4",
+      "Artículo 4. Diseño de pruebas de certificación."
     ]
   ],
   "titulara": [
@@ -22719,6 +22779,32 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-16",
       "Artículo 16. Condiciones de la ayuda."
+    ]
+  ],
+  "timple": [
+    [
+      "BOE-A-2019-7347",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-7347",
+      "title1",
+      "art-2",
+      "Artículo 2. Asignaturas que constituyen el currículo."
+    ],
+    [
+      "BOE-A-2019-7347",
+      "title1",
+      "art-3",
+      "Artículo 3. Enseñanzas mínimas."
+    ],
+    [
+      "BOE-A-2019-7347",
+      "title1",
+      "art-5",
+      "Artículo 5. Titulación."
     ]
   ]
 };

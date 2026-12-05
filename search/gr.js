@@ -7601,6 +7601,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-13",
       "Artículo 13. Liberación de garantías."
+    ],
+    [
+      "BOE-A-2019-9736",
+      "title1",
+      "art-13",
+      "Artículo 13. Incumplimiento y reintegro."
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-16",
+      "Artículo 16. Justificación de los gastos, cuantía de la"
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-14",
+      "Artículo 14. Justificación de los gastos y pago."
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-16",
+      "Artículo 16. Graduación de incumplimientos y obligación"
     ]
   ],
   "gratuito": [
@@ -8919,6 +8943,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
       "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-14",
+      "Artículo 14. Obligaciones de las entidades beneficiaria"
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title2",
+      "art-7",
+      "Artículo 7. Gratuidad de la prestación de servicios EUR"
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de los miembros y los socios d"
     ]
   ],
   "gratuita": [
@@ -10509,6 +10551,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos para la obtención de las ayudas."
+    ],
+    [
+      "BOE-A-2020-909",
+      "title1",
+      "art-1",
+      "Artículo 1. Módulo económico de distribución de fondos "
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2019-1368",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones de la Comisión."
     ]
   ],
   "grafica": [
@@ -11391,6 +11451,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimiento normalizado de trabajo."
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de los programas y actividades f"
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenidos y requisitos de las actividades "
     ]
   ],
   "grabacion": [
@@ -12113,6 +12185,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-7",
+      "Artículo 7. Justificación de las operaciones de limpiez"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-19",
+      "Artículo 19. Seguimiento y control."
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-14-bis",
+      "Artículo 14 bis. Gastos subvencionables."
     ]
   ],
   "graduado": [
@@ -14209,6 +14299,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-130",
       "Artículo 130. Forma de la solicitud."
+    ],
+    [
+      "BOE-A-2020-909",
+      "title3",
+      "art-8",
+      "Artículo 8. Retribuciones del personal de las Fuerzas A"
     ]
   ],
   "gratificaciones": [
@@ -14793,6 +14889,42 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-26",
       "Artículo 26. Aplicación de los fondos."
+    ],
+    [
+      "BOE-A-2020-909",
+      "title3",
+      "art-6",
+      "Artículo 6. Retribuciones de los funcionarios del Estad"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title3",
+      "art-8",
+      "Artículo 8. Retribuciones del personal de las Fuerzas A"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title3",
+      "art-9",
+      "Artículo 9. Retribuciones del personal del Cuerpo de la"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title3",
+      "art-10",
+      "Artículo 10. Retribuciones del personal del Cuerpo Naci"
+    ],
+    [
+      "BOE-A-2019-7782",
+      "title2",
+      "art-3",
+      "Artículo 3. Régimen retributivo."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title5",
+      "art-19",
+      "Artículo 19. Aplicación de los fondos."
     ]
   ],
   "gran": [
@@ -15943,6 +16075,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-49",
       "Artículo 49. Oposición para el ingreso en el Cuerpo de "
+    ],
+    [
+      "BOE-A-2019-5243",
+      "title4",
+      "art-12",
+      "Artículo 12. Consejerías de Justicia."
     ]
   ],
   "grabarse": [
@@ -20681,6 +20819,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-30",
       "Artículo 30. Ámbito."
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de los programas y actividades f"
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenidos y requisitos de las actividades "
     ]
   ],
   "graficos": [
@@ -20845,6 +20995,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-17",
       "Artículo 17. Alimentos con defectos que no afectan a la"
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-5",
+      "Artículo 5. Elaboración de pruebas de certificación."
     ]
   ],
   "gratuitos": [
@@ -21237,6 +21393,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
       "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title2",
+      "art-7",
+      "Artículo 7. Gratuidad de la prestación de servicios EUR"
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title3",
+      "art-13",
+      "Artículo 13. Requisitos."
     ]
   ],
   "gramos": [
@@ -21491,6 +21659,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-40",
       "Artículo 40. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title3",
+      "art-8",
+      "Artículo 8. Información a suministrar."
     ]
   ],
   "gratuitamente": [
@@ -26615,6 +26789,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-20",
       "Artículo 20. Controles sobre el terreno y mecanismos de"
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-5",
+      "Artículo 5. Categorización de espacios."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-11",
+      "Artículo 11. Requisitos sanitarios para el traslado de "
     ]
   ],
   "gravan": [
@@ -27203,6 +27395,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-18",
       "Artículo 18. Resolución y notificación."
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-9",
+      "Artículo 9. Financiación, cuantía de las ayudas, criter"
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-11",
+      "Artículo 11. Ordenación, instrucción y resolución del p"
     ]
   ],
   "grande": [
@@ -27691,6 +27895,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-31",
       "Artículo 31. Insignias."
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "graciable": [
@@ -28283,6 +28493,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-19",
       "Artículo 19. Suministro directo de pequeñas cantidades "
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos y obligaciones de sanidad animal"
     ]
   ],
   "graciosa": [
@@ -28409,6 +28625,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-33",
       "Artículo 33. Pago de la ayuda a los beneficiarios."
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "grasos": [
@@ -29457,6 +29679,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-23",
       "Artículo 23. Relación de cualificaciones y unidades de "
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "grafes": [
@@ -30203,6 +30431,14 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
       "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ]
+  ],
+  "gravisimos": [
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ]
 };

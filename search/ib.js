@@ -195,6 +195,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2019-10359",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
     ]
   ],
   "iberico": [
@@ -743,6 +749,24 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2019-10359",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title2",
+      "art-4",
+      "Artículo 4. Planificación energética."
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title3",
+      "art-14",
+      "Artículo 14. Gestión de puertos y aeropuertos."
     ]
   ],
   "ibc": [
@@ -1197,6 +1221,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1460-2009-de-",
       "Artículo segundo. Modificación del Real Decreto 1460/20"
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title8",
+      "art-32",
+      "Artículo 32. Relaciones científicas y culturales."
     ]
   ],
   "iberoamericanos": [

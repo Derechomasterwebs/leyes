@@ -8087,6 +8087,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
       "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "obstante": [
@@ -12513,6 +12519,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-29",
       "Artículo 29. Solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2019-18614",
+      "title5",
+      "art-13",
+      "Artículo 13. Obligatoriedad de la inscripción."
+    ],
+    [
+      "BOE-A-2019-1368",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones de la Comisión."
     ]
   ],
   "obtenidos": [
@@ -16863,6 +16881,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title8",
       "art-59",
       "Artículo 59. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title4",
+      "art-29",
+      "Artículo 29. Procedimiento de inspección."
     ]
   ],
   "obstaculizar": [
@@ -26699,6 +26723,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-11",
       "Artículo 11. Criterios de evaluación de las solicitudes"
+    ],
+    [
+      "BOE-A-2019-7347",
+      "title1",
+      "art-5",
+      "Artículo 5. Titulación."
+    ],
+    [
+      "BOE-A-2019-4151",
+      "title1",
+      "art-5",
+      "Artículo 5. Titulación."
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title2",
+      "art-3",
+      "Artículo 3. Composición y funcionamiento del Consejo."
     ]
   ],
   "obran": [
@@ -30475,6 +30517,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-8",
       "Artículo 8. Prestación extraordinaria de cese de activi"
+    ],
+    [
+      "BOE-A-2019-18611",
+      "title2",
+      "art-6",
+      "Artículo 6. Coeficientes de actualización de valores ca"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de los programas y actividades f"
     ]
   ],
   "observar": [
@@ -32755,6 +32809,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-11",
       "Artículo 11. Condiciones de autorización."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title5",
+      "art-19",
+      "Artículo 19. Convocatoria pública."
     ]
   ],
   "obedezca": [
@@ -40825,6 +40885,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-11",
       "Artículo 11. Carácter, composición y competencias."
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "observado": [
@@ -42675,6 +42741,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-66",
       "Artículo 66. Pagos a subcontratistas y suministradores."
+    ],
+    [
+      "BOE-A-2020-4263",
+      "title1",
+      "art-2",
+      "Artículo 2. Condiciones para el reconocimiento como lon"
     ]
   ],
   "objeciones": [
@@ -44283,6 +44355,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-16",
       "Artículo 16. Legitimación para solicitar anotaciones pr"
+    ],
+    [
+      "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "obtenerla": [
@@ -45225,6 +45303,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-38",
       "Artículo 38. Incautación de garantías mediante valores "
+    ],
+    [
+      "BOE-A-2019-18614",
+      "title5",
+      "art-18",
+      "Artículo 18. Plazo de presentación y recepción de solic"
     ]
   ],
   "observara": [
@@ -46475,6 +46559,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-8",
       "Artículo 8. Contenido mínimo de los planes de igualdad."
+    ],
+    [
+      "BOE-A-2020-4263",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones para el reconocimiento como aso"
+    ],
+    [
+      "BOE-A-2019-6351",
+      "title1",
+      "art-2",
+      "Artículo 2. Medida considerada equivalente a la partici"
     ]
   ],
   "observen": [
@@ -46771,6 +46867,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-5",
       "Artículo 5. Pérdida de la distinción de honorario u hon"
+    ],
+    [
+      "BOE-A-2019-5243",
+      "title3",
+      "art-10",
+      "Artículo 10. Magistraturas de enlace."
+    ],
+    [
+      "BOE-A-2019-5243",
+      "title4",
+      "art-12",
+      "Artículo 12. Consejerías de Justicia."
     ]
   ],
   "obre": [
@@ -47827,6 +47935,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-15",
       "Artículo 15. Supervisión del cumplimiento de obligacion"
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-17",
+      "Artículo 17. Seguimiento y evaluación."
     ]
   ],
   "objetivamente": [
@@ -49597,6 +49711,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-94",
       "Artículo 94. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-5",
+      "Artículo 5. Beneficios fiscales."
     ]
   ],
   "observaren": [
@@ -50639,6 +50759,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-18",
       "Artículo 18. Valoración de inmuebles en garantía de pré"
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title2",
+      "art-18",
+      "Artículo 18. Revocación de la autorización."
     ]
   ],
   "obteniendo": [
@@ -51329,6 +51455,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-81",
       "Artículo 81. Servicio activo."
+    ],
+    [
+      "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "obedece": [
@@ -52763,6 +52895,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "obrante": [
@@ -55027,6 +55165,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-4",
       "Artículo 4. Ascensos."
+    ],
+    [
+      "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "obligacionista": [
@@ -55623,6 +55767,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-7",
       "Artículo 7. Evaluación previa."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title4",
+      "art-25",
+      "Artículo 25. Equipo de inspección nacional."
     ]
   ],
   "obligatario": [

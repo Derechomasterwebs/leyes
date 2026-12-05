@@ -127,6 +127,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-17",
       "Artículo 17. Responsabilidad."
+    ],
+    [
+      "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "iran": [
@@ -1023,6 +1029,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-24",
       "Artículo 24. Comercialización de carne de reses lidiada"
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title4",
+      "art-13",
+      "Artículo 13. Transferencia de material radiactivo sin t"
     ]
   ],
   "ira": [
@@ -2779,6 +2791,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title2",
+      "art-18",
+      "Artículo 18. Revocación de la autorización."
     ]
   ],
   "irrecurrible": [
@@ -5487,6 +5505,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2019-2147",
+      "title2",
+      "art-6",
+      "Artículo 6. Pensiones de retiro por inutilidad."
+    ],
+    [
+      "BOE-A-2019-2147",
+      "title2",
+      "art-7",
+      "Artículo 7. Pensiones por inutilidad para el servicio."
     ]
   ],
   "irrogarian": [
@@ -5815,6 +5845,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-10",
       "Artículo 10. Responsabilidad del técnico superior en ra"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-11",
+      "Artículo 11. Responsabilidades específicas en las unida"
     ]
   ],
   "irrogados": [
@@ -6939,6 +6975,14 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "articulo-segundo-aprobacion-de-las-instrucciones-tecnicas-co",
       "Artículo segundo. Aprobación de las Instrucciones técni"
+    ]
+  ],
+  "irradiar": [
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-11",
+      "Artículo 11. Responsabilidades específicas en las unida"
     ]
   ]
 };

@@ -1479,6 +1479,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-7",
+      "Artículo 7. Justificación de las operaciones de limpiez"
     ]
   ],
   "jabalies": [
@@ -1499,6 +1505,48 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-4",
+      "Artículo 4. Comarcas o unidades veterinarias de riesgo "
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos y obligaciones de sanidad animal"
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-8",
+      "Artículo 8. Requisitos y obligaciones de sanidad animal"
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos adicionales en comarcas o unidad"
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-10",
+      "Artículo 10. Requisitos adicionales en comarcas o unida"
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-11",
+      "Artículo 11. Requisitos sanitarios para el traslado de "
     ]
   ],
   "jarras": [
@@ -1611,6 +1659,24 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title2",
       "art-7",
       "Artículo 7. Derivados cárnicos pasteurizados."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-10",
+      "Artículo 10. Requisitos adicionales en comarcas o unida"
     ]
   ],
   "jamas": [
@@ -1749,6 +1815,24 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos mínimos para la autorización."
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-7",
+      "Artículo 7. Justificación de las operaciones de limpiez"
     ]
   ]
 };

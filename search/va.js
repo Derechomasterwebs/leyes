@@ -13755,6 +13755,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-4-2",
       "Artículo 4. Formalización y presentación de solicitudes"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-16",
+      "Artículo 16. Equipos."
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title1",
+      "art-4",
+      "Artículo 4. Oficina Nacional de Coordinación de la Red "
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-5",
+      "Artículo 5. Elaboración de pruebas de certificación."
     ]
   ],
   "validada": [
@@ -13985,6 +14003,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-8",
       "Artículo 8. Trazabilidad de placas y caracteres."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "valorada": [
@@ -14421,6 +14445,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-14",
       "Artículo 14. Fiscalización de conformidad."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-16",
+      "Artículo 16. Equipos."
     ]
   ],
   "vallas": [
@@ -18607,6 +18637,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-16",
       "Artículo 16. Solicitudes de ingreso o ascenso."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title5",
+      "art-25",
+      "Artículo 25. Garantía y pago del precio."
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-8",
+      "Artículo 8. Publicación de resultados y procedimientos "
     ]
   ],
   "variables": [
@@ -21127,6 +21169,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "articulo-duodecimo-modificacion-de-ley-45-1999-de-29-de-novi",
       "Artículo duodécimo. Modificación de Ley 45/1999, de 29 "
+    ],
+    [
+      "BOE-A-2020-3580",
+      "title2",
+      "art-9",
+      "Artículo 9. Concesión de un suplemento de crédito en el"
+    ],
+    [
+      "BOE-A-2019-3481",
+      "title3",
+      "art-11",
+      "Artículo 11. Infracciones laborales."
     ]
   ],
   "vacantes": [
@@ -25369,6 +25423,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-8",
       "Artículo 8. Desarrollo del procedimiento de subasta."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title5",
+      "art-24",
+      "Artículo 24. Criterios de adjudicación."
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "vagones": [
@@ -27405,6 +27477,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-11",
       "Artículo 11. Itinerario de acogida."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title5",
+      "art-25",
+      "Artículo 25. Garantía y pago del precio."
     ]
   ],
   "valoren": [
@@ -29495,6 +29573,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-5-2",
       "Artículo 5. Documentación a presentar."
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-14-bis",
+      "Artículo 14 bis. Subcontratación de actividades."
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-18",
+      "Artículo 18. Subcontratación de actividades."
     ]
   ],
   "variantes": [
@@ -29755,6 +29845,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-15",
       "Artículo 15. Reformas permitidas."
+    ],
+    [
+      "BOE-A-2019-2147",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "variaran": [
@@ -30101,6 +30197,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-16",
       "Artículo 16. Valoración de los activos de cobertura."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title4",
+      "art-13",
+      "Artículo 13. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title5",
+      "art-16",
+      "Artículo 16. Expediente previo."
     ]
   ],
   "valorados": [
@@ -30613,6 +30721,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-13",
       "Artículo 13. Criterios objetivos de otorgamiento, ponde"
+    ],
+    [
+      "BOE-A-2019-18611",
+      "title2",
+      "art-6",
+      "Artículo 6. Coeficientes de actualización de valores ca"
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-4",
+      "Artículo 4. Ayudas a explotaciones agrícolas y ganadera"
+    ],
+    [
+      "BOE-A-2019-7782",
+      "title3",
+      "art-7",
+      "Artículo 7. Normas comunes de las evaluaciones para det"
     ]
   ],
   "valorizacion": [
@@ -32145,6 +32271,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-8",
       "Artículo 8. Compatibilidad de las medidas de apoyo."
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "valenciana": [
@@ -33415,6 +33547,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title2",
+      "art-3",
+      "Artículo 3. Composición y funcionamiento del Consejo."
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title2",
+      "art-4",
+      "Artículo 4. Presidencia y Vicepresidencia del Consejo."
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title2",
+      "art-5",
+      "Artículo 5. Secretario del Consejo."
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title2",
+      "art-7",
+      "Artículo 7. Comité Técnico de Estabilidad Financiera."
     ]
   ],
   "valora": [
@@ -33721,6 +33877,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-8",
       "Artículo 8. Notificación previa de traslado."
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "variabilidad": [
@@ -34189,6 +34351,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-5",
       "Artículo 5. Excepciones y adaptaciones en pequeños mata"
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "varie": [
@@ -34591,6 +34759,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-19",
       "Artículo 19. Puntos de entrada designados de vehículos "
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title3",
+      "art-17",
+      "Artículo 17. Revocación de la autorización."
     ]
   ],
   "variado": [
@@ -34809,6 +34983,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-5",
+      "Artículo 5. Elaboración de pruebas de certificación."
     ]
   ],
   "variedades": [
@@ -36631,6 +36811,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-10",
+      "Artículo 10. Requisitos adicionales en comarcas o unida"
     ]
   ],
   "valorizar": [
@@ -38163,6 +38349,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-21",
       "Artículo 21. Inclusión de Variedades de conservación y "
+    ],
+    [
+      "BOE-A-2020-4263",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligaciones de las lonjas de referencia y "
     ]
   ],
   "varietales": [
@@ -38537,6 +38729,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-7",
       "Artículo 7. Autovacunas de uso veterinario."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "variados": [
@@ -38611,6 +38809,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-5",
+      "Artículo 5. Elaboración de pruebas de certificación."
     ]
   ],
   "valide": [
@@ -38667,6 +38877,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-16",
       "Artículo 16. Procedimiento de concesión de las ayudas p"
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-10",
+      "Artículo 10. Transmisión de información a la base de da"
     ]
   ],
   "vatios": [
@@ -39899,6 +40115,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "valoran": [
@@ -40717,6 +40939,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos adicionales en comarcas o unidad"
     ]
   ],
   "valorizara": [
@@ -41591,6 +41819,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-9-bis",
       "Artículo 9 bis. Limitaciones a los usos en la zona de f"
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos adicionales en comarcas o unidad"
     ]
   ],
   "valiosa": [

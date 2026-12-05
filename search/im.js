@@ -3169,6 +3169,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title12",
       "art-183",
       "Artículo 183. Escalafón del Ministerio Fiscal."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title5",
+      "art-17",
+      "Artículo 17. Adjudicación de la extracción mediante con"
     ]
   ],
   "impacto": [
@@ -7469,6 +7475,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-19",
       "Artículo 19. Funciones y régimen jurídico de la Comisió"
+    ],
+    [
+      "BOE-A-2019-4671",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito objetivo de la BDNS."
     ]
   ],
   "importacion": [
@@ -25695,6 +25707,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-19",
       "Artículo 19. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-15",
+      "Artículo 15. Procedimientos."
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-5",
+      "Artículo 5. Elaboración de pruebas de certificación."
     ]
   ],
   "imputables": [
@@ -27351,6 +27375,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-39",
       "Artículo 39. Características, compatibilidad y concurre"
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley Orgánica 3/2007, de "
+    ],
+    [
+      "BOE-A-2019-2147",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipos de incapacidad."
     ]
   ],
   "impugnacion": [
@@ -31229,6 +31265,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
       "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-14",
+      "Artículo 14. Exposiciones accidentales y no intencionad"
     ]
   ],
   "impidan": [
@@ -32619,6 +32661,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title4",
+      "art-14",
+      "Artículo 14. Información y formación de los trabajadore"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-14",
+      "Artículo 14. Obligaciones de las entidades beneficiaria"
     ]
   ],
   "impartidos": [
@@ -32972,6 +33026,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
     ],
     [
       "BOE-A-2020-8297",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-10359",
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
@@ -35565,6 +35625,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Flexibilización de requisitos de los centro"
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
     ]
   ],
   "impartido": [
@@ -35918,6 +35984,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
     ],
     [
       "BOE-A-2020-8297",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2019-10359",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-10359",
       "title2",
       "art-4",
       "Artículo 4. Cuantías de las becas y ayudas al estudio d"
@@ -38787,6 +38865,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title10",
       "art-65",
       "Artículo 65. Formación especializada."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-16",
+      "Artículo 16. Equipos."
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenidos y requisitos de las actividades "
     ]
   ],
   "implementen": [
@@ -43169,6 +43259,36 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title2",
+      "art-13",
+      "Artículo 13. Denegación de la autorización."
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title2",
+      "art-18",
+      "Artículo 18. Revocación de la autorización."
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title2",
+      "art-20",
+      "Artículo 20. Caducidad de la autorización."
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-13",
+      "Artículo 13. Resolución."
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-11",
+      "Artículo 11. Ordenación, instrucción y resolución del p"
     ]
   ],
   "improcedente": [
@@ -43573,6 +43693,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "articulo-decimotercero-modificacion-del-texto-refundido-de-l",
       "Artículo decimotercero. Modificación del texto refundid"
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
     ]
   ],
   "impugnarse": [
@@ -46083,6 +46209,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
       "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
     ]
   ],
   "impida": [
@@ -47407,6 +47539,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title5",
+      "art-19",
+      "Artículo 19. Aplicación de los fondos."
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-5",
+      "Artículo 5. Elaboración de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-9",
+      "Artículo 9. Tratamiento y custodia de las pruebas y de "
     ]
   ],
   "impugnable": [
@@ -50551,6 +50701,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-41",
       "Artículo 41. Constitución."
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title2",
+      "art-18",
+      "Artículo 18. Revocación de la autorización."
     ]
   ],
   "impuesto": [
@@ -52751,6 +52907,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-12",
       "Artículo 12. Líneas de subvención e intensidad de la su"
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-14",
+      "Artículo 14. Justificación de los gastos y pago."
     ]
   ],
   "imparta": [
@@ -53149,6 +53311,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de los programas y actividades f"
     ]
   ],
   "impulsara": [
@@ -57303,6 +57471,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-63",
       "Artículo 63. Otras comunicaciones."
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title2",
+      "art-15",
+      "Artículo 15. Modificación de los estatutos sociales."
     ]
   ],
   "implicito": [
@@ -58521,6 +58695,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title8",
       "art-59",
       "Artículo 59. Deberes para con los otros profesionales d"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-12",
+      "Artículo 12. Responsabilidades específicas del especial"
     ]
   ],
   "impulsando": [
@@ -64177,6 +64357,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-23",
       "Artículo 23. Obligación de información."
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title2",
+      "art-7",
+      "Artículo 7. Comité Técnico de Estabilidad Financiera."
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title4",
+      "art-15",
+      "Artículo 15. Herramientas macroprudenciales."
     ]
   ],
   "imputada": [
@@ -65731,6 +65923,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-7",
       "Artículo 7. Adquisición de la condición de Abogado cole"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title2",
+      "art-3",
+      "Artículo 3. Bases y coordinación de la planificación ge"
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-5",
+      "Artículo 5. Elaboración de pruebas de certificación."
     ]
   ],
   "implicarse": [
@@ -66831,6 +67035,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-9",
       "Artículo 9. Financiación y costes indirectos imputables"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-14",
+      "Artículo 14. Obligaciones de las entidades beneficiaria"
     ]
   ],
   "implantada": [
@@ -66881,6 +67091,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-45",
       "Artículo 45. Medidas en el ámbito del Registro Civil."
+    ],
+    [
+      "BOE-A-2019-1368",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y adscripción."
     ]
   ],
   "impedido": [
@@ -67285,6 +67501,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-33",
       "Artículo 33. Incumplimientos, reintegros y sanciones."
+    ],
+    [
+      "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "impugnadas": [
@@ -69967,6 +70189,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-27",
       "Artículo 27. Falta de claridad o de coherencia."
+    ],
+    [
+      "BOE-A-2019-4671",
+      "title5",
+      "art-10",
+      "Artículo 10. Responsabilidad del suministro de la infor"
     ]
   ],
   "implicase": [
@@ -70077,6 +70305,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-30",
       "Artículo 30. Jornada, horario, vacaciones, permisos, li"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title3",
+      "art-6",
+      "Artículo 6. Retribuciones de los funcionarios del Estad"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title3",
+      "art-8",
+      "Artículo 8. Retribuciones del personal de las Fuerzas A"
     ]
   ],
   "implantaran": [
@@ -70361,6 +70601,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-30",
       "Artículo 30. Ámbito."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-16",
+      "Artículo 16. Equipos."
+    ],
+    [
+      "BOE-A-2019-4671",
+      "title5",
+      "art-10",
+      "Artículo 10. Responsabilidad del suministro de la infor"
     ]
   ],
   "imponen": [
@@ -77597,6 +77849,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-15",
       "Artículo 15. Conceptos de gasto financiable."
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-11",
+      "Artículo 11. Régimen fiscal de las actividades de pesca"
     ]
   ],
   "imposiciones": [
@@ -78599,6 +78857,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-5-2",
       "Artículo 5. Documentación a presentar."
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del texto refundido de la Ley "
     ]
   ],
   "impulsen": [
@@ -78843,6 +79107,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-31",
       "Artículo 31. Condiciones para la realización de actuaci"
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title3",
+      "art-12",
+      "Artículo 12. Profesorado."
     ]
   ],
   "implantadas": [
@@ -79251,6 +79521,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title52",
       "art-890",
       "Artículo 890."
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-4",
+      "Artículo 4. Exenciones a la obligación de la inspección"
     ]
   ],
   "imposibilitan": [
@@ -79707,6 +79983,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-9",
       "Artículo 9. Opción por la inclusión de ganancias o pérd"
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-16",
+      "Artículo 16. Graduación de incumplimientos y obligación"
     ]
   ],
   "imposibilitare": [
@@ -80369,6 +80657,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-6",
       "Artículo 6. Contenido y ámbitos formativos de los módul"
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title3",
+      "art-6",
+      "Artículo 6. Académicos de Número."
     ]
   ],
   "implicado": [
@@ -80767,6 +81061,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-4",
       "Artículo 4. Notificación de sucesos en las actividades "
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-13",
+      "Artículo 13. Formación en protección radiológica."
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-7",
+      "Artículo 7. Evaluación y calificación de pruebas de cer"
     ]
   ],
   "imponerla": [
@@ -81891,6 +82197,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-26",
       "Artículo 26. Retribuciones del personal del Cuerpo Naci"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title3",
+      "art-8",
+      "Artículo 8. Retribuciones del personal de las Fuerzas A"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title3",
+      "art-9",
+      "Artículo 9. Retribuciones del personal del Cuerpo de la"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title3",
+      "art-10",
+      "Artículo 10. Retribuciones del personal del Cuerpo Naci"
     ]
   ],
   "imperiosas": [
@@ -83835,6 +84159,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-18",
       "Artículo 18. Importe total del apoyo financiero convoca"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de los programas y actividades f"
     ]
   ],
   "impedida": [
@@ -84059,6 +84389,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-6",
       "Artículo 6. Plan MECUIDA."
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title2",
+      "art-4",
+      "Artículo 4. Autorizaciones para otras actuaciones."
     ]
   ],
   "impositora": [
@@ -84421,6 +84757,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-13",
       "Artículo 13. Régimen económico."
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title2",
+      "art-3",
+      "Artículo 3. Permisos para investigación o conservación "
     ]
   ],
   "impropio": [
@@ -84951,6 +85293,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "articulo-noveno",
       "Artículo noveno."
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de los miembros y los socios d"
     ]
   ],
   "impedirla": [
@@ -86363,6 +86711,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-3",
       "Artículo 3. Tratamiento de la información almacenada."
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-5",
+      "Artículo 5. Elaboración de pruebas de certificación."
     ]
   ],
   "imparte": [
@@ -86509,6 +86863,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-4",
       "Artículo 4. El Jefe de Estado Mayor de la Defensa."
+    ],
+    [
+      "BOE-A-2019-3307",
+      "title1",
+      "articulo-unico-medidas-de-mejora-de-la-docencia",
+      "Artículo único. Medidas de mejora de la docencia."
     ]
   ],
   "imprimiran": [
@@ -88817,6 +89177,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-19",
       "Artículo 19. Inicio del procedimiento por el ejercicio "
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title3",
+      "art-10",
+      "Artículo 10. Deberes."
     ]
   ],
   "implantando": [
@@ -89407,6 +89773,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-31",
       "Artículo 31. Información sobre protección de datos pers"
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title2",
+      "art-4",
+      "Artículo 4. Autorizaciones para otras actuaciones."
     ]
   ],
   "imposibilitadas": [
@@ -89595,6 +89967,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-12",
       "Artículo 12. Inversiones subvencionables."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-5",
+      "Artículo 5. Categorización de espacios."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-10",
+      "Artículo 10. Requisitos adicionales en comarcas o unida"
     ]
   ],
   "impulsion": [
@@ -89849,6 +90233,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-8",
       "Artículo 8. Disminución de la aptitud física y uso de s"
+    ],
+    [
+      "BOE-A-2019-2147",
+      "title2",
+      "art-8",
+      "Artículo 8. Indemnizaciones por lesiones permanentes."
     ]
   ],
   "imprevision": [
@@ -89953,6 +90343,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-16",
       "Artículo 16. Modificaciones."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title2",
+      "art-10",
+      "Artículo 10. Importaciones de metales."
     ]
   ],
   "imprescindibilidad": [
@@ -90959,6 +91355,14 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de los fabricantes."
+    ]
+  ],
+  "impidiendoles": [
+    [
+      "BOE-A-2020-3434",
+      "title2",
+      "articulo-quinto-consideracion-excepcional-como-situacion-asi",
+      "Artículo quinto. Consideración excepcional como situaci"
     ]
   ]
 };

@@ -8497,6 +8497,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-7",
       "Artículo 7. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title2",
+      "art-22",
+      "Artículo 22. Revocación, renuncia y caducidad de la aut"
     ]
   ],
   "quality": [
@@ -8627,6 +8633,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-103",
       "Artículo 103. Permiso por fallecimiento, accidente o en"
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
     ]
   ],
   "quinientos": [
@@ -8821,6 +8833,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title13",
       "art-141",
       "Artículo 141. Régimen aplicable a los profesionales de "
+    ],
+    [
+      "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "quorum": [
@@ -12695,6 +12713,96 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title4",
+      "art-10",
+      "Artículo 10. Medidas de gestión."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento",
+      "Artículo único. Aprobación del Reglamento."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title2",
+      "art-3",
+      "Artículo 3. Sustancias y actividades sujetas a control."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title2",
+      "art-5",
+      "Artículo 5. Garantía de seguridad."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title2",
+      "art-6",
+      "Artículo 6. Cumplimiento de obligaciones en el extranje"
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title3",
+      "art-7",
+      "Artículo 7. Suministro de información por los sujetos o"
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title3",
+      "art-8",
+      "Artículo 8. Información a suministrar."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title3",
+      "art-9",
+      "Artículo 9. Plazos."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de conservación de documentos"
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title3",
+      "art-11",
+      "Artículo 11. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title3",
+      "art-14",
+      "Artículo 14. Contenido."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title4",
+      "art-31",
+      "Artículo 31. Acceso a instalaciones y locales."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title4",
+      "art-32",
+      "Artículo 32. Presentación de documentos y recuentos de "
     ]
   ],
   "quioscos": [
@@ -15513,6 +15621,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-29",
       "Artículo 29. Solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title2",
+      "art-22",
+      "Artículo 22. Revocación, renuncia y caducidad de la aut"
     ]
   ],
   "quebrantos": [
@@ -16927,6 +17041,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-1",
       "Artículo 1. Deducción en el Impuesto sobre la Renta de "
+    ],
+    [
+      "BOE-A-2019-18611",
+      "title3",
+      "art-7",
+      "Artículo 7. Medidas en materia de Seguridad Social rela"
     ]
   ],
   "quedo": [
@@ -17919,6 +18039,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-6",
+      "Artículo 6. Funcionamiento de los centros de limpieza y"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos y temáticas de las actividades fo"
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "quesos": [
@@ -18105,6 +18243,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-10",
+      "Artículo 10. Requisitos adicionales en comarcas o unida"
     ]
   ],
   "quepa": [
@@ -19867,6 +20011,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-18",
       "Artículo 18. Inicio del procedimiento por investigación"
+    ],
+    [
+      "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "quebrantamiento": [
@@ -21143,6 +21293,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-29",
       "Artículo 29. Solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title3",
+      "art-8",
+      "Artículo 8. Información a suministrar."
     ]
   ],
   "quimico": [
@@ -25293,6 +25455,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title29",
       "art-355",
       "Artículo 355."
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-11",
+      "Artículo 11. Actuaciones de restauración forestal y med"
     ]
   ],
   "quemas": [
@@ -25508,6 +25676,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
     ],
     [
       "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2019-2363",
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"

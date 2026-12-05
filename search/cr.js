@@ -3565,6 +3565,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-7",
       "Artículo 7. Las organizaciones operativas y sus comanda"
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title8",
+      "art-31",
+      "Artículo 31. Comité Científico Asesor."
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title1",
+      "art-3",
+      "Artículo 3. Cooperación y coordinación entre las Admini"
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title3",
+      "art-11",
+      "Artículo 11. Compensaciones al transporte aéreo y marít"
+    ],
+    [
+      "BOE-A-2019-1368",
+      "title1",
+      "art-5",
+      "Artículo 5. Comité Técnico y Grupos de Trabajo."
     ]
   ],
   "creacion": [
@@ -5327,6 +5351,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2020-909",
+      "title3",
+      "art-11",
+      "Artículo 11. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2019-16635",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "creditos": [
@@ -7817,6 +7853,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-30",
       "Artículo 30. Pasadores."
+    ],
+    [
+      "BOE-A-2020-909",
+      "title4",
+      "art-13",
+      "Artículo 13. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "crean": [
@@ -8473,6 +8515,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-29",
       "Artículo 29. Instrucción del procedimiento y resolución"
+    ],
+    [
+      "BOE-A-2019-9736",
+      "title1",
+      "art-9",
+      "Artículo 9. Resolución."
     ]
   ],
   "crudo": [
@@ -9585,6 +9633,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones de bienestar de las aves de cor"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title4",
+      "art-13",
+      "Artículo 13. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "cria": [
@@ -12727,6 +12781,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-44",
       "Artículo 44. Valoración de los activos de cobertura."
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title3",
+      "art-30",
+      "Artículo 30. Colchón de liquidez y estructura de fuente"
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title4",
+      "art-15",
+      "Artículo 15. Herramientas macroprudenciales."
     ]
   ],
   "criterio": [
@@ -13955,6 +14021,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-6",
       "Artículo 6. Secciones."
+    ],
+    [
+      "BOE-A-2019-3908",
+      "title1",
+      "art-6",
+      "Artículo 6. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title2",
+      "art-7",
+      "Artículo 7. Transición energética."
     ]
   ],
   "crearse": [
@@ -15129,6 +15207,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-7",
       "Artículo 7. Las organizaciones operativas y sus comanda"
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title2",
+      "art-2",
+      "Artículo 2. Composición de la AMCESFI."
+    ],
+    [
+      "BOE-A-2019-1368",
+      "title1",
+      "art-5",
+      "Artículo 5. Comité Técnico y Grupos de Trabajo."
     ]
   ],
   "cree": [
@@ -15461,6 +15551,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title5",
+      "art-22",
+      "Artículo 22. Apertura de sobres."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-5",
+      "Artículo 5. Protección especial durante el embarazo y l"
     ]
   ],
   "creados": [
@@ -17373,6 +17475,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-10",
       "Artículo 10. Características de las cualificaciones de "
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "crueldad": [
@@ -19293,6 +19401,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-9",
       "Artículo 9. Acceso del Instituto de Crédito Oficial a c"
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title4",
+      "art-15",
+      "Artículo 15. Herramientas macroprudenciales."
     ]
   ],
   "criticas": [
@@ -20177,6 +20291,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-3",
+      "Artículo 3. Justificación de las exposiciones médicas."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-4",
+      "Artículo 4. Prácticas especiales."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-16",
+      "Artículo 16. Equipos."
     ]
   ],
   "crisis": [
@@ -21965,6 +22103,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title3",
+      "art-11",
+      "Artículo 11. Retribuciones de los miembros de las Carre"
     ]
   ],
   "credenciales": [
@@ -23177,6 +23321,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-4",
       "Artículo 4. Cooperación y coordinación de los CSIRT de "
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-11",
+      "Artículo 11. Actuaciones de restauración forestal y med"
     ]
   ],
   "crecidas": [
@@ -23397,6 +23547,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-9",
       "Artículo 9. Inscripción, actualización y baja en el reg"
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-4",
+      "Artículo 4. Ayudas a explotaciones agrícolas y ganadera"
     ]
   ],
   "crediticio": [
@@ -23539,6 +23695,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Carácter digital del Registro de Matrícula "
+    ],
+    [
+      "BOE-A-2019-18614",
+      "title5",
+      "art-15",
+      "Artículo 15. Medios de remisión de las solicitudes de i"
     ]
   ],
   "cronica": [
@@ -23951,6 +24113,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-11",
       "Artículo 11. Plataforma Nacional de Notificación y Segu"
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title3",
+      "art-9",
+      "Artículo 9. Funciones y facultades."
     ]
   ],
   "credit": [
@@ -24401,6 +24569,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-32",
       "Artículo 32. Determinación o modificación de retribucio"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title2",
+      "art-3",
+      "Artículo 3. Bases y coordinación de la planificación ge"
     ]
   ],
   "crecimientoyalamejora": [
@@ -24641,6 +24815,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-8",
       "Artículo 8. Gastos y actividades subvencionables."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, régimen jurídico y campo de act"
     ]
   ],
   "criticamente": [
@@ -24853,6 +25033,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-6",
       "Artículo 6. Unidades mínimas de cultivo agroambiental."
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-14",
+      "Artículo 14. Obligaciones de las entidades beneficiaria"
     ]
   ],
   "creativo": [
@@ -26237,6 +26429,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos específicos para los productos d"
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "cruciales": [
@@ -28703,6 +28901,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2-2",
       "Artículo 2. Múltiples digitales."
+    ],
+    [
+      "BOE-A-2019-9513",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Múltiples digitales."
     ]
   ],
   "creade": [
@@ -28797,6 +29001,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-47",
       "Artículo 47. Menores."
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title2",
+      "art-3",
+      "Artículo 3. Permisos para investigación o conservación "
     ]
   ],
   "creandose": [
@@ -29169,6 +29379,14 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-6",
       "Artículo 6. Secciones."
+    ]
+  ],
+  "criarse": [
+    [
+      "BOE-A-2019-4675",
+      "title2",
+      "art-2",
+      "Artículo 2. Restricciones sobre las especies exóticas i"
     ]
   ]
 };

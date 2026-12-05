@@ -6917,6 +6917,36 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-17",
       "Artículo 17. Solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2019-18614",
+      "title4",
+      "art-9",
+      "Artículo 9. Contenido del Inventario."
+    ],
+    [
+      "BOE-A-2019-18614",
+      "title5",
+      "art-14",
+      "Artículo 14. Actos inscribibles."
+    ],
+    [
+      "BOE-A-2019-9736",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitud de las subvenciones, documentació"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-14",
+      "Artículo 14. Obligaciones de las entidades beneficiaria"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-16",
+      "Artículo 16. Justificación de los gastos, cuantía de la"
     ]
   ],
   "nie": [
@@ -7171,6 +7201,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-19",
       "Artículo 19. Suministro directo de pequeñas cantidades "
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenidos y requisitos de las actividades "
     ]
   ],
   "nietos": [
@@ -8093,6 +8129,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2020-3580",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho básico de alimentación de niños y n"
     ]
   ],
   "nina": [
@@ -8551,6 +8593,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "nicotina": [
@@ -8929,6 +8977,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-14",
       "Artículo 14. Residuos valorizables: valor agronómico y "
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title2",
+      "art-6",
+      "Artículo 6. Registro de instalaciones."
     ]
   ],
   "nitidez": [

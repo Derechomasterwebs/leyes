@@ -4209,6 +4209,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de los miembros y los socios d"
     ]
   ],
   "equivalencia": [
@@ -5395,6 +5401,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-6",
       "Artículo 6. Reconocimiento, suspensión y pérdida de la "
+    ],
+    [
+      "BOE-A-2020-909",
+      "title2",
+      "art-3",
+      "Artículo 3. Bases y coordinación de la planificación ge"
     ]
   ],
   "equidad": [
@@ -7707,6 +7719,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-24",
       "Artículo 24. De las categorías de la carrera fiscal."
+    ],
+    [
+      "BOE-A-2020-909",
+      "title1",
+      "art-1",
+      "Artículo 1. Módulo económico de distribución de fondos "
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
     ]
   ],
   "equivalentes": [
@@ -11665,6 +11689,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-22",
       "Artículo 22. Complementos económicos para las pensiones"
+    ],
+    [
+      "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "equitativo": [
@@ -12837,6 +12867,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidad de los planes de estudios."
+    ],
+    [
+      "BOE-A-2020-909",
+      "title2",
+      "art-3",
+      "Artículo 3. Bases y coordinación de la planificación ge"
     ]
   ],
   "equiparable": [
@@ -13429,6 +13465,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-16",
       "Artículo 16. Beneficiarios en caso de fallecimiento, se"
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
     ]
   ],
   "equilibrar": [
@@ -14673,6 +14721,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-6",
       "Artículo 6. Alojamiento a bordo de los buques pesqueros"
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-7-bis",
+      "Artículo 7 bis. Vehículos autodesinfectantes."
     ]
   ],
   "equipar": [
@@ -16061,6 +16115,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos mínimos para la autorización."
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-7",
+      "Artículo 7. Justificación de las operaciones de limpiez"
     ]
   ],
   "equidistribucion": [
@@ -16283,6 +16349,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-8",
       "Artículo 8. Entorno profesional, laboral y deportivo de"
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "equipa": [
@@ -16697,6 +16781,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-20",
       "Artículo 20. Suministro directo de productos primarios."
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-8",
+      "Artículo 8. Condiciones de comercialización de los prod"
     ]
   ]
 };

@@ -649,6 +649,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "carga": [
@@ -9257,6 +9263,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-30",
       "Artículo 30. Normas particulares para la subasta al alz"
+    ],
+    [
+      "BOE-A-2019-18614",
+      "title3",
+      "art-7",
+      "Artículo 7. Responsable del Inventario."
     ]
   ],
   "casos": [
@@ -18065,6 +18077,66 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-877-2011-de-2",
       "Artículo primero. Modificación del Real Decreto 877/201"
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-3",
+      "Artículo 3. Inspecciones preliminares."
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-4",
+      "Artículo 4. Exenciones a la obligación de la inspección"
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-5",
+      "Artículo 5. Inspecciones periódicas."
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-7",
+      "Artículo 7. Rectificación de deficiencias, prohibición "
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-8",
+      "Artículo 8. Derecho a recurrir."
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de los turistas y presunci"
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de acceso al ejercicio de la act"
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones de seguridad y habitabilidad pa"
+    ],
+    [
+      "BOE-A-2019-4248",
+      "title2",
+      "art-6",
+      "Artículo 6. Cambio de consignatario."
     ]
   ],
   "cargadores": [
@@ -22567,6 +22639,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "canales": [
@@ -24841,6 +24919,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-14",
       "Artículo 14. Personas obligadas a recibir la formación "
+    ],
+    [
+      "BOE-A-2019-4248",
+      "title2",
+      "art-5",
+      "Artículo 5. Cumplimiento de sus obligaciones."
+    ],
+    [
+      "BOE-A-2019-4248",
+      "title2",
+      "art-10",
+      "Artículo 10. Estadía de los buques."
     ]
   ],
   "cautelar": [
@@ -27005,6 +27095,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-877-2011-de-2",
       "Artículo primero. Modificación del Real Decreto 877/201"
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title4",
+      "art-13",
+      "Artículo 13. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title5",
+      "art-16",
+      "Artículo 16. Expediente previo."
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de acceso al ejercicio de la act"
     ]
   ],
   "canal": [
@@ -32335,6 +32449,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-20",
       "Artículo 20. Régimen de financiación."
+    ],
+    [
+      "BOE-A-2019-14482",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-9736",
+      "title1",
+      "art-4",
+      "Artículo 4. Características."
+    ],
+    [
+      "BOE-A-2019-3481",
+      "title1",
+      "art-1",
+      "Artículo 1. Subsidio por desempleo de mayores de 52 año"
     ]
   ],
   "captar": [
@@ -32649,6 +32781,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Sistemas, mecanismos o acuerdos para la loc"
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title2",
+      "art-6",
+      "Artículo 6. Financiación de los establecimientos financ"
+    ],
+    [
+      "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "caducados": [
@@ -35175,6 +35319,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-2",
       "Artículo 2. Requisitos para obtener la distinción de fu"
+    ],
+    [
+      "BOE-A-2019-14482",
+      "title1",
+      "art-10",
+      "Artículo 10. Procedimientos financieros."
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-2",
+      "Artículo 2. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-3",
+      "Artículo 3. Entidades beneficiarias y sus requisitos."
     ]
   ],
   "causado": [
@@ -44197,6 +44359,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-4",
       "Artículo 4. Derechos inherentes a las distinciones de f"
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos y obligaciones de sanidad animal"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de los programas y actividades f"
     ]
   ],
   "carnicos": [
@@ -49479,6 +49653,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-9",
+      "Artículo 9. Financiación, cuantía de las ayudas, criter"
     ]
   ],
   "capturador": [
@@ -50451,6 +50631,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-18",
       "Artículo 18. Valoración de inmuebles en garantía de pré"
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones de seguridad y habitabilidad pa"
     ]
   ],
   "capitales": [
@@ -59803,6 +59989,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-20",
       "Artículo 20. Régimen de financiación."
+    ],
+    [
+      "BOE-A-2020-909",
+      "title3",
+      "art-7",
+      "Artículo 7. Personal laboral del sector público estatal"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-9",
+      "Artículo 9. Financiación, cuantía de las ayudas, criter"
     ]
   ],
   "calculada": [
@@ -63129,6 +63327,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-9736",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios de valoración de las solicitudes."
     ]
   ],
   "cancer": [
@@ -63425,6 +63629,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Financiación de las ampliaciones de crédito"
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 20/2007, de 11 de ju"
     ]
   ],
   "catorce": [
@@ -67379,6 +67595,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2020-4263",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones para el reconocimiento como aso"
+    ],
+    [
+      "BOE-A-2019-10359",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2019-3481",
+      "title1",
+      "art-1",
+      "Artículo 1. Subsidio por desempleo de mayores de 52 año"
     ]
   ],
   "califique": [
@@ -69819,6 +70053,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-2",
+      "Artículo 2. Ayudas destinadas a paliar daños personales"
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de ayudas a Entidades locales en si"
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-16",
+      "Artículo 16. Régimen de contratación."
     ]
   ],
   "candidatura": [
@@ -76255,6 +76513,42 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-25",
       "Artículo 25. Baja de personal retirado, o con la condic"
+    ],
+    [
+      "BOE-A-2020-4263",
+      "title1",
+      "art-8",
+      "Artículo 8. Suspensión, modificación y baja en el Regis"
+    ],
+    [
+      "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2019-2147",
+      "title2",
+      "art-6",
+      "Artículo 6. Pensiones de retiro por inutilidad."
+    ],
+    [
+      "BOE-A-2019-2147",
+      "title2",
+      "art-7",
+      "Artículo 7. Pensiones por inutilidad para el servicio."
+    ],
+    [
+      "BOE-A-2019-2147",
+      "title2",
+      "art-8",
+      "Artículo 8. Indemnizaciones por lesiones permanentes."
+    ],
+    [
+      "BOE-A-2019-2147",
+      "title2",
+      "art-9",
+      "Artículo 9. Pensiones familiares."
     ]
   ],
   "carpetas": [
@@ -78087,6 +78381,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "carretera": [
@@ -80411,6 +80711,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-12",
       "Artículo 12. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-5",
+      "Artículo 5. Protección especial durante el embarazo y l"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-19",
+      "Artículo 19. Seguimiento y control."
     ]
   ],
   "cajeros": [
@@ -86391,6 +86703,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-13",
       "Artículo 13. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-4",
+      "Artículo 4. Ayudas a explotaciones agrícolas y ganadera"
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-11",
+      "Artículo 11. Actuaciones de restauración forestal y med"
     ]
   ],
   "caza": [
@@ -86975,6 +87299,42 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-8",
+      "Artículo 8. Requisitos y obligaciones de sanidad animal"
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos adicionales en comarcas o unidad"
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-10",
+      "Artículo 10. Requisitos adicionales en comarcas o unida"
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-7",
+      "Artículo 7. Justificación de las operaciones de limpiez"
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-8",
+      "Artículo 8. Mataderos de bajo riesgo."
     ]
   ],
   "cajas": [
@@ -88311,6 +88671,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-73",
       "Artículo 73. Exención de depósitos y cauciones."
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title2",
+      "art-6",
+      "Artículo 6. Financiación de los establecimientos financ"
     ]
   ],
   "cataluna": [
@@ -90393,6 +90759,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-11",
       "Artículo 11. Colchón de liquidez del conjunto de cobert"
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos y obligaciones de sanidad animal"
     ]
   ],
   "capita": [
@@ -91033,6 +91405,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-16",
       "Artículo 16. Inversiones elegibles."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "catastral": [
@@ -96319,6 +96697,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-43",
       "Artículo 43. Prescripción de los depósitos cancelados p"
+    ],
+    [
+      "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "calculen": [
@@ -98107,6 +98491,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
       "Artículo sexto. Modificación del Texto Refundido de la "
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title4",
+      "art-15",
+      "Artículo 15. Herramientas macroprudenciales."
     ]
   ],
   "causaran": [
@@ -104683,6 +105073,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-15",
       "Artículo 15. Conceptos de gasto financiable."
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title3",
+      "art-29",
+      "Artículo 29. Obligaciones en materia de solvencia."
     ]
   ],
   "capitalizar": [
@@ -105181,6 +105577,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8",
       "Artículo 8. Supuestos excluidos de evaluación ambiental"
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "calidades": [
@@ -105915,6 +106317,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-12",
       "Artículo 12. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2019-18614",
+      "title5",
+      "art-19",
+      "Artículo 19. Tramitación y resolución del procedimiento"
     ]
   ],
   "caracterizacion": [
@@ -106493,6 +106901,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-14",
       "Artículo 14. Procedimiento de admisión de residuos."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title2",
+      "art-8",
+      "Artículo 8. Actuaciones en caso de detección de materia"
     ]
   ],
   "capacitados": [
@@ -110937,6 +111351,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-14",
       "Artículo 14. Procedimiento de admisión de residuos."
+    ],
+    [
+      "BOE-A-2019-7782",
+      "title2",
+      "art-5",
+      "Artículo 5. Complemento específico."
+    ],
+    [
+      "BOE-A-2019-7782",
+      "title2",
+      "art-6",
+      "Artículo 6. El complemento de productividad."
+    ],
+    [
+      "BOE-A-2019-7782",
+      "title3",
+      "art-7",
+      "Artículo 7. Normas comunes de las evaluaciones para det"
     ]
   ],
   "calificada": [
@@ -111521,6 +111953,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-10",
       "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2020-3434",
+      "title2",
+      "articulo-quinto-consideracion-excepcional-como-situacion-asi",
+      "Artículo quinto. Consideración excepcional como situaci"
+    ],
+    [
+      "BOE-A-2019-10359",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
     ]
   ],
   "carbon": [
@@ -111997,6 +112441,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-12",
       "Artículo 12. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del texto refundido de la Ley "
     ]
   ],
   "carburante": [
@@ -112553,6 +113003,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-30",
       "Artículo 30. Requisitos para los establecimientos de co"
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "carpinteria": [
@@ -112871,6 +113327,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title36",
       "art-616-ter",
       "Artículo 616 ter"
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title2",
+      "art-10",
+      "Artículo 10. Importaciones de metales."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title3",
+      "art-6",
+      "Artículo 6. Solicitudes."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title4",
+      "art-10",
+      "Artículo 10. Solicitudes."
     ]
   ],
   "caravanas": [
@@ -115617,6 +116091,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-12",
       "Artículo 12. Líneas de subvención e intensidad de la su"
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title7",
+      "art-32",
+      "Artículo 32. Protección."
     ]
   ],
   "calendarios": [
@@ -115955,6 +116435,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-10",
       "Artículo 10. Criterio y directrices sobre la orientació"
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title2",
+      "art-5",
+      "Artículo 5. Planes de acción sobre las vías de introduc"
     ]
   ],
   "carton": [
@@ -116481,6 +116967,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos para la obtención de las ayudas."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos adicionales en comarcas o unidad"
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones de complementariedad y compatib"
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-8",
+      "Artículo 8. Condiciones de comercialización de los prod"
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenidos y requisitos de las actividades "
     ]
   ],
   "capturaron": [
@@ -119443,6 +119953,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-33",
       "Artículo 33. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "canario": [
@@ -119985,6 +120501,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-24",
       "Artículo 24. Régimen especial de devengo del Impuesto G"
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-9",
+      "Artículo 9. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title3",
+      "art-9",
+      "Artículo 9. Bonificación del transporte aéreo y marítim"
     ]
   ],
   "castellana": [
@@ -121431,6 +121959,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-83",
       "Artículo 83. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "caben": [
@@ -121853,6 +122387,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-10-3",
       "Artículo 10. Valores de presión de pruebas posteriores "
+    ],
+    [
+      "BOE-A-2019-14482",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "casados": [
@@ -124429,6 +124969,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-35",
       "Artículo 35. Recursos."
+    ],
+    [
+      "BOE-A-2019-14482",
+      "title1",
+      "art-10",
+      "Artículo 10. Procedimientos financieros."
+    ],
+    [
+      "BOE-A-2019-9736",
+      "title1",
+      "art-13",
+      "Artículo 13. Incumplimiento y reintegro."
     ]
   ],
   "cardinal": [
@@ -125939,6 +126491,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-15",
       "Artículo 15. Situación administrativa de los Fiscales e"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title3",
+      "art-11",
+      "Artículo 11. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2019-5243",
+      "title2",
+      "art-4",
+      "Artículo 4. Convocatoria, selección y nombramiento."
+    ],
+    [
+      "BOE-A-2019-5243",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos."
+    ],
+    [
+      "BOE-A-2019-5243",
+      "title3",
+      "art-10",
+      "Artículo 10. Magistraturas de enlace."
     ]
   ],
   "catedratico": [
@@ -126815,6 +127391,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-quinto-modificacion-de-la-ley-41-2003-de-18-de-novi",
       "Artículo quinto. Modificación de la Ley 41/2003, de 18 "
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title5",
+      "art-19",
+      "Artículo 19. Convocatoria pública."
     ]
   ],
   "carecera": [
@@ -127291,6 +127873,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-877-2011-de-2",
       "Artículo primero. Modificación del Real Decreto 877/201"
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cartografico": [
@@ -127973,6 +128561,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2019-18611",
+      "title2",
+      "art-6",
+      "Artículo 6. Coeficientes de actualización de valores ca"
+    ],
+    [
+      "BOE-A-2019-10359",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "carpeta": [
@@ -128101,6 +128701,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-28",
       "Artículo 28. Libro de depósito de cuentas."
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-14",
+      "Artículo 14. Obligaciones de las entidades beneficiaria"
     ]
   ],
   "cabrera": [
@@ -128843,6 +129449,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-9736",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-18",
+      "Artículo 18. Incumplimientos, penalizaciones y reintegr"
     ]
   ],
   "caudal": [
@@ -129849,6 +130467,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-12",
       "Artículo 12. Líneas de subvención e intensidad de la su"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title3",
+      "art-12",
+      "Artículo 12. Retribuciones del personal estatutario y d"
     ]
   ],
   "careciera": [
@@ -130801,6 +131425,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Contenido de los planes."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title4",
+      "art-11",
+      "Artículo 11. Proyecto de extracción."
     ]
   ],
   "campus": [
@@ -133283,6 +133913,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title4",
+      "art-12",
+      "Artículo 12. Estudio económico-financiero."
     ]
   ],
   "cartograficos": [
@@ -136459,6 +137095,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-9",
       "Artículo 9. Concurrencia de pensiones."
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de ayudas a Entidades locales en si"
     ]
   ],
   "calculando": [
@@ -136887,6 +137529,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-28",
       "Artículo 28. El Estandarte."
+    ],
+    [
+      "BOE-A-2019-2147",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "causan": [
@@ -137599,6 +138247,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-19",
       "Artículo 19. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title3",
+      "art-29",
+      "Artículo 29. Obligaciones en materia de solvencia."
+    ],
+    [
+      "BOE-A-2020-909",
+      "title1",
+      "art-1",
+      "Artículo 1. Módulo económico de distribución de fondos "
+    ],
+    [
+      "BOE-A-2019-10359",
+      "title4",
+      "art-9",
+      "Artículo 9. Cálculo de la renta familiar."
     ]
   ],
   "caracteres": [
@@ -138267,6 +138933,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-4",
+      "Artículo 4. Autorización y registro de autorizaciones."
     ]
   ],
   "cambien": [
@@ -138833,6 +139505,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-7",
       "Artículo 7. Derecho a la prestación de cese de activida"
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones de seguridad y habitabilidad pa"
     ]
   ],
   "capitalistas": [
@@ -139691,6 +140369,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "calas": [
@@ -140351,6 +141035,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-2-2",
       "Artículo 2. Distribución del presupuesto total de las a"
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "calamidades": [
@@ -145125,6 +145815,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-13",
       "Artículo 13. Criterios objetivos de otorgamiento, ponde"
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos y obligaciones de sanidad animal"
     ]
   ],
   "captara": [
@@ -145409,6 +146105,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title7",
+      "art-32",
+      "Artículo 32. Protección."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title7",
+      "art-34",
+      "Artículo 34. Exploración, rastreo y localización."
     ]
   ],
   "catalogados": [
@@ -145693,6 +146401,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Excepciones relativas a la producción y uso"
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title2",
+      "art-5",
+      "Artículo 5. Precios de la energía eléctrica, de los gas"
     ]
   ],
   "canalizada": [
@@ -145987,6 +146701,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title23",
       "art-588-bis-i",
       "Artículo 588 bis i. Utilización de la información obten"
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title7",
+      "art-36",
+      "Artículo 36. Buques y embarcaciones de Estado que forme"
     ]
   ],
   "casual": [
@@ -146605,6 +147325,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-2-3",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones de seguridad y habitabilidad pa"
     ]
   ],
   "calorificos": [
@@ -148247,6 +148973,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Controles y actuaciones."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-5",
+      "Artículo 5. Categorización de espacios."
     ]
   ],
   "canamo": [
@@ -148337,6 +149069,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-42",
       "Artículo 42. Situaciones administrativas en la condició"
+    ],
+    [
+      "BOE-A-2019-7782",
+      "title2",
+      "art-5",
+      "Artículo 5. Complemento específico."
     ]
   ],
   "cambiarias": [
@@ -149311,6 +150049,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-19-bis",
       "Artículo 19 bis."
+    ],
+    [
+      "BOE-A-2019-13789",
+      "title1",
+      "art-1",
+      "Artículo 1. Calificación del Centro de Referencia Nacio"
     ]
   ],
   "canada": [
@@ -149623,6 +150367,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-7",
       "Artículo 7. Chalecos salvavidas."
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "canjearse": [
@@ -150035,6 +150785,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-9",
       "Artículo 9. Dirección General de Pesca Sostenible."
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones de complementariedad y compatib"
     ]
   ],
   "caladeros": [
@@ -150175,6 +150931,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-502-2022-de-27-",
       "Artículo único. Modificación del Real Decreto 502/2022,"
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de acceso al ejercicio de la act"
     ]
   ],
   "caneros": [
@@ -151249,6 +152011,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-21",
       "Artículo 21. Publicidad."
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-16",
+      "Artículo 16. Justificación de los gastos, cuantía de la"
     ]
   ],
   "carcel": [
@@ -152825,6 +153593,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2020-4263",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligaciones de las lonjas de referencia y "
     ]
   ],
   "cardumenes": [
@@ -153119,6 +153893,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-4",
       "Artículo 4. Partes de los productos de la pesca."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "castilla": [
@@ -154571,6 +155351,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-7",
       "Artículo 7. Convocatoria, solicitud y plazo de presenta"
+    ],
+    [
+      "BOE-A-2019-9736",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitud de las subvenciones, documentació"
     ]
   ],
   "cacion": [
@@ -154899,6 +155685,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "articulo-cuarenta-y-uno",
       "Artículo cuarenta y uno."
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "cargamentos": [
@@ -155023,6 +155815,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-22",
       "Artículo 22. Criterio y directrices sobre el despliegue"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-14-bis",
+      "Artículo 14 bis. Subcontratación de actividades."
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-18",
+      "Artículo 18. Subcontratación de actividades."
     ]
   ],
   "canela": [
@@ -155321,6 +156125,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-21",
       "Artículo 21. Sanciones."
+    ],
+    [
+      "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "carbones": [
@@ -156233,6 +157043,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "castigadas": [
@@ -156757,6 +157573,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-23",
       "Artículo 23. Comunicación de eventos de carácter urgent"
+    ],
+    [
+      "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "cajal": [
@@ -156917,6 +157739,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Formación militar y concesión de empleos ev"
+    ],
+    [
+      "BOE-A-2019-2147",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "calamina": [
@@ -159425,6 +160253,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-91",
       "Artículo 91. Salvaguarda del rango reglamentario del Re"
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-2",
+      "Artículo 2. Ayudas destinadas a paliar daños personales"
     ]
   ],
   "catastroficas": [
@@ -159543,6 +160377,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-12-2",
       "Artículo 12. Obligaciones de las usuarias y usuarios."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title2",
+      "art-10",
+      "Artículo 10. Importaciones de metales."
     ]
   ],
   "caballo": [
@@ -159713,6 +160553,36 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-30",
       "Artículo 30. Pasadores."
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencia general."
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "cavidades": [
@@ -159793,6 +160663,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-7",
       "Artículo 7. Evisceración parcial de canales en los mata"
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencia general."
     ]
   ],
   "cardiopatia": [
@@ -160819,6 +161695,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones generales."
     ]
   ],
   "carnivoros": [
@@ -163591,6 +164473,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-56",
       "Artículo 56. Restricciones para personal declarado apto"
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title7",
+      "art-27",
+      "Artículo 27. Biblioteca."
     ]
   ],
   "canalizadora": [
@@ -164847,6 +165735,22 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ]
+  ],
+  "canadienses": [
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos adicionales en comarcas o unidad"
+    ]
+  ],
+  "cardiologia": [
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-13",
+      "Artículo 13. Formación en protección radiológica."
     ]
   ]
 };

@@ -1793,6 +1793,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title7",
       "art-9-6",
       "Artículo 9. Condiciones previas a la recarga."
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "bloqueada": [
@@ -2025,6 +2031,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2019-9513",
+      "title1",
+      "art-5",
+      "Artículo 5. Regulación del proceso de liberación de la "
     ]
   ],
   "bloqueo": [

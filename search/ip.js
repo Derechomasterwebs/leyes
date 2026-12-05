@@ -585,6 +585,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title3",
       "art-5",
       "Artículo 5. Derecho a percepción del bono social por pa"
+    ],
+    [
+      "BOE-A-2020-3434",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2013-de-14-de-mayo",
+      "Artículo segundo. Modificación de la Ley 1/2013, de 14 "
     ]
   ],
   "ipeem": [

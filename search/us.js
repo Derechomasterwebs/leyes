@@ -7829,6 +7829,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title7",
       "art-56",
       "Artículo 56. Ubicación en las Salas y dependencias judi"
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title2",
+      "art-4",
+      "Artículo 4. Emblemas y distintivos."
     ]
   ],
   "usuaria": [
@@ -8461,6 +8467,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-10",
       "Artículo 10. Extensión de los planes de igualdad."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "usen": [
@@ -9977,6 +9989,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-4",
       "Artículo 4. Reserva de actividad y denominación."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-4",
+      "Artículo 4. Comarcas o unidades veterinarias de riesgo "
+    ],
+    [
+      "BOE-A-2019-14482",
+      "title1",
+      "art-10",
+      "Artículo 10. Procedimientos financieros."
     ]
   ],
   "usurarios": [

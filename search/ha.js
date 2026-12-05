@@ -12833,6 +12833,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-17",
       "Artículo 17. Inspección de vertederos."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title7",
+      "art-36",
+      "Artículo 36. Buques y embarcaciones de Estado que forme"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-11",
+      "Artículo 11. Responsabilidades específicas en las unida"
     ]
   ],
   "halle": [
@@ -16551,6 +16563,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-5-2",
       "Artículo 5. Documentación a presentar."
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-3",
+      "Artículo 3. Ayudas por daños causados en producciones a"
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-4",
+      "Artículo 4. Ayudas a explotaciones agrícolas y ganadera"
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-9",
+      "Artículo 9. Régimen de ayudas a Entidades locales para "
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-15",
+      "Artículo 15. Actuaciones en relación con la financiació"
     ]
   ],
   "halla": [
@@ -17093,6 +17129,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-9",
       "Artículo 9. Pago."
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de acceso al ejercicio de la act"
     ]
   ],
   "haciendo": [
@@ -25299,6 +25341,36 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-10",
       "Artículo 10. Plan Rector de Uso y Gestión."
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-11",
+      "Artículo 11. Actuaciones de restauración forestal y med"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos y temáticas de las actividades fo"
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title3",
+      "art-6",
+      "Artículo 6. Sistema de vigilancia de las especies exóti"
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title3",
+      "art-9",
+      "Artículo 9. Erradicación rápida en una fase inicial de "
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title4",
+      "art-10",
+      "Artículo 10. Medidas de gestión."
     ]
   ],
   "habitadas": [
@@ -29245,6 +29317,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-20",
       "Artículo 20. Diversidad LGTBI en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2019-9513",
+      "title1",
+      "art-5",
+      "Artículo 5. Regulación del proceso de liberación de la "
     ]
   ],
   "habilita": [
@@ -30457,6 +30535,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
       "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title4",
+      "art-27",
+      "Artículo 27. Actividades previas a la inspección."
     ]
   ],
   "habil": [
@@ -32939,6 +33023,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-3",
       "Artículo 3. Características de los estudios observacion"
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y actividades subvencionables."
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-3",
+      "Artículo 3. Entidades beneficiarias y sus requisitos."
     ]
   ],
   "habiendo": [
@@ -41789,6 +41885,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos de las personas cooperantes."
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de acceso al ejercicio de la act"
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones de seguridad y habitabilidad pa"
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-9",
+      "Artículo 9. Seguimiento y control de la actividad de pe"
     ]
   ],
   "habilitara": [
@@ -43815,6 +43929,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-14",
       "Artículo 14. Garantías en la práctica de los controles."
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title3",
+      "art-31",
+      "Artículo 31. Obligaciones de información en materia de "
     ]
   ],
   "haberlos": [
@@ -43985,6 +44105,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-23",
       "Artículo 23. Condiciones específicas de acceso a la res"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-15",
+      "Artículo 15. Anticipos de pago."
     ]
   ],
   "habrian": [
@@ -44263,6 +44389,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-51",
       "Artículo 51. Subvención extraordinaria y temporal de la"
+    ],
+    [
+      "BOE-A-2019-14482",
+      "title1",
+      "art-10",
+      "Artículo 10. Procedimientos financieros."
     ]
   ],
   "habida": [
@@ -44835,6 +44967,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-4",
       "Artículo 4. Derecho de repatriación."
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
     ]
   ],
   "hallan": [
@@ -47037,6 +47175,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-5",
       "Artículo 5. Datos del Registro de Nombres de Pasajeros "
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales de evaluación de certi"
     ]
   ],
   "hallaran": [
@@ -47377,6 +47521,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación del Real Decreto-ley 11/2020, "
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-5",
+      "Artículo 5. Categorización de espacios."
     ]
   ],
   "habilitando": [
@@ -47819,6 +47969,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-36",
       "Artículo 36. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones de seguridad y habitabilidad pa"
     ]
   ],
   "habilitaba": [
@@ -48167,6 +48323,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-3",
       "Artículo 3. Características de los estudios observacion"
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "habeas": [
@@ -49219,6 +49381,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
       "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2019-18611",
+      "title3",
+      "art-7",
+      "Artículo 7. Medidas en materia de Seguridad Social rela"
     ]
   ],
   "hallar": [
@@ -51593,6 +51761,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-2",
       "Artículo 2. Concesión de una ampliación de crédito dest"
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-7",
+      "Artículo 7. Reducciones fiscales especiales para las ac"
     ]
   ],
   "habitacionales": [
@@ -51793,6 +51967,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-16",
       "Artículo 16. Sistema de emisión de facturas verificable"
+    ],
+    [
+      "BOE-A-2019-18614",
+      "title5",
+      "art-18",
+      "Artículo 18. Plazo de presentación y recepción de solic"
     ]
   ],
   "habitat": [
@@ -52193,6 +52373,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-33",
       "Artículo 33. Incumplimientos, reintegros y sanciones."
+    ],
+    [
+      "BOE-A-2020-909",
+      "title4",
+      "art-16",
+      "Artículo 16. Retribuciones de los cargos directivos y r"
     ]
   ],
   "haria": [
@@ -52483,6 +52669,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-10-2",
       "Artículo 10. Reparaciones."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-7",
+      "Artículo 7. Protección radiológica de las personas cuid"
     ]
   ],
   "hayase": [
@@ -52861,6 +53053,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-28",
       "Artículo 28. La Comisión de Evaluación."
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title4",
+      "art-19",
+      "Artículo 19. Destino del Factor de Insularidad."
     ]
   ],
   "hazardous": [
@@ -53047,6 +53245,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-31",
       "Artículo 31. Precintado de semillas y plantas de vivero"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-16",
+      "Artículo 16. Equipos."
     ]
   ],
   "haluros": [
@@ -53541,6 +53745,14 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-9",
       "Artículo 9. Aspectos generales del servicio automovilís"
+    ]
+  ],
+  "habitur": [
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ]
 };

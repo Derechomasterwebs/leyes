@@ -2839,6 +2839,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-7",
+      "Artículo 7. Protección radiológica de las personas cuid"
     ]
   ],
   "media": [
@@ -7285,6 +7291,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2019-4248",
+      "title2",
+      "art-6",
+      "Artículo 6. Cambio de consignatario."
     ]
   ],
   "medidas": [
@@ -34637,6 +34649,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-12",
       "Artículo 12. Agilización de la tramitación del acuerdo "
+    ],
+    [
+      "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "mejorara": [
@@ -35205,6 +35223,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-7",
       "Artículo 7. Instalaciones y operaciones de tratamiento."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title4",
+      "art-20",
+      "Artículo 20. Inspecciones."
     ]
   ],
   "metodos": [
@@ -41081,6 +41105,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-12",
+      "Artículo 12. Protección social de las personas trabajad"
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title6",
+      "art-22",
+      "Artículo 22. Sesiones públicas."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title7",
+      "art-25",
+      "Artículo 25. Propiedad académica de los textos."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title7",
+      "art-26",
+      "Artículo 26. Publicaciones."
     ]
   ],
   "merezcan": [
@@ -41245,6 +41293,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación, finalidad y sede."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title3",
+      "art-8",
+      "Artículo 8. Académicos de Honor."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title7",
+      "art-26",
+      "Artículo 26. Publicaciones."
     ]
   ],
   "mediacion": [
@@ -51231,6 +51291,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "medicion": [
@@ -52677,6 +52743,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title2",
+      "art-10",
+      "Artículo 10. Importaciones de metales."
     ]
   ],
   "medicos": [
@@ -55131,6 +55209,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3434",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2013-de-14-de-mayo",
+      "Artículo segundo. Modificación de la Ley 1/2013, de 14 "
     ]
   ],
   "metropolitanas": [
@@ -56389,6 +56473,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-15",
       "Artículo 15. Regulación de usos que puedan dar lugar a "
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones de seguridad y habitabilidad pa"
     ]
   ],
   "meteorologicas": [
@@ -56763,6 +56853,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-33",
       "Artículo 33. Pago de la ayuda a los beneficiarios."
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-15",
+      "Artículo 15. Actuaciones en relación con la financiació"
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones de seguridad y habitabilidad pa"
     ]
   ],
   "meteorologia": [
@@ -57011,6 +57113,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-6",
       "Artículo 6. Secciones."
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones de seguridad y habitabilidad pa"
     ]
   ],
   "medido": [
@@ -60087,6 +60195,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-24",
       "Artículo 24. Cancelación de la matrícula."
+    ],
+    [
+      "BOE-A-2019-18614",
+      "title5",
+      "art-18",
+      "Artículo 18. Plazo de presentación y recepción de solic"
     ]
   ],
   "medir": [
@@ -60473,6 +60587,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-5",
+      "Artículo 5. Elaboración de pruebas de certificación."
     ]
   ],
   "menoscabar": [
@@ -62221,6 +62347,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-43",
       "Artículo 43. Órganos competentes para instruir y resolv"
+    ],
+    [
+      "BOE-A-2020-3580",
+      "title4",
+      "art-15",
+      "Artículo 15. Solicitud de aplazamiento extraordinario d"
     ]
   ],
   "mediadores": [
@@ -62703,6 +62835,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Real Decreto-ley 20/2020, "
+    ],
+    [
+      "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "metricas": [
@@ -63391,6 +63529,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-8",
       "Artículo 8. Condiciones sobre ubicación y separación sa"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-12",
+      "Artículo 12. Responsabilidades específicas del especial"
     ]
   ],
   "metro": [
@@ -66519,6 +66663,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2019-10359",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "menciona": [
@@ -66707,6 +66857,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-5",
       "Artículo 5. Autorización de los transportistas."
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-4",
+      "Artículo 4. Exenciones a la obligación de la inspección"
     ]
   ],
   "medicamentos": [
@@ -68179,6 +68335,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-31",
       "Artículo 31. Insignias."
+    ],
+    [
+      "BOE-A-2020-909",
+      "title4",
+      "art-13",
+      "Artículo 13. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "mecenazgo": [
@@ -68703,6 +68865,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-9",
       "Artículo 9. Subsecretaría de Trabajo y Economía Social."
+    ],
+    [
+      "BOE-A-2019-18611",
+      "title2",
+      "art-5",
+      "Artículo 5. Actividades prioritarias de mecenazgo."
     ]
   ],
   "mediado": [
@@ -71063,6 +71231,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-unico-creacion-de-la-medalla-conmemorativa-de-la-op",
       "Artículo único. Creación de la medalla conmemorativa de"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title4",
+      "art-13",
+      "Artículo 13. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title2",
+      "art-4",
+      "Artículo 4. Emblemas y distintivos."
     ]
   ],
   "merecer": [
@@ -71939,6 +72119,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-20",
       "Artículo 20. Reglas para la revalorización de las pensi"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title3",
+      "art-11",
+      "Artículo 11. Retribuciones de los miembros de las Carre"
     ]
   ],
   "mediadora": [
@@ -72279,6 +72465,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2019-10359",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title2",
+      "art-4",
+      "Artículo 4. Planificación energética."
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title3",
+      "art-14",
+      "Artículo 14. Gestión de puertos y aeropuertos."
     ]
   ],
   "menoscabe": [
@@ -73153,6 +73357,36 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-6",
       "Artículo 6. Obligaciones de las beneficiarias."
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title2",
+      "art-2",
+      "Artículo 2. Restricciones sobre las especies exóticas i"
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title2",
+      "art-3",
+      "Artículo 3. Permisos para investigación o conservación "
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title3",
+      "art-6",
+      "Artículo 6. Sistema de vigilancia de las especies exóti"
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title3",
+      "art-9",
+      "Artículo 9. Erradicación rápida en una fase inicial de "
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title4",
+      "art-10",
+      "Artículo 10. Medidas de gestión."
     ]
   ],
   "medibles": [
@@ -74027,6 +74261,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-21",
       "Artículo 21. Medidas en materia de biocidas."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title3",
+      "art-8",
+      "Artículo 8. Información a suministrar."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title3",
+      "art-14",
+      "Artículo 14. Contenido."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title4",
+      "art-31",
+      "Artículo 31. Acceso a instalaciones y locales."
     ]
   ],
   "mejorando": [
@@ -74617,6 +74875,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Plan Nacional de Conservación de Recursos G"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de los programas y actividades f"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-6",
+      "Artículo 6. Presentación de solicitudes y documentación"
     ]
   ],
   "mediatica": [
@@ -75119,6 +75389,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-7",
       "Artículo 7. Inversiones subvencionables."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title4",
+      "art-16",
+      "Artículo 16. Programa de sensibilización general."
     ]
   ],
   "medien": [
@@ -75583,6 +75859,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-11",
       "Artículo 11. Aspectos de un estudio observacional con m"
+    ],
+    [
+      "BOE-A-2019-18614",
+      "title5",
+      "art-14",
+      "Artículo 14. Actos inscribibles."
+    ],
+    [
+      "BOE-A-2019-964",
+      "title2",
+      "art-4",
+      "Artículo 4. Plan metodológico de seguimiento."
     ]
   ],
   "medicas": [
@@ -76329,6 +76617,72 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-5",
       "Artículo 5. Consentimiento informado y protección de lo"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-3",
+      "Artículo 3. Justificación de las exposiciones médicas."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-4",
+      "Artículo 4. Prácticas especiales."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-6",
+      "Artículo 6. Optimización de las exposiciones médicas."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-7",
+      "Artículo 7. Protección radiológica de las personas cuid"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-10",
+      "Artículo 10. Responsabilidades de los profesionales en "
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-12",
+      "Artículo 12. Responsabilidades específicas del especial"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-13",
+      "Artículo 13. Formación en protección radiológica."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-14",
+      "Artículo 14. Exposiciones accidentales y no intencionad"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-15",
+      "Artículo 15. Procedimientos."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-17",
+      "Artículo 17. Estimación de las dosis a la población."
     ]
   ],
   "megavatios": [
@@ -77715,6 +78069,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-5-7",
       "Artículo 5. Condiciones de utilización de los recipient"
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title2",
+      "art-3",
+      "Artículo 3. Permisos para investigación o conservación "
     ]
   ],
   "mezcla": [
@@ -78521,6 +78881,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-6",
       "Artículo 6. Residuos y tratamientos no admisibles en un"
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title2",
+      "art-3",
+      "Artículo 3. Sustancias y actividades sujetas a control."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title3",
+      "art-8",
+      "Artículo 8. Información a suministrar."
     ]
   ],
   "metalurgicos": [
@@ -78705,6 +79083,48 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-20",
       "Artículo 20. Medidas de apoyo a la industria gas intens"
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title2",
+      "art-4",
+      "Artículo 4. Vigilancia y control radiológicos."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title2",
+      "art-5",
+      "Artículo 5. Protocolo de colaboración."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de instrumentación por instalaci"
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones ante accidentes o emergencias r"
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title2",
+      "art-10",
+      "Artículo 10. Importaciones de metales."
     ]
   ],
   "metal": [
@@ -79893,6 +80313,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
       "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2019-6351",
+      "title1",
+      "art-8",
+      "Artículo 8. Reintroducción en el régimen de comercio de"
+    ],
+    [
+      "BOE-A-2019-6351",
+      "title1",
+      "art-9",
+      "Artículo 9. Aspectos relacionados con la reintroducción"
+    ],
+    [
+      "BOE-A-2019-964",
+      "title2",
+      "art-2",
+      "Artículo 2. Solicitudes de asignación gratuita de derec"
+    ],
+    [
+      "BOE-A-2019-964",
+      "title2",
+      "art-4",
+      "Artículo 4. Plan metodológico de seguimiento."
     ]
   ],
   "mentol": [
@@ -85173,6 +85617,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-44",
       "Artículo 44. Definición y clasificación."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-16",
+      "Artículo 16. Equipos."
     ]
   ],
   "mercas": [
@@ -85895,6 +86345,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-7",
       "Artículo 7. Fase 1. Distribución de los múltiples digit"
+    ],
+    [
+      "BOE-A-2019-9513",
+      "title1",
+      "art-5",
+      "Artículo 5. Regulación del proceso de liberación de la "
     ]
   ],
   "melon": [
@@ -86857,6 +87313,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "megaelectronvoltio": [
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-16",
+      "Artículo 16. Equipos."
+    ]
+  ],
+  "measurement": [
+    [
+      "BOE-A-2019-4674",
+      "title2",
+      "art-10",
+      "Artículo 10. Seguimiento y análisis."
+    ]
+  ],
+  "metalinguisticas": [
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-5",
+      "Artículo 5. Elaboración de pruebas de certificación."
     ]
   ]
 };

@@ -283,6 +283,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title11",
       "art-56",
       "Artículo 56. De las altas, bajas y registro de colegiad"
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "razon": [
@@ -3417,6 +3423,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-12",
       "Artículo 12. Material náutico."
+    ],
+    [
+      "BOE-A-2019-9513",
+      "title1",
+      "art-3",
+      "Artículo 3. Utilización de canales radioeléctricos en l"
+    ],
+    [
+      "BOE-A-2019-9513",
+      "title1",
+      "art-1-2",
+      "Artículo 1. Banda de frecuencias."
+    ],
+    [
+      "BOE-A-2019-9513",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Múltiples digitales."
     ]
   ],
   "radioelectronico": [
@@ -9917,6 +9941,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-1",
       "Artículo 1. Naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "razonable": [
@@ -12031,6 +12061,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title13",
       "art-37",
       "Artículo 37. Gestión, ordenación y funcionamiento del R"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title4",
+      "art-18",
+      "Artículo 18. Régimen retributivo de los miembros de las"
     ]
   ],
   "razonada": [
@@ -20337,6 +20373,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-11",
       "Artículo 11. Línea extraordinaria de financiación."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title4",
+      "art-17",
+      "Artículo 17. Actuaciones en el caso de presencia de fue"
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title3",
+      "art-9",
+      "Artículo 9. Erradicación rápida en una fase inicial de "
     ]
   ],
   "ratificadas": [
@@ -21315,6 +21363,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-64",
       "Artículo 64. Supuestos."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title3",
+      "art-6",
+      "Artículo 6. Académicos de Número."
     ]
   ],
   "ratio": [
@@ -21743,6 +21797,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
       "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title3",
+      "art-30",
+      "Artículo 30. Colchón de liquidez y estructura de fuente"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title1",
+      "art-1",
+      "Artículo 1. Módulo económico de distribución de fondos "
     ]
   ],
   "ratios": [
@@ -23237,6 +23303,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-12",
       "Artículo 12. Actualización de la información previa."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones ante accidentes o emergencias r"
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title4",
+      "art-15",
+      "Artículo 15. Respuesta ante emergencias radiológicas."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title4",
+      "art-19",
+      "Artículo 19. Recursos financieros para la gestión de fu"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-12",
+      "Artículo 12. Responsabilidades específicas del especial"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-16",
+      "Artículo 16. Equipos."
     ]
   ],
   "rasante": [
@@ -24469,6 +24565,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones ante accidentes o emergencias r"
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title4",
+      "art-20",
+      "Artículo 20. Inspecciones."
     ]
   ],
   "racistas": [
@@ -26413,6 +26533,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-6",
       "Artículo 6. Autorización de apertura e inscripción regi"
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title4",
+      "art-15",
+      "Artículo 15. Herramientas macroprudenciales."
     ]
   ],
   "radicara": [
@@ -28641,6 +28767,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title3",
+      "art-6",
+      "Artículo 6. Sistema de vigilancia de las especies exóti"
     ]
   ],
   "racionalmente": [
@@ -30727,6 +30859,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4. Delitos de terrorismo y delitos graves."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones ante accidentes o emergencias r"
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title4",
+      "art-13",
+      "Artículo 13. Transferencia de material radiactivo sin t"
     ]
   ],
   "rating": [
@@ -31421,6 +31565,84 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title4",
+      "art-14",
+      "Artículo 14. Información y formación de los trabajadore"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-3",
+      "Artículo 3. Justificación de las exposiciones médicas."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-5",
+      "Artículo 5. Protección especial durante el embarazo y l"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-6",
+      "Artículo 6. Optimización de las exposiciones médicas."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-7",
+      "Artículo 7. Protección radiológica de las personas cuid"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-8",
+      "Artículo 8. Protección radiológica de las personas en c"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-10",
+      "Artículo 10. Responsabilidades de los profesionales en "
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-12",
+      "Artículo 12. Responsabilidades específicas del especial"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-13",
+      "Artículo 13. Formación en protección radiológica."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-16",
+      "Artículo 16. Equipos."
     ]
   ],
   "radiacion": [
@@ -31837,6 +32059,48 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-3",
+      "Artículo 3. Justificación de las exposiciones médicas."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-7",
+      "Artículo 7. Protección radiológica de las personas cuid"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-10",
+      "Artículo 10. Responsabilidades de los profesionales en "
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-12",
+      "Artículo 12. Responsabilidades específicas del especial"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-15",
+      "Artículo 15. Procedimientos."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-16",
+      "Artículo 16. Equipos."
     ]
   ],
   "rastreo": [
@@ -31869,6 +32133,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title3",
+      "art-5",
+      "Artículo 5. Competencia."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title3",
+      "art-6",
+      "Artículo 6. Solicitudes."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title7",
+      "art-34",
+      "Artículo 34. Exploración, rastreo y localización."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title7",
+      "art-36",
+      "Artículo 36. Buques y embarcaciones de Estado que forme"
     ]
   ],
   "ramales": [
@@ -34703,6 +34997,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-12",
       "Artículo 12. Condiciones de utilización, circulación y "
+    ],
+    [
+      "BOE-A-2019-9513",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Múltiples digitales."
     ]
   ],
   "ralentizaran": [
@@ -35087,6 +35387,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2019-9513",
+      "title1",
+      "art-3",
+      "Artículo 3. Utilización de canales radioeléctricos en l"
     ]
   ],
   "radionavegacion": [
@@ -35357,6 +35663,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-5",
       "Artículo 5. Aprobación de las unidades de conservación "
+    ],
+    [
+      "BOE-A-2019-2147",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "ratificandola": [
@@ -35583,6 +35895,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-80",
       "Artículo 80. Obligaciones de los suministradores de mat"
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title2",
+      "art-6",
+      "Artículo 6. Registro de instalaciones."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title2",
+      "art-8",
+      "Artículo 8. Actuaciones en caso de detección de materia"
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title2",
+      "art-10",
+      "Artículo 10. Importaciones de metales."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title4",
+      "art-13",
+      "Artículo 13. Transferencia de material radiactivo sin t"
     ]
   ],
   "radiactiva": [
@@ -35783,6 +36125,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-7",
       "Artículo 7. El deber de información en emergencia nucle"
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones ante accidentes o emergencias r"
     ]
   ],
   "radiofaros": [
@@ -35919,6 +36273,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-3",
       "Artículo 3. Normativa aplicable a las autorizaciones."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-13",
+      "Artículo 13. Formación en protección radiológica."
     ]
   ],
   "rastreos": [
@@ -36839,6 +37199,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title10",
       "art-84",
       "Artículo 84. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-8",
+      "Artículo 8. Protección radiológica de las personas en c"
     ]
   ],
   "rambla": [
@@ -37245,6 +37617,60 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-12",
       "Artículo 12. Actualización de la información previa."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title2",
+      "art-10",
+      "Artículo 10. Importaciones de metales."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title4",
+      "art-15",
+      "Artículo 15. Respuesta ante emergencias radiológicas."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-3",
+      "Artículo 3. Justificación de las exposiciones médicas."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-11",
+      "Artículo 11. Responsabilidades específicas en las unida"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-12",
+      "Artículo 12. Responsabilidades específicas del especial"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-13",
+      "Artículo 13. Formación en protección radiológica."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-14",
+      "Artículo 14. Exposiciones accidentales y no intencionad"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-15",
+      "Artículo 15. Procedimientos."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-16",
+      "Artículo 16. Equipos."
     ]
   ],
   "radionucleido": [
@@ -37427,6 +37853,84 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-4",
       "Artículo 4. El deber de información previa."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title2",
+      "art-4",
+      "Artículo 4. Vigilancia y control radiológicos."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title2",
+      "art-5",
+      "Artículo 5. Protocolo de colaboración."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title2",
+      "art-6",
+      "Artículo 6. Registro de instalaciones."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de instrumentación por instalaci"
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title3",
+      "art-11",
+      "Artículo 11. Puertos marítimos de interés general."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title4",
+      "art-14",
+      "Artículo 14. Información y formación de los trabajadore"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-4",
+      "Artículo 4. Prácticas especiales."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-6",
+      "Artículo 6. Optimización de las exposiciones médicas."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-10",
+      "Artículo 10. Responsabilidades de los profesionales en "
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-12",
+      "Artículo 12. Responsabilidades específicas del especial"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-15",
+      "Artículo 15. Procedimientos."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-16",
+      "Artículo 16. Equipos."
     ]
   ],
   "radiofisica": [
@@ -37591,6 +38095,42 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-30",
       "Artículo 30. Disposiciones específicas para los Servici"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-8",
+      "Artículo 8. Protección radiológica de las personas en c"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-9",
+      "Artículo 9. Protección radiológica de las personas que "
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-10",
+      "Artículo 10. Responsabilidades de los profesionales en "
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-12",
+      "Artículo 12. Responsabilidades específicas del especial"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-14",
+      "Artículo 14. Exposiciones accidentales y no intencionad"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-16",
+      "Artículo 16. Equipos."
     ]
   ],
   "radioisotopos": [
@@ -37703,6 +38243,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-3",
+      "Artículo 3. Justificación de las exposiciones médicas."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-11",
+      "Artículo 11. Responsabilidades específicas en las unida"
     ]
   ],
   "radiofarmaco": [
@@ -37945,6 +38497,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-22",
       "Artículo 22. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "radioterapia": [
@@ -38061,6 +38619,60 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-19",
       "Artículo 19. Archivo de la documentación."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-3",
+      "Artículo 3. Justificación de las exposiciones médicas."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-4",
+      "Artículo 4. Prácticas especiales."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-6",
+      "Artículo 6. Optimización de las exposiciones médicas."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-7",
+      "Artículo 7. Protección radiológica de las personas cuid"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-11",
+      "Artículo 11. Responsabilidades específicas en las unida"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-12",
+      "Artículo 12. Responsabilidades específicas del especial"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-13",
+      "Artículo 13. Formación en protección radiológica."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-15",
+      "Artículo 15. Procedimientos."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-16",
+      "Artículo 16. Equipos."
     ]
   ],
   "raimundo": [
@@ -38889,6 +39501,54 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-19",
       "Artículo 19. Tasa por pruebas, estudios, informes y eva"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-3",
+      "Artículo 3. Justificación de las exposiciones médicas."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-6",
+      "Artículo 6. Optimización de las exposiciones médicas."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-7",
+      "Artículo 7. Protección radiológica de las personas cuid"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-11",
+      "Artículo 11. Responsabilidades específicas en las unida"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-12",
+      "Artículo 12. Responsabilidades específicas del especial"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-13",
+      "Artículo 13. Formación en protección radiológica."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-16",
+      "Artículo 16. Equipos."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-17",
+      "Artículo 17. Estimación de las dosis a la población."
     ]
   ],
   "razonaran": [
@@ -39033,6 +39693,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-24",
       "Artículo 24. Cancelación de la matrícula."
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones de seguridad y habitabilidad pa"
     ]
   ],
   "radioterapico": [
@@ -39127,6 +39793,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-16",
       "Artículo 16. Auditoría."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-11",
+      "Artículo 11. Responsabilidades específicas en las unida"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-13",
+      "Artículo 13. Formación en protección radiológica."
     ]
   ],
   "radiobiologica": [
@@ -39421,6 +40099,70 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-1",
       "Artículo 1. Subsidio especial por desempleo."
+    ]
+  ],
+  "radiologia": [
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-3",
+      "Artículo 3. Justificación de las exposiciones médicas."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-4",
+      "Artículo 4. Prácticas especiales."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-6",
+      "Artículo 6. Optimización de las exposiciones médicas."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-7",
+      "Artículo 7. Protección radiológica de las personas cuid"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-11",
+      "Artículo 11. Responsabilidades específicas en las unida"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-12",
+      "Artículo 12. Responsabilidades específicas del especial"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-13",
+      "Artículo 13. Formación en protección radiológica."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-16",
+      "Artículo 16. Equipos."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-17",
+      "Artículo 17. Estimación de las dosis a la población."
+    ]
+  ],
+  "radioterapeuticas": [
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-14",
+      "Artículo 14. Exposiciones accidentales y no intencionad"
     ]
   ]
 };

@@ -437,6 +437,12 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title5",
       "art-125",
       "Artículo 125. Modificaciones de la Ley 25/1990, de 20 d"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-3",
+      "Artículo 3. Justificación de las exposiciones médicas."
     ]
   ],
   "odontologia": [
@@ -487,6 +493,18 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title4",
       "art-42",
       "Artículo 42. Requisitos de las personas candidatas."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-11",
+      "Artículo 11. Responsabilidades específicas en las unida"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-13",
+      "Artículo 13. Formación en protección radiológica."
     ]
   ],
   "ods": [

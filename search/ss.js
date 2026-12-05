@@ -45,6 +45,12 @@ window.BOE_SEARCH_SHARDS["ss"] = {
       "title3",
       "art-23",
       "Artículo 23. Relación de cualificaciones y unidades de "
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "ssss": [

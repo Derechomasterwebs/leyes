@@ -11601,6 +11601,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-6",
       "Artículo 6. Contribuyentes, sujetos pasivos y responsab"
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización de establecimientos financiero"
     ]
   ],
   "solicitudes": [
@@ -31543,6 +31549,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-5",
       "Artículo 5. Manipuladores de las placas."
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-19",
+      "Artículo 19. Seguimiento y control."
     ]
   ],
   "soporta": [
@@ -32883,6 +32895,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-16",
       "Artículo 16. Puesta en servicio y ejecución de sondeos "
+    ],
+    [
+      "BOE-A-2019-14482",
+      "title1",
+      "art-10",
+      "Artículo 10. Procedimientos financieros."
     ]
   ],
   "solvencia": [
@@ -44051,6 +44069,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-19",
       "Artículo 19. Funciones y régimen jurídico de la Comisió"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-7",
+      "Artículo 7. Protección radiológica de las personas cuid"
     ]
   ],
   "soportar": [
@@ -45977,6 +46001,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-25",
       "Artículo 25. Cumplimiento del principio de «no causar d"
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-10",
+      "Artículo 10. Inversiones realizadas para reparar los da"
     ]
   ],
   "sobrevenidos": [
@@ -46129,6 +46159,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-6",
       "Artículo 6. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title3",
+      "art-15",
+      "Artículo 15. Inscripción en el Registro."
     ]
   ],
   "solidaridad": [
@@ -49311,6 +49347,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-9",
       "Artículo 9. Oposición al traslado."
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-8",
+      "Artículo 8. Mataderos de bajo riesgo."
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title2",
+      "art-4",
+      "Artículo 4. Autorizaciones para otras actuaciones."
     ]
   ],
   "sostenidos": [
@@ -50309,6 +50357,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-25",
       "Artículo 25. Ciclos Formativos de Grado Básico."
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "sostenimiento": [
@@ -51025,6 +51079,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-20",
       "Artículo 20. El Apoyo a la Fuerza."
+    ],
+    [
+      "BOE-A-2020-909",
+      "title1",
+      "art-1",
+      "Artículo 1. Módulo económico de distribución de fondos "
     ]
   ],
   "socio": [
@@ -52507,6 +52567,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-5",
+      "Artículo 5. Elaboración de pruebas de certificación."
     ]
   ],
   "someterla": [
@@ -53965,6 +54031,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
       "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "socavar": [
@@ -55247,6 +55319,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-17",
       "Artículo 17. Plazo y validez de las inscripciones."
+    ],
+    [
+      "BOE-A-2020-4263",
+      "title1",
+      "art-5",
+      "Artículo 5. Resolución de reconocimiento."
     ]
   ],
   "sobrevaloracion": [
@@ -56927,6 +57005,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-6",
+      "Artículo 6. Presentación de solicitudes y documentación"
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-9",
+      "Artículo 9. Solicitudes y documentación."
     ]
   ],
   "soportado": [
@@ -57891,6 +57981,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title8",
       "art-28",
       "Artículo 28. Procedimiento de autorización y registro."
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title2",
+      "art-23",
+      "Artículo 23. Apertura de sucursales y prestación de ser"
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones de seguridad y habitabilidad pa"
     ]
   ],
   "societarios": [
@@ -58941,6 +59043,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-30",
       "Artículo 30. Normas particulares para la subasta al alz"
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title5",
+      "art-20",
+      "Artículo 20. Presentación de documentación."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title5",
+      "art-22",
+      "Artículo 22. Apertura de sobres."
     ]
   ],
   "solicito": [
@@ -60615,6 +60729,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-6",
       "Artículo 6. Régimen aplicable a los remanentes de los f"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-9",
+      "Artículo 9. Financiación, cuantía de las ayudas, criter"
     ]
   ],
   "soportaron": [
@@ -61265,6 +61385,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-5",
+      "Artículo 5. Elaboración de pruebas de certificación."
     ]
   ],
   "soja": [
@@ -62651,6 +62777,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-909",
+      "title1",
+      "art-1",
+      "Artículo 1. Módulo económico de distribución de fondos "
     ]
   ],
   "solicitare": [
@@ -62983,6 +63115,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Real Decreto-ley 20/2020, "
+    ],
+    [
+      "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "solemne": [
@@ -63153,6 +63291,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-9",
       "Artículo 9. Acto de entrega."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title6",
+      "art-22",
+      "Artículo 22. Sesiones públicas."
     ]
   ],
   "solemnes": [
@@ -63445,6 +63589,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de los miembros y los socios d"
     ]
   ],
   "sostuvieren": [
@@ -63697,6 +63847,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-7",
       "Artículo 7. Ámbito personal."
+    ],
+    [
+      "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "sobreviniera": [
@@ -64841,6 +64997,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-31",
       "Artículo 31. Insignias."
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title4",
+      "art-15",
+      "Artículo 15. Herramientas macroprudenciales."
     ]
   ],
   "soberanas": [
@@ -65209,6 +65371,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-877-2011-de-2",
       "Artículo primero. Modificación del Real Decreto 877/201"
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sod": [
@@ -66707,6 +66875,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-17",
       "Artículo 17. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos y obligaciones de sanidad animal"
     ]
   ],
   "socioeconomicos": [
@@ -68593,6 +68767,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas laborales y de Seguridad Social."
     ]
   ],
   "sobrevenga": [
@@ -69777,6 +69957,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-15",
       "Artículo 15. Comunicación de sospechas de reacciones ad"
+    ],
+    [
+      "BOE-A-2019-3908",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "someterlo": [
@@ -70005,6 +70191,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-21",
       "Artículo 21. Imposición."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title6",
+      "art-22",
+      "Artículo 22. Sesiones públicas."
     ]
   ],
   "socioeducativo": [
@@ -70399,6 +70591,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "socia": [
@@ -71677,6 +71875,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-19",
       "Artículo 19. Suministro directo de pequeñas cantidades "
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title4",
+      "art-17",
+      "Artículo 17. Actuaciones en el caso de presencia de fue"
     ]
   ],
   "solicitandole": [
@@ -72179,6 +72383,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-66",
       "Artículo 66. Definiciones."
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-5",
+      "Artículo 5. Elaboración de pruebas de certificación."
     ]
   ],
   "socioculturales": [
@@ -72229,6 +72439,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-14",
       "Artículo 14. Itinerario o plan de actuación."
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "solados": [
@@ -73889,6 +74105,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-11",
       "Artículo 11. Dirección General de Coordinación del Merc"
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title1",
+      "art-4",
+      "Artículo 4. Oficina Nacional de Coordinación de la Red "
     ]
   ],
   "soleamiento": [
@@ -74917,6 +75139,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-14",
       "Artículo 14. Estructura de los ciclos inicial y final d"
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "sopas": [
@@ -75241,6 +75469,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-31",
       "Artículo 31. Incapacidad permanente para el servicio."
+    ],
+    [
+      "BOE-A-2019-2147",
+      "title2",
+      "art-6",
+      "Artículo 6. Pensiones de retiro por inutilidad."
+    ],
+    [
+      "BOE-A-2019-2147",
+      "title2",
+      "art-7",
+      "Artículo 7. Pensiones por inutilidad para el servicio."
     ]
   ],
   "solicitandolo": [
@@ -75745,6 +75985,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-11",
       "Artículo 11. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "socorrismo": [
@@ -76065,6 +76311,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-32",
       "Artículo 32. Correspondencia formativa de los módulos d"
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "someramente": [
@@ -76517,6 +76781,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title8",
       "art-129",
       "Artículo 129. Del Patrimonio Sindical Acumulado."
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title2",
+      "art-24",
+      "Artículo 24. Actuación mediante otros establecimientos "
     ]
   ],
   "sostenga": [
@@ -77101,6 +77371,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-24",
       "Artículo 24. Requisitos de la solicitud."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title4",
+      "art-14",
+      "Artículo 14. Información y formación de los trabajadore"
     ]
   ],
   "sospechado": [
@@ -78827,6 +79103,22 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ]
+  ],
+  "solidifican": [
+    [
+      "BOE-A-2020-4667",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "sobrepoblaciones": [
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones generales."
     ]
   ]
 };

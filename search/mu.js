@@ -8859,6 +8859,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-24",
       "Artículo 24. Comercialización de carne de reses lidiada"
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos y obligaciones de sanidad animal"
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-3",
+      "Artículo 3. Ayudas por daños causados en producciones a"
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-4",
+      "Artículo 4. Ayudas a explotaciones agrícolas y ganadera"
     ]
   ],
   "muladares": [
@@ -9831,6 +9849,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-12",
       "Artículo 12. Control normativo continuado."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "muestre": [
@@ -10519,6 +10543,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title3",
+      "art-6",
+      "Artículo 6. Académicos de Número."
     ]
   ],
   "multilingues": [
@@ -15469,6 +15499,42 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-3",
       "Artículo 3. Posibilidad de celebrar reuniones."
+    ],
+    [
+      "BOE-A-2019-9513",
+      "title1",
+      "art-4",
+      "Artículo 4. Regulación del proceso de liberación de la "
+    ],
+    [
+      "BOE-A-2019-9513",
+      "title1",
+      "art-5",
+      "Artículo 5. Regulación del proceso de liberación de la "
+    ],
+    [
+      "BOE-A-2019-9513",
+      "title1",
+      "art-6",
+      "Artículo 6. Regulación del proceso de liberación de la "
+    ],
+    [
+      "BOE-A-2019-9513",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Múltiples digitales."
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del texto refundido de la Ley "
     ]
   ],
   "muerte": [
@@ -21179,6 +21245,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-6-5",
       "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-13",
+      "Artículo 13. Actuaciones en el dominio público marítimo"
     ]
   ],
   "multilaterales": [
@@ -25209,6 +25281,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Conceptos y definiciones."
+    ],
+    [
+      "BOE-A-2019-7347",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-7347",
+      "title1",
+      "art-2",
+      "Artículo 2. Asignaturas que constituyen el currículo."
+    ],
+    [
+      "BOE-A-2019-7347",
+      "title1",
+      "art-3",
+      "Artículo 3. Enseñanzas mínimas."
     ]
   ],
   "multilateralidad": [
@@ -25807,6 +25897,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Listado de especies alóctonas potencialment"
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-5",
+      "Artículo 5. Elaboración de pruebas de certificación."
     ]
   ],
   "multiplex": [
@@ -28739,6 +28835,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos de bienestar animal de las explo"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title4",
+      "art-13",
+      "Artículo 13. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2019-2147",
+      "title2",
+      "art-8",
+      "Artículo 8. Indemnizaciones por lesiones permanentes."
     ]
   ],
   "mutualismo": [
@@ -29299,6 +29407,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos de las personas cooperantes."
+    ],
+    [
+      "BOE-A-2020-3580",
+      "title2",
+      "art-11",
+      "Artículo 11. Consideración excepcional como situación a"
     ]
   ],
   "multisectoriales": [
@@ -30023,6 +30137,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-16",
       "Artículo 16. Condiciones de la ayuda."
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "musical": [
@@ -30229,6 +30349,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2019-7347",
+      "title1",
+      "art-2",
+      "Artículo 2. Asignaturas que constituyen el currículo."
+    ],
+    [
+      "BOE-A-2019-4151",
+      "title1",
+      "art-2",
+      "Artículo 2. Asignaturas que constituyen el currículo."
     ]
   ],
   "municipalizacion": [
@@ -32249,6 +32381,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-62",
       "Artículo 62. Límites de reducción en la base imponible "
+    ],
+    [
+      "BOE-A-2020-3580",
+      "title2",
+      "art-11",
+      "Artículo 11. Consideración excepcional como situación a"
     ]
   ],
   "mugeju": [
@@ -32559,6 +32697,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-62",
       "Artículo 62. Exenciones."
+    ],
+    [
+      "BOE-A-2019-2147",
+      "title2",
+      "art-8",
+      "Artículo 8. Indemnizaciones por lesiones permanentes."
     ]
   ],
   "muface": [
@@ -33217,6 +33361,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2019-10359",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "mueran": [
@@ -33622,6 +33772,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
     ],
     [
       "BOE-A-2020-8297",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2019-10359",
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
@@ -36093,6 +36249,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2019-10359",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "mutilados": [
@@ -36667,6 +36829,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title12",
       "art-59",
       "Artículo 59. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-10",
+      "Artículo 10. Transmisión de información a la base de da"
     ]
   ],
   "mutandis": [
@@ -37029,6 +37197,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-17",
       "Artículo 17. Convergencia."
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-10",
+      "Artículo 10. Transmisión de información a la base de da"
     ]
   ],
   "muestrear": [
@@ -38417,6 +38591,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-15",
       "Artículo 15. Reducción de la frecuencia de muestreos mi"
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-11",
+      "Artículo 11. Requisitos sanitarios para el traslado de "
     ]
   ],
   "mudas": [
@@ -38631,6 +38823,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title6",
+      "art-30",
+      "Artículo 30. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "mutacion": [

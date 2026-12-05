@@ -103,6 +103,42 @@ window.BOE_SEARCH_SHARDS["mh"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2019-9513",
+      "title1",
+      "art-4",
+      "Artículo 4. Regulación del proceso de liberación de la "
+    ],
+    [
+      "BOE-A-2019-9513",
+      "title1",
+      "art-5",
+      "Artículo 5. Regulación del proceso de liberación de la "
+    ],
+    [
+      "BOE-A-2019-9513",
+      "title1",
+      "art-6",
+      "Artículo 6. Regulación del proceso de liberación de la "
+    ],
+    [
+      "BOE-A-2019-9513",
+      "title1",
+      "art-1-2",
+      "Artículo 1. Banda de frecuencias."
+    ],
+    [
+      "BOE-A-2019-9513",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Múltiples digitales."
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones de seguridad y habitabilidad pa"
     ]
   ],
   "mhb": [

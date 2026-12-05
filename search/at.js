@@ -2137,6 +2137,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-15",
       "Artículo 15. Obligaciones de los organizadores."
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title2",
+      "art-8",
+      "Artículo 8. Electrificación de los puertos de la Comuni"
     ]
   ],
   "atribuido": [
@@ -6889,6 +6895,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-61",
       "Artículo 61. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ateniendose": [
@@ -10707,6 +10719,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-7",
       "Artículo 7. Estudios comprendidos, cuantías y umbral de"
+    ],
+    [
+      "BOE-A-2019-10359",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos."
     ]
   ],
   "atiendan": [
@@ -12573,6 +12591,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-19-bis",
       "Artículo 19 bis. Apercibimiento."
+    ],
+    [
+      "BOE-A-2019-14482",
+      "title1",
+      "art-10",
+      "Artículo 10. Procedimientos financieros."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title4",
+      "art-29",
+      "Artículo 29. Procedimiento de inspección."
     ]
   ],
   "atenuar": [
@@ -12755,6 +12785,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-9",
       "Artículo 9. Vigencia, seguimiento, evaluación y revisió"
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title3",
+      "art-13",
+      "Artículo 13. Recomendaciones."
     ]
   ],
   "atribuir": [
@@ -13333,6 +13369,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-15",
       "Artículo 15. Libros-registro contables de los corredore"
+    ],
+    [
+      "BOE-A-2020-3434",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-9-2012-de-14-de-novi",
+      "Artículo primero. Modificación de la Ley 9/2012, de 14 "
     ]
   ],
   "atribuyendose": [
@@ -15233,6 +15275,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-5",
       "Artículo 5. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title2",
+      "art-3",
+      "Artículo 3. Composición y funcionamiento del Consejo."
     ]
   ],
   "atendera": [
@@ -17489,6 +17537,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-2",
+      "Artículo 2. Ayudas destinadas a paliar daños personales"
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de ayudas a Entidades locales en si"
+    ],
+    [
+      "BOE-A-2019-4248",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de consignatario de buques."
     ]
   ],
   "atribuirle": [
@@ -20223,6 +20289,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-37",
       "Artículo 37. No incremento del gasto público en el func"
+    ],
+    [
+      "BOE-A-2019-9736",
+      "title1",
+      "art-7",
+      "Artículo 7. Comisión de valoración."
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-16",
+      "Artículo 16. Graduación de incumplimientos y obligación"
     ]
   ],
   "atengan": [
@@ -21707,6 +21785,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title11",
       "art-95",
       "Artículo 95. Acción social."
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos para ejercer la actividad."
     ]
   ],
   "atraido": [
@@ -22429,6 +22513,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-21",
       "Artículo 21. Prevención de la contaminación por hidroca"
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title2",
+      "art-4",
+      "Artículo 4. Planificación energética."
     ]
   ],
   "athos": [
@@ -23139,6 +23229,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-8",
       "Artículo 8. Normativa de funcionamiento del Patronato."
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos y obligaciones de sanidad animal"
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title4",
+      "art-29",
+      "Artículo 29. Procedimiento de inspección."
     ]
   ],
   "atribuyese": [
@@ -23873,6 +23981,42 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-20",
       "Artículo 20. El Apoyo a la Fuerza."
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-3",
+      "Artículo 3. Ayudas por daños causados en producciones a"
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-4",
+      "Artículo 4. Ayudas a explotaciones agrícolas y ganadera"
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-9",
+      "Artículo 9. Régimen de ayudas a Entidades locales para "
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-15",
+      "Artículo 15. Actuaciones en relación con la financiació"
+    ],
+    [
+      "BOE-A-2019-10359",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos."
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title4",
+      "art-20",
+      "Artículo 20. Distribución del Factor de Insularidad."
     ]
   ],
   "atribuyendoles": [
@@ -24289,6 +24433,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
       "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
     ]
   ],
   "atenuando": [
@@ -25407,6 +25557,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-7",
       "Artículo 7. Funciones y facultades."
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-8",
+      "Artículo 8. Compatibilidad y límite de las ayudas."
     ]
   ],
   "atentar": [
@@ -25831,6 +25987,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-32",
       "Artículo 32. Controles."
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title3",
+      "art-30",
+      "Artículo 30. Colchón de liquidez y estructura de fuente"
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title1",
+      "art-4",
+      "Artículo 4. Oficina Nacional de Coordinación de la Red "
     ]
   ],
   "atraviesen": [
@@ -26475,6 +26649,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-32",
       "Artículo 32. Procedimiento para la adjudicación directa"
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title5",
+      "art-25",
+      "Artículo 25. Garantía y pago del precio."
     ]
   ],
   "atribuirseles": [
@@ -30829,6 +31009,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-70",
       "Art. 70. Clasificación. Sustancias oxidantes y peróxido"
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title3",
+      "art-8",
+      "Artículo 8. Información a suministrar."
     ]
   ],
   "atacarlos": [
@@ -31241,6 +31427,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-7",
       "Artículo 7. Fase 1. Distribución de los múltiples digit"
+    ],
+    [
+      "BOE-A-2019-9513",
+      "title1",
+      "art-5",
+      "Artículo 5. Regulación del proceso de liberación de la "
     ]
   ],
   "atentatoria": [

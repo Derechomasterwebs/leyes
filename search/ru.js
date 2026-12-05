@@ -271,6 +271,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-14",
       "Artículo 14. Tipo de proyectos."
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title3",
+      "art-10",
+      "Artículo 10. Declaración de obligación de servicio públ"
     ]
   ],
   "rural": [
@@ -1661,6 +1673,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-23",
       "Artículo 23. Descarga de aguas sucias."
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-8",
+      "Artículo 8. Mataderos de bajo riesgo."
     ]
   ],
   "ruct": [
@@ -2001,6 +2025,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-22",
       "Artículo 22. Junta General ordinaria."
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title2",
+      "art-3",
+      "Artículo 3. Composición y funcionamiento del Consejo."
     ]
   ],
   "rubrica": [
@@ -2387,6 +2417,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del texto refundido de la Ley "
     ]
   ],
   "rurales": [
@@ -5371,6 +5407,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-35",
       "Artículo 35. Condiciones de protección."
+    ],
+    [
+      "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "rusticas": [
@@ -5568,6 +5610,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
     ],
     [
       "BOE-A-2020-8297",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2019-10359",
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."

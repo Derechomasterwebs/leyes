@@ -4211,6 +4211,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-14",
       "Artículo 14. Tipo de proyectos."
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-2",
+      "Artículo 2. Ayudas destinadas a paliar daños personales"
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-5",
+      "Artículo 5. Beneficios fiscales."
     ]
   ],
   "tuvieran": [
@@ -9293,6 +9311,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-34",
       "Artículo 34. Convocatoria electoral."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-7",
+      "Artículo 7. Protección radiológica de las personas cuid"
     ]
   ],
   "tuviese": [
@@ -10123,6 +10147,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-4",
       "Artículo 4. Aplicación de la revalorización."
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-17",
+      "Artículo 17. Consorcio de Compensación de Seguros."
+    ],
+    [
+      "BOE-A-2019-7782",
+      "title2",
+      "art-6",
+      "Artículo 6. El complemento de productividad."
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
     ]
   ],
   "turno": [
@@ -12307,6 +12349,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-26",
       "Artículo 26. Revalorización de las pensiones reconocida"
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title5",
+      "art-16",
+      "Artículo 16. Expediente previo."
     ]
   ],
   "tuviesen": [
@@ -12939,6 +12987,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2019-4671",
+      "title4",
+      "art-8",
+      "Artículo 8. Cesión de los datos contenidos en la BDNS."
     ]
   ],
   "tutelado": [
@@ -13805,6 +13859,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-14",
       "Artículo 14. Tipo de proyectos."
+    ],
+    [
+      "BOE-A-2019-14635",
+      "title2",
+      "art-7",
+      "Artículo 7. Actualización extraordinaria de las entrega"
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title4",
+      "art-19",
+      "Artículo 19. Destino del Factor de Insularidad."
     ]
   ],
   "tumultuosos": [
@@ -14321,6 +14387,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-28",
       "Artículo 28. La Comisión de Evaluación."
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title4",
+      "art-19",
+      "Artículo 19. Destino del Factor de Insularidad."
     ]
   ],
   "tumbas": [
@@ -15415,6 +15487,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-28",
       "Artículo 28. La Comisión de Evaluación."
+    ],
+    [
+      "BOE-A-2020-3580",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas de apoyo a la prolongación del per"
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-9",
+      "Artículo 9. Seguimiento y control de la actividad de pe"
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title3",
+      "art-15",
+      "Artículo 15. Transporte público terrestre."
     ]
   ],
   "tuberia": [
@@ -15815,6 +15905,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-19",
       "Artículo 19. Tutores y coordinadores."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "turbinado": [
@@ -17459,6 +17555,54 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-12",
       "Artículo 12. Uso de leche cruda procedente de rebaños q"
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-4",
+      "Artículo 4. Comarcas o unidades veterinarias de riesgo "
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos y obligaciones de sanidad animal"
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos adicionales en comarcas o unidad"
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-10",
+      "Artículo 10. Requisitos adicionales en comarcas o unida"
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-11",
+      "Artículo 11. Requisitos sanitarios para el traslado de "
     ]
   ],
   "tuberosum": [
@@ -17573,6 +17717,36 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-14",
       "Artículo 14. Tipo de proyectos."
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de los turistas y presunci"
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones de seguridad y habitabilidad pa"
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-7",
+      "Artículo 7. Seguro obligatorio."
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-9",
+      "Artículo 9. Seguimiento y control de la actividad de pe"
     ]
   ],
   "tundido": [
@@ -17795,6 +17969,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-14",
       "Artículo 14. Tipo de proyectos."
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones de seguridad y habitabilidad pa"
     ]
   ],
   "turia": [
@@ -17989,6 +18169,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-272",
       "Artículo 272."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tuberculinico": [
@@ -18481,6 +18667,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-20",
       "Artículo 20. Suministro directo de productos primarios."
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-8",
+      "Artículo 8. Condiciones de comercialización de los prod"
     ]
   ]
 };

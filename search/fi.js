@@ -22383,6 +22383,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-10",
       "Artículo 10. Planes de Sostenibilidad Turística en Dest"
+    ],
+    [
+      "BOE-A-2019-9736",
+      "title1",
+      "art-4",
+      "Artículo 4. Características."
+    ],
+    [
+      "BOE-A-2019-10359",
+      "title4",
+      "art-8",
+      "Artículo 8. Umbrales de renta familiar."
     ]
   ],
   "financieros": [
@@ -35745,6 +35757,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Real Decreto-ley 20/2020, "
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title4",
+      "art-14",
+      "Artículo 14. Información y formación de los trabajadore"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-16",
+      "Artículo 16. Justificación de los gastos, cuantía de la"
     ]
   ],
   "fileteado": [
@@ -36219,6 +36243,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-9",
       "Artículo 9. Obligaciones de los prestadores de servicio"
+    ],
+    [
+      "BOE-A-2019-18614",
+      "title2",
+      "art-3",
+      "Artículo 3. Ámbito objetivo y publicación del Inventari"
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title3",
+      "art-13",
+      "Artículo 13. Requisitos."
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-4",
+      "Artículo 4. Diseño de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-7",
+      "Artículo 7. Evaluación y calificación de pruebas de cer"
     ]
   ],
   "fijan": [
@@ -44839,6 +44887,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-9",
       "Artículo 9. Obligaciones de los prestadores de servicio"
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales de evaluación de certi"
     ]
   ],
   "fiel": [
@@ -47685,6 +47739,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title3",
+      "art-9",
+      "Artículo 9. Bonificación del transporte aéreo y marítim"
     ]
   ],
   "firmado": [
@@ -53691,6 +53751,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-42",
       "Artículo 42. Vigencia del programa y plazos para la pre"
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
     ]
   ],
   "finalice": [
@@ -54727,6 +54793,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-4",
       "Artículo 4. Seguimiento y control de las ayudas directa"
+    ],
+    [
+      "BOE-A-2020-4959",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas extraordinarias en materia de cotiz"
     ]
   ],
   "finalizadas": [
@@ -55185,6 +55257,42 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-5",
       "Artículo 5. Puesta en servicio."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones ante accidentes o emergencias r"
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-7-bis",
+      "Artículo 7 bis. Vehículos autodesinfectantes."
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de los programas y actividades f"
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-14",
+      "Artículo 14. Justificación de los gastos y pago."
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del texto refundido de la Ley "
     ]
   ],
   "finiquito": [
@@ -56183,6 +56291,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-33",
       "Artículo 33. Régimen presupuestario."
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenidos y requisitos de las actividades "
     ]
   ],
   "finaliza": [
@@ -57533,6 +57647,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-29",
       "Artículo 29. Ayudas públicas."
+    ],
+    [
+      "BOE-A-2020-909",
+      "title1",
+      "art-1",
+      "Artículo 1. Módulo económico de distribución de fondos "
     ]
   ],
   "ficheros": [
@@ -59755,6 +59875,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-17",
       "Artículo 17. Creación del Fondo de recapitalización de "
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-10",
+      "Artículo 10. Inversiones realizadas para reparar los da"
     ]
   ],
   "firmante": [
@@ -62517,6 +62643,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-8",
       "Artículo 8. Contribuyentes."
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de los miembros y los socios d"
     ]
   ],
   "figuras": [
@@ -63167,6 +63299,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-15",
       "Artículo 15. Conceptos de gasto financiable."
+    ],
+    [
+      "BOE-A-2020-3580",
+      "title1",
+      "art-3",
+      "Artículo 3. Ingresos tributarios previos a la cesión."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title4",
+      "art-11",
+      "Artículo 11. Proyecto de extracción."
+    ],
+    [
+      "BOE-A-2019-14635",
+      "title1",
+      "art-2",
+      "Artículo 2. Ingresos tributarios previos a la cesión."
     ]
   ],
   "fiscalia": [
@@ -64593,6 +64743,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-11",
       "Artículo 11. Condiciones de autorización."
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title2",
+      "art-6",
+      "Artículo 6. Financiación de los establecimientos financ"
     ]
   ],
   "firman": [
@@ -65585,6 +65741,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-5-2",
       "Artículo 5. Documentación a presentar."
+    ],
+    [
+      "BOE-A-2019-18614",
+      "title3",
+      "art-6",
+      "Artículo 6. Formación y custodia del archivo de entidad"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-6",
+      "Artículo 6. Presentación de solicitudes y documentación"
     ]
   ],
   "fichas": [
@@ -65917,6 +66085,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-hipotecaria-aprobada",
       "Artículo tercero. Modificación de la Ley Hipotecaria, a"
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-6",
+      "Artículo 6. Funcionamiento de los centros de limpieza y"
     ]
   ],
   "finalizados": [
@@ -69119,6 +69293,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-5-2",
       "Artículo 5. Documentación a presentar."
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-16",
+      "Artículo 16. Justificación de los gastos, cuantía de la"
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-14",
+      "Artículo 14. Justificación de los gastos y pago."
     ]
   ],
   "figurando": [
@@ -70567,6 +70753,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-26",
       "Artículo 26. Formalización y presentación de solicitude"
+    ],
+    [
+      "BOE-A-2019-18614",
+      "title5",
+      "art-16",
+      "Artículo 16. Presentación de solicitud de inscripción."
     ]
   ],
   "fisicamente": [
@@ -70887,6 +71079,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-12",
       "Artículo 12. Obligaciones y responsabilidades."
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de los programas y actividades f"
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title2",
+      "art-3",
+      "Artículo 3. Permisos para investigación o conservación "
     ]
   ],
   "financien": [
@@ -71525,6 +71729,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-9",
       "Artículo 9. Concurrencia de pensiones."
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-2",
+      "Artículo 2. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-16",
+      "Artículo 16. Justificación de los gastos, cuantía de la"
     ]
   ],
   "figurase": [
@@ -72561,6 +72777,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
       "Artículo sexto. Modificación del Texto Refundido de la "
+    ],
+    [
+      "BOE-A-2019-18614",
+      "title5",
+      "art-16",
+      "Artículo 16. Presentación de solicitud de inscripción."
     ]
   ],
   "figurasen": [
@@ -76905,6 +77127,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-5",
       "Artículo 5. Procedimiento de negociación de los planes "
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title4",
+      "art-33",
+      "Artículo 33. Toma de fotografías."
     ]
   ],
   "filatelico": [
@@ -79341,6 +79569,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-14",
       "Artículo 14. Celebración de actos procesales mediante p"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title3",
+      "art-11",
+      "Artículo 11. Retribuciones de los miembros de las Carre"
     ]
   ],
   "finalizare": [
@@ -79801,6 +80035,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-7",
       "Artículo 7. Financiaciones y pagos por personas especia"
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title2",
+      "art-6",
+      "Artículo 6. Financiación de los establecimientos financ"
     ]
   ],
   "fiscalice": [
@@ -85973,6 +86213,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-32",
       "Artículo 32. Controles."
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title3",
+      "art-7",
+      "Artículo 7. Controles oficiales."
     ]
   ],
   "ficticia": [
@@ -86267,6 +86513,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-43",
       "Artículo 43. Modificación del acuerdo previo de valorac"
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title4",
+      "art-15",
+      "Artículo 15. Ejecución."
     ]
   ],
   "film": [
@@ -87919,6 +88171,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-34",
       "Artículo 34. Criterios de graduación de los posibles in"
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-16",
+      "Artículo 16. Graduación de incumplimientos y obligación"
     ]
   ],
   "fieles": [
@@ -88339,6 +88603,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title10",
       "art-97",
       "Artículo 97. Información económica."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "figurativo": [

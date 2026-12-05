@@ -6011,6 +6011,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-5-2",
       "Artículo 5. Documentación a presentar."
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-9",
+      "Artículo 9. Solicitudes y documentación."
     ]
   ],
   "igea": [
@@ -6096,6 +6102,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
   "igs": [
     [
       "BOE-A-2010-20055",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-18361",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."

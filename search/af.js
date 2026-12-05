@@ -11811,6 +11811,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-65",
       "Artículo 65. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title3",
+      "art-6",
+      "Artículo 6. Académicos de Número."
     ]
   ],
   "afinidad": [
@@ -17289,6 +17295,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos adicionales en comarcas o unidad"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-19",
+      "Artículo 19. Seguimiento y control."
     ]
   ],
   "afectiva": [
@@ -18655,6 +18673,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-7",
       "Artículo 7. Centros de trabajo."
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title3",
+      "art-15",
+      "Artículo 15. Transporte público terrestre."
     ]
   ],
   "afirmada": [
@@ -20799,6 +20823,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-16",
       "Artículo 16. Solicitud de establecimiento o modificació"
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title4",
+      "art-11",
+      "Artículo 11. Proyecto de extracción."
     ]
   ],
   "afectarla": [
@@ -22557,6 +22587,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-43",
       "Artículo 43. Procedimiento operativo para la coordinaci"
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title4",
+      "art-23",
+      "Artículo 23. Notificación de una Inspección OPAQ."
     ]
   ],
   "afis": [
@@ -22931,6 +22967,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-16",
       "Artículo 16. Relación de cualificaciones y unidades de "
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "afd504": [
@@ -23147,6 +23189,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-23",
       "Artículo 23. Relación de cualificaciones y unidades de "
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "afectandoles": [
@@ -23275,6 +23323,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-12",
       "Artículo 12. Relación de cualificaciones y unidades de "
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "afiliaciones": [
@@ -23505,6 +23559,14 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-2",
       "Artículo 2. Modelo de organización y transformación dig"
+    ]
+  ],
+  "afd160": [
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ]
 };

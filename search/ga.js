@@ -6617,6 +6617,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-5",
       "Artículo 5. Los Jefes de Estado Mayor del Ejército de T"
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title2",
+      "art-3",
+      "Artículo 3. Permisos para investigación o conservación "
     ]
   ],
   "garantizara": [
@@ -10731,6 +10737,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title3",
+      "art-15",
+      "Artículo 15. Transporte público terrestre."
     ]
   ],
   "garantizando": [
@@ -13413,6 +13431,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-8",
       "Artículo 8. Documentación a presentar por los interesad"
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-3",
+      "Artículo 3. Limpieza y desinfección."
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos mínimos para la autorización."
     ]
   ],
   "ganado": [
@@ -16859,6 +16895,36 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-18",
       "Artículo 18. Expedición de certificados de inscripción "
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-10",
+      "Artículo 10. Requisitos adicionales en comarcas o unida"
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-6",
+      "Artículo 6. Funcionamiento de los centros de limpieza y"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-2",
+      "Artículo 2. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-3",
+      "Artículo 3. Destinatarios de las actividades formativas"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-6",
+      "Artículo 6. Presentación de solicitudes y documentación"
     ]
   ],
   "garantiza": [
@@ -18603,6 +18669,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-8",
       "Artículo 8. Contenido de la información en emergencia n"
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
     ]
   ],
   "garantizado": [
@@ -27235,6 +27307,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-16",
       "Artículo 16. Condiciones de la ayuda."
+    ],
+    [
+      "BOE-A-2019-13789",
+      "title1",
+      "art-1",
+      "Artículo 1. Calificación del Centro de Referencia Nacio"
     ]
   ],
   "gallego": [
@@ -28135,6 +28213,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de los miembros y los socios d"
     ]
   ],
   "gananciales": [
@@ -30687,6 +30771,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title8",
       "art-10-7",
       "Artículo 10. Obligaciones de las usuarias y usuarios."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "gasoducto": [
@@ -31675,6 +31765,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "gatos": [
@@ -33059,6 +33155,42 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-4",
+      "Artículo 4. Comarcas o unidades veterinarias de riesgo "
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos y obligaciones de sanidad animal"
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-8",
+      "Artículo 8. Requisitos y obligaciones de sanidad animal"
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-10",
+      "Artículo 10. Requisitos adicionales en comarcas o unida"
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-11",
+      "Artículo 11. Requisitos sanitarios para el traslado de "
     ]
   ],
   "gallinero": [
@@ -33103,6 +33235,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title8",
       "art-80",
       "Artículo 80. Obligaciones de los suministradores de mat"
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ganchos": [
@@ -33187,6 +33325,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-29",
       "Artículo 29. Comercialización de moluscos gasterópodos "
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-8",
+      "Artículo 8. Condiciones de comercialización de los prod"
     ]
   ],
   "galopando": [
@@ -33195,6 +33339,36 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-27",
       "Artículo 27. Escudo."
+    ]
+  ],
+  "gamo": [
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones generales."
+    ]
+  ],
+  "galego": [
+    [
+      "BOE-A-2019-13789",
+      "title1",
+      "art-1",
+      "Artículo 1. Calificación del Centro de Referencia Nacio"
+    ]
+  ],
+  "galernas": [
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-13",
+      "Artículo 13. Actuaciones en el dominio público marítimo"
     ]
   ]
 };

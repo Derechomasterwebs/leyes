@@ -3495,6 +3495,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-12",
       "Artículo 12. Uso de leche cruda procedente de rebaños q"
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-10",
+      "Artículo 10. Requisitos adicionales en comarcas o unida"
     ]
   ],
   "herramientas": [
@@ -4849,6 +4855,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title7",
       "art-23",
       "Artículo 23. Financiación."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title5",
+      "art-18",
+      "Artículo 18. Composición del patrimonio."
     ]
   ],
   "helipuertos": [
@@ -7513,6 +7525,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-11",
       "Artículo 11. Gestión de estiércoles en la explotación."
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title4",
+      "art-15",
+      "Artículo 15. Herramientas macroprudenciales."
     ]
   ],
   "herencia": [
@@ -9261,6 +9279,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-10",
       "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2019-10359",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
     ]
   ],
   "hepatitis": [
@@ -9524,6 +9548,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
     ],
     [
       "BOE-A-2020-8297",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2019-10359",
       "title4",
       "art-10",
       "Artículo 10. Deducciones de la renta familiar."
@@ -11507,6 +11537,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "hectareas": [
@@ -12169,6 +12205,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-27",
       "Artículo 27. Requisitos de admisibilidad."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-10",
+      "Artículo 10. Requisitos adicionales en comarcas o unida"
     ]
   ],
   "hermosura": [
@@ -12719,6 +12761,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title7",
       "art-29",
       "Artículo 29. Condecoraciones."
+    ],
+    [
+      "BOE-A-2020-909",
+      "title4",
+      "art-13",
+      "Artículo 13. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "henares": [

@@ -939,6 +939,12 @@ window.BOE_SEARCH_SHARDS["we"] = {
       "title4",
       "art-43",
       "Artículo 43. Canal presencial o digital alternativo."
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title3",
+      "art-11",
+      "Artículo 11. Iniciación del procedimiento de autorizaci"
     ]
   ],
   "western": [

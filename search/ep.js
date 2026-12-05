@@ -223,6 +223,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-59",
       "Artículo 59. Protocolos de actuación en el ámbito de la"
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "epoca": [
@@ -441,6 +447,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos adicionales en comarcas o unidad"
     ]
   ],
   "epidemiologica": [
@@ -773,6 +785,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-28",
       "Artículo 28. Recursos humanos."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-10",
+      "Artículo 10. Requisitos adicionales en comarcas o unida"
     ]
   ],
   "epigrafes": [
@@ -1411,6 +1429,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
       "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-5",
+      "Artículo 5. Elaboración de pruebas de certificación."
     ]
   ],
   "epigrafe": [
@@ -2411,6 +2435,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-6",
       "Artículo 6. Medidas ante la presencia de organismos vec"
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones de complementariedad y compatib"
     ]
   ],
   "epidemiologicas": [
@@ -2655,6 +2685,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-30",
       "Artículo 30. Requisitos para los establecimientos de co"
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-10",
+      "Artículo 10. Requisitos adicionales en comarcas o unida"
     ]
   ],
   "epizootias": [
@@ -2909,6 +2945,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "episiotomia": [
@@ -3505,6 +3547,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-7",
       "Artículo 7. Riesgos pecuarios."
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-3",
+      "Artículo 3. Limpieza y desinfección."
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos mínimos para la autorización."
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-6",
+      "Artículo 6. Funcionamiento de los centros de limpieza y"
     ]
   ],
   "epizootico": [

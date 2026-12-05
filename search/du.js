@@ -2259,6 +2259,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-21",
       "Artículo 21. Publicidad."
+    ],
+    [
+      "BOE-A-2020-3580",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas laborales y de Seguridad Social."
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de los turistas y presunci"
     ]
   ],
   "duplicacion": [
@@ -2817,6 +2835,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-3",
       "Artículo 3. Gestión de la Organización por Procesos de "
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title3",
+      "art-6",
+      "Artículo 6. Sistema de vigilancia de las especies exóti"
     ]
   ],
   "duplo": [
@@ -2996,6 +3020,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
     ],
     [
       "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2019-2363",
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
@@ -3859,6 +3889,30 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-19",
       "Artículo 19. Funciones y régimen jurídico de la Comisió"
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-4",
+      "Artículo 4. Exenciones a la obligación de la inspección"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de los programas y actividades f"
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title4",
+      "art-12",
+      "Artículo 12. Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenidos y requisitos de las actividades "
     ]
   ],
   "durara": [
@@ -4005,6 +4059,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-18",
       "Artículo 18. Puntos de salida de la Unión Europea."
+    ],
+    [
+      "BOE-A-2020-3434",
+      "title2",
+      "articulo-quinto-consideracion-excepcional-como-situacion-asi",
+      "Artículo quinto. Consideración excepcional como situaci"
     ]
   ],
   "duradero": [
@@ -4969,6 +5029,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-5",
+      "Artículo 5. Beneficios fiscales."
     ]
   ],
   "duda": [
@@ -5499,6 +5565,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title4",
+      "art-37",
+      "Artículo 37. Acta de la inspección."
     ]
   ],
   "duren": [
@@ -5603,6 +5675,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-2",
       "Artículo 2. Normal funcionamiento de los servicios de i"
+    ],
+    [
+      "BOE-A-2020-4959",
+      "title1",
+      "art-1",
+      "Artículo 1. Especialidades aplicables a los expedientes"
     ]
   ],
   "dueno": [
@@ -7373,6 +7451,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-16",
       "Artículo 16. Modificaciones."
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos de la solicitud."
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title2",
+      "art-17",
+      "Artículo 17. Autorización de operaciones de modificació"
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title4",
+      "art-37",
+      "Artículo 37. Acta de la inspección."
     ]
   ],
   "duodecimo": [
@@ -8003,6 +8099,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2020-909",
+      "title4",
+      "art-22",
+      "Artículo 22. Recuperación de la paga extraordinaria y a"
     ]
   ],
   "duplicadas": [
@@ -8521,6 +8623,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-6",
       "Artículo 6. Concesión de la licencia."
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title2",
+      "art-23",
+      "Artículo 23. Apertura de sucursales y prestación de ser"
     ]
   ],
   "dulce": [
@@ -9557,6 +9665,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-17",
       "Artículo 17. Detención de los menores."
+    ],
+    [
+      "BOE-A-2020-3434",
+      "title2",
+      "articulo-quinto-consideracion-excepcional-como-situacion-asi",
+      "Artículo quinto. Consideración excepcional como situaci"
     ]
   ],
   "dura": [
@@ -9819,6 +9933,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title8",
       "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
       "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2019-18614",
+      "title5",
+      "art-15",
+      "Artículo 15. Medios de remisión de las solicitudes de i"
     ]
   ],
   "duraderos": [
@@ -10083,6 +10203,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-9",
       "Artículo 9. Dirección General de la Costa y el Mar."
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-13",
+      "Artículo 13. Actuaciones en el dominio público marítimo"
     ]
   ],
   "duplique": [
@@ -10403,6 +10529,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title8",
       "art-90",
       "Artículo 90. Modificación de los títulos habilitantes p"
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
     ]
   ],
   "duplicar": [

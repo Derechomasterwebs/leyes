@@ -163,6 +163,84 @@ window.BOE_SEARCH_SHARDS["bd"] = {
       "title1",
       "art-10",
       "Artículo 10. Resolución."
+    ],
+    [
+      "BOE-A-2019-9736",
+      "title1",
+      "art-9",
+      "Artículo 9. Resolución."
+    ],
+    [
+      "BOE-A-2019-4671",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-4671",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito objetivo de la BDNS."
+    ],
+    [
+      "BOE-A-2019-4671",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito subjetivo de la BDNS."
+    ],
+    [
+      "BOE-A-2019-4671",
+      "title2",
+      "art-4",
+      "Artículo 4. Contenido de la información a suministrar a"
+    ],
+    [
+      "BOE-A-2019-4671",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento para el suministro de informa"
+    ],
+    [
+      "BOE-A-2019-4671",
+      "title3",
+      "art-6",
+      "Artículo 6. Tramitación de la convocatoria."
+    ],
+    [
+      "BOE-A-2019-4671",
+      "title4",
+      "art-7",
+      "Artículo 7. Publicidad de las subvenciones y ayudas púb"
+    ],
+    [
+      "BOE-A-2019-4671",
+      "title4",
+      "art-8",
+      "Artículo 8. Cesión de los datos contenidos en la BDNS."
+    ],
+    [
+      "BOE-A-2019-4671",
+      "title5",
+      "art-9",
+      "Artículo 9. Administración y custodia de la BDNS."
+    ],
+    [
+      "BOE-A-2019-4671",
+      "title5",
+      "art-10",
+      "Artículo 10. Responsabilidad del suministro de la infor"
+    ],
+    [
+      "BOE-A-2019-4671",
+      "title5",
+      "art-11",
+      "Artículo 11. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-11",
+      "Artículo 11. Ordenación, instrucción y resolución del p"
     ]
   ],
   "bda": [

@@ -3759,6 +3759,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-16635",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "anchura": [
@@ -10253,6 +10259,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del texto refundido de la Ley "
     ]
   ],
   "anteproyecto": [
@@ -17465,6 +17477,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-8",
       "Artículo 8. Instrucción y evaluación provisional del an"
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title5",
+      "art-22",
+      "Artículo 22. Apertura de sobres."
     ]
   ],
   "anticipar": [
@@ -17959,6 +17977,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-19",
       "Artículo 19. Órganos judiciales asociados al COVID-19."
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
     ]
   ],
   "animales": [
@@ -20113,6 +20137,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-6",
       "Artículo 6. Inspecciones periódicas."
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de los turistas y presunci"
     ]
   ],
   "anomalias": [
@@ -20589,6 +20619,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-24",
       "Artículo 24. Comercialización de carne de reses lidiada"
+    ],
+    [
+      "BOE-A-2019-2147",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "anuncios": [
@@ -24089,6 +24125,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-16",
+      "Artículo 16. Justificación de los gastos, cuantía de la"
     ]
   ],
   "aneca": [
@@ -32507,6 +32549,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-10",
       "Artículo 10. Planes de Sostenibilidad Turística en Dest"
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-4",
+      "Artículo 4. Cuantía de las ayudas y criterios de distri"
     ]
   ],
   "antecedentes": [
@@ -36893,6 +36941,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-tercero-modificacion-del-real-decreto-347-2019-de-1",
       "Artículo tercero. Modificación del Real Decreto 347/201"
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley Orgánica 3/2007, de "
     ]
   ],
   "andenes": [
@@ -38707,6 +38761,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito de aplicación y actuaciones financia"
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos mínimos para la autorización."
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-7",
+      "Artículo 7. Justificación de las operaciones de limpiez"
     ]
   ],
   "antiguo": [
@@ -41393,6 +41459,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-30",
       "Artículo 30. Pago."
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-18",
+      "Artículo 18. Incumplimientos, penalizaciones y reintegr"
     ]
   ],
   "analogo": [
@@ -45819,6 +45891,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-19",
       "Artículo 19. Real Cédula."
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones de seguridad y habitabilidad pa"
     ]
   ],
   "anejas": [
@@ -46049,6 +46127,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones sobre infraestructuras, equipam"
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "anotaciones": [
@@ -47205,6 +47289,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title10",
       "art-35",
       "Artículo 35. Baja o suspensión de exportadores, parcela"
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title5",
+      "art-28",
+      "Artículo 28. Inspección."
     ]
   ],
   "analizadas": [
@@ -47435,6 +47525,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-9",
       "Artículo 9. Vigencia, seguimiento, evaluación y revisió"
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title4",
+      "art-34",
+      "Artículo 34. Obtención, manipulación y análisis de mues"
     ]
   ],
   "antieconomica": [
@@ -49291,6 +49387,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2019-7782",
+      "title3",
+      "art-7",
+      "Artículo 7. Normas comunes de las evaluaciones para det"
     ]
   ],
   "anormales": [
@@ -49497,6 +49599,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-10-7",
       "Artículo 10. Obligaciones de las usuarias y usuarios."
+    ],
+    [
+      "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "anadirse": [
@@ -50215,6 +50323,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title11",
       "art-159",
       "Artículo 159. Anotación y cancelación de las sanciones."
+    ],
+    [
+      "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "anonimato": [
@@ -50737,6 +50851,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Gestión de la Organización por Procesos de "
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title8",
+      "art-31",
+      "Artículo 31. Comité Científico Asesor."
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title6",
+      "art-19",
+      "Artículo 19. Informe anual."
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title3",
+      "art-10",
+      "Artículo 10. Declaración de obligación de servicio públ"
     ]
   ],
   "antiguedades": [
@@ -51421,6 +51553,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-9",
       "Artículo 9. Devengo."
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-14",
+      "Artículo 14. Justificación de los gastos y pago."
     ]
   ],
   "anticipadas": [
@@ -52396,6 +52534,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
     ],
     [
       "BOE-A-2020-8297",
+      "title4",
+      "art-8",
+      "Artículo 8. Umbrales de renta familiar."
+    ],
+    [
+      "BOE-A-2019-10359",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos."
+    ],
+    [
+      "BOE-A-2019-10359",
       "title4",
       "art-8",
       "Artículo 8. Umbrales de renta familiar."
@@ -55755,6 +55905,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-5",
       "Artículo 5. Consentimiento informado y protección de lo"
+    ],
+    [
+      "BOE-A-2019-4671",
+      "title4",
+      "art-7",
+      "Artículo 7. Publicidad de las subvenciones y ayudas púb"
     ]
   ],
   "anularse": [
@@ -56879,6 +57035,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "anule": [
@@ -57849,6 +58017,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-7",
       "Artículo 7. Diagnóstico de situación."
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "anticipen": [
@@ -58039,6 +58213,36 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-36",
       "Artículo 36. Controles y financiación."
+    ],
+    [
+      "BOE-A-2019-3908",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza, fines y adscripción."
+    ],
+    [
+      "BOE-A-2019-3908",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2019-3908",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2019-3908",
+      "title1",
+      "art-5",
+      "Artículo 5. Suplencia."
+    ],
+    [
+      "BOE-A-2019-3908",
+      "title1",
+      "art-6",
+      "Artículo 6. Organización y funcionamiento."
     ]
   ],
   "antarticas": [
@@ -59139,6 +59343,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
       "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title3",
+      "art-29",
+      "Artículo 29. Obligaciones en materia de solvencia."
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title4",
+      "art-15",
+      "Artículo 15. Herramientas macroprudenciales."
     ]
   ],
   "analistas": [
@@ -59369,6 +59585,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-38",
       "Artículo 38. Red de distribución."
+    ],
+    [
+      "BOE-A-2019-6351",
+      "title1",
+      "art-2",
+      "Artículo 2. Medida considerada equivalente a la partici"
     ]
   ],
   "aniversario": [
@@ -59849,6 +60071,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-7",
       "Artículo 7. Estadísticas y estudios."
+    ],
+    [
+      "BOE-A-2019-4671",
+      "title4",
+      "art-7",
+      "Artículo 7. Publicidad de las subvenciones y ayudas púb"
     ]
   ],
   "analizados": [
@@ -59977,6 +60205,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-13",
       "Artículo 13. Criterios objetivos de otorgamiento, ponde"
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos y obligaciones de sanidad animal"
     ]
   ],
   "anticipaciones": [
@@ -60711,6 +60945,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-4-2",
       "Artículo 4. Instalación."
+    ],
+    [
+      "BOE-A-2019-3481",
+      "title3",
+      "art-10",
+      "Artículo 10. Registro de jornada."
     ]
   ],
   "antieconomicos": [
@@ -61743,6 +61983,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-29",
       "Artículo 29. Condecoraciones."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title4",
+      "art-11",
+      "Artículo 11. Proyecto de extracción."
     ]
   ],
   "anclajes": [
@@ -63007,6 +63253,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-14",
       "Artículo 14. Procedimiento de admisión de residuos."
+    ],
+    [
+      "BOE-A-2020-3434",
+      "title2",
+      "articulo-cuarto-modificacion-de-la-ley-organica-3-1986-de-14",
+      "Artículo cuarto. Modificación de la Ley Orgánica 3/1986"
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title4",
+      "art-34",
+      "Artículo 34. Obtención, manipulación y análisis de mues"
     ]
   ],
   "anestesia": [
@@ -64469,6 +64727,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-20",
       "Artículo 20. Muestras."
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos y temáticas de las actividades fo"
     ]
   ],
   "antropogenicas": [
@@ -65411,6 +65675,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-23",
       "Artículo 23. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title3",
+      "art-7",
+      "Artículo 7. Personal laboral del sector público estatal"
     ]
   ],
   "anadromas": [
@@ -65957,6 +66227,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-23",
       "Artículo 23. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title3",
+      "art-7",
+      "Artículo 7. Personal laboral del sector público estatal"
     ]
   ],
   "antidroga": [
@@ -66025,6 +66301,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-27",
       "Artículo 27. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title3",
+      "art-11",
+      "Artículo 11. Retribuciones de los miembros de las Carre"
     ]
   ],
   "anodos": [
@@ -66627,6 +66909,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-34",
       "Artículo 34. Evaluación de proyectos."
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title2",
+      "art-3",
+      "Artículo 3. Permisos para investigación o conservación "
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title3",
+      "art-9",
+      "Artículo 9. Erradicación rápida en una fase inicial de "
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title4",
+      "art-10",
+      "Artículo 10. Medidas de gestión."
     ]
   ],
   "anfibios": [
@@ -66773,6 +67073,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-6",
       "Artículo 6. Puntos estratégicos de gestión y áreas de a"
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "antisepticos": [
@@ -67455,6 +67761,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-18",
       "Artículo 18. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title2",
+      "art-3",
+      "Artículo 3. Bases y coordinación de la planificación ge"
     ]
   ],
   "andamiajes": [
@@ -67563,6 +67875,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Vacunación."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "antibioticas": [
@@ -68203,6 +68521,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2019-9513",
+      "title1",
+      "art-5",
+      "Artículo 5. Regulación del proceso de liberación de la "
     ]
   ],
   "antefirma": [
@@ -68811,6 +69135,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-12",
       "Artículo 12. Material náutico."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title7",
+      "art-26",
+      "Artículo 26. Publicaciones."
     ]
   ],
   "antieconomico": [
@@ -69227,6 +69557,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-7",
       "Artículo 7. Arrastre de cuota de emisiones en el period"
+    ],
+    [
+      "BOE-A-2019-6351",
+      "title1",
+      "art-3",
+      "Artículo 3. Arrastre de cuota de emisiones en el period"
     ]
   ],
   "antigeno": [
@@ -69433,6 +69769,136 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-15",
       "Artículo 15. Medidas de control en el caso de acceso de"
+    ]
+  ],
+  "antideslizante": [
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones de seguridad y habitabilidad pa"
+    ]
+  ],
+  "anpaq": [
+    [
+      "BOE-A-2019-4357",
+      "title2",
+      "art-3",
+      "Artículo 3. Sustancias y actividades sujetas a control."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title2",
+      "art-4",
+      "Artículo 4. Sujetos obligados."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title3",
+      "art-7",
+      "Artículo 7. Suministro de información por los sujetos o"
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title3",
+      "art-8",
+      "Artículo 8. Información a suministrar."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title3",
+      "art-12",
+      "Artículo 12. Fines."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title3",
+      "art-15",
+      "Artículo 15. Inscripción en el Registro."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title3",
+      "art-16",
+      "Artículo 16. Llevanza del registro."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title3",
+      "art-18",
+      "Artículo 18. Protección de datos."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title4",
+      "art-19",
+      "Artículo 19. Facultad de inspección."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title4",
+      "art-21",
+      "Artículo 21. Grupo nacional de acompañamiento."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title4",
+      "art-23",
+      "Artículo 23. Notificación de una Inspección OPAQ."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title4",
+      "art-24",
+      "Artículo 24. Objeto de la inspección."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title4",
+      "art-25",
+      "Artículo 25. Equipo de inspección nacional."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title4",
+      "art-26",
+      "Artículo 26. Mandato de inspección."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title4",
+      "art-27",
+      "Artículo 27. Actividades previas a la inspección."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title4",
+      "art-28",
+      "Artículo 28. Duración de la inspección."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title4",
+      "art-29",
+      "Artículo 29. Procedimiento de inspección."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title4",
+      "art-33",
+      "Artículo 33. Toma de fotografías."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title4",
+      "art-34",
+      "Artículo 34. Obtención, manipulación y análisis de mues"
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title4",
+      "art-38",
+      "Artículo 38. Informe final de la inspección."
     ]
   ]
 };

@@ -141,6 +141,12 @@ window.BOE_SEARCH_SHARDS["pm"] = {
       "title8",
       "art-4-8",
       "Artículo 4. Instalación."
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title2",
+      "art-10",
+      "Artículo 10. Seguimiento y análisis."
     ]
   ],
   "pmrs": [

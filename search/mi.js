@@ -17069,6 +17069,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title4",
+      "art-23",
+      "Artículo 23. Restablecimiento de las retribuciones mino"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-16",
+      "Artículo 16. Justificación de los gastos, cuantía de la"
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-14",
+      "Artículo 14. Justificación de los gastos y pago."
     ]
   ],
   "migraciones": [
@@ -21353,6 +21371,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
       "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title2",
+      "art-28",
+      "Artículo 28. Régimen en materia de gobierno corporativo"
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenidos y requisitos de las actividades "
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-17",
+      "Artículo 17. Seguimiento y evaluación."
     ]
   ],
   "minero": [
@@ -22485,6 +22521,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "minas": [
@@ -24479,6 +24521,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-19",
       "Artículo 19. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-16",
+      "Artículo 16. Justificación de los gastos, cuantía de la"
     ]
   ],
   "mixta": [
@@ -25695,6 +25743,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-12",
       "Artículo 12. Elaboración de un perfil individualizado."
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenidos y requisitos de las actividades "
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-14",
+      "Artículo 14. Justificación de los gastos y pago."
     ]
   ],
   "minoraran": [
@@ -26697,6 +26757,48 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-6",
       "Artículo 6. Alojamiento a bordo de los buques pesqueros"
+    ],
+    [
+      "BOE-A-2019-6351",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-6351",
+      "title1",
+      "art-2",
+      "Artículo 2. Medida considerada equivalente a la partici"
+    ],
+    [
+      "BOE-A-2019-6351",
+      "title1",
+      "art-5",
+      "Artículo 5. Incumplimiento de la medida equivalente."
+    ],
+    [
+      "BOE-A-2019-6351",
+      "title1",
+      "art-8",
+      "Artículo 8. Reintroducción en el régimen de comercio de"
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y finalidad de la AMCESFI."
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title3",
+      "art-9",
+      "Artículo 9. Funciones y facultades."
+    ],
+    [
+      "BOE-A-2019-964",
+      "title3",
+      "art-5",
+      "Artículo 5. Solicitud de exclusión del régimen de comer"
     ]
   ],
   "minorara": [
@@ -27461,6 +27563,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-22",
       "Artículo 22. Complementos económicos para las pensiones"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-18",
+      "Artículo 18. Incumplimientos, penalizaciones y reintegr"
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-16",
+      "Artículo 16. Graduación de incumplimientos y obligación"
     ]
   ],
   "mineras": [
@@ -28361,6 +28475,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-44",
       "Artículo 44. Trato a las víctimas, testigos y colectivo"
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "microfilmes": [
@@ -29039,6 +29159,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Determinación de la base imponible y del im"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title4",
+      "art-23",
+      "Artículo 23. Restablecimiento de las retribuciones mino"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-18",
+      "Artículo 18. Incumplimientos, penalizaciones y reintegr"
     ]
   ],
   "mineralogia": [
@@ -32481,6 +32613,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de los miembros y los socios d"
     ]
   ],
   "ministras": [
@@ -33211,6 +33349,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-22",
       "Artículo 22. Órganos competentes para instruir y resolv"
+    ],
+    [
+      "BOE-A-2020-3580",
+      "title5",
+      "art-17",
+      "Artículo 17. Habilitación para realizar transferencias "
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-12",
+      "Artículo 12. Actuaciones en el dominio público hidráuli"
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-13",
+      "Artículo 13. Actuaciones en el dominio público marítimo"
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title2",
+      "art-3",
+      "Artículo 3. Composición y funcionamiento del Consejo."
     ]
   ],
   "microempresas": [
@@ -33549,6 +33711,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title3",
+      "art-29",
+      "Artículo 29. Obligaciones en materia de solvencia."
+    ],
+    [
+      "BOE-A-2019-4671",
+      "title4",
+      "art-7",
+      "Artículo 7. Publicidad de las subvenciones y ayudas púb"
     ]
   ],
   "miento": [
@@ -34137,6 +34311,36 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-14",
       "Artículo 14. Cambios en un sistema funcional."
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-11",
+      "Artículo 11. Actuaciones de restauración forestal y med"
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-13",
+      "Artículo 13. Actuaciones en el dominio público marítimo"
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title2",
+      "art-3",
+      "Artículo 3. Permisos para investigación o conservación "
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title2",
+      "art-4",
+      "Artículo 4. Autorizaciones para otras actuaciones."
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y finalidad de la AMCESFI."
     ]
   ],
   "minimamente": [
@@ -34819,6 +35023,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito de aplicación y actuaciones financia"
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del texto refundido de la Ley "
     ]
   ],
   "minoritarios": [
@@ -36745,6 +36955,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title3",
+      "art-9",
+      "Artículo 9. Plazos."
     ]
   ],
   "mineralogicos": [
@@ -37223,6 +37439,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-19",
       "Artículo 19. Atención a las diferencias individuales."
+    ],
+    [
+      "BOE-A-2020-909",
+      "title1",
+      "art-1",
+      "Artículo 1. Módulo económico de distribución de fondos "
     ]
   ],
   "miercoles": [
@@ -38163,6 +38385,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-26",
       "Artículo 26. Estructuras paritarias sectoriales."
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-4",
+      "Artículo 4. Diseño de pruebas de certificación."
     ]
   ],
   "minoritarias": [
@@ -38485,6 +38713,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-23",
       "Artículo 23. Composición y régimen electoral."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title4",
+      "art-17",
+      "Artículo 17. Elección de cargos de la Junta de Gobierno"
     ]
   ],
   "milimetro": [
@@ -39325,6 +39559,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-120",
       "Artículo 120. Cotización a derechos pasivos y a las Mut"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title4",
+      "art-23",
+      "Artículo 23. Restablecimiento de las retribuciones mino"
     ]
   ],
   "midad": [
@@ -39803,6 +40043,42 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-1-2",
       "Artículo 1. Vehículos subvencionables."
+    ],
+    [
+      "BOE-A-2019-9736",
+      "title1",
+      "art-4",
+      "Artículo 4. Características."
+    ],
+    [
+      "BOE-A-2019-9736",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitud de las subvenciones, documentació"
+    ],
+    [
+      "BOE-A-2019-4671",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-4671",
+      "title4",
+      "art-7",
+      "Artículo 7. Publicidad de las subvenciones y ayudas púb"
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y actividades subvencionables."
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-13",
+      "Artículo 13. Obligaciones de las entidades beneficiaria"
     ]
   ],
   "mibgas": [
@@ -40095,6 +40371,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-243-quinquies",
       "Artículo 243 quinquies. Zonificación de los perímetros "
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-4",
+      "Artículo 4. Comarcas o unidades veterinarias de riesgo "
     ]
   ],
   "microorganismos": [
@@ -40985,6 +41267,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-31-quater",
       "Artículo 31 quater. Procedimiento de registro simplific"
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-4",
+      "Artículo 4. Comarcas o unidades veterinarias de riesgo "
     ]
   ],
   "microcredencial": [
@@ -42425,6 +42713,14 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-46",
       "Artículo 46. Resolución y pago de las ayudas."
+    ]
+  ],
+  "micobacterias": [
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

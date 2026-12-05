@@ -139,6 +139,12 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title1",
       "art-14-bis",
       "Artículo 14 bis. Inspección de buques de pasaje de tran"
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del texto refundido de la Ley "
     ]
   ],
   "xvi": [

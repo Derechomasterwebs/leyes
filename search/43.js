@@ -129,6 +129,12 @@ window.BOE_SEARCH_SHARDS["43"] = {
       "title2",
       "art-18",
       "Artículo 18. Importe total del apoyo financiero convoca"
+    ],
+    [
+      "BOE-A-2020-3580",
+      "title3",
+      "art-12",
+      "Artículo 12. Ampliación de la línea de financiación Tho"
     ]
   ],
   "431o": [

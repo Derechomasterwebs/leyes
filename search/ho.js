@@ -241,6 +241,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-5",
       "Artículo 5. Los Jefes de Estado Mayor del Ejército de T"
+    ],
+    [
+      "BOE-A-2019-14635",
+      "title2",
+      "art-7",
+      "Artículo 7. Actualización extraordinaria de las entrega"
+    ],
+    [
+      "BOE-A-2019-1368",
+      "title1",
+      "art-5",
+      "Artículo 5. Comité Técnico y Grupos de Trabajo."
     ]
   ],
   "horizonte": [
@@ -2595,6 +2607,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-1-2",
       "Artículo 1. Vehículos subvencionables."
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos mínimos para la autorización."
     ]
   ],
   "hospital": [
@@ -2861,6 +2879,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
       "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2019-6351",
+      "title1",
+      "art-2",
+      "Artículo 2. Medida considerada equivalente a la partici"
+    ],
+    [
+      "BOE-A-2019-6351",
+      "title1",
+      "art-3",
+      "Artículo 3. Arrastre de cuota de emisiones en el period"
     ]
   ],
   "hora": [
@@ -5405,6 +5435,42 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-25",
       "Artículo 25. Actuaciones en las campañas específicas de"
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title3",
+      "art-31",
+      "Artículo 31. Obligaciones de información en materia de "
+    ],
+    [
+      "BOE-A-2020-909",
+      "title3",
+      "art-4",
+      "Artículo 4. Retribuciones de los Altos Cargos del Gobie"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title3",
+      "art-8",
+      "Artículo 8. Retribuciones del personal de las Fuerzas A"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title3",
+      "art-9",
+      "Artículo 9. Retribuciones del personal del Cuerpo de la"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title3",
+      "art-10",
+      "Artículo 10. Retribuciones del personal del Cuerpo Naci"
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title4",
+      "art-18",
+      "Artículo 18. Dotación inicial y evolución dinámica del "
     ]
   ],
   "homogeneo": [
@@ -5623,6 +5689,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-12",
       "Artículo 12. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2019-4671",
+      "title3",
+      "art-6",
+      "Artículo 6. Tramitación de la convocatoria."
     ]
   ],
   "homogeneidad": [
@@ -6333,6 +6405,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-20",
       "Artículo 20. El Apoyo a la Fuerza."
+    ],
+    [
+      "BOE-A-2020-909",
+      "title2",
+      "art-3",
+      "Artículo 3. Bases y coordinación de la planificación ge"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title3",
+      "art-7",
+      "Artículo 7. Personal laboral del sector público estatal"
     ]
   ],
   "hombre": [
@@ -7357,6 +7441,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-5",
       "Artículo 5. Acuerdos de refinanciación."
+    ],
+    [
+      "BOE-A-2020-909",
+      "title3",
+      "art-12",
+      "Artículo 12. Retribuciones del personal estatutario y d"
     ]
   ],
   "homologara": [
@@ -10955,6 +11045,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-3-2",
       "Artículo 3. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2019-18611",
+      "title3",
+      "art-7",
+      "Artículo 7. Medidas en materia de Seguridad Social rela"
+    ],
+    [
+      "BOE-A-2019-3481",
+      "title1",
+      "art-2",
+      "Artículo 2. Prestaciones familiares de la Seguridad Soc"
     ]
   ],
   "honor": [
@@ -11695,6 +11797,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-30",
       "Artículo 30. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title3",
+      "art-5",
+      "Artículo 5. Clases de Académicos."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title3",
+      "art-8",
+      "Artículo 8. Académicos de Honor."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title3",
+      "art-9",
+      "Artículo 9. Derechos."
     ]
   ],
   "horario": [
@@ -13433,6 +13553,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-14",
       "Artículo 14. Derecho al registro horario adecuado."
+    ],
+    [
+      "BOE-A-2019-3481",
+      "title3",
+      "art-10",
+      "Artículo 10. Registro de jornada."
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
     ]
   ],
   "hospitalizacion": [
@@ -13729,6 +13861,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-104",
       "Artículo 104. Reducciones de jornada para conciliar la "
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
     ]
   ],
   "hospitalizados": [
@@ -13923,6 +14061,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-32",
       "Artículo 32. Permisos y licencias."
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
     ]
   ],
   "hospitalaria": [
@@ -14405,6 +14549,48 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-5",
       "Artículo 5. Compatibilidad de la pensión de jubilación "
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-8",
+      "Artículo 8. Protección radiológica de las personas en c"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-9",
+      "Artículo 9. Protección radiológica de las personas que "
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-10",
+      "Artículo 10. Responsabilidades de los profesionales en "
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-12",
+      "Artículo 12. Responsabilidades específicas del especial"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-14",
+      "Artículo 14. Exposiciones accidentales y no intencionad"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-16",
+      "Artículo 16. Equipos."
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
     ]
   ],
   "hospitalizado": [
@@ -14455,6 +14641,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-102",
       "Artículo 102. Permiso del progenitor diferente de la ma"
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del texto refundido de la Ley "
     ]
   ],
   "homogeneas": [
@@ -15293,6 +15491,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-16",
       "Artículo 16. Concepto de estructura orgánica."
+    ],
+    [
+      "BOE-A-2019-18614",
+      "title5",
+      "art-21",
+      "Artículo 21. Intercambio de información."
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-7",
+      "Artículo 7. Evaluación y calificación de pruebas de cer"
     ]
   ],
   "homogeneizar": [
@@ -16003,6 +16213,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-13",
       "Artículo 13. Actividades de hostelería y restauración."
+    ],
+    [
+      "BOE-A-2020-3580",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas de apoyo a la prolongación del per"
     ]
   ],
   "homofobia": [
@@ -17209,6 +17425,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-1",
       "Artículo 1. La Abogacía y sus principios rectores."
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title2",
+      "art-11",
+      "Artículo 11. Requisitos de idoneidad."
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos de la solicitud."
     ]
   ],
   "hospitalario": [
@@ -19035,6 +19263,54 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-30",
       "Artículo 30. Requisitos para los establecimientos de co"
+    ],
+    [
+      "BOE-A-2019-6351",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-6351",
+      "title1",
+      "art-2",
+      "Artículo 2. Medida considerada equivalente a la partici"
+    ],
+    [
+      "BOE-A-2019-6351",
+      "title1",
+      "art-3",
+      "Artículo 3. Arrastre de cuota de emisiones en el period"
+    ],
+    [
+      "BOE-A-2019-6351",
+      "title1",
+      "art-4",
+      "Artículo 4. Entrega de derechos de emisión."
+    ],
+    [
+      "BOE-A-2019-6351",
+      "title1",
+      "art-7",
+      "Artículo 7. Sistema de seguimiento, verificación y noti"
+    ],
+    [
+      "BOE-A-2019-6351",
+      "title1",
+      "art-8",
+      "Artículo 8. Reintroducción en el régimen de comercio de"
+    ],
+    [
+      "BOE-A-2019-964",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-964",
+      "title3",
+      "art-5",
+      "Artículo 5. Solicitud de exclusión del régimen de comer"
     ]
   ],
   "horizontal": [
@@ -20949,6 +21225,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-1-2",
       "Artículo 1. Vehículos subvencionables."
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de los programas y actividades f"
     ]
   ],
   "homologada": [
@@ -21347,6 +21629,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-10",
       "Artículo 10. Claustro."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title6",
+      "art-22",
+      "Artículo 22. Sesiones públicas."
     ]
   ],
   "hoteleras": [
@@ -21995,6 +22283,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-9736",
+      "title1",
+      "art-4",
+      "Artículo 4. Características."
+    ],
+    [
+      "BOE-A-2019-9736",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitud de las subvenciones, documentació"
+    ],
+    [
+      "BOE-A-2019-9736",
+      "title1",
+      "art-7",
+      "Artículo 7. Comisión de valoración."
+    ],
+    [
+      "BOE-A-2019-9736",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios de valoración de las solicitudes."
     ]
   ],
   "hospedaje": [
@@ -22909,6 +23221,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-7",
       "Artículo 7. Centros de trabajo."
+    ],
+    [
+      "BOE-A-2020-909",
+      "title1",
+      "art-1",
+      "Artículo 1. Módulo económico de distribución de fondos "
     ]
   ],
   "honorifica": [
@@ -23377,6 +23695,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-11",
+      "Artículo 11. Comisión de valoración."
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title1",
+      "art-4",
+      "Artículo 4. Oficina Nacional de Coordinación de la Red "
     ]
   ],
   "honorario": [
@@ -23517,6 +23853,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-9",
       "Artículo 9. Acto de entrega."
+    ],
+    [
+      "BOE-A-2019-14482",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "homologas": [
@@ -25507,6 +25849,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-22",
       "Artículo 22. Venta multinivel."
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title1",
+      "art-4",
+      "Artículo 4. Oficina Nacional de Coordinación de la Red "
     ]
   ],
   "homofobico": [
@@ -27013,6 +27361,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2019-5332",
+      "title1",
+      "articulo-unico-aprobacion-de-la-instruccion-tecnica-para-la-",
+      "Artículo único. Aprobación de la Instrucción Técnica pa"
     ]
   ],
   "homeopatica": [

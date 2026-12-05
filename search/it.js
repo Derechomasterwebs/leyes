@@ -3201,6 +3201,18 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "art-4",
       "Artículo 4. Pruebas, unidades de evaluación y tipos de "
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-4",
+      "Artículo 4. Diseño de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-5",
+      "Artículo 5. Elaboración de pruebas de certificación."
     ]
   ],
   "it3": [
@@ -3397,6 +3409,20 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title7",
       "art-100",
       "Artículo 100. Participación de las Comunidades Autónoma"
+    ]
+  ],
+  "item": [
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-4",
+      "Artículo 4. Diseño de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-5",
+      "Artículo 5. Elaboración de pruebas de certificación."
     ]
   ]
 };

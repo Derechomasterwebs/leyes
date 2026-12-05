@@ -6119,6 +6119,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-18",
       "Artículo 18. Transferencias de datos a terceros países "
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title5",
+      "art-21",
+      "Artículo 21. Mesa de licitación."
     ]
   ],
   "ajusta": [
@@ -6721,6 +6727,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-18",
       "Artículo 18. Transferencias de datos a terceros países "
+    ],
+    [
+      "BOE-A-2019-18614",
+      "title5",
+      "art-19",
+      "Artículo 19. Tramitación y resolución del procedimiento"
     ]
   ],
   "ajustes": [
@@ -9873,6 +9885,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-10",
       "Artículo 10. Cofinanciación con fondos de la Unión Euro"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-16",
+      "Artículo 16. Equipos."
     ]
   ],
   "ajustandose": [
@@ -10397,6 +10415,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-20",
       "Artículo 20. Justificación de las subvenciones."
+    ],
+    [
+      "BOE-A-2020-3580",
+      "title3",
+      "art-12",
+      "Artículo 12. Ampliación de la línea de financiación Tho"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-14",
+      "Artículo 14. Obligaciones de las entidades beneficiaria"
     ]
   ],
   "ajusten": [
@@ -13267,6 +13297,24 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de los turistas y presunci"
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-9",
+      "Artículo 9. Seguimiento y control de la actividad de pe"
+    ],
+    [
+      "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ajuar": [

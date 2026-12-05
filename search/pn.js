@@ -370,5 +370,13 @@ window.BOE_SEARCH_SHARDS["pn"] = {
       "art-1",
       "Artículo 1. Objeto y finalidad."
     ]
+  ],
+  "pnt": [
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-6",
+      "Artículo 6. Funcionamiento de los centros de limpieza y"
+    ]
   ]
 };

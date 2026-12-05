@@ -4679,6 +4679,48 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Otorgamiento del régimen económico de energ"
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-11",
+      "Artículo 11. Actuaciones de restauración forestal y med"
+    ],
+    [
+      "BOE-A-2019-6351",
+      "title1",
+      "art-2",
+      "Artículo 2. Medida considerada equivalente a la partici"
+    ],
+    [
+      "BOE-A-2019-6351",
+      "title1",
+      "art-8",
+      "Artículo 8. Reintroducción en el régimen de comercio de"
+    ],
+    [
+      "BOE-A-2019-6351",
+      "title1",
+      "art-9",
+      "Artículo 9. Aspectos relacionados con la reintroducción"
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title2",
+      "art-7",
+      "Artículo 7. Transición energética."
+    ],
+    [
+      "BOE-A-2019-964",
+      "title3",
+      "art-5",
+      "Artículo 5. Solicitud de exclusión del régimen de comer"
+    ],
+    [
+      "BOE-A-2019-964",
+      "title4",
+      "art-7",
+      "Artículo 7. Exclusión de instalaciones que emiten menos"
     ]
   ],
   "biologica": [
@@ -5185,6 +5227,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del texto refundido de la Ley "
     ]
   ],
   "bilaterales": [
@@ -6039,6 +6093,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-21",
       "Artículo 21. Participación en el mercado de las instala"
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title7",
+      "art-32",
+      "Artículo 32. Protección."
     ]
   ],
   "biologicas": [
@@ -6569,6 +6629,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title4",
+      "art-10",
+      "Artículo 10. Medidas de gestión."
     ]
   ],
   "billete": [
@@ -7509,6 +7575,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-5",
       "Artículo 5. Datos del Registro de Nombres de Pasajeros "
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title3",
+      "art-9",
+      "Artículo 9. Bonificación del transporte aéreo y marítim"
     ]
   ],
   "bienal": [
@@ -8653,6 +8725,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-26",
       "Artículo 26. Aplicación de los fondos."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title7",
+      "art-27",
+      "Artículo 27. Biblioteca."
     ]
   ],
   "bibliotecas": [
@@ -11801,6 +11879,42 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-14",
       "Artículo 14. Tipo de proyectos."
+    ],
+    [
+      "BOE-A-2019-1368",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y adscripción."
+    ],
+    [
+      "BOE-A-2019-1368",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2019-1368",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2019-1368",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones de la Comisión."
+    ],
+    [
+      "BOE-A-2019-1368",
+      "title1",
+      "art-5",
+      "Artículo 5. Comité Técnico y Grupos de Trabajo."
+    ],
+    [
+      "BOE-A-2019-1368",
+      "title1",
+      "art-7",
+      "Artículo 7. Normas de funcionamiento."
     ]
   ],
   "biomecanica": [
@@ -12605,6 +12719,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-52",
       "Artículo 52. Procedimiento de registro simplificado par"
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title7",
+      "art-27",
+      "Artículo 27. Biblioteca."
     ]
   ],
   "bibliotecarios": [
@@ -14709,6 +14829,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos mínimos para la autorización."
     ]
   ],
   "biomedica": [
@@ -14825,6 +14957,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-3",
+      "Artículo 3. Justificación de las exposiciones médicas."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-9",
+      "Artículo 9. Protección radiológica de las personas que "
     ]
   ],
   "bilingue": [
@@ -15135,6 +15285,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-24",
       "Artículo 24. Programas de diversificación curricular."
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title2",
+      "art-3",
+      "Artículo 3. Permisos para investigación o conservación "
     ]
   ],
   "biopsicosocial": [
@@ -15313,6 +15469,42 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-6",
       "Artículo 6. Residuos y tratamientos no admisibles en un"
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencia general."
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "bianualmente": [
@@ -15831,6 +16023,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-8",
       "Artículo 8. Condiciones sobre ubicación y separación sa"
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos adicionales en comarcas o unidad"
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-10",
+      "Artículo 10. Requisitos adicionales en comarcas o unida"
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos mínimos para la autorización."
     ]
   ],
   "bifobico": [
@@ -16181,6 +16391,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-54",
       "Artículo 54. Aspectos financieros."
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "biosfera": [
@@ -17301,6 +17517,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title9",
       "art-24",
       "Artículo 24. Requisitos de las empresas CAP al impartir"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de los programas y actividades f"
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenidos y requisitos de las actividades "
     ]
   ],
   "bitacora": [
@@ -18305,6 +18533,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-20",
       "Artículo 20. Suministro directo de productos primarios."
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-8",
+      "Artículo 8. Condiciones de comercialización de los prod"
     ]
   ],
   "birf": [
@@ -18403,6 +18637,22 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-1-2",
       "Artículo 1. Vehículos subvencionables."
+    ]
+  ],
+  "bionomico": [
+    [
+      "BOE-A-2020-2837",
+      "title4",
+      "art-11",
+      "Artículo 11. Proyecto de extracción."
+    ]
+  ],
+  "biomedicas": [
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-6",
+      "Artículo 6. Optimización de las exposiciones médicas."
     ]
   ]
 };

@@ -933,6 +933,42 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-9",
       "Artículo 9. Costes del vertido de residuos."
+    ],
+    [
+      "BOE-A-2019-9513",
+      "title1",
+      "art-4",
+      "Artículo 4. Regulación del proceso de liberación de la "
+    ],
+    [
+      "BOE-A-2019-9513",
+      "title1",
+      "art-5",
+      "Artículo 5. Regulación del proceso de liberación de la "
+    ],
+    [
+      "BOE-A-2019-9513",
+      "title1",
+      "art-6",
+      "Artículo 6. Regulación del proceso de liberación de la "
+    ],
+    [
+      "BOE-A-2019-9513",
+      "title1",
+      "art-1-2",
+      "Artículo 1. Banda de frecuencias."
+    ],
+    [
+      "BOE-A-2019-9513",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Múltiples digitales."
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title3",
+      "art-10",
+      "Artículo 10. Declaración de obligación de servicio públ"
     ]
   ],
   "frente": [
@@ -2149,6 +2185,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-15",
       "Artículo 15. Condiciones de realización de los controle"
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title4",
+      "art-11",
+      "Artículo 11. Proyecto de extracción."
     ]
   ],
   "fresco": [
@@ -2289,6 +2331,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-29",
       "Artículo 29. Comercialización de moluscos gasterópodos "
+    ],
+    [
+      "BOE-A-2019-18611",
+      "title3",
+      "art-7",
+      "Artículo 7. Medidas en materia de Seguridad Social rela"
     ]
   ],
   "frondosas": [
@@ -5589,6 +5637,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del texto refundido de la Ley "
     ]
   ],
   "fraccionada": [
@@ -6505,6 +6565,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición del CAPECC."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title4",
+      "art-31",
+      "Artículo 31. Acceso a instalaciones y locales."
     ]
   ],
   "fronterizos": [
@@ -6729,6 +6795,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-18",
       "Artículo 18. Expedición de certificados de inscripción "
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title1",
+      "art-4",
+      "Artículo 4. Oficina Nacional de Coordinación de la Red "
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de los miembros y los socios d"
     ]
   ],
   "fraudulentas": [
@@ -8537,6 +8615,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-19",
       "Artículo 19. Período de conservación de los datos y des"
+    ],
+    [
+      "BOE-A-2019-4671",
+      "title4",
+      "art-8",
+      "Artículo 8. Cesión de los datos contenidos en la BDNS."
     ]
   ],
   "francesa": [
@@ -9055,6 +9139,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-8",
       "Artículo 8. Servicios extraordinarios."
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-2",
+      "Artículo 2. Ayudas destinadas a paliar daños personales"
     ]
   ],
   "frio": [
@@ -9611,6 +9701,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-68",
       "Artículo 68. Tratados y convenios internacionales."
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title3",
+      "art-7",
+      "Artículo 7. Controles oficiales."
     ]
   ],
   "franca": [
@@ -9835,6 +9931,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-5",
       "Artículo 5. Comité Ejecutivo."
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title3",
+      "art-7",
+      "Artículo 7. Controles oficiales."
     ]
   ],
   "frutos": [
@@ -11581,6 +11683,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-9736",
+      "title1",
+      "art-4",
+      "Artículo 4. Características."
+    ],
+    [
+      "BOE-A-2019-9736",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitud de las subvenciones, documentació"
+    ],
+    [
+      "BOE-A-2019-9736",
+      "title1",
+      "art-7",
+      "Artículo 7. Comisión de valoración."
+    ],
+    [
+      "BOE-A-2019-9736",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios de valoración de las solicitudes."
     ]
   ],
   "franqueados": [
@@ -12723,6 +12849,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-13",
       "Artículo 13. Consecuencias de la evaluación."
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title2",
+      "art-5",
+      "Artículo 5. Planes de acción sobre las vías de introduc"
     ]
   ],
   "fronterizo": [
@@ -13153,6 +13285,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-19",
       "Artículo 19. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del texto refundido de la Ley "
     ]
   ],
   "fronterizas": [
@@ -14185,6 +14323,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Determinación de la base imponible y del im"
+    ],
+    [
+      "BOE-A-2019-14635",
+      "title2",
+      "art-7",
+      "Artículo 7. Actualización extraordinaria de las entrega"
     ]
   ],
   "frustrado": [
@@ -14633,6 +14777,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-8",
       "Artículo 8. Prestación extraordinaria de cese de activi"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de los programas y actividades f"
     ]
   ],
   "franjas": [
@@ -15725,6 +15875,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-8",
       "Artículo 8. Obligación de declaración e ingreso y oblig"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de los programas y actividades f"
     ]
   ],
   "francisco": [
@@ -17637,6 +17793,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
       "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2020-3434",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-9-2012-de-14-de-novi",
+      "Artículo primero. Modificación de la Ley 9/2012, de 14 "
+    ],
+    [
+      "BOE-A-2020-909",
+      "title2",
+      "art-3",
+      "Artículo 3. Bases y coordinación de la planificación ge"
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title2",
+      "art-3",
+      "Artículo 3. Composición y funcionamiento del Consejo."
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title5",
+      "art-17",
+      "Artículo 17. Deber de colaboración."
     ]
   ],
   "frescas": [
@@ -18691,6 +18871,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-9",
       "Artículo 9. Defectos."
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-5",
+      "Artículo 5. Elaboración de pruebas de certificación."
     ]
   ],
   "friccion": [
@@ -19789,6 +19975,14 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-29",
       "Artículo 29. Condecoraciones."
+    ]
+  ],
+  "fragmentadoras": [
+    [
+      "BOE-A-2020-4667",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de instrumentación por instalaci"
     ]
   ]
 };

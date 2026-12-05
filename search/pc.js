@@ -287,6 +287,12 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "title5",
       "art-25",
       "Artículo 25. Comunicación de datos de pruebas diagnósti"
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pcm": [

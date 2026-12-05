@@ -10267,6 +10267,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
       "Artículo primero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title2",
+      "art-19",
+      "Artículo 19. Renuncia a la autorización."
     ]
   ],
   "certificado": [
@@ -14365,6 +14371,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de las explotaciones avícolas"
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones generales."
     ]
   ],
   "censo": [
@@ -17589,6 +17601,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-11",
       "Artículo 11. Justificación y pago."
+    ],
+    [
+      "BOE-A-2019-9736",
+      "title1",
+      "art-10",
+      "Artículo 10. Justificación y pago."
     ]
   ],
   "certificar": [
@@ -18275,6 +18293,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-10",
       "Artículo 10. Cofinanciación con fondos de la Unión Euro"
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales de evaluación de certi"
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-4",
+      "Artículo 4. Diseño de pruebas de certificación."
     ]
   ],
   "celebradas": [
@@ -30073,6 +30103,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-20",
       "Artículo 20. Medios de achique."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title5",
+      "art-20",
+      "Artículo 20. Presentación de documentación."
     ]
   ],
   "cesados": [
@@ -33693,6 +33729,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Creación de un Fondo de apoyo a la solvenci"
+    ],
+    [
+      "BOE-A-2019-5243",
+      "title2",
+      "art-7",
+      "Artículo 7. Cese del personal en el exterior."
+    ],
+    [
+      "BOE-A-2019-1368",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y adscripción."
     ]
   ],
   "cesante": [
@@ -35223,6 +35271,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación del Real Decreto-ley 11/2020, "
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
     ]
   ],
   "cede": [
@@ -36833,6 +36887,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-14",
       "Artículo 14. Procedimiento de admisión de residuos."
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-3",
+      "Artículo 3. Inspecciones preliminares."
     ]
   ],
   "certificada": [
@@ -41795,6 +41855,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-25",
       "Artículo 25. Medidas de recuperación del potencial prod"
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos adicionales en comarcas o unidad"
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-10",
+      "Artículo 10. Requisitos adicionales en comarcas o unida"
     ]
   ],
   "cerveza": [
@@ -42265,6 +42343,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-8",
       "Artículo 8. Objetivos de reutilización."
+    ],
+    [
+      "BOE-A-2020-3580",
+      "title1",
+      "art-3",
+      "Artículo 3. Ingresos tributarios previos a la cesión."
     ]
   ],
   "ceremonias": [
@@ -45013,6 +45097,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza, régimen jurídico, adscripción, "
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-16",
+      "Artículo 16. Régimen de contratación."
     ]
   ],
   "celebraran": [
@@ -45435,6 +45525,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-20",
       "Artículo 20. Contratos."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title6",
+      "art-22",
+      "Artículo 22. Sesiones públicas."
     ]
   ],
   "censal": [
@@ -46955,6 +47051,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-38",
       "Artículo 38. Colaboración del Registro Estatal de Asoci"
+    ],
+    [
+      "BOE-A-2019-4671",
+      "title4",
+      "art-8",
+      "Artículo 8. Cesión de los datos contenidos en la BDNS."
     ]
   ],
   "cesaren": [
@@ -47619,6 +47721,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-10",
       "Artículo 10. Plazos de validez, renovación, modificació"
+    ],
+    [
+      "BOE-A-2019-18614",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title4",
+      "art-11",
+      "Artículo 11. Reparación de ecosistemas dañados."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title4",
+      "art-37",
+      "Artículo 37. Acta de la inspección."
     ]
   ],
   "censales": [
@@ -49207,6 +49327,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-9",
       "Artículo 9. Definición de la situación de vulnerabilida"
+    ],
+    [
+      "BOE-A-2020-3434",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-1-2013-de-14-de-mayo",
+      "Artículo segundo. Modificación de la Ley 1/2013, de 14 "
     ]
   ],
   "ceso": [
@@ -50187,6 +50313,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-26",
       "Artículo 26. De las funciones de la Junta Directiva."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-5",
+      "Artículo 5. Categorización de espacios."
     ]
   ],
   "cercarlo": [
@@ -50457,6 +50589,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title11",
       "art-90",
       "Artículo 90. Funciones."
+    ],
+    [
+      "BOE-A-2020-3434",
+      "title2",
+      "articulo-cuarto-modificacion-de-la-ley-organica-3-1986-de-14",
+      "Artículo cuarto. Modificación de la Ley Orgánica 3/1986"
     ]
   ],
   "celestes": [
@@ -50837,6 +50975,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos adicionales en comarcas o unidad"
     ]
   ],
   "cerramiento": [
@@ -51327,6 +51471,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-9",
       "Artículo 9. Oposición al traslado."
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-3",
+      "Artículo 3. Limpieza y desinfección."
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-8",
+      "Artículo 8. Mataderos de bajo riesgo."
     ]
   ],
   "certificable": [
@@ -52411,6 +52567,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-28",
       "Artículo 28. Procedimiento de registro simplificado."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-4",
+      "Artículo 4. Comarcas o unidades veterinarias de riesgo "
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos adicionales en comarcas o unidad"
     ]
   ],
   "centra": [
@@ -53865,6 +54033,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-6",
       "Artículo 6. Cuadro Nacional de Atribución de Frecuencia"
+    ],
+    [
+      "BOE-A-2019-9513",
+      "title1",
+      "art-5-2",
+      "Artículo 5. Coordinación internacional."
     ]
   ],
   "ceramistas": [
@@ -54225,6 +54399,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
     ]
   ],
   "censadas": [
@@ -56893,6 +57073,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-23",
       "Artículo 23. Dirección General de Protocolo, Cancillerí"
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title5",
+      "art-19",
+      "Artículo 19. Aplicación de los fondos."
     ]
   ],
   "censuales": [
@@ -57771,6 +57957,28 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ]
+  ],
+  "centelleo": [
+    [
+      "BOE-A-2020-4667",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "cervus": [
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

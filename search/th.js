@@ -138,5 +138,19 @@ window.BOE_SEARCH_SHARDS["th"] = {
       "art-2",
       "Artículo 2. Otorgamiento de la garantía del Estado a la"
     ]
+  ],
+  "thomas": [
+    [
+      "BOE-A-2020-3580",
+      "title3",
+      "art-12",
+      "Artículo 12. Ampliación de la línea de financiación Tho"
+    ],
+    [
+      "BOE-A-2020-3580",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas de apoyo a la prolongación del per"
+    ]
   ]
 };

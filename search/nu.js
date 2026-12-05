@@ -7997,6 +7997,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
     ]
   ],
   "nulas": [
@@ -9129,6 +9135,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title12",
       "art-114",
       "Artículo 114. Actos nulos y anulables."
+    ],
+    [
+      "BOE-A-2020-909",
+      "title4",
+      "art-15",
+      "Artículo 15. Competencia del Ministerio de Hacienda en "
     ]
   ],
   "numerosa": [
@@ -9491,6 +9503,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-10",
       "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2019-10359",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
     ]
   ],
   "nuclear": [
@@ -11741,6 +11765,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-10",
       "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2019-10359",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos."
+    ],
+    [
+      "BOE-A-2019-10359",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2019-3481",
+      "title1",
+      "art-2",
+      "Artículo 2. Prestaciones familiares de la Seguridad Soc"
     ]
   ],
   "nucleo": [
@@ -12403,6 +12445,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos y obligaciones de sanidad animal"
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-7",
+      "Artículo 7. Justificación de las operaciones de limpiez"
     ]
   ],
   "numerados": [
@@ -17441,6 +17501,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-5",
       "Artículo 5. Grupos y tipos de productos fertilizantes."
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos y temáticas de las actividades fo"
     ]
   ],
   "nutrientes": [
@@ -17897,6 +17963,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-14",
       "Artículo 14. Previsiones de género y edad."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title4",
+      "art-11",
+      "Artículo 11. Junta General."
     ]
   ],
   "numerarse": [
@@ -18129,6 +18201,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-23",
       "Artículo 23. Modificación de los Estatutos."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title3",
+      "art-7",
+      "Artículo 7. Académicos Correspondientes (exmiembros)."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title4",
+      "art-12",
+      "Artículo 12. Junta de Gobierno."
     ]
   ],
   "numeran": [

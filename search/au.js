@@ -23367,6 +23367,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-8",
       "Artículo 8. Contribuyentes."
+    ],
+    [
+      "BOE-A-2020-3580",
+      "title3",
+      "art-12",
+      "Artículo 12. Ampliación de la línea de financiación Tho"
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones de seguridad y habitabilidad pa"
     ]
   ],
   "auditoria": [
@@ -31285,6 +31297,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-17",
       "Artículo 17. Derecho a la intimidad y a la protección d"
+    ],
+    [
+      "BOE-A-2019-18614",
+      "title4",
+      "art-9",
+      "Artículo 9. Contenido del Inventario."
     ]
   ],
   "audiovisual": [
@@ -32555,6 +32573,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-18",
       "Artículo 18. Infracciones."
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-6",
+      "Artículo 6. Presentación de solicitudes y documentación"
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-9",
+      "Artículo 9. Solicitudes y documentación."
     ]
   ],
   "aulas": [
@@ -32785,6 +32815,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-12",
       "Artículo 12. Criterio y directrices sobre los recursos "
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "audiovisuales": [
@@ -33851,6 +33887,66 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-24",
       "Artículo 24. Formación en el trabajo acorde a las neces"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de los programas y actividades f"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-14",
+      "Artículo 14. Obligaciones de las entidades beneficiaria"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-16",
+      "Artículo 16. Justificación de los gastos, cuantía de la"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-19",
+      "Artículo 19. Seguimiento y control."
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y actividades subvencionables."
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenidos y requisitos de las actividades "
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-13",
+      "Artículo 13. Obligaciones de las entidades beneficiaria"
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-17",
+      "Artículo 17. Seguimiento y evaluación."
+    ],
+    [
+      "BOE-A-2019-3307",
+      "title1",
+      "articulo-unico-medidas-de-mejora-de-la-docencia",
+      "Artículo único. Medidas de mejora de la docencia."
     ]
   ],
   "automaticas": [
@@ -35371,6 +35467,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title11",
       "art-54",
       "Artículo 54. De la Junta Directiva."
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
     ]
   ],
   "automatizados": [
@@ -38877,6 +38979,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-44",
       "Artículo 44. Gestión de las ayudas."
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title2",
+      "art-17",
+      "Artículo 17. Autorización de operaciones de modificació"
     ]
   ],
   "autoricen": [
@@ -39713,6 +39821,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-18",
       "Artículo 18. Expedición de certificados de inscripción "
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-10",
+      "Artículo 10. Requisitos adicionales en comarcas o unida"
     ]
   ],
   "autorice": [
@@ -45799,6 +45913,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-25",
       "Artículo 25. Actuaciones en las campañas específicas de"
+    ],
+    [
+      "BOE-A-2020-4263",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones para el reconocimiento como aso"
     ]
   ],
   "automoviles": [
@@ -51381,6 +51501,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-8",
       "Artículo 8. Obligación de declaración e ingreso y oblig"
+    ],
+    [
+      "BOE-A-2020-3580",
+      "title4",
+      "art-14",
+      "Artículo 14. Aplazamiento de deudas tributarias."
+    ],
+    [
+      "BOE-A-2019-4671",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento para el suministro de informa"
     ]
   ],
   "autoturismos": [
@@ -51685,6 +51817,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
       "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-14-bis",
+      "Artículo 14 bis. Gastos subvencionables."
     ]
   ],
   "autorizarla": [
@@ -52475,6 +52613,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-17",
       "Artículo 17. Dispositivos móviles."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-10",
+      "Artículo 10. Requisitos adicionales en comarcas o unida"
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-4",
+      "Artículo 4. Ayudas a explotaciones agrícolas y ganadera"
+    ],
+    [
+      "BOE-A-2019-7782",
+      "title2",
+      "art-6",
+      "Artículo 6. El complemento de productividad."
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title3",
+      "art-7",
+      "Artículo 7. Controles oficiales."
     ]
   ],
   "autorizo": [
@@ -53373,6 +53535,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title11",
       "art-104",
       "Artículo 104. Funciones."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title4",
+      "art-14",
+      "Artículo 14. Secretario."
     ]
   ],
   "auditiva": [
@@ -54419,6 +54587,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-12",
       "Artículo 12. Órgano de apoyo al Consejo."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title4",
+      "art-13",
+      "Artículo 13. Presidente y Vicepresidente."
     ]
   ],
   "autoadministre": [
@@ -55141,6 +55315,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-3580",
+      "title3",
+      "art-12",
+      "Artículo 12. Ampliación de la línea de financiación Tho"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title1",
+      "art-2",
+      "Artículo 2. Autorización de los costes de personal de l"
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "auditada": [
@@ -55817,6 +56009,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-6",
       "Artículo 6. Subcontratación."
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-18",
+      "Artículo 18. Subcontratación de actividades."
     ]
   ],
   "autoliquidaran": [
@@ -56111,6 +56309,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-25",
       "Artículo 25. Cumplimiento del principio de «no causar d"
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title3",
+      "art-29",
+      "Artículo 29. Obligaciones en materia de solvencia."
     ]
   ],
   "autosuficiencia": [
@@ -56963,6 +57167,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "articulo-noveno-modificacion-de-la-ley-9-2014-de-9-de-mayo-g",
       "Artículo noveno. Modificación de la Ley 9/2014, de 9 de"
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title4",
+      "art-14",
+      "Artículo 14. Resolución."
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-15",
+      "Artículo 15. Anticipos de pago."
     ]
   ],
   "autocartera": [
@@ -57669,6 +57885,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
       "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-8",
+      "Artículo 8. Mataderos de bajo riesgo."
     ]
   ],
   "automaticidad": [
@@ -58205,6 +58427,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title10",
       "art-35",
       "Artículo 35. Baja o suspensión de exportadores, parcela"
+    ],
+    [
+      "BOE-A-2020-3434",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-84-2015-de-13",
+      "Artículo tercero. Modificación del Real Decreto 84/2015"
     ]
   ],
   "autoconsumidos": [
@@ -58875,6 +59103,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-septimo-modificacion-de-la-ley-15-2015-de-2-de-juli",
       "Artículo séptimo. Modificación de la Ley 15/2015, de 2 "
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title3",
+      "art-6",
+      "Artículo 6. Académicos de Número."
     ]
   ],
   "autoproductores": [
@@ -59975,6 +60209,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-11",
       "Artículo 11. Contenido de la información previa."
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones ante accidentes o emergencias r"
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title4",
+      "art-14",
+      "Artículo 14. Información y formación de los trabajadore"
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title4",
+      "art-15",
+      "Artículo 15. Respuesta ante emergencias radiológicas."
     ]
   ],
   "autoestima": [
@@ -62763,6 +63015,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-5",
       "Artículo 5. Aprobación de las unidades de conservación "
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title2",
+      "art-7",
+      "Artículo 7. Transición energética."
     ]
   ],
   "auricular": [
@@ -63811,6 +64069,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-48",
       "Artículo 48. La Presidencia de la Agencia Española de P"
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "autenticamente": [
@@ -65563,6 +65827,22 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-4",
       "Artículo 4. El Jefe de Estado Mayor de la Defensa."
+    ]
+  ],
+  "autodesinfectantes": [
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-7-bis",
+      "Artículo 7 bis. Vehículos autodesinfectantes."
+    ]
+  ],
+  "autoconsumen": [
+    [
+      "BOE-A-2019-4357",
+      "title3",
+      "art-8",
+      "Artículo 8. Información a suministrar."
     ]
   ]
 };

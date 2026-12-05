@@ -2033,6 +2033,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-12",
       "Artículo 12. Material náutico."
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title3",
+      "art-16",
+      "Artículo 16. Sector náutico."
     ]
   ],
   "nacional": [
@@ -5243,6 +5255,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title5",
+      "art-16",
+      "Artículo 16. Expediente previo."
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "naviera": [
@@ -6987,6 +7011,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-20-bis",
       "Artículo 20 bis. Vigilancia a bordo de buques."
+    ],
+    [
+      "BOE-A-2019-4248",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de consignatario de buques."
+    ],
+    [
+      "BOE-A-2019-4248",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligación de consignación para los buques "
     ]
   ],
   "nacionalidad": [
@@ -8579,6 +8615,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-2147",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "navieros": [
@@ -8683,6 +8731,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-9",
       "Artículo 9. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2019-4248",
+      "title2",
+      "art-8",
+      "Artículo 8. Registro de Consignatarios."
     ]
   ],
   "nacida": [
@@ -8801,6 +8855,84 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-5",
       "Artículo 5. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title2",
+      "art-3",
+      "Artículo 3. Aeronaves de Estado."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title3",
+      "art-5",
+      "Artículo 5. Competencia."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title3",
+      "art-6",
+      "Artículo 6. Solicitudes."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title4",
+      "art-9",
+      "Artículo 9. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title5",
+      "art-16",
+      "Artículo 16. Expediente previo."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title5",
+      "art-17",
+      "Artículo 17. Adjudicación de la extracción mediante con"
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title7",
+      "art-31",
+      "Artículo 31. Deber de respeto."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title7",
+      "art-32",
+      "Artículo 32. Protección."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title7",
+      "art-33",
+      "Artículo 33. Remoción de buques de Estado naufragados o"
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title7",
+      "art-34",
+      "Artículo 34. Exploración, rastreo y localización."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title7",
+      "art-35",
+      "Artículo 35. Extracción."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title7",
+      "art-36",
+      "Artículo 36. Buques y embarcaciones de Estado que forme"
     ]
   ],
   "naufragado": [
@@ -8931,6 +9063,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-8",
       "Artículo 8. Equipo investigador."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title4",
+      "art-14",
+      "Artículo 14. Resolución."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title5",
+      "art-16",
+      "Artículo 16. Expediente previo."
     ]
   ],
   "navegable": [
@@ -11409,6 +11553,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-5",
       "Artículo 5. Evaluación de planes, programas y proyectos"
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title4",
+      "art-11",
+      "Artículo 11. Proyecto de extracción."
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-11",
+      "Artículo 11. Actuaciones de restauración forestal y med"
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-13",
+      "Artículo 13. Actuaciones en el dominio público marítimo"
     ]
   ],
   "nacera": [
@@ -12352,6 +12514,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
     ],
     [
       "BOE-A-2021-1529",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2019-3244",
       "title1",
       "art-2",
       "Artículo 2. Modificación del texto refundido de la Ley "
@@ -16923,6 +17091,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-187",
       "Artículo 187."
+    ],
+    [
+      "BOE-A-2019-3481",
+      "title1",
+      "art-1",
+      "Artículo 1. Subsidio por desempleo de mayores de 52 año"
     ]
   ],
   "nave": [
@@ -17153,6 +17327,42 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-3",
+      "Artículo 3. Inspecciones preliminares."
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-4",
+      "Artículo 4. Exenciones a la obligación de la inspección"
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-5",
+      "Artículo 5. Inspecciones periódicas."
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-7",
+      "Artículo 7. Rectificación de deficiencias, prohibición "
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-8",
+      "Artículo 8. Derecho a recurrir."
     ]
   ],
   "nacidos": [
@@ -19197,6 +19407,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-13",
       "Artículo 13. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "nazantini": [
@@ -19533,6 +19755,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-16",
       "Artículo 16. Recarga de botellas mediante compresores p"
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "naturalizado": [
@@ -20523,6 +20769,14 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones de bienestar de las aves de cor"
+    ]
+  ],
+  "naranjo": [
+    [
+      "BOE-A-2019-9736",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ]
 };

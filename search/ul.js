@@ -5249,6 +5249,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-5-2",
       "Artículo 5. Documentación a presentar."
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-10",
+      "Artículo 10. Análisis del proceso evaluativo y aseguram"
     ]
   ],
   "ultimaran": [
@@ -5457,6 +5463,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title5",
       "art-33",
       "Artículo 33. Tratamiento de los datos."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title3",
+      "art-15",
+      "Artículo 15. Inscripción en el Registro."
     ]
   ],
   "ultimacion": [
@@ -6285,6 +6297,24 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title1",
+      "art-1",
+      "Artículo 1. Aprobación de la lista de especies exóticas"
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title2",
+      "art-2",
+      "Artículo 2. Restricciones sobre las especies exóticas i"
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title3",
+      "art-7",
+      "Artículo 7. Controles oficiales."
     ]
   ],
   "ultrarrapida": [

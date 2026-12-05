@@ -2449,6 +2449,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones del Comité Polar Español."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title4",
+      "art-20",
+      "Artículo 20. Arreglos logísticos."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title4",
+      "art-30",
+      "Artículo 30. Inicio de la inspección."
     ]
   ],
   "localizada": [
@@ -6685,6 +6697,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-3",
       "Artículo 3. Identificación de los colegiados y las cole"
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de los miembros y los socios d"
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-13",
+      "Artículo 13. Obligaciones de las entidades beneficiaria"
     ]
   ],
   "localizara": [
@@ -6827,6 +6851,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-12",
       "Artículo 12. Gestión de seguridad por los operadores 5G"
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-5",
+      "Artículo 5. Elaboración de pruebas de certificación."
     ]
   ],
   "logicos": [
@@ -9251,6 +9281,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-20",
       "Artículo 20. El Apoyo a la Fuerza."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title4",
+      "art-22",
+      "Artículo 22. Funciones del grupo nacional de acompañami"
     ]
   ],
   "localizarse": [
@@ -9363,6 +9399,60 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-4263",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-4263",
+      "title1",
+      "art-2",
+      "Artículo 2. Condiciones para el reconocimiento como lon"
+    ],
+    [
+      "BOE-A-2020-4263",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones para el reconocimiento como aso"
+    ],
+    [
+      "BOE-A-2020-4263",
+      "title1",
+      "art-4",
+      "Artículo 4. Solicitud de reconocimiento como lonja de r"
+    ],
+    [
+      "BOE-A-2020-4263",
+      "title1",
+      "art-5",
+      "Artículo 5. Resolución de reconocimiento."
+    ],
+    [
+      "BOE-A-2020-4263",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligaciones de las lonjas de referencia y "
+    ],
+    [
+      "BOE-A-2020-4263",
+      "title1",
+      "art-7",
+      "Artículo 7. Registro nacional de lonjas de referencia y"
+    ],
+    [
+      "BOE-A-2020-4263",
+      "title1",
+      "art-8",
+      "Artículo 8. Suspensión, modificación y baja en el Regis"
+    ],
+    [
+      "BOE-A-2020-4263",
+      "title1",
+      "art-9",
+      "Artículo 9. Beneficios derivados del reconocimiento."
     ]
   ],
   "localizados": [
@@ -9905,6 +9995,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-26",
       "Artículo 26. Decisión en relación con el conflicto de j"
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y actividades subvencionables."
     ]
   ],
   "logisticas": [
@@ -11415,6 +11511,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title7",
+      "art-32",
+      "Artículo 32. Protección."
     ]
   ],
   "lograre": [
@@ -12899,6 +13001,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-4",
+      "Artículo 4. Diseño de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-5",
+      "Artículo 5. Elaboración de pruebas de certificación."
     ]
   ],
   "logrados": [
@@ -13085,6 +13199,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-2837",
+      "title7",
+      "art-34",
+      "Artículo 34. Exploración, rastreo y localización."
     ]
   ],
   "losas": [
@@ -13357,6 +13477,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de ayudas a Entidades locales en si"
     ]
   ],
   "logran": [
@@ -13865,6 +13991,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-21",
       "Artículo 21. Publicidad."
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-9",
+      "Artículo 9. Financiación, cuantía de las ayudas, criter"
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-14",
+      "Artículo 14. Obligaciones de las entidades beneficiaria"
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones de complementariedad y compatib"
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-11",
+      "Artículo 11. Ordenación, instrucción y resolución del p"
     ]
   ],
   "logos": [
@@ -13995,6 +14145,48 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-28",
       "Artículo 28. Requisitos para optar a la ayuda."
+    ],
+    [
+      "BOE-A-2020-4263",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-4263",
+      "title1",
+      "art-2",
+      "Artículo 2. Condiciones para el reconocimiento como lon"
+    ],
+    [
+      "BOE-A-2020-4263",
+      "title1",
+      "art-4",
+      "Artículo 4. Solicitud de reconocimiento como lonja de r"
+    ],
+    [
+      "BOE-A-2020-4263",
+      "title1",
+      "art-5",
+      "Artículo 5. Resolución de reconocimiento."
+    ],
+    [
+      "BOE-A-2020-4263",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligaciones de las lonjas de referencia y "
+    ],
+    [
+      "BOE-A-2020-4263",
+      "title1",
+      "art-8",
+      "Artículo 8. Suspensión, modificación y baja en el Regis"
+    ],
+    [
+      "BOE-A-2020-4263",
+      "title1",
+      "art-9",
+      "Artículo 9. Beneficios derivados del reconocimiento."
     ]
   ],
   "logrono": [
@@ -14283,6 +14475,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-14482",
+      "title1",
+      "art-5",
+      "Artículo 5. Representación por otro Estado miembro."
     ]
   ],
   "locomotores": [
@@ -15749,6 +15947,14 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-10",
       "Artículo 10. Inversiones elegibles."
+    ]
+  ],
+  "lograrla": [
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-18",
+      "Artículo 18. Subcontratación de actividades."
     ]
   ]
 };

@@ -2749,6 +2749,96 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "art-22",
       "Artículo 22. Información y asesoramiento sobre ofertas "
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de los miembros y los socios de "
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title1",
+      "art-3",
+      "Artículo 3. Autorización de miembros o de socios de EUR"
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title1",
+      "art-4",
+      "Artículo 4. Oficina Nacional de Coordinación de la Red "
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title1",
+      "art-5",
+      "Artículo 5. Los Servicios Públicos de Empleo como miemb"
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title2",
+      "art-6",
+      "Artículo 6. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title2",
+      "art-7",
+      "Artículo 7. Gratuidad de la prestación de servicios EUR"
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de los miembros y los socios d"
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title2",
+      "art-9",
+      "Artículo 9. Espacio EURES de los miembros y socios de E"
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title2",
+      "art-10",
+      "Artículo 10. Seguimiento y análisis."
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title3",
+      "art-11",
+      "Artículo 11. Iniciación del procedimiento de autorizaci"
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title3",
+      "art-13",
+      "Artículo 13. Requisitos."
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title3",
+      "art-14",
+      "Artículo 14. Terminación del procedimiento."
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title3",
+      "art-15",
+      "Artículo 15. Vigencia de la autorización."
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title3",
+      "art-17",
+      "Artículo 17. Revocación de la autorización."
     ]
   ],
   "europeos": [
@@ -6001,6 +6091,24 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-6",
       "Artículo 6. Contenido y ámbitos formativos de los módul"
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title1",
+      "art-4",
+      "Artículo 4. Oficina Nacional de Coordinación de la Red "
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title8",
+      "art-32",
+      "Artículo 32. Relaciones científicas y culturales."
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-4",
+      "Artículo 4. Diseño de pruebas de certificación."
     ]
   ],
   "euromediterranea": [
@@ -6815,6 +6923,18 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-7",
       "Artículo 7. Secretaría General de Telecomunicaciones, I"
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title1",
+      "art-4",
+      "Artículo 4. Oficina Nacional de Coordinación de la Red "
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title8",
+      "art-32",
+      "Artículo 32. Relaciones científicas y culturales."
     ]
   ],
   "eus": [

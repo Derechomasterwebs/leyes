@@ -3553,6 +3553,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title11",
       "art-90",
       "Artículo 90. Funciones."
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title2",
+      "art-7",
+      "Artículo 7. Comité Técnico de Estabilidad Financiera."
     ]
   ],
   "ejercera": [
@@ -25383,6 +25389,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-1-2",
       "Artículo 1. Vehículos subvencionables."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-5",
+      "Artículo 5. Elaboración de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2019-317",
+      "title1",
+      "art-7",
+      "Artículo 7. Evaluación y calificación de pruebas de cer"
     ]
   ],
   "ejemplares": [
@@ -26557,6 +26581,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-3",
       "Artículo 3. Presentación e ingreso de las autoliquidaci"
+    ],
+    [
+      "BOE-A-2019-4671",
+      "title5",
+      "art-9",
+      "Artículo 9. Administración y custodia de la BDNS."
     ]
   ],
   "ejecutoriedad": [
@@ -27511,6 +27541,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-39",
       "Artículo 39. El Abogado y Abogada de Empresa."
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title3",
+      "art-9",
+      "Artículo 9. Erradicación rápida en una fase inicial de "
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title4",
+      "art-10",
+      "Artículo 10. Medidas de gestión."
     ]
   ],
   "ejecuten": [
@@ -28353,6 +28395,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-2",
       "Artículo 2. Creación de un Fondo de apoyo a la solvenci"
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-9",
+      "Artículo 9. Régimen de ayudas a Entidades locales para "
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-14",
+      "Artículo 14. Daños en las demás infraestructuras públic"
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title4",
+      "art-31",
+      "Artículo 31. Acceso a instalaciones y locales."
     ]
   ],
   "ejecutado": [
@@ -30597,6 +30657,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-23",
       "Artículo 23. Liberación de garantías."
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title4",
+      "art-17",
+      "Artículo 17. Factor de Insularidad."
     ]
   ],
   "ejecutarla": [
@@ -31295,6 +31361,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-42",
       "Artículo 42. Facultad investigadora de los Fiscales eur"
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-10",
+      "Artículo 10. Inversiones realizadas para reparar los da"
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title4",
+      "art-11",
+      "Artículo 11. Reparación de ecosistemas dañados."
     ]
   ],
   "ejecutarlas": [
@@ -32623,6 +32701,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-4",
       "Artículo 4. Ejecución de los fondos."
+    ],
+    [
+      "BOE-A-2020-3580",
+      "title4",
+      "art-15",
+      "Artículo 15. Solicitud de aplazamiento extraordinario d"
     ]
   ],
   "ejercitadas": [
@@ -35191,6 +35275,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-6",
       "Artículo 6. Derecho de defensa y de asistencia por los "
+    ],
+    [
+      "BOE-A-2019-4671",
+      "title5",
+      "art-9",
+      "Artículo 9. Administración y custodia de la BDNS."
     ]
   ],
   "ejecutoriados": [
@@ -36697,6 +36787,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-4",
       "Artículo 4. Objetivo y fines."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title4",
+      "art-14",
+      "Artículo 14. Secretario."
     ]
   ],
   "ejecutores": [
@@ -39045,6 +39141,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title11",
       "art-156-bis",
       "Artículo 156 bis."
+    ],
+    [
+      "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ejerciese": [

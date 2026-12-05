@@ -247,6 +247,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-64",
       "Artículo 64. Nulidad de los contratos y negocios jurídi"
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title3",
+      "art-14",
+      "Artículo 14. Terminación del procedimiento."
     ]
   ],
   "vulnerar": [
@@ -4469,6 +4475,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-29",
       "Artículo 29. Planes de contingencia ante COVID-19."
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title2",
+      "art-3",
+      "Artículo 3. Permisos para investigación o conservación "
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title3",
+      "art-9",
+      "Artículo 9. Bonificación del transporte aéreo y marítim"
     ]
   ],
   "vulnerabilidad": [
@@ -5755,6 +5773,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 20/2007, de 11 de ju"
     ]
   ],
   "vuelen": [
@@ -6281,6 +6305,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-5",
       "Artículo 5. Derecho a percepción del bono social por pa"
+    ],
+    [
+      "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "vui": [
@@ -6571,6 +6601,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-11",
       "Artículo 11. Plataforma Nacional de Notificación y Segu"
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title2",
+      "art-4",
+      "Artículo 4. Planificación energética."
     ]
   ],
   "vuelven": [
@@ -6591,6 +6627,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-3",
+      "Artículo 3. Limpieza y desinfección."
     ]
   ],
   "vulneraren": [

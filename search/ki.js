@@ -97,6 +97,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title9",
       "art-92",
       "Artículo 92."
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title3",
+      "art-8",
+      "Artículo 8. Información a suministrar."
     ]
   ],
   "kilogramos": [
@@ -1231,6 +1237,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title2",
       "art-6",
       "Artículo 6. Solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-11",
+      "Artículo 11. Requisitos sanitarios para el traslado de "
     ]
   ],
   "kilogramo": [
@@ -1719,6 +1731,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos mínimos para la autorización."
     ]
   ],
   "kilotoneladas": [
@@ -1809,6 +1827,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title3",
       "art-16",
       "Artículo 16. Actuaciones."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "kindelan": [

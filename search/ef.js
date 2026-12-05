@@ -22405,6 +22405,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-84",
       "Artículo 84. Ejercicios de tiro."
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-9",
+      "Artículo 9. Financiación, cuantía de las ayudas, criter"
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-4",
+      "Artículo 4. Cuantía de las ayudas y criterios de distri"
     ]
   ],
   "efectuarla": [
@@ -22749,6 +22761,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-9",
       "Artículo 9. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2019-9736",
+      "title1",
+      "art-9",
+      "Artículo 9. Resolución."
     ]
   ],
   "eficazmente": [
@@ -23087,6 +23105,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-2",
       "Artículo 2. Sistema de notificación de sucesos de la av"
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title4",
+      "art-29",
+      "Artículo 29. Procedimiento de inspección."
     ]
   ],
   "eficientes": [
@@ -23629,6 +23659,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-14",
       "Artículo 14. Tipo de proyectos."
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title3",
+      "art-7",
+      "Artículo 7. Controles oficiales."
     ]
   ],
   "efectuando": [
@@ -24315,6 +24351,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-del-impuesto-so",
       "Artículo primero. Modificación del Reglamento del Impue"
+    ],
+    [
+      "BOE-A-2020-4263",
+      "title1",
+      "art-8",
+      "Artículo 8. Suspensión, modificación y baja en el Regis"
     ]
   ],
   "efluente": [
@@ -24707,6 +24749,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones relativas al régimen de los co"
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title2",
+      "art-5",
+      "Artículo 5. Reserva de denominación."
     ]
   ],
   "efcal": [

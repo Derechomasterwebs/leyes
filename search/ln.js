@@ -119,6 +119,12 @@ window.BOE_SEARCH_SHARDS["ln"] = {
       "title4",
       "art-30",
       "Artículo 30. Registro Estatal de LNR."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "lndustrial": [

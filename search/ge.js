@@ -5899,6 +5899,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-41",
       "Artículo 41. Régimen de concesión, financiación y cuant"
+    ],
+    [
+      "BOE-A-2019-4671",
+      "title3",
+      "art-6",
+      "Artículo 6. Tramitación de la convocatoria."
+    ],
+    [
+      "BOE-A-2019-1368",
+      "title1",
+      "art-5",
+      "Artículo 5. Comité Técnico y Grupos de Trabajo."
+    ],
+    [
+      "BOE-A-2019-1368",
+      "title1",
+      "art-6",
+      "Artículo 6. Colaboración con terceros."
     ]
   ],
   "gestores": [
@@ -9249,6 +9267,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-23",
       "Artículo 23. De las campañas específicas de exportación"
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title2",
+      "art-3",
+      "Artículo 3. Permisos para investigación o conservación "
     ]
   ],
   "genere": [
@@ -10273,6 +10297,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-32",
       "Artículo 32. Otras condiciones especiales de entrega de"
+    ],
+    [
+      "BOE-A-2020-909",
+      "title4",
+      "art-16",
+      "Artículo 16. Retribuciones de los cargos directivos y r"
     ]
   ],
   "geograficos": [
@@ -10737,6 +10767,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-13",
       "Artículo 13. Recursos económicos."
+    ],
+    [
+      "BOE-A-2020-909",
+      "title4",
+      "art-16",
+      "Artículo 16. Retribuciones de los cargos directivos y r"
     ]
   ],
   "generar": [
@@ -21137,6 +21173,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Creación de un Fondo de apoyo a la solvenci"
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title2",
+      "art-8",
+      "Artículo 8. Agentes de los establecimientos financieros"
     ]
   ],
   "generan": [
@@ -23525,6 +23567,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos de bienestar animal de las explo"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-5",
+      "Artículo 5. Protección especial durante el embarazo y l"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-7",
+      "Artículo 7. Protección radiológica de las personas cuid"
     ]
   ],
   "generalizada": [
@@ -23641,6 +23695,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-3",
+      "Artículo 3. Justificación de las exposiciones médicas."
     ]
   ],
   "generalizado": [
@@ -29509,6 +29569,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title11",
       "art-91",
       "Artículo 91. Página web y ventanilla única."
+    ],
+    [
+      "BOE-A-2020-3580",
+      "title3",
+      "art-12",
+      "Artículo 12. Ampliación de la línea de financiación Tho"
+    ],
+    [
+      "BOE-A-2019-4248",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de consignatario de buques."
+    ],
+    [
+      "BOE-A-2019-4248",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligación de consignación para los buques "
     ]
   ],
   "generica": [
@@ -31959,6 +32037,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-14",
       "Artículo 14. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2019-16635",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "geotecnico": [
@@ -36379,6 +36463,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2019-16637",
+      "title1",
+      "art-7-bis",
+      "Artículo 7 bis. Vehículos autodesinfectantes."
     ]
   ],
   "gestionando": [
@@ -36635,6 +36725,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-2",
       "Artículo 2. De la obligación de asegurarse."
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-3",
+      "Artículo 3. Justificación de las exposiciones médicas."
     ]
   ],
   "geoportal": [
@@ -43147,6 +43243,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-7",
       "Artículo 7. Fase 1. Distribución de los múltiples digit"
+    ],
+    [
+      "BOE-A-2019-9513",
+      "title1",
+      "art-5",
+      "Artículo 5. Regulación del proceso de liberación de la "
     ]
   ],
   "geomorfologico": [

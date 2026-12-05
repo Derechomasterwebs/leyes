@@ -135,6 +135,12 @@ window.BOE_SEARCH_SHARDS["41"] = {
       "title1",
       "art-12",
       "Artículo 12. Financiación."
+    ],
+    [
+      "BOE-A-2019-9736",
+      "title1",
+      "art-11",
+      "Artículo 11. Financiación."
     ]
   ],
   "415b": [

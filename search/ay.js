@@ -3195,6 +3195,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2019-4674",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de los miembros y los socios d"
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title4",
+      "art-11",
+      "Artículo 11. Reparación de ecosistemas dañados."
     ]
   ],
   "ayuntamiento": [
@@ -4351,6 +4363,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title5",
       "art-18",
       "Artículo 18. Personal destinado en los institutos."
+    ],
+    [
+      "BOE-A-2020-909",
+      "title3",
+      "art-11",
+      "Artículo 11. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title4",
+      "art-25",
+      "Artículo 25. Equipo de inspección nacional."
     ]
   ],
   "ayudarse": [
@@ -4509,6 +4533,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-8",
       "Artículo 8. Áreas."
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title4",
+      "art-11",
+      "Artículo 11. Reparación de ecosistemas dañados."
     ]
   ],
   "ayude": [

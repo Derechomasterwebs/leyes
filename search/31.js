@@ -47,6 +47,12 @@ window.BOE_SEARCH_SHARDS["31"] = {
       "title3",
       "art-47",
       "Artículo 47. Donaciones para apoyo frente al COVID-19."
+    ],
+    [
+      "BOE-A-2020-3580",
+      "title1",
+      "art-1",
+      "Artículo 1. Concesión de un crédito extraordinario en e"
     ]
   ]
 };

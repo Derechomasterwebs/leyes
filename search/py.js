@@ -457,6 +457,18 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title2",
       "art-3-2",
       "Artículo 3. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2020-2613",
+      "title3",
+      "art-29",
+      "Artículo 29. Obligaciones en materia de solvencia."
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "pymes": [
@@ -837,6 +849,12 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title2",
       "art-20",
       "Artículo 20. Régimen de financiación."
+    ],
+    [
+      "BOE-A-2019-1368",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones de la Comisión."
     ]
   ],
   "pygmaeus": [

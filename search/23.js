@@ -177,6 +177,12 @@ window.BOE_SEARCH_SHARDS["23"] = {
       "title1",
       "art-1",
       "Artículo 1. Concesión de un suplemento de crédito en el"
+    ],
+    [
+      "BOE-A-2020-3580",
+      "title2",
+      "art-9",
+      "Artículo 9. Concesión de un suplemento de crédito en el"
     ]
   ]
 };

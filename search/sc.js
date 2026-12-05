@@ -417,6 +417,12 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title1",
       "art-8",
       "Artículo 8. Procedimiento de inclusión, alteración y ex"
+    ],
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-13",
+      "Artículo 13. Formación en protección radiológica."
     ]
   ],
   "scb": [
@@ -425,6 +431,12 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title4",
       "art-88",
       "Artículo 88. Servicios sociales y programas para person"
+    ],
+    [
+      "BOE-A-2020-3580",
+      "title2",
+      "art-9",
+      "Artículo 9. Concesión de un suplemento de crédito en el"
     ]
   ],
   "screening": [
@@ -481,6 +493,24 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones generales."
     ]
   ],
   "scrapie": [

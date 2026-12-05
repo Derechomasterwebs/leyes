@@ -769,6 +769,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-8",
       "Artículo 8. Prestación extraordinaria de cese de activi"
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de acceso al ejercicio de la act"
     ]
   ],
   "flotante": [
@@ -1365,6 +1371,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-19",
       "Artículo 19. Financiación de las ayudas."
+    ],
+    [
+      "BOE-A-2019-5816",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones de seguridad y habitabilidad pa"
     ]
   ],
   "flujos": [
@@ -2183,6 +2195,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-9",
       "Artículo 9. Obligaciones en el ámbito de la responsabil"
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title3",
+      "art-14",
+      "Artículo 14. Gestión de puertos y aeropuertos."
     ]
   ],
   "flexibilizar": [
@@ -2931,6 +2949,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-19",
       "Artículo 19. La Fuerza."
+    ],
+    [
+      "BOE-A-2019-6351",
+      "title1",
+      "art-4",
+      "Artículo 4. Entrega de derechos de emisión."
+    ],
+    [
+      "BOE-A-2019-3481",
+      "title3",
+      "art-10",
+      "Artículo 10. Registro de jornada."
     ]
   ],
   "flexible": [
@@ -3437,6 +3467,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-13",
       "Artículo 13. Derecho al horario flexible en los término"
+    ],
+    [
+      "BOE-A-2019-3244",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del texto refundido de la Ley "
     ]
   ],
   "flora": [
@@ -3955,6 +3991,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-13",
       "Artículo 13. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title3",
+      "art-6",
+      "Artículo 6. Sistema de vigilancia de las especies exóti"
+    ],
+    [
+      "BOE-A-2019-4675",
+      "title3",
+      "art-7",
+      "Artículo 7. Controles oficiales."
     ]
   ],
   "flagrante": [
@@ -5595,6 +5643,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-22",
       "Artículo 22. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "fletamento": [
@@ -6081,6 +6135,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title14",
       "articulo-ciento-veintiseis",
       "Artículo ciento veintiséis."
+    ],
+    [
+      "BOE-A-2019-2550",
+      "title3",
+      "art-11",
+      "Artículo 11. Compensaciones al transporte aéreo y marít"
     ]
   ],
   "flexibilidades": [
@@ -6517,6 +6577,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-12",
       "Artículo 12. Flexibilización temporal del uso del Fondo"
+    ],
+    [
+      "BOE-A-2020-4959",
+      "title1",
+      "art-1",
+      "Artículo 1. Especialidades aplicables a los expedientes"
     ]
   ],
   "flexibles": [
@@ -7481,6 +7547,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-15",
       "Art. 15. Mercancías que por su especial peligrosidad ex"
+    ],
+    [
+      "BOE-A-2019-4357",
+      "title3",
+      "art-8",
+      "Artículo 8. Información a suministrar."
     ]
   ],
   "fluyentes": [
@@ -7677,6 +7749,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-6",
       "Artículo 6. Actuaciones en relación con la financiación"
+    ],
+    [
+      "BOE-A-2019-13409",
+      "title1",
+      "art-15",
+      "Artículo 15. Actuaciones en relación con la financiació"
     ]
   ],
   "fluctuacion": [
@@ -8427,6 +8505,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fluidificantes": [
@@ -9113,6 +9197,14 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "fluoroscopia": [
+    [
+      "BOE-A-2019-15604",
+      "title1",
+      "art-16",
+      "Artículo 16. Equipos."
     ]
   ]
 };

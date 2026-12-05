@@ -3313,6 +3313,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title2",
       "art-6",
       "Artículo 6. Derechos de las Cámaras."
+    ],
+    [
+      "BOE-A-2019-7782",
+      "title4",
+      "art-11",
+      "Artículo 11. Funcionamiento."
     ]
   ],
   "oicvm": [
@@ -4205,6 +4211,18 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title3",
       "art-8",
       "Artículo 8. Contrastación y evaluación de los estudios "
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-2109",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos y obligaciones de sanidad animal"
     ]
   ],
   "oip": [

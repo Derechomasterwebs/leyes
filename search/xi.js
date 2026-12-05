@@ -789,6 +789,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2020-4667",
+      "title4",
+      "art-21",
+      "Artículo 21. Infracciones y sanciones."
     ]
   ],
   "xiii": [
@@ -1121,6 +1127,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title5",
       "art-23",
       "Artículo 23. Obligaciones de los agentes económicos."
+    ],
+    [
+      "BOE-A-2019-18361",
+      "title1",
+      "art-10",
+      "Artículo 10. Transmisión de información a la base de da"
     ]
   ],
   "xiphias": [

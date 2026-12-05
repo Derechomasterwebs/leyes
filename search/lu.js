@@ -4129,6 +4129,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-19",
       "Artículo 19. Organización de los Registros."
+    ],
+    [
+      "BOE-A-2019-3816",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenidos y requisitos de las actividades "
     ]
   ],
   "lucrativos": [
@@ -4779,6 +4785,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-16",
       "Artículo 16. Sistemas fijos de extinción de incendios."
+    ],
+    [
+      "BOE-A-2019-18611",
+      "title2",
+      "art-5",
+      "Artículo 5. Actividades prioritarias de mecenazgo."
     ]
   ],
   "luchar": [
@@ -4937,6 +4949,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos y temáticas de las actividades fo"
     ]
   ],
   "lugano": [
@@ -5939,6 +5957,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-11",
       "Artículo 11. Condiciones de autorización."
+    ],
+    [
+      "BOE-A-2019-7429",
+      "title1",
+      "art-16",
+      "Artículo 16. Justificación de los gastos, cuantía de la"
+    ],
+    [
+      "BOE-A-2019-2980",
+      "title3",
+      "art-9",
+      "Artículo 9. Funciones y facultades."
     ]
   ],
   "lucrativas": [
@@ -7005,6 +7035,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2020-2738",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "lumbreras": [

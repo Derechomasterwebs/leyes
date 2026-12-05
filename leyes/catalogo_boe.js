@@ -1,7 +1,7 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-05T11:35:13.661240+00:00",
-  "totalNormas": 1580,
+  "actualizado": "2026-12-05T12:08:01.242395+00:00",
+  "totalNormas": 1630,
   "meta": {},
   "normas": {
     "BOE-A-2014-318": {
@@ -205864,6 +205864,5342 @@ window.BOE_CATALOGO = {
           "slug": "art-24",
           "titulo": "Artículo 24. Régimen sancionador.",
           "nota": "Ref. BOE-A-2020-4915 (vigencia 2020-06-11)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2020-4959": {
+      "idBoe": "BOE-A-2020-4959",
+      "titulo": "Real Decreto-ley 18/2020, de 12 de mayo, de medidas sociales en defensa del empleo.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20200512",
+      "fechaPublicacion": "20200513",
+      "fechaActualizacionBoe": "20251220T114147Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20200513",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2020/05/12/18",
+      "indiceScript": "leyes/BOE-A-2020-4959/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Especialidades aplicables a los expedientes de regulación temporal de empleo basados en las causas recogidas en el artículo 22 del Real Decreto-ley 8/2020, de 17 de marzo, de medidas urgentes extraordinarias para hacer frente al impacto económico y social del COVID-19 durante el desconfinamiento.",
+          "nota": "Se modifica el párrafo segundo del apartado 3 por la disposición final 13.1 del Real Decreto-ley 19/2020, de 26 de mayo. Ref. BOE-A-2020-5315#df-13",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Procedimientos de suspensión y reducción de jornada por causas económicas, técnicas, organizativas y de producción comunicados a partir del desconfinamiento.",
+          "nota": "Ref. BOE-A-2020-4959 (vigencia 2020-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Medidas extraordinarias en materia de protección por desempleo.",
+          "nota": "Ref. BOE-A-2020-4959 (vigencia 2020-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Medidas extraordinarias en materia de cotización vinculadas a las medidas reguladas en el artículo 1.",
+          "nota": "Se modifica el primer párrafo del apartado 4 y el apartado 5 por la disposición final 13.2 y 3 del Real Decreto-ley 19/2020, de 26 de mayo. Ref. BOE-A-2020-5315#df-13",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Límites relacionados con reparto de dividendos y transparencia fiscal.",
+          "nota": "Ref. BOE-A-2020-4959 (vigencia 2020-05-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2020-4667": {
+      "idBoe": "BOE-A-2020-4667",
+      "titulo": "Real Decreto 451/2020, de 10 de marzo, sobre control y recuperación de las fuentes radiactivas huérfanas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20200310",
+      "fechaPublicacion": "20200427",
+      "fechaActualizacionBoe": "20251220T114142Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20200428",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2020/03/10/451",
+      "indiceScript": "leyes/BOE-A-2020-4667/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 21,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 21,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2020-4667 (vigencia 2020-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2020-4667 (vigencia 2020-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Autoridades competentes.",
+          "nota": "Ref. BOE-A-2020-4667 (vigencia 2020-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Vigilancia y control radiológicos.",
+          "nota": "Ref. BOE-A-2020-4667 (vigencia 2020-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Protocolo de colaboración.",
+          "nota": "Ref. BOE-A-2020-4667 (vigencia 2020-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Registro de instalaciones.",
+          "nota": "Ref. BOE-A-2020-4667 (vigencia 2020-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Requisitos de instrumentación por instalación.",
+          "nota": "Ref. BOE-A-2020-4667 (vigencia 2020-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Actuaciones en caso de detección de material radiactivo.",
+          "nota": "Ref. BOE-A-2020-4667 (vigencia 2020-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Actuaciones ante accidentes o emergencias radiológicas.",
+          "nota": "Ref. BOE-A-2020-4667 (vigencia 2020-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Importaciones de metales.",
+          "nota": "Ref. BOE-A-2020-4667 (vigencia 2020-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Puertos marítimos de interés general.",
+          "nota": "Ref. BOE-A-2020-4667 (vigencia 2020-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Otros lugares importantes de tránsito de personas o mercancías.",
+          "nota": "Ref. BOE-A-2020-4667 (vigencia 2020-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Transferencia de material radiactivo sin titular.",
+          "nota": "Ref. BOE-A-2020-4667 (vigencia 2020-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Información y formación de los trabajadores.",
+          "nota": "Ref. BOE-A-2020-4667 (vigencia 2020-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Respuesta ante emergencias radiológicas.",
+          "nota": "Ref. BOE-A-2020-4667 (vigencia 2020-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Programa de sensibilización general.",
+          "nota": "Ref. BOE-A-2020-4667 (vigencia 2020-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Actuaciones en el caso de presencia de fuentes huérfanas.",
+          "nota": "Ref. BOE-A-2020-4667 (vigencia 2020-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Campañas de recuperación de fuentes huérfanas.",
+          "nota": "Ref. BOE-A-2020-4667 (vigencia 2020-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Recursos financieros para la gestión de fuentes huérfanas.",
+          "nota": "Ref. BOE-A-2020-4667 (vigencia 2020-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Inspecciones.",
+          "nota": "Ref. BOE-A-2020-4667 (vigencia 2020-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Infracciones y sanciones.",
+          "nota": "Ref. BOE-A-2020-4667 (vigencia 2020-04-28)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2020-4263": {
+      "idBoe": "BOE-A-2020-4263",
+      "titulo": "Real Decreto 427/2020, de 3 de marzo, por el que se establecen los requisitos y el procedimiento para el reconocimiento de las lonjas de productos agropecuarios como \"Lonjas de referencia\", y de sus asociaciones, y se crea el Registro nacional de lonjas de referencia y sus asociaciones.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20200303",
+      "fechaPublicacion": "20200403",
+      "fechaActualizacionBoe": "20251220T114135Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20200701",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2020/03/03/427",
+      "indiceScript": "leyes/BOE-A-2020-4263/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2020-4263 (vigencia 2020-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Condiciones para el reconocimiento como lonja de referencia.",
+          "nota": "Se modifican los apartados 1 y 3 por el art. único del Real Decreto 405/2021, de 8 de junio. Ref. BOE-A-2021-10963",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Condiciones para el reconocimiento como asociaciones de lonjas de referencia.",
+          "nota": "Ref. BOE-A-2020-4263 (vigencia 2020-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Solicitud de reconocimiento como lonja de referencia o asociación de lonjas de referencia.",
+          "nota": "Ref. BOE-A-2020-4263 (vigencia 2020-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Resolución de reconocimiento.",
+          "nota": "Ref. BOE-A-2020-4263 (vigencia 2020-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Obligaciones de las lonjas de referencia y sus asociaciones.",
+          "nota": "Ref. BOE-A-2020-4263 (vigencia 2020-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Registro nacional de lonjas de referencia y sus asociaciones.",
+          "nota": "Ref. BOE-A-2020-4263 (vigencia 2020-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Suspensión, modificación y baja en el Registro.",
+          "nota": "Ref. BOE-A-2020-4263 (vigencia 2020-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Beneficios derivados del reconocimiento.",
+          "nota": "Ref. BOE-A-2020-4263 (vigencia 2020-07-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2020-3580": {
+      "idBoe": "BOE-A-2020-3580",
+      "titulo": "Real Decreto-ley 7/2020, de 12 de marzo, por el que se adoptan medidas urgentes para responder al impacto económico del COVID-19.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20200312",
+      "fechaPublicacion": "20200313",
+      "fechaActualizacionBoe": "20251220T114127Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20200313",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2020/03/12/7",
+      "indiceScript": "leyes/BOE-A-2020-3580/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 17,
+      "totalBloques": 5,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 17,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Concesión de un crédito extraordinario en el Ministerio de Sanidad para atender gastos extraordinarios del Sistema Nacional de Salud.",
+          "nota": "Ref. BOE-A-2020-3580 (vigencia 2020-03-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Actualización de entregas a cuenta de comunidades autónomas.",
+          "nota": "Ref. BOE-A-2020-3580 (vigencia 2020-03-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ingresos tributarios previos a la cesión.",
+          "nota": "Ref. BOE-A-2020-3580 (vigencia 2020-03-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Otros parámetros, variables o datos de referencia.",
+          "nota": "Ref. BOE-A-2020-3580 (vigencia 2020-03-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Libramientos.",
+          "nota": "Ref. BOE-A-2020-3580 (vigencia 2020-03-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Suplementos de crédito para la actualización extraordinaria de las entregas a cuentas de las comunidades autónomas.",
+          "nota": "Ref. BOE-A-2020-3580 (vigencia 2020-03-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Modificación del texto refundido de la Ley de garantías y uso racional de los medicamentos y productos sanitarios, aprobado por el Real Decreto Legislativo 1/2015, de 24 de julio.",
+          "nota": "Ref. BOE-A-2020-3580 (vigencia 2020-03-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Derecho básico de alimentación de niños y niñas en situación de vulnerabilidad que se encuentran afectados por el cierre de centros educativos.",
+          "nota": "Ref. BOE-A-2020-3580 (vigencia 2020-03-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Concesión de un suplemento de crédito en el Presupuesto del Ministerio de Derechos Sociales y Agenda 2030 para financiar los programas de servicios sociales de las comunidades autónomas.",
+          "nota": "Ref. BOE-A-2020-3580 (vigencia 2020-03-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Calendario escolar en la enseñanza obligatoria.",
+          "nota": "Redactado conforme a la corrección de errores publicada en BOE núm. 82, de 25 de marzo de 2020. Ref. BOE-A-2020-4025",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Consideración excepcional como situación asimilada a accidente de trabajo de los periodos de aislamiento o contagio del personal encuadrado en los Regímenes Especiales de los Funcionarios Públicos como consecuencia del virus COVID-19.",
+          "nota": "Ref. BOE-A-2020-3580 (vigencia 2020-03-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Ampliación de la línea de financiación Thomas Cook para atender al conjunto de empresas establecidas en España incluidas en determinados sectores económicos.",
+          "nota": "Ref. BOE-A-2020-3580 (vigencia 2020-03-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Medidas de apoyo a la prolongación del periodo de actividad de los trabajadores con contratos fijos discontinuos en los sectores de turismo y comercio y hostelería vinculados a la actividad turística.",
+          "nota": "Ref. BOE-A-2020-3580 (vigencia 2020-03-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Aplazamiento de deudas tributarias.",
+          "nota": "Se modifica el apartado 4 por la disposición final 7 del Real Decreto-ley 19/2020, de 26 de mayo. Ref. BOE-A-2020-5315#df-7",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Solicitud de aplazamiento extraordinario del calendario de reembolso en préstamos concedidos por la Secretaría General de Industria y de la Pequeña y Mediana Empresa.",
+          "nota": "Ref. BOE-A-2020-3580 (vigencia 2020-03-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Contratación.",
+          "nota": "Se deroga por la disposición derogatoría única. 2.a) del Real Decreto-ley 8/2021, de 4 de mayo. Ref. BOE-A-2021-7351#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Habilitación para realizar transferencias de crédito.",
+          "nota": "Ref. BOE-A-2020-3580 (vigencia 2020-03-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2020-2613": {
+      "idBoe": "BOE-A-2020-2613",
+      "titulo": "Real Decreto 309/2020, de 11 de febrero, sobre el régimen jurídico de los establecimientos financieros de crédito y por el que se modifica el Reglamento del Registro Mercantil, aprobado por el Real Decreto 1784/1996, de 19 de julio, y el Real Decreto 84/2015, de 13 de febrero, por el que se desarrolla la Ley 10/2014, de 26 de junio, de ordenación, supervisión y solvencia de entidades de crédito.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20200211",
+      "fechaPublicacion": "20200225",
+      "fechaActualizacionBoe": "20251220T114126Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20200701",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2020/02/11/309",
+      "indiceScript": "leyes/BOE-A-2020-2613/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 34,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 34,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2020-2613 (vigencia 2020-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2020-2613 (vigencia 2020-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2020-2613 (vigencia 2020-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Definición.",
+          "nota": "Ref. BOE-A-2020-2613 (vigencia 2020-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Reserva de denominación.",
+          "nota": "Ref. BOE-A-2020-2613 (vigencia 2020-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Financiación de los establecimientos financieros de crédito.",
+          "nota": "Ref. BOE-A-2020-2613 (vigencia 2020-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Autorización y registro de los establecimientos financieros de crédito.",
+          "nota": "Ref. BOE-A-2020-2613 (vigencia 2020-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Agentes de los establecimientos financieros de crédito.",
+          "nota": "Ref. BOE-A-2020-2613 (vigencia 2020-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Autorización de establecimientos financieros de crédito sujetos al control de personas extranjeras.",
+          "nota": "Ref. BOE-A-2020-2613 (vigencia 2020-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Requisitos para ejercer la actividad.",
+          "nota": "Ref. BOE-A-2020-2613 (vigencia 2020-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Requisitos de idoneidad.",
+          "nota": "Ref. BOE-A-2020-2613 (vigencia 2020-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Requisitos de la solicitud.",
+          "nota": "Ref. BOE-A-2020-2613 (vigencia 2020-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Denegación de la autorización.",
+          "nota": "Ref. BOE-A-2020-2613 (vigencia 2020-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Comienzo de las actividades.",
+          "nota": "Ref. BOE-A-2020-2613 (vigencia 2020-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Modificación de los estatutos sociales.",
+          "nota": "Ref. BOE-A-2020-2613 (vigencia 2020-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Ampliación de actividades.",
+          "nota": "Ref. BOE-A-2020-2613 (vigencia 2020-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Autorización de operaciones de modificación estructural.",
+          "nota": "Ref. BOE-A-2020-2613 (vigencia 2020-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Revocación de la autorización.",
+          "nota": "Ref. BOE-A-2020-2613 (vigencia 2020-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Renuncia a la autorización.",
+          "nota": "Ref. BOE-A-2020-2613 (vigencia 2020-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Caducidad de la autorización.",
+          "nota": "Ref. BOE-A-2020-2613 (vigencia 2020-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Autorización de entidades de pago o de dinero electrónico híbridas.",
+          "nota": "Ref. BOE-A-2020-2613 (vigencia 2020-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Revocación, renuncia y caducidad de la autorización de entidades de pago o de dinero electrónico híbridas.",
+          "nota": "Ref. BOE-A-2020-2613 (vigencia 2020-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Apertura de sucursales y prestación de servicios sin establecimiento en el extranjero por establecimientos financieros de crédito españoles.",
+          "nota": "Ref. BOE-A-2020-2613 (vigencia 2020-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Actuación mediante otros establecimientos financieros de crédito, entidades de crédito, entidades aseguradoras o empresas de servicios de inversión.",
+          "nota": "Ref. BOE-A-2020-2613 (vigencia 2020-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Apertura de oficinas, designación de agentes y delegación de funciones.",
+          "nota": "Ref. BOE-A-2020-2613 (vigencia 2020-07-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2020-3434": {
+      "idBoe": "BOE-A-2020-3434",
+      "titulo": "Real Decreto-ley 6/2020, de 10 de marzo, por el que se adoptan determinadas medidas urgentes en el ámbito económico y para la protección de la salud pública.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20200310",
+      "fechaPublicacion": "20200311",
+      "fechaActualizacionBoe": "20251220T114121Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20200312",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2020/03/10/6",
+      "indiceScript": "leyes/BOE-A-2020-3434/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 2,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-primero-modificacion-de-la-ley-9-2012-de-14-de-novi",
+          "titulo": "Artículo primero. Modificación de la Ley 9/2012, de 14 de noviembre, de reestructuración y resolución de entidades de crédito.",
+          "nota": "Ref. BOE-A-2020-3434 (vigencia 2020-03-12)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo-modificacion-de-la-ley-1-2013-de-14-de-mayo",
+          "titulo": "Artículo segundo. Modificación de la Ley 1/2013, de 14 de mayo, de medidas para reforzar la protección a los deudores hipotecarios, reestructuración de deuda y alquiler social.",
+          "nota": "Ref. BOE-A-2020-3434 (vigencia 2020-03-12)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-tercero-modificacion-del-real-decreto-84-2015-de-13",
+          "titulo": "Artículo tercero. Modificación del Real Decreto 84/2015, de 13 de febrero, por el que se desarrolla la Ley 10/2014, de 26 de junio, de ordenación, supervisión y solvencia de entidades de crédito.",
+          "nota": "Ref. BOE-A-2020-3434 (vigencia 2020-03-12)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-cuarto-modificacion-de-la-ley-organica-3-1986-de-14",
+          "titulo": "Artículo cuarto. Modificación de la Ley Orgánica 3/1986, de 14 de abril, de Medidas Especiales en Materia de Salud Pública.",
+          "nota": "Ref. BOE-A-2020-3434 (vigencia 2020-03-12)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-quinto-consideracion-excepcional-como-situacion-asi",
+          "titulo": "Artículo quinto. Consideración excepcional como situación asimilada a accidente de trabajo de los periodos de aislamiento, contagio o restricción en las salidas del municipio donde tengan el domicilio o su centro de trabajo las personas trabajadoras como consecuencia del virus COVID-19.",
+          "nota": "Se modifica por la disposición final 10 de la Ley 10/2021, de 9 de julio. Ref. BOE-A-2021-11472#df-10",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2020-2837": {
+      "idBoe": "BOE-A-2020-2837",
+      "titulo": "Real Decreto 371/2020, de 18 de febrero, por el que se aprueba el Reglamento de Extracciones Marítimas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20200218",
+      "fechaPublicacion": "20200228",
+      "fechaActualizacionBoe": "20251220T114120Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20200319",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2020/02/18/371",
+      "indiceScript": "leyes/BOE-A-2020-2837/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 37,
+      "totalBloques": 7,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 37,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento-de-extracciones-mar",
+          "titulo": "Artículo único. Aprobación del Reglamento de Extracciones Marítimas.",
+          "nota": "Ref. BOE-A-2020-2837 (vigencia 2020-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2020-2837 (vigencia 2020-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2020-2837 (vigencia 2020-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Aeronaves de Estado.",
+          "nota": "Ref. BOE-A-2020-2837 (vigencia 2020-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Silencio administrativo.",
+          "nota": "Ref. BOE-A-2020-2837 (vigencia 2020-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencia.",
+          "nota": "Ref. BOE-A-2020-2837 (vigencia 2020-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Solicitudes.",
+          "nota": "Ref. BOE-A-2020-2837 (vigencia 2020-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Autorizaciones.",
+          "nota": "Ref. BOE-A-2020-2837 (vigencia 2020-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Ejecución.",
+          "nota": "Ref. BOE-A-2020-2837 (vigencia 2020-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2020-2837 (vigencia 2020-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Solicitudes.",
+          "nota": "Ref. BOE-A-2020-2837 (vigencia 2020-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Proyecto de extracción.",
+          "nota": "Ref. BOE-A-2020-2837 (vigencia 2020-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Estudio económico-financiero.",
+          "nota": "Ref. BOE-A-2020-2837 (vigencia 2020-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Instrucción del procedimiento.",
+          "nota": "Ref. BOE-A-2020-2837 (vigencia 2020-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Resolución.",
+          "nota": "Ref. BOE-A-2020-2837 (vigencia 2020-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Ejecución.",
+          "nota": "Ref. BOE-A-2020-2837 (vigencia 2020-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Expediente previo.",
+          "nota": "Ref. BOE-A-2020-2837 (vigencia 2020-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Adjudicación de la extracción mediante concurso.",
+          "nota": "Ref. BOE-A-2020-2837 (vigencia 2020-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Pliego de condiciones.",
+          "nota": "Ref. BOE-A-2020-2837 (vigencia 2020-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Convocatoria pública.",
+          "nota": "Ref. BOE-A-2020-2837 (vigencia 2020-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Presentación de documentación.",
+          "nota": "Ref. BOE-A-2020-2837 (vigencia 2020-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Mesa de licitación.",
+          "nota": "Ref. BOE-A-2020-2837 (vigencia 2020-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Apertura de sobres.",
+          "nota": "Ref. BOE-A-2020-2837 (vigencia 2020-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Forma de las proposiciones económicas.",
+          "nota": "Ref. BOE-A-2020-2837 (vigencia 2020-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Criterios de adjudicación.",
+          "nota": "Ref. BOE-A-2020-2837 (vigencia 2020-03-19)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2020-2738": {
+      "idBoe": "BOE-A-2020-2738",
+      "titulo": "Real Decreto 402/2020, de 25 de febrero, por el que se establece el título de Técnico en Guía en el medio natural y de tiempo libre y se fijan los aspectos básicos del currículo.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20200225",
+      "fechaPublicacion": "20200227",
+      "fechaActualizacionBoe": "20251220T114119Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20200228",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2020/02/25/402",
+      "indiceScript": "leyes/BOE-A-2020-2738/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 15,
+      "totalBloques": 4,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 15,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2020-2738 (vigencia 2020-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Identificación.",
+          "nota": "Se añade un párrafo por el art. 2 del Real Decreto 499/2024, de 21 de mayo. Ref. BOE-A-2024-10684",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Perfil profesional del título.",
+          "nota": "Ref. BOE-A-2020-2738 (vigencia 2020-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencia general.",
+          "nota": "Ref. BOE-A-2020-2738 (vigencia 2020-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias profesionales, personales y sociales.",
+          "nota": "Ref. BOE-A-2020-2738 (vigencia 2020-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Relación de cualificaciones y unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales incluidas en el título.",
+          "nota": "Ref. BOE-A-2020-2738 (vigencia 2020-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Entorno profesional.",
+          "nota": "Ref. BOE-A-2020-2738 (vigencia 2020-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Prospectiva del título en el sector o sectores.",
+          "nota": "Ref. BOE-A-2020-2738 (vigencia 2020-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Objetivos generales.",
+          "nota": "Ref. BOE-A-2020-2738 (vigencia 2020-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Módulos profesionales.",
+          "nota": "Se modifica por el art. 4.1 del Real Decreto 499/2024, de 21 de mayo. Ref. BOE-A-2024-10684",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Espacios y equipamientos.",
+          "nota": "Ref. BOE-A-2020-2738 (vigencia 2020-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Profesorado.",
+          "nota": "Se modifica por el art. 5 del Real Decreto 499/2024, de 21 de mayo. Ref. BOE-A-2024-10684",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Acceso y vinculación a otros estudios.",
+          "nota": "Ref. BOE-A-2020-2738 (vigencia 2020-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Convalidaciones y exenciones.",
+          "nota": "Ref. BOE-A-2020-2738 (vigencia 2020-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Correspondencia de los módulos profesionales con las unidades de competencia para su acreditación, convalidación o exención.",
+          "nota": "Se modifica por el art. 6 del Real Decreto 499/2024, de 21 de mayo. Ref. BOE-A-2024-10684",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2020-2109": {
+      "idBoe": "BOE-A-2020-2109",
+      "titulo": "Real Decreto 138/2020, de 28 de enero, por el que se establece la normativa básica en materia de actuaciones sanitarias en especies cinegéticas que actúan como reservorio de la tuberculosis (complejo Mycobacterium tuberculosis).",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20200128",
+      "fechaPublicacion": "20200213",
+      "fechaActualizacionBoe": "20251220T114118Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20200214",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2020/01/28/138",
+      "indiceScript": "leyes/BOE-A-2020-2109/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2020-2109 (vigencia 2020-02-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Redactado conforme a la corrección de errores publicada en BOE núm. 46, de 23 de febrero de 2022. Ref. BOE-A-2022-2853",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Obligaciones generales.",
+          "nota": "Ref. BOE-A-2020-2109 (vigencia 2020-02-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Comarcas o unidades veterinarias de riesgo para la tuberculosis.",
+          "nota": "Ref. BOE-A-2020-2109 (vigencia 2020-02-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Categorización de espacios.",
+          "nota": "Ref. BOE-A-2020-2109 (vigencia 2020-02-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Requisitos y obligaciones de sanidad animal.",
+          "nota": "Ref. BOE-A-2020-2109 (vigencia 2020-02-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Requisitos y obligaciones de sanidad animal específicos de los espacios de categoría I.",
+          "nota": "Ref. BOE-A-2020-2109 (vigencia 2020-02-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Requisitos y obligaciones de sanidad animal específicos de los espacios de categoría II.",
+          "nota": "Ref. BOE-A-2020-2109 (vigencia 2020-02-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Requisitos adicionales en comarcas o unidades veterinarias de riesgo moderado.",
+          "nota": "Ref. BOE-A-2020-2109 (vigencia 2020-02-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Requisitos adicionales en comarcas o unidades veterinarias ganaderas de especial riesgo.",
+          "nota": "Ref. BOE-A-2020-2109 (vigencia 2020-02-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Requisitos sanitarios para el traslado de jabalíes y otros suidos silvestres y sus hibridaciones, ciervos y gamos en relación con la tuberculosis.",
+          "nota": "Ref. BOE-A-2020-2109 (vigencia 2020-02-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Controles.",
+          "nota": "Ref. BOE-A-2020-2109 (vigencia 2020-02-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Infracciones y sanciones.",
+          "nota": "Ref. BOE-A-2020-2109 (vigencia 2020-02-14)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2020-909": {
+      "idBoe": "BOE-A-2020-909",
+      "titulo": "Real Decreto-ley 2/2020, de 21 de enero de 2020, por el que se aprueban medidas urgentes en materia de retribuciones en el ámbito del sector público.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20200121",
+      "fechaPublicacion": "20200122",
+      "fechaActualizacionBoe": "20251220T114113Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20200123",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2020/01/21/2",
+      "indiceScript": "leyes/BOE-A-2020-909/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 23,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 23,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Módulo económico de distribución de fondos públicos para el sostenimiento de centros concertados.",
+          "nota": "Ref. BOE-A-2020-909 (vigencia 2020-01-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Autorización de los costes de personal de la Universidad Nacional de Educación a Distancia (UNED).",
+          "nota": "Ref. BOE-A-2020-909 (vigencia 2020-01-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Bases y coordinación de la planificación general de la actividad económica en materia de gastos de personal al servicio del sector público.",
+          "nota": "Ref. BOE-A-2020-909 (vigencia 2020-01-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Retribuciones de los Altos Cargos del Gobierno de la Nación, de sus Órganos consultivos, de la Administración General del Estado y otro personal directivo.",
+          "nota": "Ref. BOE-A-2020-909 (vigencia 2020-01-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Retribuciones de los miembros del Consejo General del Poder Judicial, del Tribunal Constitucional y del Tribunal de Cuentas.",
+          "nota": "Ref. BOE-A-2020-909 (vigencia 2020-01-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Retribuciones de los funcionarios del Estado incluidos en el ámbito de aplicación de la Ley 30/1984, de 2 de agosto, de Medidas para la Reforma de la Función Pública, en los términos de la disposición final cuarta del EBEP.",
+          "nota": "Ref. BOE-A-2020-909 (vigencia 2020-01-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Personal laboral del sector público estatal.",
+          "nota": "Ref. BOE-A-2020-909 (vigencia 2020-01-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Retribuciones del personal de las Fuerzas Armadas.",
+          "nota": "Ref. BOE-A-2020-909 (vigencia 2020-01-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Retribuciones del personal del Cuerpo de la Guardia Civil.",
+          "nota": "Ref. BOE-A-2020-909 (vigencia 2020-01-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Retribuciones del personal del Cuerpo Nacional de Policía.",
+          "nota": "Ref. BOE-A-2020-909 (vigencia 2020-01-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Retribuciones de los miembros de las Carreras Judicial y Fiscal, del Cuerpo de Letrados de la Administración de Justicia y de los Cuerpos al servicio de la Administración de Justicia.",
+          "nota": "Ref. BOE-A-2020-909 (vigencia 2020-01-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Retribuciones del personal estatutario y del personal de la Seguridad Social no estatutario.",
+          "nota": "Ref. BOE-A-2020-909 (vigencia 2020-01-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Recompensas, cruces, medallas y pensiones de mutilación.",
+          "nota": "Ref. BOE-A-2020-909 (vigencia 2020-01-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Otras normas comunes.",
+          "nota": "Ref. BOE-A-2020-909 (vigencia 2020-01-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Competencia del Ministerio de Hacienda en materia de costes del personal al servicio del sector público en el ámbito de la negociación colectiva.",
+          "nota": "Ref. BOE-A-2020-909 (vigencia 2020-01-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Retribuciones de los cargos directivos y restante personal de las Mutuas Colaboradoras con la Seguridad Social y de sus centros mancomunados.",
+          "nota": "Ref. BOE-A-2020-909 (vigencia 2020-01-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Módulos para la compensación económica por la actuación de Jueces de Paz y Secretarios de Juzgados de Paz.",
+          "nota": "Ref. BOE-A-2020-909 (vigencia 2020-01-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Régimen retributivo de los miembros de las Corporaciones Locales.",
+          "nota": "Ref. BOE-A-2020-909 (vigencia 2020-01-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Indemnizaciones por razón del servicio del personal destinado en el extranjero.",
+          "nota": "Ref. BOE-A-2020-909 (vigencia 2020-01-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Incentivos al rendimiento de las Agencias Estatales.",
+          "nota": "Ref. BOE-A-2020-909 (vigencia 2020-01-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Limitación del gasto en la Administración General del Estado.",
+          "nota": "Ref. BOE-A-2020-909 (vigencia 2020-01-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Recuperación de la paga extraordinaria y adicional del mes de diciembre de 2012.",
+          "nota": "Ref. BOE-A-2020-909 (vigencia 2020-01-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Restablecimiento de las retribuciones minoradas en cuantías no previstas en las normas básicas del Estado.",
+          "nota": "Ref. BOE-A-2020-909 (vigencia 2020-01-23)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2019-18611": {
+      "idBoe": "BOE-A-2019-18611",
+      "titulo": "Real Decreto-ley 18/2019, de 27 de diciembre, por el que se adoptan determinadas medidas en materia tributaria, catastral y de seguridad social.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20191227",
+      "fechaPublicacion": "20191228",
+      "fechaActualizacionBoe": "20251220T112137Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20191229",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2019/12/27/18",
+      "indiceScript": "leyes/BOE-A-2019-18611/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2019-18611 (vigencia 2019-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modificación de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas y de modificación parcial de las leyes de los Impuestos sobre Sociedades, sobre la Renta de no Residentes y sobre el Patrimonio.",
+          "nota": "Ref. BOE-A-2019-18611 (vigencia 2019-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modificación del Real Decreto-ley 13/2011, de 16 de septiembre, por el que se restablece el Impuesto sobre el Patrimonio, con carácter temporal.",
+          "nota": "Ref. BOE-A-2019-18611 (vigencia 2019-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Modificación de la Ley 37/1992, de 28 de diciembre, del Impuesto sobre el Valor Añadido.",
+          "nota": "Ref. BOE-A-2019-18611 (vigencia 2019-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Actividades prioritarias de mecenazgo.",
+          "nota": "Ref. BOE-A-2019-18611 (vigencia 2019-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Coeficientes de actualización de valores catastrales del artículo 32.2 del texto refundido de la Ley del Catastro Inmobiliario.",
+          "nota": "Ref. BOE-A-2019-18611 (vigencia 2019-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Medidas en materia de Seguridad Social relativas a la revalorización de las pensiones y otras prestaciones públicas, a las bases y topes de cotización, a la cotización de determinados colectivos y otras medidas conexas.",
+          "nota": "Ref. BOE-A-2019-18611 (vigencia 2019-12-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2019-18614": {
+      "idBoe": "BOE-A-2019-18614",
+      "titulo": "Real Decreto 749/2019, de 27 de diciembre, por el que se aprueba el Reglamento de funcionamiento del Inventario de Entidades del Sector Público Estatal, Autonómico y Local.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20191227",
+      "fechaPublicacion": "20191228",
+      "fechaActualizacionBoe": "20251220T112137Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20191229",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2019/12/27/749",
+      "indiceScript": "leyes/BOE-A-2019-18614/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 22,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 22,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento",
+          "titulo": "Artículo único. Aprobación del reglamento.",
+          "nota": "Ref. BOE-A-2019-18614 (vigencia 2019-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2019-18614 (vigencia 2019-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito subjetivo.",
+          "nota": "Ref. BOE-A-2019-18614 (vigencia 2019-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito objetivo y publicación del Inventario.",
+          "nota": "Ref. BOE-A-2019-18614 (vigencia 2019-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Dependencia y gestión del Inventario.",
+          "nota": "Ref. BOE-A-2019-18614 (vigencia 2019-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Estructura del Inventario.",
+          "nota": "Ref. BOE-A-2019-18614 (vigencia 2019-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Formación y custodia del archivo de entidades.",
+          "nota": "Ref. BOE-A-2019-18614 (vigencia 2019-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Responsable del Inventario.",
+          "nota": "Ref. BOE-A-2019-18614 (vigencia 2019-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Certificación de la inscripción.",
+          "nota": "Ref. BOE-A-2019-18614 (vigencia 2019-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Contenido del Inventario.",
+          "nota": "Ref. BOE-A-2019-18614 (vigencia 2019-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Tipos de asientos.",
+          "nota": "Ref. BOE-A-2019-18614 (vigencia 2019-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Rectificación de errores.",
+          "nota": "Ref. BOE-A-2019-18614 (vigencia 2019-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2019-18614 (vigencia 2019-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Obligatoriedad de la inscripción.",
+          "nota": "Ref. BOE-A-2019-18614 (vigencia 2019-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Actos inscribibles.",
+          "nota": "Ref. BOE-A-2019-18614 (vigencia 2019-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Medios de remisión de las solicitudes de inscripción.",
+          "nota": "Ref. BOE-A-2019-18614 (vigencia 2019-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Presentación de solicitud de inscripción.",
+          "nota": "Ref. BOE-A-2019-18614 (vigencia 2019-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Formulario y documentación que se debe aportar con la solicitud.",
+          "nota": "Ref. BOE-A-2019-18614 (vigencia 2019-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Plazo de presentación y recepción de solicitudes.",
+          "nota": "Ref. BOE-A-2019-18614 (vigencia 2019-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Tramitación y resolución del procedimiento.",
+          "nota": "Ref. BOE-A-2019-18614 (vigencia 2019-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Plazo para dictar resolución, notificación y efectos del silencio administrativo.",
+          "nota": "Ref. BOE-A-2019-18614 (vigencia 2019-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Intercambio de información.",
+          "nota": "Ref. BOE-A-2019-18614 (vigencia 2019-12-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2019-18361": {
+      "idBoe": "BOE-A-2019-18361",
+      "titulo": "Real Decreto 733/2019, de 20 de diciembre, sobre un sistema de inspecciones para garantizar la seguridad en la explotación de buques de pasaje de transbordo rodado y naves de pasaje de gran velocidad en servicio regular, y por el que se modifica el Reglamento por el que se regulan las inspecciones de buques extranjeros en puertos españoles aprobado por el Real Decreto 1737/2010, de 23 de diciembre.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20191220",
+      "fechaPublicacion": "20191221",
+      "fechaActualizacionBoe": "20251220T112136Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20191222",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2019/12/20/733",
+      "indiceScript": "leyes/BOE-A-2019-18361/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2019-18361 (vigencia 2019-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2019-18361 (vigencia 2019-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Inspecciones preliminares.",
+          "nota": "Ref. BOE-A-2019-18361 (vigencia 2019-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Exenciones a la obligación de la inspección preliminar.",
+          "nota": "Ref. BOE-A-2019-18361 (vigencia 2019-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Inspecciones periódicas.",
+          "nota": "Ref. BOE-A-2019-18361 (vigencia 2019-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Informe de la inspección.",
+          "nota": "Ref. BOE-A-2019-18361 (vigencia 2019-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Rectificación de deficiencias, prohibición de salida y suspensión de la inspección.",
+          "nota": "Ref. BOE-A-2019-18361 (vigencia 2019-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Derecho a recurrir.",
+          "nota": "Ref. BOE-A-2019-18361 (vigencia 2019-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Costes.",
+          "nota": "Ref. BOE-A-2019-18361 (vigencia 2019-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Transmisión de información a la base de datos de inspecciones de la Comisión Europea.",
+          "nota": "Ref. BOE-A-2019-18361 (vigencia 2019-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2019-18361 (vigencia 2019-12-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2019-16637": {
+      "idBoe": "BOE-A-2019-16637",
+      "titulo": "Real Decreto 638/2019, de 8 de noviembre, por el que se establecen las condiciones básicas que deben cumplir los centros de limpieza y desinfección de los vehículos dedicados al transporte por carretera de animales vivos, productos para la alimentación de animales de producción y subproductos de origen animal no destinados al consumo humano, y se crea el Registro nacional de centros de limpieza y desinfección.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20191108",
+      "fechaPublicacion": "20191120",
+      "fechaActualizacionBoe": "20251220T112127Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20191121",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2019/11/08/638",
+      "indiceScript": "leyes/BOE-A-2019-16637/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 14,
+      "totalBloques": 1,
+      "articulosConHistorial": 6,
+      "modificadosUltimaPasada": 14,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2019-16637 (vigencia 2019-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Se modifica la letra c) del apartado 2 por el art. único.1 del Real Decreto 208/2023, de 28 de marzo. Ref. BOE-A-2023-9095",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Limpieza y desinfección.",
+          "nota": "Ref. BOE-A-2019-16637 (vigencia 2019-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Autorización y registro de autorizaciones.",
+          "nota": "Se modifica el apartado 3 por el art. único.2 del Real Decreto 208/2023, de 28 de marzo. Ref. BOE-A-2023-9095",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Requisitos mínimos para la autorización.",
+          "nota": "Se modifica la letra e) del apartado 1 y el último párrafo del apartado 4 por el art. único.3 y 4 del Real Decreto 208/2023, de 28 de marzo. Ref. BOE-A-2023-9095",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Funcionamiento de los centros de limpieza y desinfección.",
+          "nota": "Ref. BOE-A-2019-16637 (vigencia 2019-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Justificación de las operaciones de limpieza y desinfección.",
+          "nota": "Se modifica por el art. único.5 del Real Decreto 208/2023, de 28 de marzo. Ref. BOE-A-2023-9095",
+          "derogado": false
+        },
+        {
+          "slug": "art-7-bis",
+          "titulo": "Artículo 7 bis. Vehículos autodesinfectantes.",
+          "nota": "Se añade por el art. único.6 del Real Decreto 208/2023, de 28 de marzo. Ref. BOE-A-2023-9095",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Mataderos de bajo riesgo.",
+          "nota": "Se modifica el apartado 1 por el art. único.7 del Real Decreto 208/2023, de 28 de marzo. Ref. BOE-A-2023-9095",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Creación del Registro Nacional de Centros de Limpieza y Desinfección.",
+          "nota": "Ref. BOE-A-2019-16637 (vigencia 2020-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Plan de controles.",
+          "nota": "Ref. BOE-A-2019-16637 (vigencia 2019-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Comunicación y registro de las autorizaciones.",
+          "nota": "Ref. BOE-A-2019-16637 (vigencia 2019-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Responsabilidad.",
+          "nota": "Se modifica por el art. único.8 del Real Decreto 208/2023, de 28 de marzo. Ref. BOE-A-2023-9095",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2019-16637 (vigencia 2019-11-21)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2019-16635": {
+      "idBoe": "BOE-A-2019-16635",
+      "titulo": "Real Decreto 598/2019, de 18 de octubre, por el que se regula la composición y el funcionamiento de la Comisión Interministerial de coordinación en materia de tratados y otros acuerdos internacionales.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20191018",
+      "fechaPublicacion": "20191120",
+      "fechaActualizacionBoe": "20251220T112126Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20191121",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2019/10/18/598",
+      "indiceScript": "leyes/BOE-A-2019-16635/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2019-16635 (vigencia 2019-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza y adscripción.",
+          "nota": "Ref. BOE-A-2019-16635 (vigencia 2019-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Composición.",
+          "nota": "Ref. BOE-A-2019-16635 (vigencia 2019-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Funciones.",
+          "nota": "Ref. BOE-A-2019-16635 (vigencia 2019-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Funciones de la Presidencia de la Comisión.",
+          "nota": "Ref. BOE-A-2019-16635 (vigencia 2019-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Funciones de los Vocales de la Comisión.",
+          "nota": "Ref. BOE-A-2019-16635 (vigencia 2019-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Funciones de la Secretaría de la Comisión.",
+          "nota": "Ref. BOE-A-2019-16635 (vigencia 2019-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Funcionamiento de la Comisión.",
+          "nota": "Ref. BOE-A-2019-16635 (vigencia 2019-11-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Grupos de trabajo.",
+          "nota": "Ref. BOE-A-2019-16635 (vigencia 2019-11-21)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2019-15604": {
+      "idBoe": "BOE-A-2019-15604",
+      "titulo": "Real Decreto 601/2019, de 18 de octubre, sobre justificación y optimización del uso de las radiaciones ionizantes para la protección radiológica de las personas con ocasión de exposiciones médicas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20191018",
+      "fechaPublicacion": "20191031",
+      "fechaActualizacionBoe": "20251220T112124Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20191101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2019/10/18/601",
+      "indiceScript": "leyes/BOE-A-2019-15604/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 19,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 19,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2019-15604 (vigencia 2019-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2019-15604 (vigencia 2019-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Justificación de las exposiciones médicas.",
+          "nota": "Ref. BOE-A-2019-15604 (vigencia 2019-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Prácticas especiales.",
+          "nota": "Ref. BOE-A-2019-15604 (vigencia 2019-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Protección especial durante el embarazo y la lactancia.",
+          "nota": "Ref. BOE-A-2019-15604 (vigencia 2019-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Optimización de las exposiciones médicas.",
+          "nota": "Ref. BOE-A-2019-15604 (vigencia 2019-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Protección radiológica de las personas cuidadoras.",
+          "nota": "Ref. BOE-A-2019-15604 (vigencia 2019-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Protección radiológica de las personas en contacto con pacientes sometidos a tratamiento o diagnóstico con radionucleidos.",
+          "nota": "Ref. BOE-A-2019-15604 (vigencia 2019-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Protección radiológica de las personas que participen en proyectos de investigación médica o biomédica.",
+          "nota": "Ref. BOE-A-2019-15604 (vigencia 2019-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Responsabilidades de los profesionales en las exposiciones médicas.",
+          "nota": "Ref. BOE-A-2019-15604 (vigencia 2019-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Responsabilidades específicas en las unidades asistenciales de diagnóstico o terapia.",
+          "nota": "Ref. BOE-A-2019-15604 (vigencia 2019-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Responsabilidades específicas del especialista en Radiofísica Hospitalaria en relación con las exposiciones médicas.",
+          "nota": "Ref. BOE-A-2019-15604 (vigencia 2019-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Formación en protección radiológica.",
+          "nota": "Ref. BOE-A-2019-15604 (vigencia 2019-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Exposiciones accidentales y no intencionadas.",
+          "nota": "Ref. BOE-A-2019-15604 (vigencia 2019-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Procedimientos.",
+          "nota": "Ref. BOE-A-2019-15604 (vigencia 2019-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Equipos.",
+          "nota": "Ref. BOE-A-2019-15604 (vigencia 2019-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Estimación de las dosis a la población.",
+          "nota": "Ref. BOE-A-2019-15604 (vigencia 2019-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Vigilancia.",
+          "nota": "Ref. BOE-A-2019-15604 (vigencia 2019-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Infracciones y sanciones.",
+          "nota": "Ref. BOE-A-2019-15604 (vigencia 2019-11-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2019-14482": {
+      "idBoe": "BOE-A-2019-14482",
+      "titulo": "Real Decreto 561/2019, de 9 de octubre, por el que se completa la transposición de la Directiva (UE) 2015/637 del Consejo, de 20 de abril de 2015, sobre las medidas de coordinación y cooperación para facilitar la protección consular de ciudadanos de la Unión no representados en terceros países y por la que se deroga la Decisión 95/553/CE.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20191009",
+      "fechaPublicacion": "20191010",
+      "fechaActualizacionBoe": "20251220T112121Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20191011",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2019/10/09/561",
+      "indiceScript": "leyes/BOE-A-2019-14482/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 12,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 12,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2019-14482 (vigencia 2019-10-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2019-14482 (vigencia 2019-10-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios generales de la protección consular.",
+          "nota": "Ref. BOE-A-2019-14482 (vigencia 2019-10-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Protección consular por el Estado de la nacionalidad.",
+          "nota": "Ref. BOE-A-2019-14482 (vigencia 2019-10-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Representación por otro Estado miembro.",
+          "nota": "Ref. BOE-A-2019-14482 (vigencia 2019-10-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Identificación.",
+          "nota": "Ref. BOE-A-2019-14482 (vigencia 2019-10-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Tipos de asistencia.",
+          "nota": "Ref. BOE-A-2019-14482 (vigencia 2019-10-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Procedimiento para el intercambio de información entre los Estados miembros.",
+          "nota": "Ref. BOE-A-2019-14482 (vigencia 2019-10-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Situaciones de emergencia.",
+          "nota": "Ref. BOE-A-2019-14482 (vigencia 2019-10-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Procedimientos financieros.",
+          "nota": "Ref. BOE-A-2019-14482 (vigencia 2019-10-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Procedimiento financiero simplificado en situaciones de crisis.",
+          "nota": "Ref. BOE-A-2019-14482 (vigencia 2019-10-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Protección de datos.",
+          "nota": "Ref. BOE-A-2019-14482 (vigencia 2019-10-11)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2019-13789": {
+      "idBoe": "BOE-A-2019-13789",
+      "titulo": "Real Decreto 525/2019, de 13 de septiembre, por el que se califica como Centro de Referencia Nacional al Instituto Galego de Formación en Acuicultura, en el área profesional de Acuicultura y en el área profesional de Buceo, de la familia profesional Marítimo Pesquera, en el ámbito de la formación profesional.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20190913",
+      "fechaPublicacion": "20190928",
+      "fechaActualizacionBoe": "20251220T112119Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20190929",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2019/09/13/525",
+      "indiceScript": "leyes/BOE-A-2019-13789/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Calificación del Centro de Referencia Nacional.",
+          "nota": "Ref. BOE-A-2019-13789 (vigencia 2019-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Régimen jurídico del Centro de Referencia Nacional.",
+          "nota": "Ref. BOE-A-2019-13789 (vigencia 2019-09-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2019-14635": {
+      "idBoe": "BOE-A-2019-14635",
+      "titulo": "Real Decreto-ley 13/2019, de 11 de octubre, por el que se regula la actualización extraordinaria de las entregas a cuenta para el año 2019 de las comunidades autónomas de régimen común y de las entidades locales, en situación de prórroga presupuestaria, y se establecen determinadas reglas relativas a la liquidación definitiva de la participación de las entidades locales en los tributos del Estado, correspondiente al año 2017.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20191011",
+      "fechaPublicacion": "20191012",
+      "fechaActualizacionBoe": "20251220T112117Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20191012",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2019/10/11/13",
+      "indiceScript": "leyes/BOE-A-2019-14635/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Actualización de entregas a cuenta de comunidades autónomas.",
+          "nota": "Ref. BOE-A-2019-14635 (vigencia 2019-10-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ingresos tributarios previos a la cesión.",
+          "nota": "Ref. BOE-A-2019-14635 (vigencia 2019-10-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Otros parámetros, variables o datos de referencia.",
+          "nota": "Ref. BOE-A-2019-14635 (vigencia 2019-10-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Libramientos.",
+          "nota": "Ref. BOE-A-2019-14635 (vigencia 2019-10-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Liquidación definitiva de la participación de las entidades locales en los tributos del Estado correspondiente al año 2017: Régimen jurídico y saldos deudores.",
+          "nota": "Ref. BOE-A-2019-14635 (vigencia 2019-10-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Liquidación definitiva de la participación en los tributos del Estado correspondiente al año 2017: Criterios para el cálculo del índice de evolución de los ingresos tributarios del Estado.",
+          "nota": "Ref. BOE-A-2019-14635 (vigencia 2019-10-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Actualización extraordinaria de las entregas a cuenta de la participación de las entidades locales en los tributos del Estado correspondiente al año 2019.",
+          "nota": "Ref. BOE-A-2019-14635 (vigencia 2019-10-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Suplementos de crédito para la actualización extraordinaria de las entregas a cuentas de las comunidades autónomas.",
+          "nota": "Ref. BOE-A-2019-14635 (vigencia 2019-10-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Suplementos de crédito para la actualización extraordinaria de las entregas a cuenta de la participación de las entidades locales en los tributos del Estado correspondiente al año 2019.",
+          "nota": "Ref. BOE-A-2019-14635 (vigencia 2019-10-12)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2019-15229": {
+      "idBoe": "BOE-A-2019-15229",
+      "titulo": "Real Decreto 553/2019, de 27 de septiembre, de liquidación y extinción del Fondo Financiero de Ayuda al Comercio Interior (F.C.P.J.).",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20190927",
+      "fechaPublicacion": "20191024",
+      "fechaActualizacionBoe": "20251220T112117Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20191025",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2019/09/27/553",
+      "indiceScript": "leyes/BOE-A-2019-15229/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2019-15229 (vigencia 2019-10-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Liquidación del Fondo.",
+          "nota": "Ref. BOE-A-2019-15229 (vigencia 2019-10-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Extinción del Fondo.",
+          "nota": "Ref. BOE-A-2019-15229 (vigencia 2019-10-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Órgano depositario de la documentación del Fondo.",
+          "nota": "Ref. BOE-A-2019-15229 (vigencia 2019-10-25)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2019-13409": {
+      "idBoe": "BOE-A-2019-13409",
+      "titulo": "Real Decreto-ley 11/2019, de 20 de septiembre, por el que se adoptan medidas urgentes para paliar los daños causados por temporales y otras situaciones catastróficas.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20190920",
+      "fechaPublicacion": "20190921",
+      "fechaActualizacionBoe": "20251220T112113Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20190921",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2019/09/20/11",
+      "indiceScript": "leyes/BOE-A-2019-13409/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 17,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 17,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Redactado el apartado 1 conforme a la corrección de errores publicada en BOE núm. 237, de 2 de octubre de 2019. Ref. BOE-A-2019-14018",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ayudas destinadas a paliar daños personales, daños materiales en vivienda y enseres, y en establecimientos industriales, mercantiles, agrarios, marítimo-pesqueros, turísticos y de otros servicios, y por prestaciones personales o de bienes de personas físicas o jurídicas.",
+          "nota": "Ref. BOE-A-2019-13409 (vigencia 2019-09-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ayudas por daños causados en producciones agrícolas y ganaderas.",
+          "nota": "Ref. BOE-A-2019-13409 (vigencia 2019-09-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ayudas a explotaciones agrícolas y ganaderas.",
+          "nota": "Ref. BOE-A-2019-13409 (vigencia 2019-09-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Beneficios fiscales.",
+          "nota": "Ref. BOE-A-2019-13409 (vigencia 2019-09-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Medidas laborales y de Seguridad Social.",
+          "nota": "Ref. BOE-A-2019-13409 (vigencia 2019-09-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Reducciones fiscales especiales para las actividades agrarias.",
+          "nota": "Ref. BOE-A-2019-13409 (vigencia 2019-09-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Régimen de ayudas a Entidades locales en situación de emergencia.",
+          "nota": "Ref. BOE-A-2019-13409 (vigencia 2019-09-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Régimen de ayudas a Entidades locales para la recuperación de la zona siniestrada.",
+          "nota": "Ref. BOE-A-2019-13409 (vigencia 2019-09-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Inversiones realizadas para reparar los daños incluidos en el ámbito de aplicación de este real decreto-ley.",
+          "nota": "Ref. BOE-A-2019-13409 (vigencia 2019-09-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Actuaciones de restauración forestal y medioambiental.",
+          "nota": "Ref. BOE-A-2019-13409 (vigencia 2019-09-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Actuaciones en el dominio público hidráulico.",
+          "nota": "Ref. BOE-A-2019-13409 (vigencia 2019-09-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Actuaciones en el dominio público marítimo terrestre.",
+          "nota": "Ref. BOE-A-2019-13409 (vigencia 2019-09-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Daños en las demás infraestructuras públicas.",
+          "nota": "Ref. BOE-A-2019-13409 (vigencia 2019-09-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Actuaciones en relación con la financiación de avales.",
+          "nota": "Ref. BOE-A-2019-13409 (vigencia 2019-09-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Régimen de contratación.",
+          "nota": "Ref. BOE-A-2019-13409 (vigencia 2019-09-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Consorcio de Compensación de Seguros.",
+          "nota": "Ref. BOE-A-2019-13409 (vigencia 2019-09-21)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2019-9736": {
+      "idBoe": "BOE-A-2019-9736",
+      "titulo": "Real Decreto 411/2019, de 28 de junio, por el que se establecen las bases reguladoras de las subvenciones destinadas a la obtención de avales de la Sociedad Anónima Estatal de Caución Agraria por titulares de explotaciones agrarias con actividad en determinados cultivos cítricos que garanticen préstamos para financiar sus explotaciones, y se convocan dichas subvenciones para el ejercicio 2019.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20190628",
+      "fechaPublicacion": "20190629",
+      "fechaActualizacionBoe": "20251220T112105Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20190630",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2019/06/28/411",
+      "indiceScript": "leyes/BOE-A-2019-9736/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 17,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 17,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y finalidad.",
+          "nota": "Ref. BOE-A-2019-9736 (vigencia 2019-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Régimen de concesión.",
+          "nota": "Ref. BOE-A-2019-9736 (vigencia 2019-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Beneficiarios.",
+          "nota": "Ref. BOE-A-2019-9736 (vigencia 2019-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Características.",
+          "nota": "Ref. BOE-A-2019-9736 (vigencia 2019-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Solicitud de las subvenciones, documentación y plazo de presentación.",
+          "nota": "Ref. BOE-A-2019-9736 (vigencia 2019-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Instrucción del procedimiento y notificaciones.",
+          "nota": "Ref. BOE-A-2019-9736 (vigencia 2019-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Comisión de valoración.",
+          "nota": "Ref. BOE-A-2019-9736 (vigencia 2019-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Criterios de valoración de las solicitudes.",
+          "nota": "Ref. BOE-A-2019-9736 (vigencia 2019-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Resolución.",
+          "nota": "Ref. BOE-A-2019-9736 (vigencia 2019-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Justificación y pago.",
+          "nota": "Ref. BOE-A-2019-9736 (vigencia 2019-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Financiación.",
+          "nota": "Ref. BOE-A-2019-9736 (vigencia 2019-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Compatibilidad.",
+          "nota": "Ref. BOE-A-2019-9736 (vigencia 2019-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Incumplimiento y reintegro.",
+          "nota": "Ref. BOE-A-2019-9736 (vigencia 2019-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Devolución a iniciativa del perceptor.",
+          "nota": "Ref. BOE-A-2019-9736 (vigencia 2019-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Publicidad.",
+          "nota": "Ref. BOE-A-2019-9736 (vigencia 2019-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Seguimiento de las ayudas.",
+          "nota": "Ref. BOE-A-2019-9736 (vigencia 2019-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2019-9736 (vigencia 2019-06-30)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2019-9513": {
+      "idBoe": "BOE-A-2019-9513",
+      "titulo": "Real Decreto 391/2019, de 21 de junio, por el que se aprueba el Plan Técnico Nacional de la Televisión Digital Terrestre y se regulan determinados aspectos para la liberación del segundo dividendo digital.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20190621",
+      "fechaPublicacion": "20190625",
+      "fechaActualizacionBoe": "20251220T112103Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20190626",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2019/06/21/391",
+      "indiceScript": "leyes/BOE-A-2019-9513/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 15,
+      "totalBloques": 1,
+      "articulosConHistorial": 7,
+      "modificadosUltimaPasada": 15,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Aprobación del Plan técnico nacional de la televisión digital terrestre.",
+          "nota": "Se deroga por la disposición derogatoria única.1 del Real Decreto 250/2025, de 25 de marzo. Ref. BOE-A-2025-6004#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Explotación de los múltiples de la televisión digital terrestre de cobertura estatal y autonómica.",
+          "nota": "Se deroga por la disposición derogatoria única.1 del Real Decreto 250/2025, de 25 de marzo. Ref. BOE-A-2025-6004#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Utilización de canales radioeléctricos en los múltiples digitales.",
+          "nota": "Se deroga el apartado 1 por la disposición derogatoria única.1 del Real Decreto 250/2025, de 25 de marzo. Ref. BOE-A-2025-6004#dd",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Regulación del proceso de liberación de la banda de frecuencias 694 MHz a 790 MHz por la Corporación de Radio y Televisión Española.",
+          "nota": "Ref. BOE-A-2019-9513 (vigencia 2019-06-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Regulación del proceso de liberación de la banda de frecuencias 694 MHz a 790 MHz por los titulares de licencias del servicio de comunicación audiovisual televisiva digital terrestre de cobertura estatal.",
+          "nota": "Ref. BOE-A-2019-9513 (vigencia 2019-06-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Regulación del proceso de liberación de la banda de frecuencias 694 MHz a 790 MHz por el servicio de televisión digital terrestre de cobertura autonómica.",
+          "nota": "Ref. BOE-A-2019-9513 (vigencia 2019-06-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Número de canales de televisión en cada múltiple digital y emisión en alta definición.",
+          "nota": "Se deroga por la disposición derogatoria única.1 del Real Decreto 250/2025, de 25 de marzo. Ref. BOE-A-2025-6004#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Características de los aparatos receptores de televisión digital terrestre.",
+          "nota": "Se deroga por la disposición derogatoria única.1 del Real Decreto 250/2025, de 25 de marzo. Ref. BOE-A-2025-6004#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Especificaciones técnicas de las emisiones de televisión digital terrestre en alta definición.",
+          "nota": "Se deroga por la disposición derogatoria única.1 del Real Decreto 250/2025, de 25 de marzo. Ref. BOE-A-2025-6004#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Especificaciones técnicas de las emisiones de televisión digital terrestre en ultraalta definición.",
+          "nota": "Se deroga por la disposición derogatoria única.1 del Real Decreto 250/2025, de 25 de marzo. Ref. BOE-A-2025-6004#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-1-2",
+          "titulo": "Artículo 1. Banda de frecuencias.",
+          "nota": "Ref. BOE-A-2019-9513 (vigencia 2019-06-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2-2",
+          "titulo": "Artículo 2. Múltiples digitales.",
+          "nota": "Ref. BOE-A-2019-9513 (vigencia 2019-06-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3-2",
+          "titulo": "Artículo 3. Especificaciones técnicas de los transmisores.",
+          "nota": "Ref. BOE-A-2019-9513 (vigencia 2019-06-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4-2",
+          "titulo": "Artículo 4. Características técnicas de las estaciones.",
+          "nota": "Ref. BOE-A-2019-9513 (vigencia 2019-06-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5-2",
+          "titulo": "Artículo 5. Coordinación internacional.",
+          "nota": "Ref. BOE-A-2019-9513 (vigencia 2019-06-26)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2019-10359": {
+      "idBoe": "BOE-A-2019-10359",
+      "titulo": "Real Decreto 430/2019, de 12 de julio, por el que se establecen los umbrales de renta y patrimonio familiar y las cuantías de las becas y ayudas al estudio para el curso 2019-2020.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20190712",
+      "fechaPublicacion": "20190713",
+      "fechaActualizacionBoe": "20251220T112059Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20190714",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2019/07/12/430",
+      "indiceScript": "leyes/BOE-A-2019-10359/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2019-10359 (vigencia 2019-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2019-10359 (vigencia 2019-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Cuantías de las becas y ayudas al estudio de carácter general para las enseñanzas a que se refieren las letras a) a i) del apartado 1 del artículo 2.",
+          "nota": "Ref. BOE-A-2019-10359 (vigencia 2019-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Cuantías de las becas y ayudas al estudio de carácter general para las enseñanzas a que se refieren las letras j), k) y l) del apartado 1 del artículo 2.",
+          "nota": "Ref. BOE-A-2019-10359 (vigencia 2019-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Cuantía variable.",
+          "nota": "Ref. BOE-A-2019-10359 (vigencia 2019-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Cuantías adicionales.",
+          "nota": "Ref. BOE-A-2019-10359 (vigencia 2019-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Estudios comprendidos.",
+          "nota": "Ref. BOE-A-2019-10359 (vigencia 2019-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Umbrales de renta familiar.",
+          "nota": "Ref. BOE-A-2019-10359 (vigencia 2019-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Cálculo de la renta familiar.",
+          "nota": "Ref. BOE-A-2019-10359 (vigencia 2019-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Deducciones de la renta familiar.",
+          "nota": "Ref. BOE-A-2019-10359 (vigencia 2019-07-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Otros umbrales indicativos.",
+          "nota": "Ref. BOE-A-2019-10359 (vigencia 2019-07-14)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2019-7782": {
+      "idBoe": "BOE-A-2019-7782",
+      "titulo": "Real Decreto 310/2019, de 26 de abril, por el que se regula el régimen retributivo del personal investigador funcionario de las escalas científicas de los Organismos Públicos de Investigación de la Administración General del Estado y se crea la Comisión Evaluadora del Desempeño de la Actividad Científico-Tecnológica.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20190426",
+      "fechaPublicacion": "20190525",
+      "fechaActualizacionBoe": "20251220T112055Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20190526",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2019/04/26/310",
+      "indiceScript": "leyes/BOE-A-2019-7782/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 12,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 12,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2019-7782 (vigencia 2019-05-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2019-7782 (vigencia 2019-05-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Régimen retributivo.",
+          "nota": "Ref. BOE-A-2019-7782 (vigencia 2019-05-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Complemento de destino.",
+          "nota": "Ref. BOE-A-2019-7782 (vigencia 2019-05-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Complemento específico.",
+          "nota": "Ref. BOE-A-2019-7782 (vigencia 2019-05-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. El complemento de productividad.",
+          "nota": "Ref. BOE-A-2019-7782 (vigencia 2019-05-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Normas comunes de las evaluaciones para determinar el componente por méritos investigadores del complemento específico y el componente por actividad investigadora del complemento de productividad.",
+          "nota": "Ref. BOE-A-2019-7782 (vigencia 2019-05-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Naturaleza, fines y objetivos.",
+          "nota": "Ref. BOE-A-2019-7782 (vigencia 2019-05-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Funciones.",
+          "nota": "Ref. BOE-A-2019-7782 (vigencia 2019-05-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Composición.",
+          "nota": "Ref. BOE-A-2019-7782 (vigencia 2019-05-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Funcionamiento.",
+          "nota": "Ref. BOE-A-2019-7782 (vigencia 2019-05-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Uso de medios electrónicos.",
+          "nota": "Ref. BOE-A-2019-7782 (vigencia 2019-05-26)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2019-7429": {
+      "idBoe": "BOE-A-2019-7429",
+      "titulo": "Real Decreto 347/2019, de 17 de mayo, por el que se establecen las bases reguladoras para la concesión de subvenciones destinadas a programas plurirregionales de formación dirigidos a los profesionales del medio rural.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20190517",
+      "fechaPublicacion": "20190518",
+      "fechaActualizacionBoe": "20251220T112054Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20190519",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2019/05/17/347",
+      "indiceScript": "leyes/BOE-A-2019-7429/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 21,
+      "totalBloques": 1,
+      "articulosConHistorial": 14,
+      "modificadosUltimaPasada": 21,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2019-7429 (vigencia 2019-05-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Beneficiarios y requisitos.",
+          "nota": "Se modifica el apartado 2 y la letra d) del apartado 3 por el art. único.2 del Real Decreto 71/2025, de 4 de febrero. Ref. BOE-A-2025-2040",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Destinatarios de las actividades formativas.",
+          "nota": "Se modifica por el art. único.2 del Real Decreto 206/2023, de 28 de marzo. Ref. BOE-A-2023-7940",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Requisitos de los programas y actividades formativas subvencionables.",
+          "nota": "Se modifican los apartados 4.2 y 6 y se añade el apartado 7 por el art. único.3 del Real Decreto 71/2025, de 4 de febrero. Ref. BOE-A-2025-2040",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Objetivos y temáticas de las actividades formativas.",
+          "nota": "Se modifica por el art. único.4 del Real Decreto 206/2023, de 28 de marzo. Ref. BOE-A-2023-7940",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Presentación de solicitudes y documentación necesaria.",
+          "nota": "Se suprime el punto 2º del apartado 4.f) por el art. único.4 del Real Decreto 71/2025, de 4 de febrero. Ref. BOE-A-2025-2040",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Comunicaciones electrónicas.",
+          "nota": "Ref. BOE-A-2019-7429 (vigencia 2019-05-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Instrucción del procedimiento.",
+          "nota": "Se modifica por el art. único.5 del Real Decreto 71/2025, de 4 de febrero. Ref. BOE-A-2025-2040",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Financiación, cuantía de las ayudas, criterios de distribución y difusión.",
+          "nota": "Se añade un párrafo final al apartado 3 por el art. único.6 del Real Decreto 71/2025, de 4 de febrero. Ref. BOE-A-2025-2040",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Criterios de valoración.",
+          "nota": "Ref. BOE-A-2019-7429 (vigencia 2019-05-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Comisión de valoración.",
+          "nota": "Se modifica la letra b) del apartado 1 por la disposición final 2.1 del Real Decreto 1039/2025, de 19 de noviembre. Ref. BOE-A-2025-23421",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Gastos subvencionables.",
+          "nota": "Se suprime por el art. único.8 del Real Decreto 206/2023, de 28 de marzo. Ref. BOE-A-2023-7940",
+          "derogado": true
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Resolución.",
+          "nota": "Ref. BOE-A-2019-7429 (vigencia 2019-05-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Obligaciones de las entidades beneficiarias y modificación de la resolución.",
+          "nota": "Se modifica la letra d) y se añade la letra p) al apartado 1 por el art. único.8 del Real Decreto 71/2025, de 4 de febrero. Ref. BOE-A-2025-2040",
+          "derogado": false
+        },
+        {
+          "slug": "art-14-bis",
+          "titulo": "Artículo 14 bis. Subcontratación de actividades.",
+          "nota": "Se añade por el art. único.9 del Real Decreto 71/2025, de 4 de febrero. Ref. BOE-A-2025-2040",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Anticipos de pago.",
+          "nota": "Se modifica por el art. único.10 del Real Decreto 71/2025, de 4 de febrero. Ref. BOE-A-2025-2040",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Justificación de los gastos, cuantía de la ayuda y pagos.",
+          "nota": "Se modifica por el art. único.11 del Real Decreto 71/2025, de 4 de febrero. Ref. BOE-A-2025-2040",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Incompatibilidad con otras ayudas.",
+          "nota": "Ref. BOE-A-2019-7429 (vigencia 2019-05-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Incumplimientos, penalizaciones y reintegro de las cantidades percibidas.",
+          "nota": "Se modifica por el art. único.12 del Real Decreto 71/2025, de 4 de febrero. Ref. BOE-A-2025-2040",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Seguimiento y control.",
+          "nota": "Se modifican los apartados 2, 5 y 6 por el art. único.13 del Real Decreto 71/2025, de 4 de febrero. Ref. BOE-A-2025-2040",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Normativa aplicable.",
+          "nota": "Ref. BOE-A-2019-7429 (vigencia 2019-05-19)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2019-7347": {
+      "idBoe": "BOE-A-2019-7347",
+      "titulo": "Real Decreto 300/2019, de 26 de abril, por el que se crea la especialidad de Timple en las enseñanzas profesionales de música y se establecen los aspectos básicos del currículo de esta especialidad, y se modifica el Real Decreto 1577/2006, de 22 de diciembre, por el que se fijan los aspectos básicos del currículo de las enseñanzas profesionales de música reguladas por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20190426",
+      "fechaPublicacion": "20190517",
+      "fechaActualizacionBoe": "20251220T112053Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20190518",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2019/04/26/300",
+      "indiceScript": "leyes/BOE-A-2019-7347/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2019-7347 (vigencia 2019-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Asignaturas que constituyen el currículo.",
+          "nota": "Ref. BOE-A-2019-7347 (vigencia 2019-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Enseñanzas mínimas.",
+          "nota": "Ref. BOE-A-2019-7347 (vigencia 2019-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Tiempos lectivos mínimos.",
+          "nota": "Ref. BOE-A-2019-7347 (vigencia 2019-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Titulación.",
+          "nota": "Ref. BOE-A-2019-7347 (vigencia 2019-05-18)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2019-6351": {
+      "idBoe": "BOE-A-2019-6351",
+      "titulo": "Real Decreto 317/2019, de 26 de abril, por el que se define la medida de mitigación equivalente a la participación en el régimen de comercio de derechos de emisión en el periodo 2021-2025 y se regulan determinados aspectos relacionados con la exclusión de instalaciones de bajas emisiones del régimen del comercio de derechos de emisión de gases de efecto invernadero.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20190426",
+      "fechaPublicacion": "20190430",
+      "fechaActualizacionBoe": "20251220T112044Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20190501",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2019/04/26/317",
+      "indiceScript": "leyes/BOE-A-2019-6351/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2019-6351 (vigencia 2019-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Medida considerada equivalente a la participación en el régimen de comercio de derechos de emisión.",
+          "nota": "Ref. BOE-A-2019-6351 (vigencia 2019-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Arrastre de cuota de emisiones en el periodo 2021-2025.",
+          "nota": "Se modifica el párrafo segundo por la disposición adicional 3 del Real Decreto 203/2024, de 27 de febrero. Ref. BOE-A-2024-3789#da-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Entrega de derechos de emisión.",
+          "nota": "Ref. BOE-A-2019-6351 (vigencia 2019-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Incumplimiento de la medida equivalente.",
+          "nota": "Ref. BOE-A-2019-6351 (vigencia 2019-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Informe del Ministerio para la Transición Ecológica.",
+          "nota": "Ref. BOE-A-2019-6351 (vigencia 2019-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Sistema de seguimiento, verificación y notificación.",
+          "nota": "Ref. BOE-A-2019-6351 (vigencia 2019-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Reintroducción en el régimen de comercio de derechos de emisión de las instalaciones de pequeño tamaño y hospitales.",
+          "nota": "Ref. BOE-A-2019-6351 (vigencia 2019-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Aspectos relacionados con la reintroducción en el régimen de comercio de derechos de emisión de las instalaciones excluidas que emiten menos de 2.500 toneladas para el periodo 2021-2025.",
+          "nota": "Ref. BOE-A-2019-6351 (vigencia 2019-05-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2019-5816": {
+      "idBoe": "BOE-A-2019-5816",
+      "titulo": "Real Decreto 239/2019, de 5 de abril, por el que se establecen las condiciones para el desarrollo de la actividad de pesca-turismo.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20190405",
+      "fechaPublicacion": "20190417",
+      "fechaActualizacionBoe": "20251220T112043Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20190515",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2019/04/05/239",
+      "indiceScript": "leyes/BOE-A-2019-5816/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2019-5816 (vigencia 2019-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2019-5816 (vigencia 2019-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Régimen jurídico de los turistas y presunción de embarque.",
+          "nota": "Ref. BOE-A-2019-5816 (vigencia 2019-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Requisitos de acceso al ejercicio de la actividad de pesca-turismo.",
+          "nota": "Ref. BOE-A-2019-5816 (vigencia 2019-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Condiciones de complementariedad y compatibilidad con la actividad pesquera.",
+          "nota": "Ref. BOE-A-2019-5816 (vigencia 2019-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Condiciones de seguridad y habitabilidad para desarrollar la pesca-turismo.",
+          "nota": "Ref. BOE-A-2019-5816 (vigencia 2019-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Seguro obligatorio.",
+          "nota": "Ref. BOE-A-2019-5816 (vigencia 2019-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Condiciones de comercialización de los productos pesqueros obtenidos.",
+          "nota": "Ref. BOE-A-2019-5816 (vigencia 2019-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Seguimiento y control de la actividad de pesca-turismo.",
+          "nota": "Ref. BOE-A-2019-5816 (vigencia 2019-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Obligaciones y responsabilidades en materia de medio ambiente.",
+          "nota": "Ref. BOE-A-2019-5816 (vigencia 2019-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Régimen fiscal de las actividades de pesca-turismo.",
+          "nota": "Ref. BOE-A-2019-5816 (vigencia 2019-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Protección social de las personas trabajadoras dedicadas a la actividad de pesca-turismo.",
+          "nota": "Ref. BOE-A-2019-5816 (vigencia 2019-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2019-5816 (vigencia 2019-05-15)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2019-5332": {
+      "idBoe": "BOE-A-2019-5332",
+      "titulo": "Real Decreto 163/2019, de 22 de marzo, por el que se aprueba la Instrucción Técnica para la realización del control de producción de los hormigones fabricados en central.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20190322",
+      "fechaPublicacion": "20190410",
+      "fechaActualizacionBoe": "20251220T112040Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20190701",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2019/03/22/163",
+      "indiceScript": "leyes/BOE-A-2019-5332/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-de-la-instruccion-tecnica-para-la-",
+          "titulo": "Artículo único. Aprobación de la Instrucción Técnica para la realización del control de producción de los hormigones fabricados en central.",
+          "nota": "Ref. BOE-A-2019-5332 (vigencia 2019-07-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2019-5243": {
+      "idBoe": "BOE-A-2019-5243",
+      "titulo": "Real Decreto 242/2019, de 5 de abril, por el que se regula el régimen jurídico del personal del Ministerio de Justicia que lleva a cabo la acción en el exterior en materia de justicia.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20190405",
+      "fechaPublicacion": "20190409",
+      "fechaActualizacionBoe": "20251220T112039Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20190410",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2019/04/05/242",
+      "indiceScript": "leyes/BOE-A-2019-5243/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2019-5243 (vigencia 2019-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2019-5243 (vigencia 2019-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Tipos de puestos para el personal dependiente del Ministerio de Justicia en el exterior.",
+          "nota": "Ref. BOE-A-2019-5243 (vigencia 2019-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Convocatoria, selección y nombramiento.",
+          "nota": "Ref. BOE-A-2019-5243 (vigencia 2019-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Requisitos.",
+          "nota": "Ref. BOE-A-2019-5243 (vigencia 2019-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Acreditación.",
+          "nota": "Ref. BOE-A-2019-5243 (vigencia 2019-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Cese del personal en el exterior.",
+          "nota": "Ref. BOE-A-2019-5243 (vigencia 2019-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Dependencia.",
+          "nota": "Ref. BOE-A-2019-5243 (vigencia 2019-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Plazos de ocupación de puestos en el exterior.",
+          "nota": "Ref. BOE-A-2019-5243 (vigencia 2019-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Magistraturas de enlace.",
+          "nota": "Ref. BOE-A-2019-5243 (vigencia 2019-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Funciones.",
+          "nota": "Ref. BOE-A-2019-5243 (vigencia 2019-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Consejerías de Justicia.",
+          "nota": "Ref. BOE-A-2019-5243 (vigencia 2019-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Funciones.",
+          "nota": "Ref. BOE-A-2019-5243 (vigencia 2019-04-10)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2019-4151": {
+      "idBoe": "BOE-A-2019-4151",
+      "titulo": "Real Decreto 92/2019, de 1 de marzo, por el que se crea la especialidad de Asturianada en las enseñanzas profesionales de Música y se establecen los aspectos básicos del currículo de esta especialidad.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20190301",
+      "fechaPublicacion": "20190322",
+      "fechaActualizacionBoe": "20251220T112036Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20190323",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2019/03/01/92",
+      "indiceScript": "leyes/BOE-A-2019-4151/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2019-4151 (vigencia 2019-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Asignaturas que constituyen el currículo.",
+          "nota": "Ref. BOE-A-2019-4151 (vigencia 2019-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Enseñanzas mínimas.",
+          "nota": "Ref. BOE-A-2019-4151 (vigencia 2019-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Tiempos lectivos mínimos.",
+          "nota": "Ref. BOE-A-2019-4151 (vigencia 2019-03-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Titulación.",
+          "nota": "Ref. BOE-A-2019-4151 (vigencia 2019-03-23)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2019-4671": {
+      "idBoe": "BOE-A-2019-4671",
+      "titulo": "Real Decreto 130/2019, de 8 de marzo, por el que se regula la Base de Datos Nacional de Subvenciones y la publicidad de las subvenciones y demás ayudas públicas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20190308",
+      "fechaPublicacion": "20190330",
+      "fechaActualizacionBoe": "20251220T112033Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20190419",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2019/03/08/130",
+      "indiceScript": "leyes/BOE-A-2019-4671/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2019-4671 (vigencia 2019-04-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito objetivo de la BDNS.",
+          "nota": "Ref. BOE-A-2019-4671 (vigencia 2019-04-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito subjetivo de la BDNS.",
+          "nota": "Téngase en cuenta que se declara inconstitucional y nulo el inciso destacado del apartado 1 in fine por Sentencia del TC 37/2021, de 18 de febrero. Ref. BOE-A-2021-4512",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Contenido de la información a suministrar a la BDNS.",
+          "nota": "Ref. BOE-A-2019-4671 (vigencia 2019-04-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Procedimiento para el suministro de información.",
+          "nota": "Ref. BOE-A-2019-4671 (vigencia 2019-04-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Tramitación de la convocatoria.",
+          "nota": "Ref. BOE-A-2019-4671 (vigencia 2019-04-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Publicidad de las subvenciones y ayudas públicas.",
+          "nota": "Ref. BOE-A-2019-4671 (vigencia 2019-04-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Cesión de los datos contenidos en la BDNS.",
+          "nota": "Ref. BOE-A-2019-4671 (vigencia 2019-04-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Administración y custodia de la BDNS.",
+          "nota": "Ref. BOE-A-2019-4671 (vigencia 2019-04-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Responsabilidad del suministro de la información a la BDNS.",
+          "nota": "Ref. BOE-A-2019-4671 (vigencia 2019-04-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Procedimiento sancionador.",
+          "nota": "Ref. BOE-A-2019-4671 (vigencia 2019-04-19)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2019-4674": {
+      "idBoe": "BOE-A-2019-4674",
+      "titulo": "Real Decreto 207/2019, de 29 de marzo, por el que se regula el sistema nacional de admisión de miembros y socios de la Red EURES en España.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20190329",
+      "fechaPublicacion": "20190330",
+      "fechaActualizacionBoe": "20251220T112033Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20190331",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2019/03/29/207",
+      "indiceScript": "leyes/BOE-A-2019-4674/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 17,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 17,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2019-4674 (vigencia 2019-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definición de los miembros y los socios de EURES en España.",
+          "nota": "Ref. BOE-A-2019-4674 (vigencia 2019-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Autorización de miembros o de socios de EURES en España, que no sean Servicios Públicos de Empleo.",
+          "nota": "Ref. BOE-A-2019-4674 (vigencia 2019-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Oficina Nacional de Coordinación de la Red EURES en España.",
+          "nota": "Ref. BOE-A-2019-4674 (vigencia 2019-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Los Servicios Públicos de Empleo como miembros de EURES en España.",
+          "nota": "Ref. BOE-A-2019-4674 (vigencia 2019-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2019-4674 (vigencia 2019-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Gratuidad de la prestación de servicios EURES.",
+          "nota": "Ref. BOE-A-2019-4674 (vigencia 2019-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Obligaciones de los miembros y los socios de EURES en función de las tareas a desarrollar.",
+          "nota": "Ref. BOE-A-2019-4674 (vigencia 2019-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Espacio EURES de los miembros y socios de EURES en España en el Sistema de Información de los Servicios Públicos de Empleo.",
+          "nota": "Ref. BOE-A-2019-4674 (vigencia 2019-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Seguimiento y análisis.",
+          "nota": "Ref. BOE-A-2019-4674 (vigencia 2019-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Iniciación del procedimiento de autorización.",
+          "nota": "Ref. BOE-A-2019-4674 (vigencia 2019-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Instrucción del procedimiento.",
+          "nota": "Ref. BOE-A-2019-4674 (vigencia 2019-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Requisitos.",
+          "nota": "Ref. BOE-A-2019-4674 (vigencia 2019-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Terminación del procedimiento.",
+          "nota": "Ref. BOE-A-2019-4674 (vigencia 2019-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Vigencia de la autorización.",
+          "nota": "Ref. BOE-A-2019-4674 (vigencia 2019-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Conversión de socio a miembro o viceversa.",
+          "nota": "Ref. BOE-A-2019-4674 (vigencia 2019-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Revocación de la autorización.",
+          "nota": "Ref. BOE-A-2019-4674 (vigencia 2019-03-31)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2019-4675": {
+      "idBoe": "BOE-A-2019-4675",
+      "titulo": "Real Decreto 216/2019, de 29 de marzo, por el que se aprueba la lista de especies exóticas invasoras preocupantes para la región ultraperiférica de las islas Canarias y por el que se modifica el Real Decreto 630/2013, de 2 de agosto, por el que se regula el Catálogo español de especies exóticas invasoras.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20190329",
+      "fechaPublicacion": "20190330",
+      "fechaActualizacionBoe": "20251220T112033Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20190331",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2019/03/29/216",
+      "indiceScript": "leyes/BOE-A-2019-4675/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 12,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 12,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Aprobación de la lista de especies exóticas invasoras preocupantes para la región ultraperiférica de las islas Canarias.",
+          "nota": "Ref. BOE-A-2019-4675 (vigencia 2019-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Restricciones sobre las especies exóticas invasoras preocupantes para la región ultraperiférica de las islas Canarias.",
+          "nota": "Ref. BOE-A-2019-4675 (vigencia 2019-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Permisos para investigación o conservación ex situ.",
+          "nota": "Ref. BOE-A-2019-4675 (vigencia 2019-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Autorizaciones para otras actuaciones.",
+          "nota": "Ref. BOE-A-2019-4675 (vigencia 2019-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Planes de acción sobre las vías de introducción de las especies exóticas invasoras.",
+          "nota": "Ref. BOE-A-2019-4675 (vigencia 2019-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Sistema de vigilancia de las especies exóticas invasoras preocupantes para las islas Canarias.",
+          "nota": "Ref. BOE-A-2019-4675 (vigencia 2019-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Controles oficiales.",
+          "nota": "Ref. BOE-A-2019-4675 (vigencia 2019-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Notificaciones de detección temprana.",
+          "nota": "Ref. BOE-A-2019-4675 (vigencia 2019-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Erradicación rápida en una fase inicial de invasión.",
+          "nota": "Ref. BOE-A-2019-4675 (vigencia 2019-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Medidas de gestión.",
+          "nota": "Ref. BOE-A-2019-4675 (vigencia 2019-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Reparación de ecosistemas dañados.",
+          "nota": "Ref. BOE-A-2019-4675 (vigencia 2019-03-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2019-4675 (vigencia 2019-03-31)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2019-4248": {
+      "idBoe": "BOE-A-2019-4248",
+      "titulo": "Real Decreto 131/2019, de 8 de marzo, por el que se desarrolla la obligación de consignación de buques.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20190308",
+      "fechaPublicacion": "20190323",
+      "fechaActualizacionBoe": "20251220T112029Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20190701",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2019/03/08/131",
+      "indiceScript": "leyes/BOE-A-2019-4248/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 2,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2019-4248 (vigencia 2019-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definición de consignatario de buques.",
+          "nota": "Ref. BOE-A-2019-4248 (vigencia 2019-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Obligación de consignación para los buques nacionales.",
+          "nota": "Ref. BOE-A-2019-4248 (vigencia 2019-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Obligación de consignación para los buques extranjeros.",
+          "nota": "Ref. BOE-A-2019-4248 (vigencia 2019-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Cumplimiento de sus obligaciones.",
+          "nota": "Ref. BOE-A-2019-4248 (vigencia 2019-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Cambio de consignatario.",
+          "nota": "Ref. BOE-A-2019-4248 (vigencia 2019-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Requisitos para el ejercicio de su actividad.",
+          "nota": "Ref. BOE-A-2019-4248 (vigencia 2019-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Registro de Consignatarios.",
+          "nota": "Ref. BOE-A-2019-4248 (vigencia 2019-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Disponibilidad de medios.",
+          "nota": "Ref. BOE-A-2019-4248 (vigencia 2019-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Estadía de los buques.",
+          "nota": "Ref. BOE-A-2019-4248 (vigencia 2019-07-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2019-4357": {
+      "idBoe": "BOE-A-2019-4357",
+      "titulo": "Real Decreto 78/2019, de 22 de febrero, por el que se aprueba el Reglamento que desarrolla la Ley 49/1999, de 20 de diciembre, sobre medidas de control de sustancias químicas susceptibles de desvío para la fabricación de armas químicas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20190222",
+      "fechaPublicacion": "20190326",
+      "fechaActualizacionBoe": "20251220T112029Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20190327",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2019/02/22/78",
+      "indiceScript": "leyes/BOE-A-2019-4357/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 39,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 39,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento",
+          "titulo": "Artículo único. Aprobación del Reglamento.",
+          "nota": "Ref. BOE-A-2019-4357 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2019-4357 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2019-4357 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Sustancias y actividades sujetas a control.",
+          "nota": "Ref. BOE-A-2019-4357 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Sujetos obligados.",
+          "nota": "Ref. BOE-A-2019-4357 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Garantía de seguridad.",
+          "nota": "Ref. BOE-A-2019-4357 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Cumplimiento de obligaciones en el extranjero.",
+          "nota": "Ref. BOE-A-2019-4357 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Suministro de información por los sujetos obligados.",
+          "nota": "Ref. BOE-A-2019-4357 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Información a suministrar.",
+          "nota": "Ref. BOE-A-2019-4357 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Plazos.",
+          "nota": "Ref. BOE-A-2019-4357 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Obligaciones de conservación de documentos.",
+          "nota": "Ref. BOE-A-2019-4357 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Disposiciones generales.",
+          "nota": "Ref. BOE-A-2019-4357 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Fines.",
+          "nota": "Ref. BOE-A-2019-4357 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Estructura.",
+          "nota": "Ref. BOE-A-2019-4357 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Contenido.",
+          "nota": "Ref. BOE-A-2019-4357 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Inscripción en el Registro.",
+          "nota": "Ref. BOE-A-2019-4357 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Llevanza del registro.",
+          "nota": "Ref. BOE-A-2019-4357 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Acceso al Registro.",
+          "nota": "Ref. BOE-A-2019-4357 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Protección de datos.",
+          "nota": "Ref. BOE-A-2019-4357 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Facultad de inspección.",
+          "nota": "Ref. BOE-A-2019-4357 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Arreglos logísticos.",
+          "nota": "Ref. BOE-A-2019-4357 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Grupo nacional de acompañamiento.",
+          "nota": "Ref. BOE-A-2019-4357 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Funciones del grupo nacional de acompañamiento.",
+          "nota": "Ref. BOE-A-2019-4357 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Notificación de una Inspección OPAQ.",
+          "nota": "Ref. BOE-A-2019-4357 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Objeto de la inspección.",
+          "nota": "Ref. BOE-A-2019-4357 (vigencia 2019-03-27)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2019-4359": {
+      "idBoe": "BOE-A-2019-4359",
+      "titulo": "Real Decreto 80/2019, de 22 de febrero, por el que se crea la Academia Joven de España y se aprueban sus estatutos.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20190222",
+      "fechaPublicacion": "20190326",
+      "fechaActualizacionBoe": "20251220T112029Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20190327",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2019/02/22/80",
+      "indiceScript": "leyes/BOE-A-2019-4359/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 33,
+      "totalBloques": 8,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 33,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-creacion-de-la-academia-joven-espana",
+          "titulo": "Artículo único. Creación de la Academia Joven España.",
+          "nota": "Ref. BOE-A-2019-4359 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza, régimen jurídico y campo de actividad.",
+          "nota": "Ref. BOE-A-2019-4359 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial y sede.",
+          "nota": "Ref. BOE-A-2019-4359 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Fines.",
+          "nota": "Ref. BOE-A-2019-4359 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Emblemas y distintivos.",
+          "nota": "Ref. BOE-A-2019-4359 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Clases de Académicos.",
+          "nota": "Ref. BOE-A-2019-4359 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Académicos de Número.",
+          "nota": "Ref. BOE-A-2019-4359 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Académicos Correspondientes (exmiembros).",
+          "nota": "Ref. BOE-A-2019-4359 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Académicos de Honor.",
+          "nota": "Ref. BOE-A-2019-4359 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Derechos.",
+          "nota": "Ref. BOE-A-2019-4359 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Deberes.",
+          "nota": "Ref. BOE-A-2019-4359 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Junta General.",
+          "nota": "Ref. BOE-A-2019-4359 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Junta de Gobierno.",
+          "nota": "Ref. BOE-A-2019-4359 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Presidente y Vicepresidente.",
+          "nota": "Ref. BOE-A-2019-4359 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Secretario.",
+          "nota": "Ref. BOE-A-2019-4359 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Vocales de la Junta de Gobierno.",
+          "nota": "Ref. BOE-A-2019-4359 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Tesorero.",
+          "nota": "Ref. BOE-A-2019-4359 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Elección de cargos de la Junta de Gobierno.",
+          "nota": "Ref. BOE-A-2019-4359 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Composición del patrimonio.",
+          "nota": "Ref. BOE-A-2019-4359 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Aplicación de los fondos.",
+          "nota": "Ref. BOE-A-2019-4359 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Régimen de contabilidad y control de cuentas.",
+          "nota": "Ref. BOE-A-2019-4359 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Clases de reuniones.",
+          "nota": "Ref. BOE-A-2019-4359 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Sesiones públicas.",
+          "nota": "Ref. BOE-A-2019-4359 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Sesiones privadas.",
+          "nota": "Ref. BOE-A-2019-4359 (vigencia 2019-03-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Presidencia de los actos corporativos públicos.",
+          "nota": "Ref. BOE-A-2019-4359 (vigencia 2019-03-27)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2019-3816": {
+      "idBoe": "BOE-A-2019-3816",
+      "titulo": "Real Decreto 146/2019, de 15 de marzo, por el que se establecen las bases reguladoras de la concesión de subvenciones a entidades de mujeres rurales de ámbito nacional para la realización de actividades de especial interés para impulsar el papel de las mujeres en el desarrollo rural.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20190315",
+      "fechaPublicacion": "20190316",
+      "fechaActualizacionBoe": "20251220T112027Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20190317",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2019/03/15/146",
+      "indiceScript": "leyes/BOE-A-2019-3816/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 22,
+      "totalBloques": 1,
+      "articulosConHistorial": 16,
+      "modificadosUltimaPasada": 22,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y actividades subvencionables.",
+          "nota": "Se añade el apartado 5 por el art. 1.1 del Real Decreto 921/2024, de 17 de septiembre. Ref. BOE-A-2024-18619",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Se modifica el párrafo segundo por el art. 1.2 del Real Decreto 921/2024, de 17 de septiembre. Ref. BOE-A-2024-18619",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Entidades beneficiarias y sus requisitos.",
+          "nota": "Se modifica la letra b) del apartado 2 por el art. único.3 del Real Decreto 662/2023, de 18 de julio. Ref. BOE-A-2023-16646",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Cuantía de las ayudas y criterios de distribución.",
+          "nota": "Se modifica el apartado 3 por el art. único.4 del Real Decreto 662/2023, de 18 de julio. Ref. BOE-A-2023-16646",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Contenidos y requisitos de las actividades subvencionables.",
+          "nota": "Se modifica la letra d) del apartado 2 por el art. 1.3 del Real Decreto 921/2024, de 17 de septiembre. Ref. BOE-A-2024-18619",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Criterios de valoración.",
+          "nota": "Se modifican los apartados 3 y 4 por el art. único.6 del Real Decreto 662/2023, de 18 de julio. Ref. BOE-A-2023-16646",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Gastos subvencionables.",
+          "nota": "Se suprime por el art. único.7 del Real Decreto 662/2023, de 18 de julio. Ref. BOE-A-2023-16646",
+          "derogado": true
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Compatibilidad y límite de las ayudas.",
+          "nota": "Ref. BOE-A-2019-3816 (vigencia 2019-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Solicitudes y documentación.",
+          "nota": "Se modifican los apartados 4 y 5 por el art. 1.4 y 5 del Real Decreto 921/2024, de 17 de septiembre. Ref. BOE-A-2024-18619",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Comunicaciones electrónicas.",
+          "nota": "Se modifica por el art. único.9 del Real Decreto 662/2023, de 18 de julio. Ref. BOE-A-2023-16646",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Ordenación, instrucción y resolución del procedimiento.",
+          "nota": "Se modifican los apartados 2.a) y 7 por el art. único.10 del Real Decreto 662/2023, de 18 de julio. Ref. BOE-A-2023-16646",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Duración del procedimiento.",
+          "nota": "Ref. BOE-A-2019-3816 (vigencia 2019-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Obligaciones de las entidades beneficiarias.",
+          "nota": "Se modifica la letra f) por el art. 1.6 del Real Decreto 921/2024, de 17 de septiembre. Ref. BOE-A-2024-18619",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Justificación de los gastos y pago.",
+          "nota": "Se modifica por el art. único.11 del Real Decreto 662/2023, de 18 de julio. Ref. BOE-A-2023-16646",
+          "derogado": false
+        },
+        {
+          "slug": "art-14-bis",
+          "titulo": "Artículo 14 bis. Gastos subvencionables.",
+          "nota": "Se añade por el art. único.12 del Real Decreto 662/2023, de 18 de julio. Ref. BOE-A-2023-16646",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Modificación de la resolución.",
+          "nota": "Ref. BOE-A-2019-3816 (vigencia 2019-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Graduación de incumplimientos y obligación de reintegro.",
+          "nota": "Se modifica por el art. único.13 del Real Decreto 662/2023, de 18 de julio. Ref. BOE-A-2023-16646",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Seguimiento y evaluación.",
+          "nota": "Se modifican los apartados 2 y 4 por el art. 1.5 del Real Decreto 810/2020, de 8 de septiembre. Ref. BOE-A-2020-10367#ap",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Subcontratación de actividades.",
+          "nota": "Se modifica el apartado 3 por el art. único.14 del Real Decreto 662/2023, de 18 de julio. Ref. BOE-A-2023-16646",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Anticipos de pago.",
+          "nota": "Se modifica por el art. único.15 del Real Decreto 662/2023, de 18 de julio. Ref. BOE-A-2023-16646",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Instrucciones de justificación.",
+          "nota": "Ref. BOE-A-2019-3816 (vigencia 2019-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Tramitación anticipada.",
+          "nota": "Ref. BOE-A-2019-3816 (vigencia 2019-03-17)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2019-3908": {
+      "idBoe": "BOE-A-2019-3908",
+      "titulo": "Real Decreto 91/2019, de 1 de marzo, por el que se regula la composición y funcionamiento del Consejo Asesor de Prevención y Lucha contra el Fraude a los intereses financieros de la Unión Europea.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20190301",
+      "fechaPublicacion": "20190319",
+      "fechaActualizacionBoe": "20251220T112027Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20190320",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2019/03/01/91",
+      "indiceScript": "leyes/BOE-A-2019-3908/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2019-3908 (vigencia 2019-03-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza, fines y adscripción.",
+          "nota": "Ref. BOE-A-2019-3908 (vigencia 2019-03-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones.",
+          "nota": "Ref. BOE-A-2019-3908 (vigencia 2019-03-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Composición.",
+          "nota": "Ref. BOE-A-2019-3908 (vigencia 2019-03-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Suplencia.",
+          "nota": "Ref. BOE-A-2019-3908 (vigencia 2019-03-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Organización y funcionamiento.",
+          "nota": "Ref. BOE-A-2019-3908 (vigencia 2019-03-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Reglamento de régimen interior.",
+          "nota": "Ref. BOE-A-2019-3908 (vigencia 2019-03-20)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2019-3481": {
+      "idBoe": "BOE-A-2019-3481",
+      "titulo": "Real Decreto-ley 8/2019, de 8 de marzo, de medidas urgentes de protección social y de lucha contra la precariedad laboral en la jornada de trabajo.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20190308",
+      "fechaPublicacion": "20190312",
+      "fechaActualizacionBoe": "20251220T112024Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20190313",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2019/03/08/8",
+      "indiceScript": "leyes/BOE-A-2019-3481/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 3,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Subsidio por desempleo de mayores de 52 años.",
+          "nota": "Ref. BOE-A-2019-3481 (vigencia 2019-03-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Prestaciones familiares de la Seguridad Social.",
+          "nota": "Ref. BOE-A-2019-3481 (vigencia 2019-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Cuantías mínimas de las pensiones de incapacidad permanente total.",
+          "nota": "Ref. BOE-A-2019-3481 (vigencia 2019-03-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Protección social de las personas trabajadoras en el sector marítimo-pesquero.",
+          "nota": "Ref. BOE-A-2019-3481 (vigencia 2019-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Cotización en el Sistema Especial para Trabajadores por Cuenta Ajena Agrarios establecido en el Régimen General de la Seguridad Social.",
+          "nota": "Ref. BOE-A-2019-3481 (vigencia 2019-03-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Inactividad de artistas en espectáculos públicos.",
+          "nota": "Ref. BOE-A-2019-3481 (vigencia 2019-03-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Conversión de contratos eventuales de trabajadores agrarios en contratos indefinidos o contratos fijos-discontinuos.",
+          "nota": "Téngase en cuenta que este artículo se deroga, con efectos de 1 de septiembre de 2023, por la disposición derogatoria única.l) del Real Decreto-ley 1/2023, de 10 de enero, Ref. BOE-A-2023-625#dd, según establece su disposición final 13.",
+          "derogado": true
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Bonificación por la contratación laboral de personas desempleadas de larga duración.",
+          "nota": "Téngase en cuenta que este artículo se deroga, con efectos de 1 de septiembre de 2023, por la disposición derogatoria única.l) del Real Decreto-ley 1/2023, de 10 de enero. Ref. BOE-A-2023-625#dd, según establece su disposición final 13.",
+          "derogado": true
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Medidas de apoyo a la prolongación del periodo de actividad de los trabajadores con contratos fijos discontinuos en los sectores de turismo y comercio y hostelería vinculados a la actividad turística.",
+          "nota": "Téngase en cuenta que este artículo se deroga, con efectos de 1 de septiembre de 2023, por la disposición derogatoria única.l) del Real Decreto-ley 1/2023, de 10 de enero, Ref. BOE-A-2023-625#dd, según establece su disposición final 13.",
+          "derogado": true
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Registro de jornada.",
+          "nota": "Ref. BOE-A-2019-3481 (vigencia 2019-03-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Infracciones laborales.",
+          "nota": "Ref. BOE-A-2019-3481 (vigencia 2019-03-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2019-3307": {
+      "idBoe": "BOE-A-2019-3307",
+      "titulo": "Ley 4/2019, de 7 de marzo, de mejora de las condiciones para el desempeño de la docencia y la enseñanza en el ámbito de la educación no universitaria.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20190307",
+      "fechaPublicacion": "20190308",
+      "fechaActualizacionBoe": "20251220T112023Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20190309",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2019/03/07/4",
+      "indiceScript": "leyes/BOE-A-2019-3307/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-medidas-de-mejora-de-la-docencia",
+          "titulo": "Artículo único. Medidas de mejora de la docencia.",
+          "nota": "Ref. BOE-A-2019-3307 (vigencia 2019-03-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2019-3244": {
+      "idBoe": "BOE-A-2019-3244",
+      "titulo": "Real Decreto-ley 6/2019, de 1 de marzo, de medidas urgentes para garantía de la igualdad de trato y de oportunidades entre mujeres y hombres en el empleo y la ocupación.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20190301",
+      "fechaPublicacion": "20190307",
+      "fechaActualizacionBoe": "20251220T112022Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20190308",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2019/03/01/6",
+      "indiceScript": "leyes/BOE-A-2019-3244/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Modificación de la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres.",
+          "nota": "Ref. BOE-A-2019-3244 (vigencia 2019-03-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modificación del texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por Real Decreto Legislativo 2/2015, de 23 de octubre.",
+          "nota": "Ref. BOE-A-2019-3244 (vigencia 2019-03-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modificación del texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por Real Decreto Legislativo 5/2015, de 30 de octubre.",
+          "nota": "Ref. BOE-A-2019-3244 (vigencia 2019-03-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Modificación del texto refundido de la Ley General de la Seguridad Social, aprobado por Real Decreto Legislativo 8/2015, de 30 de octubre.",
+          "nota": "Redacción anterior:",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Modificación de la disposición adicional sexagésima primera de la Ley 2/2008, de 23 de diciembre, de Presupuestos Generales del Estado para 2009.",
+          "nota": "Ref. BOE-A-2019-3244 (vigencia 2019-03-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Modificación del texto refundido de la Ley de Infracciones y Sanciones en el Orden Social, aprobado por Real Decreto Legislativo 5/2000, de 4 de agosto.",
+          "nota": "Ref. BOE-A-2019-3244 (vigencia 2019-03-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Modificación de la Ley 20/2007, de 11 de julio, del Estatuto del trabajo autónomo.",
+          "nota": "Ref. BOE-A-2019-3244 (vigencia 2019-03-08)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2019-2980": {
+      "idBoe": "BOE-A-2019-2980",
+      "titulo": "Real Decreto 102/2019, de 1 de marzo, por el que se crea la Autoridad Macroprudencial Consejo de Estabilidad Financiera, se establece su régimen jurídico y se desarrollan determinados aspectos relativos a las herramientas macroprudenciales.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20190301",
+      "fechaPublicacion": "20190302",
+      "fechaActualizacionBoe": "20251220T112021Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20190303",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2019/03/01/102",
+      "indiceScript": "leyes/BOE-A-2019-2980/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 20,
+      "totalBloques": 6,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 20,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza y finalidad de la AMCESFI.",
+          "nota": "Ref. BOE-A-2019-2980 (vigencia 2019-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Composición de la AMCESFI.",
+          "nota": "Ref. BOE-A-2019-2980 (vigencia 2019-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Composición y funcionamiento del Consejo.",
+          "nota": "Se modifica el apartado 3 por la disposición final 1 del Real Decreto 403/2020, de 25 de febrero. Ref. BOE-A-2020-2739#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Presidencia y Vicepresidencia del Consejo.",
+          "nota": "Ref. BOE-A-2019-2980 (vigencia 2019-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Secretario del Consejo.",
+          "nota": "Ref. BOE-A-2019-2980 (vigencia 2019-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Convocatoria y sesiones del Consejo.",
+          "nota": "Ref. BOE-A-2019-2980 (vigencia 2019-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Comité Técnico de Estabilidad Financiera.",
+          "nota": "Ref. BOE-A-2019-2980 (vigencia 2019-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Subcomités.",
+          "nota": "Ref. BOE-A-2019-2980 (vigencia 2019-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Funciones y facultades.",
+          "nota": "Ref. BOE-A-2019-2980 (vigencia 2019-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Análisis de los factores de riesgo sistémico.",
+          "nota": "Ref. BOE-A-2019-2980 (vigencia 2019-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Opiniones.",
+          "nota": "Ref. BOE-A-2019-2980 (vigencia 2019-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Alertas.",
+          "nota": "Ref. BOE-A-2019-2980 (vigencia 2019-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Recomendaciones.",
+          "nota": "Ref. BOE-A-2019-2980 (vigencia 2019-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Publicidad de opiniones, alertas y recomendaciones.",
+          "nota": "Ref. BOE-A-2019-2980 (vigencia 2019-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Herramientas macroprudenciales.",
+          "nota": "Ref. BOE-A-2019-2980 (vigencia 2019-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Comunicación a la AMCESFI.",
+          "nota": "Ref. BOE-A-2019-2980 (vigencia 2019-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Deber de colaboración.",
+          "nota": "Ref. BOE-A-2019-2980 (vigencia 2019-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Colaboración con autoridades macroprudenciales de otros países.",
+          "nota": "Ref. BOE-A-2019-2980 (vigencia 2019-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Informe anual.",
+          "nota": "Ref. BOE-A-2019-2980 (vigencia 2019-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Control parlamentario.",
+          "nota": "Ref. BOE-A-2019-2980 (vigencia 2019-03-03)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2019-2363": {
+      "idBoe": "BOE-A-2019-2363",
+      "titulo": "Ley Orgánica 1/2019, de 20 de febrero, por la que se modifica la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal, para transponer Directivas de la Unión Europea en los ámbitos financiero y de terrorismo, y abordar cuestiones de índole internacional.",
+      "rango": "Ley Orgánica",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20190220",
+      "fechaPublicacion": "20190221",
+      "fechaActualizacionBoe": "20251220T112017Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20190313",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/lo/2019/02/20/1",
+      "indiceScript": "leyes/BOE-A-2019-2363/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+          "titulo": "Artículo único. Modificación de la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal.",
+          "nota": "Ref. BOE-A-2019-2363 (vigencia 2019-03-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2019-2550": {
+      "idBoe": "BOE-A-2019-2550",
+      "titulo": "Real Decreto-ley 4/2019, de 22 de febrero, del Régimen Especial de las Illes Balears.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20190222",
+      "fechaPublicacion": "20190223",
+      "fechaActualizacionBoe": "20251220T112017Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20190224",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2019/02/22/4",
+      "indiceScript": "leyes/BOE-A-2019-2550/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 21,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 21,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2019-2550 (vigencia 2019-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2019-2550 (vigencia 2019-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Cooperación y coordinación entre las Administraciones públicas.",
+          "nota": "Ref. BOE-A-2019-2550 (vigencia 2019-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Planificación energética.",
+          "nota": "Ref. BOE-A-2019-2550 (vigencia 2019-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Precios de la energía eléctrica, de los gases combustibles e hidrocarburos.",
+          "nota": "Ref. BOE-A-2019-2550 (vigencia 2019-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Retribución de la actividad de producción de energía eléctrica.",
+          "nota": "Ref. BOE-A-2019-2550 (vigencia 2019-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Transición energética.",
+          "nota": "Ref. BOE-A-2019-2550 (vigencia 2019-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Electrificación de los puertos de la Comunidad Autónoma de las Illes Balears.",
+          "nota": "Ref. BOE-A-2019-2550 (vigencia 2019-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Bonificación del transporte aéreo y marítimo de personas.",
+          "nota": "Ref. BOE-A-2019-2550 (vigencia 2019-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Declaración de obligación de servicio público o contratación pública del transporte aéreo y marítimo de personas.",
+          "nota": "Ref. BOE-A-2019-2550 (vigencia 2019-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Compensaciones al transporte aéreo y marítimo de mercancías.",
+          "nota": "Ref. BOE-A-2019-2550 (vigencia 2019-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Compensaciones al transporte marítimo de residuos.",
+          "nota": "Ref. BOE-A-2019-2550 (vigencia 2019-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Tasas y tarifas portuarias y aeroportuarias.",
+          "nota": "Ref. BOE-A-2019-2550 (vigencia 2019-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Gestión de puertos y aeropuertos.",
+          "nota": "Ref. BOE-A-2019-2550 (vigencia 2019-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Transporte público terrestre.",
+          "nota": "Ref. BOE-A-2019-2550 (vigencia 2019-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Sector náutico.",
+          "nota": "Ref. BOE-A-2019-2550 (vigencia 2019-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Factor de Insularidad.",
+          "nota": "Ref. BOE-A-2019-2550 (vigencia 2019-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Dotación inicial y evolución dinámica del Factor de Insularidad.",
+          "nota": "Ref. BOE-A-2019-2550 (vigencia 2019-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Destino del Factor de Insularidad.",
+          "nota": "Ref. BOE-A-2019-2550 (vigencia 2019-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Distribución del Factor de Insularidad.",
+          "nota": "Ref. BOE-A-2019-2550 (vigencia 2019-02-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Rendición de cuentas y transparencia.",
+          "nota": "Ref. BOE-A-2019-2550 (vigencia 2019-02-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2019-2147": {
+      "idBoe": "BOE-A-2019-2147",
+      "titulo": "Real Decreto 71/2019, de 15 de febrero, por el que se regulan las pensiones e indemnizaciones del régimen de Clases Pasivas del Estado de los militares de complemento y de los militares profesionales de tropa y marinería con una relación de servicios de carácter temporal.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20190215",
+      "fechaPublicacion": "20190216",
+      "fechaActualizacionBoe": "20251220T112016Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20190308",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2019/02/15/71",
+      "indiceScript": "leyes/BOE-A-2019-2147/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 2,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2019-2147 (vigencia 2019-03-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Determinación de la insuficiencia de condiciones psicofísicas.",
+          "nota": "Ref. BOE-A-2019-2147 (vigencia 2019-03-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Tipos de incapacidad.",
+          "nota": "Ref. BOE-A-2019-2147 (vigencia 2019-03-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Determinación de la contingencia.",
+          "nota": "Ref. BOE-A-2019-2147 (vigencia 2019-03-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Expediente de Clases Pasivas.",
+          "nota": "Ref. BOE-A-2019-2147 (vigencia 2019-03-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Pensiones de retiro por inutilidad.",
+          "nota": "Ref. BOE-A-2019-2147 (vigencia 2019-03-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Pensiones por inutilidad para el servicio.",
+          "nota": "Ref. BOE-A-2019-2147 (vigencia 2019-03-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Indemnizaciones por lesiones permanentes.",
+          "nota": "Ref. BOE-A-2019-2147 (vigencia 2019-03-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Pensiones familiares.",
+          "nota": "Ref. BOE-A-2019-2147 (vigencia 2019-03-08)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2019-1368": {
+      "idBoe": "BOE-A-2019-1368",
+      "titulo": "Real Decreto 1515/2018, de 28 de diciembre, por el que se crea la Comisión Interministerial para la incorporación de la metodología BIM en la contratación pública.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20181228",
+      "fechaPublicacion": "20190202",
+      "fechaActualizacionBoe": "20251220T112009Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20190203",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2018/12/28/1515",
+      "indiceScript": "leyes/BOE-A-2019-1368/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación y adscripción.",
+          "nota": "Ref. BOE-A-2019-1368 (vigencia 2019-02-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Fines.",
+          "nota": "Ref. BOE-A-2019-1368 (vigencia 2019-02-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Composición.",
+          "nota": "Se modifica por la disposición final 7 del Real Decreto 284/2021, de 20 de abril. Ref. BOE-A-2021-6624#df-7",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Funciones de la Comisión.",
+          "nota": "Ref. BOE-A-2019-1368 (vigencia 2019-02-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Comité Técnico y Grupos de Trabajo.",
+          "nota": "Ref. BOE-A-2019-1368 (vigencia 2019-02-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Colaboración con terceros.",
+          "nota": "Ref. BOE-A-2019-1368 (vigencia 2019-02-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Normas de funcionamiento.",
+          "nota": "Ref. BOE-A-2019-1368 (vigencia 2019-02-03)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2019-964": {
+      "idBoe": "BOE-A-2019-964",
+      "titulo": "Real Decreto 18/2019, de 25 de enero, por el que se desarrollan aspectos relativos a la aplicación del régimen de comercio de derechos de emisión de gases de efecto invernadero en el periodo 2021-2030.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20190125",
+      "fechaPublicacion": "20190126",
+      "fechaActualizacionBoe": "20251220T112007Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20190127",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2019/01/25/18",
+      "indiceScript": "leyes/BOE-A-2019-964/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 4,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2019-964 (vigencia 2019-01-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Solicitudes de asignación gratuita de derechos de emisión de gases de efecto invernadero en el periodo de asignación 2021-2025.",
+          "nota": "Ref. BOE-A-2019-964 (vigencia 2019-01-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Requisitos de acreditación para la verificación de las solicitudes de asignación.",
+          "nota": "Ref. BOE-A-2019-964 (vigencia 2019-01-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Plan metodológico de seguimiento.",
+          "nota": "Ref. BOE-A-2019-964 (vigencia 2019-01-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Solicitud de exclusión del régimen de comercio de derechos de emisión de pequeños emisores y hospitales para el periodo de asignación 2021-2025.",
+          "nota": "Téngase en cuenta que la referencia realizada al Real Decreto 301/2011, de 4 de marzo, en los apartados 1 y 3 se entenderá efectuada al Real Decreto 317/2019, de 26 de abril, en lo referente al periodo 2021-2025, según establece la disposición final 3 del mismo. Ref. BOE-A-2019-6351#df-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Solicitudes de asignación gratuita de derechos de emisión de gases de efecto invernadero el periodo de asignación 2021-2025 de las instalaciones que sean elegibles para exclusión del régimen de comercio de derechos de emisión.",
+          "nota": "Ref. BOE-A-2019-964 (vigencia 2019-01-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Exclusión de instalaciones que emiten menos de 2.500 toneladas para el periodo 2021-2025.",
+          "nota": "Se modifica el apartado 1 y la referencia al Real Decreto 301/2011 del apartado 2 por las disposiciones finales 1 y 3 del Real Decreto 317/2019, de 26 de abril. Ref. BOE-A-2019-6351#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Solicitudes de asignación gratuita de derechos de emisión de gases de efecto invernadero en el periodo de asignación 2021-2025 de las instalaciones que emiten menos de 2.500 toneladas.",
+          "nota": "Ref. BOE-A-2019-964 (vigencia 2019-01-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Obligaciones de las instalaciones que emiten menos de 2.500 toneladas.",
+          "nota": "Ref. BOE-A-2019-964 (vigencia 2019-01-27)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2019-317": {
+      "idBoe": "BOE-A-2019-317",
+      "titulo": "Real Decreto 1/2019, de 11 de enero, por el que se establecen los principios básicos comunes de evaluación aplicables a las pruebas de certificación oficial de los niveles Intermedio B1, Intermedio B2, Avanzado C1, y Avanzado C2 de las enseñanzas de idiomas de régimen especial.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20190111",
+      "fechaPublicacion": "20190112",
+      "fechaActualizacionBoe": "20251220T112000Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20190113",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2019/01/11/1",
+      "indiceScript": "leyes/BOE-A-2019-317/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2019-317 (vigencia 2019-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2019-317 (vigencia 2019-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios generales de evaluación de certificación.",
+          "nota": "Ref. BOE-A-2019-317 (vigencia 2019-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Diseño de pruebas de certificación.",
+          "nota": "Ref. BOE-A-2019-317 (vigencia 2019-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Elaboración de pruebas de certificación.",
+          "nota": "Ref. BOE-A-2019-317 (vigencia 2019-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Administración de pruebas de certificación.",
+          "nota": "Ref. BOE-A-2019-317 (vigencia 2019-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Evaluación y calificación de pruebas de certificación.",
+          "nota": "Ref. BOE-A-2019-317 (vigencia 2019-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Publicación de resultados y procedimientos de reclamación sobre las calificaciones.",
+          "nota": "Ref. BOE-A-2019-317 (vigencia 2019-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Tratamiento y custodia de las pruebas y de los materiales de evaluación.",
+          "nota": "Ref. BOE-A-2019-317 (vigencia 2019-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Análisis del proceso evaluativo y aseguramiento de la calidad de la certificación.",
+          "nota": "Ref. BOE-A-2019-317 (vigencia 2019-01-13)",
           "derogado": false
         }
       ],

@@ -517,6 +517,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title2",
       "art-12",
       "Artículo 12. Beneficiarios."
+    ],
+    [
+      "BOE-A-2019-18614",
+      "title4",
+      "art-9",
+      "Artículo 9. Contenido del Inventario."
     ]
   ],
   "cnig": [

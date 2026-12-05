@@ -6835,6 +6835,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-14",
       "Artículo 14. Actividades de sanidad marítima."
+    ],
+    [
+      "BOE-A-2019-13789",
+      "title1",
+      "art-1",
+      "Artículo 1. Calificación del Centro de Referencia Nacio"
     ]
   ],
   "bursatil": [

@@ -3217,6 +3217,108 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title11",
       "art-109",
       "Artículo 109. Comisión Consultiva."
+    ],
+    [
+      "BOE-A-2019-9736",
+      "title1",
+      "art-4",
+      "Artículo 4. Características."
+    ],
+    [
+      "BOE-A-2019-9736",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios de valoración de las solicitudes."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title1",
+      "articulo-unico-creacion-de-la-academia-joven-espana",
+      "Artículo único. Creación de la Academia Joven España."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, régimen jurídico y campo de act"
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito territorial y sede."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title2",
+      "art-4",
+      "Artículo 4. Emblemas y distintivos."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title3",
+      "art-5",
+      "Artículo 5. Clases de Académicos."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title3",
+      "art-6",
+      "Artículo 6. Académicos de Número."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title3",
+      "art-9",
+      "Artículo 9. Derechos."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title3",
+      "art-10",
+      "Artículo 10. Deberes."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title4",
+      "art-11",
+      "Artículo 11. Junta General."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title4",
+      "art-12",
+      "Artículo 12. Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title5",
+      "art-18",
+      "Artículo 18. Composición del patrimonio."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title6",
+      "art-24",
+      "Artículo 24. Presidencia de los actos corporativos públ"
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title8",
+      "art-31",
+      "Artículo 31. Comité Científico Asesor."
+    ],
+    [
+      "BOE-A-2019-4359",
+      "title8",
+      "art-32",
+      "Artículo 32. Relaciones científicas y culturales."
     ]
   ],
   "joyas": [

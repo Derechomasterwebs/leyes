@@ -1467,6 +1467,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title8",
       "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
       "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2019-2147",
+      "title2",
+      "art-8",
+      "Artículo 8. Indemnizaciones por lesiones permanentes."
     ]
   ],
   "psicologos": [
@@ -1965,6 +1977,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-30",
       "Artículo 30. Reconocimiento médico y entrevista con el "
+    ],
+    [
+      "BOE-A-2019-2147",
+      "title2",
+      "art-6",
+      "Artículo 6. Pensiones de retiro por inutilidad."
+    ],
+    [
+      "BOE-A-2019-2147",
+      "title2",
+      "art-7",
+      "Artículo 7. Pensiones por inutilidad para el servicio."
     ]
   ],
   "psiquicamente": [
@@ -3525,6 +3549,36 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2019-2147",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-2147",
+      "title1",
+      "art-2",
+      "Artículo 2. Determinación de la insuficiencia de condic"
+    ],
+    [
+      "BOE-A-2019-2147",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipos de incapacidad."
+    ],
+    [
+      "BOE-A-2019-2147",
+      "title1",
+      "art-4",
+      "Artículo 4. Determinación de la contingencia."
+    ],
+    [
+      "BOE-A-2019-2147",
+      "title1",
+      "art-5",
+      "Artículo 5. Expediente de Clases Pasivas."
     ]
   ],
   "psiquiatrico": [
