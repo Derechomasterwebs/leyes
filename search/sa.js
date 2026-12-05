@@ -13081,6 +13081,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-26",
       "Artículo 26. Intercambio de información y cooperación."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title5",
+      "art-36",
+      "Artículo 36. Comprobación del contenido de los envíos."
     ]
   ],
   "salvaguardar": [
@@ -13953,6 +13959,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-15",
       "Artículo 15. Garantías del encargo profesional."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title4",
+      "art-13",
+      "Artículo 13. Deberes."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title3",
+      "art-7",
+      "Artículo 7. Obligaciones generales de los operadores po"
     ]
   ],
   "sancionadas": [
@@ -16503,6 +16521,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-18",
       "Artículo 18. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title6",
+      "art-23",
+      "Artículo 23. Composición y régimen electoral."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title6",
+      "art-70",
+      "Artículo 70. Cancelación de la anotación de las sancion"
     ]
   ],
   "sancionado": [
@@ -20097,6 +20127,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-11",
       "Artículo 11. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-38",
+      "Artículo 38. Gases medicinales."
     ]
   ],
   "sacrificado": [
@@ -25697,6 +25733,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-32",
       "Artículo 32. Determinación o modificación de retribucio"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos de las personas cooperantes."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-10",
+      "Artículo 10. Acuerdo complementario de destino a un paí"
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido mínimo y condiciones esenciales "
     ]
   ],
   "salarial": [
@@ -29573,6 +29627,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title11",
       "art-255",
       "Artículo 255."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-16",
+      "Artículo 16. Admisión de envíos postales."
     ]
   ],
   "satisfechas": [
@@ -31991,6 +32051,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-31",
       "Artículo 31. Retribuciones y dietas de los cargos."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-42",
+      "Artículo 42. Prueba."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-45",
+      "Artículo 45. Zonas geográficas de UAS particulares por "
     ]
   ],
   "sabado": [
@@ -33347,6 +33419,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-undecimo",
       "Artículo undécimo."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-45",
+      "Artículo 45. Zonas geográficas de UAS particulares por "
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-46",
+      "Artículo 46. Establecimiento de zonas geográficas de UA"
     ]
   ],
   "sancionarse": [
@@ -33693,6 +33777,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-38",
       "Artículo 38. Validez del certificado de revisión de la "
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title4",
+      "art-31",
+      "Artículo 31. Exámenes de conocimientos teóricos y evalu"
     ]
   ],
   "sancionaran": [
@@ -34313,6 +34403,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-22",
       "Artículo 22. Garantías de protección de los titulares d"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title6",
+      "art-65",
+      "Artículo 65. Órgano sancionador."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title7",
+      "art-14",
+      "Artículo 14. Infracciones y sanciones."
     ]
   ],
   "sancionada": [
@@ -34855,6 +34957,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-24",
       "Artículo 24. Condiciones de elegibilidad."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title6",
+      "art-70",
+      "Artículo 70. Cancelación de la anotación de las sancion"
+    ],
+    [
+      "BOE-A-2023-16729",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos."
     ]
   ],
   "sanguesa": [
@@ -36249,6 +36363,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-124",
       "Artículo 124. Red Técnica Española de Televisión (RETEV"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-79",
+      "Artículo 79. Ejecución de sentencias."
     ]
   ],
   "satisfactorio": [
@@ -36539,6 +36659,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-41",
       "Artículo 41. Vigilancia de las organizaciones y titular"
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title2",
+      "art-2",
+      "Artículo 2. Solicitudes de asignación gratuita de derec"
     ]
   ],
   "salvaguardando": [
@@ -36649,6 +36775,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Contenido del derecho de defensa."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title3",
+      "art-7",
+      "Artículo 7. Obligaciones generales de los operadores po"
     ]
   ],
   "satisfacerla": [
@@ -38475,6 +38607,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-58",
       "Artículo 58. Interposición de la cuestión de nulidad."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-56",
+      "Artículo 56. Órganos que pueden solicitar informe."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title3",
+      "art-12",
+      "Artículo 12. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title7",
+      "art-61",
+      "Artículo 61. Cooperación entre Administraciones Pública"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "satisfacerlas": [
@@ -38725,6 +38881,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-7",
       "Artículo 7. Prescripción de fórmulas magistrales tipifi"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title6",
+      "art-49",
+      "Artículo 49. Inscripción y actualización de datos regis"
     ]
   ],
   "satisface": [
@@ -39743,6 +39905,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-62",
       "Artículo 62. Límites de reducción en la base imponible "
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-25",
+      "Artículo 25. Garantías exigibles en el marco del proced"
     ]
   ],
   "sanguineo": [
@@ -40011,6 +40179,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title22",
       "art-466",
       "Art. 466."
+    ],
+    [
+      "BOE-A-2024-10236",
+      "title1",
+      "art-5",
+      "Artículo 5. Excepciones relativas a la producción y uso"
     ]
   ],
   "sanatorios": [
@@ -40031,6 +40205,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "articulo-veinte",
       "Artículo veinte."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
     ]
   ],
   "salvar": [
@@ -40985,6 +41165,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-30",
       "Artículo 30. Sanciones."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title9",
+      "art-30",
+      "Artículo 30. Sanciones."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title9",
+      "art-25",
+      "Artículo 25. Infracciones y sanciones."
     ]
   ],
   "satisfara": [
@@ -42111,6 +42303,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-83",
       "Artículo 83. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2024-4862",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "sancionar": [
@@ -42551,6 +42749,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-24",
       "Artículo 24. Garantías de procedimiento en casos especi"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-26",
+      "Artículo 26. Control, seguimiento y evaluación de la ca"
     ]
   ],
   "sabados": [
@@ -43019,6 +43223,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title22",
       "art-468",
       "Art. 468."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title6",
+      "art-33",
+      "Artículo 33. Atribuciones del Tesorero o Tesorera."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-4",
+      "Artículo 4. Obligaciones del o la titular."
     ]
   ],
   "salientes": [
@@ -43635,6 +43851,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-9",
       "Artículo 9. Derecho a un lenguaje claro en los actos, r"
+    ],
+    [
+      "BOE-A-2024-6217",
+      "title1",
+      "art-7",
+      "Artículo 7. Órganos ejecutivos del FEGA."
     ]
   ],
   "salubridad": [
@@ -44645,6 +44867,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-16",
       "Artículo 16. Principios rectores de las políticas públi"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "satelite": [
@@ -46387,6 +46615,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-2",
       "Art. 2. Horchatas de chufa."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sanciona": [
@@ -46517,6 +46751,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title20",
       "art-388",
       "Artículo 388."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-20",
+      "Artículo 20. Entrega de los envíos certificados."
     ]
   ],
   "satisfacerlos": [
@@ -47699,6 +47939,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-64",
       "Artículo 64. Selección de subcontratistas."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title4",
+      "art-25",
+      "Artículo 25. Sistema de gestión."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "salvadas": [
@@ -47939,6 +48191,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-4",
       "Artículo 4. Criterios de sostenibilidad aplicables a la"
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title3",
+      "art-15",
+      "Artículo 15. Condiciones para el arrendamiento de inmue"
     ]
   ],
   "sargento": [
@@ -48207,6 +48465,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-34",
       "Artículo 34. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "saldra": [
@@ -48911,6 +49175,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-83",
       "Artículo 83. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2024-12864",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos y funciones."
+    ],
+    [
+      "BOE-A-2024-12864",
+      "title1",
+      "art-11",
+      "Artículo 11. Funciones y composición del Comité Científ"
     ]
   ],
   "salamanca": [
@@ -49081,6 +49357,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2024-4862",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "satisfaciendose": [
@@ -50693,6 +50975,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-244",
       "Artículo 244. Protección de las aguas subterráneas fren"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title2",
+      "art-4",
+      "Artículo 4. Compatibilidad del uso del agua regenerada "
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title7",
+      "art-26",
+      "Artículo 26. Planes de fomento de reutilización del agu"
     ]
   ],
   "salinos": [
@@ -51957,6 +52251,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-29",
       "Artículo 29. Exenciones ATFM"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title3",
+      "art-18",
+      "Artículo 18. Operaciones de UAS en categoría «certifica"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title3",
+      "art-19",
+      "Artículo 19. Certificación de operadores de UAS de LCI "
     ]
   ],
   "salinetas": [
@@ -52903,6 +53209,14 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-17",
       "Artículo 17. Protección de datos."
+    ]
+  ],
+  "sandach": [
+    [
+      "BOE-A-2024-10236",
+      "title1",
+      "art-7",
+      "Artículo 7. Elaboración de listas públicas."
     ]
   ]
 };

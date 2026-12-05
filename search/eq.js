@@ -8707,6 +8707,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-9",
       "Artículo 9. Garantía."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-38",
+      "Artículo 38. Voto de confianza."
     ]
   ],
   "equipajes": [
@@ -12585,6 +12591,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-7",
       "Artículo 7. Actividades del Instituto Nacional de Estad"
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title4",
+      "art-16",
+      "Artículo 16. Piezas de imposible o difícil obtención."
     ]
   ],
   "equiparable": [
@@ -12767,6 +12779,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-8",
       "Artículo 8. Efectos comunes de la integración."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-24",
+      "Artículo 24. Gestión de seguridad por los suministrador"
     ]
   ],
   "equiparado": [
@@ -13287,6 +13305,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-10",
       "Artículo 10. Aprobación de modificaciones presupuestari"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "equitativos": [
@@ -14277,6 +14301,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-60",
       "Artículo 60."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title4",
+      "art-27",
+      "Artículo 27. Criterios para la designación de LNR."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title3",
+      "art-15",
+      "Artículo 15. Exención del requisito de identificación a"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-43",
+      "Artículo 43. Procedimiento operativo para la coordinaci"
     ]
   ],
   "equipar": [
@@ -16121,6 +16163,20 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title9",
       "art-218",
       "Artículo 218."
+    ]
+  ],
+  "equipment": [
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-23",
+      "Artículo 23. Gestión de seguridad por los operadores 5G"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-24",
+      "Artículo 24. Gestión de seguridad por los suministrador"
     ]
   ]
 };

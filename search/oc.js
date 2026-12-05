@@ -2949,6 +2949,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-5",
       "Artículo 5. Facultades."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos de las personas cooperantes."
     ]
   ],
   "octubre": [
@@ -4267,6 +4273,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-31",
       "Artículo 31. Retribuciones y dietas de los cargos."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-7",
+      "Artículo 7. Obligaciones de las empresas conservadoras "
     ]
   ],
   "ocasion": [
@@ -5657,6 +5669,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-7",
       "Artículo 7. Omisiones engañosas."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title3",
+      "art-7",
+      "Artículo 7. Obligaciones generales de los operadores po"
     ]
   ],
   "ocupada": [
@@ -6043,6 +6061,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-9",
       "Artículo 9. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title2",
+      "art-6",
+      "Artículo 6. Demanda de empleo y servicios."
     ]
   ],
   "ocasione": [
@@ -6657,6 +6687,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-16",
       "Artículo 16. Comunicación de incendios."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title4",
+      "art-20",
+      "Artículo 20. Ejercicio, derechos, obligaciones y respon"
     ]
   ],
   "ocupabilidad": [
@@ -6919,6 +6955,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-15",
       "Art. 15. Compatibilidades e incompatibilidades."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de la prestación de servicios ga"
     ]
   ],
   "ocupaciones": [
@@ -7659,6 +7701,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-71-bis",
       "Artículo 71 bis. Profesionales altamente cualificados t"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title2",
+      "art-9",
+      "Artículo 9. Trámites relacionados con la demanda de emp"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-13",
+      "Artículo 13. Tutorización individual, asesoramiento con"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-14",
+      "Artículo 14. Itinerario o plan de actuación."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-17",
+      "Artículo 17. Información y asesoramiento sobre la contr"
     ]
   ],
   "ocupadas": [
@@ -8123,6 +8189,42 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-67",
       "Artículo 67. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2024-12864",
+      "title1",
+      "art-11",
+      "Artículo 11. Funciones y composición del Comité Científ"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title1",
+      "art-5",
+      "Artículo 5. Personas, empresas y entidades usuarias de "
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-17",
+      "Artículo 17. Información y asesoramiento sobre la contr"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-24",
+      "Artículo 24. Formación en el trabajo acorde a las neces"
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title4",
+      "art-29",
+      "Artículo 29. Comité de Gestión del Fondo RED de Flexibi"
     ]
   ],
   "octies": [
@@ -9027,6 +9129,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-33",
       "Artículo 33. Junta de alumnos y alumnas."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title5",
+      "art-19",
+      "Artículo 19. Normas de circulación."
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title3",
+      "art-11",
+      "Artículo 11. Puestos de trabajo relacionados directamen"
     ]
   ],
   "ocasional": [
@@ -10255,6 +10369,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-17",
       "Artículo 17. Cargos directivos."
+    ],
+    [
+      "BOE-A-2024-22933",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de funcionamiento del Patronato."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title4",
+      "art-22",
+      "Artículo 22. Dirección Gerencia de la Fundación."
     ]
   ],
   "ocupe": [
@@ -12773,6 +12899,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title12",
       "art-114",
       "Artículo 114. Delegación de la representación."
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title2",
+      "art-5",
+      "Artículo 5. Sustitución de profesionales de la Procura "
     ]
   ],
   "octavo": [
@@ -15807,6 +15939,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-12",
       "Artículo 12. Obligaciones de las organizaciones de prod"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title8",
+      "art-40",
+      "Artículo 40. De las faltas."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
     ]
   ],
   "ocurridas": [
@@ -17461,6 +17605,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-24",
       "Artículo 24. Bienes y servicios deportivos, recreativos"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-40",
+      "Artículo 40. Zonas geográficas de UAS generales por raz"
     ]
   ],
   "octava": [
@@ -18231,6 +18381,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Régimen de cobranza y garantías."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title3",
+      "art-7",
+      "Artículo 7. Instrucción del procedimiento de autorizaci"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title7",
+      "art-62",
+      "Artículo 62. Competencias en materia de U-Space."
+    ],
+    [
+      "BOE-A-2024-10235",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2023-18806",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-del-dominio-pub",
+      "Artículo primero. Modificación del Reglamento del Domin"
     ]
   ],
   "ochocientos": [
@@ -18909,6 +19083,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-25",
       "Artículo 25. Dirección General de Diplomacia Económica."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ocurrencia": [
@@ -19733,6 +19913,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-20",
       "Artículo 20. Sesiones."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title6",
+      "art-51",
+      "Artículo 51. Cancelación de la inscripción de oficio."
     ]
   ],
   "ocasionan": [
@@ -21473,6 +21659,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-30",
       "Artículo 30. Pago de las indemnizaciones."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title7",
+      "art-13",
+      "Artículo 13. Accidentes e incidentes."
     ]
   ],
   "ocean": [
@@ -21585,6 +21777,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-78",
       "Artículo 78. Asistencia sanitaria prestada por medios a"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title3",
+      "art-9",
+      "Artículo 9. Condicionantes al volumen autorizado de pro"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de seguro mínimo."
     ]
   ],
   "ocupaba": [
@@ -21967,6 +22171,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-27",
       "Artículo 27. Actas."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "octanaje": [
@@ -22597,6 +22807,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-25",
       "Artículo 25. Convocatorias."
+    ],
+    [
+      "BOE-A-2024-12864",
+      "title1",
+      "art-11",
+      "Artículo 11. Funciones y composición del Comité Científ"
     ]
   ],
   "ocvv": [
@@ -23547,6 +23763,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-47",
       "Artículo 47. Personal directivo."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-10",
+      "Artículo 10. Acuerdo complementario de destino a un paí"
     ]
   ],
   "oceanograficos": [
@@ -24253,6 +24475,14 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-25",
       "Artículo 25. Dirección General de Diplomacia Económica."
+    ]
+  ],
+  "ocasionarles": [
+    [
+      "BOE-A-2024-13319",
+      "title8",
+      "art-40",
+      "Artículo 40. De las faltas."
     ]
   ]
 };

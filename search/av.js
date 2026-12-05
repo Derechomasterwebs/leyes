@@ -3643,6 +3643,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-20",
       "Artículo 20. Tesorería y Vicetesorería."
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title2",
+      "art-16",
+      "Artículo 16. Autoridad laboral competente."
     ]
   ],
   "avalada": [
@@ -4381,6 +4387,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-7",
       "Artículo 7. Negocios jurídicos excluidos."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title7",
+      "art-37",
+      "Artículo 37. I+D+i en ciberseguridad 5G."
     ]
   ],
   "avalista": [
@@ -5165,6 +5177,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-7",
+      "Artículo 7. Realización de los reconocimientos médicos "
     ]
   ],
   "averias": [
@@ -5593,6 +5611,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-34",
       "Artículo 34. Gestión de las tareas de mantenimiento de "
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-7",
+      "Artículo 7. Obligaciones de las empresas conservadoras "
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
     ]
   ],
   "aviones": [
@@ -7277,6 +7313,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-6",
       "Artículo 6. Comisión Técnica Interministerial."
+    ],
+    [
+      "BOE-A-2024-4862",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "averiguacion": [
@@ -8519,6 +8561,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-17",
       "Artículo 17. Dirección General de Políticas de Desarrol"
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-18",
+      "Artículo 18. Publicidad y transparencia."
     ]
   ],
   "avanzados": [
@@ -8847,6 +8895,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2024-19805",
+      "title1",
+      "art-7",
+      "Artículo 7. Constancia documental de la inscripción en "
     ]
   ],
   "avenencia": [
@@ -9211,6 +9265,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-48",
       "Artículo 48. Servicios de investigación privada."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title6",
+      "art-72",
+      "Artículo 72. Actuaciones previas."
     ]
   ],
   "averiguar": [
@@ -10027,6 +10087,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos generales."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-23",
+      "Artículo 23. Avisos de llegada."
     ]
   ],
   "avisado": [
@@ -10517,6 +10583,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-13",
       "Artículo 13. Obligaciones de los titulares de una decla"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "avanzaran": [
@@ -11667,6 +11739,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-126-ter",
       "Artículo 126 ter. Criterios de diseño y conservación pa"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-19",
+      "Artículo 19. Protección de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-19",
+      "Artículo 19. Dirección de entrega de los envíos postale"
     ]
   ],
   "averiados": [
@@ -12247,6 +12331,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-8",
       "Artículo 8. Creación de títulos multiviaje y bonificaci"
+    ],
+    [
+      "BOE-A-2024-11373",
+      "title1",
+      "art-2",
+      "Artículo 2. Reducción del precio del billete para jóven"
     ]
   ],
   "avalanchas": [
@@ -12621,6 +12711,22 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-165",
       "Artículo 165."
+    ]
+  ],
+  "aveiro": [
+    [
+      "BOE-A-2024-4862",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ]
+  ],
+  "avalando": [
+    [
+      "BOE-A-2023-16729",
+      "title2",
+      "art-7",
+      "Artículo 7. Documentación."
     ]
   ]
 };

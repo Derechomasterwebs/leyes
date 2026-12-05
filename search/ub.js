@@ -1629,6 +1629,42 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-4",
       "Artículo 4. Procedimiento para la inclusión de símbolos"
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-3",
+      "Artículo 3. Marcado de los huevos."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-6",
+      "Artículo 6. Excepciones al marcado de los huevos para e"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-10",
+      "Artículo 10. Acuerdo complementario de destino a un paí"
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title3",
+      "art-14",
+      "Artículo 14. Reglas específicas en materia de suscripci"
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title3",
+      "art-5",
+      "Artículo 5. Solicitud de exclusión del régimen de comer"
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title3",
+      "art-6",
+      "Artículo 6. Medida de mitigación considerada equivalent"
     ]
   ],
   "ubicados": [
@@ -3663,6 +3699,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-7",
       "Artículo 7. Carencia específica."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title2",
+      "art-6",
+      "Artículo 6. Elementos críticos de una red 5G."
     ]
   ],
   "ubicaciones": [
@@ -3875,6 +3917,36 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-10",
       "Artículo 10. Proyectos de construcción e implantación."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title2",
+      "art-6",
+      "Artículo 6. Elementos críticos de una red 5G."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title4",
+      "art-16",
+      "Artículo 16. Determinación de ubicaciones en las que no"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-23",
+      "Artículo 23. Gestión de seguridad por los operadores 5G"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title8",
+      "art-40",
+      "Artículo 40. Facultades del Ministerio para la Transfor"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-20",
+      "Artículo 20. Autorización y registro de establecimiento"
     ]
   ],
   "ubiquen": [
@@ -4471,6 +4543,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-4",
       "Artículo 4. Procedimiento para la inclusión de símbolos"
+    ],
+    [
+      "BOE-A-2024-10236",
+      "title1",
+      "art-3",
+      "Artículo 3. Excepciones relativas al transporte de mate"
+    ],
+    [
+      "BOE-A-2024-10236",
+      "title1",
+      "art-6",
+      "Artículo 6. Excepciones relativas a la producción, come"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title2",
+      "art-6",
+      "Artículo 6. Elementos críticos de una red 5G."
     ]
   ],
   "ubica": [
@@ -4851,6 +4941,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-16-1987-de-30-de-julio",
       "Artículo único. Modificación de la Ley 16/1987, de 30 d"
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-3",
+      "Artículo 3. Marcado de los huevos."
     ]
   ],
   "ubicada": [
@@ -5393,6 +5489,54 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-19",
       "Artículo 19. Archivo de la documentación."
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-7",
+      "Artículo 7. Autovacunas de uso veterinario."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-37",
+      "Artículo 37. Prescripción y uso de medicamentos en el e"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de la persona titular del cent"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-4",
+      "Artículo 4. Comisión de garantía de calidad y seguridad"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-6",
+      "Artículo 6. Administración de radiofármacos."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-9",
+      "Artículo 9. Exposiciones accidentales y no intencionada"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-18",
+      "Artículo 18. Archivo."
     ]
   ],
   "ubicarla": [
@@ -6011,6 +6155,66 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-9",
       "Artículo 9. Inscripción, actualización y baja en el reg"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title4",
+      "art-15",
+      "Artículo 15. Resolución de concesión del uso de aguas r"
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-3",
+      "Artículo 3. Marcado de los huevos."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-9",
+      "Artículo 9. Expedición de certificados médicos."
+    ],
+    [
+      "BOE-A-2024-10236",
+      "title1",
+      "art-3",
+      "Artículo 3. Excepciones relativas al transporte de mate"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title4",
+      "art-16",
+      "Artículo 16. Determinación de ubicaciones en las que no"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-7",
+      "Artículo 7. Autovacunas de uso veterinario."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title3",
+      "art-17",
+      "Artículo 17. Inclusión de un almacén por contrato en la"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-20",
+      "Artículo 20. Autorización y registro de establecimiento"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-25",
+      "Artículo 25. Entidades o agrupaciones ganaderas."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-37",
+      "Artículo 37. Prescripción y uso de medicamentos en el e"
     ]
   ],
   "ubicaran": [
@@ -6067,6 +6271,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
       "Artículo único. Modificación de la Ley 20/2011, de 21 d"
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-9",
+      "Artículo 9. Orden Ministerial por la que se aprueban la"
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-17",
+      "Artículo 17. Resolución del procedimiento de concurrenc"
     ]
   ],
   "ubicar": [
@@ -6159,6 +6375,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-4",
       "Artículo 4. Utilización de bienes inmuebles integrantes"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-23",
+      "Artículo 23. Gestión de seguridad por los operadores 5G"
     ]
   ],
   "ubicara": [

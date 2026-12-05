@@ -37,6 +37,18 @@ window.BOE_SEARCH_SHARDS["rg"] = {
       "title1",
       "art-4",
       "Artículo 4. Difusión."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligaciones de las entidades promotoras de"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-19",
+      "Artículo 19. Protección de datos de carácter personal."
     ]
   ],
   "rgfp": [

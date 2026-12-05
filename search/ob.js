@@ -8015,6 +8015,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-35",
       "Artículo 35. Publicidad de la adjudicación y de la form"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-40",
+      "Artículo 40. Zonas geográficas de UAS generales por raz"
     ]
   ],
   "obstante": [
@@ -12357,6 +12363,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-20",
       "Artículo 20. Obligatoriedad de los acuerdos."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title7",
+      "art-26",
+      "Artículo 26. Planes de fomento de reutilización del agu"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-45",
+      "Artículo 45. Planificación de las actuaciones de formac"
     ]
   ],
   "obtenidos": [
@@ -18881,6 +18899,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-26",
       "Artículo 26. Principios de buen gobierno."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividades prohibidas."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title5",
+      "art-28",
+      "Artículo 28. Condiciones de venta a distancia de medica"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title6",
+      "art-31",
+      "Artículo 31. Condiciones de suministro a distancia de m"
     ]
   ],
   "obtendra": [
@@ -20535,6 +20571,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title8",
+      "art-28",
+      "Artículo 28. Información sobre el estado de la reutiliz"
+    ],
+    [
+      "BOE-A-2023-16729",
+      "title2",
+      "art-9",
+      "Artículo 9. Comisión Evaluadora del Distintivo de Igual"
     ]
   ],
   "obtencion": [
@@ -22165,6 +22213,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-9",
       "Artículo 9. Comunicación Nacional de España e Informe b"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-32",
+      "Artículo 32. Receta veterinaria."
     ]
   ],
   "obtenida": [
@@ -26141,6 +26195,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-17",
+      "Artículo 17. Información y asesoramiento sobre la contr"
     ]
   ],
   "obran": [
@@ -27075,6 +27135,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-42",
+      "Artículo 42. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-12",
+      "Artículo 12. Elaboración de un perfil individualizado."
     ]
   ],
   "observada": [
@@ -29707,6 +29779,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title11",
       "art-241",
       "Artículo 241."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title6",
+      "art-78",
+      "Artículo 78. Notificación."
     ]
   ],
   "observar": [
@@ -31499,6 +31577,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-10",
       "Artículo 10. Pruebas genéticas."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-97",
+      "Artículo 97. Contraposición de intereses en el desempeñ"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title5",
+      "art-18",
+      "Artículo 18. Acuerdos."
     ]
   ],
   "observarse": [
@@ -31939,6 +32029,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-34",
       "Artículo 34. Generalidades."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-5",
+      "Artículo 5. Deberes de las personas cooperantes."
     ]
   ],
   "obedezca": [
@@ -32103,6 +32199,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-37",
       "Artículo 37. Faltas y sanciones."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-38",
+      "Artículo 38. Gases medicinales."
     ]
   ],
   "objetividad": [
@@ -37473,6 +37575,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-9",
       "Artículo 9. Naturaleza del salvoconducto y funciones."
+    ],
+    [
+      "BOE-A-2024-4862",
+      "title1",
+      "art-4",
+      "Artículo 4. Autoridad designada."
     ]
   ],
   "observando": [
@@ -37819,6 +37927,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-11",
+      "Artículo 11. Recursos."
     ]
   ],
   "objetiva": [
@@ -39841,6 +39955,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-68",
       "Artículo 68. Naturaleza."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title5",
+      "art-19",
+      "Artículo 19. Normas de circulación."
     ]
   ],
   "observado": [
@@ -40161,6 +40281,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-12",
       "Artículo 12. Informe de Evaluación de las medidas para "
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title2",
+      "art-12",
+      "Artículo 12. Actuaciones de la autoridad laboral en cas"
     ]
   ],
   "obren": [
@@ -42107,6 +42233,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-33",
       "Artículo 33. Modificaciones y reparaciones de aeronaves"
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title3",
+      "art-5",
+      "Artículo 5. Solicitud de exclusión del régimen de comer"
     ]
   ],
   "observaciones": [
@@ -43203,6 +43335,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-5",
       "Artículo 5. Jerarquía de prioridades de los agentes de "
+    ],
+    [
+      "BOE-A-2024-20402",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento de negociación de las medidas"
     ]
   ],
   "obtenerla": [
@@ -43543,6 +43681,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title3",
+      "art-24",
+      "Artículo 24. Procedimiento monitorio."
     ]
   ],
   "obtiene": [
@@ -44013,6 +44157,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-7",
       "Artículo 7. Prescripción de fórmulas magistrales tipifi"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "observara": [
@@ -44741,6 +44891,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-12",
       "Artículo 12. Buen gobierno."
+    ],
+    [
+      "BOE-A-2024-4862",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "observan": [
@@ -45161,6 +45317,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones generales para todos los agent"
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-8",
+      "Artículo 8. Resultado de los reconocimientos médicos de"
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title3",
+      "art-6",
+      "Artículo 6. Medida de mitigación considerada equivalent"
     ]
   ],
   "observen": [
@@ -45421,6 +45589,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-98",
       "Artículo 98. Subsanación de deficiencias o anomalías."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title6",
+      "art-27",
+      "Artículo 27. Competencias."
     ]
   ],
   "obre": [
@@ -45867,6 +46041,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-3",
       "Artículo 3. Responsabilidades del titular de la explota"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-4",
+      "Artículo 4. Obligaciones del o la titular."
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones de la autoridad laboral durante"
     ]
   ],
   "obstara": [
@@ -47037,6 +47223,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-36",
       "Artículo 36. Diligencias preliminares."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones de las Juntas Arbitrales de Consu"
     ]
   ],
   "obtenerlos": [
@@ -48335,6 +48527,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-25",
       "Artículo 25. Plazo y forma para la valoración de los da"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title6",
+      "art-30",
+      "Artículo 30. Atribuciones del Decano o Decana."
     ]
   ],
   "obsolescencia": [
@@ -48409,6 +48607,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-28",
       "Artículo 28. Concepto."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-2",
+      "Artículo 2. Programa de garantía de calidad y seguridad"
     ]
   ],
   "obliterados": [
@@ -49753,6 +49957,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-8",
       "Artículo 8. Cláusula de salvaguardia."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-11",
+      "Artículo 11. Recursos."
     ]
   ],
   "obstaculizarles": [
@@ -51029,6 +51239,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-7",
       "Art. 7. Requisitos de acceso al subsidio."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-11",
+      "Artículo 11. Sistema de controles."
     ]
   ],
   "obrante": [
@@ -51205,6 +51421,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-51",
       "Artículo 51. Funciones."
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title2",
+      "art-15",
+      "Artículo 15. Actuaciones de la autoridad laboral de no "
     ]
   ],
   "objetivadas": [
@@ -51609,6 +51831,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-4",
       "Artículo 4. Contenido y frecuencia de las visitas zoosa"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title5",
+      "art-38",
+      "Artículo 38. Intervención de los envíos postales."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-32",
+      "Artículo 32. Receta veterinaria."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-34",
+      "Artículo 34. Uso de medicamentos al margen de la autori"
     ]
   ],
   "obtendria": [
@@ -54357,6 +54597,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-8",
       "Artículo 8. Requisitos aplicables a los sitios web de l"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title5",
+      "art-29",
+      "Artículo 29. Requisitos del sitio web o aplicación móvi"
     ]
   ],
   "oboe": [
@@ -54551,6 +54797,14 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title22",
       "art-470",
       "Art. 470."
+    ]
+  ],
+  "obligaos": [
+    [
+      "BOE-A-2024-11377",
+      "title6",
+      "art-49",
+      "Artículo 49. Inscripción y actualización de datos regis"
     ]
   ]
 };

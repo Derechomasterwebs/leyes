@@ -465,6 +465,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title3",
       "art-8",
       "Artículo 8. Responsables subsidiarios."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-24",
+      "Artículo 24. Objetos prohibidos para circular como enví"
     ]
   ],
   "chipre": [
@@ -2445,6 +2451,14 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title3",
       "art-12",
       "Artículo 12. Contenido del Documento Nacional de Identi"
+    ]
+  ],
+  "chmp": [
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-6",
+      "Artículo 6. Restricciones al uso de antimicrobianos."
     ]
   ]
 };

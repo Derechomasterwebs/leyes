@@ -699,6 +699,12 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title2",
       "art-8",
       "Artículo 8. Información económica, presupuestaria y est"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-24",
+      "Artículo 24. Formación en el trabajo acorde a las neces"
     ]
   ],
   "pygmaeus": [

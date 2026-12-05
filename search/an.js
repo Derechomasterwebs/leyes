@@ -3747,6 +3747,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-11",
       "Artículo 11. Tarifas de reembolso aplicables a los paci"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-37",
+      "Artículo 37. Zonas geográficas de UAS generales prohibi"
     ]
   ],
   "anchura": [
@@ -4367,6 +4373,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-10",
       "Artículo 10. Zonas y períodos permitidos de navegación."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-41",
+      "Artículo 41. Zonas geográficas de UAS generales por raz"
     ]
   ],
   "anclado": [
@@ -7707,6 +7719,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-2",
+      "Artículo 2. Competencias de la Abogacía General del Est"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-27",
+      "Artículo 27. Composición."
     ]
   ],
   "anuales": [
@@ -13273,6 +13297,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-5",
       "Artículo 5. Dotaciones del Fondo de Reserva de la Segur"
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title4",
+      "art-27",
+      "Artículo 27. Acuerdo para las dotaciones del Fondo RED "
     ]
   ],
   "anulacion": [
@@ -14727,6 +14757,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Reducción de la edad de jubilación."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-23",
+      "Artículo 23. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-24",
+      "Artículo 24. Reuniones."
     ]
   ],
   "analizar": [
@@ -15793,6 +15835,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-16",
       "Artículo 16. Modificación de la Ley 56/2003, de 16 de d"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title6",
+      "art-49",
+      "Artículo 49. Evaluación y actualización de los servicio"
     ]
   ],
   "animo": [
@@ -17201,6 +17249,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-11",
       "Artículo 11. Obligaciones específicas para las administ"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title4",
+      "art-15",
+      "Artículo 15. Declaración de suministradores 5G de alto "
     ]
   ],
   "anticipar": [
@@ -17671,6 +17725,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-110",
       "Artículo 110. Anticipos a favor de los Ayuntamientos po"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title8",
+      "art-41",
+      "Artículo 41. Centro de Operaciones de Seguridad 5G de r"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-19",
+      "Artículo 19. Identificación de las necesidades de las e"
     ]
   ],
   "animales": [
@@ -19789,6 +19855,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-25",
       "Artículo 25. Cancelación de la matrícula a instancia de"
+    ],
+    [
+      "BOE-A-2024-11373",
+      "title1",
+      "art-2",
+      "Artículo 2. Reducción del precio del billete para jóven"
+    ],
+    [
+      "BOE-A-2024-11373",
+      "title1",
+      "art-3",
+      "Artículo 3. Reducción del precio del billete para jóven"
+    ],
+    [
+      "BOE-A-2024-11373",
+      "title1",
+      "art-4",
+      "Artículo 4. Reducción del precio del billete para jóven"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-24",
+      "Artículo 24. Farmacéutico responsable."
     ]
   ],
   "anomalias": [
@@ -20229,6 +20319,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-13",
       "Artículo 13. Programa de control de calidad del equipam"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title7",
+      "art-13",
+      "Artículo 13. Accidentes e incidentes."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-16",
+      "Artículo 16. Control de calidad."
     ]
   ],
   "anuncios": [
@@ -22433,6 +22535,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-25",
       "Artículo 25. Cancelación de la matrícula a instancia de"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-32",
+      "Artículo 32. Receta veterinaria."
     ]
   ],
   "anuncio": [
@@ -24247,6 +24355,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-8",
       "Artículo 8. Creación del organismo público ANECA."
+    ],
+    [
+      "BOE-A-2023-16729",
+      "title2",
+      "art-9",
+      "Artículo 9. Comisión Evaluadora del Distintivo de Igual"
     ]
   ],
   "and": [
@@ -24327,6 +24441,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-9",
       "Artículo 9. Tipos de asientos y efectos."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-41",
+      "Artículo 41. Zonas geográficas de UAS generales por raz"
     ]
   ],
   "anexos": [
@@ -28153,6 +28273,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-59",
       "Artículo 59. Asignación de fecha de presentación y exam"
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-8",
+      "Artículo 8. Resultado de los reconocimientos médicos de"
     ]
   ],
   "anticipos": [
@@ -30493,6 +30619,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-14",
       "Artículo 14. Características y descripción de salvocond"
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-4",
+      "Artículo 4. Código distintivo del marcado de los huevos"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title5",
+      "art-9",
+      "Artículo 9. Concepto de modificación."
     ]
   ],
   "anulabilidad": [
@@ -31047,6 +31185,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-10",
       "Artículo 10. Derechos ante los tribunales y en sus rela"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title3",
+      "art-7",
+      "Artículo 7. Obligaciones generales de los operadores po"
     ]
   ],
   "anualidades": [
@@ -36053,6 +36197,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-65",
       "Artículo 65. Limitación de la exención sobre dividendos"
+    ],
+    [
+      "BOE-A-2023-18806",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-del-dominio-pub",
+      "Artículo primero. Modificación del Reglamento del Domin"
+    ],
+    [
+      "BOE-A-2023-20995",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-81-2015-de-13",
+      "Artículo primero. Modificación del Real Decreto 81/2015"
     ]
   ],
   "andenes": [
@@ -36181,6 +36337,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-80",
       "Artículo 80. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "anuncien": [
@@ -37801,6 +37963,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-2",
       "Artículo 2. Determinación de los excedentes de las enti"
+    ],
+    [
+      "BOE-A-2023-16873",
+      "title1",
+      "articulo-unico-aprobacion-de-la-revision-y-actualizacion-de-",
+      "Artículo único. Aprobación de la revisión y actualizaci"
+    ],
+    [
+      "BOE-A-2023-16874",
+      "title1",
+      "articulo-unico-aprobacion-de-la-revision-y-actualizacion-del",
+      "Artículo único. Aprobación de la revisión y actualizaci"
     ]
   ],
   "antiguo": [
@@ -43385,6 +43559,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-14",
       "Artículo 14. Control de la gestión económico-financiera"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-31",
+      "Artículo 31. Entrega de envíos postales en entornos esp"
     ]
   ],
   "anticipo": [
@@ -44787,6 +44967,42 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-9",
       "Artículo 9. Tipos de asientos y efectos."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title3",
+      "art-6",
+      "Artículo 6. Expedición del permiso de circulación por c"
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title3",
+      "art-7",
+      "Artículo 7. Anotación de la nueva periodicidad de inspe"
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title4",
+      "art-15",
+      "Artículo 15. Reformas permitidas."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-19",
+      "Artículo 19. Principios generales."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-35",
+      "Artículo 35. Contenido de la receta veterinaria."
     ]
   ],
   "anejas": [
@@ -46119,6 +46335,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-13",
       "Artículo 13. Programa de control de calidad del equipam"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-4",
+      "Artículo 4. Obligaciones del o la titular."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title7",
+      "art-13",
+      "Artículo 13. Accidentes e incidentes."
     ]
   ],
   "analizadas": [
@@ -46891,6 +47119,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title13",
       "art-275",
       "Artículo 275."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-78",
+      "Artículo 78. Recursos contra resoluciones judiciales."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title14",
+      "art-56",
+      "Artículo 56. Disolución del Colegio."
     ]
   ],
   "anadido": [
@@ -48121,6 +48361,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-14",
       "Artículo 14. Corrección o adición de una reivindicación"
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title5",
+      "art-18",
+      "Artículo 18. Número y placas de matrícula."
     ]
   ],
   "anormales": [
@@ -49483,6 +49729,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-8",
       "Artículo 8. Épocas de peligro."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-32",
+      "Artículo 32. Dinamización del desarrollo económico loca"
     ]
   ],
   "antiguedades": [
@@ -50271,6 +50523,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-33",
       "Artículo 33. Cuestión de confianza."
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title3",
+      "art-11",
+      "Artículo 11. Puestos de trabajo relacionados directamen"
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title3",
+      "art-18",
+      "Artículo 18. Reglas específicas para el cómputo de los "
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title3",
+      "art-24",
+      "Artículo 24. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title2",
+      "art-10",
+      "Artículo 10. Incidencias."
     ]
   ],
   "anomalo": [
@@ -50485,6 +50761,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Aprobación de las estrategias marinas de se"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title4",
+      "art-14",
+      "Artículo 14. Instrucción del procedimiento de concesión"
     ]
   ],
   "anadidos": [
@@ -50893,6 +51175,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-95",
       "Artículo 95. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title5",
+      "art-19",
+      "Artículo 19. Actuaciones en caso de incumplimiento."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title11",
+      "art-51",
+      "Artículo 51. Modificación de los Estatutos."
     ]
   ],
   "anatomia": [
@@ -51383,6 +51677,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-12",
       "Artículo 12. De las modalidades de ejecución de los tra"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title3",
+      "art-3",
+      "Artículo 3. Puesta en servicio de los ascensores."
     ]
   ],
   "anadirla": [
@@ -52693,6 +52993,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-11",
       "Artículo 11. Coordinación con el Registro de Bienes Mue"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-66",
+      "Artículo 66. Ámbito de la representación y defensa."
     ]
   ],
   "anotada": [
@@ -54293,6 +54599,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-25",
       "Artículo 25. Convocatorias."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-24",
+      "Artículo 24. Reuniones."
     ]
   ],
   "anuncie": [
@@ -54765,6 +55077,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-8",
       "Artículo 8. Las vocalías."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title5",
+      "art-18",
+      "Artículo 18. Número y placas de matrícula."
     ]
   ],
   "animacion": [
@@ -55509,6 +55827,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-6",
       "Artículo 6. Tramitación y requisitos."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-10",
+      "Artículo 10. Periodo de vigencia de los certificados mé"
     ]
   ],
   "ancianidad": [
@@ -55941,6 +56265,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title3",
+      "art-7",
+      "Artículo 7. Instrucción del procedimiento de autorizaci"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title4",
+      "art-14",
+      "Artículo 14. Instrucción del procedimiento de concesión"
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Órgano de coordinación del Si"
     ]
   ],
   "anticipen": [
@@ -57083,6 +57425,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimientos en radioterapia."
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title3",
+      "art-6",
+      "Artículo 6. Medida de mitigación considerada equivalent"
     ]
   ],
   "aniversario": [
@@ -57631,6 +57979,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-14",
       "Artículo 14. Medidas para facilitar la ejecución del Re"
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-10",
+      "Artículo 10. Fase de diálogo público."
     ]
   ],
   "anticipaciones": [
@@ -58773,6 +59127,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-14",
       "Artículo 14. Residuos valorizables: valor agronómico y "
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title4",
+      "art-27",
+      "Artículo 27. Criterios para la designación de LNR."
     ]
   ],
   "analcoholica": [
@@ -59151,6 +59511,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-80",
       "Artículo 80. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2024-11373",
+      "title1",
+      "art-2",
+      "Artículo 2. Reducción del precio del billete para jóven"
+    ],
+    [
+      "BOE-A-2024-4862",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "anclajes": [
@@ -59323,6 +59695,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-9",
       "Artículo 9. Actos registrables."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-79",
+      "Artículo 79. Ejecución de sentencias."
     ]
   ],
   "antedicho": [
@@ -59969,6 +60347,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title20",
       "art-479",
       "Artículo 479."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title4",
+      "art-28",
+      "Artículo 28. Obligaciones de colaboración con los LNR."
     ]
   ],
   "anticompetitivas": [
@@ -60301,6 +60685,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-17",
       "Artículo 17. Agua de riego."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title4",
+      "art-25",
+      "Artículo 25. Funciones de los LNR."
     ]
   ],
   "anestesia": [
@@ -60767,6 +61157,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-6",
       "Artículo 6. Prohibiciones."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-7",
+      "Artículo 7. Realización de los reconocimientos médicos "
     ]
   ],
   "antidiscriminatorio": [
@@ -61305,6 +61701,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title18",
       "art-48-4",
       "Artículo 48. Principales determinaciones de los program"
+    ],
+    [
+      "BOE-A-2023-16873",
+      "title1",
+      "articulo-unico-aprobacion-de-la-revision-y-actualizacion-de-",
+      "Artículo único. Aprobación de la revisión y actualizaci"
     ]
   ],
   "anotando": [
@@ -61595,6 +61997,42 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-5",
       "Artículo 5. Resultado de las visitas zoosanitarias."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title3",
+      "art-13",
+      "Artículo 13. Sistemas de Vigilancia en Salud Pública."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-6",
+      "Artículo 6. Restricciones al uso de antimicrobianos."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-33",
+      "Artículo 33. Prescripción y uso de medicamentos antimic"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-39",
+      "Artículo 39. Notificación electrónica de prescripciones"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title8",
+      "art-40",
+      "Artículo 40. Uso prudente de medicamentos."
     ]
   ],
   "antropogenicas": [
@@ -62027,6 +62465,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-85",
       "Artículo 85."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-70",
+      "Artículo 70. Notificaciones, citaciones, emplazamientos"
     ]
   ],
   "anteponer": [
@@ -62693,6 +63137,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-12",
       "Artículo 12. Contenido del Documento Nacional de Identi"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title3",
+      "art-8",
+      "Artículo 8. Obligación de identificación de los operado"
     ]
   ],
   "anotandolo": [
@@ -63409,6 +63859,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-5",
       "Artículo 5. Resultado de las visitas zoosanitarias."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-6",
+      "Artículo 6. Restricciones al uso de antimicrobianos."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-39",
+      "Artículo 39. Notificación electrónica de prescripciones"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title8",
+      "art-40",
+      "Artículo 40. Uso prudente de medicamentos."
     ]
   ],
   "antropizacion": [
@@ -63907,6 +64381,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title2",
+      "art-11",
+      "Artículo 11. Vigilancia continua y reevaluación periódi"
     ]
   ],
   "anexara": [
@@ -64351,6 +64831,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-33",
+      "Artículo 33. Prescripción y uso de medicamentos antimic"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-34",
+      "Artículo 34. Uso de medicamentos al margen de la autori"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-35",
+      "Artículo 35. Contenido de la receta veterinaria."
     ]
   ],
   "antiviral": [
@@ -64457,6 +64955,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-7",
+      "Artículo 7. Autovacunas de uso veterinario."
     ]
   ],
   "antibrucelares": [
@@ -64857,6 +65367,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "anticipatorias": [
@@ -65483,6 +65999,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-7",
       "Artículo 7. Actas de ensayo."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-6",
+      "Artículo 6. Administración de radiofármacos."
     ]
   ],
   "analizador": [
@@ -65937,6 +66459,66 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-14",
       "Artículo 14. Dirección General para Iberoamérica y el C"
+    ]
+  ],
+  "antimicrobianas": [
+    [
+      "BOE-A-2024-12379",
+      "title3",
+      "art-22",
+      "Artículo 22. Amenazas que pueden suponer un riesgo para"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-6",
+      "Artículo 6. Restricciones al uso de antimicrobianos."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-35",
+      "Artículo 35. Contenido de la receta veterinaria."
+    ]
+  ],
+  "andadura": [
+    [
+      "BOE-A-2024-13319",
+      "title11",
+      "art-52",
+      "Artículo 52. Segregación."
+    ]
+  ],
+  "anticolision": [
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-43",
+      "Artículo 43. Procedimiento operativo para la coordinaci"
+    ]
+  ],
+  "anadiendola": [
+    [
+      "BOE-A-2024-3789",
+      "title3",
+      "art-7",
+      "Artículo 7. Arrastre de cuota de emisiones en el period"
+    ]
+  ],
+  "antigeno": [
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-7",
+      "Artículo 7. Autovacunas de uso veterinario."
+    ]
+  ],
+  "antigenica": [
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-7",
+      "Artículo 7. Autovacunas de uso veterinario."
     ]
   ]
 };

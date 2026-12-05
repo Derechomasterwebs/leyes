@@ -77,6 +77,48 @@ window.BOE_SEARCH_SHARDS["ln"] = {
       "title2",
       "art-10",
       "Artículo 10. Estación de Mecánica Agrícola (EMA)."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title4",
+      "art-24",
+      "Artículo 24. Objetivo de los Laboratorios Nacionales de"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title4",
+      "art-25",
+      "Artículo 25. Funciones de los LNR."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title4",
+      "art-26",
+      "Artículo 26. Procedimiento de designación de los LNR."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title4",
+      "art-27",
+      "Artículo 27. Criterios para la designación de LNR."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title4",
+      "art-28",
+      "Artículo 28. Obligaciones de colaboración con los LNR."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title4",
+      "art-29",
+      "Artículo 29. Revisión de la designación de los LNR."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title4",
+      "art-30",
+      "Artículo 30. Registro Estatal de LNR."
     ]
   ],
   "lndustrial": [

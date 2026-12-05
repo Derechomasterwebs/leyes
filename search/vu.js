@@ -229,6 +229,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-84",
       "Artículo 84. Ámbito y competencia."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-24",
+      "Artículo 24. Objetos prohibidos para circular como enví"
     ]
   ],
   "vulnerar": [
@@ -381,6 +387,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-37",
       "Artículo 37. Faltas y sanciones."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title8",
+      "art-40",
+      "Artículo 40. De las faltas."
     ]
   ],
   "vulnerado": [
@@ -491,6 +503,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-37",
       "Artículo 37. Celebración de la audiencia."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-32",
+      "Artículo 32. Presentación de solicitudes de arbitraje."
     ]
   ],
   "vuelva": [
@@ -1487,6 +1505,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-9",
       "Artículo 9. Toma de conciencia y de respeto a los perro"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-18",
+      "Artículo 18. Funciones de la Comisión de Juntas Arbitra"
     ]
   ],
   "vulneraciones": [
@@ -2903,6 +2933,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-31",
       "Artículo 31. Autorizaciones de vuelo."
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title3",
+      "art-12",
+      "Artículo 12. Inversiones en aeronaves que contribuyen a"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title3",
+      "art-12",
+      "Artículo 12. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-38",
+      "Artículo 38. Zonas geográficas de UAS generales por raz"
     ]
   ],
   "vuelo": [
@@ -4157,6 +4205,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-84",
       "Artículo 84."
+    ],
+    [
+      "BOE-A-2024-11373",
+      "title1",
+      "art-2",
+      "Artículo 2. Reducción del precio del billete para jóven"
+    ],
+    [
+      "BOE-A-2024-11373",
+      "title1",
+      "art-4",
+      "Artículo 4. Reducción del precio del billete para jóven"
     ]
   ],
   "vulnerabilidad": [
@@ -6037,6 +6097,78 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-19",
       "Artículo 19. Finalidad, elaboración y contenido."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title2",
+      "art-7",
+      "Artículo 7. Tratamiento integral de la seguridad."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title2",
+      "art-9",
+      "Artículo 9. Prevención, detección, respuesta y conserva"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title2",
+      "art-11",
+      "Artículo 11. Vigilancia continua y reevaluación periódi"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title3",
+      "art-13",
+      "Artículo 13. Análisis de riesgos a nivel nacional."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title5",
+      "art-18",
+      "Artículo 18. Análisis de riesgos por los operadores 5G."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title5",
+      "art-19",
+      "Artículo 19. Análisis de riesgos por los suministradore"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title5",
+      "art-20",
+      "Artículo 20. Análisis de riesgos por los usuarios corpo"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-22",
+      "Artículo 22. Medidas comunes para la gestión de segurid"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-23",
+      "Artículo 23. Gestión de seguridad por los operadores 5G"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-24",
+      "Artículo 24. Gestión de seguridad por los suministrador"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-27",
+      "Artículo 27. Gestión de seguridad por los Centros de Op"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title8",
+      "art-41",
+      "Artículo 41. Centro de Operaciones de Seguridad 5G de r"
     ]
   ],
   "vuelven": [

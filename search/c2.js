@@ -402,5 +402,13 @@ window.BOE_SEARCH_SHARDS["c2"] = {
       "art-18",
       "Artículo 18. Concesión de un crédito extraordinario des"
     ]
+  ],
+  "c23": [
+    [
+      "BOE-A-2024-10238",
+      "title1",
+      "art-8",
+      "Artículo 8. Dirección General de la Economía Social y d"
+    ]
   ]
 };

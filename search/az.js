@@ -587,6 +587,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title3",
       "art-23",
       "Artículo 23. Practicas engañosas sobre la naturaleza y "
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
     ]
   ],
   "azucares": [
@@ -1011,6 +1017,18 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title2",
       "art-7",
       "Artículo 7. Actos sujetos a inscripción de la Sección b"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-19",
+      "Artículo 19. Naturaleza."
+    ],
+    [
+      "BOE-A-2023-20995",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-82-2015-de-13",
+      "Artículo segundo. Modificación del Real Decreto 82/2015"
     ]
   ],
   "azudes": [

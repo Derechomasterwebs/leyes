@@ -767,6 +767,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos de las setas comercializadas."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "olimpica": [

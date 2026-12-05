@@ -10545,6 +10545,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-14",
       "Artículo 14. Garantías del profesional de la abogacía."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-11",
+      "Artículo 11. Retirada de la acreditación de los árbitro"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-31",
+      "Artículo 31. Principios generales del procedimiento."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-40",
+      "Artículo 40. Reconvención del empresario y modificación"
     ]
   ],
   "garantizando": [
@@ -12999,6 +13017,48 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-9",
       "Artículo 9. Obligaciones de la autoridad competente."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-6",
+      "Artículo 6. Excepciones al marcado de los huevos para e"
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición del Órgano de coordinación del "
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-25",
+      "Artículo 25. Entidades o agrupaciones ganaderas."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-27",
+      "Artículo 27. Botiquines de urgencia."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-33",
+      "Artículo 33. Prescripción y uso de medicamentos antimic"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-35",
+      "Artículo 35. Contenido de la receta veterinaria."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-37",
+      "Artículo 37. Prescripción y uso de medicamentos en el e"
     ]
   ],
   "ganado": [
@@ -16367,6 +16427,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-11",
       "Artículo 11. Voluntariedad del Seguro."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title8",
+      "art-40",
+      "Artículo 40. Uso prudente de medicamentos."
     ]
   ],
   "garantiza": [
@@ -18033,6 +18099,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-11",
       "Artículo 11. Información genética, asesoramiento y cons"
+    ],
+    [
+      "BOE-A-2024-20402",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento de negociación de las medidas"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title3",
+      "art-19",
+      "Artículo 19. Integración de la información."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-35",
+      "Artículo 35. Servicios complementarios no contemplados "
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-37",
+      "Artículo 37. Prescripción y uso de medicamentos en el e"
     ]
   ],
   "garantizado": [
@@ -19135,6 +19225,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-127",
       "Artículo 127. Medidas de seguridad aplicables."
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title3",
+      "art-6",
+      "Artículo 6. Inversiones en suelo."
     ]
   ],
   "ganaderia": [
@@ -21831,6 +21927,36 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title11",
       "art-238",
       "Artículo 238."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de la prestación de servicios ga"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido de la Cartera Común de Servicios"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-11",
+      "Artículo 11. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-13",
+      "Artículo 13. Tutorización individual, asesoramiento con"
     ]
   ],
   "gas": [
@@ -23359,6 +23485,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-14",
       "Artículo 14. Programa de mantenimiento."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-22",
+      "Artículo 22. Requisitos de instalaciones."
     ]
   ],
   "garante": [
@@ -23757,6 +23889,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-17",
       "Artículo 17. Departamento de Tecnologías de la Informac"
+    ],
+    [
+      "BOE-A-2023-25761",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones y objetivos."
     ]
   ],
   "garantes": [
@@ -27663,6 +27801,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-7",
       "Art. 7. Requisitos de acceso al subsidio."
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title3",
+      "art-22",
+      "Artículo 22. Procesos matrimoniales y de familia."
     ]
   ],
   "gastronomia": [
@@ -30825,6 +30969,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
       "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-26",
+      "Artículo 26. Otros canales de venta de determinados med"
     ]
   ],
   "gala": [
@@ -31671,6 +31821,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-octavo-tasas-de-aeropuertos-espanoles-y-navegacion-",
       "Artículo octavo. Tasas de Aeropuertos Españoles y Naveg"
+    ],
+    [
+      "BOE-A-2024-4862",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "gamiento": [
@@ -31773,6 +31929,42 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-3",
+      "Artículo 3. Marcado de los huevos."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-4",
+      "Artículo 4. Código distintivo del marcado de los huevos"
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-5",
+      "Artículo 5. Excepciones al marcado obligatorio de los h"
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado de estuches y embalajes de huevo"
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-8",
+      "Artículo 8. Etiquetado facultativo."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-14",
+      "Artículo 14. Requisitos adicionales para los huevos pro"
     ]
   ],
   "ganen": [
@@ -31847,6 +32039,14 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ]
+  ],
+  "gallinero": [
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-4",
+      "Artículo 4. Código distintivo del marcado de los huevos"
     ]
   ]
 };

@@ -5491,6 +5491,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-11",
       "Artículo 11. Expedición de salvoconducto a nacionales d"
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-10238",
+      "title1",
+      "art-9",
+      "Artículo 9. Subsecretaría de Trabajo y Economía Social."
     ]
   ],
   "circunstancia": [
@@ -7969,6 +7987,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-27",
+      "Artículo 27. Botiquines de urgencia."
     ]
   ],
   "citados": [
@@ -10483,6 +10513,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Estructura de la CNAE-2025."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-39",
+      "Artículo 39. Notificación electrónica de prescripciones"
     ]
   ],
   "cincuenta": [
@@ -15993,6 +16029,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "articulo-catorce",
       "Artículo catorce."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-22",
+      "Artículo 22. Medidas comunes para la gestión de segurid"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-27",
+      "Artículo 27. Gestión de seguridad por los Centros de Op"
     ]
   ],
   "ciclos": [
@@ -17317,6 +17365,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "articulo-veinticinco",
       "Artículo veinticinco."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos para solicitar los reconocimient"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-13",
+      "Artículo 13. Tutorización individual, asesoramiento con"
     ]
   ],
   "ciclo": [
@@ -21449,6 +21509,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-23",
       "Artículo 23. Bienes y servicios de carácter cultural e "
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-14",
+      "Artículo 14. Itinerario o plan de actuación."
     ]
   ],
   "citara": [
@@ -22591,6 +22657,42 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-8",
       "Artículo 8. Tasa de retribución financiera del activo d"
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title1",
+      "art-2",
+      "Artículo 2. Modalidades y activación del Mecanismo RED."
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title2",
+      "art-6",
+      "Artículo 6. Comisión representativa de las personas tra"
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title2",
+      "art-10",
+      "Artículo 10. Informe de la Inspección de Trabajo y Segu"
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title2",
+      "art-15",
+      "Artículo 15. Actuaciones de la autoridad laboral de no "
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title4",
+      "art-24",
+      "Artículo 24. Régimen jurídico del Fondo RED de Flexibil"
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title4",
+      "art-28",
+      "Artículo 28. Disposición de Activos financieros del Fon"
     ]
   ],
   "citaciones": [
@@ -23103,6 +23205,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-9",
       "Artículo 9. La secretaría."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-70",
+      "Artículo 70. Notificaciones, citaciones, emplazamientos"
     ]
   ],
   "ciencia": [
@@ -28135,6 +28243,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-3",
       "Artículo 3. Sistema de ayudas extraordinarias a las art"
+    ],
+    [
+      "BOE-A-2024-22933",
+      "title1",
+      "art-7",
+      "Artículo 7. Composición del Patronato."
     ]
   ],
   "cibir": [
@@ -29433,6 +29547,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-101",
       "Artículo 101. Perjuicio estético de las secuelas."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title2",
+      "art-14",
+      "Artículo 14. Ejercicio de la profesión."
     ]
   ],
   "circulares": [
@@ -30311,6 +30431,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-23",
       "Artículo 23. Garantías de las circulares deontológicas."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title14",
+      "art-56",
+      "Artículo 56. Disolución del Colegio."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-31",
+      "Artículo 31. Funciones de la Secretaría y Vicesecretarí"
     ]
   ],
   "cimentacion": [
@@ -32193,6 +32325,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-23",
       "Artículo 23. Bienes y servicios de carácter cultural e "
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title6",
+      "art-20",
+      "Artículo 20. Prohibiciones y limitaciones en la utiliza"
     ]
   ],
   "ciegos": [
@@ -32303,6 +32441,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-62",
       "Artículo 62. Exenciones."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "circuitos": [
@@ -32533,6 +32677,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-11",
       "Artículo 11. Placa de Normas Básicas de Seguridad."
+    ],
+    [
+      "BOE-A-2024-10236",
+      "title1",
+      "art-5",
+      "Artículo 5. Excepciones relativas a la producción y uso"
     ]
   ],
   "cigarrillos": [
@@ -35703,6 +35853,36 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title3",
+      "art-9",
+      "Artículo 9. Actuación del Servicio Técnico de Vehículos"
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title3",
+      "art-11",
+      "Artículo 11. Inspección técnica previa en la estación I"
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title5",
+      "art-18",
+      "Artículo 18. Número y placas de matrícula."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title5",
+      "art-19",
+      "Artículo 19. Normas de circulación."
     ]
   ],
   "cinegeticas": [
@@ -35941,6 +36121,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-20",
       "Artículo 20. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
     ]
   ],
   "cif": [
@@ -37369,6 +37555,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-19",
+      "Artículo 19. Naturaleza."
     ]
   ],
   "cinematografia": [
@@ -37727,6 +37919,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-70",
       "Artículo 70. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-40",
+      "Artículo 40. Zonas geográficas de UAS generales por raz"
     ]
   ],
   "ciclista": [
@@ -37815,6 +38013,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-6",
       "Artículo 6. Dirección General de Coordinación y Estudio"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title4",
+      "art-15",
+      "Artículo 15. Declaración de suministradores 5G de alto "
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title5",
+      "art-18",
+      "Artículo 18. Análisis de riesgos por los operadores 5G."
     ]
   ],
   "circulan": [
@@ -38083,6 +38293,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 24/2013, de 26 de di"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-10",
+      "Artículo 10. Acuerdo complementario de destino a un paí"
+    ],
+    [
+      "BOE-A-2024-8712",
+      "title1",
+      "art-3",
+      "Artículo 3. Celebración conjunta de dos o más Conferenc"
     ]
   ],
   "circulen": [
@@ -38637,6 +38859,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-18",
       "Artículo 18. Plan Nacional de control de las pérdidas y"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-24",
+      "Artículo 24. Objetos prohibidos para circular como enví"
     ]
   ],
   "circenses": [
@@ -39573,6 +39801,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-10",
       "Artículo 10. Zonas y períodos permitidos de navegación."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title5",
+      "art-19",
+      "Artículo 19. Normas de circulación."
     ]
   ],
   "cigarrillo": [
@@ -39909,6 +40143,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-6",
       "Artículo 6. Tramitación y requisitos."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title8",
+      "art-42",
+      "Artículo 42. Incoación e instrucción de los expedientes"
     ]
   ],
   "cite": [
@@ -40567,6 +40807,84 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General de Política Exterior y de"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-18",
+      "Artículo 18. Definición y competencias de la Dirección "
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title2",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title2",
+      "art-7",
+      "Artículo 7. Tratamiento integral de la seguridad."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title4",
+      "art-15",
+      "Artículo 15. Declaración de suministradores 5G de alto "
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-23",
+      "Artículo 23. Gestión de seguridad por los operadores 5G"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-24",
+      "Artículo 24. Gestión de seguridad por los suministrador"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-27",
+      "Artículo 27. Gestión de seguridad por los Centros de Op"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-28",
+      "Artículo 28. Prestación de servicios de respuesta a inc"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title7",
+      "art-32",
+      "Artículo 32. Certificación de equipos, productos y serv"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title7",
+      "art-35",
+      "Artículo 35. Equipos terminales."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title7",
+      "art-37",
+      "Artículo 37. I+D+i en ciberseguridad 5G."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title8",
+      "art-39",
+      "Artículo 39. Competencia para la aplicación del ENS5G."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title8",
+      "art-41",
+      "Artículo 41. Centro de Operaciones de Seguridad 5G de r"
     ]
   ],
   "circulada": [
@@ -40895,6 +41213,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-11",
       "Artículo 11. Funciones del Consorcio de Compensación de"
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title5",
+      "art-18",
+      "Artículo 18. Número y placas de matrícula."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "circunscriba": [
@@ -41235,6 +41565,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-4",
       "Artículo 4. Definición."
+    ],
+    [
+      "BOE-A-2024-10236",
+      "title1",
+      "art-5",
+      "Artículo 5. Excepciones relativas a la producción y uso"
     ]
   ],
   "cin": [
@@ -42205,6 +42541,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-18",
       "Artículo 18. Determinación de la base imponible."
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title3",
+      "art-4",
+      "Artículo 4. Beneficio atribuible a los establecimientos"
     ]
   ],
   "ciem": [
@@ -43339,6 +43681,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-72",
       "Artículo 72. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title5",
+      "art-19",
+      "Artículo 19. Normas de circulación."
     ]
   ],
   "circulara": [
@@ -43545,6 +43893,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-8",
       "Artículo 8. Prevención, detección, respuesta y conserva"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title2",
+      "art-9",
+      "Artículo 9. Prevención, detección, respuesta y conserva"
     ]
   ],
   "cinc": [
@@ -43867,6 +44221,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-104",
       "Artículo 104. Inmovilización del vehículo."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title5",
+      "art-19",
+      "Artículo 19. Normas de circulación."
     ]
   ],
   "ciclologistica": [
@@ -43999,6 +44359,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-20",
       "Artículo 20. Escala de oficiales."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-28",
+      "Artículo 28. Prestación de servicios de respuesta a inc"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title8",
+      "art-41",
+      "Artículo 41. Centro de Operaciones de Seguridad 5G de r"
     ]
   ],
   "ciberincidentes": [
@@ -44013,6 +44385,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-44",
       "Artículo 44. Normas reguladoras de la acción protectora"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title2",
+      "art-9",
+      "Artículo 9. Prevención, detección, respuesta y conserva"
     ]
   ],
   "ciero": [
@@ -44175,6 +44553,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-primero-modificacion-del-codigo-de-comercio",
       "Artículo primero. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title2",
+      "art-4",
+      "Artículo 4. Compatibilidad del uso del agua regenerada "
     ]
   ],
   "ciberresiliencia": [
@@ -44749,6 +45133,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-75",
       "Artículo 75. Impuesto sobre el Valor Añadido."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title3",
+      "art-9",
+      "Artículo 9. Actuación del Servicio Técnico de Vehículos"
     ]
   ],
   "cinemometros": [
@@ -44865,6 +45255,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-21",
       "Artículo 21. Escala de suboficiales."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title4",
+      "art-15",
+      "Artículo 15. Declaración de suministradores 5G de alto "
     ]
   ],
   "cifradas": [
@@ -45581,6 +45977,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-5",
       "Artículo 5. Competencias."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title7",
+      "art-37",
+      "Artículo 37. I+D+i en ciberseguridad 5G."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title8",
+      "art-41",
+      "Artículo 41. Centro de Operaciones de Seguridad 5G de r"
     ]
   ],
   "cirbe": [
@@ -45637,6 +46045,22 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-16",
       "Artículo 16. Principios rectores de las políticas públi"
+    ]
+  ],
+  "ciberamenaza": [
+    [
+      "BOE-A-2024-8715",
+      "title2",
+      "art-9",
+      "Artículo 9. Prevención, detección, respuesta y conserva"
+    ]
+  ],
+  "ciberhigiene": [
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-27",
+      "Artículo 27. Gestión de seguridad por los Centros de Op"
     ]
   ]
 };

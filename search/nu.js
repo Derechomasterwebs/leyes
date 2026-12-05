@@ -6333,6 +6333,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-80",
       "Artículo 80. Servicio en polígonos industriales o urban"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-40",
+      "Artículo 40. Zonas geográficas de UAS generales por raz"
     ]
   ],
   "numericos": [
@@ -6401,6 +6407,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-6",
       "Artículo 6. Amortización según números dígitos."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title5",
+      "art-18",
+      "Artículo 18. Número y placas de matrícula."
     ]
   ],
   "numerica": [
@@ -6793,6 +6805,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-60",
       "Artículo 60"
+    ],
+    [
+      "BOE-A-2023-16729",
+      "title2",
+      "art-5",
+      "Artículo 5. Convocatoria."
     ]
   ],
   "nulo": [
@@ -8299,6 +8317,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title11",
       "art-258",
       "Artículo 258."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-44",
+      "Artículo 44. Proceso electoral."
     ]
   ],
   "nulos": [
@@ -9341,6 +9365,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-1",
       "Artículo 1. Normas sobre determinación y revalorización"
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
     ]
   ],
   "nuclear": [
@@ -11525,6 +11555,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title8",
       "art-119",
       "Artículo 119. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos y cuantías."
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
     ]
   ],
   "nucleo": [
@@ -12121,6 +12163,30 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-80",
       "Artículo 80. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-31",
+      "Artículo 31. Entrega de envíos postales en entornos esp"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title2",
+      "art-5",
+      "Artículo 5. Red 5G."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title2",
+      "art-6",
+      "Artículo 6. Elementos críticos de una red 5G."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title4",
+      "art-17",
+      "Artículo 17. Diversificación en la cadena de suministro"
     ]
   ],
   "numerados": [
@@ -13215,6 +13281,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-15",
+      "Artículo 15. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2024-10236",
+      "title1",
+      "art-10",
+      "Artículo 10. Infracciones y sanciones."
     ]
   ],
   "numerador": [
@@ -13555,6 +13633,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-6",
       "Artículo 6. Características y descripción del pasaporte"
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido del informe técnico del Servicio"
     ]
   ],
   "numericas": [
@@ -15313,6 +15397,90 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-7",
       "Artículo 7. Condiciones mínimas del derecho de acceso, "
+    ],
+    [
+      "BOE-A-2024-10236",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-10236",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-10236",
+      "title1",
+      "art-3",
+      "Artículo 3. Excepciones relativas al transporte de mate"
+    ],
+    [
+      "BOE-A-2024-10236",
+      "title1",
+      "art-4",
+      "Artículo 4. Excepciones relativas a la producción de pi"
+    ],
+    [
+      "BOE-A-2024-10236",
+      "title1",
+      "art-5",
+      "Artículo 5. Excepciones relativas a la producción y uso"
+    ],
+    [
+      "BOE-A-2024-10236",
+      "title1",
+      "art-6",
+      "Artículo 6. Excepciones relativas a la producción, come"
+    ],
+    [
+      "BOE-A-2024-10236",
+      "title1",
+      "art-7",
+      "Artículo 7. Elaboración de listas públicas."
+    ],
+    [
+      "BOE-A-2024-10236",
+      "title1",
+      "art-8",
+      "Artículo 8. Otros listados de carácter no público."
+    ],
+    [
+      "BOE-A-2024-10236",
+      "title1",
+      "art-9",
+      "Artículo 9. Controles."
+    ],
+    [
+      "BOE-A-2024-4862",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-4862",
+      "title1",
+      "art-7",
+      "Artículo 7. Coordinación de los procedimientos de conce"
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title4",
+      "art-8",
+      "Artículo 8. Umbrales de renta familiar."
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos de acreditación para la verifica"
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title5",
+      "art-15",
+      "Artículo 15. Sistema de seguimiento, verificación y not"
     ]
   ],
   "nutren": [
@@ -15939,6 +16107,42 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-363",
       "Artículo 363. Nombramiento de auditores para determinar"
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-7",
+      "Artículo 7. Efectos derivados del procedimiento de conc"
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos y criterios exigibles a las ins"
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-17",
+      "Artículo 17. Resolución del procedimiento de concurrenc"
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-23",
+      "Artículo 23. Adjudicación de la capacidad de acceso."
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-27",
+      "Artículo 27. Desistimiento del promotor en la construcc"
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-29",
+      "Artículo 29. Cancelación por incumplimiento de la inscr"
     ]
   ],
   "numeral": [
@@ -16425,6 +16629,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-9",
+      "Artículo 9. Orden Ministerial por la que se aprueban la"
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-22",
+      "Artículo 22. Capacidad disponible en nudos reservados a"
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-23",
+      "Artículo 23. Adjudicación de la capacidad de acceso."
     ]
   ],
   "numericamente": [
@@ -16623,6 +16845,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-6",
       "Artículo 6. Comunicaciones con la organización colegial"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-22",
+      "Artículo 22. Medidas comunes para la gestión de segurid"
     ]
   ],
   "nutritiva": [
@@ -17039,6 +17267,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-6",
       "Artículo 6. Régimen de las personas Académicas."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title3",
+      "art-6",
+      "Artículo 6. Secretario o Secretaria y Secretario o Secr"
     ]
   ],
   "numerarse": [
@@ -17187,6 +17421,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title12",
       "articulo-noventa-y-dos",
       "Artículo noventa y dos."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title5",
+      "art-20",
+      "Artículo 20. Quórum de asistencia."
     ]
   ],
   "numeran": [
@@ -17349,6 +17589,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-8",
       "Artículo 8. Personas Académicas Numerarias."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-35",
+      "Artículo 35. Contenido de la receta veterinaria."
     ]
   ],
   "numerado": [
@@ -17973,6 +18219,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-undecimo",
       "Artículo undécimo."
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title3",
+      "art-4",
+      "Artículo 4. Beneficio atribuible a los establecimientos"
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title4",
+      "art-26",
+      "Artículo 26. Fuentes de financiación del Fondo RED de F"
     ]
   ],
   "nules": [
@@ -18133,6 +18391,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-10",
       "Artículo 10. Documentación que acompaña a la solicitud."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "nuliparas": [

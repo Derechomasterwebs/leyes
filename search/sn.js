@@ -105,6 +105,60 @@ window.BOE_SEARCH_SHARDS["sn"] = {
       "title3",
       "art-6",
       "Artículo 6. Competencias."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title2",
+      "art-6",
+      "Artículo 6. Fines."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones de las administraciones públicas "
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title2",
+      "art-8",
+      "Artículo 8. Gobernanza de la Red."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title2",
+      "art-9",
+      "Artículo 9. Comité de Gestión de la Red Estatal de Vigi"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title3",
+      "art-14",
+      "Artículo 14. Información para la vigilancia."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title3",
+      "art-15",
+      "Artículo 15. Organización de los sistemas de vigilancia"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title3",
+      "art-18",
+      "Artículo 18. Protocolos de vigilancia."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title3",
+      "art-19",
+      "Artículo 19. Integración de la información."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title4",
+      "art-26",
+      "Artículo 26. Procedimiento de designación de los LNR."
     ]
   ],
   "sng": [

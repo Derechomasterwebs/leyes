@@ -163,6 +163,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title1",
       "art-6",
       "Artículo 6. Actuaciones objeto de subvención y gastos s"
+    ],
+    [
+      "BOE-A-2023-20995",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-82-2015-de-13",
+      "Artículo segundo. Modificación del Real Decreto 82/2015"
     ]
   ],
   "ovino": [

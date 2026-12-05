@@ -1,7 +1,7 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-05T08:05:47.676009+00:00",
-  "totalNormas": 1230,
+  "actualizado": "2026-12-05T08:35:40.640837+00:00",
+  "totalNormas": 1280,
   "meta": {},
   "normas": {
     "BOE-A-2014-318": {
@@ -169573,6 +169573,5735 @@ window.BOE_CATALOGO = {
           "slug": "art-4",
           "titulo": "Artículo 4. Procedimiento para garantizar que no se sobrepasan los topes nacional y sectorial.",
           "nota": "Ref. BOE-A-2024-23425 (vigencia 2024-12-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-22933": {
+      "idBoe": "BOE-A-2024-22933",
+      "titulo": "Real Decreto 1122/2024, de 5 de noviembre, por el que se crea el Museo Nacional de Artes Escénicas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20241105",
+      "fechaPublicacion": "20241106",
+      "fechaActualizacionBoe": "20251220T181313Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20241107",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2024/11/05/1122",
+      "indiceScript": "leyes/BOE-A-2024-22933/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 14,
+      "totalBloques": 1,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 14,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2024-22933 (vigencia 2024-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza y adscripción del Museo Nacional de Artes Escénicas.",
+          "nota": "Se modifica por el art. 4.1 del Real Decreto 1028/2025, de 12 de noviembre. Ref. BOE-A-2025-22948",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Fines.",
+          "nota": "Ref. BOE-A-2024-22933 (vigencia 2024-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Funciones.",
+          "nota": "Ref. BOE-A-2024-22933 (vigencia 2024-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. La colección.",
+          "nota": "Ref. BOE-A-2024-22933 (vigencia 2024-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Órganos rectores.",
+          "nota": "Ref. BOE-A-2024-22933 (vigencia 2024-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Composición del Patronato.",
+          "nota": "Se modifica la letra c) del apartado 1 por el art. 4.2 del Real Decreto 1028/2025, de 12 de noviembre. Ref. BOE-A-2025-22948",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Régimen de funcionamiento del Patronato.",
+          "nota": "Se modifica el apartado 3 por el art. 4.3 del Real Decreto 1028/2025, de 12 de noviembre. Ref. BOE-A-2025-22948",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Funciones de la Presidencia del Patronato.",
+          "nota": "Ref. BOE-A-2024-22933 (vigencia 2024-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Funciones del Pleno del Patronato.",
+          "nota": "Se modifica la letra a) del apartado 2 por el art. 4.4. del Real Decreto 1028/2025, de 12 de noviembre. Ref. BOE-A-2025-22948",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Funciones de la Comisión Permanente del Patronato.",
+          "nota": "Ref. BOE-A-2024-22933 (vigencia 2024-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. La Dirección del Museo y sus funciones.",
+          "nota": "Ref. BOE-A-2024-22933 (vigencia 2024-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Áreas básicas del Museo.",
+          "nota": "Ref. BOE-A-2024-22933 (vigencia 2024-11-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Accesibilidad.",
+          "nota": "Ref. BOE-A-2024-22933 (vigencia 2024-11-07)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-21701": {
+      "idBoe": "BOE-A-2024-21701",
+      "titulo": "Real Decreto 1085/2024, de 22 de octubre, por el que se aprueba el Reglamento de reutilización del agua y se modifican diversos reales decretos que regulan la gestión del agua.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20241022",
+      "fechaPublicacion": "20241023",
+      "fechaActualizacionBoe": "20251220T181311Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20241024",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2024/10/22/1085",
+      "indiceScript": "leyes/BOE-A-2024-21701/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 31,
+      "totalBloques": 9,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 31,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento-de-reutilizacion-de",
+          "titulo": "Artículo único. Aprobación del reglamento de reutilización del agua.",
+          "nota": "Ref. BOE-A-2024-21701 (vigencia 2024-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y fines.",
+          "nota": "Ref. BOE-A-2024-21701 (vigencia 2024-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2024-21701 (vigencia 2024-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2024-21701 (vigencia 2024-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Compatibilidad del uso del agua regenerada con los objetivos ambientales de la planificación hidrológica y la protección de los ecosistemas asociados al medio hídrico.",
+          "nota": "Ref. BOE-A-2024-21701 (vigencia 2024-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Condiciones generales de la producción y suministro de aguas regeneradas.",
+          "nota": "Ref. BOE-A-2024-21701 (vigencia 2024-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Iniciación del procedimiento de autorización de producción y suministro.",
+          "nota": "Ref. BOE-A-2024-21701 (vigencia 2024-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Instrucción del procedimiento de autorización de producción y suministro.",
+          "nota": "Ref. BOE-A-2024-21701 (vigencia 2024-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Resolución del procedimiento de autorización de producción y suministro de aguas regeneradas.",
+          "nota": "Ref. BOE-A-2024-21701 (vigencia 2024-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Condicionantes al volumen autorizado de producción y suministro de agua regenerada.",
+          "nota": "Ref. BOE-A-2024-21701 (vigencia 2024-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Plazos de la autorización de producción y suministro y revisiones asociadas.",
+          "nota": "Ref. BOE-A-2024-21701 (vigencia 2024-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Condiciones generales del uso de las aguas regeneradas.",
+          "nota": "Ref. BOE-A-2024-21701 (vigencia 2024-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Usos admitidos de las aguas regeneradas.",
+          "nota": "Ref. BOE-A-2024-21701 (vigencia 2024-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Iniciación del procedimiento de obtención de la concesión para el uso de aguas regeneradas.",
+          "nota": "Ref. BOE-A-2024-21701 (vigencia 2024-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Instrucción del procedimiento de concesión.",
+          "nota": "Ref. BOE-A-2024-21701 (vigencia 2024-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Resolución de concesión del uso de aguas regeneradas.",
+          "nota": "Ref. BOE-A-2024-21701 (vigencia 2024-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Requisitos de calidad.",
+          "nota": "Ref. BOE-A-2024-21701 (vigencia 2024-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Cumplimiento de la calidad.",
+          "nota": "Ref. BOE-A-2024-21701 (vigencia 2024-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Control del cumplimiento de las autorizaciones y concesiones y seguimiento de la calidad.",
+          "nota": "Ref. BOE-A-2024-21701 (vigencia 2024-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Actuaciones en caso de incumplimiento.",
+          "nota": "Ref. BOE-A-2024-21701 (vigencia 2024-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Inspección y vigilancia de la autorización y concesión.",
+          "nota": "Ref. BOE-A-2024-21701 (vigencia 2024-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Plan de gestión del riesgo del agua regenerada.",
+          "nota": "Ref. BOE-A-2024-21701 (vigencia 2024-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Contenido del Plan de gestión del riesgo del agua regenerada.",
+          "nota": "Ref. BOE-A-2024-21701 (vigencia 2024-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Revisión del Plan de gestión del riesgo del agua regenerada.",
+          "nota": "Ref. BOE-A-2024-21701 (vigencia 2024-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Fomento de la reutilización del agua a través de la mejora de la calidad de las aguas asociadas a los vertidos.",
+          "nota": "Ref. BOE-A-2024-21701 (vigencia 2024-10-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-21123": {
+      "idBoe": "BOE-A-2024-21123",
+      "titulo": "Real Decreto 1057/2024, de 15 de octubre, por el que se aprueba el Reglamento de la Abogacía General del Estado.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20241015",
+      "fechaPublicacion": "20241016",
+      "fechaActualizacionBoe": "20251220T181310Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20241017",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2024/10/15/1057",
+      "indiceScript": "leyes/BOE-A-2024-21123/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 99,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 99,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento-de-la-abogacia-gene",
+          "titulo": "Artículo único. Aprobación del Reglamento de la Abogacía General del Estado.",
+          "nota": "Ref. BOE-A-2024-21123 (vigencia 2024-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Definición de la Abogacía General del Estado.",
+          "nota": "Ref. BOE-A-2024-21123 (vigencia 2024-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Competencias de la Abogacía General del Estado.",
+          "nota": "Ref. BOE-A-2024-21123 (vigencia 2024-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Organización de la Abogacía General del Estado.",
+          "nota": "Ref. BOE-A-2024-21123 (vigencia 2024-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Definición y competencias del Abogado o Abogada General del Estado.",
+          "nota": "Ref. BOE-A-2024-21123 (vigencia 2024-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Nombramiento y suplencia del Abogado o Abogada General del Estado.",
+          "nota": "Ref. BOE-A-2024-21123 (vigencia 2024-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Definición y competencias de la Dirección General de lo Consultivo.",
+          "nota": "Ref. BOE-A-2024-21123 (vigencia 2024-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. El Director o Directora General de lo Consultivo.",
+          "nota": "Ref. BOE-A-2024-21123 (vigencia 2024-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Organización de la Dirección General de lo Consultivo.",
+          "nota": "Ref. BOE-A-2024-21123 (vigencia 2024-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Subdirección General de Coordinación y Apoyo de los Servicios Consultivos.",
+          "nota": "Ref. BOE-A-2024-21123 (vigencia 2024-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Subdirección General de Informes.",
+          "nota": "Ref. BOE-A-2024-21123 (vigencia 2024-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Las Abogacías del Estado en los departamentos ministeriales.",
+          "nota": "Ref. BOE-A-2024-21123 (vigencia 2024-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Definición y competencias de la Dirección General de lo Contencioso.",
+          "nota": "Ref. BOE-A-2024-21123 (vigencia 2024-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. El Director o Directora General de lo Contencioso.",
+          "nota": "Ref. BOE-A-2024-21123 (vigencia 2024-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Organización de la Dirección General de lo Contencioso.",
+          "nota": "Ref. BOE-A-2024-21123 (vigencia 2024-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Subdirección General de Coordinación y Apoyo de los Servicios Contenciosos.",
+          "nota": "Ref. BOE-A-2024-21123 (vigencia 2024-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. La Abogacía del Estado ante el Tribunal de Cuentas.",
+          "nota": "Ref. BOE-A-2024-21123 (vigencia 2024-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Departamentos.",
+          "nota": "Ref. BOE-A-2024-21123 (vigencia 2024-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Definición y competencias de la Dirección Adjunta de Medios Personales y Materiales de la Abogacía General del Estado.",
+          "nota": "Ref. BOE-A-2024-21123 (vigencia 2024-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Definición y competencias de la Subdirección General de Asuntos Constitucionales y Derechos Humanos.",
+          "nota": "Ref. BOE-A-2024-21123 (vigencia 2024-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Definición y competencias de la Subdirección General de Asuntos de la Unión Europea e Internacionales.",
+          "nota": "Ref. BOE-A-2024-21123 (vigencia 2024-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Definición y competencias de la Subdirección General de Auditoría Interna y Gestión del Conocimiento.",
+          "nota": "Ref. BOE-A-2024-21123 (vigencia 2024-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Definición y competencias del Gabinete Técnico del Abogado o Abogada General del Estado.",
+          "nota": "Ref. BOE-A-2024-21123 (vigencia 2024-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Definición y competencias de las Abogacías del Estado en las comunidades y ciudades autónomas.",
+          "nota": "Ref. BOE-A-2024-21123 (vigencia 2024-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Abogados o Abogadas del Estado coordinadores.",
+          "nota": "Ref. BOE-A-2024-21123 (vigencia 2024-10-17)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-19805": {
+      "idBoe": "BOE-A-2024-19805",
+      "titulo": "Real Decreto 991/2024, de 1 de octubre, sobre inscripción de las personas de nacionalidad española en los Registros de Matrícula de las Oficinas Consulares en el extranjero.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20241001",
+      "fechaPublicacion": "20241002",
+      "fechaActualizacionBoe": "20251220T181309Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20250402",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2024/10/01/991",
+      "indiceScript": "leyes/BOE-A-2024-19805/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 1,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. El Registro de Matrícula Consular.",
+          "nota": "Se modifica el apartado 5 por la disposición final 1.1 del Real Decreto 255/2025, de 1 de abril. Ref. BOE-A-2025-6601#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Carácter digital del Registro de Matrícula Consular.",
+          "nota": "Se modifica el apartado 4 por la disposición final 1.2 del Real Decreto 255/2025, de 1 de abril. Ref. BOE-A-2025-6601#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Obligación de inscribirse.",
+          "nota": "Ref. BOE-A-2024-19805 (vigencia 2025-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Solicitud de inscripción como residente.",
+          "nota": "Ref. BOE-A-2024-19805 (vigencia 2025-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Alta como residente.",
+          "nota": "Ref. BOE-A-2024-19805 (vigencia 2025-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Inscripción y alta como no residente.",
+          "nota": "Ref. BOE-A-2024-19805 (vigencia 2025-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Constancia documental de la inscripción en el Registro de Matrícula Consular.",
+          "nota": "Ref. BOE-A-2024-19805 (vigencia 2025-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Supuestos de dos o más nacionalidades.",
+          "nota": "Ref. BOE-A-2024-19805 (vigencia 2025-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Causas de pérdida de la condición de residente.",
+          "nota": "Ref. BOE-A-2024-19805 (vigencia 2025-04-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-20402": {
+      "idBoe": "BOE-A-2024-20402",
+      "titulo": "Real Decreto 1026/2024, de 8 de octubre, por el que se desarrolla el conjunto planificado de las medidas para la igualdad y no discriminación de las personas LGTBI en las empresas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20241008",
+      "fechaPublicacion": "20241009",
+      "fechaActualizacionBoe": "20251220T181309Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20241010",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2024/10/08/1026",
+      "indiceScript": "leyes/BOE-A-2024-20402/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2024-20402 (vigencia 2024-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2024-20402 (vigencia 2024-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Cuantificación del número de personas trabajadoras de la empresa.",
+          "nota": "Ref. BOE-A-2024-20402 (vigencia 2024-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Negociación colectiva de las medidas planificadas.",
+          "nota": "Ref. BOE-A-2024-20402 (vigencia 2024-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Plazo para llevar a cabo la negociación o determinación de las medidas planificadas.",
+          "nota": "Ref. BOE-A-2024-20402 (vigencia 2024-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Procedimiento de negociación de las medidas planificadas.",
+          "nota": "Ref. BOE-A-2024-20402 (vigencia 2024-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Transversalidad de las medidas planificadas.",
+          "nota": "Ref. BOE-A-2024-20402 (vigencia 2024-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Estructura y contenido de las medidas planificadas en los convenios colectivos o acuerdos de empresa.",
+          "nota": "Ref. BOE-A-2024-20402 (vigencia 2024-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Vigencia, seguimiento, evaluación y revisión de las medidas planificadas.",
+          "nota": "Ref. BOE-A-2024-20402 (vigencia 2024-10-10)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-20403": {
+      "idBoe": "BOE-A-2024-20403",
+      "titulo": "Real Decreto 1027/2024, de 8 de octubre, por el que se regulan las condiciones de aplicación de la normativa de la Unión Europea de comercialización de huevos.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20241008",
+      "fechaPublicacion": "20241009",
+      "fechaActualizacionBoe": "20251220T181309Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20241010",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2024/10/08/1027",
+      "indiceScript": "leyes/BOE-A-2024-20403/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 15,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 15,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2024-20403 (vigencia 2024-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2024-20403 (vigencia 2024-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Marcado de los huevos.",
+          "nota": "Ref. BOE-A-2024-20403 (vigencia 2024-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Código distintivo del marcado de los huevos.",
+          "nota": "Ref. BOE-A-2024-20403 (vigencia 2024-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Excepciones al marcado obligatorio de los huevos en el ámbito nacional.",
+          "nota": "Ref. BOE-A-2024-20403 (vigencia 2024-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Excepciones al marcado de los huevos para entregas transfronterizas.",
+          "nota": "Ref. BOE-A-2024-20403 (vigencia 2024-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Etiquetado de estuches y embalajes de huevos.",
+          "nota": "Ref. BOE-A-2024-20403 (vigencia 2024-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Etiquetado facultativo.",
+          "nota": "Ref. BOE-A-2024-20403 (vigencia 2024-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Control del etiquetado facultativo.",
+          "nota": "Ref. BOE-A-2024-20403 (vigencia 2024-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Registro de Etiquetado Multiespecie (ETIMUES).",
+          "nota": "Ref. BOE-A-2024-20403 (vigencia 2024-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Sistema de controles.",
+          "nota": "Ref. BOE-A-2024-20403 (vigencia 2024-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Mesa de coordinación y controles oficiales.",
+          "nota": "Ref. BOE-A-2024-20403 (vigencia 2024-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Deber de información.",
+          "nota": "Ref. BOE-A-2024-20403 (vigencia 2024-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Requisitos adicionales para los huevos procedentes de gallinas camperas.",
+          "nota": "Ref. BOE-A-2024-20403 (vigencia 2024-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2024-20403 (vigencia 2024-10-10)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-18614": {
+      "idBoe": "BOE-A-2024-18614",
+      "titulo": "Real Decreto 892/2024, de 10 de septiembre, por el que se aprueba el Reglamento de Vehículos Históricos.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20240910",
+      "fechaPublicacion": "20240918",
+      "fechaActualizacionBoe": "20251220T181308Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20241001",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2024/09/10/892",
+      "indiceScript": "leyes/BOE-A-2024-18614/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 26,
+      "totalBloques": 9,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 26,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento-de-vehiculos-histor",
+          "titulo": "Artículo único. Aprobación del Reglamento de Vehículos Históricos.",
+          "nota": "Ref. BOE-A-2024-18614 (vigencia 2024-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2024-18614 (vigencia 2024-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2024-18614 (vigencia 2024-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Requisitos de los vehículos para ser clasificados como históricos.",
+          "nota": "Ref. BOE-A-2024-18614 (vigencia 2024-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Requisitos de cada grupo de vehículo.",
+          "nota": "Ref. BOE-A-2024-18614 (vigencia 2024-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Documentación a presentar en la Jefatura de Tráfico.",
+          "nota": "Ref. BOE-A-2024-18614 (vigencia 2024-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Expedición del permiso de circulación por cambio de servicio a histórico.",
+          "nota": "Ref. BOE-A-2024-18614 (vigencia 2024-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Anotación de la nueva periodicidad de inspección por la estación ITV.",
+          "nota": "Ref. BOE-A-2024-18614 (vigencia 2024-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Documentación a presentar en el Servicio Técnico de Vehículos Históricos.",
+          "nota": "Ref. BOE-A-2024-18614 (vigencia 2024-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Actuación del Servicio Técnico de Vehículos Históricos.",
+          "nota": "Ref. BOE-A-2024-18614 (vigencia 2024-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Contenido del informe técnico del Servicio Técnico de Vehículos Históricos.",
+          "nota": "Ref. BOE-A-2024-18614 (vigencia 2024-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Inspección técnica previa en la estación ITV.",
+          "nota": "Ref. BOE-A-2024-18614 (vigencia 2024-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Documentación a presentar en la Jefatura de Tráfico.",
+          "nota": "Ref. BOE-A-2024-18614 (vigencia 2024-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Matriculación del vehículo como histórico.",
+          "nota": "Ref. BOE-A-2024-18614 (vigencia 2024-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Norma general.",
+          "nota": "Ref. BOE-A-2024-18614 (vigencia 2024-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Reformas permitidas.",
+          "nota": "Ref. BOE-A-2024-18614 (vigencia 2024-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Piezas de imposible o difícil obtención.",
+          "nota": "Ref. BOE-A-2024-18614 (vigencia 2024-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Requisitos generales.",
+          "nota": "Ref. BOE-A-2024-18614 (vigencia 2024-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Número y placas de matrícula.",
+          "nota": "Ref. BOE-A-2024-18614 (vigencia 2024-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Normas de circulación.",
+          "nota": "Ref. BOE-A-2024-18614 (vigencia 2024-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Prohibiciones y limitaciones en la utilización de los vehículos históricos.",
+          "nota": "Ref. BOE-A-2024-18614 (vigencia 2024-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Requisitos de los Servicios Técnicos de Vehículos Históricos.",
+          "nota": "Ref. BOE-A-2024-18614 (vigencia 2024-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Habilitación de Servicios Técnicos de Vehículos Históricos.",
+          "nota": "Ref. BOE-A-2024-18614 (vigencia 2024-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Supervisión y control de los Servicios Técnicos de Vehículos Históricos.",
+          "nota": "Ref. BOE-A-2024-18614 (vigencia 2024-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Requisitos de las Entidades Relacionadas con Vehículos Históricos.",
+          "nota": "Ref. BOE-A-2024-18614 (vigencia 2024-10-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-19172": {
+      "idBoe": "BOE-A-2024-19172",
+      "titulo": "Real Decreto 962/2024, de 24 de septiembre, por el que se regula la producción de energía eléctrica a partir de fuentes renovables en instalaciones ubicadas en el mar.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20240924",
+      "fechaPublicacion": "20240925",
+      "fechaActualizacionBoe": "20251220T181308Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20240926",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2024/09/24/962",
+      "indiceScript": "leyes/BOE-A-2024-19172/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 31,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 31,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2024-19172 (vigencia 2024-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2024-19172 (vigencia 2024-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2024-19172 (vigencia 2024-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencias.",
+          "nota": "Ref. BOE-A-2024-19172 (vigencia 2024-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Normativa de aplicación.",
+          "nota": "Ref. BOE-A-2024-19172 (vigencia 2024-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Instalaciones que deben someterse a un procedimiento de concurrencia competitiva.",
+          "nota": "Ref. BOE-A-2024-19172 (vigencia 2024-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Efectos derivados del procedimiento de concurrencia competitiva.",
+          "nota": "Ref. BOE-A-2024-19172 (vigencia 2024-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Fases del procedimiento de concurrencia competitiva.",
+          "nota": "Ref. BOE-A-2024-19172 (vigencia 2024-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Orden Ministerial por la que se aprueban las bases del procedimiento de concurrencia competitiva.",
+          "nota": "Ref. BOE-A-2024-19172 (vigencia 2024-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Fase de diálogo público.",
+          "nota": "Ref. BOE-A-2024-19172 (vigencia 2024-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Orden ministerial por la que se convoca el procedimiento de concurrencia competitiva.",
+          "nota": "Ref. BOE-A-2024-19172 (vigencia 2024-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Requisitos exigibles a los sujetos para poder participar en el procedimiento de concurrencia competitiva.",
+          "nota": "Ref. BOE-A-2024-19172 (vigencia 2024-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Requisitos y criterios exigibles a las instalaciones.",
+          "nota": "Ref. BOE-A-2024-19172 (vigencia 2024-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Características del procedimiento de concurrencia competitiva.",
+          "nota": "Ref. BOE-A-2024-19172 (vigencia 2024-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Presentación y subsanación de las solicitudes.",
+          "nota": "Ref. BOE-A-2024-19172 (vigencia 2024-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Evaluación de las solicitudes.",
+          "nota": "Ref. BOE-A-2024-19172 (vigencia 2024-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Resolución del procedimiento de concurrencia competitiva y de inscripción en el registro de preasignación.",
+          "nota": "Ref. BOE-A-2024-19172 (vigencia 2024-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Publicidad y transparencia.",
+          "nota": "Ref. BOE-A-2024-19172 (vigencia 2024-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Régimen económico de energías renovables.",
+          "nota": "Ref. BOE-A-2024-19172 (vigencia 2024-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Parámetros retributivos y elementos que concretan el régimen económico de energías renovables.",
+          "nota": "Ref. BOE-A-2024-19172 (vigencia 2024-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Canon de ocupación del dominio público marítimo-terrestre.",
+          "nota": "Ref. BOE-A-2024-19172 (vigencia 2024-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Capacidad disponible en nudos reservados a concurso.",
+          "nota": "Ref. BOE-A-2024-19172 (vigencia 2024-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Adjudicación de la capacidad de acceso.",
+          "nota": "Ref. BOE-A-2024-19172 (vigencia 2024-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Regulación de los procedimientos administrativos.",
+          "nota": "Ref. BOE-A-2024-19172 (vigencia 2024-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Garantías exigibles en el marco del procedimiento de concurrencia competitiva.",
+          "nota": "Ref. BOE-A-2024-19172 (vigencia 2024-09-26)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-15202": {
+      "idBoe": "BOE-A-2024-15202",
+      "titulo": "Real Decreto 708/2024, de 23 de julio, por el que se aprueba el Estatuto de las personas cooperantes.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20240723",
+      "fechaPublicacion": "20240724",
+      "fechaActualizacionBoe": "20251220T181304Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20240725",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2024/07/23/708",
+      "indiceScript": "leyes/BOE-A-2024-15202/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 20,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 20,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-estatuto-de-las-personas-coope",
+          "titulo": "Artículo único. Aprobación del Estatuto de las personas cooperantes.",
+          "nota": "Ref. BOE-A-2024-15202 (vigencia 2024-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2024-15202 (vigencia 2024-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2024-15202 (vigencia 2024-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2024-15202 (vigencia 2024-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Derechos de las personas cooperantes.",
+          "nota": "Ref. BOE-A-2024-15202 (vigencia 2024-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Deberes de las personas cooperantes.",
+          "nota": "Ref. BOE-A-2024-15202 (vigencia 2024-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Relación jurídica con la entidad promotora de la cooperación internacional para el desarrollo sostenible o la acción humanitaria.",
+          "nota": "Ref. BOE-A-2024-15202 (vigencia 2024-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Relación laboral.",
+          "nota": "Ref. BOE-A-2024-15202 (vigencia 2024-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Personal de las Administraciones Públicas y entidades del Sector Público.",
+          "nota": "Ref. BOE-A-2024-15202 (vigencia 2024-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Obligaciones de las entidades promotoras de cooperación.",
+          "nota": "Ref. BOE-A-2024-15202 (vigencia 2024-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Acuerdo complementario de destino a un país o territorio perceptor de ayuda al desarrollo.",
+          "nota": "Ref. BOE-A-2024-15202 (vigencia 2024-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Situaciones de excedencia y asimilables.",
+          "nota": "Ref. BOE-A-2024-15202 (vigencia 2024-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Régimen público de protección social.",
+          "nota": "Ref. BOE-A-2024-15202 (vigencia 2024-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Seguro colectivo.",
+          "nota": "Ref. BOE-A-2024-15202 (vigencia 2024-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Formación y desarrollo profesional.",
+          "nota": "Ref. BOE-A-2024-15202 (vigencia 2024-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Apoyo al retorno.",
+          "nota": "Ref. BOE-A-2024-15202 (vigencia 2024-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Certificación de las labores realizadas.",
+          "nota": "Ref. BOE-A-2024-15202 (vigencia 2024-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Indemnizaciones por muerte o daños físicos o psíquicos de las personas cooperantes.",
+          "nota": "Ref. BOE-A-2024-15202 (vigencia 2024-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Seguimiento e intercambio de información.",
+          "nota": "Ref. BOE-A-2024-15202 (vigencia 2024-07-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Protección de datos de carácter personal.",
+          "nota": "Ref. BOE-A-2024-15202 (vigencia 2024-07-25)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-15205": {
+      "idBoe": "BOE-A-2024-15205",
+      "titulo": "Real Decreto 710/2024, de 23 de julio, por el que se aprueba el Reglamento de desarrollo del Régimen fiscal especial de las Illes Balears.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20240723",
+      "fechaPublicacion": "20240724",
+      "fechaActualizacionBoe": "20251220T181304Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20240724",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2024/07/23/710",
+      "indiceScript": "leyes/BOE-A-2024-15205/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 33,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 33,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento-de-desarrollo-del-r",
+          "titulo": "Artículo único. Aprobación del Reglamento de desarrollo del Régimen fiscal especial de las Illes Balears.",
+          "nota": "Ref. BOE-A-2024-15205 (vigencia 2024-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Régimen fiscal especial de las Illes Balears.",
+          "nota": "Ref. BOE-A-2024-15205 (vigencia 2024-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Contribuyentes.",
+          "nota": "Ref. BOE-A-2024-15205 (vigencia 2024-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Establecimientos situados en las Illes Balears.",
+          "nota": "Ref. BOE-A-2024-15205 (vigencia 2024-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Beneficio atribuible a los establecimientos situados en las Illes Balears.",
+          "nota": "Ref. BOE-A-2024-15205 (vigencia 2024-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Bienes del inmovilizado material o intangible.",
+          "nota": "Ref. BOE-A-2024-15205 (vigencia 2024-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Inversiones en suelo.",
+          "nota": "Ref. BOE-A-2024-15205 (vigencia 2024-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Normas particulares sobre inversiones en inmovilizado intangible.",
+          "nota": "Ref. BOE-A-2024-15205 (vigencia 2024-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Inversiones que contribuyen a la mejora o a la protección del medio ambiente.",
+          "nota": "Ref. BOE-A-2024-15205 (vigencia 2024-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Gastos en investigación y desarrollo derivados de actividades de investigación, desarrollo e innovación tecnológica.",
+          "nota": "Ref. BOE-A-2024-15205 (vigencia 2024-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Elementos de transporte.",
+          "nota": "Ref. BOE-A-2024-15205 (vigencia 2024-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Puestos de trabajo relacionados directamente con las inversiones previstas en la letra A del número 4 del apartado cuatro de la disposición adicional septuagésima de la Ley 31/2022, de 23 de diciembre.",
+          "nota": "Ref. BOE-A-2024-15205 (vigencia 2024-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Inversiones en aeronaves que contribuyen a mejorar las conexiones de las Illes Balears.",
+          "nota": "Ref. BOE-A-2024-15205 (vigencia 2024-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Situación y utilización de los elementos de transporte terrestre y marítimo.",
+          "nota": "Ref. BOE-A-2024-15205 (vigencia 2024-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Reglas específicas en materia de suscripción de acciones o participaciones.",
+          "nota": "Ref. BOE-A-2024-15205 (vigencia 2024-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Condiciones para el arrendamiento de inmuebles.",
+          "nota": "Ref. BOE-A-2024-15205 (vigencia 2024-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Inversiones en suelo afecto a actividades industriales.",
+          "nota": "Ref. BOE-A-2024-15205 (vigencia 2024-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Aplicaciones informáticas y propiedad industrial.",
+          "nota": "Ref. BOE-A-2024-15205 (vigencia 2024-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Reglas específicas para el cómputo de los plazos de materialización de la inversión.",
+          "nota": "Ref. BOE-A-2024-15205 (vigencia 2024-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Normas específicas para la determinación del importe de la materialización de la inversión y su imputación a la dotación o dotaciones de la reserva.",
+          "nota": "Ref. BOE-A-2024-15205 (vigencia 2024-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Transmisión mortis causa de explotaciones económicas.",
+          "nota": "Ref. BOE-A-2024-15205 (vigencia 2024-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Entidades en régimen de atribución de rentas.",
+          "nota": "Ref. BOE-A-2024-15205 (vigencia 2024-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Fondos propios.",
+          "nota": "Ref. BOE-A-2024-15205 (vigencia 2024-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Incompatibilidad de beneficios fiscales.",
+          "nota": "Ref. BOE-A-2024-15205 (vigencia 2024-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Obligaciones de información.",
+          "nota": "Ref. BOE-A-2024-15205 (vigencia 2024-07-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-15208": {
+      "idBoe": "BOE-A-2024-15208",
+      "titulo": "Real Decreto 713/2024, de 23 de julio, por el que se aprueba el Reglamento que regula el Sistema Arbitral de Consumo.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20240723",
+      "fechaPublicacion": "20240724",
+      "fechaActualizacionBoe": "20251220T181304Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20240813",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2024/07/23/713",
+      "indiceScript": "leyes/BOE-A-2024-15208/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 46,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 46,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento",
+          "titulo": "Artículo único. Aprobación del Reglamento.",
+          "nota": "Ref. BOE-A-2024-15208 (vigencia 2024-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2024-15208 (vigencia 2024-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2024-15208 (vigencia 2024-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Composición del Sistema Arbitral de Consumo.",
+          "nota": "Ref. BOE-A-2024-15208 (vigencia 2024-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Naturaleza de las Juntas Arbitrales de Consumo.",
+          "nota": "Ref. BOE-A-2024-15208 (vigencia 2024-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Composición de las Juntas Arbitrales de Consumo.",
+          "nota": "Ref. BOE-A-2024-15208 (vigencia 2024-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Funciones de las Juntas Arbitrales de Consumo.",
+          "nota": "Ref. BOE-A-2024-15208 (vigencia 2024-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Ámbito competencial de las Juntas Arbitrales de Consumo.",
+          "nota": "Ref. BOE-A-2024-15208 (vigencia 2024-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Naturaleza de los órganos arbitrales.",
+          "nota": "Ref. BOE-A-2024-15208 (vigencia 2024-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Propuesta y listado de árbitros acreditados.",
+          "nota": "Ref. BOE-A-2024-15208 (vigencia 2024-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Acreditación de los árbitros.",
+          "nota": "Ref. BOE-A-2024-15208 (vigencia 2024-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Retirada de la acreditación de los árbitros y baja en el listado correspondiente.",
+          "nota": "Ref. BOE-A-2024-15208 (vigencia 2024-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Órganos arbitrales unipersonales.",
+          "nota": "Ref. BOE-A-2024-15208 (vigencia 2024-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Órganos arbitrales colegiados.",
+          "nota": "Ref. BOE-A-2024-15208 (vigencia 2024-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Designación de los órganos arbitrales.",
+          "nota": "Ref. BOE-A-2024-15208 (vigencia 2024-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Abstención y recusación de los órganos arbitrales.",
+          "nota": "Ref. BOE-A-2024-15208 (vigencia 2024-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Naturaleza de la Comisión de Juntas Arbitrales de Consumo.",
+          "nota": "Ref. BOE-A-2024-15208 (vigencia 2024-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Composición y funcionamiento de la Comisión de Juntas Arbitrales de Consumo.",
+          "nota": "Ref. BOE-A-2024-15208 (vigencia 2024-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Funciones de la Comisión de Juntas Arbitrales de Consumo.",
+          "nota": "Ref. BOE-A-2024-15208 (vigencia 2024-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Naturaleza del Consejo del Sistema Arbitral de Consumo.",
+          "nota": "Ref. BOE-A-2024-15208 (vigencia 2024-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Composición del Consejo del Sistema Arbitral de Consumo.",
+          "nota": "Ref. BOE-A-2024-15208 (vigencia 2024-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Funcionamiento del Consejo del Sistema Arbitral de Consumo.",
+          "nota": "Ref. BOE-A-2024-15208 (vigencia 2024-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Funciones del Consejo del Sistema Arbitral de Consumo.",
+          "nota": "Ref. BOE-A-2024-15208 (vigencia 2024-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Formalización del convenio arbitral.",
+          "nota": "Ref. BOE-A-2024-15208 (vigencia 2024-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Oferta pública de adhesión al Sistema Arbitral de Consumo.",
+          "nota": "Ref. BOE-A-2024-15208 (vigencia 2024-08-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-11373": {
+      "idBoe": "BOE-A-2024-11373",
+      "titulo": "Real Decreto-ley 3/2024, de 4 de junio, de medidas de promoción del uso del transporte público colectivo terrestre por parte de los jóvenes para los viajes realizados en el periodo estival de 2024.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20240604",
+      "fechaPublicacion": "20240605",
+      "fechaActualizacionBoe": "20251220T181257Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20240606",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2024/06/04/3",
+      "indiceScript": "leyes/BOE-A-2024-11373/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 2,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Reducción del precio de los billetes para jóvenes en los servicios de transporte público colectivo terrestre durante el periodo estival de 2024.",
+          "nota": "Ref. BOE-A-2024-11373 (vigencia 2024-06-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Reducción del precio del billete para jóvenes en los servicios de transporte ferroviario de viajeros de media distancia prestados sobre la red convencional y la red de ancho métrico y en los servicios Avant sometidos a obligaciones de servicio público prestados por Renfe Viajeros S.M.E., SA.",
+          "nota": "Ref. BOE-A-2024-11373 (vigencia 2024-06-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Reducción del precio del billete para jóvenes en los servicios comerciales de transporte ferroviario de viajeros prestados sobre la Red Ferroviaria de Interés General.",
+          "nota": "Ref. BOE-A-2024-11373 (vigencia 2024-06-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Reducción del precio del billete para jóvenes en las concesiones de servicios de transporte regular de viajeros de uso general por carretera competencia de la Administración General del Estado.",
+          "nota": "Ref. BOE-A-2024-11373 (vigencia 2024-06-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Obligación de información, comunicación, visibilidad y publicidad.",
+          "nota": "Ref. BOE-A-2024-11373 (vigencia 2024-06-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Reducción del precio del Pase Interrail para jóvenes comercializado a través de Renfe Viajeros S.M.E., SA, durante el periodo estival de 2024.",
+          "nota": "Ref. BOE-A-2024-11373 (vigencia 2024-06-06)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-12121": {
+      "idBoe": "BOE-A-2024-12121",
+      "titulo": "Real Decreto 505/2024, de 28 de mayo, por el que se regulan los reconocimientos médicos de aptitud y la protección de la salud de las personas trabajadoras del sector marítimo-pesquero embarcadas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20240528",
+      "fechaPublicacion": "20240615",
+      "fechaActualizacionBoe": "20251220T181252Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20240701",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2024/05/28/505",
+      "indiceScript": "leyes/BOE-A-2024-12121/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 18,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 18,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2024-12121 (vigencia 2024-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2024-12121 (vigencia 2024-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2024-12121 (vigencia 2024-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencia.",
+          "nota": "Ref. BOE-A-2024-12121 (vigencia 2024-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Tipos de reconocimientos médicos de aptitud.",
+          "nota": "Ref. BOE-A-2024-12121 (vigencia 2024-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Requisitos para solicitar los reconocimientos médicos de aptitud.",
+          "nota": "Ref. BOE-A-2024-12121 (vigencia 2024-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Realización de los reconocimientos médicos de aptitud.",
+          "nota": "Ref. BOE-A-2024-12121 (vigencia 2024-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Resultado de los reconocimientos médicos de aptitud.",
+          "nota": "Ref. BOE-A-2024-12121 (vigencia 2024-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Expedición de certificados médicos.",
+          "nota": "Ref. BOE-A-2024-12121 (vigencia 2024-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Periodo de vigencia de los certificados médicos.",
+          "nota": "Ref. BOE-A-2024-12121 (vigencia 2024-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Recursos.",
+          "nota": "Ref. BOE-A-2024-12121 (vigencia 2024-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Certificados médicos de aptitud para el embarque equivalentes.",
+          "nota": "Ref. BOE-A-2024-12121 (vigencia 2024-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Centros de sanidad marítima.",
+          "nota": "Ref. BOE-A-2024-12121 (vigencia 2024-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Actividades de sanidad marítima.",
+          "nota": "Ref. BOE-A-2024-12121 (vigencia 2024-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Recursos humanos.",
+          "nota": "Ref. BOE-A-2024-12121 (vigencia 2024-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Recursos materiales.",
+          "nota": "Ref. BOE-A-2024-12121 (vigencia 2024-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Documentación clínica y derecho de acceso.",
+          "nota": "Ref. BOE-A-2024-12121 (vigencia 2024-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Coordinación con otras administraciones.",
+          "nota": "Ref. BOE-A-2024-12121 (vigencia 2024-07-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-12379": {
+      "idBoe": "BOE-A-2024-12379",
+      "titulo": "Real Decreto 568/2024, de 18 de junio, por el que se crea la Red Estatal de Vigilancia en Salud Pública.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20240618",
+      "fechaPublicacion": "20240619",
+      "fechaActualizacionBoe": "20251220T181252Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20240620",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2024/06/18/568",
+      "indiceScript": "leyes/BOE-A-2024-12379/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 30,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 30,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2024-12379 (vigencia 2024-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2024-12379 (vigencia 2024-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2024-12379 (vigencia 2024-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios generales.",
+          "nota": "Ref. BOE-A-2024-12379 (vigencia 2024-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Red Estatal de Vigilancia en Salud Pública.",
+          "nota": "Ref. BOE-A-2024-12379 (vigencia 2024-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Fines.",
+          "nota": "Ref. BOE-A-2024-12379 (vigencia 2024-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Funciones de las administraciones públicas en la Red.",
+          "nota": "Ref. BOE-A-2024-12379 (vigencia 2024-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Gobernanza de la Red.",
+          "nota": "Ref. BOE-A-2024-12379 (vigencia 2024-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Comité de Gestión de la Red Estatal de Vigilancia en Salud Pública.",
+          "nota": "Ref. BOE-A-2024-12379 (vigencia 2024-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Informes de la Red.",
+          "nota": "Ref. BOE-A-2024-12379 (vigencia 2024-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Evaluación de la Red.",
+          "nota": "Ref. BOE-A-2024-12379 (vigencia 2024-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Deber de colaboración.",
+          "nota": "Ref. BOE-A-2024-12379 (vigencia 2024-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Sistemas de Vigilancia en Salud Pública.",
+          "nota": "Ref. BOE-A-2024-12379 (vigencia 2024-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Información para la vigilancia.",
+          "nota": "Ref. BOE-A-2024-12379 (vigencia 2024-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Organización de los sistemas de vigilancia.",
+          "nota": "Ref. BOE-A-2024-12379 (vigencia 2024-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Comité Técnico del sistema de vigilancia.",
+          "nota": "Ref. BOE-A-2024-12379 (vigencia 2024-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Manual de procedimientos del sistema.",
+          "nota": "Ref. BOE-A-2024-12379 (vigencia 2024-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Protocolos de vigilancia.",
+          "nota": "Ref. BOE-A-2024-12379 (vigencia 2024-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Integración de la información.",
+          "nota": "Ref. BOE-A-2024-12379 (vigencia 2024-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Intercambio de información en los sistemas de vigilancia.",
+          "nota": "Ref. BOE-A-2024-12379 (vigencia 2024-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Fines del sistema.",
+          "nota": "Ref. BOE-A-2024-12379 (vigencia 2024-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Amenazas que pueden suponer un riesgo para la salud pública y constituir una alerta.",
+          "nota": "Ref. BOE-A-2024-12379 (vigencia 2024-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Comunicación de eventos de carácter urgente.",
+          "nota": "Ref. BOE-A-2024-12379 (vigencia 2024-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Objetivo de los Laboratorios Nacionales de Referencia para la Red Estatal de Vigilancia en Salud Pública.",
+          "nota": "Ref. BOE-A-2024-12379 (vigencia 2024-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Funciones de los LNR.",
+          "nota": "Ref. BOE-A-2024-12379 (vigencia 2024-06-20)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-12864": {
+      "idBoe": "BOE-A-2024-12864",
+      "titulo": "Real Decreto 590/2024, de 25 de junio, por el que se crea el Museo Cajal.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20240625",
+      "fechaPublicacion": "20240626",
+      "fechaActualizacionBoe": "20251220T181252Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20240627",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2024/06/25/590",
+      "indiceScript": "leyes/BOE-A-2024-12864/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y naturaleza.",
+          "nota": "Ref. BOE-A-2024-12864 (vigencia 2024-06-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Objetivos y funciones.",
+          "nota": "Ref. BOE-A-2024-12864 (vigencia 2024-06-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. La colección.",
+          "nota": "Ref. BOE-A-2024-12864 (vigencia 2024-06-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Sede.",
+          "nota": "Ref. BOE-A-2024-12864 (vigencia 2024-06-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Deberes de las sedes.",
+          "nota": "Ref. BOE-A-2024-12864 (vigencia 2024-06-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Propiedad intelectual.",
+          "nota": "Ref. BOE-A-2024-12864 (vigencia 2024-06-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Órganos rectores.",
+          "nota": "Ref. BOE-A-2024-12864 (vigencia 2024-06-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Nombramiento, cese y suplencia de la Dirección del Museo.",
+          "nota": "Ref. BOE-A-2024-12864 (vigencia 2024-06-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Funciones de la Dirección del Museo.",
+          "nota": "Ref. BOE-A-2024-12864 (vigencia 2024-06-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Funciones y estructura de la Dirección técnica.",
+          "nota": "Ref. BOE-A-2024-12864 (vigencia 2024-06-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Funciones y composición del Comité Científico Asesor.",
+          "nota": "Ref. BOE-A-2024-12864 (vigencia 2024-06-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Régimen de funcionamiento del Comité Científico Asesor.",
+          "nota": "Ref. BOE-A-2024-12864 (vigencia 2024-06-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Control de eficacia.",
+          "nota": "Ref. BOE-A-2024-12864 (vigencia 2024-06-27)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-13319": {
+      "idBoe": "BOE-A-2024-13319",
+      "titulo": "Real Decreto 564/2024, de 18 de junio, por el que se aprueban los Estatutos del Colegio Oficial de Ingenieros Aeronáuticos de España.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20240618",
+      "fechaPublicacion": "20240702",
+      "fechaActualizacionBoe": "20251220T181252Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20240703",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2024/06/18/564",
+      "indiceScript": "leyes/BOE-A-2024-13319/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 57,
+      "totalBloques": 14,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 57,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-de-los-estatutos",
+          "titulo": "Artículo único. Aprobación de los Estatutos.",
+          "nota": "Ref. BOE-A-2024-13319 (vigencia 2024-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza, ámbito y competencia del Colegio.",
+          "nota": "Ref. BOE-A-2024-13319 (vigencia 2024-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Sede del Colegio.",
+          "nota": "Ref. BOE-A-2024-13319 (vigencia 2024-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Fines y funciones del Colegio.",
+          "nota": "Ref. BOE-A-2024-13319 (vigencia 2024-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Personas colegiadas.",
+          "nota": "Ref. BOE-A-2024-13319 (vigencia 2024-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Órganos de Gobierno del Colegio.",
+          "nota": "Ref. BOE-A-2024-13319 (vigencia 2024-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Secretario o Secretaria y Secretario o Secretaria General.",
+          "nota": "Ref. BOE-A-2024-13319 (vigencia 2024-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Requisitos Generales.",
+          "nota": "Ref. BOE-A-2024-13319 (vigencia 2024-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Incorporación al Colegio.",
+          "nota": "Ref. BOE-A-2024-13319 (vigencia 2024-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Pérdida de la condición de Colegiado.",
+          "nota": "Ref. BOE-A-2024-13319 (vigencia 2024-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Reincorporación al Colegio.",
+          "nota": "Ref. BOE-A-2024-13319 (vigencia 2024-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Servicio de atención a las personas colegiadas y a las personas consumidoras y usuarias.",
+          "nota": "Ref. BOE-A-2024-13319 (vigencia 2024-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Ventanilla única.",
+          "nota": "Ref. BOE-A-2024-13319 (vigencia 2024-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Deberes.",
+          "nota": "Ref. BOE-A-2024-13319 (vigencia 2024-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Derechos.",
+          "nota": "Ref. BOE-A-2024-13319 (vigencia 2024-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Carácter y composición.",
+          "nota": "Ref. BOE-A-2024-13319 (vigencia 2024-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Convocatorias ordinarias.",
+          "nota": "Ref. BOE-A-2024-13319 (vigencia 2024-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Convocatorias extraordinarias.",
+          "nota": "Ref. BOE-A-2024-13319 (vigencia 2024-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Acuerdos.",
+          "nota": "Ref. BOE-A-2024-13319 (vigencia 2024-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Convocatorias consultivas.",
+          "nota": "Ref. BOE-A-2024-13319 (vigencia 2024-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Quórum de asistencia.",
+          "nota": "Ref. BOE-A-2024-13319 (vigencia 2024-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Actas de la Junta General.",
+          "nota": "Ref. BOE-A-2024-13319 (vigencia 2024-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Competencias exclusivas de la Junta General.",
+          "nota": "Ref. BOE-A-2024-13319 (vigencia 2024-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Composición y régimen electoral.",
+          "nota": "Ref. BOE-A-2024-13319 (vigencia 2024-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Gratuidad del cargo.",
+          "nota": "Ref. BOE-A-2024-13319 (vigencia 2024-07-03)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-11377": {
+      "idBoe": "BOE-A-2024-11377",
+      "titulo": "Real Decreto 517/2024, de 4 de junio, por el que se desarrolla el régimen jurídico para la utilización civil de sistemas de aeronaves no tripuladas (UAS), y se modifican diversas normas reglamentarias en materia de control a la importación de determinados productos respecto a las normas aplicables en materia de seguridad de los productos; demostraciones aéreas civiles; lucha contra incendios y búsqueda y salvamento y requisitos en materia de aeronavegabilidad y licencias para otras actividades aeronáuticas; matriculación de aeronaves civiles; compatibilidad electromagnética de los equipos eléctricos y electrónicos; Reglamento del aire y disposiciones operativas comunes para los servicios y procedimientos de navegación aérea; y notificación de sucesos de la aviación civil.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20240604",
+      "fechaPublicacion": "20240605",
+      "fechaActualizacionBoe": "20251220T181251Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20240625",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2024/06/04/517",
+      "indiceScript": "leyes/BOE-A-2024-11377/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 64,
+      "totalBloques": 8,
+      "articulosConHistorial": 6,
+      "modificadosUltimaPasada": 64,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2024-11377 (vigencia 2024-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2024-11377 (vigencia 2024-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2024-11377 (vigencia 2024-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Normas aplicables.",
+          "nota": "Ref. BOE-A-2024-11377 (vigencia 2024-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2024-11377 (vigencia 2024-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Edad mínima de los operadores de UAS.",
+          "nota": "Ref. BOE-A-2024-11377 (vigencia 2024-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Edades mínimas de los pilotos a distancia en la categoría «abierta».",
+          "nota": "Ref. BOE-A-2024-11377 (vigencia 2024-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Obligaciones de seguro mínimo.",
+          "nota": "Ref. BOE-A-2024-11377 (vigencia 2024-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Requisitos del club o asociación de aeromodelismo.",
+          "nota": "Ref. BOE-A-2024-11377 (vigencia 2024-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Documentación a aportar junto con la solicitud.",
+          "nota": "Ref. BOE-A-2024-11377 (vigencia 2024-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Responsabilidades del club o asociación de aeromodelismo autorizado.",
+          "nota": "Ref. BOE-A-2024-11377 (vigencia 2024-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2024-11377 (vigencia 2024-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Obligaciones en materia de registro de operadores de UAS de actividades o servicios no EASA.",
+          "nota": "Ref. BOE-A-2024-11377 (vigencia 2024-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Certificación de UAS.",
+          "nota": "Ref. BOE-A-2024-11377 (vigencia 2024-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Exención del requisito de identificación a distancia.",
+          "nota": "Ref. BOE-A-2024-11377 (vigencia 2024-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Edades mínimas de los operadores de UAS y de los pilotos a distancia.",
+          "nota": "Ref. BOE-A-2024-11377 (vigencia 2024-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Operaciones de UAS en categoría «específica».",
+          "nota": "Ref. BOE-A-2024-11377 (vigencia 2024-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Operaciones de UAS en categoría «certificada».",
+          "nota": "Ref. BOE-A-2024-11377 (vigencia 2024-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Certificación de operadores de UAS de LCI y SAR.",
+          "nota": "Ref. BOE-A-2024-11377 (vigencia 2024-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Requisitos de formación de pilotos a distancia en escenarios estándar nacionales («STS-ES»).",
+          "nota": "Ref. BOE-A-2024-11377 (vigencia 2024-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Entidades facultadas para la formación en escenarios estándar nacionales («STS-ES»).",
+          "nota": "Ref. BOE-A-2024-11377 (vigencia 2024-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Comunicación de las acreditaciones de los pilotos que han completado la formación de aptitudes prácticas para escenarios estándar nacionales o conforme al Reglamento de Ejecución.",
+          "nota": "Ref. BOE-A-2024-11377 (vigencia 2024-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Régimen declarativo de la actividad.",
+          "nota": "Ref. BOE-A-2024-11377 (vigencia 2024-09-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Requisitos de la organización.",
+          "nota": "Ref. BOE-A-2024-11377 (vigencia 2024-09-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Sistema de gestión.",
+          "nota": "Ref. BOE-A-2024-11377 (vigencia 2024-09-05)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-10238": {
+      "idBoe": "BOE-A-2024-10238",
+      "titulo": "Real Decreto 502/2024, de 21 de mayo, por el que se desarrolla la estructura orgánica básica del Ministerio de Trabajo y Economía Social, y se modifica el Real Decreto 1052/2015, de 20 de noviembre, por el que se establece la estructura de las Consejerías de Empleo y Seguridad Social en el exterior y se regula su organización, funciones y provisión de puestos de trabajo.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20240521",
+      "fechaPublicacion": "20240522",
+      "fechaActualizacionBoe": "20251220T181249Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20240523",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2024/05/21/502",
+      "indiceScript": "leyes/BOE-A-2024-10238/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Organización general del Departamento.",
+          "nota": "Ref. BOE-A-2024-10238 (vigencia 2024-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Secretaría de Estado de Trabajo.",
+          "nota": "Ref. BOE-A-2024-10238 (vigencia 2024-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Dirección General de Trabajo.",
+          "nota": "Ref. BOE-A-2024-10238 (vigencia 2024-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Dirección General de Trabajo Autónomo.",
+          "nota": "Ref. BOE-A-2024-10238 (vigencia 2024-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Dirección General de Nuevas Formas de Empleo.",
+          "nota": "Ref. BOE-A-2024-10238 (vigencia 2024-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Secretaría de Estado de Economía Social.",
+          "nota": "Ref. BOE-A-2024-10238 (vigencia 2024-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Comisionado especial para la Economía Social.",
+          "nota": "Ref. BOE-A-2024-10238 (vigencia 2024-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Dirección General de la Economía Social y de la Responsabilidad Social de las Empresas.",
+          "nota": "Ref. BOE-A-2024-10238 (vigencia 2024-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Subsecretaría de Trabajo y Economía Social.",
+          "nota": "Ref. BOE-A-2024-10238 (vigencia 2024-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Secretaría General Técnica.",
+          "nota": "Ref. BOE-A-2024-10238 (vigencia 2024-05-23)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-10010": {
+      "idBoe": "BOE-A-2024-10010",
+      "titulo": "Real Decreto 437/2024, de 30 de abril, por el que se aprueba el Reglamento de los servicios postales, en desarrollo de lo establecido por la Ley 43/2010, de 30 de diciembre, del servicio postal universal, de los derechos de los usuarios y del mercado postal.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20240430",
+      "fechaPublicacion": "20240518",
+      "fechaActualizacionBoe": "20251220T181248Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20240818",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2024/04/30/437",
+      "indiceScript": "leyes/BOE-A-2024-10010/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 57,
+      "totalBloques": 7,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 57,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento",
+          "titulo": "Artículo único. Aprobación del reglamento.",
+          "nota": "Ref. BOE-A-2024-10010 (vigencia 2024-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto del reglamento.",
+          "nota": "Ref. BOE-A-2024-10010 (vigencia 2024-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2024-10010 (vigencia 2024-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2024-10010 (vigencia 2024-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Condiciones generales para la prestación de los servicios postales.",
+          "nota": "Ref. BOE-A-2024-10010 (vigencia 2024-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Habilitación para la prestación de servicios postales no incluidos en el ámbito del servicio postal universal.",
+          "nota": "Ref. BOE-A-2024-10010 (vigencia 2024-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Habilitación para la prestación de servicios postales incluidos en el ámbito del servicio postal universal.",
+          "nota": "Ref. BOE-A-2024-10010 (vigencia 2024-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Obligaciones generales de los operadores postales.",
+          "nota": "Ref. BOE-A-2024-10010 (vigencia 2024-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Obligación de identificación de los operadores postales.",
+          "nota": "Ref. BOE-A-2024-10010 (vigencia 2024-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Obligación de información a los usuarios de los servicios postales.",
+          "nota": "Ref. BOE-A-2024-10010 (vigencia 2024-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Obligación de resolución de reclamaciones e indemnizaciones a los usuarios de los servicios postales.",
+          "nota": "Ref. BOE-A-2024-10010 (vigencia 2024-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Aplicación de la normativa de defensa de los consumidores y usuarios.",
+          "nota": "Ref. BOE-A-2024-10010 (vigencia 2024-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Servicios postales.",
+          "nota": "Ref. BOE-A-2024-10010 (vigencia 2024-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Clasificación de los servicios postales.",
+          "nota": "Ref. BOE-A-2024-10010 (vigencia 2024-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Franqueo y pago de los servicios postales.",
+          "nota": "Ref. BOE-A-2024-10010 (vigencia 2024-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Envíos postales.",
+          "nota": "Ref. BOE-A-2024-10010 (vigencia 2024-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Admisión de envíos postales.",
+          "nota": "Ref. BOE-A-2024-10010 (vigencia 2024-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Entrega de los envíos postales.",
+          "nota": "Ref. BOE-A-2024-10010 (vigencia 2024-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Personas autorizadas para recibir los envíos postales.",
+          "nota": "Ref. BOE-A-2024-10010 (vigencia 2024-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Dirección de entrega de los envíos postales.",
+          "nota": "Ref. BOE-A-2024-10010 (vigencia 2024-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Entrega de los envíos certificados.",
+          "nota": "Ref. BOE-A-2024-10010 (vigencia 2024-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Entrega de los envíos en apartados postales.",
+          "nota": "Ref. BOE-A-2024-10010 (vigencia 2024-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Entrega de los envíos en oficinas o dependencias postales.",
+          "nota": "Ref. BOE-A-2024-10010 (vigencia 2024-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Avisos de llegada.",
+          "nota": "Ref. BOE-A-2024-10010 (vigencia 2024-08-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Objetos prohibidos para circular como envíos postales.",
+          "nota": "Ref. BOE-A-2024-10010 (vigencia 2024-08-18)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-10235": {
+      "idBoe": "BOE-A-2024-10235",
+      "titulo": "Real Decreto-ley 2/2024, de 21 de mayo, por el que se adoptan medidas urgentes para la simplificación y mejora del nivel asistencial de la protección por desempleo, y para completar la transposición de la Directiva (UE) 2019/1158 del Parlamento Europeo y del Consejo, de 20 de junio de 2019, relativa a la conciliación de la vida familiar y la vida profesional de los progenitores y los cuidadores, y por la que se deroga la Directiva 2010/18/UE del Consejo.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20240521",
+      "fechaPublicacion": "20240522",
+      "fechaActualizacionBoe": "20251220T181248Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20240523",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2024/05/21/2",
+      "indiceScript": "leyes/BOE-A-2024-10235/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+          "titulo": "Artículo primero. Modificación del texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre.",
+          "nota": "«4. En los supuestos de nacimiento, adopción, guarda con fines de adopción o acogimiento, de acuerdo con el artículo 45.1.d), las personas trabajadoras tendrán derecho a una hora de ausencia del trabajo, que podrán dividir en dos fracciones, para el cuidado del lactante hasta que este cumpla nueve meses. La duración del permiso se incrementará proporcionalmente en los casos de nacimiento, adopción, guarda con fines de adopción o acogimiento múltiples.",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+          "titulo": "Artículo segundo. Modificación del texto refundido de la Ley General de la Seguridad Social, aprobado por el Real Decreto Legislativo 8/2015, de 30 de octubre.",
+          "nota": "Las situaciones de pluriempleo y modificaciones de jornada sobrevenidas tras la determinación de la cuantía del complemento de apoyo al empleo no producirán ningún efecto sobre la misma.",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+          "titulo": "Artículo tercero. Modificación del texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por el Real Decreto Legislativo 5/2015, de 30 de octubre.",
+          "nota": "«Artículo 47. Jornada de trabajo de los funcionarios públicos.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-10236": {
+      "idBoe": "BOE-A-2024-10236",
+      "titulo": "Real Decreto 496/2024, de 21 de mayo, por el que se dictan disposiciones para la aplicación en España de la normativa de la Unión Europea relativa a la alimentación de animales de granja con determinados piensos de origen animal.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20240521",
+      "fechaPublicacion": "20240522",
+      "fechaActualizacionBoe": "20251220T181248Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20240523",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2024/05/21/496",
+      "indiceScript": "leyes/BOE-A-2024-10236/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2024-10236 (vigencia 2024-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2024-10236 (vigencia 2024-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Excepciones relativas al transporte de materias primas para piensos y piensos compuestos.",
+          "nota": "Se modifica el apartado 1 por el art. 1.3 del Real Decreto 932/2025, de 21 de octubre. Ref. BOE-A-2025-22605",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Excepciones relativas a la producción de piensos compuestos para animales de granja no rumiantes.",
+          "nota": "Ref. BOE-A-2024-10236 (vigencia 2024-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Excepciones relativas a la producción y uso de hemoderivados procedentes de animales no rumiantes para la alimentación de animales de granja no rumiantes distintos de los animales de peletería.",
+          "nota": "Ref. BOE-A-2024-10236 (vigencia 2024-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Excepciones relativas a la producción, comercialización y utilización de sustitutivos de la leche, que contengan harina de pescado, para la alimentación de rumiantes no destetados.",
+          "nota": "Ref. BOE-A-2024-10236 (vigencia 2024-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Elaboración de listas públicas.",
+          "nota": "Ref. BOE-A-2024-10236 (vigencia 2024-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Otros listados de carácter no público.",
+          "nota": "Ref. BOE-A-2024-10236 (vigencia 2024-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Controles.",
+          "nota": "Ref. BOE-A-2024-10236 (vigencia 2024-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Infracciones y sanciones.",
+          "nota": "Ref. BOE-A-2024-10236 (vigencia 2024-05-23)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-8715": {
+      "idBoe": "BOE-A-2024-8715",
+      "titulo": "Real Decreto 443/2024, de 30 de abril, por el que se aprueba el Esquema Nacional de Seguridad de redes y servicios 5G.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20240430",
+      "fechaPublicacion": "20240501",
+      "fechaActualizacionBoe": "20251220T181246Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20240502",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2024/04/30/443",
+      "indiceScript": "leyes/BOE-A-2024-8715/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 44,
+      "totalBloques": 9,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 44,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-esquema-nacional-de-seguridad-",
+          "titulo": "Artículo único. Aprobación del Esquema Nacional de Seguridad de las redes y servicios 5G.",
+          "nota": "Ref. BOE-A-2024-8715 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Esquema Nacional de Seguridad de las redes y servicios 5G.",
+          "nota": "Ref. BOE-A-2024-8715 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Objetivos.",
+          "nota": "Ref. BOE-A-2024-8715 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2024-8715 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2024-8715 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Red 5G.",
+          "nota": "Ref. BOE-A-2024-8715 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Elementos críticos de una red 5G.",
+          "nota": "Ref. BOE-A-2024-8715 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Tratamiento integral de la seguridad.",
+          "nota": "Ref. BOE-A-2024-8715 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Gestión de la seguridad basada en los riesgos.",
+          "nota": "Ref. BOE-A-2024-8715 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Prevención, detección, respuesta y conservación.",
+          "nota": "Ref. BOE-A-2024-8715 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Existencia de líneas de defensa.",
+          "nota": "Ref. BOE-A-2024-8715 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Vigilancia continua y reevaluación periódica.",
+          "nota": "Ref. BOE-A-2024-8715 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Sistemas, redes y servicios 5G que traten datos personales.",
+          "nota": "Ref. BOE-A-2024-8715 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Análisis de riesgos a nivel nacional.",
+          "nota": "Ref. BOE-A-2024-8715 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Gestión de riesgos a nivel nacional.",
+          "nota": "Ref. BOE-A-2024-8715 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Declaración de suministradores 5G de alto riesgo y de riesgo medio.",
+          "nota": "Ref. BOE-A-2024-8715 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Determinación de ubicaciones en las que no se podrá instalar equipos de suministradores calificados de alto riesgo.",
+          "nota": "Ref. BOE-A-2024-8715 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Diversificación en la cadena de suministro.",
+          "nota": "Ref. BOE-A-2024-8715 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Análisis de riesgos por los operadores 5G.",
+          "nota": "Ref. BOE-A-2024-8715 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Análisis de riesgos por los suministradores 5G.",
+          "nota": "Ref. BOE-A-2024-8715 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Análisis de riesgos por los usuarios corporativos 5G.",
+          "nota": "Ref. BOE-A-2024-8715 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Confidencialidad de la información sobre análisis de riesgos.",
+          "nota": "Ref. BOE-A-2024-8715 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Medidas comunes para la gestión de seguridad.",
+          "nota": "Ref. BOE-A-2024-8715 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Gestión de seguridad por los operadores 5G.",
+          "nota": "Ref. BOE-A-2024-8715 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Gestión de seguridad por los suministradores 5G.",
+          "nota": "Ref. BOE-A-2024-8715 (vigencia 2024-05-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-8716": {
+      "idBoe": "BOE-A-2024-8716",
+      "titulo": "Real Decreto 444/2024, de 30 de abril, por el que se regulan los requisitos a efectos de ser considerado usuario de especial relevancia de los servicios de intercambio de vídeos a través de plataforma, en desarrollo del artículo 94 de la Ley 13/2022, de 7 de julio, General de Comunicación Audiovisual.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20240430",
+      "fechaPublicacion": "20240501",
+      "fechaActualizacionBoe": "20251220T181246Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20240502",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2024/04/30/444",
+      "indiceScript": "leyes/BOE-A-2024-8716/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 2,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2024-8716 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2024-8716 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ingresos significativos.",
+          "nota": "Ref. BOE-A-2024-8716 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Audiencia significativa.",
+          "nota": "Ref. BOE-A-2024-8716 (vigencia 2024-05-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-8477": {
+      "idBoe": "BOE-A-2024-8477",
+      "titulo": "Real Decreto 364/2024, de 9 de abril, por el que se crea la Comisión Interministerial para la incorporación de criterios de innovación en la contratación pública y se regula el Plan para la Innovación en la Contratación Pública.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20240409",
+      "fechaPublicacion": "20240427",
+      "fechaActualizacionBoe": "20251220T181245Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20240428",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2024/04/09/364",
+      "indiceScript": "leyes/BOE-A-2024-8477/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 8,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 8,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación y adscripción.",
+          "nota": "Ref. BOE-A-2024-8477 (vigencia 2024-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Fines.",
+          "nota": "Ref. BOE-A-2024-8477 (vigencia 2024-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Composición.",
+          "nota": "Ref. BOE-A-2024-8477 (vigencia 2024-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Funciones.",
+          "nota": "Ref. BOE-A-2024-8477 (vigencia 2024-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Colaboración.",
+          "nota": "Ref. BOE-A-2024-8477 (vigencia 2024-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Grupos de trabajo.",
+          "nota": "Ref. BOE-A-2024-8477 (vigencia 2024-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Funcionamiento.",
+          "nota": "Ref. BOE-A-2024-8477 (vigencia 2024-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Plan para la Innovación en la Contratación Pública.",
+          "nota": "Ref. BOE-A-2024-8477 (vigencia 2024-04-28)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-8706": {
+      "idBoe": "BOE-A-2024-8706",
+      "titulo": "Real Decreto 434/2024, de 30 de abril, por el que se aprueba el arancel de derechos de los profesionales de la Procura.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20240430",
+      "fechaPublicacion": "20240501",
+      "fechaActualizacionBoe": "20251220T181245Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20240502",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2024/04/30/434",
+      "indiceScript": "leyes/BOE-A-2024-8706/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 88,
+      "totalBloques": 8,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 88,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Aprobación del arancel.",
+          "nota": "Ref. BOE-A-2024-8706 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2024-8706 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Presupuesto previo.",
+          "nota": "Ref. BOE-A-2024-8706 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1-2",
+          "titulo": "Artículo 1. Devengo de los aranceles.",
+          "nota": "Ref. BOE-A-2024-8706 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2-2",
+          "titulo": "Artículo 2. Procedimientos de cuantía determinada.",
+          "nota": "Ref. BOE-A-2024-8706 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3-2",
+          "titulo": "Artículo 3. Procedimientos de cuantía indeterminada. Otros procedimientos.",
+          "nota": "Ref. BOE-A-2024-8706 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Carácter supletorio de las previsiones arancelarias ante el orden jurisdiccional civil.",
+          "nota": "Ref. BOE-A-2024-8706 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Sustitución de profesionales de la Procura en una misma representación.",
+          "nota": "Ref. BOE-A-2024-8706 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Multirrepresentación.",
+          "nota": "Ref. BOE-A-2024-8706 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Auxilio judicial y otros actos de cooperación con la administración de justicia.",
+          "nota": "Ref. BOE-A-2024-8706 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Tasación de costas. Impugnación.",
+          "nota": "Ref. BOE-A-2024-8706 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Liquidación de intereses.",
+          "nota": "Ref. BOE-A-2024-8706 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Incidencias.",
+          "nota": "Ref. BOE-A-2024-8706 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Consignaciones y depósitos para recurrir por el ejercicio de la potestad jurisdiccional.",
+          "nota": "Ref. BOE-A-2024-8706 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Copias en soporte papel.",
+          "nota": "Ref. BOE-A-2024-8706 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Desglose de documentos, solicitud de testimonios y certificaciones.",
+          "nota": "Ref. BOE-A-2024-8706 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Designación de profesional de la Procura a los solos efectos de recibir notificaciones.",
+          "nota": "Ref. BOE-A-2024-8706 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Reintegro de los gastos suplidos.",
+          "nota": "Ref. BOE-A-2024-8706 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Conservación de justificantes.",
+          "nota": "Ref. BOE-A-2024-8706 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Cuenta del profesional de la Procura.",
+          "nota": "Ref. BOE-A-2024-8706 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Base de cálculo. Determinación de la cuantía.",
+          "nota": "Ref. BOE-A-2024-8706 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Cuestiones de competencia, incidentes de acumulación, recusación, nulidad y reconstrucción de autos.",
+          "nota": "Ref. BOE-A-2024-8706 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Diligencias preliminares.",
+          "nota": "Ref. BOE-A-2024-8706 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Procesos sobre medidas judiciales de apoyo a las personas con discapacidad, filiación y menores.",
+          "nota": "Ref. BOE-A-2024-8706 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Procesos matrimoniales y de familia.",
+          "nota": "Ref. BOE-A-2024-8706 (vigencia 2024-05-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-8710": {
+      "idBoe": "BOE-A-2024-8710",
+      "titulo": "Real Decreto 438/2024, de 30 de abril, por el que se desarrollan la Cartera Común de Servicios del Sistema Nacional de Empleo y los servicios garantizados establecidos en la Ley 3/2023, de 28 de febrero, de Empleo.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20240430",
+      "fechaPublicacion": "20240501",
+      "fechaActualizacionBoe": "20251220T181245Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20240502",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2024/04/30/438",
+      "indiceScript": "leyes/BOE-A-2024-8710/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 49,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 49,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2024-8710 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2024-8710 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2024-8710 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios de la prestación de servicios garantizados del Sistema Nacional de Empleo.",
+          "nota": "Ref. BOE-A-2024-8710 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Personas, empresas y entidades usuarias de los servicios.",
+          "nota": "Ref. BOE-A-2024-8710 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Demanda de empleo y servicios.",
+          "nota": "Ref. BOE-A-2024-8710 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Adquisición y mantenimiento de la condición de persona demandante de empleo y servicios.",
+          "nota": "Ref. BOE-A-2024-8710 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Situaciones de la demanda de empleo y servicios.",
+          "nota": "Ref. BOE-A-2024-8710 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Trámites relacionados con la demanda de empleo y servicios.",
+          "nota": "Ref. BOE-A-2024-8710 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Contenido de la Cartera Común de Servicios.",
+          "nota": "Ref. BOE-A-2024-8710 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Objeto y finalidad.",
+          "nota": "Ref. BOE-A-2024-8710 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Elaboración de un perfil individualizado.",
+          "nota": "Ref. BOE-A-2024-8710 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Tutorización individual, asesoramiento continuado y atención personalizada.",
+          "nota": "Ref. BOE-A-2024-8710 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Itinerario o plan de actuación.",
+          "nota": "Ref. BOE-A-2024-8710 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Objeto y finalidad.",
+          "nota": "Ref. BOE-A-2024-8710 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Gestión de las ofertas de empleo.",
+          "nota": "Ref. BOE-A-2024-8710 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Información y asesoramiento sobre la contratación y las medidas de apoyo a la misma.",
+          "nota": "Ref. BOE-A-2024-8710 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Prospección y captación de ofertas de empleo.",
+          "nota": "Ref. BOE-A-2024-8710 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Identificación de las necesidades de las empresas.",
+          "nota": "Ref. BOE-A-2024-8710 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Información y apoyo sobre los procesos de comunicación de las contrataciones.",
+          "nota": "Ref. BOE-A-2024-8710 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Apoyo a los procesos de recolocación.",
+          "nota": "Ref. BOE-A-2024-8710 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Información y asesoramiento sobre ofertas en el ámbito de la Unión Europea.",
+          "nota": "Ref. BOE-A-2024-8710 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Objeto y finalidad.",
+          "nota": "Ref. BOE-A-2024-8710 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Formación en el trabajo acorde a las necesidades de las personas, empresas y entidades usuarias.",
+          "nota": "Ref. BOE-A-2024-8710 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Inscripción de centros y entidades de formación en el trabajo.",
+          "nota": "Ref. BOE-A-2024-8710 (vigencia 2024-05-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-8712": {
+      "idBoe": "BOE-A-2024-8712",
+      "titulo": "Real Decreto 440/2024, de 30 de abril, sobre criterios de funcionamiento de las Conferencias Sectoriales.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20240430",
+      "fechaPublicacion": "20240501",
+      "fechaActualizacionBoe": "20251220T181245Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20240502",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2024/04/30/440",
+      "indiceScript": "leyes/BOE-A-2024-8712/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2024-8712 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Actas y certificaciones.",
+          "nota": "Ref. BOE-A-2024-8712 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Celebración conjunta de dos o más Conferencias Sectoriales.",
+          "nota": "Ref. BOE-A-2024-8712 (vigencia 2024-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Planificación, información al público y seguimiento de actuaciones.",
+          "nota": "Ref. BOE-A-2024-8712 (vigencia 2024-05-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-7594": {
+      "idBoe": "BOE-A-2024-7594",
+      "titulo": "Real Decreto 381/2024, de 16 de abril, por el que se regulan los Estatutos Generales de los Colegios de Protésicos Dentales de España y de su Consejo General.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20240416",
+      "fechaPublicacion": "20240417",
+      "fechaActualizacionBoe": "20251220T181243Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20240418",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2024/04/16/381",
+      "indiceScript": "leyes/BOE-A-2024-7594/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 80,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 80,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-de-los-estatutos-generales-de-los-",
+          "titulo": "Artículo único. Aprobación de los Estatutos Generales de los Colegios de Protésicos Dentales de España y de su Consejo General.",
+          "nota": "Ref. BOE-A-2024-7594 (vigencia 2024-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Características de la profesión de protésico dental.",
+          "nota": "Ref. BOE-A-2024-7594 (vigencia 2024-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Colegios de Protésicos Dentales.",
+          "nota": "Ref. BOE-A-2024-7594 (vigencia 2024-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Fines.",
+          "nota": "Ref. BOE-A-2024-7594 (vigencia 2024-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Funciones.",
+          "nota": "Ref. BOE-A-2024-7594 (vigencia 2024-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Denominación.",
+          "nota": "Ref. BOE-A-2024-7594 (vigencia 2024-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Características.",
+          "nota": "Ref. BOE-A-2024-7594 (vigencia 2024-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Disposiciones generales.",
+          "nota": "Ref. BOE-A-2024-7594 (vigencia 2024-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Número de personas colegiadas.",
+          "nota": "Ref. BOE-A-2024-7594 (vigencia 2024-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Requisitos de la colegiación.",
+          "nota": "Ref. BOE-A-2024-7594 (vigencia 2024-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Solicitudes de colegiación.",
+          "nota": "Ref. BOE-A-2024-7594 (vigencia 2024-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2024-7594 (vigencia 2024-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Pérdida de la condición de persona colegiada.",
+          "nota": "Ref. BOE-A-2024-7594 (vigencia 2024-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Pase a la situación de no ejerciente.",
+          "nota": "Ref. BOE-A-2024-7594 (vigencia 2024-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Ejercicio de la profesión.",
+          "nota": "Ref. BOE-A-2024-7594 (vigencia 2024-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Deber general.",
+          "nota": "Ref. BOE-A-2024-7594 (vigencia 2024-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Deberes con el Colegio.",
+          "nota": "Ref. BOE-A-2024-7594 (vigencia 2024-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Derechos de las personas colegiadas.",
+          "nota": "Ref. BOE-A-2024-7594 (vigencia 2024-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Obligaciones de las personas colegiadas en relación a las personas pacientes-clientes-usuarias.",
+          "nota": "Ref. BOE-A-2024-7594 (vigencia 2024-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Naturaleza.",
+          "nota": "Ref. BOE-A-2024-7594 (vigencia 2024-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Funciones.",
+          "nota": "Ref. BOE-A-2024-7594 (vigencia 2024-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Composición del Consejo General.",
+          "nota": "Ref. BOE-A-2024-7594 (vigencia 2024-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Naturaleza.",
+          "nota": "Ref. BOE-A-2024-7594 (vigencia 2024-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Composición.",
+          "nota": "Ref. BOE-A-2024-7594 (vigencia 2024-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Reuniones.",
+          "nota": "Ref. BOE-A-2024-7594 (vigencia 2024-04-18)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-7258": {
+      "idBoe": "BOE-A-2024-7258",
+      "titulo": "Real Decreto 355/2024, de 2 de abril, por el que se aprueba la Instrucción Técnica Complementaria ITC AEM 1 «Ascensores», que regula la puesta en servicio, modificación, mantenimiento e inspección de los ascensores, así como el incremento de la seguridad del parque de ascensores existente.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20240402",
+      "fechaPublicacion": "20240413",
+      "fechaActualizacionBoe": "20251220T181242Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20240701",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2024/04/02/355",
+      "indiceScript": "leyes/BOE-A-2024-7258/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 15,
+      "totalBloques": 7,
+      "articulosConHistorial": 5,
+      "modificadosUltimaPasada": 15,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-de-la-instruccion-tecnica-compleme",
+          "titulo": "Artículo único. Aprobación de la Instrucción técnica complementaria ITC AEM 1 «Ascensores».",
+          "nota": "Ref. BOE-A-2024-7258 (vigencia 2024-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2024-7258 (vigencia 2024-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Se modifica la letra q) por la disposición final 6.2 del Real Decreto 164/2025, de 4 de marzo. Ref. BOE-A-2025-7190#df-6",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Puesta en servicio de los ascensores.",
+          "nota": "Ref. BOE-A-2024-7258 (vigencia 2024-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Obligaciones del o la titular.",
+          "nota": "Ref. BOE-A-2024-7258 (vigencia 2024-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Realización del mantenimiento.",
+          "nota": "Ref. BOE-A-2024-7258 (vigencia 2024-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Empresas conservadoras de ascensores. Declaración responsable y requisitos.",
+          "nota": "Se modifica la letra b) del apartado 9 por el art. 10 del Real Decreto 770/2025, de 2 de septiembre. Ref. BOE-A-2025-17507",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Obligaciones de las empresas conservadoras de ascensores en relación con su actividad.",
+          "nota": "Ref. BOE-A-2024-7258 (vigencia 2024-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Conservador/a de ascensores.",
+          "nota": "Se modifica la letra c) por la disposición final 6.3 del Real Decreto 164/2025, de 4 de marzo. Ref. BOE-A-2025-7190#df-6",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Concepto de modificación.",
+          "nota": "Ref. BOE-A-2024-7258 (vigencia 2024-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Ejecución de las modificaciones.",
+          "nota": "Se modifican los apartados 3.1 y 3.2 por la disposición final 6.4 y 5 del Real Decreto 164/2025, de 4 de marzo. Ref. BOE-A-2025-7190#df-6",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Inspecciones.",
+          "nota": "Se modifica la letra a) del apartado 6 por la disposición final 6.6 del Real Decreto 164/2025, de 4 de marzo. Ref. BOE-A-2025-7190#df-6",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Información a los/las titulares de la instalación.",
+          "nota": "Ref. BOE-A-2024-7258 (vigencia 2024-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Accidentes e incidentes.",
+          "nota": "Ref. BOE-A-2024-7258 (vigencia 2024-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Infracciones y sanciones.",
+          "nota": "Ref. BOE-A-2024-7258 (vigencia 2024-07-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-6217": {
+      "idBoe": "BOE-A-2024-6217",
+      "titulo": "Real Decreto 202/2024, de 27 de febrero, por el que se aprueba el Estatuto del Fondo Español de Garantía Agraria.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20240227",
+      "fechaPublicacion": "20240328",
+      "fechaActualizacionBoe": "20251220T181235Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20240417",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2024/02/27/202",
+      "indiceScript": "leyes/BOE-A-2024-6217/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 14,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 14,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-estatuto",
+          "titulo": "Artículo único. Aprobación del Estatuto.",
+          "nota": "Ref. BOE-A-2024-6217 (vigencia 2024-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza jurídica y adscripción.",
+          "nota": "Ref. BOE-A-2024-6217 (vigencia 2024-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Fines.",
+          "nota": "Ref. BOE-A-2024-6217 (vigencia 2024-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones.",
+          "nota": "Ref. BOE-A-2024-6217 (vigencia 2024-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Estructura.",
+          "nota": "Ref. BOE-A-2024-6217 (vigencia 2024-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Presidencia del FEGA.",
+          "nota": "Ref. BOE-A-2024-6217 (vigencia 2024-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Consejo Rector.",
+          "nota": "Ref. BOE-A-2024-6217 (vigencia 2024-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Órganos ejecutivos del FEGA.",
+          "nota": "Redactado conforme a la corrección de errores publicada en BOE núm. 97, de 20 de abril de 2024. Ref. BOE-A-2024-7906",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Régimen de personal.",
+          "nota": "Ref. BOE-A-2024-6217 (vigencia 2024-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Recursos económicos, patrimonio y participación en sociedades mercantiles.",
+          "nota": "Ref. BOE-A-2024-6217 (vigencia 2024-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Régimen de contratación.",
+          "nota": "Ref. BOE-A-2024-6217 (vigencia 2024-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Régimen económico-financiero.",
+          "nota": "Ref. BOE-A-2024-6217 (vigencia 2024-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Impugnación y reclamaciones contra actos del organismo.",
+          "nota": "Ref. BOE-A-2024-6217 (vigencia 2024-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Control de eficacia.",
+          "nota": "Ref. BOE-A-2024-6217 (vigencia 2024-04-17)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-4862": {
+      "idBoe": "BOE-A-2024-4862",
+      "titulo": "Real Decreto 249/2024, de 12 de marzo, por el que se desarrolla la transposición de la Directiva (UE) 2021/1187 del Parlamento Europeo y del Consejo de 7 de julio de 2021 sobre la racionalización de las medidas para avanzar en la realización de la red transeuropea de transporte (RTE-T).",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20240312",
+      "fechaPublicacion": "20240313",
+      "fechaActualizacionBoe": "20251220T181233Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20240314",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2024/03/12/249",
+      "indiceScript": "leyes/BOE-A-2024-4862/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 8,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 8,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2024-4862 (vigencia 2024-03-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2024-4862 (vigencia 2024-03-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Tramitación con carácter prioritario.",
+          "nota": "Ref. BOE-A-2024-4862 (vigencia 2024-03-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Autoridad designada.",
+          "nota": "Ref. BOE-A-2024-4862 (vigencia 2024-03-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Duración del procedimiento de concesión de autorizaciones.",
+          "nota": "Ref. BOE-A-2024-4862 (vigencia 2024-03-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Organización del procedimiento de concesión de autorizaciones.",
+          "nota": "Ref. BOE-A-2024-4862 (vigencia 2024-03-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Coordinación de los procedimientos de concesión de autorizaciones en proyectos transfronterizos.",
+          "nota": "Ref. BOE-A-2024-4862 (vigencia 2024-03-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Contratación pública en los proyectos transfronterizos.",
+          "nota": "Ref. BOE-A-2024-4862 (vigencia 2024-03-14)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-5479": {
+      "idBoe": "BOE-A-2024-5479",
+      "titulo": "Real Decreto 272/2024, de 19 de marzo, por el que se aprueban los Estatutos de la Fundación Estatal para la Prevención de Riesgos Laborales, F.S.P.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20240319",
+      "fechaPublicacion": "20240320",
+      "fechaActualizacionBoe": "20251220T181233Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20240321",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2024/03/19/272",
+      "indiceScript": "leyes/BOE-A-2024-5479/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 38,
+      "totalBloques": 7,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 38,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-de-los-estatutos",
+          "titulo": "Artículo único. Aprobación de los estatutos.",
+          "nota": "Ref. BOE-A-2024-5479 (vigencia 2024-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Denominación, naturaleza, carácter y objeto.",
+          "nota": "Ref. BOE-A-2024-5479 (vigencia 2024-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Personalidad jurídica.",
+          "nota": "Ref. BOE-A-2024-5479 (vigencia 2024-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2024-5479 (vigencia 2024-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Protectorado.",
+          "nota": "Ref. BOE-A-2024-5479 (vigencia 2024-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Nacionalidad y domicilio.",
+          "nota": "Ref. BOE-A-2024-5479 (vigencia 2024-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Ámbito de actuación.",
+          "nota": "Ref. BOE-A-2024-5479 (vigencia 2024-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Finalidad de la Fundación.",
+          "nota": "Ref. BOE-A-2024-5479 (vigencia 2024-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Plan de actuación.",
+          "nota": "Ref. BOE-A-2024-5479 (vigencia 2024-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Libertad de actuación.",
+          "nota": "Ref. BOE-A-2024-5479 (vigencia 2024-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Determinación de las personas trabajadoras y empresas destinatarias y de las organizaciones beneficiarias.",
+          "nota": "Ref. BOE-A-2024-5479 (vigencia 2024-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Financiación y asignación de recursos.",
+          "nota": "Ref. BOE-A-2024-5479 (vigencia 2024-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Patronato.",
+          "nota": "Ref. BOE-A-2024-5479 (vigencia 2024-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Composición del Patronato.",
+          "nota": "Ref. BOE-A-2024-5479 (vigencia 2024-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Facultades de la Presidencia y de la Vicepresidencia Primera.",
+          "nota": "Ref. BOE-A-2024-5479 (vigencia 2024-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Facultades y competencias del Patronato.",
+          "nota": "Ref. BOE-A-2024-5479 (vigencia 2024-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Convocatoria y reuniones del Patronato.",
+          "nota": "Ref. BOE-A-2024-5479 (vigencia 2024-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Comisión Delegada.",
+          "nota": "Ref. BOE-A-2024-5479 (vigencia 2024-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Competencias y facultades de la Comisión Delegada.",
+          "nota": "Ref. BOE-A-2024-5479 (vigencia 2024-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. La Secretaría del Patronato, de la Comisión de Subvenciones y de la Comisión Delegada.",
+          "nota": "Ref. BOE-A-2024-5479 (vigencia 2024-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Ejercicio, derechos, obligaciones y responsabilidades de los cargos de miembro del Patronato y de su Comisión Delegada.",
+          "nota": "Ref. BOE-A-2024-5479 (vigencia 2024-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Cese de los patronos y de sus representantes en el Patronato y la Comisión Delegada.",
+          "nota": "Ref. BOE-A-2024-5479 (vigencia 2024-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Dirección Gerencia de la Fundación.",
+          "nota": "Ref. BOE-A-2024-5479 (vigencia 2024-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Comisión de Subvenciones.",
+          "nota": "Ref. BOE-A-2024-5479 (vigencia 2024-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Procedimiento de valoración y concesión de las subvenciones.",
+          "nota": "Ref. BOE-A-2024-5479 (vigencia 2024-03-21)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-3787": {
+      "idBoe": "BOE-A-2024-3787",
+      "titulo": "Real Decreto 201/2024, de 27 de febrero, por el que se establecen los umbrales de renta y patrimonio familiar y las cuantías de las becas y ayudas al estudio para el curso 2024-2025.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20240227",
+      "fechaPublicacion": "20240228",
+      "fechaActualizacionBoe": "20251220T181230Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20240229",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2024/02/27/201",
+      "indiceScript": "leyes/BOE-A-2024-3787/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2024-3787 (vigencia 2024-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Redactado el apartado 2 conforme a la corrección de errores publicada en BOE núm. 60, de 8 de marzo de 2024. Ref. BOE-A-2024-4499",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Cuantías de las becas y ayudas al estudio de carácter general para las enseñanzas a que se refieren las letras a) a i) del artículo 2.1.",
+          "nota": "Ref. BOE-A-2024-3787 (vigencia 2024-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Cuantías de las becas y ayudas al estudio de carácter general para las enseñanzas a que se refieren las letras j), k) y l) del artículo 2.1.",
+          "nota": "Ref. BOE-A-2024-3787 (vigencia 2024-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Cuantía variable.",
+          "nota": "Ref. BOE-A-2024-3787 (vigencia 2024-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Cuantías adicionales.",
+          "nota": "Ref. BOE-A-2024-3787 (vigencia 2024-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Estudios comprendidos y cuantías.",
+          "nota": "Ref. BOE-A-2024-3787 (vigencia 2024-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Umbrales de renta familiar.",
+          "nota": "Ref. BOE-A-2024-3787 (vigencia 2024-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Cálculo de la renta familiar.",
+          "nota": "Ref. BOE-A-2024-3787 (vigencia 2024-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Deducciones de la renta familiar.",
+          "nota": "Ref. BOE-A-2024-3787 (vigencia 2024-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Otros umbrales indicativos.",
+          "nota": "Ref. BOE-A-2024-3787 (vigencia 2024-02-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-3789": {
+      "idBoe": "BOE-A-2024-3789",
+      "titulo": "Real Decreto 203/2024, de 27 de febrero, por el que se desarrollan aspectos relativos a la asignación gratuita de derechos de emisión para los años 2026-2030 y otros aspectos relacionados con el régimen de exclusión de instalaciones a partir de 2026.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20240227",
+      "fechaPublicacion": "20240228",
+      "fechaActualizacionBoe": "20251220T181230Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20240229",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2024/02/27/203",
+      "indiceScript": "leyes/BOE-A-2024-3789/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 16,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 16,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2024-3789 (vigencia 2024-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Solicitudes de asignación gratuita de derechos de emisión de gases de efecto invernadero en el periodo de asignación 2026-2030.",
+          "nota": "Ref. BOE-A-2024-3789 (vigencia 2024-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Requisitos de acreditación para la verificación de las solicitudes de asignación.",
+          "nota": "Ref. BOE-A-2024-3789 (vigencia 2024-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Plan metodológico de seguimiento.",
+          "nota": "Ref. BOE-A-2024-3789 (vigencia 2024-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Solicitud de exclusión del régimen de comercio de derechos de emisión de hospitales e instalaciones de pequeño tamaño para el periodo de asignación 2026-2030.",
+          "nota": "Ref. BOE-A-2024-3789 (vigencia 2024-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Medida de mitigación considerada equivalente a la participación en el régimen de comercio de derechos de emisión.",
+          "nota": "Ref. BOE-A-2024-3789 (vigencia 2024-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Arrastre de cuota de emisiones en el periodo 2026-2030.",
+          "nota": "Ref. BOE-A-2024-3789 (vigencia 2024-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Entrega de derechos de emisión.",
+          "nota": "Ref. BOE-A-2024-3789 (vigencia 2024-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Solicitudes de asignación gratuita de derechos de emisión de gases de efecto invernadero en el periodo de asignación 2026-2030 de las instalaciones de pequeño tamaño y hospitales.",
+          "nota": "Ref. BOE-A-2024-3789 (vigencia 2024-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Reintroducción en el régimen de comercio de derechos de emisión de los hospitales y de las instalaciones de pequeño tamaño.",
+          "nota": "Ref. BOE-A-2024-3789 (vigencia 2024-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Exclusión de instalaciones que emiten menos de 2.500 toneladas para el periodo 2026-2030.",
+          "nota": "Ref. BOE-A-2024-3789 (vigencia 2024-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Solicitudes de asignación gratuita de derechos de emisión de gases de efecto invernadero en el periodo de asignación 2026-2030 de las instalaciones que emiten menos de 2.500 toneladas.",
+          "nota": "Ref. BOE-A-2024-3789 (vigencia 2024-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Aspectos relacionados con la reintroducción en el régimen de comercio de derechos de emisión.",
+          "nota": "Ref. BOE-A-2024-3789 (vigencia 2024-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Obligaciones de las instalaciones excluidas.",
+          "nota": "Ref. BOE-A-2024-3789 (vigencia 2024-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Sistema de seguimiento, verificación y notificación.",
+          "nota": "Ref. BOE-A-2024-3789 (vigencia 2024-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2024-3789 (vigencia 2024-02-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-2384": {
+      "idBoe": "BOE-A-2024-2384",
+      "titulo": "Real Decreto 116/2024, de 30 de enero, por el que se regula el Órgano de coordinación del Sistema de Conocimiento e Innovación en Agricultura.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20240130",
+      "fechaPublicacion": "20240209",
+      "fechaActualizacionBoe": "20251220T181228Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20240210",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2024/01/30/116",
+      "indiceScript": "leyes/BOE-A-2024-2384/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto, adscripción, fines, régimen jurídico y ámbito.",
+          "nota": "Ref. BOE-A-2024-2384 (vigencia 2024-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Composición del Órgano de coordinación del Sistema de Conocimiento e Innovación en Agricultura.",
+          "nota": "Ref. BOE-A-2024-2384 (vigencia 2024-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones del Órgano de coordinación del Sistema de Conocimiento e Innovación en Agricultura.",
+          "nota": "Ref. BOE-A-2024-2384 (vigencia 2024-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Funcionamiento del Órgano de coordinación del Sistema de Conocimiento e Innovación en Agricultura.",
+          "nota": "Ref. BOE-A-2024-2384 (vigencia 2024-02-10)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2024-526": {
+      "idBoe": "BOE-A-2024-526",
+      "titulo": "Real Decreto 3/2024, de 9 de enero, por el que se reestructuran las Subsecretarías de los departamentos ministeriales.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20240109",
+      "fechaPublicacion": "20240110",
+      "fechaActualizacionBoe": "20251220T181224Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20240110",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2024/01/09/3",
+      "indiceScript": "leyes/BOE-A-2024-526/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-subsecretarias-de-los-departamentos-ministeri",
+          "titulo": "Artículo único. Subsecretarías de los departamentos ministeriales.",
+          "nota": "Ref. BOE-A-2024-526 (vigencia 2024-01-10)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-25761": {
+      "idBoe": "BOE-A-2023-25761",
+      "titulo": "Real Decreto 1125/2023, de 19 de diciembre, por el que se crea y regula la Casa de la Arquitectura.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20231219",
+      "fechaPublicacion": "20231220",
+      "fechaActualizacionBoe": "20251220T164041Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20231221",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/12/19/1125",
+      "indiceScript": "leyes/BOE-A-2023-25761/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y naturaleza.",
+          "nota": "Ref. BOE-A-2023-25761 (vigencia 2023-12-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Funciones y objetivos.",
+          "nota": "Ref. BOE-A-2023-25761 (vigencia 2023-12-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. La colección.",
+          "nota": "Ref. BOE-A-2023-25761 (vigencia 2023-12-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Sedes.",
+          "nota": "Ref. BOE-A-2023-25761 (vigencia 2023-12-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Propiedad intelectual.",
+          "nota": "Ref. BOE-A-2023-25761 (vigencia 2023-12-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Órganos rectores.",
+          "nota": "Ref. BOE-A-2023-25761 (vigencia 2023-12-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. La Dirección.",
+          "nota": "Ref. BOE-A-2023-25761 (vigencia 2023-12-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. El Patronato.",
+          "nota": "Ref. BOE-A-2023-25761 (vigencia 2023-12-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Estructura orgánica y funcionamiento.",
+          "nota": "Ref. BOE-A-2023-25761 (vigencia 2023-12-21)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-18806": {
+      "idBoe": "BOE-A-2023-18806",
+      "titulo": "Real Decreto 665/2023, de 18 de julio, por el que se modifica el Reglamento del Dominio Público Hidráulico, aprobado por Real Decreto 849/1986, de 11 de abril; el Reglamento de la Administración Pública del Agua, aprobado por Real Decreto 927/1988, de 29 de julio; y el Real Decreto 9/2005, de 14 de enero, por el que se establece la relación de actividades potencialmente contaminantes del suelo y los criterios y estándares para la declaración de suelos contaminados.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230718",
+      "fechaPublicacion": "20230831",
+      "fechaActualizacionBoe": "20251220T164032Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230920",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/07/18/665",
+      "indiceScript": "leyes/BOE-A-2023-18806/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-primero-modificacion-del-reglamento-del-dominio-pub",
+          "titulo": "Artículo primero. Modificación del Reglamento del Dominio Público Hidráulico que desarrolla los títulos preliminar, I, IV, V, VI, VII y VIII del texto refundido de la Ley de Aguas, aprobado por el Real Decreto Legislativo 1/2001, de 20 de julio.",
+          "nota": "ag) Obras de protección frente a inundaciones: actuaciones físicas que actúan sobre los mecanismos de generación, acción o propagación de las avenidas modificando sus características hidrológicas o hidráulicas. Pueden tener un carácter estructural, cuando pueden modificar las condiciones hidromorfológicas de las masas de agua a través de la construcción de nuevas infraestructuras o un carácter de restauración fluvial, cuando a través de soluciones basadas en la naturaleza, mejoran además las condiciones hidromorfológicas de las masas de agua. Se dividen en obras transversales fundamentalmente a través de la construcción de presas y obras longitudinales tales como encauzamientos, cauces secundarios, muros de protección, diques o motas, balsas de almacenamiento lateral, humedales, zonas de almacenamiento controlado y otras actuaciones asociadas.",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo-modificacion-del-reglamento-de-la-administr",
+          "titulo": "Artículo segundo. Modificación del Reglamento de la Administración Pública del Agua y de la Planificación Hidrológica, en desarrollo de los títulos II y III del Texto Refundido de la Ley de Aguas, aprobado por el Real Decreto 927/1988, de 29 de julio.",
+          "nota": "«Reglamento de la Administración Pública del Agua».",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-tercero-modificacion-del-real-decreto-9-2005-de-14-",
+          "titulo": "Artículo tercero. Modificación del Real Decreto 9/2005, de 14 de enero, por el que se establece la relación de actividades potencialmente contaminantes del suelo y los criterios y estándares para la declaración de suelos contaminados.",
+          "nota": "«Artículo 5. Contaminación de las aguas subterráneas. .",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-cuarto-modificacion-de-la-orden-aaa-2056-2014-de-27",
+          "titulo": "Artículo cuarto. Modificación de la Orden AAA/2056/2014, de 27 de octubre, por la que se aprueban los modelos oficiales de solicitud de autorización y de declaración de vertido.",
+          "nota": "«ANEXO I",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-20995": {
+      "idBoe": "BOE-A-2023-20995",
+      "titulo": "Real Decreto 780/2023, de 10 de octubre, por el que se modifican el Real Decreto 81/2015, de 13 de febrero, por el que se establecen las bases reguladoras de las subvenciones estatales destinadas a las agrupaciones de defensa sanitaria ganaderas y el Real Decreto 82/2015, de 13 de febrero, por el que se establecen las bases reguladoras para la concesión de las subvenciones para la repoblación de la explotación en caso de vaciado sanitario en el marco de los programas nacionales de lucha, control o erradicación de la tuberculosis bovina, brucelosis bovina, brucelosis ovina y caprina, lengua azul y encefalopatías espongiformes transmisibles.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20231010",
+      "fechaPublicacion": "20231011",
+      "fechaActualizacionBoe": "20251220T164027Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20231012",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/10/10/780",
+      "indiceScript": "leyes/BOE-A-2023-20995/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-primero-modificacion-del-real-decreto-81-2015-de-13",
+          "titulo": "Artículo primero. Modificación del Real Decreto 81/2015, de 13 de febrero, por el que se establecen las bases reguladoras de las subvenciones estatales destinadas a las agrupaciones de defensa sanitaria ganaderas.",
+          "nota": "«1. En cumplimiento de lo previsto en los apartados 6 y 13 del artículo 26 del Reglamento (UE) 2022/2472 de la Comisión, de 14 de diciembre de 2022, podrán solicitar las ayudas previstas en este real decreto las ADSG oficialmente reconocidas por las comunidades autónomas, integradas por explotaciones que cumplan los requisitos que se prevén en el apartado 2, que estén oficialmente reconocidas por las comunidades autónomas y que estén inscritas en el registro nacional de agrupaciones de defensa sanitaria ganaderas.»",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo-modificacion-del-real-decreto-82-2015-de-13",
+          "titulo": "Artículo segundo. Modificación del Real Decreto 82/2015, de 13 de febrero, por el que se establecen las bases reguladoras para la concesión de las subvenciones para la repoblación de la explotación en caso de vaciado sanitario en el marco de los programas nacionales de lucha, control o erradicación de la tuberculosis bovina, brucelosis bovina, brucelosis ovina y caprina, lengua azul y encefalopatías espongiformes transmisibles.",
+          "nota": "«4. Estas ayudas se ajustan a lo dispuesto en el Reglamento (UE) 2022/2472 de la Comisión, de 14 de diciembre de 2022, por el que se declaran determinadas categorías de ayuda en los sectores agrícola y forestal y en zonas rurales compatibles con el mercado interior en aplicación de los artículos 107 y 108 del Tratado de Funcionamiento de la Unión Europea.»",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-18599": {
+      "idBoe": "BOE-A-2023-18599",
+      "titulo": "Real Decreto 728/2023, de 22 de agosto, por el que se modifica el Real Decreto 502/2022, de 27 de junio, por el que se regula el ejercicio de la pesca en los caladeros nacionales, para incorporar el mecanismo de optimización en la gestión de las posibilidades de pesca, y por el que se regulan ciertos aspectos de la pesquería de patudo (Thunnus obesus) en el Océano Atlántico.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230822",
+      "fechaPublicacion": "20230823",
+      "fechaActualizacionBoe": "20251220T164025Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230824",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/08/22/728",
+      "indiceScript": "leyes/BOE-A-2023-18599/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-modificacion-del-real-decreto-502-2022-de-27-",
+          "titulo": "Artículo único. Modificación del Real Decreto 502/2022, de 27 de junio, por el que se regula el ejercicio de la pesca en los caladeros nacionales.",
+          "nota": "«5. El Mecanismo de optimización en la gestión de posibilidades de pesca, previsto en el artículo 5 bis, será de aplicación a todos los caladeros, tanto nacionales como internacionales, stocks y modalidades de pesca en que así se haya concretado mediante su correspondiente norma reguladora.»",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-16727": {
+      "idBoe": "BOE-A-2023-16727",
+      "titulo": "Real Decreto 666/2023, de 18 de julio, por el que se regula la distribución, prescripción, dispensación y uso de medicamentos veterinarios.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230718",
+      "fechaPublicacion": "20230720",
+      "fechaActualizacionBoe": "20251220T164015Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230721",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/07/18/666",
+      "indiceScript": "leyes/BOE-A-2023-16727/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 44,
+      "totalBloques": 10,
+      "articulosConHistorial": 5,
+      "modificadosUltimaPasada": 44,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Se modifica la letra a) del apartado 2 por el art. 2.1 del Real Decreto 767/2025, de 2 de septiembre. Ref. BOE-A-2025-17503",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Garantías de independencia.",
+          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Actividades prohibidas.",
+          "nota": "Se modifica la letra k) por el art. 2.2 del Real Decreto 767/2025, de 2 de septiembre. Ref. BOE-A-2025-17503",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Medicamentos veterinarios legalmente reconocidos.",
+          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Restricciones al uso de antimicrobianos.",
+          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Autovacunas de uso veterinario.",
+          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Fórmulas magistrales y preparados oficinales destinados a animales.",
+          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Estupefacientes y psicótropos.",
+          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Suministro de medicamentos veterinarios para incorporación en piensos por parte de establecimientos autorizados.",
+          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Transporte de medicamentos.",
+          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Principios generales.",
+          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Director técnico y personal adicional.",
+          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Obligaciones de los distribuidores mayoristas.",
+          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Exigencias de funcionamiento de los almacenes por contrato.",
+          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Autorización de entidades de distribución.",
+          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Inclusión de un almacén por contrato en la autorización de un distribuidor mayorista.",
+          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Información relativa a las entidades de distribución de medicamentos.",
+          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Principios generales.",
+          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Autorización y registro de establecimientos minoristas y otros canales de venta.",
+          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Catálogo de establecimientos minoristas autorizados y otros canales de venta.",
+          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Requisitos de instalaciones.",
+          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Exigencias de funcionamiento.",
+          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Farmacéutico responsable.",
+          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Entidades o agrupaciones ganaderas.",
+          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-16729": {
+      "idBoe": "BOE-A-2023-16729",
+      "titulo": "Real Decreto 669/2023, de 18 de julio, por el que se regula el Distintivo de Igualdad de Género en I+D+I.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230718",
+      "fechaPublicacion": "20230720",
+      "fechaActualizacionBoe": "20251220T164015Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230721",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/07/18/669",
+      "indiceScript": "leyes/BOE-A-2023-16729/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 21,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 21,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y finalidad.",
+          "nota": "Ref. BOE-A-2023-16729 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Denominación, representación, titularidad y difusión del Distintivo.",
+          "nota": "Ref. BOE-A-2023-16729 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Uso del Distintivo.",
+          "nota": "Ref. BOE-A-2023-16729 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Entidades solicitantes del Distintivo de Igualdad de Género en I+D+I.",
+          "nota": "Ref. BOE-A-2023-16729 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Convocatoria.",
+          "nota": "Ref. BOE-A-2023-16729 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Requisitos.",
+          "nota": "Ref. BOE-A-2023-16729 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Documentación.",
+          "nota": "Ref. BOE-A-2023-16729 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Órganos competentes.",
+          "nota": "Ref. BOE-A-2023-16729 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Comisión Evaluadora del Distintivo de Igualdad de Género en I+D+I.",
+          "nota": "Ref. BOE-A-2023-16729 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Criterios de valoración.",
+          "nota": "Ref. BOE-A-2023-16729 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Resolución.",
+          "nota": "Ref. BOE-A-2023-16729 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Entrega del distintivo.",
+          "nota": "Ref. BOE-A-2023-16729 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Facultades.",
+          "nota": "Ref. BOE-A-2023-16729 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Obligaciones.",
+          "nota": "Ref. BOE-A-2023-16729 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Seguimiento y evaluación.",
+          "nota": "Ref. BOE-A-2023-16729 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Vigencia.",
+          "nota": "Ref. BOE-A-2023-16729 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Renovación.",
+          "nota": "Ref. BOE-A-2023-16729 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Suspensión.",
+          "nota": "Ref. BOE-A-2023-16729 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Renuncia voluntaria.",
+          "nota": "Ref. BOE-A-2023-16729 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Revocación.",
+          "nota": "Ref. BOE-A-2023-16729 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Registro de entidades con Distintivo de Igualdad de Género en I+D+I.",
+          "nota": "Ref. BOE-A-2023-16729 (vigencia 2023-07-21)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-16737": {
+      "idBoe": "BOE-A-2023-16737",
+      "titulo": "Decreto de 18 de julio de 2023, del Fiscal General del Estado, por el que crea la sede electrónica del Ministerio Fiscal.",
+      "rango": "Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230718",
+      "fechaPublicacion": "20230720",
+      "fechaActualizacionBoe": "20251220T164015Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/d/2023/07/18/(1)",
+      "actualizadoLocal": "2026-12-05",
+      "totalArticulos": 0,
+      "sinArticulado": true,
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-16873": {
+      "idBoe": "BOE-A-2023-16873",
+      "titulo": "Real Decreto 687/2023, de 18 de julio, por el que se aprueba la revisión y actualización de los planes de gestión del riesgo de inundación de las cuencas internas de Andalucía: demarcaciones hidrográficas del Tinto, Odiel y Piedras; del Guadalete y Barbate; y de las Cuencas Mediterráneas Andaluzas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230718",
+      "fechaPublicacion": "20230721",
+      "fechaActualizacionBoe": "20251220T164015Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230722",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/07/18/687",
+      "indiceScript": "leyes/BOE-A-2023-16873/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-de-la-revision-y-actualizacion-de-",
+          "titulo": "Artículo único. Aprobación de la revisión y actualización de los Planes de gestión del riesgo de inundación de las cuencas internas de Andalucía: demarcaciones hidrográficas del Tinto, Odiel y Piedras; del Guadalete y Barbate; y de las Cuencas Mediterráneas Andaluzas.",
+          "nota": "Ref. BOE-A-2023-16873 (vigencia 2023-07-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-16874": {
+      "idBoe": "BOE-A-2023-16874",
+      "titulo": "Real Decreto 688/2023, de 18 de julio, por el que se aprueba la revisión y actualización del plan de gestión del riesgo de inundación del distrito de cuenca fluvial de Cataluña.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230718",
+      "fechaPublicacion": "20230721",
+      "fechaActualizacionBoe": "20251220T164015Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230722",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/07/18/688",
+      "indiceScript": "leyes/BOE-A-2023-16874/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-de-la-revision-y-actualizacion-del",
+          "titulo": "Artículo único. Aprobación de la revisión y actualización del Plan de gestión del riesgo de inundación del distrito de cuenca fluvial de Cataluña.",
+          "nota": "Ref. BOE-A-2023-16874 (vigencia 2023-07-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-16875": {
+      "idBoe": "BOE-A-2023-16875",
+      "titulo": "Real Decreto 690/2023, de 18 de julio, por el que se aprueba el Plan de gestión del distrito de cuenca fluvial de Cataluña.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230718",
+      "fechaPublicacion": "20230721",
+      "fechaActualizacionBoe": "20251220T164015Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230722",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/07/18/690",
+      "actualizadoLocal": "2026-12-05",
+      "totalArticulos": 0,
+      "sinArticulado": true,
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-16879": {
+      "idBoe": "BOE-A-2023-16879",
+      "titulo": "Real Decreto 689/2023, de 18 de julio, por el que se aprueban los Planes Hidrológicos de las demarcaciones hidrográficas de las Cuencas Mediterráneas Andaluzas, del Guadalete y Barbate y del Tinto, Odiel y Piedras.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230718",
+      "fechaPublicacion": "20230721",
+      "fechaActualizacionBoe": "20251220T164015Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230722",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/07/18/689",
+      "actualizadoLocal": "2026-12-05",
+      "totalArticulos": 0,
+      "sinArticulado": true,
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-16721": {
+      "idBoe": "BOE-A-2023-16721",
+      "titulo": "Real Decreto 650/2023, de 18 de julio, por el que se aprueba el Protocolo de reconocimiento médico forense a la persona detenida.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230718",
+      "fechaPublicacion": "20230720",
+      "fechaActualizacionBoe": "20251220T164014Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230721",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/07/18/650",
+      "indiceScript": "leyes/BOE-A-2023-16721/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2023-16721 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2023-16721 (vigencia 2023-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Datos estadísticos.",
+          "nota": "Ref. BOE-A-2023-16721 (vigencia 2023-07-21)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-16649": {
+      "idBoe": "BOE-A-2023-16649",
+      "titulo": "Real Decreto 673/2023, de 18 de julio, por el que se establecen los criterios de calidad y seguridad de las unidades asistenciales de medicina nuclear.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230718",
+      "fechaPublicacion": "20230719",
+      "fechaActualizacionBoe": "20251220T164013Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230720",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/07/18/673",
+      "indiceScript": "leyes/BOE-A-2023-16649/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 21,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 21,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2023-16649 (vigencia 2023-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Programa de garantía de calidad y seguridad en medicina nuclear.",
+          "nota": "Ref. BOE-A-2023-16649 (vigencia 2023-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Obligaciones de la persona titular del centro sanitario.",
+          "nota": "Ref. BOE-A-2023-16649 (vigencia 2023-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Comisión de garantía de calidad y seguridad en medicina nuclear.",
+          "nota": "Ref. BOE-A-2023-16649 (vigencia 2023-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Procedimientos en medicina nuclear.",
+          "nota": "Ref. BOE-A-2023-16649 (vigencia 2023-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Administración de radiofármacos.",
+          "nota": "Ref. BOE-A-2023-16649 (vigencia 2023-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Administraciones de radiofármacos con fines diagnósticos.",
+          "nota": "Ref. BOE-A-2023-16649 (vigencia 2023-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Administración de radiofármacos con fines terapéuticos.",
+          "nota": "Ref. BOE-A-2023-16649 (vigencia 2023-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Exposiciones accidentales y no intencionadas.",
+          "nota": "Ref. BOE-A-2023-16649 (vigencia 2023-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Historia clínica.",
+          "nota": "Ref. BOE-A-2023-16649 (vigencia 2023-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Investigación clínica.",
+          "nota": "Ref. BOE-A-2023-16649 (vigencia 2023-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Formación continuada.",
+          "nota": "Ref. BOE-A-2023-16649 (vigencia 2023-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Información al paciente.",
+          "nota": "Ref. BOE-A-2023-16649 (vigencia 2023-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Especialista en radiofísica hospitalaria.",
+          "nota": "Ref. BOE-A-2023-16649 (vigencia 2023-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Pruebas de aceptación del equipamiento.",
+          "nota": "Ref. BOE-A-2023-16649 (vigencia 2023-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Control de calidad.",
+          "nota": "Ref. BOE-A-2023-16649 (vigencia 2023-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Programa de mantenimiento.",
+          "nota": "Ref. BOE-A-2023-16649 (vigencia 2023-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Archivo.",
+          "nota": "Ref. BOE-A-2023-16649 (vigencia 2023-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Auditoría.",
+          "nota": "Ref. BOE-A-2023-16649 (vigencia 2023-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Vigilancia.",
+          "nota": "Ref. BOE-A-2023-16649 (vigencia 2023-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Infracciones y sanciones.",
+          "nota": "Ref. BOE-A-2023-16649 (vigencia 2023-07-20)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2023-16158": {
+      "idBoe": "BOE-A-2023-16158",
+      "titulo": "Real Decreto 608/2023, de 11 de julio, por el que se desarrolla el Mecanismo RED de Flexibilidad y Estabilización del Empleo.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20230711",
+      "fechaPublicacion": "20230712",
+      "fechaActualizacionBoe": "20251220T164012Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230713",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2023/07/11/608",
+      "indiceScript": "leyes/BOE-A-2023-16158/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 30,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 30,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modalidades y activación del Mecanismo RED.",
+          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Medidas aplicables.",
+          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Comisión tripartita del Mecanismo RED sectorial.",
+          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Comunicación empresarial de inicio.",
+          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Comisión representativa de las personas trabajadoras, comisión negociadora y comunicación de apertura del periodo de consultas.",
+          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Solicitud de autorización para la aplicación de medidas en el ámbito del Mecanismo RED.",
+          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Requisitos de desarrollo del periodo de consultas.",
+          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Actuaciones de la autoridad laboral durante la instrucción del procedimiento.",
+          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Informe de la Inspección de Trabajo y Seguridad Social.",
+          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Contenido mínimo y condiciones esenciales del acuerdo.",
+          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Actuaciones de la autoridad laboral en caso de acuerdo tras el periodo de consultas.",
+          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Prórroga.",
+          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Contenido mínimo y condiciones esenciales de la comunicación empresarial.",
+          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Actuaciones de la autoridad laboral de no existir acuerdo durante el periodo de consultas.",
+          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Autoridad laboral competente.",
+          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Recursos administrativos y acciones ante la jurisdicción social.",
+          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Protección de las personas trabajadoras.",
+          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Beneficios en la cotización a la Seguridad Social aplicables al Mecanismo RED.",
+          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Acciones formativas vinculadas a los beneficios extraordinarios para las empresas.",
+          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Compromiso de mantenimiento del empleo.",
+          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Límites en materia de horas extraordinarias, contrataciones y externalizaciones.",
+          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Acceso a los datos relativos a las reducciones de jornada y suspensiones de contrato autorizadas en el ámbito del Mecanismo RED por la Tesorería General de la Seguridad Social, el Servicio Público de Empleo Estatal, el Instituto Social de la Marina y la Inspección de Trabajo y Seguridad Social.",
+          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Régimen jurídico del Fondo RED de Flexibilidad y Estabilización del Empleo, F.C.P.J.",
+          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Gestión financiera y administración del Fondo RED de Flexibilidad y Estabilización del Empleo, F.C.P.J.",
+          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
           "derogado": false
         }
       ],

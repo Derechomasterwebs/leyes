@@ -211,6 +211,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-5",
       "Artículo 5. Gestión y actualización del Catálogo."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title4",
+      "art-15",
+      "Artículo 15. Reformas permitidas."
     ]
   ],
   "clasificacion": [
@@ -2131,6 +2137,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-41",
       "Artículo 41. Vigilancia de las organizaciones y titular"
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title3",
+      "art-5",
+      "Artículo 5. Documentación a presentar en la Jefatura de"
     ]
   ],
   "clausulas": [
@@ -5813,6 +5825,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-4",
       "Artículo 4. Programa formativo y unidades docentes."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-13",
+      "Artículo 13. Clasificación de los servicios postales."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title6",
+      "art-60",
+      "Artículo 60. Clases de infracciones."
     ]
   ],
   "clandestino": [
@@ -11763,6 +11787,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-20",
       "Artículo 20. Infracciones."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title8",
+      "art-40",
+      "Artículo 40. De las faltas."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title7",
+      "art-14",
+      "Artículo 14. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-6",
+      "Artículo 6. Restricciones al uso de antimicrobianos."
     ]
   ],
   "clases": [
@@ -13345,6 +13387,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-63",
       "Artículo 63. Sanciones a usuarios y centros de formació"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title10",
+      "art-43",
+      "Artículo 43. Inspecciones y medidas cautelares."
     ]
   ],
   "clandestinamente": [
@@ -14009,6 +14057,36 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-10",
       "Artículo 10. Obligaciones de las empresas de buceo prof"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de seguro mínimo."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title2",
+      "art-10",
+      "Artículo 10. Documentación a aportar junto con la solic"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title7",
+      "art-60",
+      "Artículo 60. Competencias en la aplicación del Reglamen"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title8",
+      "art-64",
+      "Artículo 64. Normas sobre procedimiento administrativo "
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
     ]
   ],
   "clara": [
@@ -15207,6 +15285,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-61",
       "Artículo 61. Fondo de Ayuda al Desarrollo."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de seguro mínimo."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos del club o asociación de aeromod"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title2",
+      "art-10",
+      "Artículo 10. Documentación a aportar junto con la solic"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title2",
+      "art-11",
+      "Artículo 11. Responsabilidades del club o asociación de"
     ]
   ],
   "climatica": [
@@ -15449,6 +15551,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-11",
       "Artículo 11. Obligación del cálculo de la huella de car"
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title2",
+      "art-2",
+      "Artículo 2. Solicitudes de asignación gratuita de derec"
     ]
   ],
   "claramente": [
@@ -17321,6 +17429,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-6",
       "Artículo 6. Recursos de la organización de diseño."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title6",
+      "art-21",
+      "Artículo 21. Plan de gestión del riesgo del agua regene"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title6",
+      "art-22",
+      "Artículo 22. Contenido del Plan de gestión del riesgo d"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-42",
+      "Artículo 42. Expediente laboral personalizado único."
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Órgano de coordinación del Si"
     ]
   ],
   "clausulado": [
@@ -17577,6 +17709,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-110-bis",
       "Artículo 110 bis. Control de la política de inversiones"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title7",
+      "art-38",
+      "Artículo 38. Impulso a la interoperabilidad."
     ]
   ],
   "clasificaciones": [
@@ -17969,6 +18107,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-5",
       "Artículo 5. Clasificación profesional."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
     ]
   ],
   "clemencia": [
@@ -19217,6 +19361,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-3",
       "Artículo 3. Tipos de botiquines y su contenido."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido del informe técnico del Servicio"
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title4",
+      "art-16",
+      "Artículo 16. Piezas de imposible o difícil obtención."
     ]
   ],
   "clasificadoras": [
@@ -20203,6 +20359,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-9",
       "Artículo 9. Derecho a un lenguaje claro en los actos, r"
+    ],
+    [
+      "BOE-A-2024-8716",
+      "title2",
+      "art-4",
+      "Artículo 4. Audiencia significativa."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-43",
+      "Artículo 43. Canal presencial o digital alternativo."
     ]
   ],
   "clinicos": [
@@ -20901,6 +21069,42 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-5",
       "Artículo 5. Órgano asesor."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title3",
+      "art-19",
+      "Artículo 19. Integración de la información."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-2",
+      "Artículo 2. Programa de garantía de calidad y seguridad"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de la persona titular del cent"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-8",
+      "Artículo 8. Administración de radiofármacos con fines t"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-11",
+      "Artículo 11. Investigación clínica."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-18",
+      "Artículo 18. Archivo."
     ]
   ],
   "climatizacion": [
@@ -21589,6 +21793,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-16",
       "Artículo 16. Auditoría."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-7",
+      "Artículo 7. Realización de los reconocimientos médicos "
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-32",
+      "Artículo 32. Receta veterinaria."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-19",
+      "Artículo 19. Auditoría."
     ]
   ],
   "cliches": [
@@ -22235,6 +22457,84 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-5",
       "Artículo 5. Órgano asesor."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-8",
+      "Artículo 8. Resultado de los reconocimientos médicos de"
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title4",
+      "art-17",
+      "Artículo 17. Documentación clínica y derecho de acceso."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-42",
+      "Artículo 42. Requisitos de las personas candidatas."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title1",
+      "art-3",
+      "Artículo 3. Garantías de independencia."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividades prohibidas."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-19",
+      "Artículo 19. Principios generales."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-32",
+      "Artículo 32. Receta veterinaria."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-33",
+      "Artículo 33. Prescripción y uso de medicamentos antimic"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-37",
+      "Artículo 37. Prescripción y uso de medicamentos en el e"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-38",
+      "Artículo 38. Gases medicinales."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-12",
+      "Artículo 12. Formación continuada."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-15",
+      "Artículo 15. Pruebas de aceptación del equipamiento."
     ]
   ],
   "clientelares": [
@@ -23999,6 +24299,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-59",
       "Artículo 59. Personal mínimo."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title3",
+      "art-10",
+      "Artículo 10. Plazos de la autorización de producción y "
     ]
   ],
   "climaticamente": [
@@ -26413,6 +26719,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-10",
       "Artículo 10. Sanciones."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-20",
+      "Artículo 20. Funciones."
     ]
   ],
   "claren": [

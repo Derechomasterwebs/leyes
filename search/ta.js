@@ -6095,6 +6095,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-43",
+      "Artículo 43. Procedimiento operativo para la coordinaci"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-16",
+      "Artículo 16. Gestión de las ofertas de empleo."
     ]
   ],
   "tareas": [
@@ -7383,6 +7395,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-15",
       "Artículo 15. Dirección General del Español en el Mundo."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title7",
+      "art-60",
+      "Artículo 60. Competencias en la aplicación del Reglamen"
     ]
   ],
   "taquillas": [
@@ -7951,6 +7969,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-13",
       "Artículo 13. Deber de información."
+    ],
+    [
+      "BOE-A-2024-11373",
+      "title1",
+      "art-1",
+      "Artículo 1. Reducción del precio de los billetes para j"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title4",
+      "art-10",
+      "Artículo 10. Reincorporación al Colegio."
     ]
   ],
   "tacita": [
@@ -8313,6 +8343,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-7",
       "Artículo 7. Información al paciente."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title4",
+      "art-8",
+      "Artículo 8. Incorporación al Colegio."
     ]
   ],
   "tablon": [
@@ -15085,6 +15121,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-7",
       "Artículo 7. Bienes inmuebles urbanos y rústicos."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title2",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "tarjetas": [
@@ -15693,6 +15735,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-29",
       "Artículo 29. Prórroga de la validez del certificado de "
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-14",
+      "Artículo 14. Franqueo y pago de los servicios postales."
     ]
   ],
   "talones": [
@@ -19405,6 +19453,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-10",
       "Artículo 10. Comisión Permanente."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-22",
+      "Artículo 22. Información y asesoramiento sobre ofertas "
     ]
   ],
   "tamanos": [
@@ -19461,6 +19515,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-111",
       "Artículo 111. Publicidad."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado de estuches y embalajes de huevo"
     ]
   ],
   "tacticos": [
@@ -19875,6 +19935,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-35",
+      "Artículo 35. Depósito y tratamiento de los envíos posta"
     ]
   ],
   "tablados": [
@@ -20397,6 +20463,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title10",
       "art-380",
       "Artículo 380. Interrogatorio acerca de los hechos que c"
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido del informe técnico del Servicio"
     ]
   ],
   "tasada": [
@@ -20539,6 +20611,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-23",
       "Artículo 23. Competencias sobre volúmenes de espacio aé"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-37",
+      "Artículo 37. Zonas geográficas de UAS generales prohibi"
     ]
   ],
   "tachas": [
@@ -21191,6 +21269,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 39/2003, de 17 de no"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tarifarios": [
@@ -24647,6 +24731,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-59",
       "Artículo 59. Reposición de caminos y vías de comunicaci"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-39",
+      "Artículo 39. Zonas geográficas de UAS generales por raz"
     ]
   ],
   "talave": [
@@ -25477,6 +25567,14 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ]
+  ],
+  "takeoff": [
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-41",
+      "Artículo 41. Zonas geográficas de UAS generales por raz"
     ]
   ]
 };

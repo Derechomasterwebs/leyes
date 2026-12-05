@@ -105,6 +105,12 @@ window.BOE_SEARCH_SHARDS["cd"] = {
       "title1",
       "art-10",
       "Artículo 10. Comisión Permanente."
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición del Órgano de coordinación del "
     ]
   ],
   "cdgae": [
@@ -235,6 +241,14 @@ window.BOE_SEARCH_SHARDS["cd"] = {
       "title4",
       "art-22",
       "Artículo 22. Cambio de titularidad registral."
+    ]
+  ],
+  "cda": [
+    [
+      "BOE-A-2024-11377",
+      "title3",
+      "art-18",
+      "Artículo 18. Operaciones de UAS en categoría «certifica"
     ]
   ]
 };

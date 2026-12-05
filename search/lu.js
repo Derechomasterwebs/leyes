@@ -4713,6 +4713,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-72",
       "Artículo 72. Tipos de gravamen en el Impuesto sobre Soc"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title6",
+      "art-30",
+      "Artículo 30. Contabilidad y gestión económica."
     ]
   ],
   "luchar": [
@@ -5139,6 +5151,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-4",
       "Artículo 4. Presunciones de hechos imponibles."
+    ],
+    [
+      "BOE-A-2024-12864",
+      "title1",
+      "art-6",
+      "Artículo 6. Propiedad intelectual."
+    ],
+    [
+      "BOE-A-2023-25761",
+      "title1",
+      "art-5",
+      "Artículo 5. Propiedad intelectual."
     ]
   ],
   "lubricantes": [
@@ -5759,6 +5783,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-10",
       "Artículo 10. Zonas y períodos permitidos de navegación."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title5",
+      "art-19",
+      "Artículo 19. Normas de circulación."
     ]
   ],
   "lucrativas": [
@@ -6253,6 +6283,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-15",
       "Artículo 15. Embarcación de apoyo a buceadores."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title5",
+      "art-19",
+      "Artículo 19. Normas de circulación."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-43",
+      "Artículo 43. Procedimiento operativo para la coordinaci"
     ]
   ],
   "lucernarios": [
@@ -6471,6 +6513,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-45-ter",
       "Artículo 45 ter. Infracciones en relación con la utiliz"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-35",
+      "Artículo 35. Equipamiento."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title6",
+      "art-50",
+      "Artículo 50. Cancelación y suspensión de la inscripción"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title8",
+      "art-64",
+      "Artículo 64. Normas sobre procedimiento administrativo "
     ]
   ],
   "lubricante": [

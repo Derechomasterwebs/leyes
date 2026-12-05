@@ -381,6 +381,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-11",
       "Artículo 11. Placa de Normas Básicas de Seguridad."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title5",
+      "art-19",
+      "Artículo 19. Normas de circulación."
     ]
   ],
   "girar": [
@@ -1383,6 +1389,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos de las personas cooperantes."
     ]
   ],
   "ginecologicos": [
@@ -1927,6 +1939,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
     ]
   ],
   "gimnasia": [

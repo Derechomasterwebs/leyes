@@ -469,6 +469,12 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title2",
       "art-28",
       "Artículo 28. Escala de oficiales."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-42",
+      "Artículo 42. Requisitos de las personas candidatas."
     ]
   ],
   "ods": [
@@ -549,6 +555,14 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title6",
       "art-83",
       "Artículo 83. Tasas en materia de telecomunicaciones."
+    ]
+  ],
+  "odiel": [
+    [
+      "BOE-A-2023-16873",
+      "title1",
+      "articulo-unico-aprobacion-de-la-revision-y-actualizacion-de-",
+      "Artículo único. Aprobación de la revisión y actualizaci"
     ]
   ]
 };

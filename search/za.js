@@ -219,6 +219,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title6",
       "art-83",
       "Artículo 83. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2024-12864",
+      "title1",
+      "art-11",
+      "Artículo 11. Funciones y composición del Comité Científ"
     ]
   ],
   "zanjas": [

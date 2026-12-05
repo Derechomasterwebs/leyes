@@ -1353,6 +1353,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title10",
       "art-222",
       "Artículo 222."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title7",
+      "art-27",
+      "Artículo 27. Procedimiento de aprobación de los Planes "
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title2",
+      "art-10",
+      "Artículo 10. Informe de la Inspección de Trabajo y Segu"
     ]
   ],
   "verse": [
@@ -11145,6 +11157,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-23",
       "Artículo 23. Bienes y servicios de carácter cultural e "
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
     ]
   ],
   "vendran": [
@@ -12343,6 +12361,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-19",
       "Artículo 19. Suministro de información sobre la protecc"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title6",
+      "art-23",
+      "Artículo 23. Composición y régimen electoral."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-16",
+      "Artículo 16. Gestión de las ofertas de empleo."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-8",
+      "Artículo 8. Administración de radiofármacos con fines t"
     ]
   ],
   "verificacion": [
@@ -14623,6 +14659,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-6",
       "Artículo 6. Características y descripción del pasaporte"
+    ],
+    [
+      "BOE-A-2024-10238",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Nuevas Formas de Emple"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
     ]
   ],
   "verificado": [
@@ -15387,6 +15435,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-38",
       "Artículo 38. Validez del certificado de revisión de la "
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title2",
+      "art-2",
+      "Artículo 2. Solicitudes de asignación gratuita de derec"
     ]
   ],
   "vencimiento": [
@@ -16417,6 +16471,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-8",
       "Artículo 8. Valoración del informe sobre el nivel de ac"
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos de acreditación para la verifica"
     ]
   ],
   "verificadores": [
@@ -16533,6 +16593,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-11",
       "Artículo 11. Adquisición de créditos de carbono derivad"
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title2",
+      "art-2",
+      "Artículo 2. Solicitudes de asignación gratuita de derec"
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos de acreditación para la verifica"
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title5",
+      "art-15",
+      "Artículo 15. Sistema de seguimiento, verificación y not"
     ]
   ],
   "verificaciones": [
@@ -17147,6 +17225,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-21",
       "Artículo 21. Ejecución del programa de certificación y "
+    ],
+    [
+      "BOE-A-2024-10238",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Trabajo."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-17",
+      "Artículo 17. Programa de mantenimiento."
     ]
   ],
   "veterinarios": [
@@ -19519,6 +19609,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-7",
       "Artículo 7. Validez."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title3",
+      "art-7",
+      "Artículo 7. Anotación de la nueva periodicidad de inspe"
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos de acreditación para la verifica"
     ]
   ],
   "velaran": [
@@ -22513,6 +22615,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title13",
       "art-279",
       "Artículo 279."
+    ],
+    [
+      "BOE-A-2024-10235",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title4",
+      "art-13",
+      "Artículo 13. Composición del Patronato."
+    ],
+    [
+      "BOE-A-2023-18806",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-del-dominio-pub",
+      "Artículo primero. Modificación del Reglamento del Domin"
     ]
   ],
   "venian": [
@@ -22883,6 +23003,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-75",
       "Artículo 75. Certificaciones."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title8",
+      "art-43",
+      "Artículo 43. Resolución de los expedientes disciplinari"
     ]
   ],
   "vendra": [
@@ -24411,6 +24537,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-8",
       "Artículo 8. Derechos específicos."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-19",
+      "Artículo 19. Principios generales."
     ]
   ],
   "ventas": [
@@ -25723,6 +25855,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-5",
       "Artículo 5. Exclusión de rentas vinculadas a la sustanc"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-48",
+      "Artículo 48. De la aportación de los colegios."
     ]
   ],
   "veintidos": [
@@ -26313,6 +26451,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-42",
       "Artículo 42. Plazo para la presentación de ofertas."
+    ],
+    [
+      "BOE-A-2024-10235",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2023-18806",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-del-dominio-pub",
+      "Artículo primero. Modificación del Reglamento del Domin"
     ]
   ],
   "verificara": [
@@ -28925,6 +29075,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-154",
       "Artículo 154."
+    ],
+    [
+      "BOE-A-2024-10235",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2023-18806",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-del-dominio-pub",
+      "Artículo primero. Modificación del Reglamento del Domin"
     ]
   ],
   "vencido": [
@@ -29575,6 +29737,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-4",
       "Artículo 4. Comunicaciones."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-13",
+      "Artículo 13. Deber de información."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-43",
+      "Artículo 43. Procedimiento operativo para la coordinaci"
     ]
   ],
   "vehiculo": [
@@ -31303,6 +31477,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2023-18806",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-del-dominio-pub",
+      "Artículo primero. Modificación del Reglamento del Domin"
     ]
   ],
   "veintiseis": [
@@ -31887,6 +32067,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-4",
       "Art. 4. Cuantía de la prestación."
+    ],
+    [
+      "BOE-A-2023-18806",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-del-dominio-pub",
+      "Artículo primero. Modificación del Reglamento del Domin"
     ]
   ],
   "ventilacion": [
@@ -32201,6 +32387,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Criterios generales y operativos de definic"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title5",
+      "art-9",
+      "Artículo 9. Concepto de modificación."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-22",
+      "Artículo 22. Requisitos de instalaciones."
     ]
   ],
   "vecinales": [
@@ -32863,6 +33061,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-5",
       "Artículo 5. Garantías sanitarias de los productos."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligación de información a los usuarios de"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-42",
+      "Artículo 42. Expediente laboral personalizado único."
     ]
   ],
   "vela": [
@@ -34103,6 +34313,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-10",
       "Artículo 10. Mecanismos de información a la Comisión Eu"
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title4",
+      "art-15",
+      "Artículo 15. Reformas permitidas."
     ]
   ],
   "vecinos": [
@@ -34621,6 +34837,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-26",
+      "Artículo 26. Gestión de casilleros domiciliarios por lo"
     ]
   ],
   "vegueria": [
@@ -37027,6 +37249,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-9",
       "Artículo 9. Fabricación de productos por centros sanita"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-19",
+      "Artículo 19. Principios generales."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-26",
+      "Artículo 26. Otros canales de venta de determinados med"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title5",
+      "art-28",
+      "Artículo 28. Condiciones de venta a distancia de medica"
     ]
   ],
   "verdadera": [
@@ -37843,6 +38083,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-61",
       "Artículo 61. Entrada y permanencia en España por razone"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-13",
+      "Artículo 13. Clasificación de los servicios postales."
     ]
   ],
   "venido": [
@@ -38627,6 +38873,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del Real Decreto-ley 11/2020, "
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-9",
+      "Artículo 9. Subdirección General de Coordinación y Apoy"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title3",
+      "art-21",
+      "Artículo 21. Procesos sobre medidas judiciales de apoyo"
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title3",
+      "art-31",
+      "Artículo 31. Títulos nobiliarios."
     ]
   ],
   "vendedores": [
@@ -39087,6 +39357,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-52",
       "Artículo 52. Presentación de ofertas y adjudicación del"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos de las personas cooperantes."
     ]
   ],
   "venga": [
@@ -39917,6 +40193,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-19",
       "Artículo 19. Funciones."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado de estuches y embalajes de huevo"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-11",
+      "Artículo 11. Situaciones de excedencia y asimilables."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-20",
+      "Artículo 20. Funciones."
     ]
   ],
   "ventajas": [
@@ -40995,6 +41289,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "verbalmente": [
@@ -41333,6 +41633,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title16",
       "art-351",
       "Art. 351."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title4",
+      "art-19",
+      "Artículo 19. La Secretaría del Patronato, de la Comisió"
     ]
   ],
   "vencida": [
@@ -42147,6 +42453,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-14",
       "Artículo 14. Obligaciones de los organismos notificados"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-23",
+      "Artículo 23. Gestión de seguridad por los operadores 5G"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-24",
+      "Artículo 24. Gestión de seguridad por los suministrador"
     ]
   ],
   "verificables": [
@@ -42939,6 +43257,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-6",
       "Artículo 6. Acuerdos marco sectoriales promovidos por l"
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas aplicables."
     ]
   ],
   "velarse": [
@@ -43501,6 +43825,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-12",
       "Artículo 12. Declaración de cumplimiento de los puertos"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-32",
+      "Artículo 32. Funciones de la Tesorería."
     ]
   ],
   "ventajosas": [
@@ -44405,6 +44735,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-90",
       "Artículo 90. Clasificación de las faltas."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-58",
+      "Artículo 58. Forma de los informes."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-71",
+      "Artículo 71. Ejercicio de acciones."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title8",
+      "art-41",
+      "Artículo 41. De las sanciones."
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title3",
+      "art-18",
+      "Artículo 18. Base de cálculo. Determinación de la cuant"
     ]
   ],
   "vencidos": [
@@ -44893,6 +45247,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-23",
       "Artículo 23. Secretaría General."
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title3",
+      "art-18",
+      "Artículo 18. Base de cálculo. Determinación de la cuant"
     ]
   ],
   "vencidas": [
@@ -46675,6 +47035,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vendidos": [
@@ -47013,6 +47379,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-20",
       "Artículo 20. Infracciones."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-5",
+      "Artículo 5. Excepciones al marcado obligatorio de los h"
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado de estuches y embalajes de huevo"
+    ],
+    [
+      "BOE-A-2024-11373",
+      "title1",
+      "art-1",
+      "Artículo 1. Reducción del precio de los billetes para j"
     ]
   ],
   "veterinario": [
@@ -48925,6 +49315,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-6",
       "Artículo 6. Recepción en las Oficinas de Atención al Ci"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
     ]
   ],
   "verano": [
@@ -50105,6 +50501,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-157",
       "Artículo 157."
+    ],
+    [
+      "BOE-A-2023-18806",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-del-dominio-pub",
+      "Artículo primero. Modificación del Reglamento del Domin"
     ]
   ],
   "veintiocho": [
@@ -50611,6 +51013,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2023-18806",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-del-dominio-pub",
+      "Artículo primero. Modificación del Reglamento del Domin"
     ]
   ],
   "verosimilitud": [
@@ -51047,6 +51455,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-59",
+      "Artículo 59. Contenido de los informes."
     ]
   ],
   "versado": [
@@ -51731,6 +52145,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-20",
       "Artículo 20. Base liquidable."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-35",
+      "Artículo 35. Admisión e inadmisión de las solicitudes d"
     ]
   ],
   "venza": [
@@ -51841,6 +52261,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-107",
       "Artículo 107."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title3",
+      "art-7",
+      "Artículo 7. Anotación de la nueva periodicidad de inspe"
     ]
   ],
   "vecindario": [
@@ -52443,6 +52869,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-93",
       "Artículo 93. Deontología profesional."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines y funciones del Colegio."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title4",
+      "art-7",
+      "Artículo 7. Requisitos Generales."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title4",
+      "art-12",
+      "Artículo 12. Ventanilla única."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title6",
+      "art-31",
+      "Artículo 31. Condiciones de suministro a distancia de m"
     ]
   ],
   "vertebracion": [
@@ -53125,6 +53575,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-22",
       "Artículo 22. Garantías de protección de los titulares d"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title4",
+      "art-18",
+      "Artículo 18. Competencias y facultades de la Comisión D"
     ]
   ],
   "verdadero": [
@@ -55131,6 +55593,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-46",
       "Artículo 46. Especialización de algunos Juzgados de Pri"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-12",
+      "Artículo 12. Definición y competencias de la Dirección "
     ]
   ],
   "ventilarse": [
@@ -55277,6 +55745,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
       "Artículo tercero. Modificación de las Normas para la Fo"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "verazmente": [
@@ -55927,6 +56401,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title10",
       "art-66",
       "Artículo 66. Competencia para imponer sanciones."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-39",
+      "Artículo 39. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-40",
+      "Artículo 40. Zonas geográficas de UAS generales por raz"
     ]
   ],
   "ventanas": [
@@ -56363,6 +56849,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-5",
       "Artículo 5. Procesos básicos de elaboración."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title7",
+      "art-26",
+      "Artículo 26. Planes de fomento de reutilización del agu"
     ]
   ],
   "vertedero": [
@@ -57297,6 +57789,126 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-4",
       "Artículo 4. Contenido y frecuencia de las visitas zoosa"
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición del Órgano de coordinación del "
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title1",
+      "art-3",
+      "Artículo 3. Garantías de independencia."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividades prohibidas."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-7",
+      "Artículo 7. Autovacunas de uso veterinario."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-8",
+      "Artículo 8. Fórmulas magistrales y preparados oficinale"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-10",
+      "Artículo 10. Suministro de medicamentos veterinarios pa"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-19",
+      "Artículo 19. Principios generales."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-23",
+      "Artículo 23. Exigencias de funcionamiento."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-24",
+      "Artículo 24. Farmacéutico responsable."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-26",
+      "Artículo 26. Otros canales de venta de determinados med"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title5",
+      "art-28",
+      "Artículo 28. Condiciones de venta a distancia de medica"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title5",
+      "art-30",
+      "Artículo 30. Información de centros registrados para la"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-32",
+      "Artículo 32. Receta veterinaria."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-33",
+      "Artículo 33. Prescripción y uso de medicamentos antimic"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-34",
+      "Artículo 34. Uso de medicamentos al margen de la autori"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-35",
+      "Artículo 35. Contenido de la receta veterinaria."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-36",
+      "Artículo 36. Sistemas de emisión de la receta veterinar"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-37",
+      "Artículo 37. Prescripción y uso de medicamentos en el e"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-38",
+      "Artículo 38. Gases medicinales."
     ]
   ],
   "vertice": [
@@ -58685,6 +59297,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-6",
+      "Artículo 6. Restricciones al uso de antimicrobianos."
     ]
   ],
   "vetar": [
@@ -58893,6 +59511,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title47",
       "art-813",
       "Artículo 813."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title2",
+      "art-4",
+      "Artículo 4. Compatibilidad del uso del agua regenerada "
     ]
   ],
   "vedas": [
@@ -59129,6 +59753,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-17",
       "Artículo 17. Investigación de incendios."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "venciendo": [
@@ -59193,6 +59823,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas de buenas prácticas a desempeñar p"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vertices": [
@@ -59225,6 +59861,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-9",
+      "Artículo 9. Orden Ministerial por la que se aprueban la"
     ]
   ],
   "veinteava": [
@@ -60975,6 +61617,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-35",
+      "Artículo 35. Admisión e inadmisión de las solicitudes d"
     ]
   ],
   "vector": [
@@ -61129,6 +61777,42 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-3",
       "Artículo 3. Responsabilidades del titular de la explota"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-32",
+      "Artículo 32. Receta veterinaria."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-35",
+      "Artículo 35. Contenido de la receta veterinaria."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-39",
+      "Artículo 39. Notificación electrónica de prescripciones"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title8",
+      "art-40",
+      "Artículo 40. Uso prudente de medicamentos."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title8",
+      "art-41",
+      "Artículo 41. Registro de tratamientos con medicamentos "
     ]
   ],
   "vertebrado": [
@@ -62657,6 +63341,14 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-7",
       "Artículo 7. Actos sujetos a inscripción de la Sección b"
+    ]
+  ],
+  "vergara": [
+    [
+      "BOE-A-2024-5479",
+      "title2",
+      "art-5",
+      "Artículo 5. Nacionalidad y domicilio."
     ]
   ]
 };

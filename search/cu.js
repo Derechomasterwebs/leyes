@@ -24677,6 +24677,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-11",
       "Artículo 11. Obligaciones específicas para las administ"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-8",
+      "Artículo 8. Fórmulas magistrales y preparados oficinale"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-19",
+      "Artículo 19. Principios generales."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-35",
+      "Artículo 35. Contenido de la receta veterinaria."
     ]
   ],
   "cualitativa": [
@@ -25075,6 +25093,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-11",
       "Artículo 11. Obligaciones específicas para las administ"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-7",
+      "Artículo 7. Autovacunas de uso veterinario."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-8",
+      "Artículo 8. Fórmulas magistrales y preparados oficinale"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-19",
+      "Artículo 19. Principios generales."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-35",
+      "Artículo 35. Contenido de la receta veterinaria."
     ]
   ],
   "cultura": [
@@ -27873,6 +27915,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-9",
       "Artículo 9. Opción por la inclusión de ganancias o pérd"
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-14",
+      "Artículo 14. Características del procedimiento de concu"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de seguro mínimo."
     ]
   ],
   "cumplen": [
@@ -31107,6 +31161,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-13",
       "Artículo 13. Deber de información."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-60",
+      "Artículo 60. Momento de solicitud de determinados infor"
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title5",
+      "art-18",
+      "Artículo 18. Coordinación con otras administraciones."
     ]
   ],
   "cumpliendo": [
@@ -39251,6 +39317,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-43",
+      "Artículo 43. Canal presencial o digital alternativo."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-7",
+      "Artículo 7. Autovacunas de uso veterinario."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-10",
+      "Artículo 10. Suministro de medicamentos veterinarios pa"
     ]
   ],
   "custodia": [
@@ -41453,6 +41537,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-21",
+      "Artículo 21. Definición y competencias de la Subdirecci"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-13",
+      "Artículo 13. Tutorización individual, asesoramiento con"
     ]
   ],
   "curse": [
@@ -41695,6 +41791,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos y cuantías."
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
     ]
   ],
   "cuentan": [
@@ -42293,6 +42413,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-28",
+      "Artículo 28. Reuniones del Comité Ejecutivo."
     ]
   ],
   "cursados": [
@@ -42535,6 +42661,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title16",
       "art-344",
       "Art. 344."
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "curricular": [
@@ -44059,6 +44191,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-7",
       "Artículo 7. Condiciones mínimas del derecho de acceso, "
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-9",
+      "Artículo 9. Orden Ministerial por la que se aprueban la"
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-14",
+      "Artículo 14. Características del procedimiento de concu"
     ]
   ],
   "cursar": [
@@ -46207,6 +46351,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-9",
       "Artículo 9. Comisión Asesora de Inversiones del Fondo d"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title6",
+      "art-33",
+      "Artículo 33. Atribuciones del Tesorero o Tesorera."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title6",
+      "art-49",
+      "Artículo 49. Inscripción y actualización de datos regis"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-24",
+      "Artículo 24. Farmacéutico responsable."
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title4",
+      "art-29",
+      "Artículo 29. Comité de Gestión del Fondo RED de Flexibi"
     ]
   ],
   "cumplimentar": [
@@ -47317,6 +47485,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-8",
       "Articulo 8. Procedimiento de revisión de los botiquines"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-23",
+      "Artículo 23. Exigencias de funcionamiento."
     ]
   ],
   "cuantificables": [
@@ -48715,6 +48889,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-9",
       "Artículo 9. Opción por la inclusión de ganancias o pérd"
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title4",
+      "art-22",
+      "Artículo 22. Dirección Gerencia de la Fundación."
     ]
   ],
   "cumpliran": [
@@ -49841,6 +50021,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-12",
       "Artículo 12. Laboratorios de referencia."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title6",
+      "art-27",
+      "Artículo 27. Competencias."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title6",
+      "art-75",
+      "Artículo 75. Desarrollo."
     ]
   ],
   "cuidado": [
@@ -52981,6 +53173,36 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-3",
       "Artículo 3. Determinación de la cotización finalista."
+    ],
+    [
+      "BOE-A-2024-10235",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title2",
+      "art-12",
+      "Artículo 12. Actuaciones de la autoridad laboral en cas"
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title3",
+      "art-18",
+      "Artículo 18. Protección de las personas trabajadoras."
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title3",
+      "art-19",
+      "Artículo 19. Beneficios en la cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title3",
+      "art-20",
+      "Artículo 20. Acciones formativas vinculadas a los benef"
     ]
   ],
   "cubrira": [
@@ -54209,6 +54431,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-11",
       "Artículo 11. Características de la tarjeta soporte."
+    ],
+    [
+      "BOE-A-2024-19805",
+      "title1",
+      "art-2",
+      "Artículo 2. Carácter digital del Registro de Matrícula "
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title3",
+      "art-18",
+      "Artículo 18. Operaciones de UAS en categoría «certifica"
     ]
   ],
   "cuarto": [
@@ -55371,6 +55605,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-32",
+      "Artículo 32. Otras condiciones especiales de entrega de"
     ]
   ],
   "culpa": [
@@ -58017,6 +58257,54 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-33",
       "Artículo 33. Modificaciones y reparaciones de aeronaves"
+    ],
+    [
+      "BOE-A-2024-19805",
+      "title1",
+      "art-4",
+      "Artículo 4. Solicitud de inscripción como residente."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones de las administraciones públicas "
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title4",
+      "art-27",
+      "Artículo 27. Criterios para la designación de LNR."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-16",
+      "Artículo 16. Gestión de las ofertas de empleo."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-21",
+      "Artículo 21. Apoyo a los procesos de recolocación."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-28",
+      "Artículo 28. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-29",
+      "Artículo 29. Descripción de los servicios."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimientos en medicina nuclear."
     ]
   ],
   "cualificada": [
@@ -58547,6 +58835,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-11",
       "Artículo 11. Características de la tarjeta soporte."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-17",
+      "Artículo 17. Información y asesoramiento sobre la contr"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-29",
+      "Artículo 29. Descripción de los servicios."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title4",
+      "art-16",
+      "Artículo 16. Convocatoria y reuniones del Patronato."
     ]
   ],
   "cuantias": [
@@ -59939,6 +60245,48 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-63",
       "Artículo 63. Otras comunicaciones."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-8",
+      "Artículo 8. Naturaleza de los órganos arbitrales."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title6",
+      "art-33",
+      "Artículo 33. Atribuciones del Tesorero o Tesorera."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-31",
+      "Artículo 31. Funciones de la Secretaría y Vicesecretarí"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-32",
+      "Artículo 32. Funciones de la Tesorería."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title4",
+      "art-19",
+      "Artículo 19. La Secretaría del Patronato, de la Comisió"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title3",
+      "art-13",
+      "Artículo 13. Director técnico y personal adicional."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-34",
+      "Artículo 34. Uso de medicamentos al margen de la autori"
     ]
   ],
   "cuadros": [
@@ -61017,6 +61365,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-17",
       "Artículo 17. Planificación de la política de prevención"
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title5",
+      "art-29",
+      "Artículo 29. Acumulación de ayudas."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de la prestación de servicios ga"
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-16729",
+      "title3",
+      "art-14",
+      "Artículo 14. Obligaciones."
     ]
   ],
   "cultivo": [
@@ -63897,6 +64269,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-17",
       "Artículo 17. Planificación de la política de prevención"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de la prestación de servicios ga"
+    ],
+    [
+      "BOE-A-2023-16729",
+      "title3",
+      "art-14",
+      "Artículo 14. Obligaciones."
     ]
   ],
   "culmina": [
@@ -64489,6 +64873,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-75",
       "Artículo 75. Competencias sobre la Cuenca del Duero y l"
+    ],
+    [
+      "BOE-A-2023-16873",
+      "title1",
+      "articulo-unico-aprobacion-de-la-revision-y-actualizacion-de-",
+      "Artículo único. Aprobación de la revisión y actualizaci"
     ]
   ],
   "cumple": [
@@ -65695,6 +66085,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-31",
       "Artículo 31. Particularidades de estos servicios."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title6",
+      "art-32",
+      "Artículo 32. Custodia de los bienes."
     ]
   ],
   "cuestionar": [
@@ -65867,6 +66263,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-15",
       "Artículo 15. Composición, funcionamiento y adopción de "
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title5",
+      "art-16",
+      "Artículo 16. Convocatorias ordinarias."
     ]
   ],
   "cumplimentarse": [
@@ -66353,6 +66755,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-156",
       "Artículo 156."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title11",
+      "art-51",
+      "Artículo 51. Modificación de los Estatutos."
     ]
   ],
   "curador": [
@@ -67711,6 +68119,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-4",
       "Artículo 4. Ajustes por cobertura de la inversión neta "
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title7",
+      "art-21",
+      "Artículo 21. Requisitos de los Servicios Técnicos de Ve"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-13",
+      "Artículo 13. Seguro colectivo."
     ]
   ],
   "cuantifique": [
@@ -68099,6 +68519,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-10",
       "Artículo 10. Planes empresariales de prevención de resi"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title4",
+      "art-27",
+      "Artículo 27. Criterios para la designación de LNR."
     ]
   ],
   "cumplirlos": [
@@ -68179,6 +68605,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title6",
+      "art-63",
+      "Artículo 63. Infracciones leves."
     ]
   ],
   "cumplida": [
@@ -69063,6 +69495,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-18",
       "Artículo 18. Comunicación de la entidad declarante y pl"
+    ],
+    [
+      "BOE-A-2024-20402",
+      "title3",
+      "art-8",
+      "Artículo 8. Estructura y contenido de las medidas plani"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title6",
+      "art-67",
+      "Artículo 67. Responsabilidad disciplinaria."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title6",
+      "art-70",
+      "Artículo 70. Cancelación de la anotación de las sancion"
     ]
   ],
   "cubriendo": [
@@ -69125,6 +69575,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-52-quater",
       "Artículo 52 quáter. Instrumentos derivados contratados "
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-44",
+      "Artículo 44. Búsqueda de la protección social precisa."
     ]
   ],
   "curva": [
@@ -69591,6 +70047,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-63",
       "Artículo 63. Audiencia."
+    ],
+    [
+      "BOE-A-2024-19805",
+      "title1",
+      "art-4",
+      "Artículo 4. Solicitud de inscripción como residente."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title6",
+      "art-78",
+      "Artículo 78. Notificación."
     ]
   ],
   "cuantitativas": [
@@ -69803,6 +70271,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-85",
       "Artículo 85. Deducciones de la cuota."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title5",
+      "art-30",
+      "Artículo 30. Información de centros registrados para la"
     ]
   ],
   "cualitativas": [
@@ -69955,6 +70429,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-6",
       "Artículo 6. Sitio web de la Agencia Española de Medicam"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title5",
+      "art-30",
+      "Artículo 30. Información de centros registrados para la"
     ]
   ],
   "cumplimente": [
@@ -70497,6 +70977,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title12",
       "art-289",
       "Art. 289."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-70",
+      "Artículo 70. Notificaciones, citaciones, emplazamientos"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-72",
+      "Artículo 72. Fuero territorial del Estado."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-73",
+      "Artículo 73. Exención de depósitos y cauciones."
     ]
   ],
   "cuidara": [
@@ -70865,6 +71363,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-18",
       "Artículo 18. Las Secciones."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-79",
+      "Artículo 79. Ejecución de sentencias."
     ]
   ],
   "cumpliendose": [
@@ -71005,6 +71509,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-primero-modificacion-del-codigo-de-comercio",
       "Artículo primero. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title4",
+      "art-24",
+      "Artículo 24. Requisitos de la organización."
     ]
   ],
   "cubriera": [
@@ -71701,6 +72211,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2024-22933",
+      "title1",
+      "art-11",
+      "Artículo 11. Funciones de la Comisión Permanente del Pa"
     ]
   ],
   "cumpliera": [
@@ -72027,6 +72543,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-13",
       "Artículo 13. Procedimiento de reclamación."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title4",
+      "art-17",
+      "Artículo 17. Diversificación en la cadena de suministro"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-7",
+      "Artículo 7. Obligaciones de las empresas conservadoras "
     ]
   ],
   "cuantificandolos": [
@@ -74027,6 +74555,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-4",
       "Artículo 4. El emprendimiento en la enseñanza primaria "
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-13",
+      "Artículo 13. Tutorización individual, asesoramiento con"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-16",
+      "Artículo 16. Gestión de las ofertas de empleo."
     ]
   ],
   "cuatrimestrales": [
@@ -74659,6 +75199,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
     ]
   ],
   "cuidador": [
@@ -76459,6 +77023,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-39",
       "Artículo 39"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-39",
+      "Artículo 39. Zonas geográficas de UAS generales por raz"
     ]
   ],
   "cuenca": [
@@ -78003,6 +78573,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-75",
       "Artículo 75. Secretaría."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-69",
+      "Artículo 69. Obligaciones generales de los Abogados y A"
     ]
   ],
   "cuantificado": [
@@ -78367,6 +78943,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-81",
       "Artículo 81. Impuestos especiales sobre determinados me"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title4",
+      "art-15",
+      "Artículo 15. Resolución de concesión del uso de aguas r"
     ]
   ],
   "cubico": [
@@ -78841,6 +79423,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-26",
       "Artículo 26. Grados de dependencia."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos de las personas cooperantes."
     ]
   ],
   "cumplio": [
@@ -79251,6 +79839,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-18",
       "Artículo 18. Oficina de Evaluación de la Cooperación Es"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-15",
+      "Artículo 15. Objeto y finalidad."
     ]
   ],
   "cuadriciclos": [
@@ -80287,6 +80881,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-16",
       "Artículo 16. Solicitud de un certificado de tipo restri"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-38",
+      "Artículo 38. Gases medicinales."
     ]
   ],
   "curativos": [
@@ -81173,6 +81773,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-38",
       "Artículo 38. Reducción de las cargas estadísticas."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-43",
+      "Artículo 43. Canal presencial o digital alternativo."
     ]
   ],
   "cunicultura": [
@@ -81291,6 +81897,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-17",
       "Artículo 17. La Presidencia."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-29",
+      "Artículo 29. Funciones de la Presidencia."
     ]
   ],
   "cualificar": [
@@ -81385,6 +81997,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title21",
       "art-522",
       "Artículo 522."
+    ],
+    [
+      "BOE-A-2024-12864",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos y funciones."
+    ],
+    [
+      "BOE-A-2024-12864",
+      "title1",
+      "art-9",
+      "Artículo 9. Funciones de la Dirección del Museo."
     ]
   ],
   "cursarla": [
@@ -81553,6 +82177,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title14",
       "art-313",
       "Artículo 313."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-37",
+      "Artículo 37. Prescripción y uso de medicamentos en el e"
     ]
   ],
   "curiosidad": [
@@ -81965,6 +82595,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-34",
       "Artículo 34. Contrato de gestión."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-7",
+      "Artículo 7. Autovacunas de uso veterinario."
     ]
   ],
   "cuadrilateros": [
@@ -82227,6 +82863,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title10",
       "art-126",
       "Artículo 126. Modificación de los contenidos o servicio"
+    ],
+    [
+      "BOE-A-2024-8716",
+      "title2",
+      "art-4",
+      "Artículo 4. Audiencia significativa."
     ]
   ],
   "cuotaparticipes": [
@@ -82333,6 +82975,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-6",
       "Artículo 6. Plan MECUIDA."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-2",
+      "Artículo 2. Programa de garantía de calidad y seguridad"
     ]
   ],
   "cundo": [
@@ -83361,6 +84009,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title10",
+      "art-43",
+      "Artículo 43. Inspecciones y medidas cautelares."
     ]
   ],
   "cultivando": [
@@ -86581,6 +87235,46 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Criterios generales y operativos de definic"
+    ]
+  ],
+  "culmine": [
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-23",
+      "Artículo 23. Definición y competencias de las Abogacías"
+    ]
+  ],
+  "cuticula": [
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "curatorial": [
+    [
+      "BOE-A-2023-25761",
+      "title1",
+      "art-8",
+      "Artículo 8. El Patronato."
+    ]
+  ],
+  "curatoriales": [
+    [
+      "BOE-A-2023-25761",
+      "title1",
+      "art-9",
+      "Artículo 9. Estructura orgánica y funcionamiento."
+    ]
+  ],
+  "cuatrimestralmente": [
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-7",
+      "Artículo 7. Autovacunas de uso veterinario."
     ]
   ]
 };

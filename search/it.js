@@ -2311,6 +2311,72 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "art-4",
       "Artículo 4. Garantía de suministro de agua y energía a "
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title1",
+      "articulo-unico-aprobacion-de-la-instruccion-tecnica-compleme",
+      "Artículo único. Aprobación de la Instrucción técnica co"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title3",
+      "art-3",
+      "Artículo 3. Puesta en servicio de los ascensores."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-4",
+      "Artículo 4. Obligaciones del o la titular."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-5",
+      "Artículo 5. Realización del mantenimiento."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-6",
+      "Artículo 6. Empresas conservadoras de ascensores. Decla"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-7",
+      "Artículo 7. Obligaciones de las empresas conservadoras "
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-8",
+      "Artículo 8. Conservador/a de ascensores."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title5",
+      "art-10",
+      "Artículo 10. Ejecución de las modificaciones."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
     ]
   ],
   "italianos": [
@@ -2569,6 +2635,42 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title5",
       "art-29",
       "Artículo 29. Prórroga de la validez del certificado de "
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title3",
+      "art-7",
+      "Artículo 7. Anotación de la nueva periodicidad de inspe"
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title3",
+      "art-8",
+      "Artículo 8. Documentación a presentar en el Servicio Té"
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title3",
+      "art-9",
+      "Artículo 9. Actuación del Servicio Técnico de Vehículos"
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido del informe técnico del Servicio"
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title3",
+      "art-11",
+      "Artículo 11. Inspección técnica previa en la estación I"
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title4",
+      "art-15",
+      "Artículo 15. Reformas permitidas."
     ]
   ],
   "items": [

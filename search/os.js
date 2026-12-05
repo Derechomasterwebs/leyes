@@ -3617,6 +3617,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-19",
       "Artículo 19. Subsecretaría de Asuntos Exteriores, Unión"
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title5",
+      "art-18",
+      "Artículo 18. Número y placas de matrícula."
     ]
   ],
   "oscilaciones": [
@@ -3981,6 +3987,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-11",
       "Artículo 11. Personas Académicas Supernumerarias."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-19",
+      "Artículo 19. Definición y competencias de la Subdirecci"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-20",
+      "Artículo 20. Definición y competencias de la Subdirecci"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title6",
+      "art-23",
+      "Artículo 23. Composición y régimen electoral."
     ]
   ],
   "ostentada": [
@@ -5409,6 +5433,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-10",
       "Artículo 10. Derechos ante los tribunales y en sus rela"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-5",
+      "Artículo 5. Composición de las Juntas Arbitrales de Con"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title6",
+      "art-34",
+      "Artículo 34. Atribuciones de las personas que ostentan "
     ]
   ],
   "ostentando": [
@@ -5675,6 +5717,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-11",
       "Artículo 11. Elección de los cargos."
+    ],
+    [
+      "BOE-A-2024-19805",
+      "title1",
+      "art-1",
+      "Artículo 1. El Registro de Matrícula Consular."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title11",
+      "art-52",
+      "Artículo 52. Segregación."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title6",
+      "art-59",
+      "Artículo 59. Competencias del Comité Ejecutivo."
     ]
   ],
   "ostentaria": [

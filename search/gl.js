@@ -2674,5 +2674,13 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "art-133",
       "Artículo 133."
     ]
+  ],
+  "globalizacion": [
+    [
+      "BOE-A-2024-10238",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Trabajo."
+    ]
   ]
 };

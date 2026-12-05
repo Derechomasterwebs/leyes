@@ -2477,6 +2477,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-75",
+      "Artículo 75. Disposición de la acción procesal."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-76",
+      "Artículo 76. Conciliaciones judiciales y administrativa"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "identicas": [
@@ -3771,6 +3789,42 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Elaboración y aprobación del Inventario Nac"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title6",
+      "art-21",
+      "Artículo 21. Plan de gestión del riesgo del agua regene"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title6",
+      "art-22",
+      "Artículo 22. Contenido del Plan de gestión del riesgo d"
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-4",
+      "Artículo 4. Código distintivo del marcado de los huevos"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-32",
+      "Artículo 32. Presentación de solicitudes de arbitraje."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-16",
+      "Artículo 16. Gestión de las ofertas de empleo."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-19",
+      "Artículo 19. Identificación de las necesidades de las e"
     ]
   ],
   "identificados": [
@@ -5401,6 +5455,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-6",
       "Artículo 6. Plan de abonado."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-19",
+      "Artículo 19. Identificación de las necesidades de las e"
     ]
   ],
   "identificar": [
@@ -7163,6 +7223,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-25",
       "Artículo 25. Declaraciones de cumplimiento del diseño."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido del informe técnico del Servicio"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-20",
+      "Artículo 20. Entrega de los envíos certificados."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-23",
+      "Artículo 23. Gestión de seguridad por los operadores 5G"
     ]
   ],
   "identificadas": [
@@ -9485,6 +9563,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-6",
       "Artículo 6. Seguimiento y notificación adicional del se"
+    ],
+    [
+      "BOE-A-2024-20402",
+      "title3",
+      "art-8",
+      "Artículo 8. Estructura y contenido de las medidas plani"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-27",
+      "Artículo 27. Casilleros concentrados pluridomiciliarios"
     ]
   ],
   "idioma": [
@@ -10333,6 +10423,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-6",
       "Artículo 6. Derecho de información."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-49",
+      "Artículo 49. Oposición para el ingreso en el Cuerpo de "
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-12",
+      "Artículo 12. Certificados médicos de aptitud para el em"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-34",
+      "Artículo 34. Comunicaciones aeronáuticas."
     ]
   ],
   "identico": [
@@ -12439,6 +12547,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-6",
       "Artículo 6. Comunicaciones con la organización colegial"
+    ],
+    [
+      "BOE-A-2024-19805",
+      "title1",
+      "art-1",
+      "Artículo 1. El Registro de Matrícula Consular."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title5",
+      "art-29",
+      "Artículo 29. Requisitos del sitio web o aplicación móvi"
     ]
   ],
   "ideas": [
@@ -13229,6 +13349,36 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-22",
       "Artículo 22. Información resumida de cada jurisdicción."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-40",
+      "Artículo 40. Obligaciones del personal de las Inspeccio"
+    ],
+    [
+      "BOE-A-2024-19805",
+      "title1",
+      "art-2",
+      "Artículo 2. Carácter digital del Registro de Matrícula "
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title3",
+      "art-8",
+      "Artículo 8. Obligación de identificación de los operado"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-18",
+      "Artículo 18. Personas autorizadas para recibir los enví"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "idoneos": [
@@ -15313,6 +15463,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-3",
       "Artículo 3. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-37",
+      "Artículo 37. Prescripción y uso de medicamentos en el e"
     ]
   ],
   "idoneo": [
@@ -15931,6 +16093,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-5",
       "Artículo 5. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title3",
+      "art-30",
+      "Artículo 30. Instalaciones renovables marinas innovador"
     ]
   ],
   "idoneas": [
@@ -16979,6 +17147,42 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-6",
       "Artículo 6. Seguimiento y notificación adicional del se"
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-4",
+      "Artículo 4. Código distintivo del marcado de los huevos"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-43",
+      "Artículo 43. Procedimiento operativo para la coordinaci"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-19",
+      "Artículo 19. Dirección de entrega de los envíos postale"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-26",
+      "Artículo 26. Control, seguimiento y evaluación de la ca"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-6",
+      "Artículo 6. Empresas conservadoras de ascensores. Decla"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-35",
+      "Artículo 35. Contenido de la receta veterinaria."
     ]
   ],
   "identificable": [
@@ -17191,6 +17395,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-29",
       "Artículo 29. Prácticas agresivas por acoso."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "idiomas": [
@@ -17739,6 +17949,42 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-14",
       "Artículo 14. Características y descripción de salvocond"
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado de estuches y embalajes de huevo"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-34",
+      "Artículo 34. Comunicaciones aeronáuticas."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title2",
+      "art-9",
+      "Artículo 9. Trámites relacionados con la demanda de emp"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-42",
+      "Artículo 42. Expediente laboral personalizado único."
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
     ]
   ],
   "idea": [
@@ -17789,6 +18035,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title20",
       "art-334",
       "Artículo 334."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-30",
+      "Artículo 30. Asesoramiento para el autoempleo y el empr"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-31",
+      "Artículo 31. Fomento de la economía social."
     ]
   ],
   "identidades": [
@@ -18057,6 +18315,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-1",
       "Artículo 1. Naturaleza del pasaporte provisional y func"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title3",
+      "art-19",
+      "Artículo 19. Integración de la información."
     ]
   ],
   "identificador": [
@@ -18813,6 +19077,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-62",
       "Artículo 62. Cuantía del anticipo de las ayudas a perci"
+    ],
+    [
+      "BOE-A-2024-11373",
+      "title1",
+      "art-2",
+      "Artículo 2. Reducción del precio del billete para jóven"
+    ],
+    [
+      "BOE-A-2024-11373",
+      "title1",
+      "art-4",
+      "Artículo 4. Reducción del precio del billete para jóven"
     ]
   ],
   "idoneamente": [
@@ -19489,6 +19765,36 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-21",
       "Artículo 21. Información sobre la estructura del grupo "
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-44",
+      "Artículo 44. Funciones de la Jefatura."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title2",
+      "art-11",
+      "Artículo 11. Vigilancia continua y reevaluación periódi"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title5",
+      "art-18",
+      "Artículo 18. Análisis de riesgos por los operadores 5G."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-23",
+      "Artículo 23. Gestión de seguridad por los operadores 5G"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-24",
+      "Artículo 24. Gestión de seguridad por los suministrador"
     ]
   ],
   "identifica": [
@@ -19767,6 +20073,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-4",
+      "Artículo 4. Código distintivo del marcado de los huevos"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title5",
+      "art-46",
+      "Artículo 46. Cumplimiento del acuerdo de actividad."
     ]
   ],
   "identificandose": [
@@ -20049,6 +20367,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de funcionamiento de las Agrupacion"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-24",
+      "Artículo 24. Formación en el trabajo acorde a las neces"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-16",
+      "Artículo 16. Control de calidad."
     ]
   ],
   "ideales": [
@@ -20257,6 +20587,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-4",
+      "Artículo 4. Código distintivo del marcado de los huevos"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-19",
+      "Artículo 19. Dirección de entrega de los envíos postale"
     ]
   ],
   "identification": [
@@ -20861,6 +21203,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-1-bis",
       "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title2",
+      "art-7",
+      "Artículo 7. Tratamiento integral de la seguridad."
     ]
   ],
   "identificadoras": [

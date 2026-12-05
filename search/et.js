@@ -793,6 +793,36 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones específicas para las empresas "
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-42",
+      "Artículo 42. Principios de actuación de los Abogados de"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligaciones de las entidades promotoras de"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de la prestación de servicios ga"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-13",
+      "Artículo 13. Tutorización individual, asesoramiento con"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-14",
+      "Artículo 14. Itinerario o plan de actuación."
     ]
   ],
   "etiquetado": [
@@ -3235,6 +3265,36 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-17",
       "Artículo 17. Protección de datos."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado de estuches y embalajes de huevo"
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-8",
+      "Artículo 8. Etiquetado facultativo."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-7",
+      "Artículo 7. Autovacunas de uso veterinario."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-8",
+      "Artículo 8. Fórmulas magistrales y preparados oficinale"
     ]
   ],
   "etapas": [
@@ -5151,6 +5211,24 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-36",
       "Artículo 36. Código deontológico de actuación profesion"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title8",
+      "art-40",
+      "Artículo 40. De las faltas."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title3",
+      "art-18",
+      "Artículo 18. Obligaciones de las personas colegiadas en"
     ]
   ],
   "etnologico": [
@@ -5707,6 +5785,24 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title7",
       "art-24",
       "Artículo 24. Estudios intervencionistas del funcionamie"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-21",
+      "Artículo 21. Definición y competencias de la Subdirecci"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-42",
+      "Artículo 42. Principios de actuación de los Abogados de"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-5",
+      "Artículo 5. Deberes de las personas cooperantes."
     ]
   ],
   "etiquetas": [
@@ -6201,6 +6297,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-14",
       "Artículo 14. Características y descripción de salvocond"
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado de estuches y embalajes de huevo"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-14",
+      "Artículo 14. Franqueo y pago de los servicios postales."
     ]
   ],
   "etico": [
@@ -6671,6 +6779,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-51",
       "Artículo 51. Funciones."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-43",
+      "Artículo 43. Canal presencial o digital alternativo."
     ]
   ],
   "etnicas": [
@@ -6905,6 +7019,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2023-25761",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones y objetivos."
     ]
   ],
   "etias": [
@@ -7473,6 +7593,42 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-18",
       "Artículo 18. Investigación clínica."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines y funciones del Colegio."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title6",
+      "art-35",
+      "Artículo 35. Cese de miembros de la Junta Directiva."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-43",
+      "Artículo 43. Canal presencial o digital alternativo."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2023-16729",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-11",
+      "Artículo 11. Investigación clínica."
     ]
   ],
   "etiquetados": [
@@ -8571,6 +8727,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-33",
+      "Artículo 33. Prescripción y uso de medicamentos antimic"
     ]
   ],
   "etileno": [
@@ -8655,6 +8817,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-132",
       "Artículo 132."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-33",
+      "Artículo 33. Prescripción y uso de medicamentos antimic"
     ]
   ],
   "etilometros": [
@@ -8807,6 +8975,20 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-57",
       "Artículo 57. Expediente de aptitud psicofísica."
+    ]
+  ],
+  "etimues": [
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-10",
+      "Artículo 10. Registro de Etiquetado Multiespecie (ETIMU"
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-13",
+      "Artículo 13. Deber de información."
     ]
   ]
 };

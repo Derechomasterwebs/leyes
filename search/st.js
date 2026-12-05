@@ -61,6 +61,30 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title6",
       "art-29",
       "Artículo 29. Exenciones ATFM"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title4",
+      "art-20",
+      "Artículo 20. Requisitos de formación de pilotos a dista"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title4",
+      "art-21",
+      "Artículo 21. Entidades facultadas para la formación en "
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title7",
+      "art-60",
+      "Artículo 60. Competencias en la aplicación del Reglamen"
     ]
   ],
   "stability": [
@@ -631,6 +655,12 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-9",
+      "Artículo 9. Expedición de certificados médicos."
     ]
   ],
   "stop": [
@@ -685,6 +715,12 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title5",
       "art-19",
       "Artículo 19. La Dirección de Programas e Industria."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title7",
+      "art-37",
+      "Artículo 37. I+D+i en ciberseguridad 5G."
     ]
   ],
   "station": [
@@ -701,6 +737,12 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title2",
       "art-2",
       "Artículo 2. Objetivos y funciones."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title7",
+      "art-60",
+      "Artículo 60. Competencias en la aplicación del Reglamen"
     ]
   ],
   "state": [

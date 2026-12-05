@@ -141,6 +141,18 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title3",
       "art-18",
       "Artículo 18. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-23",
+      "Artículo 23. Gestión de seguridad por los operadores 5G"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-24",
+      "Artículo 24. Gestión de seguridad por los suministrador"
     ]
   ],
   "scr": [
@@ -459,6 +471,12 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title3",
       "art-9",
       "Artículo 9. Uso de machos reproductores inscritos en li"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-7",
+      "Artículo 7. Autovacunas de uso veterinario."
     ]
   ],
   "scoreboard": [
@@ -493,6 +511,12 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, adscripción, fines, régimen jurídic"
     ]
   ],
   "scop": [
@@ -541,6 +565,28 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title1",
       "art-4",
       "Artículo 4. Centro Nacional de Referencia de bienestar "
+    ]
+  ],
+  "scenarios": [
+    [
+      "BOE-A-2024-11377",
+      "title7",
+      "art-60",
+      "Artículo 60. Competencias en la aplicación del Reglamen"
+    ]
+  ],
+  "scas": [
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-23",
+      "Artículo 23. Gestión de seguridad por los operadores 5G"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-24",
+      "Artículo 24. Gestión de seguridad por los suministrador"
     ]
   ]
 };

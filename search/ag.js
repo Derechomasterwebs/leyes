@@ -3165,6 +3165,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-4862",
+      "title1",
+      "art-3",
+      "Artículo 3. Tramitación con carácter prioritario."
     ]
   ],
   "agente": [
@@ -9557,6 +9563,42 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-11",
       "Artículo 11. Obligaciones específicas para las administ"
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-15",
+      "Artículo 15. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2024-8477",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, adscripción, fines, régimen jurídic"
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición del Órgano de coordinación del "
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Órgano de coordinación del Si"
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-4",
+      "Artículo 4. Funcionamiento del Órgano de coordinación d"
     ]
   ],
   "agropecuaria": [
@@ -10065,6 +10107,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-26",
       "Artículo 26. Información sobre el cálculo del tipo impo"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title10",
+      "art-43",
+      "Artículo 43. Inspecciones y medidas cautelares."
     ]
   ],
   "agroalimentario": [
@@ -10325,6 +10373,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-17",
       "Artículo 17. Planificación de la política de prevención"
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, adscripción, fines, régimen jurídic"
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición del Órgano de coordinación del "
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Órgano de coordinación del Si"
     ]
   ],
   "agrario": [
@@ -12653,6 +12719,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-70",
       "Artículo 70. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición del Órgano de coordinación del "
     ]
   ],
   "agricola": [
@@ -13635,6 +13707,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-8",
       "Artículo 8. Las vocalías."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title2",
+      "art-2",
+      "Artículo 2. Colegios de Protésicos Dentales."
     ]
   ],
   "agilidad": [
@@ -13961,6 +14039,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Actuación y relaciones entre Administracion"
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title3",
+      "art-13",
+      "Artículo 13. Centros de sanidad marítima."
     ]
   ],
   "agrupen": [
@@ -15577,6 +15661,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title14",
       "art-317",
       "Artículo 317."
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title3",
+      "art-19",
+      "Artículo 19. Normas específicas para la determinación d"
     ]
   ],
   "agrupacion": [
@@ -17703,6 +17793,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-17",
       "Artículo 17. Planificación de la política de prevención"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-31",
+      "Artículo 31. Entrega de envíos postales en entornos esp"
     ]
   ],
   "agregada": [
@@ -18395,6 +18491,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-29",
       "Artículo 29. Información sobre el cálculo del impuesto "
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-75",
+      "Artículo 75. Disposición de la acción procesal."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title6",
+      "art-27",
+      "Artículo 27. Competencias."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title7",
+      "art-38",
+      "Artículo 38. Presupuestos del Colegio y Memoria Anual."
+    ],
+    [
+      "BOE-A-2024-8716",
+      "title2",
+      "art-4",
+      "Artículo 4. Audiencia significativa."
     ]
   ],
   "agrupando": [
@@ -19387,6 +19507,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-9",
       "Artículo 9. Instrucción, resolución, justificación, con"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-31",
+      "Artículo 31. Entrega de envíos postales en entornos esp"
     ]
   ],
   "agiles": [
@@ -19699,6 +19825,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2024-4862",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "agrupa": [
@@ -21361,6 +21493,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Elaboración y aprobación del Inventario Nac"
+    ],
+    [
+      "BOE-A-2024-8716",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-26",
+      "Artículo 26. Control, seguimiento y evaluación de la ca"
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title4",
+      "art-9",
+      "Artículo 9. Cálculo de la renta familiar."
     ]
   ],
   "agropecuarios": [
@@ -23733,6 +23883,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligaciones de las entidades promotoras de"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title3",
+      "art-15",
+      "Artículo 15. Exención del requisito de identificación a"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-44",
+      "Artículo 44. Excepciones en las zonas geográficas de UA"
     ]
   ],
   "agotaren": [
@@ -24385,6 +24553,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-5",
       "Artículo 5. Protocolos de Seguridad, Prevención y Contr"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title3",
+      "art-5",
+      "Artículo 5. Condiciones generales de la producción y su"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title7",
+      "art-26",
+      "Artículo 26. Planes de fomento de reutilización del agu"
     ]
   ],
   "agregar": [
@@ -25037,6 +25217,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-3",
       "Artículo 3. El Catálogo Nacional de Infraestructuras Es"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-25",
+      "Artículo 25. Inscripción de centros y entidades de form"
     ]
   ],
   "agotamiento": [
@@ -25537,6 +25723,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-34-bis",
       "Art. 34 bis. Compensaciones parciales de las prestacion"
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title3",
+      "art-19",
+      "Artículo 19. Normas específicas para la determinación d"
     ]
   ],
   "agrarios": [
@@ -26737,6 +26929,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "articulo-veinticinco-grupos-de-clasificacion",
       "Artículo veinticinco. Grupos de clasificación."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido de la Cartera Común de Servicios"
     ]
   ],
   "agilizara": [
@@ -27137,6 +27335,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-7",
       "Art. 7. Requisitos de acceso al subsidio."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-41",
+      "Artículo 41. Instrumentos garantizados en la prestación"
     ]
   ],
   "agricultora": [
@@ -28415,6 +28619,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-259-quinquies",
       "Artículo 259 quinquies. Plan integral de gestión del si"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title7",
+      "art-26",
+      "Artículo 26. Planes de fomento de reutilización del agu"
     ]
   ],
   "agilizarlos": [
@@ -28987,6 +29197,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-11",
       "Artículo 11. Dirección General de Coordinación del Merc"
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición del Órgano de coordinación del "
     ]
   ],
   "agrifish": [
@@ -29283,6 +29499,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Real Decreto 897/2017, de "
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-23",
+      "Artículo 23. Adjudicación de la capacidad de acceso."
+    ],
+    [
+      "BOE-A-2024-10238",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Trabajo."
     ]
   ],
   "agrupara": [
@@ -29353,6 +29581,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-8",
       "Artículo 8. Creación de títulos multiviaje y bonificaci"
+    ],
+    [
+      "BOE-A-2024-19805",
+      "title1",
+      "art-4",
+      "Artículo 4. Solicitud de inscripción como residente."
     ]
   ],
   "agresoras": [
@@ -30149,6 +30383,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-119",
       "Artículo 119. Resolución."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-8",
+      "Artículo 8. Resultado de los reconocimientos médicos de"
     ]
   ],
   "aglomerado": [
@@ -31221,6 +31461,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición del Órgano de coordinación del "
     ]
   ],
   "agrofisicas": [
@@ -31395,6 +31641,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General de Desarrollo Rural, Inno"
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Órgano de coordinación del Si"
     ]
   ],
   "agravase": [
@@ -31627,6 +31879,22 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-12",
       "Artículo 12. Programa de control de calidad de las etap"
+    ]
+  ],
+  "agronomo": [
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición del Órgano de coordinación del "
+    ]
+  ],
+  "agronomos": [
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición del Órgano de coordinación del "
     ]
   ]
 };

@@ -181,6 +181,36 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title1",
       "art-8",
       "Artículo 8. Las vocalías."
+    ],
+    [
+      "BOE-A-2024-20402",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-20402",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-20402",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento de negociación de las medidas"
+    ],
+    [
+      "BOE-A-2024-20402",
+      "title3",
+      "art-8",
+      "Artículo 8. Estructura y contenido de las medidas plani"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-5",
+      "Artículo 5. Deberes de las personas cooperantes."
     ]
   ],
   "lgtbifobia": [

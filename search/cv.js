@@ -24,5 +24,13 @@ window.BOE_SEARCH_SHARDS["cv"] = {
       "art-24",
       "Artículo 24. Enseñanza virtual."
     ]
+  ],
+  "cvmp": [
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-6",
+      "Artículo 6. Restricciones al uso de antimicrobianos."
+    ]
   ]
 };

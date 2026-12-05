@@ -4189,6 +4189,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-41",
       "Artículo 41."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title3",
+      "art-3",
+      "Artículo 3. Puesta en servicio de los ascensores."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-24",
+      "Artículo 24. Farmacéutico responsable."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-33",
+      "Artículo 33. Prescripción y uso de medicamentos antimic"
     ]
   ],
   "guardadoras": [
@@ -4859,6 +4877,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-105",
       "Artículo 105. Recaudación en vía de apremio de las deud"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
     ]
   ],
   "guardar": [
@@ -6519,6 +6543,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-16",
       "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos de las personas cooperantes."
     ]
   ],
   "gubernativas": [
@@ -7093,6 +7123,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-6",
       "Artículo 6. Tramitación y requisitos."
+    ],
+    [
+      "BOE-A-2024-6217",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de personal."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-9",
+      "Artículo 9. Exposiciones accidentales y no intencionada"
     ]
   ],
   "guie": [
@@ -7769,6 +7811,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-24",
       "Artículo 24. Información a los consumidores, usuarios, "
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-13",
+      "Artículo 13. Seguro colectivo."
     ]
   ],
   "guerra": [
@@ -10663,6 +10711,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-26",
       "Artículo 26. Principios de buen gobierno."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-15",
+      "Artículo 15. Abstención y recusación de los órganos arb"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title7",
+      "art-54",
+      "Artículo 54. Procedimiento de concesión."
     ]
   ],
   "guiara": [
@@ -11295,6 +11355,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title21",
       "art-221",
       "Artículo 221."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
     ]
   ],
   "guarismos": [
@@ -11431,6 +11497,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-4",
       "Artículo 4. Modelo de contenedores y armarios."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title8",
+      "art-43",
+      "Artículo 43. Resolución de los expedientes disciplinari"
     ]
   ],
   "guardadas": [
@@ -13171,6 +13243,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2023-16873",
+      "title1",
+      "articulo-unico-aprobacion-de-la-revision-y-actualizacion-de-",
+      "Artículo único. Aprobación de la revisión y actualizaci"
     ]
   ],
   "guardarlos": [
@@ -13351,6 +13429,14 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación de los perros de asistencia."
+    ]
+  ],
+  "guardabarros": [
+    [
+      "BOE-A-2024-18614",
+      "title5",
+      "art-18",
+      "Artículo 18. Número y placas de matrícula."
     ]
   ]
 };

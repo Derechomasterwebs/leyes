@@ -2715,6 +2715,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-52",
       "Artículo 52. Seguimiento de las declaraciones de impact"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title3",
+      "art-19",
+      "Artículo 19. Integración de la información."
     ]
   ],
   "duplo": [
@@ -3661,6 +3667,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-56",
       "Artículo 56. Denegación de la solicitud de colegiación."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-2",
+      "Artículo 2. Competencias de la Abogacía General del Est"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-62",
+      "Artículo 62. Consultas a la Dirección General de lo Con"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-15",
+      "Artículo 15. Abstención y recusación de los órganos arb"
     ]
   ],
   "durara": [
@@ -5205,6 +5229,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-3",
       "Artículo 3. Contenido del derecho de defensa."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title5",
+      "art-28",
+      "Artículo 28. Condiciones de venta a distancia de medica"
     ]
   ],
   "duren": [
@@ -6357,6 +6387,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-24",
       "Artículo 24. Evaluación y calificación."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title3",
+      "art-12",
+      "Artículo 12. Documentación a presentar en la Jefatura d"
     ]
   ],
   "duplicado": [
@@ -7007,6 +7043,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-9",
       "Artículo 9. Expedición de duplicados."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-24",
+      "Artículo 24. Objetos prohibidos para circular como enví"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title5",
+      "art-44",
+      "Artículo 44. Actas de Inspección."
     ]
   ],
   "duodecimo": [
@@ -7663,6 +7711,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title29",
       "art-1454",
       "Artículo 1454."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-23",
+      "Artículo 23. Objeto y finalidad."
     ]
   ],
   "duplicada": [
@@ -8641,6 +8695,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-38",
+      "Artículo 38. Gases medicinales."
     ]
   ],
   "duplicaran": [

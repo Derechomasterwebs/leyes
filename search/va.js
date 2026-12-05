@@ -11745,6 +11745,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-13",
       "Artículo 13. Programa de control de calidad del equipam"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title4",
+      "art-15",
+      "Artículo 15. Declaración de suministradores 5G de alto "
     ]
   ],
   "validados": [
@@ -11945,6 +11951,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-10",
       "Artículo 10. Proyectos de construcción e implantación."
+    ],
+    [
+      "BOE-A-2024-11373",
+      "title1",
+      "art-4",
+      "Artículo 4. Reducción del precio del billete para jóven"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title3",
+      "art-17",
+      "Artículo 17. Manual de procedimientos del sistema."
     ]
   ],
   "vayan": [
@@ -13533,6 +13551,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-10",
       "Artículo 10. Proyectos de construcción e implantación."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title3",
+      "art-8",
+      "Artículo 8. Resolución del procedimiento de autorizació"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-46",
+      "Artículo 46. Establecimiento de zonas geográficas de UA"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title6",
+      "art-49",
+      "Artículo 49. Evaluación y actualización de los servicio"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-7",
+      "Artículo 7. Autovacunas de uso veterinario."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-6",
+      "Artículo 6. Administración de radiofármacos."
     ]
   ],
   "validada": [
@@ -13733,6 +13781,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-13",
       "Artículo 13. Periodo de mantenimiento de las inversione"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title3",
+      "art-7",
+      "Artículo 7. Instrucción del procedimiento de autorizaci"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-42",
+      "Artículo 42. Expediente laboral personalizado único."
     ]
   ],
   "valorada": [
@@ -18277,6 +18337,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-17",
       "Artículo 17. Contenido."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-5",
+      "Artículo 5. Tipos de reconocimientos médicos de aptitud"
     ]
   ],
   "variables": [
@@ -20725,6 +20791,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-15",
       "Art. 15. Compatibilidades e incompatibilidades."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-10",
+      "Artículo 10. Acuerdo complementario de destino a un paí"
     ]
   ],
   "vacantes": [
@@ -22073,6 +22145,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-5",
       "Artículo 5. Facultades."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-36",
+      "Artículo 36. Comprobación de existencia de convenio arb"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-37",
+      "Artículo 37. Inicio del procedimiento arbitral."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title2",
+      "art-9",
+      "Artículo 9. Trámites relacionados con la demanda de emp"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title6",
+      "art-72",
+      "Artículo 72. Actuaciones previas."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title6",
+      "art-75",
+      "Artículo 75. Desarrollo."
     ]
   ],
   "valoraciones": [
@@ -24275,6 +24377,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-3",
       "Artículo 3. Suministro de datos por comunidades autónom"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-82",
+      "Artículo 82. Reglas generales."
+    ],
+    [
+      "BOE-A-2023-16729",
+      "title3",
+      "art-13",
+      "Artículo 13. Facultades."
     ]
   ],
   "valorando": [
@@ -24811,6 +24925,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-11",
       "Artículo 11. Pruebas de aceptación del equipamiento, es"
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vagones": [
@@ -26323,6 +26443,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-10",
       "Artículo 10. Proyectos de construcción e implantación."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title2",
+      "art-9",
+      "Artículo 9. Comité de Gestión de la Red Estatal de Vigi"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title4",
+      "art-25",
+      "Artículo 25. Funciones de los LNR."
     ]
   ],
   "valorado": [
@@ -28039,6 +28177,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-16",
       "Artículo 16. Garantía de confidencialidad de las comuni"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-15",
+      "Artículo 15. Abstención y recusación de los órganos arb"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-41",
+      "Artículo 41. Audiencia."
     ]
   ],
   "varien": [
@@ -28143,6 +28293,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title7",
+      "art-36",
+      "Artículo 36. Modificación de los estatutos."
     ]
   ],
   "validas": [
@@ -28679,6 +28835,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-24",
       "Artículo 24. Solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title6",
+      "art-23",
+      "Artículo 23. Composición y régimen electoral."
     ]
   ],
   "variantes": [
@@ -28933,6 +29095,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title4",
+      "art-15",
+      "Artículo 15. Reformas permitidas."
     ]
   ],
   "variaran": [
@@ -29719,6 +29887,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-14",
       "Artículo 14. Obligaciones adicionales de los sistemas c"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-31",
+      "Artículo 31. Entrega de envíos postales en entornos esp"
     ]
   ],
   "valorizacion": [
@@ -30225,6 +30399,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones generales para todos los agent"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title9",
+      "art-42",
+      "Artículo 42. Gestión de los residuos de medicamentos ve"
     ]
   ],
   "vaciados": [
@@ -32089,6 +32269,42 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-23",
       "Artículo 23. Duración de los mandatos, reelección limit"
+    ],
+    [
+      "BOE-A-2024-12864",
+      "title1",
+      "art-11",
+      "Artículo 11. Funciones y composición del Comité Científ"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-30",
+      "Artículo 30. Funciones de las vicepresidencias."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-33",
+      "Artículo 33. Funciones de la Intervención de Cuentas."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title4",
+      "art-19",
+      "Artículo 19. La Secretaría del Patronato, de la Comisió"
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title4",
+      "art-22",
+      "Artículo 22. Dirección Gerencia de la Fundación."
+    ],
+    [
+      "BOE-A-2023-16729",
+      "title2",
+      "art-9",
+      "Artículo 9. Comisión Evaluadora del Distintivo de Igual"
     ]
   ],
   "valora": [
@@ -32347,6 +32563,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-16",
       "Artículo 16. Personal docente colaborador."
+    ],
+    [
+      "BOE-A-2024-10236",
+      "title1",
+      "art-5",
+      "Artículo 5. Excepciones relativas a la producción y uso"
     ]
   ],
   "variabilidad": [
@@ -32737,6 +32959,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-35",
       "Artículo 35. Campana húmeda."
+    ],
+    [
+      "BOE-A-2023-20995",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-82-2015-de-13",
+      "Artículo segundo. Modificación del Real Decreto 82/2015"
     ]
   ],
   "varie": [
@@ -34491,6 +34719,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-10",
       "Artículo 10. Pruebas genéticas."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido del informe técnico del Servicio"
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title4",
+      "art-16",
+      "Artículo 16. Piezas de imposible o difícil obtención."
     ]
   ],
   "vaselina": [
@@ -34945,6 +35185,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-3",
+      "Artículo 3. Marcado de los huevos."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-39",
+      "Artículo 39. Zonas geográficas de UAS generales por raz"
     ]
   ],
   "valorizar": [
@@ -35201,6 +35453,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-9",
       "Artículo 9. Defectos."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-39",
+      "Artículo 39. Notificación electrónica de prescripciones"
     ]
   ],
   "varian": [
@@ -36225,6 +36483,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "varietales": [
@@ -36587,6 +36851,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-noveno-tasas-del-ministerio-de-sanidad-y-consumo-y-",
       "Artículo noveno. Tasas del Ministerio de Sanidad y Cons"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-7",
+      "Artículo 7. Autovacunas de uso veterinario."
     ]
   ],
   "variados": [
@@ -36741,6 +37011,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title10",
       "articulo-setenta-y-seis",
       "Artículo setenta y seis"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos de las personas cooperantes."
     ]
   ],
   "vacancias": [
@@ -37219,6 +37495,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos de las personas cooperantes."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-10",
+      "Artículo 10. Acuerdo complementario de destino a un paí"
     ]
   ],
   "varsovia": [
@@ -37629,6 +37917,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-15",
       "Artículo 15. Regularización de la capacidad de los buqu"
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Órgano de coordinación del Si"
     ]
   ],
   "valladolid": [
@@ -39567,6 +39861,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-34",
       "Artículo 34. Tramitación de las modificaciones de insta"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title5",
+      "art-9",
+      "Artículo 9. Concepto de modificación."
     ]
   ],
   "varar": [

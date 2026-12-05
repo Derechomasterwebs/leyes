@@ -199,6 +199,12 @@ window.BOE_SEARCH_SHARDS["mw"] = {
       "title6",
       "art-72",
       "Artículo 72. Impuesto Especial sobre la Electricidad."
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-14",
+      "Artículo 14. Características del procedimiento de concu"
     ]
   ],
   "mw2": [

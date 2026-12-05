@@ -6563,6 +6563,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-24",
+      "Artículo 24. Formación en el trabajo acorde a las neces"
     ]
   ],
   "elaboracion": [
@@ -19015,6 +19021,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-35",
       "Artículo 35. Ejecución del mantenimiento de la aeronave"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-13",
+      "Artículo 13. Información al paciente."
     ]
   ],
   "elaborada": [
@@ -19641,6 +19653,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-35",
       "Artículo 35. Ejecución del mantenimiento de la aeronave"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title4",
+      "art-15",
+      "Artículo 15. Resolución de concesión del uso de aguas r"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-27",
+      "Artículo 27. El Consejo Territorial de Dirección."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title4",
+      "art-27",
+      "Artículo 27. Base de datos de empresarios adheridos al "
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title11",
+      "art-51",
+      "Artículo 51. Modificación de los Estatutos."
     ]
   ],
   "electronicas": [
@@ -24633,6 +24669,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-8",
       "Artículo 8. Elaboración de fórmulas magistrales tipific"
+    ],
+    [
+      "BOE-A-2024-10236",
+      "title1",
+      "art-4",
+      "Artículo 4. Excepciones relativas a la producción de pi"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "elegir": [
@@ -31391,6 +31439,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-26",
       "Artículo 26. Derechos académicos del alumnado."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-44",
+      "Artículo 44. Proceso electoral."
     ]
   ],
   "elige": [
@@ -31959,6 +32013,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-12",
       "Artículo 12. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-35",
+      "Artículo 35. Duración."
     ]
   ],
   "electronicamente": [
@@ -33109,6 +33169,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-37",
       "Artículo 37. Formalización del contrato."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-12",
+      "Artículo 12. Órganos arbitrales unipersonales."
     ]
   ],
   "eluda": [
@@ -33205,6 +33271,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-noveno-modificacion-de-la-instruccion-tecnica-compl",
       "Artículo noveno. Modificación de la Instrucción Técnica"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "elabora": [
@@ -33441,6 +33513,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "elevada": [
@@ -34193,6 +34271,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-5",
       "Artículo 5. Dotaciones del Fondo de Reserva de la Segur"
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title4",
+      "art-27",
+      "Artículo 27. Acuerdo para las dotaciones del Fondo RED "
     ]
   ],
   "elegira": [
@@ -36239,6 +36323,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-5",
       "Artículo 5. Resultado de las visitas zoosanitarias."
+    ],
+    [
+      "BOE-A-2024-22933",
+      "title1",
+      "art-10",
+      "Artículo 10. Funciones del Pleno del Patronato."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title2",
+      "art-1",
+      "Artículo 1. Características de la profesión de protésic"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-7",
+      "Artículo 7. Autovacunas de uso veterinario."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-9",
+      "Artículo 9. Exposiciones accidentales y no intencionada"
     ]
   ],
   "eleven": [
@@ -36385,6 +36493,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-46",
       "Artículo 46. Limitación del señalamiento inicial de pen"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-9",
+      "Artículo 9. Subdirección General de Coordinación y Apoy"
     ]
   ],
   "elegible": [
@@ -36693,6 +36807,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-32",
       "Artículo 32. Delegados y delegadas de clase."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-13",
+      "Artículo 13. Seguro colectivo."
     ]
   ],
   "elevaran": [
@@ -37145,6 +37265,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-8",
       "Artículo 8. Del requerimiento de inhibición al Fiscal d"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title3",
+      "art-16",
+      "Artículo 16. Comité Técnico del sistema de vigilancia."
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-4",
+      "Artículo 4. Funcionamiento del Órgano de coordinación d"
     ]
   ],
   "elevado": [
@@ -38345,6 +38477,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-59",
       "Artículo 59. Patrimonio propio no comprometido."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title6",
+      "art-23",
+      "Artículo 23. Composición y régimen electoral."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-37",
+      "Artículo 37. Sustitución."
     ]
   ],
   "electivos": [
@@ -41299,6 +41443,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-18",
       "Artículo 18. Las Secciones."
+    ],
+    [
+      "BOE-A-2023-25761",
+      "title1",
+      "art-9",
+      "Artículo 9. Estructura orgánica y funcionamiento."
     ]
   ],
   "elevados": [
@@ -41715,6 +41865,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-6",
       "Artículo 6. Seguimiento y notificación adicional del se"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title2",
+      "art-10",
+      "Artículo 10. Informes de la Red."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "elevando": [
@@ -41953,6 +42115,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-18",
       "Artículo 18. Baja de personas Académicas de Número o El"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-44",
+      "Artículo 44. Proceso electoral."
     ]
   ],
   "electo": [
@@ -42117,6 +42285,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-27",
       "Artículo 27. Deberes académicos del alumnado."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title3",
+      "art-6",
+      "Artículo 6. Secretario o Secretaria y Secretario o Secr"
     ]
   ],
   "eliminatorias": [
@@ -44509,6 +44683,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-13",
       "Artículo 13. Terminales de pasajeros."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-17",
+      "Artículo 17. Información y asesoramiento sobre la contr"
     ]
   ],
   "elegibilidad": [
@@ -44835,6 +45015,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-7",
       "Artículo 7. Elegibilidad."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-37",
+      "Artículo 37. Sustitución."
     ]
   ],
   "elusion": [
@@ -45241,6 +45427,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-6",
       "Artículo 6. Seguimiento y notificación adicional del se"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-6",
+      "Artículo 6. Definición y competencias de la Dirección G"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-12",
+      "Artículo 12. Definición y competencias de la Dirección "
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-20",
+      "Artículo 20. Definición y competencias de la Subdirecci"
     ]
   ],
   "eliminarse": [
@@ -45441,6 +45645,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. Oferta de productos ortoprotésicos del Sist"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-7",
+      "Artículo 7. Autovacunas de uso veterinario."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-35",
+      "Artículo 35. Contenido de la receta veterinaria."
     ]
   ],
   "electroliticos": [
@@ -45869,6 +46085,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-14",
       "Artículo 14. La Dirección."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-24",
+      "Artículo 24. Abogados o Abogadas del Estado coordinador"
     ]
   ],
   "electrificado": [
@@ -46025,6 +46247,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-6",
       "Artículo 6. Tratamiento de créditos fiscales."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-23",
+      "Artículo 23. Exigencias de funcionamiento."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title5",
+      "art-28",
+      "Artículo 28. Condiciones de venta a distancia de medica"
     ]
   ],
   "eliminado": [
@@ -46819,6 +47053,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-10",
+      "Artículo 10. Subdirección General de Informes."
     ]
   ],
   "electromagneticas": [
@@ -46997,6 +47237,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-27",
       "Artículo 27. Fomento de la integración y potenciación d"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-7",
+      "Artículo 7. Autovacunas de uso veterinario."
     ]
   ],
   "elprimer": [
@@ -48137,6 +48389,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-25",
       "Artículo 25. Moción de censura."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-43",
+      "Artículo 43. Censo electoral."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-44",
+      "Artículo 44. Proceso electoral."
     ]
   ],
   "elisa": [
@@ -48259,6 +48523,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones relativas a las diferentes cat"
+    ],
+    [
+      "BOE-A-2023-18806",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-del-dominio-pub",
+      "Artículo primero. Modificación del Reglamento del Domin"
     ]
   ],
   "eligio": [
@@ -48313,6 +48583,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title9",
       "art-203",
       "Artículo 203. Condición de responsable o encargado del "
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title8",
+      "art-40",
+      "Artículo 40. Uso prudente de medicamentos."
     ]
   ],
   "eludirlo": [
@@ -48595,6 +48871,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-13",
       "Artículo 13. Propietarios."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title3",
+      "art-3",
+      "Artículo 3. Puesta en servicio de los ascensores."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-5",
+      "Artículo 5. Realización del mantenimiento."
     ]
   ],
   "eligiendose": [
@@ -49015,6 +49309,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-12",
       "Artículo 12. Tramitación de Reglamentos."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-7",
+      "Artículo 7. Autovacunas de uso veterinario."
     ]
   ],
   "eludido": [
@@ -49105,6 +49405,22 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-5",
       "Artículo 5. Identificación, seguimiento y notificación "
+    ]
+  ],
+  "eliminarlo": [
+    [
+      "BOE-A-2024-21701",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "eliminatoria": [
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-49",
+      "Artículo 49. Oposición para el ingreso en el Cuerpo de "
     ]
   ]
 };

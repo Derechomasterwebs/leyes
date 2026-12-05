@@ -211,6 +211,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-29",
       "Artículo 29. Limitaciones del buceo profesional en técn"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title5",
+      "art-9",
+      "Artículo 9. Concepto de modificación."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-22",
+      "Artículo 22. Requisitos de instalaciones."
     ]
   ],
   "ilicitas": [
@@ -399,6 +411,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-38",
       "Artículo 38. Acciones frente a códigos de conducta."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-25",
+      "Artículo 25. Casilleros domiciliarios."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-27",
+      "Artículo 27. Casilleros concentrados pluridomiciliarios"
     ]
   ],
   "ilegal": [
@@ -1079,6 +1103,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-3",
       "Artículo 3. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title3",
+      "art-16",
+      "Artículo 16. Deberes con el Colegio."
     ]
   ],
   "ilegibilidad": [
@@ -1557,6 +1587,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-33",
       "Artículo 33. Legitimación activa."
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title3",
+      "art-27",
+      "Artículo 27. Patentes, marcas, propiedad industrial, in"
     ]
   ],
   "ilicito": [
@@ -2063,6 +2099,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-23",
       "Artículo 23. Infracciones permanentes."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title3",
+      "art-13",
+      "Artículo 13. Director técnico y personal adicional."
     ]
   ],
   "ilegalidad": [
@@ -2245,6 +2287,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-126",
       "Artículo 126."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title4",
+      "art-19",
+      "Artículo 19. La Secretaría del Patronato, de la Comisió"
     ]
   ],
   "ilimitada": [
@@ -4479,6 +4527,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-8",
       "Artículo 8. Cálculo de la Tasa Anual Equivalente (TAE)."
+    ],
+    [
+      "BOE-A-2024-12864",
+      "title1",
+      "art-11",
+      "Artículo 11. Funciones y composición del Comité Científ"
     ]
   ],
   "ilustrativa": [
@@ -5015,6 +5069,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title26",
       "art-1169",
       "Artículo 1169."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-79",
+      "Artículo 79. Ejecución de sentencias."
     ]
   ],
   "ilustraciones": [
@@ -5121,6 +5181,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-25",
       "Artículo 25. Derechos de las personas Académicas Corres"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-29",
+      "Artículo 29. Funciones de la Presidencia."
     ]
   ],
   "ilusoria": [
@@ -5177,6 +5243,14 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-7",
       "Artículo 7. Contenido y forma de las reivindicaciones."
+    ]
+  ],
+  "iluminado": [
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-25",
+      "Artículo 25. Casilleros domiciliarios."
     ]
   ]
 };

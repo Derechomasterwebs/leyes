@@ -8241,6 +8241,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title7",
       "art-109",
       "Artículo 109. Participación de las provincias, Comunida"
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title5",
+      "art-18",
+      "Artículo 18. Número y placas de matrícula."
     ]
   ],
   "utilizan": [
@@ -8861,6 +8867,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-6",
       "Artículo 6. Fecha de aplicación para fines estadísticos"
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Órgano de coordinación del Si"
     ]
   ],
   "utilicen": [
@@ -11715,6 +11727,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-10",
+      "Artículo 10. Registro de Etiquetado Multiespecie (ETIMU"
     ]
   ],
   "utilizadas": [
@@ -15101,6 +15119,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-153",
       "Artículo 153. Infracciones leves."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-5",
+      "Artículo 5. Excepciones al marcado obligatorio de los h"
     ]
   ],
   "utiliza": [
@@ -15637,6 +15661,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title4",
+      "art-23",
+      "Artículo 23. Formalización del convenio arbitral."
     ]
   ],
   "utilizandolas": [

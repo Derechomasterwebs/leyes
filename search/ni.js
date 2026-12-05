@@ -6145,6 +6145,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title8",
       "art-83",
       "Artículo 83. Relaciones de la Hacienda de la Comunidad "
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title7",
+      "art-13",
+      "Artículo 13. Accidentes e incidentes."
     ]
   ],
   "niquel": [
@@ -6647,6 +6653,36 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-8",
       "Artículo 8. Actos sujetos a inscripción de la Sección c"
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title5",
+      "art-32",
+      "Artículo 32. Obligaciones de información en materia de "
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-32",
+      "Artículo 32. Presentación de solicitudes de arbitraje."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos para solicitar los reconocimient"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-11",
+      "Artículo 11. Transporte de medicamentos."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-37",
+      "Artículo 37. Prescripción y uso de medicamentos en el e"
     ]
   ],
   "nie": [
@@ -6841,6 +6877,30 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title6",
       "art-76",
       "Artículo 76. Procedimiento de autorización."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos para solicitar los reconocimient"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title2",
+      "art-7",
+      "Artículo 7. Adquisición y mantenimiento de la condición"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title2",
+      "art-9",
+      "Artículo 9. Trámites relacionados con la demanda de emp"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-42",
+      "Artículo 42. Expediente laboral personalizado único."
     ]
   ],
   "nietos": [

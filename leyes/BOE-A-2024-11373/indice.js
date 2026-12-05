@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2024-11373 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2024-11373"] = {
+  "idBoe": "BOE-A-2024-11373",
+  "titulo": "Real Decreto-ley 3/2024, de 4 de junio, de medidas de promoción del uso del transporte público colectivo terrestre por parte de los jóvenes para los viajes realizados en el periodo estival de 2024.",
+  "rango": "Real Decreto-ley",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20240604",
+  "fechaPublicacion": "20240605",
+  "fechaVigencia": "20240606",
+  "fechaActualizacionBoe": "20251220T181257Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rdl/2024/06/04/3",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 2,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Reducción del precio de los billetes para jóvenes en los servicios de transporte público colectivo terrestre durante el periodo estival de 2024.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2024-11373/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO I — Medidas en materia de transporte ferroviario y por carretera",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Reducción del precio del billete para jóvenes en los servicios de transporte ferroviario de viajeros de media distancia prestados sobre la red convencional y la red de ancho métrico y en los servicios Avant sometidos a obligaciones de servicio público prestados por Renfe Viajeros S.M.E., SA.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2024-11373/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO I — Medidas en materia de transporte ferroviario y por carretera",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Reducción del precio del billete para jóvenes en los servicios comerciales de transporte ferroviario de viajeros prestados sobre la Red Ferroviaria de Interés General.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2024-11373/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO I — Medidas en materia de transporte ferroviario y por carretera",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Reducción del precio del billete para jóvenes en las concesiones de servicios de transporte regular de viajeros de uso general por carretera competencia de la Administración General del Estado.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2024-11373/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO I — Medidas en materia de transporte ferroviario y por carretera",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Obligación de información, comunicación, visibilidad y publicidad.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2024-11373/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO I — Medidas en materia de transporte ferroviario y por carretera",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Reducción del precio del Pase Interrail para jóvenes comercializado a través de Renfe Viajeros S.M.E., SA, durante el periodo estival de 2024.",
+      "bloque": "title2",
+      "archivo": "leyes/BOE-A-2024-11373/title2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO II — Reducción del precio del Pase Interrail",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

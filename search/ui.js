@@ -109,6 +109,12 @@ window.BOE_SEARCH_SHARDS["ui"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de tráfico no permitido."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title2",
+      "art-7",
+      "Artículo 7. Tratamiento integral de la seguridad."
     ]
   ],
   "uimp": [

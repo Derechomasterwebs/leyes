@@ -94,5 +94,19 @@ window.BOE_SEARCH_SHARDS["gs"] = {
       "art-20",
       "Artículo 20. La Dirección de Ciencia, Tecnología e Inno"
     ]
+  ],
+  "gsma": [
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-23",
+      "Artículo 23. Gestión de seguridad por los operadores 5G"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-24",
+      "Artículo 24. Gestión de seguridad por los suministrador"
+    ]
   ]
 };

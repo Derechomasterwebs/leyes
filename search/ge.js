@@ -3541,6 +3541,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-5",
       "Artículo 5. Gestión."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title4",
+      "art-11",
+      "Artículo 11. Condiciones generales del uso de las aguas"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-43",
+      "Artículo 43. Procedimiento operativo para la coordinaci"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de la prestación de servicios ga"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-18",
+      "Artículo 18. Prospección y captación de ofertas de empl"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-19",
+      "Artículo 19. Identificación de las necesidades de las e"
     ]
   ],
   "gestionados": [
@@ -5731,6 +5761,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-13",
       "Artículo 13. Versión digital del Documento Nacional de "
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title7",
+      "art-54",
+      "Artículo 54. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title2",
+      "art-6",
+      "Artículo 6. Demanda de empleo y servicios."
     ]
   ],
   "gestores": [
@@ -9027,6 +9069,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-18",
       "Artículo 18. Oficina de Evaluación de la Cooperación Es"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title3",
+      "art-20",
+      "Artículo 20. Intercambio de información en los sistemas"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-16",
+      "Artículo 16. Gestión de las ofertas de empleo."
     ]
   ],
   "genere": [
@@ -9857,6 +9911,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-10",
       "Artículo 10. Ajuste por ganancias o pérdidas de capital"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-43",
+      "Artículo 43. Canal presencial o digital alternativo."
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title4",
+      "art-26",
+      "Artículo 26. Fuentes de financiación del Fondo RED de F"
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title4",
+      "art-27",
+      "Artículo 27. Acuerdo para las dotaciones del Fondo RED "
     ]
   ],
   "gerentes": [
@@ -9973,6 +10045,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-42",
       "Artículo 42. Colaboración de los directivos."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-32",
+      "Artículo 32. Otras condiciones especiales de entrega de"
     ]
   ],
   "geograficos": [
@@ -10389,6 +10467,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-15",
       "Artículo 15. Dirección General del Español en el Mundo."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-19",
+      "Artículo 19. Dirección de entrega de los envíos postale"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-14",
+      "Artículo 14. Itinerario o plan de actuación."
     ]
   ],
   "generar": [
@@ -16821,6 +16911,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-17",
       "Artículo 17. Obligaciones de los productores y poseedor"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title6",
+      "art-21",
+      "Artículo 21. Plan de gestión del riesgo del agua regene"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones de las Juntas Arbitrales de Consu"
     ]
   ],
   "genitales": [
@@ -18999,6 +19101,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-6",
       "Artículo 6. Tratamiento de créditos fiscales."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-18",
+      "Artículo 18. Definición y competencias de la Dirección "
     ]
   ],
   "generador": [
@@ -19593,6 +19707,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-13",
       "Artículo 13. Resolución y notificación."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-69",
+      "Artículo 69. Obligaciones generales de los Abogados y A"
     ]
   ],
   "gestionado": [
@@ -20641,6 +20761,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-11",
       "Artículo 11. Obligaciones específicas para las administ"
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Órgano de coordinación del Si"
     ]
   ],
   "geolocalizacion": [
@@ -22631,6 +22757,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-57",
       "Artículo 57. Contención o separación preventiva de inte"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimientos en medicina nuclear."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-10",
+      "Artículo 10. Historia clínica."
     ]
   ],
   "generalizada": [
@@ -25211,6 +25349,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-61",
       "Artículo 61. Determinación de los ingresos procedentes "
+    ],
+    [
+      "BOE-A-2024-11373",
+      "title1",
+      "art-2",
+      "Artículo 2. Reducción del precio del billete para jóven"
+    ],
+    [
+      "BOE-A-2023-16874",
+      "title1",
+      "articulo-unico-aprobacion-de-la-revision-y-actualizacion-del",
+      "Artículo único. Aprobación de la revisión y actualizaci"
     ]
   ],
   "generau": [
@@ -25617,6 +25767,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-10",
       "Artículo 10. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title2",
+      "art-5",
+      "Artículo 5. Red 5G."
     ]
   ],
   "generaus": [
@@ -26879,6 +27035,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-9",
+      "Artículo 9. Expedición de certificados médicos."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-12",
+      "Artículo 12. Certificados médicos de aptitud para el em"
     ]
   ],
   "generado": [
@@ -27739,6 +27907,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-8",
       "Artículo 8. Derechos específicos."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title2",
+      "art-11",
+      "Artículo 11. Responsabilidades del club o asociación de"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title2",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2023-25761",
+      "title1",
+      "art-3",
+      "Artículo 3. La colección."
     ]
   ],
   "generadoras": [
@@ -27879,6 +28065,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-85",
       "Artículo 85. Otros recursos."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-28",
+      "Artículo 28. Objeto y finalidad."
     ]
   ],
   "generadora": [
@@ -28375,6 +28567,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-51",
       "Artículo 51. Funciones."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-19",
+      "Artículo 19. Protección de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title3",
+      "art-6",
+      "Artículo 6. Secretario o Secretaria y Secretario o Secr"
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-43",
+      "Artículo 43. Canal presencial o digital alternativo."
     ]
   ],
   "generica": [
@@ -28923,6 +29139,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title3",
+      "art-41",
+      "Artículo 41. Ejecución de obligaciones de hacer, no hac"
     ]
   ],
   "generalmente": [
@@ -30199,6 +30421,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-11",
       "Artículo 11. Plan de protección del puerto."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-39",
+      "Artículo 39. Notificación electrónica de prescripciones"
     ]
   ],
   "generico": [
@@ -31239,6 +31467,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-24",
       "Artículo 24. Puesta en servicio de la instalación."
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-9",
+      "Artículo 9. Orden Ministerial por la que se aprueban la"
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-17",
+      "Artículo 17. Resolución del procedimiento de concurrenc"
     ]
   ],
   "gerencia": [
@@ -32111,6 +32351,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-11",
       "Artículo 11. Estructura periférica."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title2",
+      "art-5",
+      "Artículo 5. Nacionalidad y domicilio."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title4",
+      "art-15",
+      "Artículo 15. Facultades y competencias del Patronato."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title4",
+      "art-16",
+      "Artículo 16. Convocatoria y reuniones del Patronato."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title4",
+      "art-18",
+      "Artículo 18. Competencias y facultades de la Comisión D"
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title4",
+      "art-22",
+      "Artículo 22. Dirección Gerencia de la Fundación."
     ]
   ],
   "gerente": [
@@ -32815,6 +33085,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-18",
       "Artículo 18. Declaración de capacidad de producción."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title4",
+      "art-23",
+      "Artículo 23. Régimen declarativo de la actividad."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title4",
+      "art-24",
+      "Artículo 24. Requisitos de la organización."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title4",
+      "art-22",
+      "Artículo 22. Dirección Gerencia de la Fundación."
     ]
   ],
   "genericos": [
@@ -33111,6 +33399,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-10",
       "Artículo 10. Perfil de riesgo del buque."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title2",
+      "art-6",
+      "Artículo 6. Fines."
     ]
   ],
   "gestacion": [
@@ -33311,6 +33605,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-111",
       "Artículo 111. Pérdida de feto a consecuencia del accide"
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title5",
+      "art-18",
+      "Artículo 18. Coordinación con otras administraciones."
     ]
   ],
   "gestiona": [
@@ -34543,6 +34843,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-26",
       "Artículo 26. Principios de buen gobierno."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-16",
+      "Artículo 16. Gestión de las ofertas de empleo."
     ]
   ],
   "gestoria": [
@@ -36553,6 +36859,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Art. 3. Duración de la prestación."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title3",
+      "art-14",
+      "Artículo 14. Obligaciones de los distribuidores mayoris"
     ]
   ],
   "gestionada": [
@@ -37005,6 +37317,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-3",
       "Artículo 3. Ventanilla única."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-10",
+      "Artículo 10. Registro de Etiquetado Multiespecie (ETIMU"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title4",
+      "art-28",
+      "Artículo 28. Denuncia de la oferta pública de adhesión."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-39",
+      "Artículo 39. Notificación electrónica de prescripciones"
     ]
   ],
   "germenes": [
@@ -39139,6 +39469,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-49",
       "Artículo 49. Acuerdo para la gestión de las áreas de re"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title4",
+      "art-13",
+      "Artículo 13. Iniciación del procedimiento de obtención "
     ]
   ],
   "geologica": [
@@ -39841,6 +40177,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-28",
       "Artículo 28. Formación profesional y asesoramiento técn"
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title3",
+      "art-11",
+      "Artículo 11. Financiación y asignación de recursos."
     ]
   ],
   "geotecnica": [
@@ -40149,6 +40491,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-27",
       "Artículo 27. Reserva para inversiones en Canarias."
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title3",
+      "art-15",
+      "Artículo 15. Condiciones para el arrendamiento de inmue"
     ]
   ],
   "geomorfologia": [
@@ -40425,6 +40773,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General de Desarrollo Rural, Inno"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-19",
+      "Artículo 19. Identificación de las necesidades de las e"
     ]
   ],
   "genica": [

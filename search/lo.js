@@ -5317,6 +5317,42 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-16",
       "Artículo 16. Identificación y trazabilidad de los produ"
+    ],
+    [
+      "BOE-A-2024-10236",
+      "title1",
+      "art-5",
+      "Artículo 5. Excepciones relativas a la producción y uso"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-7",
+      "Artículo 7. Autovacunas de uso veterinario."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-8",
+      "Artículo 8. Fórmulas magistrales y preparados oficinale"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-11",
+      "Artículo 11. Transporte de medicamentos."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-23",
+      "Artículo 23. Exigencias de funcionamiento."
     ]
   ],
   "longitudinalmente": [
@@ -6045,6 +6081,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-24",
       "Artículo 24. Estudios intervencionistas del funcionamie"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "lonchas": [
@@ -6253,6 +6295,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-13",
       "Artículo 13. Deber de información."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title5",
+      "art-29",
+      "Artículo 29. Requisitos del sitio web o aplicación móvi"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title5",
+      "art-30",
+      "Artículo 30. Información de centros registrados para la"
+    ],
+    [
+      "BOE-A-2023-16729",
+      "title1",
+      "art-2",
+      "Artículo 2. Denominación, representación, titularidad y"
+    ],
+    [
+      "BOE-A-2023-16729",
+      "title3",
+      "art-13",
+      "Artículo 13. Facultades."
     ]
   ],
   "localizara": [
@@ -6365,6 +6431,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-13",
       "Artículo 13. Periodo de mantenimiento de las inversione"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title2",
+      "art-10",
+      "Artículo 10. Existencia de líneas de defensa."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title4",
+      "art-17",
+      "Artículo 17. Diversificación en la cadena de suministro"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-23",
+      "Artículo 23. Gestión de seguridad por los operadores 5G"
     ]
   ],
   "logicos": [
@@ -6445,6 +6529,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title11",
       "art-238",
       "Artículo 238."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title5",
+      "art-18",
+      "Artículo 18. Análisis de riesgos por los operadores 5G."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-23",
+      "Artículo 23. Gestión de seguridad por los operadores 5G"
     ]
   ],
   "logico": [
@@ -8325,6 +8421,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-24",
       "Artículo 24. Información a los consumidores, usuarios, "
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-15",
+      "Artículo 15. Abstención y recusación de los órganos arb"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title3",
+      "art-14",
+      "Artículo 14. Información para la vigilancia."
+    ],
+    [
+      "BOE-A-2024-12864",
+      "title1",
+      "art-10",
+      "Artículo 10. Funciones y estructura de la Dirección téc"
     ]
   ],
   "logistico": [
@@ -9139,6 +9253,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
     [
       "BOE-A-2018-5890",
       "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title2",
       "art-2",
       "Artículo 2. Definiciones."
     ]
@@ -10989,6 +11109,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-39",
+      "Artículo 39. Zonas geográficas de UAS generales por raz"
     ]
   ],
   "logros": [
@@ -11927,6 +12053,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-41",
+      "Artículo 41. Zonas geográficas de UAS generales por raz"
     ]
   ],
   "logrados": [
@@ -12363,6 +12495,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-26",
       "Artículo 26. Objetivos de preparación para la reutiliza"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-45",
+      "Artículo 45. Plazo para la emisión y notificación del l"
     ]
   ],
   "localizaciones": [
@@ -12639,6 +12777,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title8",
       "art-203",
       "Artículo 203."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-15",
+      "Artículo 15. Objeto y finalidad."
     ]
   ],
   "logo": [
@@ -13173,6 +13317,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-11",
       "Artículo 11. Condiciones requeridas."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "locomotores": [
@@ -14423,6 +14579,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-53",
       "Artículo 53."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title5",
+      "art-9",
+      "Artículo 9. Concepto de modificación."
     ]
   ],
   "loe": [

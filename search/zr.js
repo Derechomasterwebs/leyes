@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["zr"] = {
       "title4",
       "art-20",
       "Artículo 20. Zonas restringidas al vuelo fotográfico."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-37",
+      "Artículo 37. Zonas geográficas de UAS generales prohibi"
     ]
   ]
 };

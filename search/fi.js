@@ -13475,6 +13475,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-19",
       "Artículo 19. Distribución y venta."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-13",
+      "Artículo 13. Seguro colectivo."
+    ],
+    [
+      "BOE-A-2024-10238",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Trabajo."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title6",
+      "art-48",
+      "Artículo 48. Financiación."
     ]
   ],
   "fijados": [
@@ -22161,6 +22179,36 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-24",
       "Artículo 24. Reequilibrio económico de los contratos de"
+    ],
+    [
+      "BOE-A-2024-11373",
+      "title1",
+      "art-2",
+      "Artículo 2. Reducción del precio del billete para jóven"
+    ],
+    [
+      "BOE-A-2024-11373",
+      "title1",
+      "art-3",
+      "Artículo 3. Reducción del precio del billete para jóven"
+    ],
+    [
+      "BOE-A-2024-11373",
+      "title1",
+      "art-4",
+      "Artículo 4. Reducción del precio del billete para jóven"
+    ],
+    [
+      "BOE-A-2024-11373",
+      "title2",
+      "art-6",
+      "Artículo 6. Reducción del precio del Pase Interrail par"
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title4",
+      "art-8",
+      "Artículo 8. Umbrales de renta familiar."
     ]
   ],
   "financieros": [
@@ -31079,6 +31127,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del artículo 56 de la Ley 31/2"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title6",
+      "art-48",
+      "Artículo 48. Financiación."
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title4",
+      "art-8",
+      "Artículo 8. Umbrales de renta familiar."
     ]
   ],
   "fijaran": [
@@ -35325,6 +35385,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2024-20402",
+      "title2",
+      "art-4",
+      "Artículo 4. Negociación colectiva de las medidas planif"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title4",
+      "art-23",
+      "Artículo 23. Formalización del convenio arbitral."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title4",
+      "art-15",
+      "Artículo 15. Declaración de suministradores 5G de alto "
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title3",
+      "art-17",
+      "Artículo 17. Inclusión de un almacén por contrato en la"
     ]
   ],
   "fileteado": [
@@ -35745,6 +35829,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-7",
       "Artículo 7. Plazo y validez de los procedimientos de di"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title2",
+      "art-9",
+      "Artículo 9. Comité de Gestión de la Red Estatal de Vigi"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-16",
+      "Artículo 16. Control de calidad."
     ]
   ],
   "fijan": [
@@ -38385,6 +38487,60 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-14",
       "Artículo 14. Características y descripción de salvocond"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-77",
+      "Artículo 77. Derivación judicial a mediación o a otros "
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title6",
+      "art-30",
+      "Artículo 30. Atribuciones del Decano o Decana."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title6",
+      "art-32",
+      "Artículo 32. Atribuciones del Secretario o Secretaria d"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-20",
+      "Artículo 20. Entrega de los envíos certificados."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title5",
+      "art-42",
+      "Artículo 42. Diligencias."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title5",
+      "art-44",
+      "Artículo 44. Actas de Inspección."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-11",
+      "Artículo 11. Transporte de medicamentos."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-24",
+      "Artículo 24. Farmacéutico responsable."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title8",
+      "art-41",
+      "Artículo 41. Registro de tratamientos con medicamentos "
     ]
   ],
   "firmada": [
@@ -44823,6 +44979,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-51",
       "Artículo 51. Funciones."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title4",
+      "art-23",
+      "Artículo 23. Formalización del convenio arbitral."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title2",
+      "art-1",
+      "Artículo 1. Características de la profesión de protésic"
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title6",
+      "art-31",
+      "Artículo 31. Elaboración de las cuentas anuales, plan d"
     ]
   ],
   "finalizado": [
@@ -52183,6 +52357,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-6",
       "Artículo 6. Símbolos de la Comunidad y fiesta oficial."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
     ]
   ],
   "finalizara": [
@@ -52815,6 +52995,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-21",
       "Artículo 21. Ejecución del programa de certificación y "
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-12",
+      "Artículo 12. Elaboración de un perfil individualizado."
     ]
   ],
   "finalice": [
@@ -53839,6 +54025,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-24",
       "Artículo 24. Medidas extraordinarias en materia de coti"
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Órgano de coordinación del Si"
     ]
   ],
   "finalizadas": [
@@ -55217,6 +55409,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-6",
       "Artículo 6. Tramitación y requisitos."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-42",
+      "Artículo 42. Requisitos de las personas candidatas."
     ]
   ],
   "finaliza": [
@@ -55465,6 +55663,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-3",
       "Artículo 3. Desajuste en los ejercicios económicos o fi"
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title3",
+      "art-9",
+      "Artículo 9. Actuación del Servicio Técnico de Vehículos"
     ]
   ],
   "fijando": [
@@ -56277,6 +56487,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-32",
       "Artículo 32. Criterios de adjudicación del contrato."
+    ],
+    [
+      "BOE-A-2024-22933",
+      "title1",
+      "art-9",
+      "Artículo 9. Funciones de la Presidencia del Patronato."
+    ],
+    [
+      "BOE-A-2023-25761",
+      "title1",
+      "art-8",
+      "Artículo 8. El Patronato."
     ]
   ],
   "firmen": [
@@ -58505,6 +58727,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-59",
       "Artículo 59. Deberes de las personas colegiadas."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-44",
+      "Artículo 44. Proceso electoral."
     ]
   ],
   "financieramente": [
@@ -58941,6 +59169,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-61",
       "Artículo 61. Visado colegial."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title2",
+      "art-7",
+      "Artículo 7. Adquisición y mantenimiento de la condición"
     ]
   ],
   "fiscalizacion": [
@@ -60383,6 +60617,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-13",
       "Artículo 13. Periodo de mantenimiento de las inversione"
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title4",
+      "art-22",
+      "Artículo 22. Dirección Gerencia de la Fundación."
     ]
   ],
   "firmara": [
@@ -60781,6 +61021,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title11",
       "art-249",
       "Artículo 249."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-19",
+      "Artículo 19. Principios generales."
     ]
   ],
   "fiscalizador": [
@@ -61691,6 +61937,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-6",
       "Artículo 6. Tramitación y requisitos."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-25",
+      "Artículo 25. Entidades o agrupaciones ganaderas."
     ]
   ],
   "fiscalia": [
@@ -63319,6 +63571,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General de Integración y Coordin"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-33",
+      "Artículo 33. Funciones de la Intervención de Cuentas."
     ]
   ],
   "financiarlas": [
@@ -63971,6 +64229,36 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title3",
+      "art-3",
+      "Artículo 3. Puesta en servicio de los ascensores."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-4",
+      "Artículo 4. Obligaciones del o la titular."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title5",
+      "art-10",
+      "Artículo 10. Ejecución de las modificaciones."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
     ]
   ],
   "fichas": [
@@ -64267,6 +64555,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Aprobación de las estrategias marinas de se"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-6",
+      "Artículo 6. Restricciones al uso de antimicrobianos."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-32",
+      "Artículo 32. Receta veterinaria."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-16",
+      "Artículo 16. Control de calidad."
     ]
   ],
   "finalizados": [
@@ -64569,6 +64875,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-6",
       "Artículo 6. Simplificación de la tramitación en el alma"
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title3",
+      "art-5",
+      "Artículo 5. Solicitud de exclusión del régimen de comer"
     ]
   ],
   "fiabilidad": [
@@ -65417,6 +65729,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-24",
       "Artículo 24. Cambios al certificado de tipo restringido"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title2",
+      "art-11",
+      "Artículo 11. Evaluación de la Red."
     ]
   ],
   "fijadas": [
@@ -66789,6 +67107,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-29",
       "Artículo 29. Cometido de los Peritos."
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-14",
+      "Artículo 14. Características del procedimiento de concu"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-25",
+      "Artículo 25. Casilleros domiciliarios."
     ]
   ],
   "financiado": [
@@ -68653,6 +68983,36 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-7",
       "Artículo 7. Representantes autorizados."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-4",
+      "Artículo 4. Obligaciones del o la titular."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-5",
+      "Artículo 5. Realización del mantenimiento."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-7",
+      "Artículo 7. Obligaciones de las empresas conservadoras "
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
     ]
   ],
   "fisicamente": [
@@ -68919,6 +69279,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-7",
       "Artículo 7. Validez."
+    ],
+    [
+      "BOE-A-2024-10236",
+      "title1",
+      "art-4",
+      "Artículo 4. Excepciones relativas a la producción de pi"
     ]
   ],
   "financien": [
@@ -69515,6 +69881,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-2",
       "Artículo 2. Determinación de los excedentes de las enti"
+    ],
+    [
+      "BOE-A-2024-10238",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Trabajo."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title5",
+      "art-25",
+      "Artículo 25. Control y evaluación de las subvenciones."
     ]
   ],
   "figurase": [
@@ -70509,6 +70887,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-28",
       "Artículo 28. Coordinación en la aprobación y control de"
+    ],
+    [
+      "BOE-A-2024-4862",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-4862",
+      "title1",
+      "art-8",
+      "Artículo 8. Contratación pública en los proyectos trans"
     ]
   ],
   "figurasen": [
@@ -72083,6 +72473,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-56",
       "Artículo 56. Fondo para la Internacionalización de la E"
+    ],
+    [
+      "BOE-A-2024-6217",
+      "title1",
+      "art-7",
+      "Artículo 7. Órganos ejecutivos del FEGA."
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición del Órgano de coordinación del "
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Órgano de coordinación del Si"
     ]
   ],
   "finca": [
@@ -74517,6 +74925,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-29",
       "Artículo 29. Solicitud de certificados de aeronavegabil"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title5",
+      "art-41",
+      "Artículo 41. Comunicaciones o requerimientos."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title5",
+      "art-44",
+      "Artículo 44. Actas de Inspección."
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido mínimo y condiciones esenciales "
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title2",
+      "art-14",
+      "Artículo 14. Contenido mínimo y condiciones esenciales "
     ]
   ],
   "filatelico": [
@@ -74549,6 +74981,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title10",
       "art-53",
       "Artículo 53. Normas sobre retención, transmisión y obli"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-14",
+      "Artículo 14. Franqueo y pago de los servicios postales."
     ]
   ],
   "firmemente": [
@@ -74747,6 +75185,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-22",
       "Artículo 22. Siniestro y su notificación."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-40",
+      "Artículo 40. Reconvención del empresario y modificación"
     ]
   ],
   "finalizada": [
@@ -76323,6 +76767,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-7",
       "Artículo 7. Criterios objetivos de otorgamiento."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos para solicitar los reconocimient"
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title3",
+      "art-21",
+      "Artículo 21. Procesos sobre medidas judiciales de apoyo"
     ]
   ],
   "finalizadora": [
@@ -76683,6 +77139,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-27",
       "Artículo 27. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2023-16721",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "finalizare": [
@@ -78117,6 +78579,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-5",
       "Artículo 5. Calificación o estatuto sanitario."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-24",
+      "Artículo 24. Farmacéutico responsable."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-25",
+      "Artículo 25. Entidades o agrupaciones ganaderas."
     ]
   ],
   "fisiologia": [
@@ -81701,6 +82175,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos generales."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-11",
+      "Artículo 11. Sistema de controles."
+    ],
+    [
+      "BOE-A-2024-10236",
+      "title1",
+      "art-9",
+      "Artículo 9. Controles."
     ]
   ],
   "fitosanitaria": [
@@ -82709,6 +83195,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-25",
       "Artículo 25. Plazo y forma para la valoración de los da"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-10",
+      "Artículo 10. Acuerdo complementario de destino a un paí"
     ]
   ],
   "fijarlas": [
@@ -83197,6 +83689,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title9",
       "art-189",
       "Artículo 189."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-32",
+      "Artículo 32. Funciones de la Tesorería."
     ]
   ],
   "figuradas": [
@@ -83619,6 +84117,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-20",
       "Artículo 20. Solicitud y comunicación del reconocimient"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-32",
+      "Artículo 32. Receta veterinaria."
     ]
   ],
   "fideicomisaria": [
@@ -83925,6 +84429,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-33",
       "Artículo 33. Otras instituciones ejecutoras."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "fide": [
@@ -85147,6 +85657,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-12",
       "Artículo 12. Coordinación operativa del proveedor de se"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-42",
+      "Artículo 42. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-43",
+      "Artículo 43. Procedimiento operativo para la coordinaci"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-44",
+      "Artículo 44. Excepciones en las zonas geográficas de UA"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-47",
+      "Artículo 47. Disposiciones comunes sobre procedimiento."
     ]
   ],
   "fides": [
@@ -85363,6 +85897,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Perfil profesional de la persona especialis"
+    ]
+  ],
+  "filtradores": [
+    [
+      "BOE-A-2024-21701",
+      "title4",
+      "art-12",
+      "Artículo 12. Usos admitidos de las aguas regeneradas."
+    ]
+  ],
+  "filiados": [
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-8",
+      "Artículo 8. Resultado de los reconocimientos médicos de"
+    ]
+  ],
+  "filosofias": [
+    [
+      "BOE-A-2024-11377",
+      "title4",
+      "art-25",
+      "Artículo 25. Sistema de gestión."
     ]
   ]
 };

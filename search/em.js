@@ -1865,6 +1865,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-119",
       "Artículo 119. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title2",
+      "art-4",
+      "Artículo 4. Compatibilidad del uso del agua regenerada "
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title7",
+      "art-26",
+      "Artículo 26. Planes de fomento de reutilización del agu"
     ]
   ],
   "embarcacion": [
@@ -10173,6 +10185,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-22",
       "Artículo 22. Presidencia y Vicepresidencia."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-29",
+      "Artículo 29. Funciones de la Presidencia."
     ]
   ],
   "emergencias": [
@@ -15329,6 +15347,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-5",
       "Artículo 5. Prohibición de descargas procedente de emba"
+    ],
+    [
+      "BOE-A-2023-25761",
+      "title1",
+      "art-7",
+      "Artículo 7. La Dirección."
     ]
   ],
   "embargo": [
@@ -16449,6 +16473,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-10",
       "Artículo 10. Sistema de gestión de la producción."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-14",
+      "Artículo 14. Franqueo y pago de los servicios postales."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title3",
+      "art-16",
+      "Artículo 16. Autorización de entidades de distribución."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title3",
+      "art-17",
+      "Artículo 17. Inclusión de un almacén por contrato en la"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-33",
+      "Artículo 33. Prescripción y uso de medicamentos antimic"
     ]
   ],
   "empleados": [
@@ -17467,6 +17515,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-9",
       "Artículo 9. Local de cuidados médico-sanitarios."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "embarque": [
@@ -18063,6 +18123,72 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-12",
       "Artículo 12. Obligaciones de los pasajeros."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-5",
+      "Artículo 5. Tipos de reconocimientos médicos de aptitud"
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos para solicitar los reconocimient"
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-7",
+      "Artículo 7. Realización de los reconocimientos médicos "
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-8",
+      "Artículo 8. Resultado de los reconocimientos médicos de"
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-9",
+      "Artículo 9. Expedición de certificados médicos."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-10",
+      "Artículo 10. Periodo de vigencia de los certificados mé"
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-12",
+      "Artículo 12. Certificados médicos de aptitud para el em"
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title3",
+      "art-14",
+      "Artículo 14. Actividades de sanidad marítima."
     ]
   ],
   "empleo": [
@@ -19279,6 +19405,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-11",
       "Artículo 11. Plan de protección del puerto."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-14",
+      "Artículo 14. Itinerario o plan de actuación."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-29",
+      "Artículo 29. Descripción de los servicios."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-30",
+      "Artículo 30. Asesoramiento para el autoempleo y el empr"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-31",
+      "Artículo 31. Fomento de la economía social."
     ]
   ],
   "empleabilidad": [
@@ -20097,6 +20247,90 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-9",
       "Artículo 9. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de la prestación de servicios ga"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-11",
+      "Artículo 11. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-12",
+      "Artículo 12. Elaboración de un perfil individualizado."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-13",
+      "Artículo 13. Tutorización individual, asesoramiento con"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-14",
+      "Artículo 14. Itinerario o plan de actuación."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-16",
+      "Artículo 16. Gestión de las ofertas de empleo."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-25",
+      "Artículo 25. Inscripción de centros y entidades de form"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-36",
+      "Artículo 36. Compromisos de las personas demandantes de"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-37",
+      "Artículo 37. Compromisos de las personas, empresas y de"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-38",
+      "Artículo 38. Prestación y difusión de los servicios."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-39",
+      "Artículo 39. Actuaciones de activación de las personas "
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-41",
+      "Artículo 41. Instrumentos garantizados en la prestación"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-43",
+      "Artículo 43. Canal presencial o digital alternativo."
     ]
   ],
   "emprendedora": [
@@ -20279,6 +20513,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-70",
       "Artículo 70. Definición de actividad emprendedora y emp"
+    ],
+    [
+      "BOE-A-2024-10238",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de Trabajo Autónomo."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-29",
+      "Artículo 29. Descripción de los servicios."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-30",
+      "Artículo 30. Asesoramiento para el autoempleo y el empr"
     ]
   ],
   "emprendedoras": [
@@ -20341,6 +20593,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2024-10238",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de Trabajo Autónomo."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-28",
+      "Artículo 28. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-29",
+      "Artículo 29. Descripción de los servicios."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-33",
+      "Artículo 33. Asesoramiento sobre ayudas a las iniciativ"
     ]
   ],
   "emprendimiento": [
@@ -21099,6 +21375,60 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-10",
       "Artículo 10. Comisión Permanente."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido de la Cartera Común de Servicios"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-12",
+      "Artículo 12. Elaboración de un perfil individualizado."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-13",
+      "Artículo 13. Tutorización individual, asesoramiento con"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-14",
+      "Artículo 14. Itinerario o plan de actuación."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-28",
+      "Artículo 28. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-29",
+      "Artículo 29. Descripción de los servicios."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-30",
+      "Artículo 30. Asesoramiento para el autoempleo y el empr"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-31",
+      "Artículo 31. Fomento de la economía social."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-36",
+      "Artículo 36. Compromisos de las personas demandantes de"
     ]
   ],
   "empleadores": [
@@ -23385,6 +23715,42 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-6",
       "Artículo 6. Registro de los preparados estandarizados d"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title11",
+      "art-50",
+      "Artículo 50. Otras disposiciones."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title5",
+      "art-18",
+      "Artículo 18. Análisis de riesgos por los operadores 5G."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title5",
+      "art-20",
+      "Artículo 20. Análisis de riesgos por los usuarios corpo"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-23",
+      "Artículo 23. Gestión de seguridad por los operadores 5G"
+    ],
+    [
+      "BOE-A-2024-8716",
+      "title2",
+      "art-3",
+      "Artículo 3. Ingresos significativos."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-38",
+      "Artículo 38. Gases medicinales."
     ]
   ],
   "empleadas": [
@@ -24077,6 +24443,42 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-15",
       "Artículo 15. Solvencia técnica y profesional."
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-17",
+      "Artículo 17. Resolución del procedimiento de concurrenc"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title2",
+      "art-5",
+      "Artículo 5. Red 5G."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-17",
+      "Artículo 17. Información y asesoramiento sobre la contr"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title2",
+      "art-14",
+      "Artículo 14. Ejercicio de la profesión."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title5",
+      "art-28",
+      "Artículo 28. Condiciones de venta a distancia de medica"
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title2",
+      "art-6",
+      "Artículo 6. Comisión representativa de las personas tra"
     ]
   ],
   "emas": [
@@ -25535,6 +25937,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-12",
       "Artículo 12. Productos fertilizantes nitrogenados."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-24",
+      "Artículo 24. Formación en el trabajo acorde a las neces"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title3",
+      "art-3",
+      "Artículo 3. Puesta en servicio de los ascensores."
     ]
   ],
   "emplean": [
@@ -26909,6 +27323,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-51",
       "Artículo 51. Funciones."
+    ],
+    [
+      "BOE-A-2024-8716",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "empleara": [
@@ -28835,6 +29255,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-9",
       "Artículo 9. Inscripción, actualización y baja en el reg"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title5",
+      "art-44",
+      "Artículo 44. Actas de Inspección."
     ]
   ],
   "empleando": [
@@ -29343,6 +29775,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-28",
       "Artículo 28. Derecho de repetición entre organismos de "
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-64",
+      "Artículo 64. Bastanteos."
     ]
   ],
   "emitirse": [
@@ -29993,6 +30431,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-11",
       "Artículo 11. Expedición de salvoconducto a nacionales d"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title3",
+      "art-7",
+      "Artículo 7. Instrucción del procedimiento de autorizaci"
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title3",
+      "art-8",
+      "Artículo 8. Inversiones que contribuyen a la mejora o a"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title6",
+      "art-23",
+      "Artículo 23. Composición y régimen electoral."
     ]
   ],
   "empleador": [
@@ -31907,6 +32363,84 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-30",
       "Artículo 30. Beneficiarios del subsidio extraordinario "
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos de las personas cooperantes."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title1",
+      "art-5",
+      "Artículo 5. Personas, empresas y entidades usuarias de "
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-13",
+      "Artículo 13. Tutorización individual, asesoramiento con"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-15",
+      "Artículo 15. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-17",
+      "Artículo 17. Información y asesoramiento sobre la contr"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-18",
+      "Artículo 18. Prospección y captación de ofertas de empl"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-19",
+      "Artículo 19. Identificación de las necesidades de las e"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-22",
+      "Artículo 22. Información y asesoramiento sobre ofertas "
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-24",
+      "Artículo 24. Formación en el trabajo acorde a las neces"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-37",
+      "Artículo 37. Compromisos de las personas, empresas y de"
     ]
   ],
   "embarazadas": [
@@ -32783,6 +33317,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-14",
       "Artículo 14. Reglas básicas de funcionamiento."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-21",
+      "Artículo 21. Funcionamiento del Consejo del Sistema Arb"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-31",
+      "Artículo 31. Principios generales del procedimiento."
+    ],
+    [
+      "BOE-A-2023-16729",
+      "title2",
+      "art-9",
+      "Artículo 9. Comisión Evaluadora del Distintivo de Igual"
     ]
   ],
   "emisiones": [
@@ -36679,6 +37231,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-51",
       "Artículo 51. Funciones."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-58",
+      "Artículo 58. Forma de los informes."
+    ],
+    [
+      "BOE-A-2024-11373",
+      "title1",
+      "art-2",
+      "Artículo 2. Reducción del precio del billete para jóven"
+    ],
+    [
+      "BOE-A-2024-11373",
+      "title1",
+      "art-3",
+      "Artículo 3. Reducción del precio del billete para jóven"
+    ],
+    [
+      "BOE-A-2024-11373",
+      "title1",
+      "art-4",
+      "Artículo 4. Reducción del precio del billete para jóven"
     ]
   ],
   "emanan": [
@@ -37685,6 +38261,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-38",
       "Artículo 38. Validez del certificado de revisión de la "
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-6",
+      "Artículo 6. Excepciones al marcado de los huevos para e"
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-11",
+      "Artículo 11. Sistema de controles."
     ]
   ],
   "emancipacion": [
@@ -39241,6 +39829,60 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-10",
       "Artículo 10. Sistema de gestión de la producción."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-3",
+      "Artículo 3. Marcado de los huevos."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-6",
+      "Artículo 6. Excepciones al marcado de los huevos para e"
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado de estuches y embalajes de huevo"
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-11",
+      "Artículo 11. Sistema de controles."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-13",
+      "Artículo 13. Deber de información."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-24",
+      "Artículo 24. Objetos prohibidos para circular como enví"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-22",
+      "Artículo 22. Requisitos de instalaciones."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title5",
+      "art-28",
+      "Artículo 28. Condiciones de venta a distancia de medica"
     ]
   ],
   "emprenda": [
@@ -39683,6 +40325,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado de estuches y embalajes de huevo"
     ]
   ],
   "emplazamientos": [
@@ -40165,6 +40813,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-70",
+      "Artículo 70. Notificaciones, citaciones, emplazamientos"
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title3",
+      "art-31",
+      "Artículo 31. Instalaciones renovables marinas ubicadas "
     ]
   ],
   "empieza": [
@@ -40361,6 +41021,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-segundo-definiciones",
       "Artículo segundo. Definiciones."
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title4",
+      "art-11",
+      "Artículo 11. Exclusión de instalaciones que emiten meno"
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title4",
+      "art-12",
+      "Artículo 12. Solicitudes de asignación gratuita de dere"
     ]
   ],
   "embargables": [
@@ -41163,6 +41841,36 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-11",
       "Artículo 11. Grupos de trabajo."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title7",
+      "art-26",
+      "Artículo 26. Planes de fomento de reutilización del agu"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title7",
+      "art-37",
+      "Artículo 37. I+D+i en ciberseguridad 5G."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-14",
+      "Artículo 14. Itinerario o plan de actuación."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-19",
+      "Artículo 19. Identificación de las necesidades de las e"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-25",
+      "Artículo 25. Inscripción de centros y entidades de form"
     ]
   ],
   "emisoras": [
@@ -43311,6 +44019,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title3",
+      "art-14",
+      "Artículo 14. Reglas específicas en materia de suscripci"
     ]
   ],
   "emplazamiento": [
@@ -44575,6 +45289,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-1",
       "Art. 1. Acreditación de la situación legal de desempleo"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-17",
+      "Artículo 17. Información y asesoramiento sobre la contr"
     ]
   ],
   "empatado": [
@@ -45493,6 +46213,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-32",
       "Art. 32. Procedimiento para la exigencia de responsabil"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-89",
+      "Artículo 89. Actuación del Abogado del Estado ante el T"
     ]
   ],
   "emano": [
@@ -45535,6 +46261,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-27",
+      "Artículo 27. Casilleros concentrados pluridomiciliarios"
     ]
   ],
   "embajada": [
@@ -46373,6 +47105,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title16",
       "art-327",
       "Artículo 327."
+    ],
+    [
+      "BOE-A-2024-20402",
+      "title2",
+      "art-5",
+      "Artículo 5. Plazo para llevar a cabo la negociación o d"
+    ],
+    [
+      "BOE-A-2024-4862",
+      "title1",
+      "art-6",
+      "Artículo 6. Organización del procedimiento de concesión"
     ]
   ],
   "emitiendose": [
@@ -46753,6 +47497,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-50",
+      "Artículo 50. Provisión de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2024-10238",
+      "title1",
+      "art-9",
+      "Artículo 9. Subsecretaría de Trabajo y Economía Social."
     ]
   ],
   "empresaria": [
@@ -47205,6 +47961,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-80",
       "Artículo 80. Contenido de la solicitud de inscripción d"
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title2",
+      "art-10",
+      "Artículo 10. Incidencias."
     ]
   ],
   "empezando": [
@@ -47311,6 +48073,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title12",
       "art-249",
       "Artículo 249."
+    ],
+    [
+      "BOE-A-2024-19805",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligación de inscribirse."
     ]
   ],
   "empadronamiento": [
@@ -47935,6 +48703,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-22",
       "Artículo 22. Patentes de interés para la defensa nacion"
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title3",
+      "art-10",
+      "Artículo 10. Reintroducción en el régimen de comercio d"
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title4",
+      "art-11",
+      "Artículo 11. Exclusión de instalaciones que emiten meno"
     ]
   ],
   "emergente": [
@@ -48111,6 +48891,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "emblematicos": [
@@ -48413,6 +49199,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title36",
       "art-612",
       "Artículo 612."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-19",
+      "Artículo 19. Naturaleza."
     ]
   ],
   "emprestito": [
@@ -50055,6 +50847,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimientos en radioterapia."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimientos en medicina nuclear."
     ]
   ],
   "empadronado": [
@@ -50425,6 +51223,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title20",
       "art-367-quinquies",
       "Artículo 367 quinquies."
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title3",
+      "art-18",
+      "Artículo 18. Base de cálculo. Determinación de la cuant"
     ]
   ],
   "embarguen": [
@@ -51557,6 +52361,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title28",
       "art-1352",
       "Artículo 1352."
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title3",
+      "art-5",
+      "Artículo 5. Solicitud de exclusión del régimen de comer"
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title4",
+      "art-11",
+      "Artículo 11. Exclusión de instalaciones que emiten meno"
     ]
   ],
   "emitieron": [
@@ -51837,6 +52653,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-5",
       "Artículo 5. Funciones del pleno."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "empezaran": [
@@ -52289,6 +53111,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-13",
       "Artículo 13. Realización de las pruebas para la obtenci"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-6",
+      "Artículo 6. Restricciones al uso de antimicrobianos."
     ]
   ],
   "empeoramientos": [
@@ -52377,6 +53205,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2023-16729",
+      "title4",
+      "art-18",
+      "Artículo 18. Suspensión."
+    ],
+    [
+      "BOE-A-2023-16729",
+      "title4",
+      "art-20",
+      "Artículo 20. Revocación."
     ]
   ],
   "embajador": [
@@ -52457,6 +53297,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-23",
       "Artículo 23. Dirección General de Protocolo, Cancillerí"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-66",
+      "Artículo 66. Ámbito de la representación y defensa."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-69",
+      "Artículo 69. Obligaciones generales de los Abogados y A"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-70",
+      "Artículo 70. Notificaciones, citaciones, emplazamientos"
     ]
   ],
   "empatia": [
@@ -54473,6 +55331,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title12",
       "art-271",
       "Artículo 271."
+    ],
+    [
+      "BOE-A-2024-19805",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligación de inscribirse."
     ]
   ],
   "emprenderse": [
@@ -55313,6 +56177,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-154",
       "Artículo 154."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title11",
+      "art-50",
+      "Artículo 50. Otras disposiciones."
     ]
   ],
   "embragarlo": [
@@ -55335,6 +56205,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-7",
       "Artículo 7. Información al paciente."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-10",
+      "Artículo 10. Historia clínica."
     ]
   ],
   "embajadora": [
@@ -55349,6 +56225,26 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-23",
       "Artículo 23. Dirección General de Protocolo, Cancillerí"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-69",
+      "Artículo 69. Obligaciones generales de los Abogados y A"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-70",
+      "Artículo 70. Notificaciones, citaciones, emplazamientos"
+    ]
+  ],
+  "empotrarse": [
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-25",
+      "Artículo 25. Casilleros domiciliarios."
     ]
   ]
 };

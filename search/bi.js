@@ -2315,6 +2315,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-7",
       "Artículo 7. Actos sujetos a inscripción de la Sección b"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title3",
+      "art-14",
+      "Artículo 14. Información para la vigilancia."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title3",
+      "art-22",
+      "Artículo 22. Amenazas que pueden suponer un riesgo para"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-19",
+      "Artículo 19. Principios generales."
     ]
   ],
   "bilateral": [
@@ -3115,6 +3133,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-25",
       "Artículo 25. Dirección General de Diplomacia Económica."
+    ],
+    [
+      "BOE-A-2024-10238",
+      "title1",
+      "art-10",
+      "Artículo 10. Secretaría General Técnica."
     ]
   ],
   "biodiversidad": [
@@ -4409,6 +4433,42 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-6",
       "Artículo 6. Seguimiento y notificación adicional del se"
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title3",
+      "art-5",
+      "Artículo 5. Solicitud de exclusión del régimen de comer"
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title3",
+      "art-6",
+      "Artículo 6. Medida de mitigación considerada equivalent"
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title3",
+      "art-10",
+      "Artículo 10. Reintroducción en el régimen de comercio d"
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title4",
+      "art-11",
+      "Artículo 11. Exclusión de instalaciones que emiten meno"
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title4",
+      "art-13",
+      "Artículo 13. Aspectos relacionados con la reintroducció"
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title5",
+      "art-15",
+      "Artículo 15. Sistema de seguimiento, verificación y not"
     ]
   ],
   "biologica": [
@@ -4819,6 +4879,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-11",
       "Artículo 11. Información genética, asesoramiento y cons"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-33",
+      "Artículo 33. Prescripción y uso de medicamentos antimic"
     ]
   ],
   "bilaterales": [
@@ -6047,6 +6113,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Perfil profesional de la persona especialis"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-24",
+      "Artículo 24. Objetos prohibidos para circular como enví"
     ]
   ],
   "billete": [
@@ -6325,6 +6397,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-7",
       "Artículo 7. Condiciones mínimas del derecho de acceso, "
+    ],
+    [
+      "BOE-A-2024-11373",
+      "title1",
+      "art-2",
+      "Artículo 2. Reducción del precio del billete para jóven"
+    ],
+    [
+      "BOE-A-2024-11373",
+      "title1",
+      "art-3",
+      "Artículo 3. Reducción del precio del billete para jóven"
+    ],
+    [
+      "BOE-A-2024-11373",
+      "title1",
+      "art-4",
+      "Artículo 4. Reducción del precio del billete para jóven"
     ]
   ],
   "billetes": [
@@ -6849,6 +6939,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-24",
       "Artículo 24. Reequilibrio económico de los contratos de"
+    ],
+    [
+      "BOE-A-2024-11373",
+      "title1",
+      "art-1",
+      "Artículo 1. Reducción del precio de los billetes para j"
+    ],
+    [
+      "BOE-A-2024-11373",
+      "title1",
+      "art-2",
+      "Artículo 2. Reducción del precio del billete para jóven"
+    ],
+    [
+      "BOE-A-2024-11373",
+      "title1",
+      "art-3",
+      "Artículo 3. Reducción del precio del billete para jóven"
+    ],
+    [
+      "BOE-A-2024-11373",
+      "title1",
+      "art-4",
+      "Artículo 4. Reducción del precio del billete para jóven"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-24",
+      "Artículo 24. Objetos prohibidos para circular como enví"
     ]
   ],
   "bienal": [
@@ -7181,6 +7301,54 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-18",
       "Artículo 18. Oficina de Evaluación de la Cooperación Es"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-23",
+      "Artículo 23. Gestión de seguridad por los operadores 5G"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-24",
+      "Artículo 24. Gestión de seguridad por los suministrador"
+    ],
+    [
+      "BOE-A-2023-16729",
+      "title2",
+      "art-5",
+      "Artículo 5. Convocatoria."
+    ],
+    [
+      "BOE-A-2023-16729",
+      "title3",
+      "art-14",
+      "Artículo 14. Obligaciones."
+    ],
+    [
+      "BOE-A-2023-16729",
+      "title3",
+      "art-15",
+      "Artículo 15. Seguimiento y evaluación."
+    ],
+    [
+      "BOE-A-2023-16729",
+      "title4",
+      "art-17",
+      "Artículo 17. Renovación."
+    ],
+    [
+      "BOE-A-2023-16729",
+      "title4",
+      "art-20",
+      "Artículo 20. Revocación."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-9",
+      "Artículo 9. Exposiciones accidentales y no intencionada"
     ]
   ],
   "biblioteca": [
@@ -7897,6 +8065,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-20",
       "Artículo 20. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-21",
+      "Artículo 21. Definición y competencias de la Subdirecci"
+    ],
+    [
+      "BOE-A-2024-10238",
+      "title1",
+      "art-10",
+      "Artículo 10. Secretaría General Técnica."
     ]
   ],
   "bibliotecas": [
@@ -8709,6 +8889,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-20",
       "Artículo 20. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
     ]
   ],
   "biotica": [
@@ -10037,6 +10223,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-1",
       "Artículo 1. Naturaleza del pasaporte provisional y func"
+    ],
+    [
+      "BOE-A-2024-19805",
+      "title1",
+      "art-1",
+      "Artículo 1. El Registro de Matrícula Consular."
     ]
   ],
   "biometricas": [
@@ -10789,6 +10981,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-24",
+      "Artículo 24. Formación en el trabajo acorde a las neces"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-7",
+      "Artículo 7. Obligaciones de las empresas conservadoras "
     ]
   ],
   "biotecnologia": [
@@ -11469,6 +11673,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title3",
+      "art-22",
+      "Artículo 22. Amenazas que pueden suponer un riesgo para"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-7",
+      "Artículo 7. Autovacunas de uso veterinario."
     ]
   ],
   "bibliografia": [
@@ -12757,6 +12985,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-4",
       "Artículo 4. Autopistas."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-39",
+      "Artículo 39. Zonas geográficas de UAS generales por raz"
     ]
   ],
   "bioestabilizado": [
@@ -13565,6 +13799,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-11",
       "Artículo 11. Información genética, asesoramiento y cons"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-11",
+      "Artículo 11. Investigación clínica."
     ]
   ],
   "bilingue": [
@@ -13745,6 +13985,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-cuarto-modificacion-del-real-decreto-1363-2018-de-2",
       "Artículo cuarto. Modificación del Real Decreto 1363/201"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title8",
+      "art-28",
+      "Artículo 28. Información sobre el estado de la reutiliz"
     ]
   ],
   "biografia": [
@@ -14019,6 +14265,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-15",
       "Artículo 15. Instalación de puntos de recarga eléctrica"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-7",
+      "Artículo 7. Autovacunas de uso veterinario."
     ]
   ],
   "bioetica": [
@@ -14397,6 +14649,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-8",
       "Artículo 8. Funciones y responsabilidades del profesion"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title4",
+      "art-27",
+      "Artículo 27. Criterios para la designación de LNR."
     ]
   ],
   "bifobico": [
@@ -15131,6 +15389,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-57",
       "Artículo 57. Procedimiento de registro simplificado esp"
+    ],
+    [
+      "BOE-A-2024-10238",
+      "title1",
+      "art-10",
+      "Artículo 10. Secretaría General Técnica."
     ]
   ],
   "bibliometria": [
@@ -15529,6 +15793,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-16",
       "Artículo 16. Subdirecciones generales."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title3",
+      "art-22",
+      "Artículo 22. Amenazas que pueden suponer un riesgo para"
     ]
   ],
   "bioensayo": [
@@ -16199,6 +16469,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-53",
       "Artículo 53. Comunicaciones orientadas al dato."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-43",
+      "Artículo 43. Procedimiento operativo para la coordinaci"
     ]
   ],
   "bianual": [
@@ -16321,6 +16597,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "biera": [
@@ -16567,6 +16849,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-8",
       "Artículo 8. Comité de Gestión del Fondo de Reserva de l"
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title4",
+      "art-29",
+      "Artículo 29. Comité de Gestión del Fondo RED de Flexibi"
     ]
   ]
 };

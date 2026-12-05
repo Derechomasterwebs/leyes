@@ -3425,6 +3425,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-13",
       "Artículo 13. Condiciones de seguridad de los nuevos uso"
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title4",
+      "art-27",
+      "Artículo 27. Actividades de construcción naval."
     ]
   ],
   "navegaciones": [
@@ -5571,6 +5577,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-38",
+      "Artículo 38. Zonas geográficas de UAS generales por raz"
     ]
   ],
   "naturaleza": [
@@ -8339,6 +8351,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-8",
       "Artículo 8. Comité consultivo de protección del puerto."
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title4",
+      "art-27",
+      "Artículo 27. Actividades de construcción naval."
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title3",
+      "art-26",
+      "Artículo 26. Ejecución de garantías reales."
     ]
   ],
   "navieros": [
@@ -11121,6 +11145,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-6",
       "Artículo 6. Seguimiento y notificación adicional del se"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title2",
+      "art-4",
+      "Artículo 4. Compatibilidad del uso del agua regenerada "
     ]
   ],
   "nacera": [
@@ -11977,6 +12007,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-10",
       "Artículo 10. Aplicación de estiércoles, productos ferti"
+    ],
+    [
+      "BOE-A-2024-11373",
+      "title1",
+      "art-1",
+      "Artículo 1. Reducción del precio de los billetes para j"
+    ],
+    [
+      "BOE-A-2024-11373",
+      "title2",
+      "art-6",
+      "Artículo 6. Reducción del precio del Pase Interrail par"
     ]
   ],
   "nacion": [
@@ -14127,6 +14169,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-17",
       "Artículo 17. Dirección General de Políticas de Desarrol"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-19",
+      "Artículo 19. Definición y competencias de la Subdirecci"
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title1",
+      "art-5",
+      "Artículo 5. Normativa de aplicación."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title4",
+      "art-15",
+      "Artículo 15. Declaración de suministradores 5G de alto "
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-20",
+      "Artículo 20. Funciones."
     ]
   ],
   "navarra": [
@@ -15341,6 +15407,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2024-19805",
+      "title1",
+      "art-8",
+      "Artículo 8. Supuestos de dos o más nacionalidades."
     ]
   ],
   "nacientes": [
@@ -17819,6 +17891,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-111",
       "Artículo 111."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "naceran": [
@@ -18123,6 +18201,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-4",
       "Artículo 4. Funcionamiento."
+    ],
+    [
+      "BOE-A-2024-22933",
+      "title1",
+      "art-7",
+      "Artículo 7. Composición del Patronato."
+    ],
+    [
+      "BOE-A-2023-25761",
+      "title1",
+      "art-8",
+      "Artículo 8. El Patronato."
     ]
   ],
   "nasas": [
@@ -18387,6 +18477,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-5",
       "Artículo 5. Cumplimiento de las prescripciones."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-4",
+      "Artículo 4. Código distintivo del marcado de los huevos"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-31",
+      "Artículo 31. Entrega de envíos postales en entornos esp"
     ]
   ],
   "nazantini": [
@@ -18829,6 +18931,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Articulo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos de las personas cooperantes."
     ]
   ],
   "naturalizada": [

@@ -4563,6 +4563,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-30",
       "Artículo 30. Principios."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-11",
+      "Artículo 11. Objeto y finalidad."
     ]
   ],
   "ayudando": [
@@ -4583,6 +4589,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-16",
       "Artículo 16. Unidad responsable de accesibilidad."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-18",
+      "Artículo 18. Prospección y captación de ofertas de empl"
     ]
   ],
   "ayamonte": [

@@ -717,6 +717,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General de Integración y Coordin"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title3",
+      "art-14",
+      "Artículo 14. Información para la vigilancia."
     ]
   ],
   "dramaticos": [
@@ -1027,6 +1033,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title6",
       "art-78",
       "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title2",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "dragados": [

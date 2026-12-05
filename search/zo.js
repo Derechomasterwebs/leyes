@@ -3097,6 +3097,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title5",
       "art-9",
       "Artículo 9. Obligaciones de la autoridad competente."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-25",
+      "Artículo 25. Entidades o agrupaciones ganaderas."
     ]
   ],
   "zoologico": [
@@ -3549,6 +3555,32 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-8",
       "Artículo 8. Funciones y responsabilidades del profesion"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-7",
+      "Artículo 7. Autovacunas de uso veterinario."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-32",
+      "Artículo 32. Receta veterinaria."
+    ]
+  ],
+  "zone": [
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-42",
+      "Artículo 42. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-47",
+      "Artículo 47. Disposiciones comunes sobre procedimiento."
     ]
   ]
 };

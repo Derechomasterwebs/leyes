@@ -164,5 +164,13 @@ window.BOE_SEARCH_SHARDS["ss"] = {
       "art-6",
       "Artículo 6. Régimen de protección preventiva."
     ]
+  ],
+  "ssii": [
+    [
+      "BOE-A-2024-6217",
+      "title1",
+      "art-7",
+      "Artículo 7. Órganos ejecutivos del FEGA."
+    ]
   ]
 };

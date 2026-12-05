@@ -1697,6 +1697,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-25",
+      "Artículo 25. Casilleros domiciliarios."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-27",
+      "Artículo 27. Casilleros concentrados pluridomiciliarios"
     ]
   ],
   "bloqueada": [
@@ -2249,6 +2261,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title5",
       "art-49",
       "Artículo 49. Informes de investigación."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title2",
+      "art-9",
+      "Artículo 9. Prevención, detección, respuesta y conserva"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title5",
+      "art-9",
+      "Artículo 9. Concepto de modificación."
     ]
   ],
   "bloque": [
@@ -3237,6 +3261,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title5",
+      "art-9",
+      "Artículo 9. Concepto de modificación."
     ]
   ],
   "blending": [

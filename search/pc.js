@@ -295,6 +295,12 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General de Derechos de la Infanci"
+    ],
+    [
+      "BOE-A-2024-19805",
+      "title1",
+      "art-4",
+      "Artículo 4. Solicitud de inscripción como residente."
     ]
   ],
   "pca": [

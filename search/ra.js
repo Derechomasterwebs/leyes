@@ -241,6 +241,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-33",
       "Artículo 33. Medidas de protección de la salud."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-13",
+      "Artículo 13. Clasificación de los servicios postales."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title7",
+      "art-13",
+      "Artículo 13. Accidentes e incidentes."
     ]
   ],
   "razon": [
@@ -5209,6 +5221,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones específicas para las empresas "
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-42",
+      "Artículo 42. Principios de actuación de los Abogados de"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de la prestación de servicios ga"
     ]
   ],
   "radial": [
@@ -8243,6 +8267,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-14",
       "Artículo 14. Cooperación."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ratificara": [
@@ -8359,6 +8389,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-135",
       "Artículo 135. Tramitación."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title6",
+      "art-27",
+      "Artículo 27. Competencias."
     ]
   ],
   "razonables": [
@@ -10949,6 +10985,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-74",
+      "Artículo 74. Consulta a la Dirección General de lo Cont"
     ]
   ],
   "racionalizacion": [
@@ -11653,6 +11695,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-19",
       "Artículo 19. Subsecretaría de Asuntos Exteriores, Unión"
+    ],
+    [
+      "BOE-A-2024-8477",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
     ]
   ],
   "razonada": [
@@ -15573,6 +15621,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-7",
       "Artículo 7. Derecho a ser oídas."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title4",
+      "art-14",
+      "Artículo 14. Facultades de la Presidencia y de la Vicep"
     ]
   ],
   "rastrojeras": [
@@ -17651,6 +17705,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title16",
       "art-324",
       "Artículo 324."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-23",
+      "Artículo 23. Definición y competencias de las Abogacías"
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title7",
+      "art-23",
+      "Artículo 23. Supervisión y control de los Servicios Téc"
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title2",
+      "art-16",
+      "Artículo 16. Autoridad laboral competente."
     ]
   ],
   "racismo": [
@@ -19653,6 +19725,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligaciones de las entidades promotoras de"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title3",
+      "art-13",
+      "Artículo 13. Sistemas de Vigilancia en Salud Pública."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title3",
+      "art-21",
+      "Artículo 21. Fines del sistema."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title3",
+      "art-23",
+      "Artículo 23. Comunicación de eventos de carácter urgent"
     ]
   ],
   "ratificadas": [
@@ -20341,6 +20443,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-64",
       "Artículo 64. Los ascendientes."
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title3",
+      "art-20",
+      "Artículo 20. Transmisión mortis causa de explotaciones "
     ]
   ],
   "razonadamente": [
@@ -20565,6 +20673,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-139",
       "Artículo 139."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-49",
+      "Artículo 49. Oposición para el ingreso en el Cuerpo de "
     ]
   ],
   "ratio": [
@@ -20969,6 +21083,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-6",
       "Artículo 6. Actos sujetos a inscripción de la Sección a"
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos y criterios exigibles a las ins"
     ]
   ],
   "ratios": [
@@ -21557,6 +21677,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-39",
       "Artículo 39. Directivas de aeronavegabilidad."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-4",
+      "Artículo 4. Obligaciones del o la titular."
     ]
   ],
   "racionalizar": [
@@ -22301,6 +22427,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-14",
+      "Artículo 14. Especialista en radiofísica hospitalaria."
     ]
   ],
   "rasante": [
@@ -22739,6 +22871,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-13",
       "Artículo 13. Deudas deducibles."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-71",
+      "Artículo 71. Ejercicio de acciones."
     ]
   ],
   "radiactivas": [
@@ -23359,6 +23497,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-24",
+      "Artículo 24. Objetos prohibidos para circular como enví"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "racistas": [
@@ -23939,6 +24089,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title3",
+      "art-21",
+      "Artículo 21. Fines del sistema."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title7",
+      "art-61",
+      "Artículo 61. Cooperación entre Administraciones Pública"
     ]
   ],
   "racionales": [
@@ -24337,6 +24499,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-5",
       "Artículo 5. Jerarquía de prioridades de los agentes de "
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "razonar": [
@@ -24777,6 +24945,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-21",
       "Artículo 21. Información sobre la estructura del grupo "
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-7",
+      "Artículo 7. Obligaciones de las empresas conservadoras "
     ]
   ],
   "radiotelevision": [
@@ -25269,6 +25443,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza, ámbito y régimen jurídico."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title2",
+      "art-2",
+      "Artículo 2. Sede del Colegio."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-19",
+      "Artículo 19. Naturaleza."
     ]
   ],
   "radioelectrico": [
@@ -26893,6 +27079,42 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimientos en radioterapia."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-2",
+      "Artículo 2. Programa de garantía de calidad y seguridad"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de la persona titular del cent"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimientos en medicina nuclear."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-12",
+      "Artículo 12. Formación continuada."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-14",
+      "Artículo 14. Especialista en radiofísica hospitalaria."
     ]
   ],
   "radioastronomia": [
@@ -27159,6 +27381,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Criterios generales y operativos de definic"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title3",
+      "art-23",
+      "Artículo 23. Comunicación de eventos de carácter urgent"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title8",
+      "art-41",
+      "Artículo 41. Centro de Operaciones de Seguridad 5G de r"
     ]
   ],
   "racionalmente": [
@@ -27383,6 +27617,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-91",
       "Artículo 91. Información a suministrar por las Corporac"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title5",
+      "art-36",
+      "Artículo 36. Comprobación del contenido de los envíos."
     ]
   ],
   "ratificando": [
@@ -27657,6 +27897,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-27",
       "Artículo 27. Información sobre el ejercicio de opciones"
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title7",
+      "art-22",
+      "Artículo 22. Habilitación de Servicios Técnicos de Vehí"
     ]
   ],
   "ratificarla": [
@@ -27735,6 +27981,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-19",
       "Artículo 19. Oferta de Empleo Público, contratos y nomb"
+    ],
+    [
+      "BOE-A-2024-12864",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos y funciones."
+    ],
+    [
+      "BOE-A-2024-12864",
+      "title1",
+      "art-11",
+      "Artículo 11. Funciones y composición del Comité Científ"
     ]
   ],
   "race": [
@@ -29125,6 +29383,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Conceptos incluidos en la determinación de "
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "rating": [
@@ -29663,6 +29927,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-14",
       "Artículo 14. Programa de mantenimiento."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-24",
+      "Artículo 24. Objetos prohibidos para circular como enví"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-2",
+      "Artículo 2. Programa de garantía de calidad y seguridad"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-13",
+      "Artículo 13. Información al paciente."
     ]
   ],
   "radiacion": [
@@ -29929,6 +30211,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-14",
+      "Artículo 14. Especialista en radiofísica hospitalaria."
     ]
   ],
   "rastreo": [
@@ -30279,6 +30567,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-80",
       "Artículo 80. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "radiofarmaceuticas": [
@@ -30319,6 +30613,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-decimo-modificacion-de-la-instruccion-tecnica-compl",
       "Artículo décimo. Modificación de la instrucción técnica"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-19",
+      "Artículo 19. Protección de datos de carácter personal."
     ]
   ],
   "radicar": [
@@ -30981,6 +31281,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-21",
       "Artículo 21. Información sobre la estructura del grupo "
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title2",
+      "art-16",
+      "Artículo 16. Autoridad laboral competente."
     ]
   ],
   "radioavisos": [
@@ -31423,6 +31729,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title4",
+      "art-16",
+      "Artículo 16. Determinación de ubicaciones en las que no"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-23",
+      "Artículo 23. Gestión de seguridad por los operadores 5G"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title8",
+      "art-40",
+      "Artículo 40. Facultades del Ministerio para la Transfor"
     ]
   ],
   "rasantes": [
@@ -33761,6 +34085,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-2",
       "Artículo 2. Identificación de los títulos de Técnico De"
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title4",
+      "art-56",
+      "Artículo 56. Juicios rápidos y juicios por delitos leve"
     ]
   ],
   "radiofonicas": [
@@ -34011,6 +34341,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-8",
       "Artículo 8. Oficinas de información y atención al ciuda"
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title2",
+      "art-5",
+      "Artículo 5. Nacionalidad y domicilio."
     ]
   ],
   "radioelectronicos": [
@@ -34093,6 +34429,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title3",
+      "art-3",
+      "Artículo 3. Puesta en servicio de los ascensores."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-5",
+      "Artículo 5. Realización del mantenimiento."
     ]
   ],
   "raid": [
@@ -34533,6 +34881,42 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-15",
       "Artículo 15. Análisis de riesgo y registro y análisis d"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title3",
+      "art-22",
+      "Artículo 22. Amenazas que pueden suponer un riesgo para"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-2",
+      "Artículo 2. Programa de garantía de calidad y seguridad"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimientos en medicina nuclear."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-9",
+      "Artículo 9. Exposiciones accidentales y no intencionada"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-14",
+      "Artículo 14. Especialista en radiofísica hospitalaria."
     ]
   ],
   "radionucleido": [
@@ -34655,6 +35039,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title34",
       "art-574",
       "Artículo 574."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title3",
+      "art-14",
+      "Artículo 14. Información para la vigilancia."
     ]
   ],
   "radiofisica": [
@@ -34735,6 +35125,84 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-17",
       "Artículo 17. Formación continuada de los profesionales."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-2",
+      "Artículo 2. Programa de garantía de calidad y seguridad"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-4",
+      "Artículo 4. Comisión de garantía de calidad y seguridad"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimientos en medicina nuclear."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-6",
+      "Artículo 6. Administración de radiofármacos."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-7",
+      "Artículo 7. Administraciones de radiofármacos con fines"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-8",
+      "Artículo 8. Administración de radiofármacos con fines t"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-9",
+      "Artículo 9. Exposiciones accidentales y no intencionada"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-11",
+      "Artículo 11. Investigación clínica."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-13",
+      "Artículo 13. Información al paciente."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-14",
+      "Artículo 14. Especialista en radiofísica hospitalaria."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-15",
+      "Artículo 15. Pruebas de aceptación del equipamiento."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-16",
+      "Artículo 16. Control de calidad."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-17",
+      "Artículo 17. Programa de mantenimiento."
     ]
   ],
   "radioisotopos": [
@@ -34775,6 +35243,66 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-48",
       "Artículo 48. Requisitos específicos de la autorización "
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-2",
+      "Artículo 2. Programa de garantía de calidad y seguridad"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimientos en medicina nuclear."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-6",
+      "Artículo 6. Administración de radiofármacos."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-7",
+      "Artículo 7. Administraciones de radiofármacos con fines"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-8",
+      "Artículo 8. Administración de radiofármacos con fines t"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-10",
+      "Artículo 10. Historia clínica."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-11",
+      "Artículo 11. Investigación clínica."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-13",
+      "Artículo 13. Información al paciente."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-16",
+      "Artículo 16. Control de calidad."
     ]
   ],
   "radiofarmaco": [
@@ -34801,6 +35329,48 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-48",
       "Artículo 48. Requisitos específicos de la autorización "
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-2",
+      "Artículo 2. Programa de garantía de calidad y seguridad"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimientos en medicina nuclear."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-7",
+      "Artículo 7. Administraciones de radiofármacos con fines"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-8",
+      "Artículo 8. Administración de radiofármacos con fines t"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-10",
+      "Artículo 10. Historia clínica."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-11",
+      "Artículo 11. Investigación clínica."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-13",
+      "Artículo 13. Información al paciente."
     ]
   ],
   "radiofarmacia": [
@@ -34815,6 +35385,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-47",
       "Artículo 47. Exenciones."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-2",
+      "Artículo 2. Programa de garantía de calidad y seguridad"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-4",
+      "Artículo 4. Comisión de garantía de calidad y seguridad"
     ]
   ],
   "rancio": [
@@ -35291,6 +35873,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-13",
       "Artículo 13. Convalidaciones."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-34",
+      "Artículo 34. Comunicaciones aeronáuticas."
     ]
   ],
   "ralizacion": [
@@ -35325,6 +35913,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-32",
       "Artículo 32. Observaciones de terceros a la solicitud."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-45",
+      "Artículo 45. Zonas geográficas de UAS particulares por "
     ]
   ],
   "raro": [
@@ -35413,6 +36007,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4. Aceites vegetales comestibles."
+    ],
+    [
+      "BOE-A-2023-18806",
+      "title1",
+      "articulo-segundo-modificacion-del-reglamento-de-la-administr",
+      "Artículo segundo. Modificación del Reglamento de la Adm"
     ]
   ],
   "rasas": [
@@ -36125,6 +36725,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-9",
       "Artículo 9. Obligaciones de la autoridad competente."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-33",
+      "Artículo 33. Prescripción y uso de medicamentos antimic"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-39",
+      "Artículo 39. Notificación electrónica de prescripciones"
     ]
   ],
   "radiotransmisores": [
@@ -36133,6 +36745,22 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "rapex": [
+    [
+      "BOE-A-2024-11377",
+      "title7",
+      "art-61",
+      "Artículo 61. Cooperación entre Administraciones Pública"
+    ]
+  ],
+  "radioinmunoanalisis": [
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-14",
+      "Artículo 14. Especialista en radiofísica hospitalaria."
     ]
   ]
 };

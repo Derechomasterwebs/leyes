@@ -229,6 +229,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-8",
       "Artículo 8. Creación de títulos multiviaje y bonificaci"
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos y criterios exigibles a las ins"
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-8",
+      "Artículo 8. Resultado de los reconocimientos médicos de"
     ]
   ],
   "rural": [
@@ -1857,6 +1869,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-8",
       "Artículo 8. Las vocalías."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-25",
+      "Artículo 25. Orden del día de la reunión del primer tri"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-26",
+      "Artículo 26. Orden del día de la reunión del último tri"
     ]
   ],
   "rubrica": [
@@ -3055,6 +3079,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-31",
+      "Artículo 31. Entrega de envíos postales en entornos esp"
+    ],
+    [
+      "BOE-A-2023-20995",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-81-2015-de-13",
+      "Artículo primero. Modificación del Real Decreto 81/2015"
+    ],
+    [
+      "BOE-A-2023-20995",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-82-2015-de-13",
+      "Artículo segundo. Modificación del Real Decreto 82/2015"
     ]
   ],
   "rustico": [
@@ -4563,6 +4605,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-17",
       "Artículo 17. Comercio minorista."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title5",
+      "art-18",
+      "Artículo 18. Número y placas de matrícula."
     ]
   ],
   "rubi": [
@@ -5223,6 +5271,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-26",
       "Artículo 26. Inscripción de fincas rústicas."
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "ruinas": [
@@ -5651,6 +5705,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-19",
       "Artículo 19. Ayudas de Estado complementarias a empresa"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-24",
+      "Artículo 24. Objetos prohibidos para circular como enví"
     ]
   ],
   "rubricara": [
@@ -5819,6 +5879,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-8",
+      "Artículo 8. Resultado de los reconocimientos médicos de"
     ]
   ],
   "rutinarios": [
@@ -5999,6 +6065,36 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-239",
       "Artículo 239."
+    ],
+    [
+      "BOE-A-2024-10236",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-10236",
+      "title1",
+      "art-4",
+      "Artículo 4. Excepciones relativas a la producción de pi"
+    ],
+    [
+      "BOE-A-2024-10236",
+      "title1",
+      "art-5",
+      "Artículo 5. Excepciones relativas a la producción y uso"
+    ],
+    [
+      "BOE-A-2024-10236",
+      "title1",
+      "art-6",
+      "Artículo 6. Excepciones relativas a la producción, come"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-7",
+      "Artículo 7. Autovacunas de uso veterinario."
     ]
   ],
   "ruleta": [
@@ -6193,6 +6289,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-47",
       "Artículo 47. Creación de Escalas de técnicos especialis"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title5",
+      "art-19",
+      "Artículo 19. Actuaciones en caso de incumplimiento."
     ]
   ],
   "ruices": [
@@ -6393,6 +6495,28 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-62",
       "Artículo 62. Préstamo a Rumasa."
+    ]
+  ],
+  "rulemaking": [
+    [
+      "BOE-A-2024-11377",
+      "title3",
+      "art-14",
+      "Artículo 14. Certificación de UAS."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title3",
+      "art-17",
+      "Artículo 17. Operaciones de UAS en categoría «específic"
+    ]
+  ],
+  "rumiante": [
+    [
+      "BOE-A-2024-10236",
+      "title1",
+      "art-5",
+      "Artículo 5. Excepciones relativas a la producción y uso"
     ]
   ]
 };

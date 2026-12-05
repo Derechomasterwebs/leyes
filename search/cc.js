@@ -135,6 +135,18 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "title5",
       "art-7",
       "Artículo 7. Modificación del Real Decreto-ley 12/2018, "
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-28",
+      "Artículo 28. Prestación de servicios de respuesta a inc"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title8",
+      "art-39",
+      "Artículo 39. Competencia para la aplicación del ENS5G."
     ]
   ],
   "ccsc": [
@@ -219,6 +231,14 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ]
+  ],
+  "cctv": [
+    [
+      "BOE-A-2024-7258",
+      "title5",
+      "art-9",
+      "Artículo 9. Concepto de modificación."
     ]
   ]
 };

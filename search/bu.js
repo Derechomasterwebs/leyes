@@ -3583,6 +3583,30 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-11",
       "Artículo 11. Obligaciones específicas para las administ"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title3",
+      "art-14",
+      "Artículo 14. Certificación de UAS."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title3",
+      "art-18",
+      "Artículo 18. Operaciones de UAS en categoría «certifica"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "buscan": [
@@ -5883,6 +5907,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-75",
       "Artículo 75. Secretaría."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title5",
+      "art-18",
+      "Artículo 18. Acuerdos."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-24",
+      "Artículo 24. Reuniones."
     ]
   ],
   "bulto": [
@@ -6673,6 +6709,60 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-65",
       "Artículo 65. Excepciones a las normas de seguridad."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-5",
+      "Artículo 5. Tipos de reconocimientos médicos de aptitud"
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos para solicitar los reconocimient"
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-8",
+      "Artículo 8. Resultado de los reconocimientos médicos de"
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-9",
+      "Artículo 9. Expedición de certificados médicos."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-10",
+      "Artículo 10. Periodo de vigencia de los certificados mé"
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title3",
+      "art-14",
+      "Artículo 14. Actividades de sanidad marítima."
     ]
   ],
   "bursatil": [
@@ -8299,6 +8389,36 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-59",
       "Artículo 59. Personal mínimo."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos para solicitar los reconocimient"
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title3",
+      "art-15",
+      "Artículo 15. Recursos humanos."
     ]
   ],
   "buscada": [
@@ -8445,6 +8565,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-6",
       "Artículo 6. Licenciados sanitarios."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title3",
+      "art-15",
+      "Artículo 15. Deber general."
     ]
   ],
   "buscando": [
@@ -8543,6 +8669,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-42",
+      "Artículo 42. Principios de actuación de los Abogados de"
     ]
   ],
   "buscaran": [
@@ -8783,6 +8915,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "burgos": [
@@ -9129,6 +9267,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-59",
       "Artículo 59. Personal mínimo."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-5",
+      "Artículo 5. Tipos de reconocimientos médicos de aptitud"
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos para solicitar los reconocimient"
     ]
   ],
   "bucle": [
@@ -9397,6 +9547,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-19",
+      "Artículo 19. Dirección de entrega de los envíos postale"
     ]
   ],
   "buscadores": [
@@ -10053,6 +10209,72 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-8",
       "Artículo 8. Obligaciones específicas para las empresas "
+    ]
+  ],
+  "buceadoras": [
+    [
+      "BOE-A-2024-12121",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos para solicitar los reconocimient"
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title3",
+      "art-15",
+      "Artículo 15. Recursos humanos."
+    ]
+  ],
+  "buceadora": [
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-5",
+      "Artículo 5. Tipos de reconocimientos médicos de aptitud"
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos para solicitar los reconocimient"
+    ]
+  ],
+  "buzones": [
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-14",
+      "Artículo 14. Franqueo y pago de los servicios postales."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-31",
+      "Artículo 31. Entrega de envíos postales en entornos esp"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title5",
+      "art-36",
+      "Artículo 36. Comprobación del contenido de los envíos."
     ]
   ]
 };

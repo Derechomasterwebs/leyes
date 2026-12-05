@@ -585,6 +585,24 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title2",
+      "art-7",
+      "Artículo 7. Edades mínimas de los pilotos a distancia e"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de seguro mínimo."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-40",
+      "Artículo 40. Zonas geográficas de UAS generales por raz"
     ]
   ],
   "kilovatio": [
@@ -1087,6 +1105,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-41",
+      "Artículo 41. Zonas geográficas de UAS generales por raz"
     ]
   ],
   "kilogramo": [

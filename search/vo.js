@@ -9915,6 +9915,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-2",
       "Artículo 2. Secretaría de Estado de Asuntos Exteriores "
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-47",
+      "Artículo 47. Administración y gestión ordinaria del per"
     ]
   ],
   "votacion": [
@@ -11455,6 +11461,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-18",
       "Artículo 18. Las Secciones."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title5",
+      "art-18",
+      "Artículo 18. Acuerdos."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title8",
+      "art-43",
+      "Artículo 43. Resolución de los expedientes disciplinari"
     ]
   ],
   "voten": [
@@ -12175,6 +12193,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title9",
       "art-62",
       "Artículo 62. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-24",
+      "Artículo 24. Reuniones."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title4",
+      "art-20",
+      "Artículo 20. Ejercicio, derechos, obligaciones y respon"
     ]
   ],
   "vote": [
@@ -13099,6 +13129,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas de buenas prácticas para el sector"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "vocalias": [
@@ -14197,6 +14233,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title2",
+      "art-7",
+      "Artículo 7. Tratamiento integral de la seguridad."
     ]
   ],
   "volcanicas": [
@@ -14355,6 +14397,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-6",
       "Artículo 6. En relación con los riesgos extraordinarios"
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "voluntariedad": [
@@ -14483,6 +14531,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-11",
       "Artículo 11. Voluntariedad del Seguro."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-77",
+      "Artículo 77. Derivación judicial a mediación o a otros "
     ]
   ],
   "volado": [
@@ -14855,6 +14909,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-15",
       "Artículo 15. Embarcación de apoyo a buceadores."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
     ]
   ],
   "voluntarios": [
@@ -15679,6 +15739,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-5",
       "Artículo 5. Coordinación y seguimiento con las comunida"
+    ],
+    [
+      "BOE-A-2024-19805",
+      "title1",
+      "art-7",
+      "Artículo 7. Constancia documental de la inscripción en "
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-2",
+      "Artículo 2. Programa de garantía de calidad y seguridad"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-11",
+      "Artículo 11. Investigación clínica."
     ]
   ],
   "volante": [
@@ -15995,6 +16073,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-132",
       "Artículo 132."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title6",
+      "art-23",
+      "Artículo 23. Composición y régimen electoral."
     ]
   ],
   "votarse": [
@@ -16101,6 +16185,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-123",
       "Artículo 123."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-44",
+      "Artículo 44. Proceso electoral."
     ]
   ],
   "votara": [
@@ -16427,6 +16517,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-15",
       "Artículo 15. El Pleno."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title5",
+      "art-18",
+      "Artículo 18. Acuerdos."
     ]
   ],
   "volantes": [
@@ -17527,6 +17623,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-11",
       "Artículo 11. Obligaciones específicas para las administ"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title3",
+      "art-8",
+      "Artículo 8. Resolución del procedimiento de autorizació"
     ]
   ],
   "volatilidad": [
@@ -18293,6 +18395,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-7",
       "Artículo 7. Régimen de sustituciones."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title6",
+      "art-23",
+      "Artículo 23. Composición y régimen electoral."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title6",
+      "art-34",
+      "Artículo 34. Atribuciones de las personas que ostentan "
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-4",
+      "Artículo 4. Funcionamiento del Órgano de coordinación d"
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title4",
+      "art-29",
+      "Artículo 29. Comité de Gestión del Fondo RED de Flexibi"
     ]
   ],
   "voluminosos": [
@@ -18521,6 +18647,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-97",
       "Artículo 97."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-44",
+      "Artículo 44. Proceso electoral."
     ]
   ],
   "voluntades": [
@@ -18659,6 +18791,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title8",
       "art-47",
       "Artículo 47. Refundición de medidas impuestas."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
     ]
   ],
   "volanta": [
@@ -18753,6 +18891,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-4",
       "Artículo 4. Registro general de establecimientos en el "
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-36",
+      "Artículo 36. Sistemas de emisión de la receta veterinar"
     ]
   ],
   "volantillas": [
@@ -19359,6 +19503,22 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligaciones de la persona titular del cent"
+    ]
+  ],
+  "votan": [
+    [
+      "BOE-A-2024-13319",
+      "title11",
+      "art-52",
+      "Artículo 52. Segregación."
+    ]
+  ],
+  "volando": [
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-39",
+      "Artículo 39. Zonas geográficas de UAS generales por raz"
     ]
   ]
 };

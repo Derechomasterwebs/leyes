@@ -77,6 +77,12 @@ window.BOE_SEARCH_SHARDS["aa"] = {
       "title1",
       "art-5",
       "Artículo 5. Coordinación y cooperación en la aplicación"
+    ],
+    [
+      "BOE-A-2023-18806",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-orden-aaa-2056-2014-de-27",
+      "Artículo cuarto. Modificación de la Orden AAA/2056/2014"
     ]
   ]
 };

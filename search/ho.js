@@ -633,6 +633,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-11",
       "Artículo 11. Obligación del cálculo de la huella de car"
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Órgano de coordinación del Si"
     ]
   ],
   "homologaciones": [
@@ -2403,6 +2409,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-72",
       "Artículo 72. Datos inscribibles."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos de la colegiación."
     ]
   ],
   "hospital": [
@@ -2591,6 +2603,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4. Comisión de garantía de calidad y seguridad"
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title3",
+      "art-6",
+      "Artículo 6. Medida de mitigación considerada equivalent"
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title3",
+      "art-10",
+      "Artículo 10. Reintroducción en el régimen de comercio d"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-13",
+      "Artículo 13. Información al paciente."
     ]
   ],
   "hora": [
@@ -5093,6 +5123,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-26",
       "Artículo 26. Retribuciones del personal del Cuerpo Naci"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-22",
+      "Artículo 22. Funciones del Consejo del Sistema Arbitral"
     ]
   ],
   "homogeneo": [
@@ -5293,6 +5329,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-6",
       "Artículo 6. Procedimiento de integración voluntaria par"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title3",
+      "art-16",
+      "Artículo 16. Comité Técnico del sistema de vigilancia."
     ]
   ],
   "homogeneidad": [
@@ -5937,6 +5979,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-23",
       "Artículo 23. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-42",
+      "Artículo 42. Principios de actuación de los Abogados de"
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-7",
+      "Artículo 7. Realización de los reconocimientos médicos "
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-20",
+      "Artículo 20. Funciones."
     ]
   ],
   "hombre": [
@@ -6865,6 +6925,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-13",
       "Artículo 13. Obligaciones de los titulares de una decla"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title4",
+      "art-7",
+      "Artículo 7. Requisitos Generales."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title2",
+      "art-5",
+      "Artículo 5. Denominación."
     ]
   ],
   "homologara": [
@@ -7739,6 +7811,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-7",
       "Artículo 7. Condiciones mínimas del derecho de acceso, "
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-10",
+      "Artículo 10. Acuerdo complementario de destino a un paí"
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
     ]
   ],
   "hoja": [
@@ -11035,6 +11125,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-20",
       "Artículo 20. Sesiones."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title4",
+      "art-7",
+      "Artículo 7. Requisitos Generales."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title7",
+      "art-37",
+      "Artículo 37. Cuotas."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title8",
+      "art-40",
+      "Artículo 40. De las faltas."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title6",
+      "art-61",
+      "Artículo 61. Infracciones muy graves."
     ]
   ],
   "horario": [
@@ -12713,6 +12827,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos para el otorgamiento de la licen"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-40",
+      "Artículo 40. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-43",
+      "Artículo 43. Canal presencial o digital alternativo."
     ]
   ],
   "hospitalizacion": [
@@ -13547,6 +13673,84 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-17",
       "Artículo 17. Formación continuada de los profesionales."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-2",
+      "Artículo 2. Programa de garantía de calidad y seguridad"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-4",
+      "Artículo 4. Comisión de garantía de calidad y seguridad"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimientos en medicina nuclear."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-6",
+      "Artículo 6. Administración de radiofármacos."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-7",
+      "Artículo 7. Administraciones de radiofármacos con fines"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-8",
+      "Artículo 8. Administración de radiofármacos con fines t"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-9",
+      "Artículo 9. Exposiciones accidentales y no intencionada"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-11",
+      "Artículo 11. Investigación clínica."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-13",
+      "Artículo 13. Información al paciente."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-14",
+      "Artículo 14. Especialista en radiofísica hospitalaria."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-15",
+      "Artículo 15. Pruebas de aceptación del equipamiento."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-16",
+      "Artículo 16. Control de calidad."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-17",
+      "Artículo 17. Programa de mantenimiento."
     ]
   ],
   "hospitalizado": [
@@ -14309,6 +14513,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-10",
       "Artículo 10. Controles sobre el terreno y mecanismos de"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-44",
+      "Artículo 44. Funciones de la Jefatura."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-12",
+      "Artículo 12. Mesa de coordinación y controles oficiales"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-22",
+      "Artículo 22. Funciones del Consejo del Sistema Arbitral"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones de las administraciones públicas "
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title3",
+      "art-15",
+      "Artículo 15. Organización de los sistemas de vigilancia"
     ]
   ],
   "homogeneizar": [
@@ -14559,6 +14793,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-48",
       "Artículo 48. Servicios de investigación privada."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-32",
+      "Artículo 32. Otras condiciones especiales de entrega de"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
     ]
   ],
   "hostales": [
@@ -14591,6 +14837,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-9",
       "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
     ]
   ],
   "hosteleria": [
@@ -16021,6 +16273,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-35",
       "Artículo 35. Capacidad sancionadora."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-10",
+      "Artículo 10. Acreditación de los árbitros."
     ]
   ],
   "hospitalario": [
@@ -16347,6 +16605,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimientos en radioterapia."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-19",
+      "Artículo 19. Principios generales."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-34",
+      "Artículo 34. Uso de medicamentos al margen de la autori"
     ]
   ],
   "honorables": [
@@ -17143,6 +17413,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title6",
+      "art-31",
+      "Artículo 31. Condiciones de suministro a distancia de m"
     ]
   ],
   "hospitales": [
@@ -17643,6 +17919,66 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-24",
       "Artículo 24. Estudios intervencionistas del funcionamie"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-39",
+      "Artículo 39. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-32",
+      "Artículo 32. Otras condiciones especiales de entrega de"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title3",
+      "art-5",
+      "Artículo 5. Solicitud de exclusión del régimen de comer"
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title3",
+      "art-6",
+      "Artículo 6. Medida de mitigación considerada equivalent"
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title3",
+      "art-7",
+      "Artículo 7. Arrastre de cuota de emisiones en el period"
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title3",
+      "art-8",
+      "Artículo 8. Entrega de derechos de emisión."
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title3",
+      "art-9",
+      "Artículo 9. Solicitudes de asignación gratuita de derec"
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title3",
+      "art-10",
+      "Artículo 10. Reintroducción en el régimen de comercio d"
     ]
   ],
   "horizontal": [
@@ -18437,6 +18773,48 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title8",
       "art-206",
       "Artículo 206."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-30",
+      "Artículo 30. Unidades horizontales de apoyo."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-19",
+      "Artículo 19. Protección de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-39",
+      "Artículo 39. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-40",
+      "Artículo 40. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-25",
+      "Artículo 25. Casilleros domiciliarios."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-31",
+      "Artículo 31. Entrega de envíos postales en entornos esp"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "honorarios": [
@@ -19413,6 +19791,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title5",
+      "art-18",
+      "Artículo 18. Número y placas de matrícula."
     ]
   ],
   "homologada": [
@@ -21559,6 +21943,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-6",
       "Artículo 6. Dirección General para África."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-30",
+      "Artículo 30. Unidades horizontales de apoyo."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-39",
+      "Artículo 39. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-23",
+      "Artículo 23. Gestión de seguridad por los operadores 5G"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-24",
+      "Artículo 24. Gestión de seguridad por los suministrador"
     ]
   ],
   "honorario": [
@@ -21847,6 +22255,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones específicas para las empresas "
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-66",
+      "Artículo 66. Ámbito de la representación y defensa."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-11",
+      "Artículo 11. Sistema de controles."
     ]
   ],
   "homologuen": [
@@ -22307,6 +22727,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-104",
       "Artículo 104. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-10",
+      "Artículo 10. Acuerdo complementario de destino a un paí"
     ]
   ],
   "hospederia": [
@@ -23003,6 +23429,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-9",
       "Artículo 9. Zona de policía."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-39",
+      "Artículo 39. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-40",
+      "Artículo 40. Zonas geográficas de UAS generales por raz"
     ]
   ],
   "hormigon": [
@@ -23653,6 +24091,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4. Preselección o selección de los participant"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title2",
+      "art-7",
+      "Artículo 7. Tratamiento integral de la seguridad."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-27",
+      "Artículo 27. Gestión de seguridad por los Centros de Op"
     ]
   ],
   "homologando": [
@@ -24061,6 +24511,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title4",
+      "art-12",
+      "Artículo 12. Usos admitidos de las aguas regeneradas."
     ]
   ],
   "homonimas": [
@@ -25125,6 +25581,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Derecho a la obtención del pasaporte provis"
+    ],
+    [
+      "BOE-A-2024-19805",
+      "title1",
+      "art-4",
+      "Artículo 4. Solicitud de inscripción como residente."
     ]
   ],
   "homotetica": [
@@ -25345,6 +25807,14 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title22",
       "art-468",
       "Art. 468."
+    ]
+  ],
+  "holistica": [
+    [
+      "BOE-A-2024-12379",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ]
 };

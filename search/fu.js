@@ -19011,6 +19011,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Contenido del derecho de defensa."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title5",
+      "art-36",
+      "Artículo 36. Comprobación del contenido de los envíos."
     ]
   ],
   "fundadas": [
@@ -22169,6 +22175,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-33",
       "Artículo 33. Selección de contratista y adjudicación de"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title8",
+      "art-63",
+      "Artículo 63. Obligación de relacionarse electrónicament"
     ]
   ],
   "fundamentada": [
@@ -22309,6 +22321,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-6",
       "Artículo 6. Principios de la enseñanza de formación."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-40",
+      "Artículo 40. Reconvención del empresario y modificación"
     ]
   ],
   "fundamento": [
@@ -25171,6 +25189,54 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-16",
       "Artículo 16. Secretaría de Estado de Cooperación Intern"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-3",
+      "Artículo 3. Organización de la Abogacía General del Est"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-17",
+      "Artículo 17. Departamentos."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-20",
+      "Artículo 20. Definición y competencias de la Subdirecci"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-23",
+      "Artículo 23. Definición y competencias de las Abogacías"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-16",
+      "Artículo 16. Naturaleza de la Comisión de Juntas Arbitr"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-19",
+      "Artículo 19. Naturaleza del Consejo del Sistema Arbitra"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title4",
+      "art-25",
+      "Artículo 25. Sistema de gestión."
     ]
   ],
   "funcionario": [
@@ -27219,6 +27285,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-17",
       "Artículo 17. Dirección General de Políticas de Desarrol"
+    ],
+    [
+      "BOE-A-2024-10238",
+      "title1",
+      "art-9",
+      "Artículo 9. Subsecretaría de Trabajo y Economía Social."
     ]
   ],
   "futura": [
@@ -27977,6 +28049,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-32",
       "Artículo 32. Acciones."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-29",
+      "Artículo 29. Descripción de los servicios."
     ]
   ],
   "fusionados": [
@@ -30191,6 +30269,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-35",
       "Artículo 35. Ejecución del mantenimiento de la aeronave"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-43",
+      "Artículo 43. Canal presencial o digital alternativo."
     ]
   ],
   "funcionar": [
@@ -30511,6 +30595,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-8",
       "Artículo 8. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title11",
+      "art-52",
+      "Artículo 52. Segregación."
     ]
   ],
   "fumando": [
@@ -30891,6 +30981,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "fuero": [
@@ -31025,6 +31121,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-61",
       "Artículo 61"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-72",
+      "Artículo 72. Fuero territorial del Estado."
     ]
   ],
   "funcionara": [
@@ -31441,6 +31543,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-47",
       "Artículo 47. Organización de la Comisión Asesora."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-43",
+      "Artículo 43. Canal presencial o digital alternativo."
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición del Órgano de coordinación del "
     ]
   ],
   "fuesen": [
@@ -32495,6 +32609,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-75",
+      "Artículo 75. Disposición de la acción procesal."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-22",
+      "Artículo 22. Medidas comunes para la gestión de segurid"
     ]
   ],
   "funciona": [
@@ -32991,6 +33117,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-undecimo",
       "Artículo undécimo."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title6",
+      "art-26",
+      "Artículo 26. Dotación fundacional."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title6",
+      "art-27",
+      "Artículo 27. Patrimonio de la Fundación."
     ]
   ],
   "fundar": [
@@ -33859,6 +33997,42 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-49",
+      "Artículo 49. Oposición para el ingreso en el Cuerpo de "
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-52",
+      "Artículo 52. Letrados habilitados."
+    ],
+    [
+      "BOE-A-2024-12864",
+      "title1",
+      "art-8",
+      "Artículo 8. Nombramiento, cese y suplencia de la Direcc"
+    ],
+    [
+      "BOE-A-2024-8477",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title1",
+      "art-4",
+      "Artículo 4. Comisión tripartita del Mecanismo RED secto"
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title4",
+      "art-30",
+      "Artículo 30. Comisión Social de Seguimiento del Fondo R"
     ]
   ],
   "funerario": [
@@ -34229,6 +34403,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-6",
       "Artículo 6. Derecho de información."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title2",
+      "art-6",
+      "Artículo 6. Fines."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title5",
+      "art-43",
+      "Artículo 43. Informes."
     ]
   ],
   "funde": [
@@ -34741,6 +34933,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-25",
       "Artículo 25. Moción de censura."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title3",
+      "art-8",
+      "Artículo 8. Documentación a presentar en el Servicio Té"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-39",
+      "Artículo 39. Moción de censura."
     ]
   ],
   "fundadamente": [
@@ -35521,6 +35725,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-66",
       "Artículo 66. Criterios de adjudicación del contrato."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title3",
+      "art-11",
+      "Artículo 11. Financiación y asignación de recursos."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title6",
+      "art-28",
+      "Artículo 28. Destino de las rentas e ingresos."
     ]
   ],
   "fusionadas": [
@@ -36221,6 +36437,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-5",
       "Artículo 5. Contenido de los derechos exclusivos."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-59",
+      "Artículo 59. Contenido de los informes."
     ]
   ],
   "funcionalidad": [
@@ -36739,6 +36961,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-52",
       "Artículo 52. Tipos de medidas."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title4",
+      "art-17",
+      "Artículo 17. Diversificación en la cadena de suministro"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title5",
+      "art-18",
+      "Artículo 18. Análisis de riesgos por los operadores 5G."
     ]
   ],
   "fundamentara": [
@@ -37105,6 +37339,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-16",
       "Artículo 16. Constitución de sociedades de responsabili"
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title2",
+      "art-3",
+      "Artículo 3. Régimen jurídico."
     ]
   ],
   "fundicion": [
@@ -38103,6 +38343,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-65",
       "Artículo 65. Excepciones a las normas de seguridad."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-61",
+      "Artículo 61. Informes discrepantes."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-62",
+      "Artículo 62. Consultas a la Dirección General de lo Con"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-18",
+      "Artículo 18. Funciones de la Comisión de Juntas Arbitra"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-32",
+      "Artículo 32. Presentación de solicitudes de arbitraje."
     ]
   ],
   "funcionaran": [
@@ -38239,6 +38503,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-4",
       "Artículo 4. Evaluación previa de nuevas medidas y segui"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-27",
+      "Artículo 27. Gestión de seguridad por los Centros de Op"
     ]
   ],
   "fundamenten": [
@@ -38451,6 +38721,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-23",
       "Artículo 23. Comisión de coordinación."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-75",
+      "Artículo 75. Disposición de la acción procesal."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-18",
+      "Artículo 18. Funciones de la Comisión de Juntas Arbitra"
     ]
   ],
   "fundamentadas": [
@@ -38525,6 +38807,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-9",
       "Artículo 9. Comisión Asesora de Inversiones del Fondo d"
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title4",
+      "art-29",
+      "Artículo 29. Comité de Gestión del Fondo RED de Flexibi"
     ]
   ],
   "fundamentarlo": [
@@ -39035,6 +39323,36 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-34",
       "Artículo 34. Evaluación académica del alumnado."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-48",
+      "Artículo 48. Adscripción del Cuerpo de Abogados del Est"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-50",
+      "Artículo 50. Provisión de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-52",
+      "Artículo 52. Letrados habilitados."
+    ],
+    [
+      "BOE-A-2024-12864",
+      "title1",
+      "art-11",
+      "Artículo 11. Funciones y composición del Comité Científ"
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-4",
+      "Artículo 4. Funcionamiento del Órgano de coordinación d"
     ]
   ],
   "funcionarial": [
@@ -39229,6 +39547,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-2",
       "Artículo 2. Fines esenciales."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-6",
+      "Artículo 6. Relación jurídica con la entidad promotora "
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines y funciones del Colegio."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "fundarse": [
@@ -39573,6 +39915,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-44",
+      "Artículo 44. Proceso electoral."
     ]
   ],
   "funcionado": [
@@ -40379,6 +40727,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-17",
       "Artículo 17. Pagos a los proveedores."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title4",
+      "art-16",
+      "Artículo 16. Piezas de imposible o difícil obtención."
     ]
   ],
   "fusiones": [
@@ -42377,6 +42731,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-48",
       "Artículo 48. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
     ]
   ],
   "fundador": [

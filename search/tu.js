@@ -3917,6 +3917,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-7",
       "Artículo 7. Condiciones mínimas del derecho de acceso, "
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title3",
+      "art-6",
+      "Artículo 6. Inversiones en suelo."
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title3",
+      "art-15",
+      "Artículo 15. Condiciones para el arrendamiento de inmue"
+    ],
+    [
+      "BOE-A-2024-11373",
+      "title1",
+      "art-2",
+      "Artículo 2. Reducción del precio del billete para jóven"
+    ],
+    [
+      "BOE-A-2024-11373",
+      "title1",
+      "art-3",
+      "Artículo 3. Reducción del precio del billete para jóven"
     ]
   ],
   "tuvieran": [
@@ -4983,6 +5007,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-11",
+      "Artículo 11. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-12",
+      "Artículo 12. Elaboración de un perfil individualizado."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-13",
+      "Artículo 13. Tutorización individual, asesoramiento con"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-41",
+      "Artículo 41. Instrumentos garantizados en la prestación"
     ]
   ],
   "tutorizado": [
@@ -5631,6 +5679,36 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-35",
       "Artículo 35. Evaluación de las actitudes y valores del "
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-13",
+      "Artículo 13. Tutorización individual, asesoramiento con"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-14",
+      "Artículo 14. Itinerario o plan de actuación."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-21",
+      "Artículo 21. Apoyo a los procesos de recolocación."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-39",
+      "Artículo 39. Actuaciones de activación de las personas "
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title5",
+      "art-45",
+      "Artículo 45. Suscripción del acuerdo de actividad."
     ]
   ],
   "tutor": [
@@ -11189,6 +11267,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title13",
       "art-288",
       "Artículo 288."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title3",
+      "art-9",
+      "Artículo 9. Actuación del Servicio Técnico de Vehículos"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title6",
+      "art-62",
+      "Artículo 62. Infracciones graves."
     ]
   ],
   "tuvo": [
@@ -11683,6 +11773,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-9",
       "Artículo 9. Inscripción, actualización y baja en el reg"
+    ],
+    [
+      "BOE-A-2023-16729",
+      "title4",
+      "art-19",
+      "Artículo 19. Renuncia voluntaria."
     ]
   ],
   "tuviesen": [
@@ -12279,6 +12375,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-15",
       "Artículo 15. Recursos contra actos censales y liquidato"
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title5",
+      "art-18",
+      "Artículo 18. Número y placas de matrícula."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title6",
+      "art-63",
+      "Artículo 63. Infracciones leves."
     ]
   ],
   "tutelado": [
@@ -13439,6 +13547,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-25",
       "Artículo 25. Bienes y servicios de naturaleza turística"
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title3",
+      "art-6",
+      "Artículo 6. Inversiones en suelo."
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title3",
+      "art-15",
+      "Artículo 15. Condiciones para el arrendamiento de inmue"
     ]
   ],
   "tumbas": [
@@ -13735,6 +13855,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-101",
       "Artículo 101. Tipos impositivos en el Impuesto sobre el"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-19",
+      "Artículo 19. Naturaleza."
     ]
   ],
   "tutorizada": [
@@ -13755,6 +13881,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-66",
       "Artículo 66. Régimen general."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-13",
+      "Artículo 13. Tutorización individual, asesoramiento con"
     ]
   ],
   "turnado": [
@@ -14401,6 +14533,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title3",
+      "art-15",
+      "Artículo 15. Condiciones para el arrendamiento de inmue"
     ]
   ],
   "tuberia": [
@@ -16157,6 +16295,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-12",
       "Artículo 12. Régimen especial de movimiento y pruebas s"
+    ],
+    [
+      "BOE-A-2023-20995",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-82-2015-de-13",
+      "Artículo segundo. Modificación del Real Decreto 82/2015"
     ]
   ],
   "tuberosum": [

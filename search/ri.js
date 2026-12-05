@@ -2323,6 +2323,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title2",
+      "art-3",
+      "Artículo 3. Régimen jurídico."
     ]
   ],
   "rinones": [
@@ -8353,6 +8359,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-22",
       "Artículo 22. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title7",
+      "art-24",
+      "Artículo 24. Fomento de la reutilización del agua a tra"
     ]
   ],
   "riberas": [
@@ -9649,6 +9661,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title12",
       "art-262",
       "Artículo 262."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-40",
+      "Artículo 40. Obligaciones del personal de las Inspeccio"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-42",
+      "Artículo 42. Principios de actuación de los Abogados de"
     ]
   ],
   "ritmos": [
@@ -9755,6 +9779,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-85",
       "Artículo 85. Deducciones de la cuota."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title4",
+      "art-7",
+      "Artículo 7. Requisitos Generales."
     ]
   ],
   "rinv": [
@@ -10029,6 +10059,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-40",
       "Artículo 40. Exacción de los tributos y normativa aplic"
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "rinda": [
@@ -11231,6 +11267,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "riaza": [
@@ -11683,6 +11725,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-4",
       "Artículo 4. Centro Nacional de Referencia de bienestar "
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title3",
+      "art-17",
+      "Artículo 17. Operaciones de UAS en categoría «específic"
     ]
   ],
   "riva": [

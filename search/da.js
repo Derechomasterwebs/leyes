@@ -4325,6 +4325,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title7",
       "art-87",
       "Artículo 87. Procedimiento de tramitación."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-42",
+      "Artículo 42. Principios de actuación de los Abogados de"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-78",
+      "Artículo 78. Recursos contra resoluciones judiciales."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title3",
+      "art-21",
+      "Artículo 21. Fines del sistema."
     ]
   ],
   "datos": [
@@ -6343,6 +6361,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios de transparencia, de participaci"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-23",
+      "Artículo 23. Exigencias de funcionamiento."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title5",
+      "art-28",
+      "Artículo 28. Condiciones de venta a distancia de medica"
     ]
   ],
   "dato": [
@@ -10367,6 +10397,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-11",
       "Artículo 11. Procedimiento de revocación."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-36",
+      "Artículo 36. Comprobación de existencia de convenio arb"
     ]
   ],
   "dada": [
@@ -11493,6 +11529,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-11",
       "Artículo 11. Constitución, comunicación y funcionamient"
+    ],
+    [
+      "BOE-A-2024-19805",
+      "title1",
+      "art-6",
+      "Artículo 6. Inscripción y alta como no residente."
     ]
   ],
   "danoso": [
@@ -11977,6 +12019,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-13",
       "Artículo 13. Enseñanzas artísticas profesionales."
+    ],
+    [
+      "BOE-A-2024-22933",
+      "title1",
+      "art-7",
+      "Artículo 7. Composición del Patronato."
     ]
   ],
   "darsele": [
@@ -12757,6 +12805,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-37",
       "Artículo 37. Requisitos para el ejercicio de la activid"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title2",
+      "art-4",
+      "Artículo 4. Compatibilidad del uso del agua regenerada "
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title4",
+      "art-27",
+      "Artículo 27. Base de datos de empresarios adheridos al "
     ]
   ],
   "darles": [
@@ -12849,6 +12909,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificaciones de la Ley 34/2002, de 11 de "
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-27",
+      "Artículo 27. El Consejo Territorial de Dirección."
     ]
   ],
   "dacion": [
@@ -14265,6 +14331,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-34",
       "Artículo 34. Examen sustantivo y resolución."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-32",
+      "Artículo 32. Funciones de la Tesorería."
     ]
   ],
   "danen": [
@@ -14403,6 +14475,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-5",
       "Artículo 5. Beneficiarios."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-33",
+      "Artículo 33. Envíos rehusados."
     ]
   ],
   "damasquinados": [

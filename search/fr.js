@@ -2035,6 +2035,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-15",
       "Artículo 15. Regulación de usos que puedan dar lugar a "
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-40",
+      "Artículo 40. Zonas geográficas de UAS generales por raz"
     ]
   ],
   "fresco": [
@@ -3231,6 +3237,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas de buenas prácticas para el sector"
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-8",
+      "Artículo 8. Etiquetado facultativo."
     ]
   ],
   "frontera": [
@@ -4079,6 +4091,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-80",
       "Artículo 80. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2024-10236",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fraude": [
@@ -5387,6 +5405,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-33-bis",
       "Art. 33 bis. Fraccionamiento del pago de las deudas der"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-19",
+      "Artículo 19. Principios generales."
     ]
   ],
   "fraccionaria": [
@@ -8081,6 +8105,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-18",
       "Artículo 18. Plan Nacional de control de las pérdidas y"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title5",
+      "art-28",
+      "Artículo 28. Condiciones de venta a distancia de medica"
     ]
   ],
   "francesa": [
@@ -8853,6 +8883,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones específicas para las empresas "
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-7",
+      "Artículo 7. Autovacunas de uso veterinario."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-8",
+      "Artículo 8. Fórmulas magistrales y preparados oficinale"
     ]
   ],
   "fronteriza": [
@@ -10971,6 +11013,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-17",
       "Artículo 17. Régimen especial de bienes usados, objetos"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-14",
+      "Artículo 14. Franqueo y pago de los servicios postales."
     ]
   ],
   "frecuentado": [
@@ -11079,6 +11127,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-37",
       "Artículo 37. Requisitos para el ejercicio de la activid"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-22",
+      "Artículo 22. Requisitos de instalaciones."
     ]
   ],
   "franco": [
@@ -12203,6 +12257,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-14",
       "Artículo 14. Medidas para facilitar la ejecución del Re"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "fraudulentamente": [
@@ -12917,6 +12977,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-27",
       "Artículo 27. Otras prácticas engañosas."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title4",
+      "art-29",
+      "Artículo 29. Baja en las bases de datos de empresarios "
     ]
   ],
   "fraccionados": [
@@ -14819,6 +14885,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-12",
       "Artículo 12. Programa de control de calidad de las etap"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-24",
+      "Artículo 24. Farmacéutico responsable."
     ]
   ],
   "francisco": [
@@ -14879,6 +14951,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-20",
       "Artículo 20. Contribuciones especiales."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-37",
+      "Artículo 37. Prescripción y uso de medicamentos en el e"
     ]
   ],
   "fraccionar": [
@@ -15611,6 +15689,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-22",
       "Artículo 22. Distancias y velocidad exigible."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title5",
+      "art-19",
+      "Artículo 19. Normas de circulación."
     ]
   ],
   "frontales": [
@@ -15711,6 +15795,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-22",
       "Artículo 22. Seguimiento del asesoramiento en fertiliza"
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado de estuches y embalajes de huevo"
     ]
   ],
   "frenar": [
@@ -16059,6 +16149,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-13",
       "Artículo 13. Estiércoles: valor agronómico y aplicación"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-28",
+      "Artículo 28. Prestación de servicios de respuesta a inc"
     ]
   ],
   "fracturacion": [
@@ -16975,6 +17071,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-8",
       "Artículo 8. Estructura básica del organismo autónomo."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-14",
+      "Artículo 14. Franqueo y pago de los servicios postales."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-26",
+      "Artículo 26. Gestión de casilleros domiciliarios por lo"
     ]
   ],
   "fregeneda": [
@@ -17125,6 +17233,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-17",
       "Artículo 17. Estructuras de espacio aéreo asociadas a l"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-32",
+      "Artículo 32. Receta veterinaria."
     ]
   ],
   "fraccionandose": [
@@ -17699,6 +17813,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title9",
       "art-33-5",
       "Artículo 33. Vertidos de aguas residuales."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title2",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "fresno": [
@@ -17943,6 +18063,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos de los vehículos para ser clasif"
     ]
   ],
   "freno": [
@@ -17981,6 +18107,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-25",
       "Artículo 25. Medidas de recuperación del potencial prod"
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title5",
+      "art-19",
+      "Artículo 19. Normas de circulación."
     ]
   ],
   "franquearlas": [
@@ -18295,6 +18427,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-81",
       "Artículo 81. Modificación de la Ley 24/1998, de 13 de j"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-14",
+      "Artículo 14. Franqueo y pago de los servicios postales."
     ]
   ],
   "frigiliana": [

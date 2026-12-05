@@ -2645,6 +2645,30 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title1",
       "art-9",
       "Artículo 9. Jornada de trabajo."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-22",
+      "Artículo 22. Definición y competencias del Gabinete Téc"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title4",
+      "art-25",
+      "Artículo 25. Funciones de los LNR."
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Órgano de coordinación del Si"
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas aplicables."
     ]
   ],
   "joven": [
@@ -3109,6 +3133,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title2",
       "art-20",
       "Artículo 20. Beneficios fiscales especiales."
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "joyas": [
@@ -3443,6 +3473,20 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title3",
       "art-81",
       "Artículo 81. Prestación de servicios con armas."
+    ]
+  ],
+  "joint": [
+    [
+      "BOE-A-2024-11377",
+      "title3",
+      "art-14",
+      "Artículo 14. Certificación de UAS."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title3",
+      "art-17",
+      "Artículo 17. Operaciones de UAS en categoría «específic"
     ]
   ]
 };

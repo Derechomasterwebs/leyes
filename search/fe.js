@@ -10089,6 +10089,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-27",
       "Artículo 27. Retracto."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title6",
+      "art-46",
+      "Artículo 46. Naturaleza y dependencia del Registro."
     ]
   ],
   "ferias": [
@@ -10907,6 +10913,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-21",
       "Artículo 21. Exhibiciones."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-22",
+      "Artículo 22. Información y asesoramiento sobre ofertas "
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
     ]
   ],
   "ferrocarriles": [
@@ -12579,6 +12597,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-80",
       "Artículo 80. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2024-4862",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "ferrocarril": [
@@ -14377,6 +14401,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-23",
       "Artículo 23. Competencias."
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición del Órgano de coordinación del "
     ]
   ],
   "fermentada": [
@@ -15107,6 +15137,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-7",
       "Artículo 7. Información al paciente."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimientos en medicina nuclear."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-10",
+      "Artículo 10. Historia clínica."
     ]
   ],
   "felicitaciones": [
@@ -16051,6 +16093,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title3",
+      "art-14",
+      "Artículo 14. Reglas específicas en materia de suscripci"
     ]
   ],
   "festivo": [
@@ -16645,6 +16693,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-64",
       "Artículo 64. Contrato con porteadores sucesivos."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-38",
+      "Artículo 38. Gases medicinales."
     ]
   ],
   "feminizadas": [
@@ -17593,6 +17647,72 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-7",
       "Artículo 7. Dirección General de Alimentación."
+    ],
+    [
+      "BOE-A-2024-6217",
+      "title1",
+      "articulo-unico-aprobacion-del-estatuto",
+      "Artículo único. Aprobación del Estatuto."
+    ],
+    [
+      "BOE-A-2024-6217",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica y adscripción."
+    ],
+    [
+      "BOE-A-2024-6217",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2024-6217",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2024-6217",
+      "title1",
+      "art-4",
+      "Artículo 4. Estructura."
+    ],
+    [
+      "BOE-A-2024-6217",
+      "title1",
+      "art-5",
+      "Artículo 5. Presidencia del FEGA."
+    ],
+    [
+      "BOE-A-2024-6217",
+      "title1",
+      "art-6",
+      "Artículo 6. Consejo Rector."
+    ],
+    [
+      "BOE-A-2024-6217",
+      "title1",
+      "art-7",
+      "Artículo 7. Órganos ejecutivos del FEGA."
+    ],
+    [
+      "BOE-A-2024-6217",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de personal."
+    ],
+    [
+      "BOE-A-2024-6217",
+      "title1",
+      "art-9",
+      "Artículo 9. Recursos económicos, patrimonio y participa"
+    ],
+    [
+      "BOE-A-2024-6217",
+      "title1",
+      "art-12",
+      "Artículo 12. Impugnación y reclamaciones contra actos d"
     ]
   ],
   "fempa": [
@@ -18047,6 +18167,42 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General de Desarrollo Rural, Inno"
+    ],
+    [
+      "BOE-A-2024-6217",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2024-6217",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2024-6217",
+      "title1",
+      "art-7",
+      "Artículo 7. Órganos ejecutivos del FEGA."
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, adscripción, fines, régimen jurídic"
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición del Órgano de coordinación del "
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Órgano de coordinación del Si"
     ]
   ],
   "feaga": [
@@ -18283,6 +18439,42 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-12",
       "Artículo 12. Resolución."
+    ],
+    [
+      "BOE-A-2024-6217",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2024-6217",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2024-6217",
+      "title1",
+      "art-7",
+      "Artículo 7. Órganos ejecutivos del FEGA."
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, adscripción, fines, régimen jurídic"
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición del Órgano de coordinación del "
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Órgano de coordinación del Si"
     ]
   ],
   "fep": [
@@ -18537,6 +18729,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos de la solicitud de prestación de"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-11",
+      "Artículo 11. Transporte de medicamentos."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title8",
+      "art-41",
+      "Artículo 41. Registro de tratamientos con medicamentos "
     ]
   ],
   "fecharlo": [
@@ -19345,6 +19549,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-107",
       "Artículo 107. Constancia de la recepción de la informac"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-11",
+      "Artículo 11. Transporte de medicamentos."
     ]
   ],
   "fermentados": [
@@ -20235,6 +20445,14 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas de buenas prácticas a desempeñar p"
+    ]
+  ],
+  "feprl": [
+    [
+      "BOE-A-2024-5479",
+      "title2",
+      "art-1",
+      "Artículo 1. Denominación, naturaleza, carácter y objeto"
     ]
   ]
 };

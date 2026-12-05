@@ -79,6 +79,24 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title2",
       "art-11",
       "Artículo 11. Comunicación del resultado de la casación "
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-9",
+      "Artículo 9. Orden Ministerial por la que se aprueban la"
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title3",
+      "art-30",
+      "Artículo 30. Instalaciones renovables marinas innovador"
     ]
   ],
   "eolicidad": [
@@ -159,6 +177,18 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title9",
       "art-182",
       "Artículo 182. Bonificaciones singulares."
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-9",
+      "Artículo 9. Orden Ministerial por la que se aprueban la"
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title3",
+      "art-30",
+      "Artículo 30. Instalaciones renovables marinas innovador"
     ]
   ],
   "eod": [
@@ -209,6 +239,14 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title6",
       "art-58",
       "Artículo 58."
+    ]
+  ],
+  "eolico": [
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-9",
+      "Artículo 9. Orden Ministerial por la que se aprueban la"
     ]
   ]
 };

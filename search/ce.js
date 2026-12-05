@@ -10237,6 +10237,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-39",
       "Artículo 39. Acciones previas frente a empresarios y pr"
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title3",
+      "art-27",
+      "Artículo 27. Patentes, marcas, propiedad industrial, in"
     ]
   ],
   "certificado": [
@@ -14045,6 +14051,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-78",
       "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-8",
+      "Artículo 8. Etiquetado facultativo."
     ]
   ],
   "cebo": [
@@ -17957,6 +17969,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-8",
+      "Artículo 8. Naturaleza de los órganos arbitrales."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title6",
+      "art-61",
+      "Artículo 61. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title4",
+      "art-19",
+      "Artículo 19. La Secretaría del Patronato, de la Comisió"
     ]
   ],
   "celebradas": [
@@ -18549,6 +18579,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-9",
       "Artículo 9. Inscripción, actualización y baja en el reg"
+    ],
+    [
+      "BOE-A-2024-20402",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "celebrar": [
@@ -22897,6 +22933,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-10",
       "Artículo 10. Comisión Permanente."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title5",
+      "art-16",
+      "Artículo 16. Convocatorias ordinarias."
     ]
   ],
   "cedida": [
@@ -23597,6 +23639,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-68",
+      "Artículo 68. Deber de colaboración en el ejercicio de l"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-75",
+      "Artículo 75. Disposición de la acción procesal."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligación de resolución de reclamaciones "
     ]
   ],
   "cesionaria": [
@@ -27555,6 +27615,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-22",
       "Artículo 22. Elección y procedimiento."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-41",
+      "Artículo 41. Presentación de personas candidatas."
     ]
   ],
   "cerrado": [
@@ -29275,6 +29341,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-2",
       "Artículo 2. Determinación de los excedentes de las enti"
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title5",
+      "art-19",
+      "Artículo 19. Normas de circulación."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
     ]
   ],
   "cesados": [
@@ -29523,6 +29607,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-99",
       "Artículo 99"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title6",
+      "art-35",
+      "Artículo 35. Cese de miembros de la Junta Directiva."
     ]
   ],
   "cesado": [
@@ -31199,6 +31289,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-132",
       "Artículo 132. Administraciones de Lotería y Despachos d"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title5",
+      "art-9",
+      "Artículo 9. Concepto de modificación."
     ]
   ],
   "celebra": [
@@ -31963,6 +32059,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-69",
       "Artículo 69. Funciones."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-22",
+      "Artículo 22. Naturaleza."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-36",
+      "Artículo 36. Cese."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-39",
+      "Artículo 39. Moción de censura."
     ]
   ],
   "cesara": [
@@ -32721,6 +32835,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-32",
       "Artículo 32. Moción de censura."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-39",
+      "Artículo 39. Moción de censura."
     ]
   ],
   "cesante": [
@@ -33481,6 +33601,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-19",
       "Artículo 19. Oferta de Empleo Público, contratos y nomb"
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title2",
+      "art-5",
+      "Artículo 5. Sustitución de profesionales de la Procura "
     ]
   ],
   "cedido": [
@@ -36307,6 +36433,48 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title4",
+      "art-15",
+      "Artículo 15. Resolución de concesión del uso de aguas r"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de seguro mínimo."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title3",
+      "art-18",
+      "Artículo 18. Operaciones de UAS en categoría «certifica"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title3",
+      "art-19",
+      "Artículo 19. Certificación de operadores de UAS de LCI "
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-35",
+      "Artículo 35. Equipamiento."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title8",
+      "art-64",
+      "Artículo 64. Normas sobre procedimiento administrativo "
     ]
   ],
   "celebrando": [
@@ -36681,6 +36849,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-5",
       "Artículo 5. Modificación de la Ley 9/2017, de 8 de novi"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title7",
+      "art-61",
+      "Artículo 61. Cooperación entre Administraciones Pública"
     ]
   ],
   "ceder": [
@@ -37511,6 +37685,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-19",
       "Artículo 19. Oferta de Empleo Público, contratos y nomb"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-6",
+      "Artículo 6. Empresas conservadoras de ascensores. Decla"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-7",
+      "Artículo 7. Obligaciones de las empresas conservadoras "
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-37",
+      "Artículo 37. Prescripción y uso de medicamentos en el e"
     ]
   ],
   "cesiones": [
@@ -38317,6 +38509,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-undecimo",
       "Artículo undécimo."
+    ],
+    [
+      "BOE-A-2024-19805",
+      "title1",
+      "art-7",
+      "Artículo 7. Constancia documental de la inscripción en "
+    ],
+    [
+      "BOE-A-2024-10238",
+      "title1",
+      "art-9",
+      "Artículo 9. Subsecretaría de Trabajo y Economía Social."
     ]
   ],
   "centralizar": [
@@ -38597,6 +38801,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-50",
       "Artículo 50. Desconexión por falsas alarmas."
+    ],
+    [
+      "BOE-A-2024-8477",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
     ]
   ],
   "celebro": [
@@ -40969,6 +41179,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-69",
       "Artículo 69. Lugar de realización de las prestaciones d"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-45",
+      "Artículo 45. Zonas geográficas de UAS particulares por "
     ]
   ],
   "cenizas": [
@@ -41273,6 +41489,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-29",
       "Artículo 29. Concepto y enumeración de la provisiones t"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title3",
+      "art-8",
+      "Artículo 8. Resolución del procedimiento de autorizació"
     ]
   ],
   "cesionarios": [
@@ -41545,6 +41767,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-70",
       "Artículo 70. Deducciones por inversiones y creación de "
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title3",
+      "art-17",
+      "Artículo 17. Aplicaciones informáticas y propiedad indu"
     ]
   ],
   "cedan": [
@@ -43097,6 +43325,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-60",
       "Artículo 60. Índice de actualización."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title5",
+      "art-18",
+      "Artículo 18. Control del cumplimiento de las autorizaci"
     ]
   ],
   "centesima": [
@@ -43623,6 +43857,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-34",
       "Artículo 34. Congresos profesionales."
+    ],
+    [
+      "BOE-A-2024-22933",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de funcionamiento del Patronato."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-76",
+      "Artículo 76. Conciliaciones judiciales y administrativa"
+    ],
+    [
+      "BOE-A-2023-25761",
+      "title1",
+      "art-8",
+      "Artículo 8. El Patronato."
     ]
   ],
   "censal": [
@@ -44155,6 +44407,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-10",
       "Artículo 10. Secretaría General de Política Nacional."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
     ]
   ],
   "cesaran": [
@@ -44649,6 +44907,42 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-116",
       "Artículo 116"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-20",
+      "Artículo 20. Composición del Consejo del Sistema Arbitr"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-36",
+      "Artículo 36. Cese."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-44",
+      "Artículo 44. Proceso electoral."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title4",
+      "art-13",
+      "Artículo 13. Composición del Patronato."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title4",
+      "art-21",
+      "Artículo 21. Cese de los patronos y de sus representant"
+    ],
+    [
+      "BOE-A-2023-25761",
+      "title1",
+      "art-8",
+      "Artículo 8. El Patronato."
     ]
   ],
   "cervantes": [
@@ -45099,6 +45393,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-16",
       "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-17",
+      "Artículo 17. Composición y funcionamiento de la Comisió"
     ]
   ],
   "cesaron": [
@@ -45839,6 +46139,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-17",
       "Artículo 17. Baja de oficio como consecuencia de la dec"
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-11",
+      "Artículo 11. Sistema de controles."
     ]
   ],
   "centrarse": [
@@ -46409,6 +46715,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-15",
       "Artículo 15. Aplicación de los residuos valorizables a "
+    ],
+    [
+      "BOE-A-2024-11373",
+      "title1",
+      "art-2",
+      "Artículo 2. Reducción del precio del billete para jóven"
     ]
   ],
   "cef": [
@@ -47241,6 +47553,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Art. 4. Cuantía de la prestación."
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title2",
+      "art-5",
+      "Artículo 5. Sustitución de profesionales de la Procura "
     ]
   ],
   "cercas": [
@@ -47533,6 +47851,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-81",
       "Artículo 81. Impuestos especiales sobre determinados me"
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado de estuches y embalajes de huevo"
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title5",
+      "art-19",
+      "Artículo 19. Normas de circulación."
     ]
   ],
   "cervezas": [
@@ -47629,6 +47959,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-267",
       "Artículo 267. Empresas de vertido."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-4",
+      "Artículo 4. Código distintivo del marcado de los huevos"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-39",
+      "Artículo 39. Notificación electrónica de prescripciones"
     ]
   ],
   "cerca": [
@@ -47955,6 +48297,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimiento para la reubicación y el tras"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-25",
+      "Artículo 25. Casilleros domiciliarios."
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Órgano de coordinación del Si"
     ]
   ],
   "cercarlo": [
@@ -48403,6 +48757,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-13",
       "Artículo 13. Programa de control de calidad del equipam"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title2",
+      "art-8",
+      "Artículo 8. Número de personas colegiadas."
     ]
   ],
   "centrada": [
@@ -48717,6 +49077,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-12",
       "Artículo 12. Requisitos del fabricante."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title7",
+      "art-33",
+      "Artículo 33. Procedimientos de determinación de la conf"
     ]
   ],
   "certifica": [
@@ -48927,6 +49293,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Criterios generales y operativos de definic"
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos para solicitar los reconocimient"
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-8",
+      "Artículo 8. Resultado de los reconocimientos médicos de"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-43",
+      "Artículo 43. Canal presencial o digital alternativo."
     ]
   ],
   "certificable": [
@@ -49295,6 +49679,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-15",
       "Artículo 15. El Consejo Asesor."
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title1",
+      "art-4",
+      "Artículo 4. Comisión tripartita del Mecanismo RED secto"
     ]
   ],
   "celebrase": [
@@ -49517,6 +49907,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Derecho a la obtención del pasaporte provis"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-15",
+      "Artículo 15. Apoyo al retorno."
     ]
   ],
   "cederlas": [
@@ -50377,6 +50773,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-11",
       "Artículo 11. Nombramiento de los miembros del Comité Co"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-31",
+      "Artículo 31. Entrega de envíos postales en entornos esp"
     ]
   ],
   "cerqueros": [
@@ -50545,6 +50947,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-decimotercero-tasa-por-la-prestacion-de-servicios-d",
       "Artículo decimotercero. Tasa por la prestación de Servi"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title3",
+      "art-14",
+      "Artículo 14. Información para la vigilancia."
     ]
   ],
   "ceguera": [
@@ -51785,6 +52193,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-96",
       "Artículo 96. Centro de Operaciones de Ciberseguridad de"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-28",
+      "Artículo 28. Prestación de servicios de respuesta a inc"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title8",
+      "art-39",
+      "Artículo 39. Competencia para la aplicación del ENS5G."
     ]
   ],
   "celulosicas": [
@@ -52399,6 +52819,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-12864",
+      "title1",
+      "art-11",
+      "Artículo 11. Funciones y composición del Comité Científ"
     ]
   ],
   "cerezas": [
@@ -53483,6 +53909,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-51",
+      "Artículo 51. Cuentas anuales."
     ]
   ],
   "cecina": [
@@ -53839,6 +54271,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-106",
       "Artículo 106. Modificación de la Ley 24/1998, de 13 de "
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cerdanya": [
@@ -54403,6 +54841,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-8",
+      "Artículo 8. Etiquetado facultativo."
     ]
   ],
   "cebada": [
@@ -54527,6 +54971,56 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ]
+  ],
+  "cera": [
+    [
+      "BOE-A-2024-19805",
+      "title1",
+      "art-1",
+      "Artículo 1. El Registro de Matrícula Consular."
+    ],
+    [
+      "BOE-A-2024-19805",
+      "title1",
+      "art-5",
+      "Artículo 5. Alta como residente."
+    ],
+    [
+      "BOE-A-2024-19805",
+      "title1",
+      "art-9",
+      "Artículo 9. Causas de pérdida de la condición de reside"
+    ]
+  ],
+  "certificarlas": [
+    [
+      "BOE-A-2024-12864",
+      "title1",
+      "art-11",
+      "Artículo 11. Funciones y composición del Comité Científ"
+    ]
+  ],
+  "certificate": [
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-35",
+      "Artículo 35. Equipamiento."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title6",
+      "art-50",
+      "Artículo 50. Cancelación y suspensión de la inscripción"
+    ]
+  ],
+  "cediss": [
+    [
+      "BOE-A-2024-10238",
+      "title1",
+      "art-10",
+      "Artículo 10. Secretaría General Técnica."
     ]
   ]
 };

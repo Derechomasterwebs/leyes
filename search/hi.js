@@ -367,6 +367,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title13",
       "art-293",
       "Artículo 293."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title6",
+      "art-30",
+      "Artículo 30. Atribuciones del Decano o Decana."
     ]
   ],
   "historico": [
@@ -3369,6 +3375,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-20",
       "Artículo 20. Aprobación del programa de certificación."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title3",
+      "art-7",
+      "Artículo 7. Instrucción del procedimiento de autorizaci"
     ]
   ],
   "hipoteca": [
@@ -4789,6 +4801,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-22",
       "Artículo 22. Dirección General de Españoles en el Exter"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos de las personas cooperantes."
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
     ]
   ],
   "hijos": [
@@ -7101,6 +7125,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos de los vehículos para ser clasif"
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title3",
+      "art-4",
+      "Artículo 4. Requisitos de cada grupo de vehículo."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title3",
+      "art-13",
+      "Artículo 13. Matriculación del vehículo como histórico."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title4",
+      "art-15",
+      "Artículo 15. Reformas permitidas."
     ]
   ],
   "historicos": [
@@ -8667,6 +8721,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title5",
+      "art-9",
+      "Artículo 9. Concepto de modificación."
     ]
   ],
   "hierbas": [
@@ -10523,6 +10583,42 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2024-22933",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2024-22933",
+      "title1",
+      "art-7",
+      "Artículo 7. Composición del Patronato."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title4",
+      "art-17",
+      "Artículo 17. Documentación clínica y derecho de acceso."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-7",
+      "Artículo 7. Administraciones de radiofármacos con fines"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-8",
+      "Artículo 8. Administración de radiofármacos con fines t"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-10",
+      "Artículo 10. Historia clínica."
     ]
   ],
   "hidraulica": [
@@ -12117,6 +12213,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos generales."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "hidricos": [
@@ -12503,6 +12605,48 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-6",
       "Artículo 6. Plan de abonado."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title2",
+      "art-4",
+      "Artículo 4. Compatibilidad del uso del agua regenerada "
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title3",
+      "art-7",
+      "Artículo 7. Instrucción del procedimiento de autorizaci"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title4",
+      "art-15",
+      "Artículo 15. Resolución de concesión del uso de aguas r"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title7",
+      "art-26",
+      "Artículo 26. Planes de fomento de reutilización del agu"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title7",
+      "art-27",
+      "Artículo 27. Procedimiento de aprobación de los Planes "
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title3",
+      "art-8",
+      "Artículo 8. Inversiones que contribuyen a la mejora o a"
     ]
   ],
   "hidraulico": [
@@ -14825,6 +14969,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-5",
       "Artículo 5. Coordinación y cooperación en la aplicación"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-16873",
+      "title1",
+      "articulo-unico-aprobacion-de-la-revision-y-actualizacion-de-",
+      "Artículo único. Aprobación de la revisión y actualizaci"
     ]
   ],
   "hipotecarios": [
@@ -16049,6 +16205,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title4",
+      "art-20",
+      "Artículo 20. Ejercicio, derechos, obligaciones y respon"
     ]
   ],
   "hipotecaria": [
@@ -19137,6 +19299,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-75",
       "Artículo 75. Secretaría."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title5",
+      "art-18",
+      "Artículo 18. Número y placas de matrícula."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-13",
+      "Artículo 13. Tutorización individual, asesoramiento con"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-27",
+      "Artículo 27. Otros servicios de formación en el trabajo"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-42",
+      "Artículo 42. Expediente laboral personalizado único."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "hipotecar": [
@@ -20215,6 +20407,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title8",
       "art-201",
       "Artículo 201."
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title3",
+      "art-26",
+      "Artículo 26. Ejecución de garantías reales."
     ]
   ],
   "hipotecado": [
@@ -21067,6 +21265,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-94",
       "Artículo 94. Candidaturas."
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-15",
+      "Artículo 15. Presentación y subsanación de las solicitu"
     ]
   ],
   "hitos": [
@@ -21477,6 +21681,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-10",
       "Artículo 10. Mecanismos de información a la Comisión Eu"
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-20",
+      "Artículo 20. Parámetros retributivos y elementos que co"
     ]
   ],
   "hidroelectricos": [
@@ -21991,6 +22201,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-25",
       "Art. 25. Normas de tramitación comunes a las distintas "
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title5",
+      "art-36",
+      "Artículo 36. Comprobación del contenido de los envíos."
     ]
   ],
   "hipocarbonicos": [
@@ -22345,6 +22561,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-39",
       "Artículo 39. Prescripción de faltas y sanciones."
+    ],
+    [
+      "BOE-A-2023-16729",
+      "title4",
+      "art-20",
+      "Artículo 20. Revocación."
     ]
   ],
   "higienicas": [
@@ -22521,6 +22743,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-7",
       "Artículo 7. Condiciones mínimas del derecho de acceso, "
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-22",
+      "Artículo 22. Requisitos de instalaciones."
     ]
   ],
   "hidrologico": [
@@ -24681,6 +24909,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-36",
       "Artículo 36. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title2",
+      "art-4",
+      "Artículo 4. Compatibilidad del uso del agua regenerada "
     ]
   ],
   "hidrogeologicas": [
@@ -26011,6 +26245,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-8",
       "Artículo 8. Obligaciones."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title3",
+      "art-14",
+      "Artículo 14. Actividades de sanidad marítima."
     ]
   ],
   "hibridada": [
@@ -26433,6 +26673,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto, finalidad y régimen jurídico aplica"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-2",
+      "Artículo 2. Programa de garantía de calidad y seguridad"
     ]
   ],
   "hibridaciones": [
@@ -26847,6 +27093,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-5",
       "Artículo 5. Comité Ejecutivo."
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
     ]
   ],
   "higienica": [
@@ -26927,6 +27179,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2024-10236",
+      "title1",
+      "art-5",
+      "Artículo 5. Excepciones relativas a la producción y uso"
     ]
   ],
   "hidrogeno": [
@@ -27141,6 +27399,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-46",
       "Artículo 46. Comunicación del nacimiento por los centro"
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title4",
+      "art-17",
+      "Artículo 17. Documentación clínica y derecho de acceso."
     ]
   ],
   "hincapie": [
@@ -27241,6 +27505,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-26",
+      "Artículo 26. Prórroga de la fecha límite de disponibili"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-14",
+      "Artículo 14. Itinerario o plan de actuación."
     ]
   ],
   "hidrica": [
@@ -29269,6 +29545,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title2",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title2",
+      "art-4",
+      "Artículo 4. Compatibilidad del uso del agua regenerada "
     ]
   ],
   "hidronivel": [
@@ -30265,6 +30553,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-6",
       "Artículo 6. Sitio web de la Agencia Española de Medicam"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title5",
+      "art-30",
+      "Artículo 30. Información de centros registrados para la"
     ]
   ],
   "hidroaeronave": [
@@ -30431,6 +30725,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-55",
       "Artículo 55. Tiempos máximos de exposición."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-5",
+      "Artículo 5. Tipos de reconocimientos médicos de aptitud"
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-8",
+      "Artículo 8. Resultado de los reconocimientos médicos de"
     ]
   ],
   "hidroponia": [
@@ -30455,6 +30761,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-7",
       "Artículo 7. Dirección General para América del Norte, E"
+    ]
+  ],
+  "historiografia": [
+    [
+      "BOE-A-2024-22933",
+      "title1",
+      "art-7",
+      "Artículo 7. Composición del Patronato."
+    ]
+  ],
+  "histologia": [
+    [
+      "BOE-A-2024-12864",
+      "title1",
+      "art-11",
+      "Artículo 11. Funciones y composición del Comité Científ"
+    ]
+  ],
+  "hipodromos": [
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
     ]
   ]
 };

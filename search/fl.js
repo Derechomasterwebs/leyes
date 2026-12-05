@@ -1117,6 +1117,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-7",
       "Artículo 7. Empresas de alquiler de motos náuticas por "
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title4",
+      "art-27",
+      "Artículo 27. Actividades de construcción naval."
     ]
   ],
   "flote": [
@@ -1931,6 +1937,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-22",
       "Artículo 22. Dirección General de Españoles en el Exter"
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title5",
+      "art-15",
+      "Artículo 15. Sistema de seguimiento, verificación y not"
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Órgano de coordinación del Si"
     ]
   ],
   "flexibilizar": [
@@ -2451,6 +2469,90 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-6",
       "Artículo 6. Actos sujetos a inscripción de la Sección a"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligaciones de las entidades promotoras de"
+    ],
+    [
+      "BOE-A-2024-10238",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Trabajo."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-43",
+      "Artículo 43. Canal presencial o digital alternativo."
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title3",
+      "art-8",
+      "Artículo 8. Entrega de derechos de emisión."
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title3",
+      "art-18",
+      "Artículo 18. Protección de las personas trabajadoras."
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title3",
+      "art-22",
+      "Artículo 22. Límites en materia de horas extraordinaria"
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title4",
+      "art-24",
+      "Artículo 24. Régimen jurídico del Fondo RED de Flexibil"
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title4",
+      "art-25",
+      "Artículo 25. Gestión financiera y administración del Fo"
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title4",
+      "art-26",
+      "Artículo 26. Fuentes de financiación del Fondo RED de F"
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title4",
+      "art-27",
+      "Artículo 27. Acuerdo para las dotaciones del Fondo RED "
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title4",
+      "art-28",
+      "Artículo 28. Disposición de Activos financieros del Fon"
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title4",
+      "art-29",
+      "Artículo 29. Comité de Gestión del Fondo RED de Flexibi"
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title4",
+      "art-30",
+      "Artículo 30. Comisión Social de Seguimiento del Fondo R"
     ]
   ],
   "flexible": [
@@ -2891,6 +2993,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-6",
       "Artículo 6. Plan MECUIDA."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title3",
+      "art-9",
+      "Artículo 9. Condicionantes al volumen autorizado de pro"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-37",
+      "Artículo 37. Zonas geográficas de UAS generales prohibi"
     ]
   ],
   "flora": [
@@ -4025,6 +4139,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-16874",
+      "title1",
+      "articulo-unico-aprobacion-de-la-revision-y-actualizacion-del",
+      "Artículo único. Aprobación de la revisión y actualizaci"
     ]
   ],
   "flujo": [
@@ -4893,6 +5013,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title7",
       "art-70",
       "Artículo 70. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2023-16874",
+      "title1",
+      "articulo-unico-aprobacion-de-la-revision-y-actualizacion-del",
+      "Artículo único. Aprobación de la revisión y actualizaci"
     ]
   ],
   "fletamento": [
@@ -5641,6 +5767,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas de buenas prácticas para el sector"
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title4",
+      "art-24",
+      "Artículo 24. Régimen jurídico del Fondo RED de Flexibil"
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title4",
+      "art-27",
+      "Artículo 27. Acuerdo para las dotaciones del Fondo RED "
     ]
   ],
   "flexibles": [
@@ -7249,6 +7387,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-4",
       "Artículo 4. Operación de ultraligeros."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-42",
+      "Artículo 42. Zonas geográficas de UAS generales por raz"
     ]
   ],
   "fletador": [

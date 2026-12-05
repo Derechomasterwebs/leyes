@@ -15959,6 +15959,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-25",
       "Artículo 25. Declaraciones de cumplimiento del diseño."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-60",
+      "Artículo 60. Momento de solicitud de determinados infor"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-64",
+      "Artículo 64. Bastanteos."
     ]
   ],
   "jurisdiccional": [
@@ -24993,6 +25005,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-32",
       "Artículo 32. Criterios de adjudicación del contrato."
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-28",
+      "Artículo 28. Modificación de la propuesta adjudicada."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title4",
+      "art-15",
+      "Artículo 15. Declaración de suministradores 5G de alto "
     ]
   ],
   "jubilacion": [
@@ -27731,6 +27755,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-6",
       "Artículo 6. Prescripción, dispensación y control de fár"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-91",
+      "Artículo 91. Intervención del Abogacía del Estado ante "
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title3",
+      "art-8",
+      "Artículo 8. Documentación a presentar en el Servicio Té"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-28",
+      "Artículo 28. Admisión de solicitudes, escritos y comuni"
     ]
   ],
   "justificaron": [
@@ -28063,6 +28105,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-56",
       "Artículo 56. Denegación de la solicitud de colegiación."
+    ],
+    [
+      "BOE-A-2023-16729",
+      "title4",
+      "art-18",
+      "Artículo 18. Suspensión."
+    ],
+    [
+      "BOE-A-2023-16729",
+      "title4",
+      "art-20",
+      "Artículo 20. Revocación."
     ]
   ],
   "justificado": [
@@ -30837,6 +30891,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-10",
       "Artículo 10. Proyectos de construcción e implantación."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido del informe técnico del Servicio"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title5",
+      "art-9",
+      "Artículo 9. Concepto de modificación."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title5",
+      "art-25",
+      "Artículo 25. Control y evaluación de las subvenciones."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividades prohibidas."
     ]
   ],
   "justificandolo": [
@@ -32929,6 +33007,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-5",
       "Artículo 5. Cumplimiento de las prescripciones."
+    ],
+    [
+      "BOE-A-2024-19805",
+      "title1",
+      "art-6",
+      "Artículo 6. Inscripción y alta como no residente."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title5",
+      "art-9",
+      "Artículo 9. Concepto de modificación."
     ]
   ],
   "justificados": [
@@ -34115,6 +34205,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-15",
       "Artículo 15. Servicios de asistencia social, jurídica y"
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title3",
+      "art-6",
+      "Artículo 6. Medida de mitigación considerada equivalent"
     ]
   ],
   "jueces": [
@@ -36413,6 +36509,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title10",
       "art-232",
       "Artículo 232."
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones de la autoridad laboral durante"
     ]
   ],
   "juvenil": [
@@ -36751,6 +36853,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2024-10238",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Trabajo."
     ]
   ],
   "junta": [
@@ -38093,6 +38201,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title22",
       "art-466",
       "Art. 466."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-44",
+      "Artículo 44. Proceso electoral."
     ]
   ],
   "juventud": [
@@ -38809,6 +38923,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-11",
       "Artículo 11. Dirección General de Coordinación del Merc"
+    ],
+    [
+      "BOE-A-2024-526",
+      "title1",
+      "articulo-unico-subsecretarias-de-los-departamentos-ministeri",
+      "Artículo único. Subsecretarías de los departamentos min"
     ]
   ],
   "juristas": [
@@ -42533,6 +42653,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-9",
       "Artículo 9. Inscripción, actualización y baja en el reg"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title5",
+      "art-9",
+      "Artículo 9. Concepto de modificación."
     ]
   ],
   "justificables": [
@@ -42771,6 +42897,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-17",
       "Artículo 17. Control de archivos, informes y registros."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
     ]
   ],
   "jurado": [
@@ -43109,6 +43241,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-20",
       "Artículo 20. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title7",
+      "art-53",
+      "Artículo 53. Otorgamiento."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title7",
+      "art-54",
+      "Artículo 54. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title7",
+      "art-56",
+      "Artículo 56. Registro."
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title4",
+      "art-60",
+      "Artículo 60. Actuaciones ante órganos colegiados."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-48",
+      "Artículo 48. De la aportación de los colegios."
     ]
   ],
   "justifica": [
@@ -43501,6 +43663,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-156",
       "Artículo 156."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido del informe técnico del Servicio"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-45",
+      "Artículo 45. Zonas geográficas de UAS particulares por "
     ]
   ],
   "justificaciones": [
@@ -43965,6 +44139,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-5",
       "Artículo 5. Cumplimiento de las prescripciones."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title3",
+      "art-8",
+      "Artículo 8. Resolución del procedimiento de autorizació"
     ]
   ],
   "justificase": [
@@ -44253,6 +44433,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-30",
       "Artículo 30. Información sobre el cálculo de los impues"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-2",
+      "Artículo 2. Competencias de la Abogacía General del Est"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-23",
+      "Artículo 23. Definición y competencias de las Abogacías"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-66",
+      "Artículo 66. Ámbito de la representación y defensa."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-80",
+      "Artículo 80. Costas procesales."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-20",
+      "Artículo 20. Funciones."
     ]
   ],
   "juveniles": [
@@ -44433,6 +44643,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-32",
       "Artículo 32. Autorización para la realización de labore"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title10",
+      "art-43",
+      "Artículo 43. Inspecciones y medidas cautelares."
     ]
   ],
   "juezas": [
@@ -45033,6 +45249,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title11",
       "art-258",
       "Artículo 258."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-88",
+      "Artículo 88. Ejercicio de acciones y disposición de la "
     ]
   ],
   "juicios": [
@@ -45761,6 +45983,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title14",
       "art-307",
       "Artículo 307."
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title3",
+      "art-18",
+      "Artículo 18. Base de cálculo. Determinación de la cuant"
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title4",
+      "art-56",
+      "Artículo 56. Juicios rápidos y juicios por delitos leve"
     ]
   ],
   "jubilados": [
@@ -46273,6 +46507,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "juzgar": [
@@ -47271,6 +47511,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-3",
       "Artículo 3. Oferta de empleo público u otro instrumento"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-47",
+      "Artículo 47. Administración y gestión ordinaria del per"
     ]
   ],
   "juzgada": [
@@ -47899,6 +48145,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-76",
       "Artículo 76. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title2",
+      "art-7",
+      "Artículo 7. Edades mínimas de los pilotos a distancia e"
     ]
   ],
   "justos": [
@@ -48553,6 +48805,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-47",
       "Artículo 47. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title2",
+      "art-7",
+      "Artículo 7. Edades mínimas de los pilotos a distancia e"
     ]
   ],
   "jugo": [
@@ -49797,6 +50055,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-20",
       "Artículo 20. El Departamento Editorial BOE."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-12",
+      "Artículo 12. Definición y competencias de la Dirección "
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-19",
+      "Artículo 19. Definición y competencias de la Subdirecci"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-20",
+      "Artículo 20. Definición y competencias de la Subdirecci"
     ]
   ],
   "juntarse": [

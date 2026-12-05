@@ -146,5 +146,29 @@ window.BOE_SEARCH_SHARDS["bd"] = {
       "art-3",
       "Artículo 3. Baremos."
     ]
+  ],
+  "bd4": [
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
+    ]
+  ],
+  "bd2": [
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
+    ]
+  ],
+  "bd3": [
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
+    ]
   ]
 };

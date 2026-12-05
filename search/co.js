@@ -17939,6 +17939,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-9",
       "Artículo 9. Garantía."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title7",
+      "art-55",
+      "Artículo 55. Efectos de la concesión."
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title2",
+      "art-6",
+      "Artículo 6. Comisión representativa de las personas tra"
     ]
   ],
   "condicion": [
@@ -28009,6 +28021,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-10",
       "Artículo 10. Zonas y períodos permitidos de navegación."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-3",
+      "Artículo 3. Marcado de los huevos."
     ]
   ],
   "contrabando": [
@@ -35455,6 +35473,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-10",
       "Artículo 10. Medidas respecto de la tasa de actividad."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title3",
+      "art-5",
+      "Artículo 5. Condiciones generales de la producción y su"
     ]
   ],
   "concesion": [
@@ -42185,6 +42209,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-1",
       "Artículo 1. Normas sobre determinación y revalorización"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-24",
+      "Artículo 24. Formación en el trabajo acorde a las neces"
     ]
   ],
   "contados": [
@@ -44417,6 +44447,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-11",
       "Artículo 11. Procedimiento de revocación."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title8",
+      "art-42",
+      "Artículo 42. Incoación e instrucción de los expedientes"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title6",
+      "art-49",
+      "Artículo 49. Inscripción y actualización de datos regis"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-16",
+      "Artículo 16. Gestión de las ofertas de empleo."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title6",
+      "art-77",
+      "Artículo 77. Propuesta de resolución."
     ]
   ],
   "conjuntamente": [
@@ -45771,6 +45825,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-41",
       "Artículo 41. Vigilancia de las organizaciones y titular"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title3",
+      "art-5",
+      "Artículo 5. Habilitación para la prestación de servicio"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title5",
+      "art-42",
+      "Artículo 42. Diligencias."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title6",
+      "art-31",
+      "Artículo 31. Condiciones de suministro a distancia de m"
     ]
   ],
   "contratacion": [
@@ -86299,6 +86371,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-129-bis",
       "Artículo 129 bis."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-13",
+      "Artículo 13. Tutorización individual, asesoramiento con"
     ]
   ],
   "contraidos": [
@@ -116599,6 +116677,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-20",
       "Artículo 20. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2024-8712",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-8712",
+      "title1",
+      "art-3",
+      "Artículo 3. Celebración conjunta de dos o más Conferenc"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
     ]
   ],
   "convenidas": [
@@ -118141,6 +118237,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-62",
       "Artículo 62. Requisitos generales para la estancia o re"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-97",
+      "Artículo 97. Contraposición de intereses en el desempeñ"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-13",
+      "Artículo 13. Seguro colectivo."
     ]
   ],
   "conferenciadas": [
@@ -123953,6 +124061,36 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-10",
       "Artículo 10. Claustro."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-4",
+      "Artículo 4. Definición y competencias del Abogado o Abo"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-24",
+      "Artículo 24. Abogados o Abogadas del Estado coordinador"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-34",
+      "Artículo 34. Designación de Abogados o Abogadas del Est"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-35",
+      "Artículo 35. Designación de Abogados o Abogadas del Est"
+    ],
+    [
+      "BOE-A-2024-4862",
+      "title1",
+      "art-7",
+      "Artículo 7. Coordinación de los procedimientos de conce"
     ]
   ],
   "comprendan": [
@@ -124339,6 +124477,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Régimen jurídico y principios generales de "
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-64",
+      "Artículo 64. Bastanteos."
     ]
   ],
   "contemplaran": [
@@ -124779,6 +124923,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-20",
       "Artículo 20. Infracciones."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title3",
+      "art-3",
+      "Artículo 3. Puesta en servicio de los ascensores."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-12",
+      "Artículo 12. Formación continuada."
     ]
   ],
   "coordinaran": [
@@ -125213,6 +125369,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-20",
       "Artículo 20. Cauces específicos de comunicación."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title1",
+      "art-5",
+      "Artículo 5. Personas, empresas y entidades usuarias de "
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-24",
+      "Artículo 24. Formación en el trabajo acorde a las neces"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title10",
+      "art-43",
+      "Artículo 43. Inspecciones y medidas cautelares."
     ]
   ],
   "consideradas": [
@@ -129983,6 +130157,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-8",
       "Artículo 8. Las vocalías."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title5",
+      "art-18",
+      "Artículo 18. Número y placas de matrícula."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-19",
+      "Artículo 19. Naturaleza."
     ]
   ],
   "concedan": [
@@ -130873,6 +131059,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimiento para garantizar que no se sob"
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-13",
+      "Artículo 13. Deber de información."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-47",
+      "Artículo 47. Recursos del Consejo General."
     ]
   ],
   "corresponderle": [
@@ -131193,6 +131391,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-29",
       "Artículo 29. Recursos económicos."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-31",
+      "Artículo 31. Entrega de envíos postales en entornos esp"
     ]
   ],
   "concertar": [
@@ -132487,6 +132691,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-21",
+      "Artículo 21. Definición y competencias de la Subdirecci"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title2",
+      "art-11",
+      "Artículo 11. Vigilancia continua y reevaluación periódi"
     ]
   ],
   "contabilidad": [
@@ -138473,6 +138689,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-55",
       "Artículo 55. Infracciones en materia de evaluación de i"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title3",
+      "art-3",
+      "Artículo 3. Puesta en servicio de los ascensores."
     ]
   ],
   "contenidas": [
@@ -143195,6 +143417,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-20-bis",
       "Artículo 20 bis. Vigilancia a bordo de buques."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de seguro mínimo."
     ]
   ],
   "consignatarios": [
@@ -145807,6 +146035,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-8",
       "Artículo 8. Funciones."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title4",
+      "art-20",
+      "Artículo 20. Ejercicio, derechos, obligaciones y respon"
     ]
   ],
   "contravencion": [
@@ -146615,6 +146849,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-4",
       "Artículo 4. Modelo de contenedores y armarios."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado de estuches y embalajes de huevo"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title3",
+      "art-7",
+      "Artículo 7. Obligaciones generales de los operadores po"
+    ],
+    [
+      "BOE-A-2024-10236",
+      "title1",
+      "art-3",
+      "Artículo 3. Excepciones relativas al transporte de mate"
     ]
   ],
   "contrasenas": [
@@ -155237,6 +155489,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-8",
       "Artículo 8. Personas Académicas Numerarias."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title3",
+      "art-16",
+      "Artículo 16. Deberes con el Colegio."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title3",
+      "art-17",
+      "Artículo 17. Derechos de las personas colegiadas."
     ]
   ],
   "construidos": [
@@ -155659,6 +155923,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-129-bis",
       "Artículo 129 bis."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title5",
+      "art-18",
+      "Artículo 18. Número y placas de matrícula."
     ]
   ],
   "conducta": [
@@ -160221,6 +160491,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-20",
       "Artículo 20. Actividad de distribución."
+    ],
+    [
+      "BOE-A-2024-20402",
+      "title2",
+      "art-5",
+      "Artículo 5. Plazo para llevar a cabo la negociación o d"
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado de estuches y embalajes de huevo"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title6",
+      "art-68",
+      "Artículo 68. Prescripción de las infracciones."
     ]
   ],
   "constitutiva": [
@@ -167157,6 +167445,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-33",
       "Artículo 33. Cuestión de confianza."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title11",
+      "art-52",
+      "Artículo 52. Segregación."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title2",
+      "art-12",
+      "Artículo 12. Pérdida de la condición de persona colegia"
     ]
   ],
   "confirmen": [
@@ -177139,6 +177439,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-7",
       "Artículo 7. Licencia previa de funcionamiento de instal"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-13",
+      "Artículo 13. Seguro colectivo."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-29",
+      "Artículo 29. Descripción de los servicios."
     ]
   ],
   "conciliacion": [
@@ -180923,6 +181235,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-14",
       "Artículo 14. Características y descripción de salvocond"
+    ],
+    [
+      "BOE-A-2024-19805",
+      "title1",
+      "art-4",
+      "Artículo 4. Solicitud de inscripción como residente."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title2",
+      "art-9",
+      "Artículo 9. Comité de Gestión de la Red Estatal de Vigi"
     ]
   ],
   "configura": [
@@ -184875,6 +185199,36 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-5",
       "Artículo 5. Coordinación y seguimiento con las comunida"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title7",
+      "art-61",
+      "Artículo 61. Cooperación entre Administraciones Pública"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-24",
+      "Artículo 24. Formación en el trabajo acorde a las neces"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-30",
+      "Artículo 30. Asesoramiento para el autoempleo y el empr"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-41",
+      "Artículo 41. Instrumentos garantizados en la prestación"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-42",
+      "Artículo 42. Expediente laboral personalizado único."
     ]
   ],
   "coordinados": [
@@ -186081,6 +186435,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Órgano de coordinación del Si"
     ]
   ],
   "concretos": [
@@ -188253,6 +188613,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-1",
       "Artículo 1. Aprobación de una línea de avales para la c"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-13",
+      "Artículo 13. Seguro colectivo."
     ]
   ],
   "conjuntas": [
@@ -188945,6 +189311,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-22",
       "Artículo 22. Elección y procedimiento."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title3",
+      "art-14",
+      "Artículo 14. Certificación de UAS."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title3",
+      "art-17",
+      "Artículo 17. Operaciones de UAS en categoría «específic"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title3",
+      "art-19",
+      "Artículo 19. Certificación de operadores de UAS de LCI "
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Órgano de coordinación del Si"
     ]
   ],
   "comprobara": [
@@ -197743,6 +198133,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-11",
       "Artículo 11. Obligación del cálculo de la huella de car"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-16",
+      "Artículo 16. Certificación de las labores realizadas."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-13",
+      "Artículo 13. Tutorización individual, asesoramiento con"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimientos en medicina nuclear."
     ]
   ],
   "compromete": [
@@ -198183,6 +198591,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-38",
       "Artículo 38. Validez del certificado de revisión de la "
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-14",
+      "Artículo 14. Itinerario o plan de actuación."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-6",
+      "Artículo 6. Empresas conservadoras de ascensores. Decla"
     ]
   ],
   "concertadas": [
@@ -198889,6 +199309,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas extraordinarias en materia de prote"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title1",
+      "art-5",
+      "Artículo 5. Personas, empresas y entidades usuarias de "
     ]
   ],
   "constitucionales": [
@@ -203439,6 +203871,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-7",
       "Artículo 7. Guías de buenas prácticas en fertilización "
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-36",
+      "Artículo 36. Zonas geográficas de UAS generales y parti"
     ]
   ],
   "contenidos": [
@@ -205729,6 +206167,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-7",
       "Artículo 7. Inversiones y gastos subvencionables."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title4",
+      "art-25",
+      "Artículo 25. Funciones de los LNR."
     ]
   ],
   "contribuyendo": [
@@ -206133,6 +206577,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Órgano de coordinación del Si"
     ]
   ],
   "contara": [
@@ -207931,6 +208387,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto, finalidad y régimen jurídico aplica"
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "comunicando": [
@@ -208485,6 +208947,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-25",
       "Artículo 25. Procedimiento para la autorización de los "
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-42",
+      "Artículo 42. Principios de actuación de los Abogados de"
     ]
   ],
   "conozcan": [
@@ -209279,6 +209747,36 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-15",
       "Artículo 15. Alcance de la contribución financiera de l"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-42",
+      "Artículo 42. Principios de actuación de los Abogados de"
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-11",
+      "Artículo 11. Sistema de controles."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-15",
+      "Artículo 15. Abstención y recusación de los órganos arb"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-31",
+      "Artículo 31. Principios generales del procedimiento."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title5",
+      "art-38",
+      "Artículo 38. Intervención de los envíos postales."
     ]
   ],
   "colectivo": [
@@ -210879,6 +211377,36 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-51",
       "Artículo 51. Funciones."
+    ],
+    [
+      "BOE-A-2024-22933",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-42",
+      "Artículo 42. Principios de actuación de los Abogados de"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-27",
+      "Artículo 27. Gestión de seguridad por los Centros de Op"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title3",
+      "art-15",
+      "Artículo 15. Deber general."
+    ],
+    [
+      "BOE-A-2024-4862",
+      "title1",
+      "art-7",
+      "Artículo 7. Coordinación de los procedimientos de conce"
     ]
   ],
   "comercializados": [
@@ -211631,6 +212159,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y fines de la ley."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-8",
+      "Artículo 8. Etiquetado facultativo."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-13",
+      "Artículo 13. Deber de información."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-37",
+      "Artículo 37. Prescripción y uso de medicamentos en el e"
     ]
   ],
   "comunitario": [
@@ -213647,6 +214193,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-10",
       "Artículo 10. Listados de establecimientos de piensos."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-23",
+      "Artículo 23. Exigencias de funcionamiento."
     ]
   ],
   "comercializarse": [
@@ -215279,6 +215831,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title12",
       "art-261",
       "Artículo 261."
+    ],
+    [
+      "BOE-A-2023-25761",
+      "title1",
+      "art-8",
+      "Artículo 8. El Patronato."
     ]
   ],
   "continuacion": [
@@ -218367,6 +218925,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-45",
       "Artículo 45. Indemnización por secuelas en caso de fall"
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas aplicables."
     ]
   ],
   "comercialicen": [
@@ -219083,6 +219647,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-18",
       "Artículo 18. Plan Nacional de control de las pérdidas y"
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-5",
+      "Artículo 5. Excepciones al marcado obligatorio de los h"
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-13",
+      "Artículo 13. Deber de información."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title7",
+      "art-31",
+      "Artículo 31. Deber de colaboración en la modificación y"
     ]
   ],
   "componen": [
@@ -220527,6 +221109,36 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-14",
       "Artículo 14. Características y descripción de salvocond"
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado de estuches y embalajes de huevo"
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title3",
+      "art-5",
+      "Artículo 5. Documentación a presentar en la Jefatura de"
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title3",
+      "art-12",
+      "Artículo 12. Documentación a presentar en la Jefatura d"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-19",
+      "Artículo 19. Naturaleza."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
     ]
   ],
   "consumidor": [
@@ -222277,6 +222889,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-25",
       "Artículo 25. Prácticas engañosas por confusión."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-43",
+      "Artículo 43. Procedimiento operativo para la coordinaci"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-14",
+      "Artículo 14. Franqueo y pago de los servicios postales."
     ]
   ],
   "conservar": [
@@ -226055,6 +226679,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-69",
       "Artículo 69."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-19",
+      "Artículo 19. Naturaleza."
+    ],
+    [
+      "BOE-A-2023-16729",
+      "title1",
+      "art-2",
+      "Artículo 2. Denominación, representación, titularidad y"
     ]
   ],
   "correlacionar": [
@@ -226499,6 +227135,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-112",
       "Artículo 112."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-25",
+      "Artículo 25. Casilleros domiciliarios."
     ]
   ],
   "constancia": [
@@ -228487,6 +229129,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-14",
       "Artículo 14. Características y descripción de salvocond"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
     ]
   ],
   "comunicandolo": [
@@ -228879,6 +229527,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-7",
       "Artículo 7. Obligaciones del titular de la explotación "
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title1",
+      "art-4",
+      "Artículo 4. Comisión tripartita del Mecanismo RED secto"
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title4",
+      "art-29",
+      "Artículo 29. Comité de Gestión del Fondo RED de Flexibi"
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title4",
+      "art-30",
+      "Artículo 30. Comisión Social de Seguimiento del Fondo R"
     ]
   ],
   "conducido": [
@@ -232485,6 +233151,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-13",
       "Artículo 13. Secretaría de Estado para Iberoamérica y e"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones de las administraciones públicas "
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-13",
+      "Artículo 13. Tutorización individual, asesoramiento con"
     ]
   ],
   "conocimientos": [
@@ -235901,6 +236579,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-39",
       "Artículo 39. Comisión de recursos."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title9",
+      "art-46",
+      "Artículo 46. Del régimen jurídico de los actos y su imp"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-29",
+      "Artículo 29. Funciones de la Presidencia."
     ]
   ],
   "contencioso": [
@@ -237869,6 +238559,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-8",
       "Artículo 8. Comité mixto de los Ministerios e Industria"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title3",
+      "art-16",
+      "Artículo 16. Comité Técnico del sistema de vigilancia."
     ]
   ],
   "correra": [
@@ -241607,6 +242303,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-106",
       "Artículo 106. Transacciones, arbitraje y convenios de l"
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title3",
+      "art-32",
+      "Artículo 32. Base de cálculo de los procedimientos conc"
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title3",
+      "art-36",
+      "Artículo 36. Incidentes concursales."
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title3",
+      "art-37",
+      "Artículo 37. Enajenaciones en procesos concursales."
     ]
   ],
   "colegio": [
@@ -244265,6 +244979,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-24",
       "Artículo 24. Régimen especial de devengo del Impuesto G"
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title3",
+      "art-35",
+      "Artículo 35. Otros supuestos de devengo."
     ]
   ],
   "concursados": [
@@ -246501,6 +247221,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-16",
       "Artículo 16. Personal docente colaborador."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-37",
+      "Artículo 37. Personas facultadas para el desempeño de l"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-40",
+      "Artículo 40. Obligaciones del personal de las Inspeccio"
+    ],
+    [
+      "BOE-A-2024-8477",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
     ]
   ],
   "copia": [
@@ -249429,6 +250173,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-5",
       "Artículo 5. Cómputo de los periodos trabajados en una o"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title6",
+      "art-27",
+      "Artículo 27. Competencias."
     ]
   ],
   "contaminados": [
@@ -249995,6 +250745,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-20",
       "Artículo 20. Infracciones."
+    ],
+    [
+      "BOE-A-2023-18806",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-9-2005-de-14-",
+      "Artículo tercero. Modificación del Real Decreto 9/2005,"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title9",
+      "art-42",
+      "Artículo 42. Gestión de los residuos de medicamentos ve"
     ]
   ],
   "coordenadas": [
@@ -250219,6 +250981,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-5",
       "Artículo 5. Contenido del catálogo."
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-9",
+      "Artículo 9. Orden Ministerial por la que se aprueban la"
     ]
   ],
   "coordinado": [
@@ -250713,6 +251481,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-4",
       "Artículo 4. Comisión de garantía de calidad y seguridad"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-25",
+      "Artículo 25. Inscripción de centros y entidades de form"
     ]
   ],
   "contenga": [
@@ -252609,6 +253389,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-8",
       "Artículo 8. Comités técnicos."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "consistentes": [
@@ -253445,6 +254231,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-19",
       "Artículo 19. Funciones."
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title3",
+      "art-8",
+      "Artículo 8. Inversiones que contribuyen a la mejora o a"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-12",
+      "Artículo 12. Servicios postales."
     ]
   ],
   "concedidas": [
@@ -261065,6 +261863,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-5",
       "Artículo 5. Definición de potencia instalada a efectos "
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title5",
+      "art-18",
+      "Artículo 18. Análisis de riesgos por los operadores 5G."
     ]
   ],
   "correcto": [
@@ -263333,6 +264137,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-13",
       "Artículo 13. Validez del salvoconducto."
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title3",
+      "art-12",
+      "Artículo 12. Inversiones en aeronaves que contribuyen a"
     ]
   ],
   "comportamiento": [
@@ -266021,6 +266831,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-13",
       "Artículo 13. Declaración del Seguro y convenio para eje"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title3",
+      "art-8",
+      "Artículo 8. Resolución del procedimiento de autorizació"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title4",
+      "art-11",
+      "Artículo 11. Condiciones generales del uso de las aguas"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title4",
+      "art-13",
+      "Artículo 13. Iniciación del procedimiento de obtención "
     ]
   ],
   "controlados": [
@@ -267833,6 +268661,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-6",
       "Artículo 6. Sistema de información oncológica de radiot"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title2",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title5",
+      "art-18",
+      "Artículo 18. Análisis de riesgos por los operadores 5G."
     ]
   ],
   "conservado": [
@@ -267985,6 +268831,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-8",
       "Artículo 8. Protección y promoción de la lengua de sign"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title4",
+      "art-28",
+      "Artículo 28. Registros."
     ]
   ],
   "confidencialidad": [
@@ -268979,6 +269831,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-23",
       "Artículo 23"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-7",
+      "Artículo 7. Autovacunas de uso veterinario."
     ]
   ],
   "conservarse": [
@@ -269491,6 +270349,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-17",
       "Artículo 17. Control de archivos, informes y registros."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title3",
+      "art-14",
+      "Artículo 14. Obligaciones de los distribuidores mayoris"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title8",
+      "art-41",
+      "Artículo 41. Registro de tratamientos con medicamentos "
     ]
   ],
   "contraste": [
@@ -270901,6 +271771,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-14",
       "Artículo 14. Programas especiales de inspección."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
     ]
   ],
   "concretan": [
@@ -271101,6 +271977,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones del productor de neumáticos."
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-9",
+      "Artículo 9. Orden Ministerial por la que se aprueban la"
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-20",
+      "Artículo 20. Parámetros retributivos y elementos que co"
+    ],
+    [
+      "BOE-A-2024-8716",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "conducen": [
@@ -271331,6 +272225,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-133",
       "Artículo 133."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-14",
+      "Artículo 14. Itinerario o plan de actuación."
     ]
   ],
   "conviccion": [
@@ -272055,6 +272955,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-7",
       "Artículo 7. Situaciones de preferencia."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-12",
+      "Artículo 12. Certificados médicos de aptitud para el em"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title4",
+      "art-12",
+      "Artículo 12. Ventanilla única."
     ]
   ],
   "comprensibilidad": [
@@ -273857,6 +274769,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-9",
       "Artículo 9. Naturaleza y estructura."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-21",
+      "Artículo 21. Definición y competencias de la Subdirecci"
     ]
   ],
   "contabilizacion": [
@@ -274405,6 +275323,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-82",
       "Artículo 82. Control de cuentas."
+    ],
+    [
+      "BOE-A-2024-6217",
+      "title1",
+      "art-7",
+      "Artículo 7. Órganos ejecutivos del FEGA."
     ]
   ],
   "configuran": [
@@ -274845,6 +275769,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-5",
       "Artículo 5. Definición de potencia instalada a efectos "
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-9",
+      "Artículo 9. Orden Ministerial por la que se aprueban la"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title8",
+      "art-42",
+      "Artículo 42. Incoación e instrucción de los expedientes"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title4",
+      "art-16",
+      "Artículo 16. Determinación de ubicaciones en las que no"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-23",
+      "Artículo 23. Objeto y finalidad."
     ]
   ],
   "complementar": [
@@ -277003,6 +277951,42 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-12",
       "Artículo 12. Funcionamiento, mantenimiento y modificaci"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-40",
+      "Artículo 40. Sistema de información e indicadores."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-42",
+      "Artículo 42. Expediente laboral personalizado único."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-43",
+      "Artículo 43. Canal presencial o digital alternativo."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-35",
+      "Artículo 35. Duración."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-41",
+      "Artículo 41. Presentación de personas candidatas."
     ]
   ],
   "concordantes": [
@@ -277659,6 +278643,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-5",
       "Artículo 5. Subcontratación."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligación de resolución de reclamaciones "
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-20",
+      "Artículo 20. Funciones."
     ]
   ],
   "condiciona": [
@@ -277751,6 +278747,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-71",
       "Artículo 71. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title2",
+      "art-6",
+      "Artículo 6. Elementos críticos de una red 5G."
     ]
   ],
   "conjugacion": [
@@ -279081,6 +280083,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-13",
       "Artículo 13. Secretos empresariales."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-45",
+      "Artículo 45. Zonas geográficas de UAS particulares por "
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title3",
+      "art-6",
+      "Artículo 6. Medida de mitigación considerada equivalent"
     ]
   ],
   "conformen": [
@@ -279215,6 +280229,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-7",
       "Artículo 7. Información de relevancia jurídica."
+    ],
+    [
+      "BOE-A-2024-12864",
+      "title1",
+      "art-9",
+      "Artículo 9. Funciones de la Dirección del Museo."
     ]
   ],
   "concretado": [
@@ -280259,6 +281279,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-15",
       "Artículo 15. Alcance de la contribución financiera de l"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title2",
+      "art-12",
+      "Artículo 12. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-42",
+      "Artículo 42. Expediente laboral personalizado único."
     ]
   ],
   "consistira": [
@@ -283363,6 +284395,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-3",
       "Artículo 3. Ventanilla única."
+    ],
+    [
+      "BOE-A-2024-6217",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2024-6217",
+      "title1",
+      "art-7",
+      "Artículo 7. Órganos ejecutivos del FEGA."
     ]
   ],
   "colaborativo": [
@@ -284617,6 +285661,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-33",
       "Artículo 33. Selección de contratista y adjudicación de"
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-9",
+      "Artículo 9. Orden Ministerial por la que se aprueban la"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title4",
+      "art-15",
+      "Artículo 15. Declaración de suministradores 5G de alto "
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title7",
+      "art-33",
+      "Artículo 33. Procedimientos de determinación de la conf"
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title5",
+      "art-24",
+      "Artículo 24. Procedimiento de valoración y concesión de"
     ]
   ],
   "comporta": [
@@ -284817,6 +285885,36 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-35",
       "Artículo 35. Retribuciones."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title3",
+      "art-8",
+      "Artículo 8. Resolución del procedimiento de autorizació"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title4",
+      "art-15",
+      "Artículo 15. Resolución de concesión del uso de aguas r"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-50",
+      "Artículo 50. Provisión de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title4",
+      "art-13",
+      "Artículo 13. Deberes."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title7",
+      "art-55",
+      "Artículo 55. Efectos de la concesión."
     ]
   ],
   "colaboradora": [
@@ -287477,6 +288575,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title4",
+      "art-24",
+      "Artículo 24. Requisitos de la organización."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title8",
+      "art-39",
+      "Artículo 39. Competencia para la aplicación del ENS5G."
     ]
   ],
   "comunicandola": [
@@ -287667,6 +288777,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-1",
       "Artículo 1. De la responsabilidad civil."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title4",
+      "art-12",
+      "Artículo 12. Ventanilla única."
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title3",
+      "art-6",
+      "Artículo 6. Medida de mitigación considerada equivalent"
     ]
   ],
   "concluira": [
@@ -287897,6 +289019,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-7",
       "Artículo 7. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title6",
+      "art-67",
+      "Artículo 67. Responsabilidad disciplinaria."
     ]
   ],
   "consignarse": [
@@ -288337,6 +289465,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-154",
       "Artículo 154."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-16",
+      "Artículo 16. Certificación de las labores realizadas."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-27",
+      "Artículo 27. Casilleros concentrados pluridomiciliarios"
     ]
   ],
   "confundirse": [
@@ -293199,6 +294339,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Cómputo del tiempo trabajado."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-98",
+      "Artículo 98. Contraposición de intereses en el desempeñ"
     ]
   ],
   "constituira": [
@@ -294853,6 +295999,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-16",
       "Artículo 16. Secretaría de Estado de Cooperación Intern"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-10",
+      "Artículo 10. Acuerdo complementario de destino a un paí"
+    ],
+    [
+      "BOE-A-2024-8716",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title5",
+      "art-47",
+      "Artículo 47. Suscripción del acuerdo de actividad por p"
+    ],
+    [
+      "BOE-A-2024-8712",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "conflictos": [
@@ -297505,6 +298675,42 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-4",
       "Artículo 4. Autoridad competente."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-69",
+      "Artículo 69. Obligaciones generales de los Abogados y A"
+    ],
+    [
+      "BOE-A-2024-19805",
+      "title1",
+      "art-2",
+      "Artículo 2. Carácter digital del Registro de Matrícula "
+    ],
+    [
+      "BOE-A-2024-19805",
+      "title1",
+      "art-4",
+      "Artículo 4. Solicitud de inscripción como residente."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-9",
+      "Artículo 9. Expedición de certificados médicos."
+    ],
+    [
+      "BOE-A-2024-12864",
+      "title1",
+      "art-8",
+      "Artículo 8. Nombramiento, cese y suplencia de la Direcc"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligación de resolución de reclamaciones "
     ]
   ],
   "conculcadas": [
@@ -300937,6 +302143,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-14",
       "Artículo 14. Garantías del profesional de la abogacía."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos de las personas cooperantes."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-10",
+      "Artículo 10. Acuerdo complementario de destino a un paí"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title2",
+      "art-9",
+      "Artículo 9. Trámites relacionados con la demanda de emp"
     ]
   ],
   "conyuge": [
@@ -302501,6 +303725,48 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-13",
       "Artículo 13. Obligaciones de los titulares de una decla"
+    ],
+    [
+      "BOE-A-2024-20402",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuantificación del número de personas traba"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-23",
+      "Artículo 23. Gestión de seguridad por los operadores 5G"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-16",
+      "Artículo 16. Gestión de las ofertas de empleo."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-6",
+      "Artículo 6. Empresas conservadoras de ascensores. Decla"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title3",
+      "art-17",
+      "Artículo 17. Inclusión de un almacén por contrato en la"
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title3",
+      "art-22",
+      "Artículo 22. Límites en materia de horas extraordinaria"
     ]
   ],
   "continuada": [
@@ -305491,6 +306757,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-11",
       "Artículo 11. Elementos prohibidos."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-79",
+      "Artículo 79. Ejecución de sentencias."
     ]
   ],
   "colectiva": [
@@ -307771,6 +309043,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-11",
       "Artículo 11. De los programas de concienciación y sensi"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-16",
+      "Artículo 16. Gestión de las ofertas de empleo."
     ]
   ],
   "consentimiento": [
@@ -311001,6 +312279,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-10",
       "Artículo 10. Sistema de gestión de la producción."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title4",
+      "art-22",
+      "Artículo 22. Comunicación de las acreditaciones de los "
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title4",
+      "art-28",
+      "Artículo 28. Registros."
     ]
   ],
   "contraprestaciones": [
@@ -311429,6 +312719,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-52",
       "Artículo 52. Deber de colegiación."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title2",
+      "art-11",
+      "Artículo 11. Ámbito territorial."
     ]
   ],
   "consiguiente": [
@@ -315359,6 +316655,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-69",
       "Artículo 69. Funciones."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title7",
+      "art-24",
+      "Artículo 24. Fomento de la reutilización del agua a tra"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title5",
+      "art-28",
+      "Artículo 28. Condiciones de venta a distancia de medica"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title6",
+      "art-31",
+      "Artículo 31. Condiciones de suministro a distancia de m"
     ]
   ],
   "contratada": [
@@ -317935,6 +319249,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-18",
       "Artículo 18. De la entrega temporal a la Corte."
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title5",
+      "art-30",
+      "Artículo 30. Cómputo de las ayudas a efectos de su acum"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title5",
+      "art-18",
+      "Artículo 18. Acuerdos."
     ]
   ],
   "coordinandose": [
@@ -318179,6 +319505,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title3",
+      "art-22",
+      "Artículo 22. Límites en materia de horas extraordinaria"
     ]
   ],
   "contrataciones": [
@@ -318739,6 +320071,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-7",
       "Artículo 7. Situaciones de preferencia."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-15",
+      "Artículo 15. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-20",
+      "Artículo 20. Información y apoyo sobre los procesos de "
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title3",
+      "art-22",
+      "Artículo 22. Límites en materia de horas extraordinaria"
     ]
   ],
   "contratado": [
@@ -321701,6 +323051,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-15",
       "Artículo 15. Determinación de las bases de certificació"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-70",
+      "Artículo 70. Notificaciones, citaciones, emplazamientos"
+    ],
+    [
+      "BOE-A-2024-11373",
+      "title1",
+      "art-2",
+      "Artículo 2. Reducción del precio del billete para jóven"
+    ],
+    [
+      "BOE-A-2024-6217",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2023-16729",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos."
     ]
   ],
   "conversion": [
@@ -331207,6 +332581,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Cómputo del tiempo trabajado."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title7",
+      "art-25",
+      "Artículo 25. La reutilización del agua a través de inic"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-29",
+      "Artículo 29. Descripción de los servicios."
     ]
   ],
   "coincidente": [
@@ -331743,6 +333129,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-13",
       "Artículo 13. Periodo de mantenimiento de las inversione"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-64",
+      "Artículo 64. Bastanteos."
     ]
   ],
   "concierten": [
@@ -332971,6 +334363,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-21",
       "Artículo 21. Información sobre la estructura del grupo "
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title7",
+      "art-54",
+      "Artículo 54. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title2",
+      "art-6",
+      "Artículo 6. Comisión representativa de las personas tra"
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title2",
+      "art-15",
+      "Artículo 15. Actuaciones de la autoridad laboral de no "
     ]
   ],
   "contratas": [
@@ -333823,6 +335233,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-6",
       "Artículo 6. Tratamiento de créditos fiscales."
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas aplicables."
     ]
   ],
   "convencionalmente": [
@@ -334047,6 +335463,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-31",
       "Artículo 31. Especialidades del derecho de superficie o"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-2",
+      "Artículo 2. Competencias de la Abogacía General del Est"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-84",
+      "Artículo 84. Supuestos especiales."
+    ],
+    [
+      "BOE-A-2024-6217",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de personal."
     ]
   ],
   "concertara": [
@@ -334829,6 +336263,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title4",
+      "art-11",
+      "Artículo 11. Condiciones generales del uso de las aguas"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-46",
+      "Artículo 46. Establecimiento de zonas geográficas de UA"
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
     ]
   ],
   "comunicado": [
@@ -336453,6 +337911,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-11",
       "Artículo 11. Ajustes para determinar las ganancias o pé"
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title3",
+      "art-46",
+      "Artículo 46. Actos de conciliación."
     ]
   ],
   "concurren": [
@@ -337895,6 +339359,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-33",
       "Artículo 33. Selección de contratista y adjudicación de"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title2",
+      "art-10",
+      "Artículo 10. Existencia de líneas de defensa."
     ]
   ],
   "compensar": [
@@ -340471,6 +341941,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-11",
       "Art. 11. Derecho a la prestación y subsidio por desempl"
+    ],
+    [
+      "BOE-A-2024-8716",
+      "title2",
+      "art-3",
+      "Artículo 3. Ingresos significativos."
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title4",
+      "art-9",
+      "Artículo 9. Cálculo de la renta familiar."
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "coyuntura": [
@@ -342781,6 +344269,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-105",
       "Artículo 105."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-15",
+      "Artículo 15. Abstención y recusación de los órganos arb"
     ]
   ],
   "consiga": [
@@ -342921,6 +344415,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-15",
       "Artículo 15. Hecho imponible."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-11",
+      "Artículo 11. Sistema de controles."
     ]
   ],
   "convenga": [
@@ -343757,6 +345257,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-25",
       "Art. 25. Normas de tramitación comunes a las distintas "
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-23",
+      "Artículo 23. Definición y competencias de las Abogacías"
     ]
   ],
   "continue": [
@@ -344431,6 +345937,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-61",
       "Artículo 61. Oposiciones."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-43",
+      "Artículo 43. Procedimiento operativo para la coordinaci"
     ]
   ],
   "conservando": [
@@ -344805,6 +346317,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2024-19805",
+      "title1",
+      "art-1",
+      "Artículo 1. El Registro de Matrícula Consular."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-11",
+      "Artículo 11. Transporte de medicamentos."
     ]
   ],
   "compensadas": [
@@ -345563,6 +347087,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-4",
       "Artículo 4. Comisión de garantía de calidad y seguridad"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-17",
+      "Artículo 17. Información y asesoramiento sobre la contr"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-46",
+      "Artículo 46. Presupuestos."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title5",
+      "art-25",
+      "Artículo 25. Control y evaluación de las subvenciones."
     ]
   ],
   "continuos": [
@@ -346533,6 +348075,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-10",
       "Artículo 10. Fines y funciones."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-14",
+      "Artículo 14. Formación y desarrollo profesional."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title2",
+      "art-12",
+      "Artículo 12. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-13",
+      "Artículo 13. Tutorización individual, asesoramiento con"
     ]
   ],
   "contratando": [
@@ -347233,6 +348793,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General de Política Exterior y de"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title2",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-11",
+      "Artículo 11. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-13",
+      "Artículo 13. Tutorización individual, asesoramiento con"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-14",
+      "Artículo 14. Itinerario o plan de actuación."
     ]
   ],
   "convivencia": [
@@ -349129,6 +350713,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Supuestos en que cabe la expedición."
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
     ]
   ],
   "consanguineo": [
@@ -349839,6 +351429,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-11",
       "Artículo 11. Normas aplicables."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-36",
+      "Artículo 36. Zonas geográficas de UAS generales y parti"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-45",
+      "Artículo 45. Zonas geográficas de UAS particulares por "
     ]
   ],
   "contraiga": [
@@ -350395,6 +351997,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-26",
       "Artículo 26. Visado de las autorizaciones de transporte"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-28",
+      "Artículo 28. Asunción de asuntos."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title3",
+      "art-13",
+      "Artículo 13. Matriculación del vehículo como histórico."
     ]
   ],
   "conocera": [
@@ -350937,6 +352551,36 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-11",
       "Artículo 11. Reglas básicas de funcionamiento."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-7",
+      "Artículo 7. Ámbito competencial de las Juntas Arbitrale"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-12",
+      "Artículo 12. Órganos arbitrales unipersonales."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-13",
+      "Artículo 13. Órganos arbitrales colegiados."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-33",
+      "Artículo 33. Determinación de la competencia territoria"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-37",
+      "Artículo 37. Inicio del procedimiento arbitral."
     ]
   ],
   "convengan": [
@@ -351143,6 +352787,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-16",
       "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-97",
+      "Artículo 97. Contraposición de intereses en el desempeñ"
     ]
   ],
   "computar": [
@@ -352347,6 +353997,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-6",
       "Artículo 6. Reconocimiento, suspensión y pérdida de la "
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-39",
+      "Artículo 39. Notificación electrónica de prescripciones"
     ]
   ],
   "conyuges": [
@@ -354729,6 +356385,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-37",
       "Artículo 37. Fomento de los códigos de conducta."
+    ],
+    [
+      "BOE-A-2024-10238",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Trabajo."
     ]
   ],
   "comites": [
@@ -355849,6 +357511,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-28",
       "Artículo 28. Prácticas agresivas por coacción."
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title2",
+      "art-12",
+      "Artículo 12. Actuaciones de la autoridad laboral en cas"
     ]
   ],
   "compartan": [
@@ -357211,6 +358879,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-5",
       "Artículo 5. Servicios de atención a personas consumidor"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title3",
+      "art-17",
+      "Artículo 17. Inclusión de un almacén por contrato en la"
     ]
   ],
   "contraten": [
@@ -357681,6 +359361,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-1",
       "Artículo 1. Delimitación del ámbito de la Ley y definic"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title4",
+      "art-11",
+      "Artículo 11. Servicio de atención a las personas colegi"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-17",
+      "Artículo 17. Información y asesoramiento sobre la contr"
     ]
   ],
   "contratistas": [
@@ -358707,6 +360399,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-31",
       "Artículo 31. Autorizaciones de vuelo."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title3",
+      "art-9",
+      "Artículo 9. Actuación del Servicio Técnico de Vehículos"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title5",
+      "art-45",
+      "Artículo 45. Suscripción del acuerdo de actividad."
     ]
   ],
   "consistieren": [
@@ -359379,6 +361083,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-10",
       "Artículo 10. Competencias de la Asamblea General."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title6",
+      "art-48",
+      "Artículo 48. Financiación."
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title4",
+      "art-26",
+      "Artículo 26. Fuentes de financiación del Fondo RED de F"
     ]
   ],
   "condenatoria": [
@@ -360487,6 +362203,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-14",
       "Artículo 14. Reglas básicas de funcionamiento."
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-8",
+      "Artículo 8. Fases del procedimiento de concurrencia com"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-21",
+      "Artículo 21. Funcionamiento del Consejo del Sistema Arb"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-28",
+      "Artículo 28. Reuniones del Comité Ejecutivo."
+    ],
+    [
+      "BOE-A-2023-16729",
+      "title2",
+      "art-12",
+      "Artículo 12. Entrega del distintivo."
     ]
   ],
   "colectivamente": [
@@ -360723,6 +362463,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-8",
       "Artículo 8. Obligaciones de servicio público."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title4",
+      "art-14",
+      "Artículo 14. Derechos."
     ]
   ],
   "concedera": [
@@ -362377,6 +364123,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Reducción de la edad de jubilación."
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "contractual": [
@@ -365139,6 +366909,42 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-21",
       "Artículo 21. Ejecución del programa de certificación y "
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-70",
+      "Artículo 70. Notificaciones, citaciones, emplazamientos"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-44",
+      "Artículo 44. Excepciones en las zonas geográficas de UA"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-46",
+      "Artículo 46. Establecimiento de zonas geográficas de UA"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-12",
+      "Artículo 12. Elaboración de un perfil individualizado."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-24",
+      "Artículo 24. Farmacéutico responsable."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-32",
+      "Artículo 32. Receta veterinaria."
     ]
   ],
   "constatar": [
@@ -365465,6 +367271,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-12",
       "Artículo 12. Solicitudes de información accesible y que"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title5",
+      "art-42",
+      "Artículo 42. Diligencias."
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title2",
+      "art-12",
+      "Artículo 12. Actuaciones de la autoridad laboral en cas"
     ]
   ],
   "colocar": [
@@ -366545,6 +368363,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-107",
       "Artículo 107."
+    ],
+    [
+      "BOE-A-2024-20402",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuantificación del número de personas traba"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title8",
+      "art-42",
+      "Artículo 42. Incoación e instrucción de los expedientes"
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title2",
+      "art-12",
+      "Artículo 12. Actuaciones de la autoridad laboral en cas"
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title2",
+      "art-15",
+      "Artículo 15. Actuaciones de la autoridad laboral de no "
     ]
   ],
   "consideraciones": [
@@ -367213,6 +369055,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-13",
       "Artículo 13. Inspecciones periódicas."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title12",
+      "art-53",
+      "Artículo 53. Del ejercicio profesional bajo forma socie"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title14",
+      "art-56",
+      "Artículo 56. Disolución del Colegio."
     ]
   ],
   "consignen": [
@@ -367599,6 +369453,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-25",
       "Artículo 25. Convocatorias."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-25",
+      "Artículo 25. Orden del día de la reunión del primer tri"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-26",
+      "Artículo 26. Orden del día de la reunión del último tri"
+    ],
+    [
+      "BOE-A-2024-6217",
+      "title1",
+      "art-9",
+      "Artículo 9. Recursos económicos, patrimonio y participa"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-38",
+      "Artículo 38. Gases medicinales."
     ]
   ],
   "cotizaciones": [
@@ -371869,6 +373747,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title8",
       "articulo-veintinueve-situaciones-de-los-funcionarios",
       "Artículo veintinueve. Situaciones de los funcionarios."
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas aplicables."
     ]
   ],
   "concurriendo": [
@@ -374811,6 +376695,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-16",
       "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-34",
+      "Artículo 34. Imposibilidad de entrega."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title6",
+      "art-32",
+      "Artículo 32. Custodia de los bienes."
     ]
   ],
   "constatara": [
@@ -374999,6 +376895,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-5",
       "Artículo 5. Identificación, seguimiento y notificación "
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title2",
+      "art-10",
+      "Artículo 10. Informe de la Inspección de Trabajo y Segu"
     ]
   ],
   "constate": [
@@ -376455,6 +378357,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title8",
       "art-46",
       "Artículo 46. Recursos económicos ordinarios del Consorc"
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title2",
+      "art-11",
+      "Artículo 11. Consignaciones y depósitos para recurrir p"
     ]
   ],
   "conocida": [
@@ -376883,6 +378791,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-26",
       "Art. 26. Pago de las prestaciones."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title3",
+      "art-11",
+      "Artículo 11. Inspección técnica previa en la estación I"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-32",
+      "Artículo 32. Presentación de solicitudes de arbitraje."
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Órgano de coordinación del Si"
     ]
   ],
   "consolidandola": [
@@ -379575,6 +381501,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "convalidara": [
@@ -380723,6 +382655,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-44",
       "Artículo 44. Casos en que no es necesario publicar conv"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-39",
+      "Artículo 39. Zonas geográficas de UAS generales por raz"
     ]
   ],
   "constituyendose": [
@@ -383751,6 +385689,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-37",
       "Artículo 37. Consulta a las Administraciones públicas a"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-61",
+      "Artículo 61. Informes discrepantes."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title2",
+      "art-9",
+      "Artículo 9. Comité de Gestión de la Red Estatal de Vigi"
     ]
   ],
   "contravenir": [
@@ -384511,6 +386461,54 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-23",
       "Artículo 23. Modificación de los Estatutos."
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-23",
+      "Artículo 23. Adjudicación de la capacidad de acceso."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title5",
+      "art-15",
+      "Artículo 15. Carácter y composición."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title6",
+      "art-23",
+      "Artículo 23. Composición y régimen electoral."
+    ],
+    [
+      "BOE-A-2024-8477",
+      "title1",
+      "art-7",
+      "Artículo 7. Funcionamiento."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-37",
+      "Artículo 37. Sustitución."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-39",
+      "Artículo 39. Moción de censura."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-50",
+      "Artículo 50. Proyecto de presupuestos."
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title1",
+      "art-4",
+      "Artículo 4. Comisión tripartita del Mecanismo RED secto"
     ]
   ],
   "contabilizados": [
@@ -388495,6 +390493,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-14",
       "Artículo 14. Pago de primas y entrada en vigor del Segu"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
     ]
   ],
   "confeccionara": [
@@ -389303,6 +391307,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-17",
       "Artículo 17. Protección de datos."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title6",
+      "art-57",
+      "Artículo 57. Disposiciones generales."
     ]
   ],
   "comprobada": [
@@ -389827,6 +391837,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-5",
       "Artículo 5. Coordinación y seguimiento con las comunida"
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title3",
+      "art-12",
+      "Artículo 12. Documentación a presentar en la Jefatura d"
     ]
   ],
   "comparezcan": [
@@ -390739,6 +392755,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-4",
       "Artículo 4. Procedimiento para la inclusión de símbolos"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-17",
+      "Artículo 17. Composición y funcionamiento de la Comisió"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-43",
+      "Artículo 43. Procedimiento operativo para la coordinaci"
     ]
   ],
   "comparecer": [
@@ -393963,6 +395991,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-15",
       "Artículo 15. Designación y acreditación de los oficiale"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title7",
+      "art-36",
+      "Artículo 36. Cooperación internacional."
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Órgano de coordinación del Si"
     ]
   ],
   "comparecencia": [
@@ -395643,6 +397689,48 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-67",
       "Artículo 67. Datos estadísticos."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-6",
+      "Artículo 6. Definición y competencias de la Dirección G"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-36",
+      "Artículo 36. Ámbito de la inspección de los servicios."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-56",
+      "Artículo 56. Órganos que pueden solicitar informe."
+    ],
+    [
+      "BOE-A-2024-12864",
+      "title1",
+      "art-11",
+      "Artículo 11. Funciones y composición del Comité Científ"
+    ],
+    [
+      "BOE-A-2024-10238",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Trabajo."
+    ],
+    [
+      "BOE-A-2024-8477",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2024-8477",
+      "title1",
+      "art-8",
+      "Artículo 8. Plan para la Innovación en la Contratación "
     ]
   ],
   "controversias": [
@@ -396263,6 +398351,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-6",
       "Artículo 6. Derecho de información."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-77",
+      "Artículo 77. Derivación judicial a mediación o a otros "
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title4",
+      "art-23",
+      "Artículo 23. Formalización del convenio arbitral."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligación de resolución de reclamaciones "
     ]
   ],
   "complementariedad": [
@@ -396673,6 +398785,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2024-10238",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Trabajo."
     ]
   ],
   "congestion": [
@@ -399751,6 +401869,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-69",
       "Artículo 69. Prórroga de plazos."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-37",
+      "Artículo 37. Inicio del procedimiento arbitral."
     ]
   ],
   "comprobaran": [
@@ -400405,6 +402529,72 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-91",
       "Artículo 91. Clasificación de las sanciones."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title4",
+      "art-12",
+      "Artículo 12. Ventanilla única."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title4",
+      "art-13",
+      "Artículo 13. Deberes."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title5",
+      "art-18",
+      "Artículo 18. Acuerdos."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title6",
+      "art-23",
+      "Artículo 23. Composición y régimen electoral."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title6",
+      "art-27",
+      "Artículo 27. Competencias."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title8",
+      "art-41",
+      "Artículo 41. De las sanciones."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title8",
+      "art-42",
+      "Artículo 42. Incoación e instrucción de los expedientes"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title2",
+      "art-7",
+      "Artículo 7. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title2",
+      "art-12",
+      "Artículo 12. Pérdida de la condición de persona colegia"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-42",
+      "Artículo 42. Requisitos de las personas candidatas."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-48",
+      "Artículo 48. De la aportación de los colegios."
     ]
   ],
   "consultivos": [
@@ -400821,6 +403011,42 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-12",
       "Artículo 12. Los grupos de trabajo."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-7",
+      "Artículo 7. El Director o Directora General de lo Consu"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-8",
+      "Artículo 8. Organización de la Dirección General de lo "
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-9",
+      "Artículo 9. Subdirección General de Coordinación y Apoy"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-42",
+      "Artículo 42. Principios de actuación de los Abogados de"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-20",
+      "Artículo 20. Funciones."
     ]
   ],
   "conferido": [
@@ -401683,6 +403909,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-21",
       "Artículo 21. De las personas sujetas a la jurisdicción "
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-15",
+      "Artículo 15. Abstención y recusación de los órganos arb"
     ]
   ],
   "compuestos": [
@@ -402129,6 +404361,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-7",
       "Artículo 7. Grupos de Trabajo."
+    ],
+    [
+      "BOE-A-2024-10236",
+      "title1",
+      "art-3",
+      "Artículo 3. Excepciones relativas al transporte de mate"
+    ],
+    [
+      "BOE-A-2024-10236",
+      "title1",
+      "art-4",
+      "Artículo 4. Excepciones relativas a la producción de pi"
     ]
   ],
   "considerandose": [
@@ -402953,6 +405197,48 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title3",
+      "art-16",
+      "Artículo 16. Inversiones en suelo afecto a actividades "
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-21",
+      "Artículo 21. Funcionamiento del Consejo del Sistema Arb"
+    ],
+    [
+      "BOE-A-2024-12864",
+      "title1",
+      "art-12",
+      "Artículo 12. Régimen de funcionamiento del Comité Cient"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title8",
+      "art-41",
+      "Artículo 41. De las sanciones."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-35",
+      "Artículo 35. Depósito y tratamiento de los envíos posta"
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-4",
+      "Artículo 4. Funcionamiento del Órgano de coordinación d"
     ]
   ],
   "conteniendo": [
@@ -404903,6 +407189,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-8",
       "Artículo 8. Comité de Gestión del Fondo de Reserva de l"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "cometan": [
@@ -407135,6 +409427,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-20",
       "Artículo 20. Infracciones."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title8",
+      "art-42",
+      "Artículo 42. Incoación e instrucción de los expedientes"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title8",
+      "art-43",
+      "Artículo 43. Resolución de los expedientes disciplinari"
     ]
   ],
   "correr": [
@@ -409485,6 +411789,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-8",
       "Artículo 8. Convocatoria y presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-25",
+      "Artículo 25. Inscripción de centros y entidades de form"
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title3",
+      "art-8",
+      "Artículo 8. Entrega de derechos de emisión."
     ]
   ],
   "comprometan": [
@@ -410021,6 +412337,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title4",
+      "art-14",
+      "Artículo 14. Norma general."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title2",
+      "art-11",
+      "Artículo 11. Responsabilidades del club o asociación de"
     ]
   ],
   "comprometidos": [
@@ -410371,6 +412699,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-4",
       "Artículo 4. Potestades administrativas y principios bás"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title5",
+      "art-45",
+      "Artículo 45. Suscripción del acuerdo de actividad."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title5",
+      "art-46",
+      "Artículo 46. Cumplimiento del acuerdo de actividad."
     ]
   ],
   "consorcios": [
@@ -411461,6 +413801,36 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-5",
       "Artículo 5. Realización de los controles."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-5",
+      "Artículo 5. Deberes de las personas cooperantes."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-4",
+      "Artículo 4. Comisión de garantía de calidad y seguridad"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-9",
+      "Artículo 9. Exposiciones accidentales y no intencionada"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-14",
+      "Artículo 14. Especialista en radiofísica hospitalaria."
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas aplicables."
     ]
   ],
   "comprenden": [
@@ -412015,6 +414385,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Aprobación de las estrategias marinas de se"
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-9",
+      "Artículo 9. Orden Ministerial por la que se aprueban la"
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title6",
+      "art-31",
+      "Artículo 31. Elaboración de las cuentas anuales, plan d"
     ]
   ],
   "complejas": [
@@ -413985,6 +416367,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-11",
+      "Artículo 11. Retirada de la acreditación de los árbitro"
     ]
   ],
   "controlando": [
@@ -414917,6 +417305,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-15",
       "Artículo 15. Protección de datos personales."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title5",
+      "art-42",
+      "Artículo 42. Diligencias."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title10",
+      "art-43",
+      "Artículo 43. Inspecciones y medidas cautelares."
     ]
   ],
   "confiera": [
@@ -415219,6 +417619,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-161",
       "Artículo 161."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-30",
+      "Artículo 30. Funciones de las vicepresidencias."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-31",
+      "Artículo 31. Funciones de la Secretaría y Vicesecretarí"
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title4",
+      "art-22",
+      "Artículo 22. Dirección Gerencia de la Fundación."
     ]
   ],
   "concerniente": [
@@ -416767,6 +419185,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-4",
       "Art. 4. Cuantía de la prestación."
+    ],
+    [
+      "BOE-A-2024-12864",
+      "title1",
+      "art-11",
+      "Artículo 11. Funciones y composición del Comité Científ"
     ]
   ],
   "complemento": [
@@ -417911,6 +420335,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-60",
       "Artículo 60. Instrucción."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title6",
+      "art-75",
+      "Artículo 75. Desarrollo."
     ]
   ],
   "compartirlos": [
@@ -418151,6 +420581,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-34",
       "Artículo 34. Medidas en materia de contratación pública"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-34",
+      "Artículo 34. Imposibilidad de entrega."
     ]
   ],
   "corrientes": [
@@ -422237,6 +424673,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title5",
+      "art-46",
+      "Artículo 46. Cumplimiento del acuerdo de actividad."
     ]
   ],
   "correspondido": [
@@ -425181,6 +427623,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-10",
       "Artículo 10. Mecanismos de información a la Comisión Eu"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-42",
+      "Artículo 42. Expediente laboral personalizado único."
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas aplicables."
     ]
   ],
   "cooperaran": [
@@ -425795,6 +428249,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-6",
       "Artículo 6. Cooperación administrativa."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title7",
+      "art-61",
+      "Artículo 61. Cooperación entre Administraciones Pública"
     ]
   ],
   "consultivas": [
@@ -425941,6 +428401,54 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-10",
       "Artículo 10. Junta de coordinación."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-6",
+      "Artículo 6. Definición y competencias de la Dirección G"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-12",
+      "Artículo 12. Definición y competencias de la Dirección "
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-23",
+      "Artículo 23. Definición y competencias de las Abogacías"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-32",
+      "Artículo 32. Encomienda de asuntos."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-35",
+      "Artículo 35. Designación de Abogados o Abogadas del Est"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-52",
+      "Artículo 52. Letrados habilitados."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-97",
+      "Artículo 97. Contraposición de intereses en el desempeñ"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title5",
+      "art-19",
+      "Artículo 19. Convocatorias consultivas."
     ]
   ],
   "comprometen": [
@@ -426473,6 +428981,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Contenido del derecho de defensa."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-77",
+      "Artículo 77. Derivación judicial a mediación o a otros "
     ]
   ],
   "comunique": [
@@ -428923,6 +431437,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones de contratar."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-2",
+      "Artículo 2. Competencias de la Abogacía General del Est"
     ]
   ],
   "comete": [
@@ -431069,6 +433589,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-15",
       "Artículo 15. Análisis de riesgo y registro y análisis d"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title5",
+      "art-19",
+      "Artículo 19. Actuaciones en caso de incumplimiento."
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title3",
+      "art-5",
+      "Artículo 5. Solicitud de exclusión del régimen de comer"
     ]
   ],
   "condenado": [
@@ -431917,6 +434449,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-22",
       "Artículo 22. De la ejecución de las penas en España."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-80",
+      "Artículo 80. Costas procesales."
     ]
   ],
   "concebido": [
@@ -432293,6 +434831,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title8",
+      "art-39",
+      "Artículo 39. Régimen disciplinario."
     ]
   ],
   "corporal": [
@@ -433141,6 +435685,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-27",
       "Artículo 27. Reclamaciones ante Ofesauto en su condició"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "convencion": [
@@ -433629,6 +436179,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-10",
       "Artículo 10. Mecanismos de información a la Comisión Eu"
+    ],
+    [
+      "BOE-A-2024-19805",
+      "title1",
+      "art-7",
+      "Artículo 7. Constancia documental de la inscripción en "
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title1",
+      "art-5",
+      "Artículo 5. Normativa de aplicación."
     ]
   ],
   "consumos": [
@@ -434495,6 +437057,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-4",
       "Artículo 4. Elaboración y aprobación del Inventario Nac"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title7",
+      "art-25",
+      "Artículo 25. La reutilización del agua a través de inic"
     ]
   ],
   "concesionarios": [
@@ -436613,6 +439181,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-23",
       "Artículo 23. Dependencia académica del alumnado en los "
+    ],
+    [
+      "BOE-A-2024-10238",
+      "title1",
+      "art-6",
+      "Artículo 6. Secretaría de Estado de Economía Social."
+    ],
+    [
+      "BOE-A-2024-10238",
+      "title1",
+      "art-7",
+      "Artículo 7. Comisionado especial para la Economía Socia"
     ]
   ],
   "compartidos": [
@@ -437585,6 +440165,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones de los bomberos forestales adscri"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title2",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "consistente": [
@@ -438415,6 +441001,42 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Estructura de la CNAE-2025."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-1",
+      "Artículo 1. Definición de la Abogacía General del Estad"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-14",
+      "Artículo 14. Franqueo y pago de los servicios postales."
+    ],
+    [
+      "BOE-A-2024-10236",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title3",
+      "art-29",
+      "Artículo 29. Laudo arbitral. Anulación, revisión y ejec"
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title3",
+      "art-6",
+      "Artículo 6. Medida de mitigación considerada equivalent"
     ]
   ],
   "compraventa": [
@@ -439059,6 +441681,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-11",
       "Artículo 11. Acreditación de las condiciones subjetivas"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title4",
+      "art-26",
+      "Artículo 26. Resolución sobre la oferta pública de adhe"
     ]
   ],
   "consumibles": [
@@ -441063,6 +443691,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-2",
       "Artículo 2. Objeto y fines."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title4",
+      "art-26",
+      "Artículo 26. Resolución sobre la oferta pública de adhe"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-35",
+      "Artículo 35. Contenido de la receta veterinaria."
     ]
   ],
   "contraparte": [
@@ -442699,6 +445339,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "articulo-cuarenta-y-seis",
       "Artículo cuarenta y seis."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-2",
+      "Artículo 2. Competencias de la Abogacía General del Est"
     ]
   ],
   "conociera": [
@@ -443429,6 +446075,72 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-20",
       "Artículo 20. El Departamento Editorial BOE."
+    ],
+    [
+      "BOE-A-2024-22933",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2024-22933",
+      "title1",
+      "art-10",
+      "Artículo 10. Funciones del Pleno del Patronato."
+    ],
+    [
+      "BOE-A-2024-22933",
+      "title1",
+      "art-12",
+      "Artículo 12. La Dirección del Museo y sus funciones."
+    ],
+    [
+      "BOE-A-2024-22933",
+      "title1",
+      "art-14",
+      "Artículo 14. Accesibilidad."
+    ],
+    [
+      "BOE-A-2024-12864",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos y funciones."
+    ],
+    [
+      "BOE-A-2024-12864",
+      "title1",
+      "art-4",
+      "Artículo 4. Sede."
+    ],
+    [
+      "BOE-A-2024-12864",
+      "title1",
+      "art-9",
+      "Artículo 9. Funciones de la Dirección del Museo."
+    ],
+    [
+      "BOE-A-2024-12864",
+      "title1",
+      "art-10",
+      "Artículo 10. Funciones y estructura de la Dirección téc"
+    ],
+    [
+      "BOE-A-2024-12864",
+      "title1",
+      "art-11",
+      "Artículo 11. Funciones y composición del Comité Científ"
+    ],
+    [
+      "BOE-A-2023-25761",
+      "title1",
+      "art-8",
+      "Artículo 8. El Patronato."
+    ],
+    [
+      "BOE-A-2023-25761",
+      "title1",
+      "art-9",
+      "Artículo 9. Estructura orgánica y funcionamiento."
     ]
   ],
   "consagrados": [
@@ -443919,6 +446631,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Unidades de vinculación."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-4",
+      "Artículo 4. Comisión de garantía de calidad y seguridad"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-9",
+      "Artículo 9. Exposiciones accidentales y no intencionada"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-14",
+      "Artículo 14. Especialista en radiofísica hospitalaria."
     ]
   ],
   "concluidos": [
@@ -444127,6 +446857,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title9",
       "art-73",
       "Artículo 73."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "corona": [
@@ -447433,6 +450169,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2024-4862",
+      "title1",
+      "art-5",
+      "Artículo 5. Duración del procedimiento de concesión de "
     ]
   ],
   "correspondiendole": [
@@ -447663,6 +450405,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-3",
       "Artículo 3. Dirección."
+    ],
+    [
+      "BOE-A-2023-16729",
+      "title2",
+      "art-9",
+      "Artículo 9. Comisión Evaluadora del Distintivo de Igual"
     ]
   ],
   "confluya": [
@@ -449739,6 +452487,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-4",
       "Artículo 4. Ajustes por cobertura de la inversión neta "
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title5",
+      "art-41",
+      "Artículo 41. Comunicaciones o requerimientos."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-16",
+      "Artículo 16. Gestión de las ofertas de empleo."
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title2",
+      "art-16",
+      "Artículo 16. Autoridad laboral competente."
     ]
   ],
   "convocaran": [
@@ -450215,6 +452981,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-23",
       "Artículo 23. Duración de los mandatos, reelección limit"
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos y cuantías."
     ]
   ],
   "conteniendose": [
@@ -451639,6 +454411,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title4",
+      "art-11",
+      "Artículo 11. Condiciones generales del uso de las aguas"
     ]
   ],
   "comunales": [
@@ -452099,6 +454877,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-63",
+      "Artículo 63. Comunicación y coordinación de actuaciones"
     ]
   ],
   "contribuciones": [
@@ -454261,6 +457045,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title3",
+      "art-21",
+      "Artículo 21. Fines del sistema."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-44",
+      "Artículo 44. Excepciones en las zonas geográficas de UA"
     ]
   ],
   "comarcas": [
@@ -455755,6 +458557,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-44",
       "Artículo 44. Comité español para la protección de anima"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title2",
+      "art-5",
+      "Artículo 5. Red Estatal de Vigilancia en Salud Pública."
     ]
   ],
   "conocerlas": [
@@ -456849,6 +459663,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-22",
       "Artículo 22. Dirección General de Españoles en el Exter"
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title4",
+      "art-15",
+      "Artículo 15. Facultades y competencias del Patronato."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de la persona titular del cent"
     ]
   ],
   "contributivos": [
@@ -458457,6 +461283,66 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-14",
       "Artículo 14. Racionalización de las fechas de consumo p"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-17",
+      "Artículo 17. Composición y funcionamiento de la Comisió"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-20",
+      "Artículo 20. Composición del Consejo del Sistema Arbitr"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines y funciones del Colegio."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title4",
+      "art-11",
+      "Artículo 11. Servicio de atención a las personas colegi"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title4",
+      "art-12",
+      "Artículo 12. Ventanilla única."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title7",
+      "art-38",
+      "Artículo 38. Presupuestos del Colegio y Memoria Anual."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title2",
+      "art-11",
+      "Artículo 11. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición del Órgano de coordinación del "
     ]
   ],
   "comprension": [
@@ -461281,6 +464167,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-39",
       "Artículo 39. Directivas de aeronavegabilidad."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title6",
+      "art-22",
+      "Artículo 22. Contenido del Plan de gestión del riesgo d"
+    ],
+    [
+      "BOE-A-2024-4862",
+      "title1",
+      "art-5",
+      "Artículo 5. Duración del procedimiento de concesión de "
     ]
   ],
   "consten": [
@@ -463673,6 +466571,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-6",
       "Artículo 6. Publicación."
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-11",
+      "Artículo 11. Orden ministerial por la que se convoca el"
     ]
   ],
   "condena": [
@@ -465569,6 +468473,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title11",
       "art-253",
       "Artículo 253."
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title3",
+      "art-8",
+      "Artículo 8. Inversiones que contribuyen a la mejora o a"
     ]
   ],
   "colectividad": [
@@ -465679,6 +468589,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title5",
+      "art-19",
+      "Artículo 19. Normas de circulación."
     ]
   ],
   "contenciosa": [
@@ -465705,6 +468621,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title8",
       "art-42",
       "Artículo 42. Recursos contra los actos colegiales."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-68",
+      "Artículo 68. Deber de colaboración en el ejercicio de l"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-69",
+      "Artículo 69. Obligaciones generales de los Abogados y A"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title6",
+      "art-79",
+      "Artículo 79. Actuaciones complementarias y resolución."
     ]
   ],
   "concejo": [
@@ -466683,6 +469617,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-40",
+      "Artículo 40. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-38",
+      "Artículo 38. Gases medicinales."
     ]
   ],
   "comarca": [
@@ -468139,6 +471085,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-14",
       "Artículo 14. Cooperación."
+    ],
+    [
+      "BOE-A-2024-8712",
+      "title1",
+      "art-3",
+      "Artículo 3. Celebración conjunta de dos o más Conferenc"
     ]
   ],
   "concentracion": [
@@ -469683,6 +472635,96 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-5",
       "Artículo 5. Resultado de las visitas zoosanitarias."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines y funciones del Colegio."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title4",
+      "art-7",
+      "Artículo 7. Requisitos Generales."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title4",
+      "art-8",
+      "Artículo 8. Incorporación al Colegio."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title4",
+      "art-12",
+      "Artículo 12. Ventanilla única."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title8",
+      "art-39",
+      "Artículo 39. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title8",
+      "art-41",
+      "Artículo 41. De las sanciones."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title8",
+      "art-42",
+      "Artículo 42. Incoación e instrucción de los expedientes"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title12",
+      "art-53",
+      "Artículo 53. Del ejercicio profesional bajo forma socie"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos de la colegiación."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title2",
+      "art-10",
+      "Artículo 10. Solicitudes de colegiación."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title2",
+      "art-11",
+      "Artículo 11. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title3",
+      "art-16",
+      "Artículo 16. Deberes con el Colegio."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-22",
+      "Artículo 22. Naturaleza."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-37",
+      "Artículo 37. Prescripción y uso de medicamentos en el e"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-39",
+      "Artículo 39. Notificación electrónica de prescripciones"
     ]
   ],
   "combinadas": [
@@ -470227,6 +473269,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-4",
       "Artículo 4. Actuaciones de la Intervención General de l"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-2",
+      "Artículo 2. Competencias de la Abogacía General del Est"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-32",
+      "Artículo 32. Receta veterinaria."
     ]
   ],
   "contingente": [
@@ -470627,6 +473681,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-18",
       "Artículo 18. Garantía en el mantenimiento de los servic"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title3",
+      "art-5",
+      "Artículo 5. Condiciones generales de la producción y su"
     ]
   ],
   "contaminada": [
@@ -471307,6 +474367,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-4",
       "Artículo 4. Aplicación de las estrategias marinas."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title2",
+      "art-4",
+      "Artículo 4. Compatibilidad del uso del agua regenerada "
+    ],
+    [
+      "BOE-A-2023-16874",
+      "title1",
+      "articulo-unico-aprobacion-de-la-revision-y-actualizacion-del",
+      "Artículo único. Aprobación de la revisión y actualizaci"
     ]
   ],
   "consorciales": [
@@ -474853,6 +477925,48 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-14",
       "Artículo 14. Reglas básicas de funcionamiento."
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title1",
+      "art-5",
+      "Artículo 5. Normativa de aplicación."
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-10",
+      "Artículo 10. Fase de diálogo público."
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-11",
+      "Artículo 11. Orden ministerial por la que se convoca el"
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-14",
+      "Artículo 14. Características del procedimiento de concu"
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-15",
+      "Artículo 15. Presentación y subsanación de las solicitu"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title11",
+      "art-52",
+      "Artículo 52. Segregación."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-37",
+      "Artículo 37. Sustitución."
     ]
   ],
   "coordinador": [
@@ -476777,6 +479891,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-3",
       "Artículo 3. El Catálogo Nacional de Infraestructuras Es"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-32",
+      "Artículo 32. Receta veterinaria."
     ]
   ],
   "codificara": [
@@ -478541,6 +481661,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-14",
       "Artículo 14. Obligaciones adicionales de los sistemas c"
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-10",
+      "Artículo 10. Fase de diálogo público."
     ]
   ],
   "constituyentes": [
@@ -482077,6 +485203,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas urgentes para hacer frente a las pe"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-17",
+      "Artículo 17. Indemnizaciones por muerte o daños físicos"
     ]
   ],
   "cotidiano": [
@@ -482741,6 +485873,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-22",
       "Artículo 22. Dirección General de Españoles en el Exter"
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title4",
+      "art-20",
+      "Artículo 20. Ejercicio, derechos, obligaciones y respon"
     ]
   ],
   "complejidad": [
@@ -483951,6 +487089,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title3",
+      "art-8",
+      "Artículo 8. Inversiones que contribuyen a la mejora o a"
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title3",
+      "art-12",
+      "Artículo 12. Inversiones en aeronaves que contribuyen a"
     ]
   ],
   "coherentes": [
@@ -486507,6 +489657,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-2",
       "Artículo 2. Determinación de los excedentes de las enti"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title6",
+      "art-33",
+      "Artículo 33. Atribuciones del Tesorero o Tesorera."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-33",
+      "Artículo 33. Funciones de la Intervención de Cuentas."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-34",
+      "Artículo 34. Cobros de gastos."
     ]
   ],
   "comercializadores": [
@@ -488117,6 +491285,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title10",
       "art-144",
       "Artículo 144. Comparecencia al acto de conciliación."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-15",
+      "Artículo 15. Abstención y recusación de los órganos arb"
     ]
   ],
   "condenados": [
@@ -488491,6 +491665,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title13",
       "art-280",
       "Artículo 280."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-79",
+      "Artículo 79. Ejecución de sentencias."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title6",
+      "art-23",
+      "Artículo 23. Composición y régimen electoral."
     ]
   ],
   "cotejar": [
@@ -491227,6 +494413,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-7",
       "Artículo 7. Contenido."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-45",
+      "Artículo 45. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-4",
+      "Artículo 4. Obligaciones del o la titular."
+    ],
+    [
+      "BOE-A-2024-4862",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title6",
+      "art-30",
+      "Artículo 30. Contabilidad y gestión económica."
     ]
   ],
   "comunicarla": [
@@ -491427,6 +494637,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-13",
       "Artículo 13. Seguimiento del estado de cumplimiento y c"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-7",
+      "Artículo 7. Autovacunas de uso veterinario."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-32",
+      "Artículo 32. Receta veterinaria."
     ]
   ],
   "comprensivo": [
@@ -491669,6 +494891,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-133",
       "Artículo 133."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title4",
+      "art-16",
+      "Artículo 16. Convocatoria y reuniones del Patronato."
     ]
   ],
   "considerando": [
@@ -495527,6 +498755,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title8",
       "art-206",
       "Artículo 206."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title3",
+      "art-4",
+      "Artículo 4. Requisitos de cada grupo de vehículo."
     ]
   ],
   "constantes": [
@@ -498107,6 +501341,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-26",
       "Artículo 26. Entidades en régimen de imputación y atrib"
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title3",
+      "art-21",
+      "Artículo 21. Entidades en régimen de atribución de rent"
     ]
   ],
   "comunero": [
@@ -498163,6 +501403,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-39",
       "Artículo 39. Entidades sin presencia en territorio espa"
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title3",
+      "art-21",
+      "Artículo 21. Entidades en régimen de atribución de rent"
     ]
   ],
   "consultarse": [
@@ -498443,6 +501689,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-37",
+      "Artículo 37. Inicio del procedimiento arbitral."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-41",
+      "Artículo 41. Presentación de personas candidatas."
     ]
   ],
   "computando": [
@@ -498577,6 +501835,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-11",
       "Artículo 11. Limitación de la cuantía inicial de las pe"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-14",
+      "Artículo 14. Formación y desarrollo profesional."
     ]
   ],
   "comportan": [
@@ -498933,6 +502197,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-62",
       "Artículo 62. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-8",
+      "Artículo 8. Fases del procedimiento de concurrencia com"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
     ]
   ],
   "cooperan": [
@@ -499135,6 +502411,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-12",
       "Artículo 12. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title5",
+      "art-41",
+      "Artículo 41. Comunicaciones o requerimientos."
     ]
   ],
   "concisa": [
@@ -500879,6 +504161,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-23",
       "Artículo 23. Practicas engañosas sobre la naturaleza y "
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-5",
+      "Artículo 5. Excepciones al marcado obligatorio de los h"
     ]
   ],
   "compartimento": [
@@ -503309,6 +506597,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-17",
       "Artículo 17. La Presidencia."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-24",
+      "Artículo 24. Formación en el trabajo acorde a las neces"
     ]
   ],
   "condicionarse": [
@@ -503951,6 +507245,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-11",
       "Artículo 11. Expedición de salvoconducto a nacionales d"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-19",
+      "Artículo 19. Identificación de las necesidades de las e"
     ]
   ],
   "confiada": [
@@ -504315,6 +507615,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title8",
       "art-54",
       "Artículo 54. Centros para la ejecución de las medidas p"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-79",
+      "Artículo 79. Ejecución de sentencias."
     ]
   ],
   "contrapartes": [
@@ -505133,6 +508439,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-7",
       "Artículo 7. Disposiciones generales sobre las moratoria"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-32",
+      "Artículo 32. Presentación de solicitudes de arbitraje."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-13",
+      "Artículo 13. Clasificación de los servicios postales."
     ]
   ],
   "consecuentemente": [
@@ -507085,6 +510409,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-41",
       "Artículo 41. Apoderamientos electrónicos."
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos exigibles a los sujetos para po"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-19",
+      "Artículo 19. Protección de datos de carácter personal."
     ]
   ],
   "contradiccion": [
@@ -507507,6 +510843,36 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title8",
       "art-209",
       "Artículo 209."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-11",
+      "Artículo 11. Retirada de la acreditación de los árbitro"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-31",
+      "Artículo 31. Principios generales del procedimiento."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-40",
+      "Artículo 40. Reconvención del empresario y modificación"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-42",
+      "Artículo 42. Prueba."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-36",
+      "Artículo 36. Zonas geográficas de UAS generales y parti"
     ]
   ],
   "consultarla": [
@@ -508167,6 +511533,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas de buenas prácticas a desempeñar p"
+    ],
+    [
+      "BOE-A-2024-6217",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2024-6217",
+      "title1",
+      "art-7",
+      "Artículo 7. Órganos ejecutivos del FEGA."
     ]
   ],
   "consultoria": [
@@ -508487,6 +511865,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-6",
       "Artículo 6. Actividades compatibles."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-38",
+      "Artículo 38. Actuaciones de inspección."
     ]
   ],
   "contrapartida": [
@@ -510663,6 +514047,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-24",
       "Artículo 24. Vigencia de la delegación."
+    ],
+    [
+      "BOE-A-2024-4862",
+      "title1",
+      "art-6",
+      "Artículo 6. Organización del procedimiento de concesión"
     ]
   ],
   "contradictorios": [
@@ -512081,6 +515471,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title20",
       "art-452",
       "Artículo 452."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-44",
+      "Artículo 44. Funciones de la Jefatura."
     ]
   ],
   "concretados": [
@@ -512435,6 +515831,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title10",
       "art-222-bis",
       "Artículo 222 bis."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title5",
+      "art-18",
+      "Artículo 18. Número y placas de matrícula."
     ]
   ],
   "concediendoles": [
@@ -512619,6 +516021,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Contenido del derecho de defensa."
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title2",
+      "art-15",
+      "Artículo 15. Actuaciones de la autoridad laboral de no "
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title4",
+      "art-29",
+      "Artículo 29. Comité de Gestión del Fondo RED de Flexibi"
     ]
   ],
   "considerarlo": [
@@ -513385,6 +516799,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-42",
       "Artículo 42. Ausencias justificadas y Plan Mecuida extr"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos de las personas cooperantes."
     ]
   ],
   "cohecho": [
@@ -514707,6 +518127,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Criterios generales y operativos de definic"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-32",
+      "Artículo 32. Otras condiciones especiales de entrega de"
     ]
   ],
   "convenciones": [
@@ -515073,6 +518499,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-40",
       "Artículo 40. Exacción de los tributos y normativa aplic"
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "comparativa": [
@@ -516943,6 +520375,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-4",
       "Artículo 4. Elaboración y aprobación del Inventario Nac"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-59",
+      "Artículo 59. Contenido de los informes."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title3",
+      "art-5",
+      "Artículo 5. Documentación a presentar en la Jefatura de"
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title3",
+      "art-12",
+      "Artículo 12. Documentación a presentar en la Jefatura d"
     ]
   ],
   "conocidas": [
@@ -518629,6 +522079,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
       "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-41",
+      "Artículo 41. Zonas geográficas de UAS generales por raz"
     ]
   ],
   "concluye": [
@@ -518727,6 +522183,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-13",
       "Artículo 13. Informe de impacto de las posibles medidas"
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido mínimo y condiciones esenciales "
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title2",
+      "art-14",
+      "Artículo 14. Contenido mínimo y condiciones esenciales "
     ]
   ],
   "colusoria": [
@@ -520097,6 +523565,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-52",
       "Artículo 52. Presentación de ofertas y adjudicación del"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title6",
+      "art-50",
+      "Artículo 50. Renovación de la inscripción."
     ]
   ],
   "condicionantes": [
@@ -520495,6 +523969,48 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-6",
       "Artículo 6. Limitaciones y condicionantes a las activid"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title2",
+      "art-4",
+      "Artículo 4. Compatibilidad del uso del agua regenerada "
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title3",
+      "art-7",
+      "Artículo 7. Instrucción del procedimiento de autorizaci"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title3",
+      "art-9",
+      "Artículo 9. Condicionantes al volumen autorizado de pro"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title4",
+      "art-14",
+      "Artículo 14. Instrucción del procedimiento de concesión"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title4",
+      "art-15",
+      "Artículo 15. Resolución de concesión del uso de aguas r"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title7",
+      "art-25",
+      "Artículo 25. La reutilización del agua a través de inic"
+    ],
+    [
+      "BOE-A-2024-11373",
+      "title1",
+      "art-1",
+      "Artículo 1. Reducción del precio de los billetes para j"
     ]
   ],
   "concursantes": [
@@ -521029,6 +524545,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-39",
       "Artículo 39. Directivas de aeronavegabilidad."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title5",
+      "art-44",
+      "Artículo 44. Actas de Inspección."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title7",
+      "art-13",
+      "Artículo 13. Accidentes e incidentes."
     ]
   ],
   "construido": [
@@ -521301,6 +524829,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos de accesibilidad universal."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "concluirse": [
@@ -521893,6 +525427,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-54",
       "Artículo 54. Adjudicación de los contratos basados en u"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-43",
+      "Artículo 43. Procedimiento operativo para la coordinaci"
     ]
   ],
   "configurarse": [
@@ -521961,6 +525501,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-17",
+      "Artículo 17. Departamentos."
     ]
   ],
   "configure": [
@@ -523687,6 +527233,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-8",
       "Artículo 8. Seguimiento y notificación del apoyo financ"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones de las administraciones públicas "
     ]
   ],
   "coloquios": [
@@ -524289,6 +527841,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-32",
       "Artículo 32. Vehículos."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-16",
+      "Artículo 16. Gestión de las ofertas de empleo."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-30",
+      "Artículo 30. Asesoramiento para el autoempleo y el empr"
     ]
   ],
   "constatados": [
@@ -524561,6 +528131,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-21",
       "Artículo 21. Ejecución del programa de certificación y "
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-41",
+      "Artículo 41. Audiencia."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title5",
+      "art-40",
+      "Artículo 40. Documentación de las actuaciones de la ins"
     ]
   ],
   "comparecera": [
@@ -525701,6 +529283,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-18",
       "Artículo 18. Acceso a la cotitularidad."
+    ],
+    [
+      "BOE-A-2024-20402",
+      "title2",
+      "art-5",
+      "Artículo 5. Plazo para llevar a cabo la negociación o d"
     ]
   ],
   "completamente": [
@@ -526033,6 +529621,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-34",
       "Artículo 34. Examen sustantivo y resolución."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-47",
+      "Artículo 47. Disposiciones comunes sobre procedimiento."
+    ],
+    [
+      "BOE-A-2024-10236",
+      "title1",
+      "art-5",
+      "Artículo 5. Excepciones relativas a la producción y uso"
     ]
   ],
   "coordinando": [
@@ -526287,6 +529887,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-9",
       "Artículo 9. Secretaría General para la Unión Europea."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title3",
+      "art-15",
+      "Artículo 15. Organización de los sistemas de vigilancia"
+    ],
+    [
+      "BOE-A-2024-10238",
+      "title1",
+      "art-9",
+      "Artículo 9. Subsecretaría de Trabajo y Economía Social."
     ]
   ],
   "conocen": [
@@ -526831,6 +530443,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-68",
       "Artículo 68. Obligaciones estadísticas respecto de los "
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido del informe técnico del Servicio"
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title2",
+      "art-5",
+      "Artículo 5. Sustitución de profesionales de la Procura "
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title8",
+      "art-83",
+      "Artículo 83. Procedimientos y medidas cautelares."
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title8",
+      "art-84",
+      "Artículo 84. Tribunal de Cuentas."
     ]
   ],
   "consultaran": [
@@ -527361,6 +530997,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title10",
       "art-131",
       "Artículo 131"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title6",
+      "art-67",
+      "Artículo 67. Responsabilidad disciplinaria."
     ]
   ],
   "concluirlo": [
@@ -527891,6 +531533,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-6",
       "Artículo 6. Características y descripción del pasaporte"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-25",
+      "Artículo 25. Casilleros domiciliarios."
     ]
   ],
   "condonarlo": [
@@ -529067,6 +532715,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-7",
       "Artículo 7. Plazo y validez de los procedimientos de di"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-7",
+      "Artículo 7. Autovacunas de uso veterinario."
     ]
   ],
   "comercialice": [
@@ -529321,6 +532975,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-16",
       "Artículo 16. Identificación y trazabilidad de los produ"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "comedores": [
@@ -530091,6 +533751,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-13",
       "Artículo 13. Versión digital del Documento Nacional de "
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title3",
+      "art-6",
+      "Artículo 6. Habilitación para la prestación de servicio"
     ]
   ],
   "consigna": [
@@ -531137,6 +534803,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-13",
       "Artículo 13. Obligaciones de los titulares de una decla"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-34",
+      "Artículo 34. Imposibilidad de entrega."
     ]
   ],
   "confeccionados": [
@@ -531825,6 +535497,66 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-23",
       "Artículo 23. Régimen especial del criterio de caja."
+    ],
+    [
+      "BOE-A-2024-22933",
+      "title1",
+      "art-5",
+      "Artículo 5. La colección."
+    ],
+    [
+      "BOE-A-2024-22933",
+      "title1",
+      "art-10",
+      "Artículo 10. Funciones del Pleno del Patronato."
+    ],
+    [
+      "BOE-A-2024-12864",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos y funciones."
+    ],
+    [
+      "BOE-A-2024-12864",
+      "title1",
+      "art-3",
+      "Artículo 3. La colección."
+    ],
+    [
+      "BOE-A-2024-12864",
+      "title1",
+      "art-5",
+      "Artículo 5. Deberes de las sedes."
+    ],
+    [
+      "BOE-A-2024-12864",
+      "title1",
+      "art-6",
+      "Artículo 6. Propiedad intelectual."
+    ],
+    [
+      "BOE-A-2023-25761",
+      "title1",
+      "art-3",
+      "Artículo 3. La colección."
+    ],
+    [
+      "BOE-A-2023-25761",
+      "title1",
+      "art-5",
+      "Artículo 5. Propiedad intelectual."
+    ],
+    [
+      "BOE-A-2023-25761",
+      "title1",
+      "art-9",
+      "Artículo 9. Estructura orgánica y funcionamiento."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title6",
+      "art-31",
+      "Artículo 31. Condiciones de suministro a distancia de m"
     ]
   ],
   "coloquen": [
@@ -532217,6 +535949,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-7",
       "Artículo 7. Gestión de restos de Posidonia oceanica y C"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "concedieron": [
@@ -532267,6 +536005,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-18",
       "Artículo 18. Ampliación de plazos para ejecutar inversi"
+    ],
+    [
+      "BOE-A-2024-10238",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de Trabajo Autónomo."
     ]
   ],
   "correos": [
@@ -533879,6 +537623,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-8",
       "Artículo 8. Obligaciones específicas para las empresas "
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos y cuantías."
     ]
   ],
   "compositores": [
@@ -537391,6 +541141,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-7",
       "Artículo 7. Situaciones de preferencia."
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title3",
+      "art-21",
+      "Artículo 21. Compromiso de mantenimiento del empleo."
     ]
   ],
   "consumido": [
@@ -540281,6 +544037,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-34",
       "Artículo 34. Congresos profesionales."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-20",
+      "Artículo 20. Funciones."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
     ]
   ],
   "consuman": [
@@ -544255,6 +548023,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-16",
       "Artículo 16. Capital asegurado."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-2",
+      "Artículo 2. Competencias de la Abogacía General del Est"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-66",
+      "Artículo 66. Ámbito de la representación y defensa."
     ]
   ],
   "comidas": [
@@ -545687,6 +549467,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-39",
+      "Artículo 39. Notificación electrónica de prescripciones"
     ]
   ],
   "congelada": [
@@ -546323,6 +550109,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-113",
       "Artículo 113. Participación de las Comunidades Autónoma"
+    ],
+    [
+      "BOE-A-2024-11373",
+      "title1",
+      "art-2",
+      "Artículo 2. Reducción del precio del billete para jóven"
     ]
   ],
   "contabilizadas": [
@@ -547005,6 +550797,48 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-15",
       "Artículo 15. Garantías del encargo profesional."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-2",
+      "Artículo 2. Competencias de la Abogacía General del Est"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-77",
+      "Artículo 77. Derivación judicial a mediación o a otros "
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-97",
+      "Artículo 97. Contraposición de intereses en el desempeñ"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-7",
+      "Artículo 7. Ámbito competencial de las Juntas Arbitrale"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-12",
+      "Artículo 12. Órganos arbitrales unipersonales."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-32",
+      "Artículo 32. Presentación de solicitudes de arbitraje."
     ]
   ],
   "confeccionar": [
@@ -547241,6 +551075,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-19",
       "Artículo 19. Funciones."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title6",
+      "art-27",
+      "Artículo 27. Competencias."
     ]
   ],
   "collages": [
@@ -547677,6 +551517,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-7",
       "Artículo 7. Validez."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title6",
+      "art-23",
+      "Artículo 23. Composición y régimen electoral."
     ]
   ],
   "comerciantes": [
@@ -548817,6 +552663,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-6",
       "Artículo 6. Características y descripción del pasaporte"
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title3",
+      "art-8",
+      "Artículo 8. Documentación a presentar en el Servicio Té"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de la persona titular del cent"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-14",
+      "Artículo 14. Especialista en radiofísica hospitalaria."
     ]
   ],
   "consta": [
@@ -549389,6 +553253,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Aprobación de las estrategias marinas de se"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-16",
+      "Artículo 16. Certificación de las labores realizadas."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title8",
+      "art-63",
+      "Artículo 63. Obligación de relacionarse electrónicament"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-32",
+      "Artículo 32. Otras condiciones especiales de entrega de"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "convertira": [
@@ -549881,6 +553769,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-10",
       "Artículo 10. Derechos ante los tribunales y en sus rela"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-19",
+      "Artículo 19. Protección de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-5",
+      "Artículo 5. Realización del mantenimiento."
     ]
   ],
   "contiguos": [
@@ -550555,6 +554455,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-4",
       "Artículo 4. Mecanismos de coordinación."
+    ],
+    [
+      "BOE-A-2024-11373",
+      "title1",
+      "art-2",
+      "Artículo 2. Reducción del precio del billete para jóven"
     ]
   ],
   "compensa": [
@@ -552479,6 +556385,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-11",
       "Artículo 11. Obligación del cálculo de la huella de car"
+    ],
+    [
+      "BOE-A-2024-10238",
+      "title1",
+      "art-9",
+      "Artículo 9. Subsecretaría de Trabajo y Economía Social."
+    ],
+    [
+      "BOE-A-2024-10238",
+      "title1",
+      "art-10",
+      "Artículo 10. Secretaría General Técnica."
     ]
   ],
   "concederse": [
@@ -553879,6 +557797,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-25",
       "Artículo 25. Fondos de la Academia."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-49",
+      "Artículo 49. Oposición para el ingreso en el Cuerpo de "
     ]
   ],
   "corregidos": [
@@ -556189,6 +560113,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-9",
       "Artículo 9. Instrucción, resolución, justificación, con"
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title4",
+      "art-8",
+      "Artículo 8. Umbrales de renta familiar."
     ]
   ],
   "continuan": [
@@ -559765,6 +563695,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-158",
       "Artículo 158. Organos instructores."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-39",
+      "Artículo 39. Zonas geográficas de UAS generales por raz"
     ]
   ],
   "conductos": [
@@ -559845,6 +563781,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ],
+    [
+      "BOE-A-2024-10236",
+      "title1",
+      "art-5",
+      "Artículo 5. Excepciones relativas a la producción y uso"
     ]
   ],
   "comparece": [
@@ -560449,6 +564391,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2024-8716",
+      "title2",
+      "art-4",
+      "Artículo 4. Audiencia significativa."
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Órgano de coordinación del Si"
     ]
   ],
   "contagiosa": [
@@ -561029,6 +564983,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-1",
       "Artículo 1. Naturaleza del pasaporte provisional y func"
+    ],
+    [
+      "BOE-A-2024-19805",
+      "title1",
+      "art-1",
+      "Artículo 1. El Registro de Matrícula Consular."
     ]
   ],
   "convencimiento": [
@@ -561129,6 +565089,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-25",
       "Artículo 25. Medidas extraordinarias en materia de prot"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title4",
+      "art-29",
+      "Artículo 29. Baja en las bases de datos de empresarios "
     ]
   ],
   "conocedora": [
@@ -562871,6 +566837,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-4",
       "Artículo 4. Concepto y acreditación de la pareja de hec"
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title8",
+      "art-85",
+      "Artículo 85. Causas de separación y nulidad."
     ]
   ],
   "computa": [
@@ -564399,6 +568371,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-177",
       "Artículo 177."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-13",
+      "Artículo 13. Seguro colectivo."
     ]
   ],
   "contemplativas": [
@@ -564703,6 +568687,48 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-82",
+      "Artículo 82. Reglas generales."
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title2",
+      "art-6",
+      "Artículo 6. Multirrepresentación."
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title4",
+      "art-56",
+      "Artículo 56. Juicios rápidos y juicios por delitos leve"
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title4",
+      "art-58",
+      "Artículo 58. Procedimiento abreviado."
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title4",
+      "art-59",
+      "Artículo 59. Juicio oral."
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title4",
+      "art-60",
+      "Artículo 60. Actuaciones ante órganos colegiados."
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title4",
+      "art-61",
+      "Artículo 61. Recursos en el orden penal."
     ]
   ],
   "convivir": [
@@ -565289,6 +569315,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-69",
       "Artículo 69. Residencia para emprendedores."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title6",
+      "art-23",
+      "Artículo 23. Composición y régimen electoral."
     ]
   ],
   "concatenados": [
@@ -565573,6 +569605,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-16",
       "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-42",
+      "Artículo 42. Principios de actuación de los Abogados de"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-14",
+      "Artículo 14. Especialista en radiofísica hospitalaria."
     ]
   ],
   "colaborado": [
@@ -565867,6 +569911,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-35",
       "Artículo 35. Ejecución del mantenimiento de la aeronave"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-79",
+      "Artículo 79. Ejecución de sentencias."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-13",
+      "Artículo 13. Tutorización individual, asesoramiento con"
     ]
   ],
   "comunicandose": [
@@ -567033,6 +571095,108 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-10",
       "Artículo 10. Composición y funciones de la Comisión Per"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "articulo-unico-aprobacion-del-estatuto-de-las-personas-coope",
+      "Artículo único. Aprobación del Estatuto de las personas"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos de las personas cooperantes."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-5",
+      "Artículo 5. Deberes de las personas cooperantes."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-6",
+      "Artículo 6. Relación jurídica con la entidad promotora "
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-8",
+      "Artículo 8. Personal de las Administraciones Públicas y"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligaciones de las entidades promotoras de"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-10",
+      "Artículo 10. Acuerdo complementario de destino a un paí"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-12",
+      "Artículo 12. Régimen público de protección social."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-13",
+      "Artículo 13. Seguro colectivo."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-14",
+      "Artículo 14. Formación y desarrollo profesional."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-15",
+      "Artículo 15. Apoyo al retorno."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-16",
+      "Artículo 16. Certificación de las labores realizadas."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-17",
+      "Artículo 17. Indemnizaciones por muerte o daños físicos"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-19",
+      "Artículo 19. Protección de datos de carácter personal."
     ]
   ],
   "contribuido": [
@@ -567483,6 +571647,36 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-8",
       "Artículo 8. Funciones de la Comisión de Riesgos por Cue"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title4",
+      "art-23",
+      "Artículo 23. Régimen declarativo de la actividad."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title4",
+      "art-30",
+      "Artículo 30. Obtención de un certificado de instructor,"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-35",
+      "Artículo 35. Equipamiento."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-38",
+      "Artículo 38. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title7",
+      "art-59",
+      "Artículo 59. Competencias en la aplicación del Reglamen"
     ]
   ],
   "concediendo": [
@@ -567887,6 +572081,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title9",
       "art-100",
       "Artículo 100. Procedimiento para la protección provisio"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title3",
+      "art-6",
+      "Artículo 6. Habilitación para la prestación de servicio"
     ]
   ],
   "concordantemente": [
@@ -568967,6 +573167,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-10",
       "Artículo 10. Derechos ante los tribunales y en sus rela"
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title3",
+      "art-15",
+      "Artículo 15. Recursos humanos."
     ]
   ],
   "consorte": [
@@ -569313,6 +573519,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-46",
       "Artículo 46"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-49",
+      "Artículo 49. Oposición para el ingreso en el Cuerpo de "
+    ],
+    [
+      "BOE-A-2024-20402",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento de negociación de las medidas"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-43",
+      "Artículo 43. Censo electoral."
     ]
   ],
   "compongan": [
@@ -569537,6 +573761,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-20",
+      "Artículo 20. Funciones."
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
     ]
   ],
   "completaran": [
@@ -572601,6 +576837,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-41",
       "Artículo 41. Medidas extraordinarias aplicables al func"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-52",
+      "Artículo 52. Letrados habilitados."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-66",
+      "Artículo 66. Ámbito de la representación y defensa."
     ]
   ],
   "complementada": [
@@ -572761,6 +577009,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-15",
       "Art. 15. Compatibilidades e incompatibilidades."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-47",
+      "Artículo 47. Administración y gestión ordinaria del per"
     ]
   ],
   "consciente": [
@@ -573495,6 +577749,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-16",
       "Artículo 16. Secretaría de Estado de Cooperación Intern"
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title3",
+      "art-20",
+      "Artículo 20. Transmisión mortis causa de explotaciones "
     ]
   ],
   "consolidada": [
@@ -575349,6 +579609,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title5",
+      "art-39",
+      "Artículo 39. Actuaciones inspectoras."
     ]
   ],
   "comparecencias": [
@@ -575767,6 +580033,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones de las administraciones públicas "
     ]
   ],
   "comprobando": [
@@ -576245,6 +580517,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-90",
       "Artículo 90. Clasificación de las faltas."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title8",
+      "art-40",
+      "Artículo 40. De las faltas."
     ]
   ],
   "computos": [
@@ -576327,6 +580605,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-26",
       "Artículo 26. Reconocimiento de periodos formativos prev"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title6",
+      "art-66",
+      "Artículo 66. Efectos de las sanciones."
     ]
   ],
   "comportaran": [
@@ -576819,6 +581103,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-58",
       "Artículo 58. Procedimiento de autorización matrimonial."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-39",
+      "Artículo 39. Moción de censura."
     ]
   ],
   "coercion": [
@@ -576993,6 +581283,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-6",
       "Artículo 6. Financiación del Plan."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-36",
+      "Artículo 36. Compromisos de las personas demandantes de"
     ]
   ],
   "considerare": [
@@ -577261,6 +581557,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-42",
       "Artículo 42. Servicios de videovigilancia."
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title5",
+      "art-31",
+      "Artículo 31. Competencias de control y seguimiento."
     ]
   ],
   "contabilicen": [
@@ -577729,6 +582031,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title7",
+      "art-25",
+      "Artículo 25. La reutilización del agua a través de inic"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title3",
+      "art-16",
+      "Artículo 16. Deberes con el Colegio."
     ]
   ],
   "colisionar": [
@@ -578201,6 +582515,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-7",
       "Artículo 7. Empresas de alquiler de motos náuticas por "
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title4",
+      "art-30",
+      "Artículo 30. Obtención de un certificado de instructor,"
     ]
   ],
   "confundan": [
@@ -578441,6 +582761,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-12",
       "Artículo 12. Informe de Evaluación de las medidas para "
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title3",
+      "art-9",
+      "Artículo 9. Solicitudes de asignación gratuita de derec"
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title4",
+      "art-12",
+      "Artículo 12. Solicitudes de asignación gratuita de dere"
     ]
   ],
   "correspodientes": [
@@ -578923,6 +583255,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title11",
       "art-238",
       "Artículo 238."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title3",
+      "art-11",
+      "Artículo 11. Inspección técnica previa en la estación I"
     ]
   ],
   "concuerden": [
@@ -579373,6 +583711,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-4",
       "Artículo 4. Cooperación y coordinación administrativa."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-28",
+      "Artículo 28. Prestación de servicios de respuesta a inc"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title7",
+      "art-36",
+      "Artículo 36. Cooperación internacional."
     ]
   ],
   "cooficialidad": [
@@ -580711,6 +585061,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title12",
       "art-157",
       "Artículo 157."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
     ]
   ],
   "concejal": [
@@ -581475,6 +585831,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-59",
       "Artículo 59. Deberes de las personas colegiadas."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title7",
+      "art-53",
+      "Artículo 53. Otorgamiento."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title7",
+      "art-55",
+      "Artículo 55. Efectos de la concesión."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title3",
+      "art-17",
+      "Artículo 17. Derechos de las personas colegiadas."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-36",
+      "Artículo 36. Cese."
     ]
   ],
   "concejalias": [
@@ -581881,6 +586261,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title9",
       "art-101",
       "Artículo 101. Tramitación de la solicitud internacional"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-16874",
+      "title1",
+      "articulo-unico-aprobacion-de-la-revision-y-actualizacion-del",
+      "Artículo único. Aprobación de la revisión y actualizaci"
     ]
   ],
   "colindante": [
@@ -582107,6 +586499,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-22",
       "Artículo 22. Normas aplicables a las mutuas de seguros "
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-82",
+      "Artículo 82. Reglas generales."
     ]
   ],
   "conciliar": [
@@ -582217,6 +586615,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-4",
       "Artículo 4. Potestades administrativas y principios bás"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-76",
+      "Artículo 76. Conciliaciones judiciales y administrativa"
     ]
   ],
   "confieren": [
@@ -582819,6 +587223,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title6",
+      "art-61",
+      "Artículo 61. Infracciones muy graves."
     ]
   ],
   "consistiendo": [
@@ -584535,6 +588945,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-8",
       "Artículo 8. Obligaciones."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-42",
+      "Artículo 42. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-43",
+      "Artículo 43. Procedimiento operativo para la coordinaci"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-44",
+      "Artículo 44. Excepciones en las zonas geográficas de UA"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title2",
+      "art-8",
+      "Artículo 8. Gestión de la seguridad basada en los riesg"
     ]
   ],
   "coagulopatias": [
@@ -584667,6 +589101,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-70",
       "Artículo 70."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-14",
+      "Artículo 14. Designación de los órganos arbitrales."
     ]
   ],
   "concrete": [
@@ -584861,6 +589301,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-19",
       "Artículo 19. Tramitación."
+    ],
+    [
+      "BOE-A-2023-16729",
+      "title2",
+      "art-9",
+      "Artículo 9. Comisión Evaluadora del Distintivo de Igual"
     ]
   ],
   "contraccion": [
@@ -585585,6 +590031,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-6",
       "Artículo 6. Fecha de aplicación para fines estadísticos"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-9",
+      "Artículo 9. Exposiciones accidentales y no intencionada"
     ]
   ],
   "coacciones": [
@@ -587431,6 +591883,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-9",
+      "Artículo 9. Orden Ministerial por la que se aprueban la"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title7",
+      "art-31",
+      "Artículo 31. Deber de colaboración en la modificación y"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title7",
+      "art-35",
+      "Artículo 35. Equipos terminales."
     ]
   ],
   "configurando": [
@@ -587561,6 +592031,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Órgano de coordinación del Si"
     ]
   ],
   "concentrar": [
@@ -588817,6 +593293,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Conceptos incluidos en la determinación de "
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cotidiana": [
@@ -588993,6 +593475,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-25761",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones y objetivos."
     ]
   ],
   "concesionarias": [
@@ -589217,6 +593705,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-63",
       "Artículo 63. Fondo de Financiación Exterior de Autopist"
+    ],
+    [
+      "BOE-A-2024-11373",
+      "title1",
+      "art-4",
+      "Artículo 4. Reducción del precio del billete para jóven"
     ]
   ],
   "conectar": [
@@ -589565,6 +594059,36 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-5",
       "Artículo 5. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-13",
+      "Artículo 13. El Director o Directora General de lo Cont"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-14",
+      "Artículo 14. Organización de la Dirección General de lo"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-15",
+      "Artículo 15. Subdirección General de Coordinación y Apo"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-42",
+      "Artículo 42. Principios de actuación de los Abogados de"
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title3",
+      "art-22",
+      "Artículo 22. Procesos matrimoniales y de familia."
     ]
   ],
   "comparado": [
@@ -591123,6 +595647,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-15",
       "Artículo 15. Alcance de la contribución financiera de l"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title4",
+      "art-13",
+      "Artículo 13. Iniciación del procedimiento de obtención "
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-9",
+      "Artículo 9. Expedición de certificados médicos."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title8",
+      "art-40",
+      "Artículo 40. Uso prudente de medicamentos."
     ]
   ],
   "colegiales": [
@@ -591437,6 +595979,114 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-90",
       "Artículo 90. Clasificación de las faltas."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-31",
+      "Artículo 31. Principios generales del procedimiento."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines y funciones del Colegio."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title4",
+      "art-11",
+      "Artículo 11. Servicio de atención a las personas colegi"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title4",
+      "art-13",
+      "Artículo 13. Deberes."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title4",
+      "art-14",
+      "Artículo 14. Derechos."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title5",
+      "art-22",
+      "Artículo 22. Competencias exclusivas de la Junta Genera"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title6",
+      "art-27",
+      "Artículo 27. Competencias."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title8",
+      "art-39",
+      "Artículo 39. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title8",
+      "art-43",
+      "Artículo 43. Resolución de los expedientes disciplinari"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title2",
+      "art-7",
+      "Artículo 7. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title2",
+      "art-14",
+      "Artículo 14. Ejercicio de la profesión."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title3",
+      "art-16",
+      "Artículo 16. Deberes con el Colegio."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-27",
+      "Artículo 27. Composición."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-42",
+      "Artículo 42. Requisitos de las personas candidatas."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title6",
+      "art-62",
+      "Artículo 62. Infracciones graves."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title6",
+      "art-64",
+      "Artículo 64. Sanciones."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "consensuada": [
@@ -591523,6 +596173,42 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-11",
       "Artículo 11. La Comisión de Seguimiento."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones de las Juntas Arbitrales de Consu"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-15",
+      "Artículo 15. Abstención y recusación de los órganos arb"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-36",
+      "Artículo 36. Comprobación de existencia de convenio arb"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-37",
+      "Artículo 37. Inicio del procedimiento arbitral."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-45",
+      "Artículo 45. Plazo para la emisión y notificación del l"
+    ],
+    [
+      "BOE-A-2024-10238",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Trabajo."
     ]
   ],
   "convertibles": [
@@ -593321,6 +598007,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-15",
       "Artículo 15. Alcance de la contribución financiera de l"
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-13",
+      "Artículo 13. Deber de información."
+    ],
+    [
+      "BOE-A-2024-11373",
+      "title2",
+      "art-6",
+      "Artículo 6. Reducción del precio del Pase Interrail par"
     ]
   ],
   "concepcion": [
@@ -594243,6 +598941,66 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-90",
       "Artículo 90. Clasificación de las faltas."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title4",
+      "art-13",
+      "Artículo 13. Deberes."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title8",
+      "art-41",
+      "Artículo 41. De las sanciones."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title2",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title5",
+      "art-18",
+      "Artículo 18. Análisis de riesgos por los operadores 5G."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title5",
+      "art-20",
+      "Artículo 20. Análisis de riesgos por los usuarios corpo"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-24",
+      "Artículo 24. Gestión de seguridad por los suministrador"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-25",
+      "Artículo 25. Gestión de seguridad por los usuarios corp"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title3",
+      "art-16",
+      "Artículo 16. Deberes con el Colegio."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title3",
+      "art-17",
+      "Artículo 17. Derechos de las personas colegiadas."
     ]
   ],
   "cotizada": [
@@ -595445,6 +600203,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 39/2003, de 17 de no"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "configuraran": [
@@ -595501,6 +600265,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title9",
       "art-165",
       "Artículo 165. Requisitos y organización de los cursos d"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-45",
+      "Artículo 45. Planificación de las actuaciones de formac"
     ]
   ],
   "confian": [
@@ -596139,6 +600909,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-2-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-24",
+      "Artículo 24. Formación en el trabajo acorde a las neces"
     ]
   ],
   "colchon": [
@@ -596755,6 +601531,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-48",
       "Artículo 48. Personal mínimo."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "confundir": [
@@ -596813,6 +601595,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-76",
+      "Artículo 76. Conciliaciones judiciales y administrativa"
     ]
   ],
   "conversaciones": [
@@ -597761,6 +602549,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-4",
       "Artículo 4. Ajustes por cobertura de la inversión neta "
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-40",
+      "Artículo 40. Zonas geográficas de UAS generales por raz"
     ]
   ],
   "consolidaran": [
@@ -601493,6 +606287,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-28",
       "Artículo 28. Colaboración con otras Autoridades de Inve"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title7",
+      "art-61",
+      "Artículo 61. Cooperación entre Administraciones Pública"
     ]
   ],
   "coadyuvaran": [
@@ -602361,6 +607161,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-15",
       "Artículo 15. Análisis de riesgo y registro y análisis d"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title2",
+      "art-9",
+      "Artículo 9. Trámites relacionados con la demanda de emp"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-42",
+      "Artículo 42. Expediente laboral personalizado único."
     ]
   ],
   "conducirle": [
@@ -602921,6 +607733,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-42",
+      "Artículo 42. Principios de actuación de los Abogados de"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-43",
+      "Artículo 43. Procedimiento operativo para la coordinaci"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-44",
+      "Artículo 44. Excepciones en las zonas geográficas de UA"
     ]
   ],
   "consuntivo": [
@@ -603149,6 +607979,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title2",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "contaminante": [
@@ -603801,6 +608637,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-83",
       "Artículo 83. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
     ]
   ],
   "conllevando": [
@@ -604275,6 +609117,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-108",
       "Artículo 108. Participación de los Municipios en los Tr"
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title3",
+      "art-22",
+      "Artículo 22. Procesos matrimoniales y de familia."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title3",
+      "art-3",
+      "Artículo 3. Puesta en servicio de los ascensores."
     ]
   ],
   "conmemoracion": [
@@ -605915,6 +610769,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-6",
       "Artículo 6. Plan MECUIDA."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-14",
+      "Artículo 14. Itinerario o plan de actuación."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-41",
+      "Artículo 41. Instrumentos garantizados en la prestación"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-44",
+      "Artículo 44. Búsqueda de la protección social precisa."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title5",
+      "art-45",
+      "Artículo 45. Suscripción del acuerdo de actividad."
     ]
   ],
   "confirmando": [
@@ -606435,6 +611313,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-34",
       "Artículo 34. Junta directiva."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title4",
+      "art-20",
+      "Artículo 20. Ejercicio, derechos, obligaciones y respon"
     ]
   ],
   "compensandose": [
@@ -606715,6 +611599,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-76",
       "Artículo 76. Consulta pública de expedientes."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-5",
+      "Artículo 5. Realización del mantenimiento."
     ]
   ],
   "concertarlos": [
@@ -608555,6 +613445,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-8",
       "Artículo 8. Obligaciones de servicio público."
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
     ]
   ],
   "compatibilizando": [
@@ -610979,6 +615875,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title8",
       "art-209",
       "Artículo 209."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-46",
+      "Artículo 46. Establecimiento de zonas geográficas de UA"
     ]
   ],
   "cobratorias": [
@@ -611497,6 +616399,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-15",
       "Artículo 15. Regulación de usos que puedan dar lugar a "
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title3",
+      "art-5",
+      "Artículo 5. Solicitud de exclusión del régimen de comer"
     ]
   ],
   "comprometio": [
@@ -613009,6 +617917,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title10",
       "art-222",
       "Artículo 222."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-61",
+      "Artículo 61. Informes discrepantes."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-62",
+      "Artículo 62. Consultas a la Dirección General de lo Con"
     ]
   ],
   "contrastados": [
@@ -614185,6 +619105,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-2",
       "Artículo 2. Estructura de los centros docentes."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-25",
+      "Artículo 25. Entidades o agrupaciones ganaderas."
     ]
   ],
   "conexo": [
@@ -615535,6 +620461,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title14",
       "art-304",
       "Artículo 304."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-79",
+      "Artículo 79. Ejecución de sentencias."
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title4",
+      "art-66",
+      "Artículo 66. Acción civil."
     ]
   ],
   "coercitiva": [
@@ -615939,6 +620877,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-4",
       "Artículo 4. Asignación de clase y antigüedad en ella."
+    ],
+    [
+      "BOE-A-2024-4862",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "cotejarse": [
@@ -616017,6 +620961,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-35",
       "Artículo 35. Duración, cese y vacantes."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-97",
+      "Artículo 97. Contraposición de intereses en el desempeñ"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-98",
+      "Artículo 98. Contraposición de intereses en el desempeñ"
     ]
   ],
   "consignandose": [
@@ -616203,6 +621159,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-39",
       "Artículo 39. Amenazas a la independencia."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-84",
+      "Artículo 84. Supuestos especiales."
     ]
   ],
   "consulte": [
@@ -617649,6 +622611,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-8",
       "Artículo 8. Controles sobre los agentes y comerciantes."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-5",
+      "Artículo 5. Realización del mantenimiento."
     ]
   ],
   "confronten": [
@@ -617753,6 +622721,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-75",
       "Artículo 75. Recargos sobre prestaciones."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-79",
+      "Artículo 79. Ejecución de sentencias."
     ]
   ],
   "contuviere": [
@@ -618265,6 +623239,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title43",
       "art-1960",
       "Artículo 1960."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title2",
+      "art-5",
+      "Artículo 5. Red 5G."
     ]
   ],
   "compareciendo": [
@@ -619977,6 +624957,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-8",
       "Artículo 8. Autorizaciones administrativas de proyectos"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-40",
+      "Artículo 40. Sistema de información e indicadores."
     ]
   ],
   "configuraciones": [
@@ -620187,6 +625173,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-14",
       "Artículo 14. Programa de mantenimiento."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-17",
+      "Artículo 17. Programa de mantenimiento."
     ]
   ],
   "conectaran": [
@@ -620461,6 +625459,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title2",
+      "art-12",
+      "Artículo 12. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-25761",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones y objetivos."
     ]
   ],
   "conecta": [
@@ -621969,6 +626985,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-17",
       "Artículo 17. Requisitos para obtener fecha de presentac"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-16",
+      "Artículo 16. Gestión de las ofertas de empleo."
     ]
   ],
   "contaminadoras": [
@@ -622769,6 +627791,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-40",
       "Artículo 40. Recursos contra actos del Consejo General."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title11",
+      "art-52",
+      "Artículo 52. Segregación."
     ]
   ],
   "consumirse": [
@@ -623861,6 +628889,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-14",
       "Artículo 14. Protecciones."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title4",
+      "art-16",
+      "Artículo 16. Determinación de ubicaciones en las que no"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title4",
+      "art-17",
+      "Artículo 17. Diversificación en la cadena de suministro"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-23",
+      "Artículo 23. Gestión de seguridad por los operadores 5G"
     ]
   ],
   "comercializaran": [
@@ -623959,6 +629005,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado de estuches y embalajes de huevo"
     ]
   ],
   "construirse": [
@@ -624181,6 +629233,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-34",
       "Artículo 34. Modificación de la Ley del Notariado de 28"
+    ],
+    [
+      "BOE-A-2024-20402",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento de negociación de las medidas"
     ]
   ],
   "constructivo": [
@@ -624631,6 +629689,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-18",
       "Artículo 18. Acceso a la cotitularidad."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title2",
+      "art-5",
+      "Artículo 5. Red Estatal de Vigilancia en Salud Pública."
     ]
   ],
   "congestionadas": [
@@ -625607,6 +630671,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-24",
       "Artículo 24. Solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title7",
+      "art-36",
+      "Artículo 36. Recursos económicos."
     ]
   ],
   "comparandolos": [
@@ -626523,6 +631593,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title2",
+      "art-2",
+      "Artículo 2. Personalidad jurídica."
     ]
   ],
   "costeen": [
@@ -626883,6 +631959,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
       "Artículo único. Modificaciones de la Ley 54/1997, de 27"
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title2",
+      "art-5",
+      "Artículo 5. Comunicación empresarial de inicio."
     ]
   ],
   "conformado": [
@@ -627397,6 +632479,84 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-21",
       "Artículo 21. Garantías de la institución colegial."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines y funciones del Colegio."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title4",
+      "art-13",
+      "Artículo 13. Deberes."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title6",
+      "art-27",
+      "Artículo 27. Competencias."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title8",
+      "art-40",
+      "Artículo 40. De las faltas."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title10",
+      "art-47",
+      "Artículo 47. Visado."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title10",
+      "art-49",
+      "Artículo 49. Normas y requisitos del Visado."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title12",
+      "art-53",
+      "Artículo 53. Del ejercicio profesional bajo forma socie"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title2",
+      "art-1",
+      "Artículo 1. Características de la profesión de protésic"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title2",
+      "art-11",
+      "Artículo 11. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title2",
+      "art-13",
+      "Artículo 13. Pase a la situación de no ejerciente."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title2",
+      "art-14",
+      "Artículo 14. Ejercicio de la profesión."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title6",
+      "art-31",
+      "Artículo 31. Condiciones de suministro a distancia de m"
     ]
   ],
   "complementado": [
@@ -628139,6 +633299,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-20",
       "Artículo 20. Red de Contactos de Accesibilidad Digital "
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-19",
+      "Artículo 19. Identificación de las necesidades de las e"
+    ],
+    [
+      "BOE-A-2024-4862",
+      "title1",
+      "art-7",
+      "Artículo 7. Coordinación de los procedimientos de conce"
     ]
   ],
   "copresidida": [
@@ -628797,6 +633969,36 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-octavo",
       "Artículo octavo."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-5",
+      "Artículo 5. Realización del mantenimiento."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-7",
+      "Artículo 7. Obligaciones de las empresas conservadoras "
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-8",
+      "Artículo 8. Conservador/a de ascensores."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title7",
+      "art-13",
+      "Artículo 13. Accidentes e incidentes."
     ]
   ],
   "controlarse": [
@@ -628899,6 +634101,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-40",
       "Artículo 40. Ensayos de valor agronómico o de utilizaci"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-12",
+      "Artículo 12. Elaboración de un perfil individualizado."
     ]
   ],
   "conservadores": [
@@ -628973,6 +634181,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-noveno-modificacion-de-la-instruccion-tecnica-compl",
       "Artículo noveno. Modificación de la Instrucción Técnica"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-5",
+      "Artículo 5. Realización del mantenimiento."
     ]
   ],
   "conservadora": [
@@ -629017,6 +634231,72 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-17",
       "Artículo 17. Cargos directivos."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-4",
+      "Artículo 4. Obligaciones del o la titular."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-5",
+      "Artículo 5. Realización del mantenimiento."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-6",
+      "Artículo 6. Empresas conservadoras de ascensores. Decla"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-7",
+      "Artículo 7. Obligaciones de las empresas conservadoras "
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-8",
+      "Artículo 8. Conservador/a de ascensores."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title5",
+      "art-9",
+      "Artículo 9. Concepto de modificación."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title5",
+      "art-10",
+      "Artículo 10. Ejecución de las modificaciones."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title7",
+      "art-12",
+      "Artículo 12. Información a los/las titulares de la inst"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title7",
+      "art-13",
+      "Artículo 13. Accidentes e incidentes."
     ]
   ],
   "coopere": [
@@ -630251,6 +635531,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-78",
       "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title3",
+      "art-14",
+      "Artículo 14. Información para la vigilancia."
     ]
   ],
   "concluiran": [
@@ -630321,6 +635607,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-9",
       "Artículo 9. La Presidencia."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-26",
+      "Artículo 26. El Comité de Dirección."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-27",
+      "Artículo 27. El Consejo Territorial de Dirección."
     ]
   ],
   "combatiendo": [
@@ -631011,6 +636309,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-19",
       "Artículo 19. Observatorio de Gobierno Abierto."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-5",
+      "Artículo 5. Deberes de las personas cooperantes."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligaciones de las entidades promotoras de"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de la prestación de servicios ga"
     ]
   ],
   "complementando": [
@@ -631297,6 +636613,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-25",
       "Artículo 25. Procedimiento y plazos de liquidación de l"
+    ],
+    [
+      "BOE-A-2023-25761",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones y objetivos."
     ]
   ],
   "confusas": [
@@ -633071,6 +638393,36 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimiento para garantizar que no se sob"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title2",
+      "art-10",
+      "Artículo 10. Existencia de líneas de defensa."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title5",
+      "art-18",
+      "Artículo 18. Análisis de riesgos por los operadores 5G."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-14",
+      "Artículo 14. Itinerario o plan de actuación."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-19",
+      "Artículo 19. Principios generales."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-37",
+      "Artículo 37. Prescripción y uso de medicamentos en el e"
     ]
   ],
   "comunicativo": [
@@ -633595,6 +638947,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-89",
       "Artículo 89."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title4",
+      "art-22",
+      "Artículo 22. Dirección Gerencia de la Fundación."
     ]
   ],
   "compatibilizara": [
@@ -633783,6 +639141,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-10",
       "Artículo 10. Claustro."
+    ],
+    [
+      "BOE-A-2023-25761",
+      "title1",
+      "art-8",
+      "Artículo 8. El Patronato."
     ]
   ],
   "condicionamiento": [
@@ -634653,6 +640017,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-4",
       "Artículo 4. Derechos y obligaciones."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cooperativismo": [
@@ -634973,6 +640343,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones específicas para las empresas "
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-6",
+      "Artículo 6. Empresas conservadoras de ascensores. Decla"
     ]
   ],
   "coinversion": [
@@ -635225,6 +640601,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title31",
       "art-44-4",
       "Artículo 44. Condicionantes a los aprovechamientos subt"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title2",
+      "art-4",
+      "Artículo 4. Compatibilidad del uso del agua regenerada "
     ]
   ],
   "combatirlo": [
@@ -635985,6 +641367,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-5",
       "Artículo 5. Servicios de atención a personas consumidor"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title4",
+      "art-12",
+      "Artículo 12. Ventanilla única."
     ]
   ],
   "cobraran": [
@@ -637887,6 +643275,276 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-94",
       "Artículo 94. Candidaturas."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines y funciones del Colegio."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title3",
+      "art-4",
+      "Artículo 4. Personas colegiadas."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title4",
+      "art-7",
+      "Artículo 7. Requisitos Generales."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title4",
+      "art-10",
+      "Artículo 10. Reincorporación al Colegio."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title4",
+      "art-11",
+      "Artículo 11. Servicio de atención a las personas colegi"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title4",
+      "art-12",
+      "Artículo 12. Ventanilla única."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title4",
+      "art-13",
+      "Artículo 13. Deberes."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title5",
+      "art-15",
+      "Artículo 15. Carácter y composición."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title5",
+      "art-18",
+      "Artículo 18. Acuerdos."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title5",
+      "art-19",
+      "Artículo 19. Convocatorias consultivas."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title6",
+      "art-23",
+      "Artículo 23. Composición y régimen electoral."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title6",
+      "art-26",
+      "Artículo 26. Comisiones."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title6",
+      "art-27",
+      "Artículo 27. Competencias."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title7",
+      "art-36",
+      "Artículo 36. Recursos económicos."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title7",
+      "art-37",
+      "Artículo 37. Cuotas."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title8",
+      "art-39",
+      "Artículo 39. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title8",
+      "art-40",
+      "Artículo 40. De las faltas."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title8",
+      "art-43",
+      "Artículo 43. Resolución de los expedientes disciplinari"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title10",
+      "art-47",
+      "Artículo 47. Visado."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title10",
+      "art-48",
+      "Artículo 48. Objeto del Visado."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title11",
+      "art-51",
+      "Artículo 51. Modificación de los Estatutos."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title11",
+      "art-52",
+      "Artículo 52. Segregación."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title12",
+      "art-53",
+      "Artículo 53. Del ejercicio profesional bajo forma socie"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title12",
+      "art-54",
+      "Artículo 54. Derechos y obligaciones de las Sociedades "
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title13",
+      "art-55",
+      "Artículo 55. Distinciones y premios."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title14",
+      "art-56",
+      "Artículo 56. Disolución del Colegio."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title2",
+      "art-7",
+      "Artículo 7. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title2",
+      "art-8",
+      "Artículo 8. Número de personas colegiadas."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title2",
+      "art-11",
+      "Artículo 11. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title3",
+      "art-16",
+      "Artículo 16. Deberes con el Colegio."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title3",
+      "art-17",
+      "Artículo 17. Derechos de las personas colegiadas."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title3",
+      "art-18",
+      "Artículo 18. Obligaciones de las personas colegiadas en"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-20",
+      "Artículo 20. Funciones."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-27",
+      "Artículo 27. Composición."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-29",
+      "Artículo 29. Funciones de la Presidencia."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-31",
+      "Artículo 31. Funciones de la Secretaría y Vicesecretarí"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-44",
+      "Artículo 44. Proceso electoral."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-47",
+      "Artículo 47. Recursos del Consejo General."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-48",
+      "Artículo 48. De la aportación de los colegios."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-52",
+      "Artículo 52. Examen de cuentas."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title5",
+      "art-55",
+      "Artículo 55. Registro de personas colegiadas."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title5",
+      "art-56",
+      "Artículo 56. Registro de Sociedades Profesionales."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title6",
+      "art-61",
+      "Artículo 61. Infracciones muy graves."
     ]
   ],
   "comunicandolas": [
@@ -637993,6 +643651,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-78",
       "Artículo 78. Anticipos de Tesorería."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-10",
+      "Artículo 10. Acuerdo complementario de destino a un paí"
     ]
   ],
   "contramedidas": [
@@ -638377,6 +644041,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-9",
       "Artículo 9. Condiciones contractuales."
+    ],
+    [
+      "BOE-A-2024-6217",
+      "title1",
+      "art-7",
+      "Artículo 7. Órganos ejecutivos del FEGA."
     ]
   ],
   "controlables": [
@@ -639645,6 +645315,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-20",
       "Artículo 20. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title4",
+      "art-32",
+      "Artículo 32. Notificación de modificaciones y cese de l"
     ]
   ],
   "comunicandoselo": [
@@ -639901,6 +645577,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-94",
       "Artículo 94."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title2",
+      "art-2",
+      "Artículo 2. Personalidad jurídica."
     ]
   ],
   "cobrarse": [
@@ -640025,6 +645707,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-2",
       "Artículo 2. Requisitos de la instancia de la solicitud "
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-6",
+      "Artículo 6. Administración de radiofármacos."
     ]
   ],
   "concederle": [
@@ -640407,6 +646095,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2024-10236",
+      "title1",
+      "art-4",
+      "Artículo 4. Excepciones relativas a la producción de pi"
     ]
   ],
   "comisos": [
@@ -642581,6 +648275,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-14",
       "Artículo 14. Obligaciones de la entidad beneficiaria."
+    ],
+    [
+      "BOE-A-2023-16729",
+      "title2",
+      "art-9",
+      "Artículo 9. Comisión Evaluadora del Distintivo de Igual"
     ]
   ],
   "contraera": [
@@ -643293,6 +648993,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title4",
+      "art-12",
+      "Artículo 12. Ventanilla única."
     ]
   ],
   "copiado": [
@@ -643555,6 +649261,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-67",
       "Artículo 67."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title6",
+      "art-20",
+      "Artículo 20. Prohibiciones y limitaciones en la utiliza"
     ]
   ],
   "compensatorios": [
@@ -643735,6 +649447,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-1",
       "Artículo 1. De la responsabilidad civil."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title5",
+      "art-19",
+      "Artículo 19. Normas de circulación."
     ]
   ],
   "configurara": [
@@ -644443,6 +650161,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title10",
       "art-222",
       "Artículo 222."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title5",
+      "art-29",
+      "Artículo 29. Requisitos del sitio web o aplicación móvi"
     ]
   ],
   "concedieren": [
@@ -644583,6 +650307,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title14",
       "art-170",
       "Artículo 170."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title4",
+      "art-8",
+      "Artículo 8. Incorporación al Colegio."
     ]
   ],
   "construible": [
@@ -645287,6 +651017,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-39",
       "Artículo 39. Refinanciación de los préstamos concedidos"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "coincidentemente": [
@@ -645639,6 +651375,78 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-26",
       "Artículo 26. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos de las personas cooperantes."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-5",
+      "Artículo 5. Deberes de las personas cooperantes."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-7",
+      "Artículo 7. Relación laboral."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-8",
+      "Artículo 8. Personal de las Administraciones Públicas y"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligaciones de las entidades promotoras de"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-10",
+      "Artículo 10. Acuerdo complementario de destino a un paí"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-11",
+      "Artículo 11. Situaciones de excedencia y asimilables."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-13",
+      "Artículo 13. Seguro colectivo."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-14",
+      "Artículo 14. Formación y desarrollo profesional."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-16",
+      "Artículo 16. Certificación de las labores realizadas."
     ]
   ],
   "comandancia": [
@@ -646393,6 +652201,24 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title3",
+      "art-10",
+      "Artículo 10. Reintroducción en el régimen de comercio d"
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title4",
+      "art-11",
+      "Artículo 11. Exclusión de instalaciones que emiten meno"
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title4",
+      "art-13",
+      "Artículo 13. Aspectos relacionados con la reintroducció"
     ]
   ],
   "corregirse": [
@@ -648741,6 +654567,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-11",
       "Artículo 11. Prácticas prohibidas en las diferentes cat"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-27",
+      "Artículo 27. Casilleros concentrados pluridomiciliarios"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-31",
+      "Artículo 31. Entrega de envíos postales en entornos esp"
     ]
   ],
   "concretadas": [
@@ -649057,6 +654895,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2024-12864",
+      "title1",
+      "art-9",
+      "Artículo 9. Funciones de la Dirección del Museo."
     ]
   ],
   "conservarla": [
@@ -651769,6 +657613,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-14",
       "Artículo 14. Características y descripción de salvocond"
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-4",
+      "Artículo 4. Código distintivo del marcado de los huevos"
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title5",
+      "art-18",
+      "Artículo 18. Número y placas de matrícula."
     ]
   ],
   "concluyendose": [
@@ -652065,6 +657921,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-36",
       "Artículo 36. Modificaciones."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title6",
+      "art-79",
+      "Artículo 79. Actuaciones complementarias y resolución."
     ]
   ],
   "comprobaren": [
@@ -652621,6 +658483,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-64",
       "Artículo 64. Resolución."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title6",
+      "art-78",
+      "Artículo 78. Notificación."
     ]
   ],
   "concisos": [
@@ -653153,6 +659021,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-56",
       "Artículo 56. Catálogo de servicios garantizados a perso"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-23",
+      "Artículo 23. Objeto y finalidad."
     ]
   ],
   "condicionarlos": [
@@ -653503,6 +659377,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-84",
       "Artículo 84. Celebración del acto de conciliación."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-12",
+      "Artículo 12. Órganos arbitrales unipersonales."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-36",
+      "Artículo 36. Comprobación de existencia de convenio arb"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-38",
+      "Artículo 38. Elevación a laudo conciliatorio del acuerd"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-45",
+      "Artículo 45. Plazo para la emisión y notificación del l"
     ]
   ],
   "connotaciones": [
@@ -655265,6 +661163,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-10",
       "Artículo 10. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-12",
+      "Artículo 12. Órganos arbitrales unipersonales."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-39",
+      "Artículo 39. Traslado de la documentación a las partes."
     ]
   ],
   "consultoras": [
@@ -655279,6 +661189,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-44",
       "Artículo 44. De las personas cooperantes."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "consultarles": [
@@ -656499,6 +662421,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title3",
+      "art-9",
+      "Artículo 9. Actuación del Servicio Técnico de Vehículos"
     ]
   ],
   "cogreso": [
@@ -656807,6 +662735,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title35",
       "art-599",
       "Artículo 599."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-7",
+      "Artículo 7. Obligaciones de las empresas conservadoras "
     ]
   ],
   "comisariados": [
@@ -657183,6 +663117,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Secretaría de Estado de Justicia."
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición del Órgano de coordinación del "
     ]
   ],
   "contraen": [
@@ -657965,6 +663905,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-118",
       "Artículo 118. Adecuación de vivienda."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title5",
+      "art-19",
+      "Artículo 19. Normas de circulación."
     ]
   ],
   "compulsas": [
@@ -658153,6 +664099,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-26",
       "Artículo 26. La Subdirección de Certificación, Evaluaci"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "confinar": [
@@ -658321,6 +664273,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title4",
+      "art-17",
+      "Artículo 17. Diversificación en la cadena de suministro"
     ]
   ],
   "code": [
@@ -660663,6 +666621,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-41",
       "Artículo 41. Vigilancia de las organizaciones y titular"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cometiesen": [
@@ -661283,6 +667247,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-23",
       "Artículo 23. Vehículos de tracción animal."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-39",
+      "Artículo 39. Zonas geográficas de UAS generales por raz"
     ]
   ],
   "concederlas": [
@@ -662491,6 +668461,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title8",
       "art-85",
       "Artículo 85. El Comité técnico estatal de la Administra"
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición del Órgano de coordinación del "
     ]
   ],
   "concentrarse": [
@@ -663267,6 +669243,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title25",
       "art-821",
       "Artículo 821."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-25",
+      "Artículo 25. Casilleros domiciliarios."
     ]
   ],
   "coexistiran": [
@@ -663959,6 +669941,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-11",
       "Artículo 11. Pruebas de aceptación del equipamiento, es"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-17",
+      "Artículo 17. Programa de mantenimiento."
     ]
   ],
   "coran": [
@@ -665775,6 +671763,48 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-87",
       "Artículo 87. Cuestiones contenciosas."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-23",
+      "Artículo 23. Definición y competencias de las Abogacías"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-32",
+      "Artículo 32. Encomienda de asuntos."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-35",
+      "Artículo 35. Designación de Abogados o Abogadas del Est"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-52",
+      "Artículo 52. Letrados habilitados."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-63",
+      "Artículo 63. Comunicación y coordinación de actuaciones"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-67",
+      "Artículo 67. Dependencia en el ejercicio de las funcion"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-98",
+      "Artículo 98. Contraposición de intereses en el desempeñ"
     ]
   ],
   "convalidante": [
@@ -666609,6 +672639,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "articulo-noveno-modificacion-de-la-instruccion-tecnica-compl",
       "Artículo noveno. Modificación de la Instrucción Técnica"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-5",
+      "Artículo 5. Realización del mantenimiento."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-6",
+      "Artículo 6. Empresas conservadoras de ascensores. Decla"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-7",
+      "Artículo 7. Obligaciones de las empresas conservadoras "
     ]
   ],
   "colgada": [
@@ -667903,6 +673957,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-16",
       "Artículo 16. Matrícula definitiva."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title3",
+      "art-14",
+      "Artículo 14. Certificación de UAS."
     ]
   ],
   "conditions": [
@@ -668547,6 +674607,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-25",
       "Artículo 25. Finalidad, elaboración y contenido."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-43",
+      "Artículo 43. Procedimiento operativo para la coordinaci"
     ]
   ],
   "comprarlo": [
@@ -669105,6 +675171,86 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-14",
       "Artículo 14. Dirección General para Iberoamérica y el C"
+    ]
+  ],
+  "costados": [
+    [
+      "BOE-A-2024-18614",
+      "title5",
+      "art-18",
+      "Artículo 18. Número y placas de matrícula."
+    ]
+  ],
+  "competiran": [
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-9",
+      "Artículo 9. Orden Ministerial por la que se aprueban la"
+    ]
+  ],
+  "convalidase": [
+    [
+      "BOE-A-2024-15205",
+      "title3",
+      "art-8",
+      "Artículo 8. Inversiones que contribuyen a la mejora o a"
+    ]
+  ],
+  "convocandolas": [
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-42",
+      "Artículo 42. Prueba."
+    ]
+  ],
+  "complutense": [
+    [
+      "BOE-A-2024-12864",
+      "title1",
+      "art-11",
+      "Artículo 11. Funciones y composición del Comité Científ"
+    ]
+  ],
+  "controlled": [
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-47",
+      "Artículo 47. Disposiciones comunes sobre procedimiento."
+    ]
+  ],
+  "compendiar": [
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-22",
+      "Artículo 22. Medidas comunes para la gestión de segurid"
+    ]
+  ],
+  "consensuaran": [
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-14",
+      "Artículo 14. Itinerario o plan de actuación."
+    ]
+  ],
+  "concomitantes": [
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-20",
+      "Artículo 20. Funciones."
+    ]
+  ],
+  "copresidentes": [
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-4",
+      "Artículo 4. Funcionamiento del Órgano de coordinación d"
     ]
   ]
 };

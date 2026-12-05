@@ -388,5 +388,13 @@ window.BOE_SEARCH_SHARDS["ee"] = {
       "art-46",
       "Artículo 46. Aspectos financieros."
     ]
+  ],
+  "eecti": [
+    [
+      "BOE-A-2023-16729",
+      "title2",
+      "art-10",
+      "Artículo 10. Criterios de valoración."
+    ]
   ]
 };

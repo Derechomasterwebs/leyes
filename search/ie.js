@@ -169,6 +169,30 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido del informe técnico del Servicio"
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title7",
+      "art-21",
+      "Artículo 21. Requisitos de los Servicios Técnicos de Ve"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-24",
+      "Artículo 24. Gestión de seguridad por los suministrador"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-8",
+      "Artículo 8. Conservador/a de ascensores."
     ]
   ],
   "iet": [

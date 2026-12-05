@@ -14,5 +14,19 @@ window.BOE_SEARCH_SHARDS["lc"] = {
       "art-5",
       "Artículo 5. Cooperación, coordinación administrativa y "
     ]
+  ],
+  "lci": [
+    [
+      "BOE-A-2024-11377",
+      "title3",
+      "art-18",
+      "Artículo 18. Operaciones de UAS en categoría «certifica"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title3",
+      "art-19",
+      "Artículo 19. Certificación de operadores de UAS de LCI "
+    ]
   ]
 };

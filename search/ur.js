@@ -12457,6 +12457,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-11",
       "Artículo 11. Elección de los cargos."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-44",
+      "Artículo 44. Proceso electoral."
     ]
   ],
   "urgencias": [
@@ -13479,6 +13485,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-31",
       "Art. 31."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "urinario": [

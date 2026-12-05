@@ -9413,6 +9413,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-7",
       "Artículo 7. Validez."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title4",
+      "art-13",
+      "Artículo 13. Iniciación del procedimiento de obtención "
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title5",
+      "art-19",
+      "Artículo 19. Actuaciones en caso de incumplimiento."
     ]
   ],
   "motor": [
@@ -12397,6 +12409,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "motivado": [
@@ -14971,6 +14989,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-22",
       "Artículo 22. Seguridad del suministro."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title3",
+      "art-10",
+      "Artículo 10. Plazos de la autorización de producción y "
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-21",
+      "Artículo 21. Definición y competencias de la Subdirecci"
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title4",
+      "art-26",
+      "Artículo 26. Fuentes de financiación del Fondo RED de F"
     ]
   ],
   "motivacion": [
@@ -15849,6 +15885,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-33",
       "Artículo 33. Selección de contratista y adjudicación de"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-59",
+      "Artículo 59. Contenido de los informes."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-11",
+      "Artículo 11. Sistema de controles."
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-10",
+      "Artículo 10. Fase de diálogo público."
     ]
   ],
   "modalidades": [
@@ -19143,6 +19197,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-39",
       "Artículo 39. Directivas de aeronavegabilidad."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "mortalidad": [
@@ -19337,6 +19397,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-42",
       "Artículo 42. Cálculo de la renta vitalicia."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title3",
+      "art-21",
+      "Artículo 21. Fines del sistema."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title3",
+      "art-23",
+      "Artículo 23. Comunicación de eventos de carácter urgent"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "monitorizacion": [
@@ -19771,6 +19849,36 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-4",
       "Artículo 4. Mandatos al operador del sistema en relació"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-22",
+      "Artículo 22. Medidas comunes para la gestión de segurid"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-24",
+      "Artículo 24. Gestión de seguridad por los suministrador"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-27",
+      "Artículo 27. Gestión de seguridad por los Centros de Op"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-43",
+      "Artículo 43. Canal presencial o digital alternativo."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-22",
+      "Artículo 22. Requisitos de instalaciones."
     ]
   ],
   "modulos": [
@@ -30273,6 +30381,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-9",
       "Artículo 9. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title2",
+      "art-12",
+      "Artículo 12. Actuaciones de la autoridad laboral en cas"
     ]
   ],
   "monoparentalidad": [
@@ -31063,6 +31177,36 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-13",
       "Artículo 13. Versión digital del Documento Nacional de "
+    ],
+    [
+      "BOE-A-2024-19805",
+      "title1",
+      "art-7",
+      "Artículo 7. Constancia documental de la inscripción en "
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-34",
+      "Artículo 34. Comunicaciones aeronáuticas."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title5",
+      "art-28",
+      "Artículo 28. Condiciones de venta a distancia de medica"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title5",
+      "art-29",
+      "Artículo 29. Requisitos del sitio web o aplicación móvi"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title6",
+      "art-31",
+      "Artículo 31. Condiciones de suministro a distancia de m"
     ]
   ],
   "motivan": [
@@ -31401,6 +31545,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-11",
       "Artículo 11. Procedimiento de revocación."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-32",
+      "Artículo 32. Presentación de solicitudes de arbitraje."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title6",
+      "art-73",
+      "Artículo 73. Contenido."
     ]
   ],
   "moderar": [
@@ -31655,6 +31811,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-6",
       "Artículo 6. La presidencia."
+    ],
+    [
+      "BOE-A-2024-22933",
+      "title1",
+      "art-9",
+      "Artículo 9. Funciones de la Presidencia del Patronato."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title4",
+      "art-14",
+      "Artículo 14. Facultades de la Presidencia y de la Vicep"
+    ],
+    [
+      "BOE-A-2023-25761",
+      "title1",
+      "art-8",
+      "Artículo 8. El Patronato."
     ]
   ],
   "motivar": [
@@ -32077,6 +32251,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimientos en radioterapia."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title5",
+      "art-16",
+      "Artículo 16. Requisitos de calidad."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title6",
+      "art-72",
+      "Artículo 72. Actuaciones previas."
     ]
   ],
   "modifican": [
@@ -34533,6 +34719,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-7",
       "Artículo 7. Actos sujetos a inscripción de la Sección b"
+    ],
+    [
+      "BOE-A-2024-12864",
+      "title1",
+      "art-10",
+      "Artículo 10. Funciones y estructura de la Dirección téc"
     ]
   ],
   "motiva": [
@@ -34869,6 +35061,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title1",
+      "art-5",
+      "Artículo 5. Normativa de aplicación."
     ]
   ],
   "modernizado": [
@@ -36377,6 +36575,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-69",
       "Artículo 69. Funciones."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-36",
+      "Artículo 36. Cese."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-39",
+      "Artículo 39. Moción de censura."
     ]
   ],
   "mociones": [
@@ -38257,6 +38467,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-8",
       "Artículo 8. Derechos específicos."
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición del Órgano de coordinación del "
     ]
   ],
   "monetaria": [
@@ -40271,6 +40487,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-103",
       "Artículo 103. Enmiendas."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title2",
+      "art-6",
+      "Artículo 6. Fines."
     ]
   ],
   "movilizarse": [
@@ -41691,6 +41913,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5. Actividades de seguridad privada."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-24",
+      "Artículo 24. Objetos prohibidos para circular como enví"
     ]
   ],
   "mobiliarios": [
@@ -42083,6 +42311,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-7",
       "Art. 7. Requisitos de acceso al subsidio."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-42",
+      "Artículo 42. Requisitos de las personas candidatas."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title6",
+      "art-32",
+      "Artículo 32. Custodia de los bienes."
     ]
   ],
   "motivados": [
@@ -43711,6 +43951,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "movilizable": [
@@ -44093,6 +44339,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-2",
       "Artículo 2. Reequilibrio económico de los contratos de "
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-35",
+      "Artículo 35. Depósito y tratamiento de los envíos posta"
     ]
   ],
   "mostrando": [
@@ -44197,6 +44449,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-16",
       "Artículo 16. Iniciación y desarrollo de las actuaciones"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title4",
+      "art-26",
+      "Artículo 26. Manual de Instrucción."
     ]
   ],
   "montadas": [
@@ -44965,6 +45223,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-24",
       "Artículo 24. Cancelación de la matrícula."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title5",
+      "art-40",
+      "Artículo 40. Documentación de las actuaciones de la ins"
     ]
   ],
   "motivando": [
@@ -45957,6 +46221,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-35",
       "Artículo 35. Ejecución del mantenimiento de la aeronave"
+    ],
+    [
+      "BOE-A-2024-12864",
+      "title1",
+      "art-10",
+      "Artículo 10. Funciones y estructura de la Dirección téc"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "montada": [
@@ -46887,6 +47163,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-67",
       "Artículo 67. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-27",
+      "Artículo 27. Composición."
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title4",
+      "art-9",
+      "Artículo 9. Cálculo de la renta familiar."
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "mortis": [
@@ -47369,6 +47663,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-20",
       "Artículo 20. Beneficios fiscales especiales."
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title3",
+      "art-20",
+      "Artículo 20. Transmisión mortis causa de explotaciones "
     ]
   ],
   "motorizados": [
@@ -47829,6 +48129,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title4",
+      "art-15",
+      "Artículo 15. Reformas permitidas."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title5",
+      "art-18",
+      "Artículo 18. Número y placas de matrícula."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title5",
+      "art-19",
+      "Artículo 19. Normas de circulación."
     ]
   ],
   "modificase": [
@@ -48445,6 +48763,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-43",
+      "Artículo 43. Canal presencial o digital alternativo."
     ]
   ],
   "mostrado": [
@@ -49151,6 +49475,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-27",
       "Artículo 27. Falta de claridad o de coherencia."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-34",
+      "Artículo 34. Uso de medicamentos al margen de la autori"
     ]
   ],
   "motivaciones": [
@@ -49537,6 +49867,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-15",
       "Artículo 15. Alcance de la contribución financiera de l"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title4",
+      "art-15",
+      "Artículo 15. Resolución de concesión del uso de aguas r"
     ]
   ],
   "motivaba": [
@@ -50859,6 +51195,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-101",
       "Artículo 101. Proceso monitorio."
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title3",
+      "art-24",
+      "Artículo 24. Procedimiento monitorio."
     ]
   ],
   "momentos": [
@@ -51191,6 +51533,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-6",
       "Artículo 6. Plan de abonado."
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-16",
+      "Artículo 16. Evaluación de las solicitudes."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-14",
+      "Artículo 14. Itinerario o plan de actuación."
     ]
   ],
   "modernizar": [
@@ -51817,6 +52171,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Concesión de un suplemento de crédito en el"
+    ],
+    [
+      "BOE-A-2024-19805",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligación de inscribirse."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos de las personas cooperantes."
     ]
   ],
   "morbilidad": [
@@ -51957,6 +52323,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-8",
       "Artículo 8. Derechos específicos."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title3",
+      "art-23",
+      "Artículo 23. Comunicación de eventos de carácter urgent"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "monoparental": [
@@ -52061,6 +52439,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-9",
       "Artículo 9. Definición de la situación de vulnerabilida"
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
     ]
   ],
   "montacargas": [
@@ -53209,6 +53593,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-15",
       "Artículo 15. Inaplicación de intereses moratorios."
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title3",
+      "art-18",
+      "Artículo 18. Base de cálculo. Determinación de la cuant"
     ]
   ],
   "mostrare": [
@@ -53549,6 +53939,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-7",
       "Art. 7. Requisitos de acceso al subsidio."
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title3",
+      "art-26",
+      "Artículo 26. Ejecución de garantías reales."
     ]
   ],
   "molestia": [
@@ -54053,6 +54449,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title9",
       "art-34",
       "Artículo 34. Contabilidad."
+    ],
+    [
+      "BOE-A-2024-22933",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-12",
+      "Artículo 12. Elaboración de un perfil individualizado."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title6",
+      "art-31",
+      "Artículo 31. Elaboración de las cuentas anuales, plan d"
     ]
   ],
   "monodosis": [
@@ -54591,6 +55005,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Monografías del Formulario Nacional de fórm"
+    ],
+    [
+      "BOE-A-2024-12864",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos y funciones."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-16",
+      "Artículo 16. Control de calidad."
     ]
   ],
   "modulares": [
@@ -55981,6 +56407,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title4",
+      "art-12",
+      "Artículo 12. Usos admitidos de las aguas regeneradas."
     ]
   ],
   "molido": [
@@ -57137,6 +57569,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "montepio": [
@@ -57973,6 +58411,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-138",
       "Artículo 138. Grados del perjuicio personal por pérdida"
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-14",
+      "Artículo 14. Características del procedimiento de concu"
     ]
   ],
   "motociclismo": [
@@ -58356,6 +58800,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
     ],
     [
       "BOE-A-2026-5713",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos y cuantías."
+    ],
+    [
+      "BOE-A-2024-3787",
       "title3",
       "art-7",
       "Artículo 7. Estudios comprendidos y cuantías."
@@ -59743,6 +60193,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-19",
       "Artículo 19. Material didáctico."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title4",
+      "art-15",
+      "Artículo 15. Reformas permitidas."
     ]
   ],
   "motocultor": [
@@ -61113,6 +61569,22 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Criterios generales y operativos de definic"
+    ]
+  ],
+  "morbi": [
+    [
+      "BOE-A-2024-12379",
+      "title3",
+      "art-21",
+      "Artículo 21. Fines del sistema."
+    ]
+  ],
+  "movible": [
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-35",
+      "Artículo 35. Depósito y tratamiento de los envíos posta"
     ]
   ]
 };

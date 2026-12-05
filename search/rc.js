@@ -57,6 +57,12 @@ window.BOE_SEARCH_SHARDS["rc"] = {
       "title3",
       "art-15",
       "Artículo 15. Recursos del FES-CO2."
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title2",
+      "art-4",
+      "Artículo 4. Plan metodológico de seguimiento."
     ]
   ],
   "rco": [

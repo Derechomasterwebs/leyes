@@ -9699,6 +9699,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-1",
       "Artículo 1. Organización general del Departamento."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-26",
+      "Artículo 26. El Comité de Dirección."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title3",
+      "art-12",
+      "Artículo 12. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-43",
+      "Artículo 43. Procedimiento operativo para la coordinaci"
     ]
   ],
   "planeamiento": [
@@ -11715,6 +11733,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-7",
       "Artículo 7. Condiciones mínimas del derecho de acceso, "
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-40",
+      "Artículo 40. Zonas geográficas de UAS generales por raz"
     ]
   ],
   "pleno": [
@@ -14097,6 +14121,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-26",
       "Artículo 26. Aplicación de los fondos."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title3",
+      "art-8",
+      "Artículo 8. Resolución del procedimiento de autorizació"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title6",
+      "art-30",
+      "Artículo 30. Atribuciones del Decano o Decana."
     ]
   ],
   "plenamente": [
@@ -16655,6 +16691,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-87",
       "Artículo 87. Resolución."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-24",
+      "Artículo 24. Abogados o Abogadas del Estado coordinador"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title8",
+      "art-43",
+      "Artículo 43. Resolución de los expedientes disciplinari"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title6",
+      "art-79",
+      "Artículo 79. Actuaciones complementarias y resolución."
     ]
   ],
   "plurianuales": [
@@ -17401,6 +17455,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2024-8712",
+      "title1",
+      "art-4",
+      "Artículo 4. Planificación, información al público y seg"
     ]
   ],
   "plantillas": [
@@ -17925,6 +17985,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-10",
       "Artículo 10. Mantenimiento de plantillas en caso de suc"
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title2",
+      "art-4",
+      "Artículo 4. Plan metodológico de seguimiento."
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos de desarrollo del periodo de con"
     ]
   ],
   "plantee": [
@@ -18543,6 +18615,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-9",
       "Artículo 9. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-8",
+      "Artículo 8. Naturaleza de los órganos arbitrales."
     ]
   ],
   "plantearse": [
@@ -18869,6 +18947,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-58",
       "Artículo 58. Interposición de la cuestión de nulidad."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-75",
+      "Artículo 75. Disposición de la acción procesal."
     ]
   ],
   "planteamiento": [
@@ -19315,6 +19399,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-19",
+      "Artículo 19. Definición y competencias de la Subdirecci"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-89",
+      "Artículo 89. Actuación del Abogado del Estado ante el T"
     ]
   ],
   "planteada": [
@@ -19671,6 +19767,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-15",
       "Artículo 15. Garantías del encargo profesional."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-15",
+      "Artículo 15. Abstención y recusación de los órganos arb"
     ]
   ],
   "pluralidad": [
@@ -20447,6 +20549,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-28",
       "Artículo 28. Solicitudes que comprendan una pluralidad "
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-45",
+      "Artículo 45. Zonas geográficas de UAS particulares por "
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-8712",
+      "title1",
+      "art-3",
+      "Artículo 3. Celebración conjunta de dos o más Conferenc"
     ]
   ],
   "plantear": [
@@ -21115,6 +21235,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-58",
       "Artículo 58. Interposición de la cuestión de nulidad."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-39",
+      "Artículo 39. Moción de censura."
     ]
   ],
   "pluriprovinciales": [
@@ -21583,6 +21709,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-11",
       "Artículo 11. Elección de los cargos."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-31",
+      "Artículo 31. Funciones de la Secretaría y Vicesecretarí"
     ]
   ],
   "plenaria": [
@@ -24977,6 +25109,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-10",
       "Artículo 10. Comisión Permanente."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-21",
+      "Artículo 21. Definición y competencias de la Subdirecci"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-42",
+      "Artículo 42. Principios de actuación de los Abogados de"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-27",
+      "Artículo 27. Gestión de seguridad por los Centros de Op"
     ]
   ],
   "plurales": [
@@ -25335,6 +25485,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-9",
       "Artículo 9. Resumen de la invención."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-35",
+      "Artículo 35. Admisión e inadmisión de las solicitudes d"
     ]
   ],
   "planos": [
@@ -27277,6 +27433,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-5",
       "Artículo 5. Definición de potencia instalada a efectos "
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title5",
+      "art-17",
+      "Artículo 17. Requisitos generales."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title5",
+      "art-18",
+      "Artículo 18. Número y placas de matrícula."
     ]
   ],
   "plastico": [
@@ -31051,6 +31219,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-15",
       "Artículo 15. Funciones de los miembros de la Junta de G"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-79",
+      "Artículo 79. Ejecución de sentencias."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title6",
+      "art-30",
+      "Artículo 30. Atribuciones del Decano o Decana."
     ]
   ],
   "placa": [
@@ -31365,6 +31545,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-6",
       "Artículo 6. Órganos competentes para la concesión."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-54",
+      "Artículo 54. Uniforme e insignias."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title5",
+      "art-18",
+      "Artículo 18. Número y placas de matrícula."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title7",
+      "art-54",
+      "Artículo 54. Procedimiento de concesión."
     ]
   ],
   "pleito": [
@@ -32581,6 +32779,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-16",
       "Artículo 16. Solicitud de un certificado de tipo restri"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title4",
+      "art-13",
+      "Artículo 13. Iniciación del procedimiento de obtención "
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-44",
+      "Artículo 44. Proceso electoral."
     ]
   ],
   "planificara": [
@@ -32765,6 +32975,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-20",
       "Artículo 20. Aplicación del artículo 3 del Real Decreto"
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title8",
+      "art-85",
+      "Artículo 85. Causas de separación y nulidad."
     ]
   ],
   "plural": [
@@ -33805,6 +34021,66 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-11",
       "Artículo 11. Exposición al medio hiperbárico y gestión "
+    ],
+    [
+      "BOE-A-2024-20402",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-20402",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-20402",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuantificación del número de personas traba"
+    ],
+    [
+      "BOE-A-2024-20402",
+      "title2",
+      "art-4",
+      "Artículo 4. Negociación colectiva de las medidas planif"
+    ],
+    [
+      "BOE-A-2024-20402",
+      "title2",
+      "art-5",
+      "Artículo 5. Plazo para llevar a cabo la negociación o d"
+    ],
+    [
+      "BOE-A-2024-20402",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento de negociación de las medidas"
+    ],
+    [
+      "BOE-A-2024-20402",
+      "title3",
+      "art-7",
+      "Artículo 7. Transversalidad de las medidas planificadas"
+    ],
+    [
+      "BOE-A-2024-20402",
+      "title3",
+      "art-8",
+      "Artículo 8. Estructura y contenido de las medidas plani"
+    ],
+    [
+      "BOE-A-2024-20402",
+      "title3",
+      "art-9",
+      "Artículo 9. Vigencia, seguimiento, evaluación y revisió"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-44",
+      "Artículo 44. Excepciones en las zonas geográficas de UA"
     ]
   ],
   "pluviales": [
@@ -34965,6 +35241,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-51",
       "Artículo 51. Emergencias y simulacros."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-8",
+      "Artículo 8. Administración de radiofármacos con fines t"
     ]
   ],
   "plurinacionales": [
@@ -35357,6 +35639,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-8",
       "Artículo 8. Creación de títulos multiviaje y bonificaci"
+    ],
+    [
+      "BOE-A-2024-10238",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Trabajo."
     ]
   ],
   "platanos": [
@@ -35879,6 +36167,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "articulo-sesenta-y-uno",
       "Artículo sesenta y uno"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-97",
+      "Artículo 97. Contraposición de intereses en el desempeñ"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-98",
+      "Artículo 98. Contraposición de intereses en el desempeñ"
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title3",
+      "art-23",
+      "Artículo 23. División judicial de patrimonios."
     ]
   ],
   "plantadas": [
@@ -36619,6 +36925,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-126",
       "Artículo 126. Mecanismo complementario de distribución "
+    ],
+    [
+      "BOE-A-2024-20402",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-14",
+      "Artículo 14. Itinerario o plan de actuación."
     ]
   ],
   "plasencia": [
@@ -36975,6 +37293,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-244-bis",
       "Artículo 244 bis. Reservas hidrológicas. Concepto y tip"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title2",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "pliegues": [
@@ -37579,6 +37903,28 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-15",
       "Artículo 15. Aplicación de los residuos valorizables a "
+    ]
+  ],
+  "plebiscito": [
+    [
+      "BOE-A-2024-13319",
+      "title14",
+      "art-56",
+      "Artículo 56. Disolución del Colegio."
+    ]
+  ],
+  "pluridomiciliarios": [
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-27",
+      "Artículo 27. Casilleros concentrados pluridomiciliarios"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-31",
+      "Artículo 31. Entrega de envíos postales en entornos esp"
     ]
   ]
 };

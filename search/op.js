@@ -2905,6 +2905,42 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-32",
       "Artículo 32. Requisitos para la expedición de las autor"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title2",
+      "art-11",
+      "Artículo 11. Responsabilidades del club o asociación de"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title3",
+      "art-19",
+      "Artículo 19. Certificación de operadores de UAS de LCI "
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-36",
+      "Artículo 36. Zonas geográficas de UAS generales y parti"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-37",
+      "Artículo 37. Zonas geográficas de UAS generales prohibi"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-40",
+      "Artículo 40. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title6",
+      "art-50",
+      "Artículo 50. Cancelación y suspensión de la inscripción"
     ]
   ],
   "optimas": [
@@ -3467,6 +3503,42 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-14",
       "Artículo 14. Racionalización de las fechas de consumo p"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title4",
+      "art-15",
+      "Artículo 15. Resolución de concesión del uso de aguas r"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-43",
+      "Artículo 43. Canal presencial o digital alternativo."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-2",
+      "Artículo 2. Programa de garantía de calidad y seguridad"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimientos en medicina nuclear."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-14",
+      "Artículo 14. Especialista en radiofísica hospitalaria."
     ]
   ],
   "operen": [
@@ -9409,6 +9481,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-80",
       "Artículo 80. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2024-4862",
+      "title1",
+      "art-8",
+      "Artículo 8. Contratación pública en los proyectos trans"
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "operador": [
@@ -19083,6 +19167,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-12",
       "Artículo 12. Constitución, autorización y funcionamient"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-31",
+      "Artículo 31. Principios generales del procedimiento."
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
     ]
   ],
   "opta": [
@@ -19469,6 +19571,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-4",
       "Artículo 4. Cláusula general."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title4",
+      "art-24",
+      "Artículo 24. Oferta pública de adhesión al Sistema Arbi"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title6",
+      "art-23",
+      "Artículo 23. Composición y régimen electoral."
     ]
   ],
   "opte": [
@@ -20233,6 +20347,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-10",
       "Artículo 10. Mantenimiento de plantillas en caso de suc"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-34",
+      "Artículo 34. Imposibilidad de entrega."
     ]
   ],
   "opiniones": [
@@ -20799,6 +20919,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-18",
       "Artículo 18. Causas de inadmisión."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title11",
+      "art-50",
+      "Artículo 50. Otras disposiciones."
     ]
   ],
   "oportunidad": [
@@ -23993,6 +24119,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-undecimo",
       "Artículo undécimo."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-49",
+      "Artículo 49. Oposición para el ingreso en el Cuerpo de "
     ]
   ],
   "operaran": [
@@ -24687,6 +24819,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-34",
       "Artículo 34. Gestión de las tareas de mantenimiento de "
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title6",
+      "art-51",
+      "Artículo 51. Cancelación de la inscripción de oficio."
     ]
   ],
   "operar": [
@@ -26281,6 +26419,108 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-33",
       "Artículo 33. Modificaciones y reparaciones de aeronaves"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title2",
+      "art-11",
+      "Artículo 11. Responsabilidades del club o asociación de"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title3",
+      "art-17",
+      "Artículo 17. Operaciones de UAS en categoría «específic"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title4",
+      "art-23",
+      "Artículo 23. Régimen declarativo de la actividad."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title4",
+      "art-24",
+      "Artículo 24. Requisitos de la organización."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title4",
+      "art-29",
+      "Artículo 29. Personal instructor, examinador y evaluado"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title4",
+      "art-31",
+      "Artículo 31. Exámenes de conocimientos teóricos y evalu"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-34",
+      "Artículo 34. Comunicaciones aeronáuticas."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-35",
+      "Artículo 35. Equipamiento."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-39",
+      "Artículo 39. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-41",
+      "Artículo 41. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-42",
+      "Artículo 42. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-43",
+      "Artículo 43. Procedimiento operativo para la coordinaci"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-44",
+      "Artículo 44. Excepciones en las zonas geográficas de UA"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-46",
+      "Artículo 46. Establecimiento de zonas geográficas de UA"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title6",
+      "art-51",
+      "Artículo 51. Cancelación de la inscripción de oficio."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title7",
+      "art-60",
+      "Artículo 60. Competencias en la aplicación del Reglamen"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title8",
+      "art-64",
+      "Artículo 64. Normas sobre procedimiento administrativo "
     ]
   ],
   "operativas": [
@@ -28579,6 +28819,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-88",
       "Artículo 88."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title5",
+      "art-37",
+      "Artículo 37. Procedimiento a seguir respecto de los obj"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-21",
+      "Artículo 21. Apoyo a los procesos de recolocación."
     ]
   ],
   "optase": [
@@ -29877,6 +30129,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-11",
       "Artículo 11. Expedición de salvoconducto a nacionales d"
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title1",
+      "art-5",
+      "Artículo 5. Normativa de aplicación."
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-24",
+      "Artículo 24. Regulación de los procedimientos administr"
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title3",
+      "art-21",
+      "Artículo 21. Entidades en régimen de atribución de rent"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-44",
+      "Artículo 44. Terminación de actuaciones y emisión del l"
     ]
   ],
   "oponen": [
@@ -30833,6 +31109,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-6",
       "Artículo 6. Puntos estratégicos de gestión y áreas de a"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-21",
+      "Artículo 21. Definición y competencias de la Subdirecci"
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title3",
+      "art-8",
+      "Artículo 8. Inversiones que contribuyen a la mejora o a"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Órgano de coordinación del Si"
     ]
   ],
   "operatividad": [
@@ -31033,6 +31333,42 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones de las administraciones públicas "
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title2",
+      "art-6",
+      "Artículo 6. Elementos críticos de una red 5G."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title2",
+      "art-9",
+      "Artículo 9. Prevención, detección, respuesta y conserva"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title4",
+      "art-15",
+      "Artículo 15. Declaración de suministradores 5G de alto "
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title4",
+      "art-17",
+      "Artículo 17. Diversificación en la cadena de suministro"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title8",
+      "art-41",
+      "Artículo 41. Centro de Operaciones de Seguridad 5G de r"
     ]
   ],
   "optimicen": [
@@ -32175,6 +32511,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-30",
       "Artículo 30. Obligaciones y derechos de los productores"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-42",
+      "Artículo 42. Expediente laboral personalizado único."
     ]
   ],
   "opusieron": [
@@ -32207,6 +32549,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-34",
       "Artículo 34. Junta directiva."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title4",
+      "art-20",
+      "Artículo 20. Ejercicio, derechos, obligaciones y respon"
     ]
   ],
   "optasen": [
@@ -32405,6 +32753,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-6",
       "Artículo 6. Tramitación y requisitos."
+    ],
+    [
+      "BOE-A-2024-19805",
+      "title1",
+      "art-4",
+      "Artículo 4. Solicitud de inscripción como residente."
     ]
   ],
   "opuesto": [
@@ -33053,6 +33407,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-3",
       "Artículo 3. Procedimiento de análisis de mercado."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title5",
+      "art-19",
+      "Artículo 19. Normas de circulación."
     ]
   ],
   "opcionales": [
@@ -33365,6 +33725,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-8",
       "Artículo 8. Medidas respecto de la actividad o tráficos"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-35",
+      "Artículo 35. Equipamiento."
     ]
   ],
   "optoacoplador": [
@@ -33797,6 +34163,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-5",
       "Artículo 5. Deber de inscripción."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title3",
+      "art-17",
+      "Artículo 17. Operaciones de UAS en categoría «específic"
     ]
   ],
   "optimos": [
@@ -34457,6 +34835,48 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-62",
       "Artículo 62. Examen de las oposiciones."
+    ]
+  ],
+  "open": [
+    [
+      "BOE-A-2024-11377",
+      "title2",
+      "art-7",
+      "Artículo 7. Edades mínimas de los pilotos a distancia e"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-40",
+      "Artículo 40. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title7",
+      "art-60",
+      "Artículo 60. Competencias en la aplicación del Reglamen"
+    ]
+  ],
+  "operator": [
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-35",
+      "Artículo 35. Equipamiento."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title6",
+      "art-50",
+      "Artículo 50. Cancelación y suspensión de la inscripción"
+    ]
+  ],
+  "optimizarse": [
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimientos en medicina nuclear."
     ]
   ]
 };

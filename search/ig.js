@@ -4353,6 +4353,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title12",
       "art-299",
       "Art. 299."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-13",
+      "Artículo 13. Seguro colectivo."
     ]
   ],
   "ignorancia": [
@@ -4501,6 +4513,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-20",
       "Artículo 20. Bienes y servicios de carácter social, asi"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-42",
+      "Artículo 42. Prueba."
     ]
   ],
   "igc": [
@@ -5667,6 +5685,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-22",
       "Artículo 22. Lucha contra el fraude."
+    ],
+    [
+      "BOE-A-2024-6217",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica y adscripción."
     ]
   ],
   "ignora": [

@@ -433,6 +433,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-32",
       "Artículo 32. Determinación o modificación de retribucio"
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title3",
+      "art-18",
+      "Artículo 18. Base de cálculo. Determinación de la cuant"
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title2",
+      "art-10",
+      "Artículo 10. Informe de la Inspección de Trabajo y Segu"
     ]
   ],
   "evaluacion": [
@@ -3189,6 +3201,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title10",
       "art-81",
       "Artículo 81."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-5",
+      "Artículo 5. Tipos de reconocimientos médicos de aptitud"
     ]
   ],
   "evaluar": [
@@ -5725,6 +5743,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-10",
       "Artículo 10. Mantenimiento de plantillas en caso de suc"
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title3",
+      "art-22",
+      "Artículo 22. Fondos propios."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimientos en medicina nuclear."
     ]
   ],
   "eventos": [
@@ -9975,6 +10011,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4. Aplicación de la CNAE-2025 en los registros"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title3",
+      "art-18",
+      "Artículo 18. Protocolos de vigilancia."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title3",
+      "art-21",
+      "Artículo 21. Fines del sistema."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title3",
+      "art-23",
+      "Artículo 23. Comunicación de eventos de carácter urgent"
     ]
   ],
   "evaluado": [
@@ -10469,6 +10529,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-6",
       "Artículo 6. Registro de los preparados estandarizados d"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title4",
+      "art-31",
+      "Artículo 31. Exámenes de conocimientos teóricos y evalu"
     ]
   ],
   "evaluativo": [
@@ -11549,6 +11615,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-22",
       "Artículo 22. Ordenación de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-9",
+      "Artículo 9. Exposiciones accidentales y no intencionada"
     ]
   ],
   "evidencia": [
@@ -12091,6 +12163,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-7",
       "Artículo 7. Prescripción de fórmulas magistrales tipifi"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-2",
+      "Artículo 2. Programa de garantía de calidad y seguridad"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-9",
+      "Artículo 9. Exposiciones accidentales y no intencionada"
     ]
   ],
   "evaluaran": [
@@ -12525,6 +12609,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-17",
       "Artículo 17. Planificación de la política de prevención"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title6",
+      "art-49",
+      "Artículo 49. Evaluación y actualización de los servicio"
     ]
   ],
   "evaluaciones": [
@@ -13771,6 +13861,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-13",
       "Artículo 13. Estiércoles: valor agronómico y aplicación"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title8",
+      "art-40",
+      "Artículo 40. Uso prudente de medicamentos."
     ]
   ],
   "evaluada": [
@@ -14277,6 +14379,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-14",
       "Artículo 14. De la igualdad de género."
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-16",
+      "Artículo 16. Evaluación de las solicitudes."
     ]
   ],
   "evaluarse": [
@@ -14399,6 +14507,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-10",
       "Artículo 10. Planes empresariales de prevención de resi"
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-14",
+      "Artículo 14. Características del procedimiento de concu"
     ]
   ],
   "evacuar": [
@@ -14641,6 +14755,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-22",
       "Artículo 22. Seguimiento de las inspecciones e inmovili"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-69",
+      "Artículo 69. Obligaciones generales de los Abogados y A"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-98",
+      "Artículo 98. Contraposición de intereses en el desempeñ"
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-22",
+      "Artículo 22. Capacidad disponible en nudos reservados a"
     ]
   ],
   "evaluadas": [
@@ -14913,6 +15045,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-14",
       "Artículo 14. Propuesta final de medidas normativas para"
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title5",
+      "art-24",
+      "Artículo 24. Procedimiento de valoración y concesión de"
     ]
   ],
   "evaluables": [
@@ -15113,6 +15251,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "evacuados": [
@@ -15247,6 +15391,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-9",
       "Artículo 9. Competencias del Consejo de Administración."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-75",
+      "Artículo 75. Disposición de la acción procesal."
     ]
   ],
   "evacuara": [
@@ -16299,6 +16449,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-11",
       "Artículo 11. Información genética, asesoramiento y cons"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-12",
+      "Artículo 12. Órganos arbitrales unipersonales."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-16",
+      "Artículo 16. Control de calidad."
     ]
   ],
   "evitarla": [
@@ -16829,6 +16991,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-39",
       "Artículo 39. Registro."
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title3",
+      "art-8",
+      "Artículo 8. Inversiones que contribuyen a la mejora o a"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-14",
+      "Artículo 14. Franqueo y pago de los servicios postales."
     ]
   ],
   "evitarse": [
@@ -16981,6 +17155,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y fines de la ley."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title2",
+      "art-10",
+      "Artículo 10. Existencia de líneas de defensa."
     ]
   ],
   "evaluarle": [
@@ -17517,6 +17697,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-14",
       "Artículo 14. Concepto y gradación de lesiones incapacit"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title4",
+      "art-24",
+      "Artículo 24. Requisitos de la organización."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title4",
+      "art-29",
+      "Artículo 29. Personal instructor, examinador y evaluado"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title4",
+      "art-30",
+      "Artículo 30. Obtención de un certificado de instructor,"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title8",
+      "art-64",
+      "Artículo 64. Normas sobre procedimiento administrativo "
     ]
   ],
   "evitable": [
@@ -17983,6 +18187,42 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-26",
       "Artículo 26. Validez de las declaraciones de cumplimien"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title2",
+      "art-6",
+      "Artículo 6. Fines."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-12",
+      "Artículo 12. Elaboración de un perfil individualizado."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-38",
+      "Artículo 38. Prestación y difusión de los servicios."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-6",
+      "Artículo 6. Empresas conservadoras de ascensores. Decla"
+    ],
+    [
+      "BOE-A-2023-16729",
+      "title2",
+      "art-7",
+      "Artículo 7. Documentación."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimientos en medicina nuclear."
     ]
   ],
   "evolucionar": [
@@ -18547,6 +18787,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-21",
       "Artículo 21. Comisiones de Evaluación."
+    ],
+    [
+      "BOE-A-2023-16729",
+      "title2",
+      "art-9",
+      "Artículo 9. Comisión Evaluadora del Distintivo de Igual"
+    ],
+    [
+      "BOE-A-2023-16729",
+      "title2",
+      "art-10",
+      "Artículo 10. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2023-16729",
+      "title2",
+      "art-11",
+      "Artículo 11. Resolución."
+    ],
+    [
+      "BOE-A-2023-16729",
+      "title4",
+      "art-17",
+      "Artículo 17. Renovación."
     ]
   ],
   "evaluadores": [
@@ -18849,6 +19113,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-15",
       "Artículo 15. Instrucción del procedimiento y comisión d"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title4",
+      "art-23",
+      "Artículo 23. Régimen declarativo de la actividad."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title4",
+      "art-30",
+      "Artículo 30. Obtención de un certificado de instructor,"
     ]
   ],
   "evaluarlos": [
@@ -19171,6 +19447,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-9",
       "Artículo 9. Destinos de concurso de méritos."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title2",
+      "art-6",
+      "Artículo 6. Fines."
+    ],
+    [
+      "BOE-A-2024-12864",
+      "title1",
+      "art-13",
+      "Artículo 13. Control de eficacia."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title5",
+      "art-18",
+      "Artículo 18. Análisis de riesgos por los operadores 5G."
     ]
   ],
   "evacue": [
@@ -19221,6 +19515,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-37",
       "Artículo 37. Direcciones de investigación técnica."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-47",
+      "Artículo 47. Recursos del Consejo General."
     ]
   ],
   "evitados": [
@@ -19477,6 +19777,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-13",
       "Artículo 13. Obligaciones de los prestadores de servici"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones de las administraciones públicas "
     ]
   ],
   "evaluadoras": [
@@ -19845,6 +20151,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen jurídico aplicable."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-14",
+      "Artículo 14. Itinerario o plan de actuación."
     ]
   ],
   "eventualidad": [
@@ -19991,6 +20303,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-15",
       "Artículo 15. Análisis de riesgo y registro y análisis d"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-9",
+      "Artículo 9. Exposiciones accidentales y no intencionada"
     ]
   ],
   "evacuada": [
@@ -20067,6 +20385,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-67",
       "Artículo 67. Sistema de control de calidad interno."
+    ],
+    [
+      "BOE-A-2023-25761",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones y objetivos."
     ]
   ],
   "evidenciase": [
@@ -20493,6 +20817,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones generales de alojamiento y cuid"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "evacuo": [
@@ -21325,6 +21655,14 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title8",
       "art-51",
       "Artículo 51. Sustitución de las medidas."
+    ]
+  ],
+  "evora": [
+    [
+      "BOE-A-2024-4862",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ]
 };

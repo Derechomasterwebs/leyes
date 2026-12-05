@@ -719,6 +719,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado de estuches y embalajes de huevo"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-19",
+      "Artículo 19. Naturaleza."
     ]
   ],
   "rotacion": [
@@ -1003,6 +1015,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-5",
       "Artículo 5. Designación de las personas titulares de la"
+    ],
+    [
+      "BOE-A-2024-12864",
+      "title1",
+      "art-4",
+      "Artículo 4. Sede."
     ]
   ],
   "roles": [
@@ -1613,6 +1631,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-153",
       "Artículo 153. Infracciones leves."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligación de resolución de reclamaciones "
     ]
   ],
   "rodio": [
@@ -2115,6 +2139,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-7",
       "Artículo 7. Régimen de sustituciones."
+    ],
+    [
+      "BOE-A-2023-25761",
+      "title1",
+      "art-8",
+      "Artículo 8. El Patronato."
     ]
   ],
   "rotulacion": [
@@ -2667,6 +2697,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-12",
       "Artículo 12. Disposiciones generales sobre advertencias"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-39",
+      "Artículo 39. Zonas geográficas de UAS generales por raz"
     ]
   ],
   "rodeada": [
@@ -3547,6 +3583,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title25",
       "art-707",
       "Artículo 707."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-43",
+      "Artículo 43. Canal presencial o digital alternativo."
     ]
   ],
   "rodea": [
@@ -4281,6 +4323,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-18-bis",
       "Artículo 18 bis. La Dirección de Tecnologías Disruptiva"
+    ],
+    [
+      "BOE-A-2024-10238",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Nuevas Formas de Emple"
     ]
   ],
   "roac": [
@@ -4515,6 +4563,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-49",
       "Artículo 49. Presunciones de exoneración."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-26",
+      "Artículo 26. Otros canales de venta de determinados med"
     ]
   ],
   "rodenticida": [
@@ -4985,6 +5039,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-1",
       "Artículo 1. Concesión directa de subvenciones a Socieda"
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title6",
+      "art-20",
+      "Artículo 20. Prohibiciones y limitaciones en la utiliza"
     ]
   ],
   "roce": [
@@ -5093,6 +5153,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-36",
       "Artículo 36. Descripción de la práctica de rotación de "
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title8",
+      "art-85",
+      "Artículo 85. Causas de separación y nulidad."
     ]
   ],
   "robaron": [
@@ -5431,6 +5497,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-27",
       "Artículo 27. Actividades susceptibles de subvención."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "rodados": [
@@ -5439,6 +5511,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title9",
       "articulo-cincuenta-y-uno-planes-directores",
       "Artículo cincuenta y uno. Planes directores."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-40",
+      "Artículo 40. Zonas geográficas de UAS generales por raz"
     ]
   ],
   "rosas": [
@@ -5507,6 +5585,14 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-8",
       "Artículo 8. Uniformidad, acreditación y vehículos."
+    ]
+  ],
+  "rotaran": [
+    [
+      "BOE-A-2024-5479",
+      "title4",
+      "art-13",
+      "Artículo 13. Composición del Patronato."
     ]
   ]
 };

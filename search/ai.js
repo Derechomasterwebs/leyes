@@ -661,6 +661,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-22",
       "Artículo 22. Medidas excepcionales en relación con los "
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-7",
+      "Artículo 7. Autovacunas de uso veterinario."
     ]
   ],
   "aire": [
@@ -2177,6 +2183,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title5",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-35",
+      "Artículo 35. Contenido de la receta veterinaria."
     ]
   ],
   "aisladamente": [
@@ -3545,6 +3557,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title11",
       "art-165",
       "Artículo 165"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-31",
+      "Artículo 31. Entrega de envíos postales en entornos esp"
     ]
   ],
   "aislando": [
@@ -4055,6 +4073,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title4",
       "art-11",
       "Artículo 11. Voluntariedad del Seguro."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-7",
+      "Artículo 7. Autovacunas de uso veterinario."
     ]
   ],
   "aires": [
@@ -4217,6 +4241,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title3",
       "art-14",
       "Artículo 14. Propuesta final de medidas normativas para"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title6",
+      "art-49",
+      "Artículo 49. Evaluación y actualización de los servicio"
     ]
   ],
   "aislamientos": [
@@ -4299,6 +4329,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title8",
       "art-45",
       "Artículo 45. Ayudas destinadas a la recuperación en el "
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-43",
+      "Artículo 43. Procedimiento operativo para la coordinaci"
     ]
   ],
   "aida": [
@@ -4469,6 +4505,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-4",
       "Artículo 4. Elaboración y aprobación del Inventario Nac"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "aip": [
@@ -4537,6 +4579,24 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title8",
       "art-37",
       "Artículo 37. Procedimientos operativos del proveedor de"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-37",
+      "Artículo 37. Zonas geográficas de UAS generales prohibi"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-43",
+      "Artículo 43. Procedimiento operativo para la coordinaci"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-47",
+      "Artículo 47. Disposiciones comunes sobre procedimiento."
     ]
   ],
   "aiv": [

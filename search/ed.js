@@ -2451,6 +2451,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-6",
       "Artículo 6. Funciones de organización."
+    ],
+    [
+      "BOE-A-2024-22933",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "educacion": [
@@ -8161,6 +8167,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-57",
       "Artículo 57. Transformación de las pensiones temporales"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title2",
+      "art-7",
+      "Artículo 7. Edades mínimas de los pilotos a distancia e"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title3",
+      "art-16",
+      "Artículo 16. Edades mínimas de los operadores de UAS y "
     ]
   ],
   "edificio": [
@@ -10923,6 +10941,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-20",
       "Artículo 20. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-21",
+      "Artículo 21. Definición y competencias de la Subdirecci"
+    ],
+    [
+      "BOE-A-2024-10238",
+      "title1",
+      "art-10",
+      "Artículo 10. Secretaría General Técnica."
     ]
   ],
   "editor": [
@@ -11673,6 +11703,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-26",
       "Artículo 26. Aplicación de los fondos."
+    ],
+    [
+      "BOE-A-2024-10238",
+      "title1",
+      "art-10",
+      "Artículo 10. Secretaría General Técnica."
     ]
   ],
   "ediciones": [
@@ -12125,6 +12161,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-5",
       "Artículo 5. Unidades departamentales de información adm"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "editoriales": [
@@ -12333,6 +12375,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title9",
       "art-100",
       "Artículo 100. Procedimiento para la protección provisio"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-35",
+      "Artículo 35. Contenido de la receta veterinaria."
     ]
   ],
   "editaran": [
@@ -14073,6 +14121,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "edafica": [

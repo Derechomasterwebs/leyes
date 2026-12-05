@@ -8479,6 +8479,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-39",
       "Artículo 39. Refinanciación de los préstamos concedidos"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title2",
+      "art-9",
+      "Artículo 9. Trámites relacionados con la demanda de emp"
     ]
   ],
   "quality": [
@@ -9225,6 +9231,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-77",
       "Artículo 77. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title5",
+      "art-20",
+      "Artículo 20. Quórum de asistencia."
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-4",
+      "Artículo 4. Funcionamiento del Órgano de coordinación d"
     ]
   ],
   "quejas": [
@@ -12521,6 +12539,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación y criterios de identif"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-39",
+      "Artículo 39. Zonas geográficas de UAS generales por raz"
     ]
   ],
   "quioscos": [
@@ -13331,6 +13355,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-5",
       "Artículo 5. Servicios de atención a personas consumidor"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title7",
+      "art-38",
+      "Artículo 38. Presupuestos del Colegio y Memoria Anual."
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title3",
+      "art-51",
+      "Artículo 51. Recurso de queja."
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title4",
+      "art-61",
+      "Artículo 61. Recursos en el orden penal."
     ]
   ],
   "quinto": [
@@ -14393,6 +14435,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-27",
       "Artículo 27. Información sobre el ejercicio de opciones"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title2",
+      "art-11",
+      "Artículo 11. Evaluación de la Red."
     ]
   ],
   "quintos": [
@@ -14635,6 +14683,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-8",
       "Artículo 8. Comisión sobre violaciones de los derechos "
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title4",
+      "art-16",
+      "Artículo 16. Convocatoria y reuniones del Patronato."
     ]
   ],
   "quieran": [
@@ -15099,6 +15153,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-25",
       "Artículo 25. Fondos de la Academia."
+    ],
+    [
+      "BOE-A-2024-11373",
+      "title1",
+      "art-2",
+      "Artículo 2. Reducción del precio del billete para jóven"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title5",
+      "art-18",
+      "Artículo 18. Acuerdos."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-26",
+      "Artículo 26. Gestión de seguridad por las Administracio"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-8",
+      "Artículo 8. Conservador/a de ascensores."
     ]
   ],
   "quebrantos": [
@@ -15393,6 +15471,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-8",
       "Artículo 8. Intensidad e importe de la ayuda."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-37",
+      "Artículo 37. Sustitución."
     ]
   ],
   "quedado": [
@@ -16489,6 +16573,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-65",
       "Artículo 65. Revalorización de pensiones y otras presta"
+    ],
+    [
+      "BOE-A-2024-10235",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
     ]
   ],
   "quedo": [
@@ -17337,6 +17427,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title3",
+      "art-14",
+      "Artículo 14. Información para la vigilancia."
     ]
   ],
   "quesos": [
@@ -18029,6 +18125,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-32",
       "Artículo 32. Delegados y delegadas de clase."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-5",
+      "Artículo 5. Deberes de las personas cooperantes."
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas aplicables."
     ]
   ],
   "quaterdecies": [
@@ -18561,6 +18669,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-52",
       "Artículo 52. Tipos de medidas."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title4",
+      "art-11",
+      "Artículo 11. Condiciones generales del uso de las aguas"
+    ],
+    [
+      "BOE-A-2024-11373",
+      "title1",
+      "art-2",
+      "Artículo 2. Reducción del precio del billete para jóven"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-28",
+      "Artículo 28. Admisión de solicitudes, escritos y comuni"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-5",
+      "Artículo 5. Realización del mantenimiento."
     ]
   ],
   "quisiera": [
@@ -19081,6 +19213,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-7",
       "Artículo 7. De la solicitud para iniciar una investigac"
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title4",
+      "art-55",
+      "Artículo 55. Fase de instrucción."
     ]
   ],
   "quebrantamiento": [
@@ -19407,6 +19545,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-17",
       "Artículo 17. De los recursos."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title6",
+      "art-69",
+      "Artículo 69. Prescripción de las sanciones."
     ]
   ],
   "quebrantado": [
@@ -20695,6 +20839,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-13",
       "Artículo 13. Obligaciones de los titulares de una decla"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title3",
+      "art-22",
+      "Artículo 22. Amenazas que pueden suponer un riesgo para"
     ]
   ],
   "quiebra": [
@@ -22531,6 +22693,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-17",
+      "Artículo 17. Programa de mantenimiento."
     ]
   ],
   "quemar": [
@@ -22589,6 +22757,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title6",
+      "art-69",
+      "Artículo 69. Prescripción de las sanciones."
     ]
   ],
   "quisieren": [
@@ -23383,6 +23557,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-24",
       "Artículo 24. Forma y contenido de la convocatoria."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-39",
+      "Artículo 39. Notificación electrónica de prescripciones"
     ]
   ],
   "quedarian": [
@@ -23417,6 +23597,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-5",
       "Artículo 5. Recursos adicionales que se integran en el "
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title5",
+      "art-74",
+      "Artículo 74. Recursos contra sentencias y autos."
     ]
   ],
   "quedaron": [
@@ -24395,6 +24581,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-39",
       "Artículo 39. Prescripción de faltas y sanciones."
+    ]
+  ],
+  "quinques": [
+    [
+      "BOE-A-2024-21701",
+      "title7",
+      "art-26",
+      "Artículo 26. Planes de fomento de reutilización del agu"
+    ]
+  ],
+  "querellas": [
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-75",
+      "Artículo 75. Disposición de la acción procesal."
+    ]
+  ],
+  "quem": [
+    [
+      "BOE-A-2024-8706",
+      "title5",
+      "art-74",
+      "Artículo 74. Recursos contra sentencias y autos."
     ]
   ]
 };

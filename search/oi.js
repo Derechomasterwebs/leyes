@@ -3205,6 +3205,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title2",
       "art-7",
       "Artículo 7. Derecho a ser oídas."
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
     ]
   ],
   "oicvm": [
@@ -3763,6 +3769,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title6",
       "art-85",
       "Artículo 85. Solicitud para la obtención de una licenci"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-51",
+      "Artículo 51. Normas relativas a los Abogados del Estado"
     ]
   ],
   "oiran": [

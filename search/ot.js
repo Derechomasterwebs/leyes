@@ -799,6 +799,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos de gestión."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos de las personas cooperantes."
+    ],
+    [
+      "BOE-A-2024-6217",
+      "title1",
+      "art-9",
+      "Artículo 9. Recursos económicos, patrimonio y participa"
     ]
   ],
   "otorgado": [
@@ -9533,6 +9545,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-11",
       "Artículo 11. Procedimiento de revocación."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title3",
+      "art-10",
+      "Artículo 10. Plazos de la autorización de producción y "
+    ],
+    [
+      "BOE-A-2023-16729",
+      "title3",
+      "art-14",
+      "Artículo 14. Obligaciones."
+    ],
+    [
+      "BOE-A-2023-16729",
+      "title4",
+      "art-17",
+      "Artículo 17. Renovación."
     ]
   ],
   "otorgaron": [
@@ -9905,6 +9935,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-59",
       "Artículo 59. Asignación de fecha de presentación y exam"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title5",
+      "art-36",
+      "Artículo 36. Comprobación de existencia de convenio arb"
     ]
   ],
   "otorgantes": [
@@ -10995,6 +11031,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-31",
       "Artículo 31. Autorizaciones de vuelo."
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-7",
+      "Artículo 7. Efectos derivados del procedimiento de conc"
     ]
   ],
   "otorgarlos": [
@@ -11767,6 +11809,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimiento para garantizar que no se sob"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-11",
+      "Artículo 11. Las Abogacías del Estado en los departamen"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title4",
+      "art-7",
+      "Artículo 7. Requisitos Generales."
     ]
   ],
   "otorgable": [
@@ -12311,6 +12365,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title6",
       "art-120",
       "Artículo 120."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-75",
+      "Artículo 75. Disposición de la acción procesal."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-76",
+      "Artículo 76. Conciliaciones judiciales y administrativa"
     ]
   ],
   "otorgandose": [

@@ -64,5 +64,19 @@ window.BOE_SEARCH_SHARDS["sy"] = {
       "art-17",
       "Artículo 17. Publicidad."
     ]
+  ],
+  "systems": [
+    [
+      "BOE-A-2024-11377",
+      "title3",
+      "art-14",
+      "Artículo 14. Certificación de UAS."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title3",
+      "art-17",
+      "Artículo 17. Operaciones de UAS en categoría «específic"
+    ]
   ]
 };

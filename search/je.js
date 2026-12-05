@@ -1605,6 +1605,30 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title6",
       "art-20",
       "Artículo 20. Infracciones."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title5",
+      "art-39",
+      "Artículo 39. Actuaciones inspectoras."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title3",
+      "art-13",
+      "Artículo 13. Análisis de riesgos a nivel nacional."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title5",
+      "art-18",
+      "Artículo 18. Análisis de riesgos por los operadores 5G."
+    ],
+    [
+      "BOE-A-2024-8477",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
     ]
   ],
   "jerarquica": [
@@ -2003,6 +2027,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title5",
       "art-89",
       "Artículo 89"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-3",
+      "Artículo 3. Organización de la Abogacía General del Est"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-11",
+      "Artículo 11. Las Abogacías del Estado en los departamen"
     ]
   ],
   "jerarquicamente": [
@@ -2320,6 +2356,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
     ],
     [
       "BOE-A-2025-9388",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de la persona titular del cent"
+    ],
+    [
+      "BOE-A-2023-16649",
       "title1",
       "art-3",
       "Artículo 3. Obligaciones de la persona titular del cent"
@@ -2841,6 +2883,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title10",
       "art-133",
       "Artículo 133"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-13",
+      "Artículo 13. Seguro colectivo."
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title2",
+      "art-17",
+      "Artículo 17. Recursos administrativos y acciones ante l"
     ]
   ],
   "jefatura": [
@@ -4973,6 +5027,24 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligaciones de la persona titular del cent"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-26",
+      "Artículo 26. El Comité de Dirección."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-27",
+      "Artículo 27. El Consejo Territorial de Dirección."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-42",
+      "Artículo 42. Principios de actuación de los Abogados de"
     ]
   ],
   "jergas": [
@@ -5365,6 +5437,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title5",
       "art-23",
       "Artículo 23. Personal directivo."
+    ],
+    [
+      "BOE-A-2023-25761",
+      "title1",
+      "art-9",
+      "Artículo 9. Estructura orgánica y funcionamiento."
     ]
   ],
   "jerez": [
@@ -5631,6 +5709,14 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-6",
       "Artículo 6. Secretaría General de la Presidencia del Go"
+    ]
+  ],
+  "jerarquizacion": [
+    [
+      "BOE-A-2024-8715",
+      "title5",
+      "art-18",
+      "Artículo 18. Análisis de riesgos por los operadores 5G."
     ]
   ]
 };

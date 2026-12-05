@@ -97,6 +97,12 @@ window.BOE_SEARCH_SHARDS["ct"] = {
       "title3",
       "art-12",
       "Artículo 12. Coordinación operativa del proveedor de se"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-47",
+      "Artículo 47. Disposiciones comunes sobre procedimiento."
     ]
   ],
   "ctotal": [

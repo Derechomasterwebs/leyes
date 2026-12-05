@@ -241,6 +241,12 @@ window.BOE_SEARCH_SHARDS["cs"] = {
       "title4",
       "art-37",
       "Artículo 37. Concesión de créditos extraordinarios en e"
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición del Órgano de coordinación del "
     ]
   ],
   "csp": [

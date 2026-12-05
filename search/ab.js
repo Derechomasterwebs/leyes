@@ -6467,6 +6467,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-90",
       "Artículo 90. Ámbito de aplicación, competencia, postula"
+    ],
+    [
+      "BOE-A-2024-19805",
+      "title1",
+      "art-6",
+      "Artículo 6. Inscripción y alta como no residente."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-34",
+      "Artículo 34. Imposibilidad de entrega."
     ]
   ],
   "abandono": [
@@ -12461,6 +12473,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-10",
       "Artículo 10. Mantenimiento de plantillas en caso de suc"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title5",
+      "art-22",
+      "Artículo 22. Competencias exclusivas de la Junta Genera"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title6",
+      "art-27",
+      "Artículo 27. Competencias."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-7",
+      "Artículo 7. Administraciones de radiofármacos con fines"
     ]
   ],
   "abonados": [
@@ -13995,6 +14025,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-29",
       "Artículo 29. Recursos económicos."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-79",
+      "Artículo 79. Ejecución de sentencias."
     ]
   ],
   "abonara": [
@@ -16545,6 +16581,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-9",
       "Artículo 9. Tipos de asientos y efectos."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-6",
+      "Artículo 6. Empresas conservadoras de ascensores. Decla"
     ]
   ],
   "abonando": [
@@ -16889,6 +16931,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-70",
       "Artículo 70. Solicitud de restablecimiento de derechos."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-34",
+      "Artículo 34. Imposibilidad de entrega."
     ]
   ],
   "abandonar": [
@@ -17503,6 +17551,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-15",
       "Artículo 15. Regulación de usos que puedan dar lugar a "
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-13",
+      "Artículo 13. Información al paciente."
     ]
   ],
   "abuso": [
@@ -18381,6 +18435,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-29",
       "Artículo 29. Infracciones disciplinarias."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-5",
+      "Artículo 5. Deberes de las personas cooperantes."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title5",
+      "art-28",
+      "Artículo 28. Condiciones de venta a distancia de medica"
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title2",
+      "art-12",
+      "Artículo 12. Actuaciones de la autoridad laboral en cas"
     ]
   ],
   "absentismo": [
@@ -18655,6 +18727,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-29",
       "Artículo 29. Cometido de los Peritos."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title5",
+      "art-39",
+      "Artículo 39. Actuaciones inspectoras."
     ]
   ],
   "abstenerse": [
@@ -19335,6 +19413,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-39",
       "Artículo 39. Acciones previas frente a empresarios y pr"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-15",
+      "Artículo 15. Abstención y recusación de los órganos arb"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title5",
+      "art-39",
+      "Artículo 39. Actuaciones inspectoras."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title4",
+      "art-20",
+      "Artículo 20. Ejercicio, derechos, obligaciones y respon"
     ]
   ],
   "abstencion": [
@@ -20117,6 +20213,78 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-29",
       "Artículo 29. Infracciones disciplinarias."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-5",
+      "Artículo 5. Nombramiento y suplencia del Abogado o Abog"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-7",
+      "Artículo 7. El Director o Directora General de lo Consu"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-13",
+      "Artículo 13. El Director o Directora General de lo Cont"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-26",
+      "Artículo 26. El Comité de Dirección."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-27",
+      "Artículo 27. El Consejo Territorial de Dirección."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-33",
+      "Artículo 33. Suplencia."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-5",
+      "Artículo 5. Composición de las Juntas Arbitrales de Con"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-15",
+      "Artículo 15. Abstención y recusación de los órganos arb"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-30",
+      "Artículo 30. Funciones de las vicepresidencias."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-31",
+      "Artículo 31. Funciones de la Secretaría y Vicesecretarí"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-33",
+      "Artículo 33. Funciones de la Intervención de Cuentas."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title4",
+      "art-22",
+      "Artículo 22. Dirección Gerencia de la Fundación."
     ]
   ],
   "abstengan": [
@@ -24271,6 +24439,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-51",
       "Artículo 51. Diálogo con los licitadores."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-24",
+      "Artículo 24. Abogados o Abogadas del Estado coordinador"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title4",
+      "art-7",
+      "Artículo 7. Requisitos Generales."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-13",
+      "Artículo 13. Tutorización individual, asesoramiento con"
     ]
   ],
   "abonado": [
@@ -26223,6 +26409,30 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-9",
       "Artículo 9. Responsabilidad del especialista o de la es"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimientos en medicina nuclear."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-6",
+      "Artículo 6. Administración de radiofármacos."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-11",
+      "Artículo 11. Investigación clínica."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-17",
+      "Artículo 17. Programa de mantenimiento."
     ]
   ],
   "abonos": [
@@ -27615,6 +27825,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-72",
       "Artículo 72. Formación, Investigación, desarrollo e inn"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title4",
+      "art-24",
+      "Artículo 24. Oferta pública de adhesión al Sistema Arbi"
     ]
   ],
   "abran": [
@@ -28021,6 +28237,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title9",
       "art-98",
       "Artículo 98. Transformación de la solicitud de patente "
+    ],
+    [
+      "BOE-A-2023-16158",
+      "title4",
+      "art-26",
+      "Artículo 26. Fuentes de financiación del Fondo RED de F"
     ]
   ],
   "abstractas": [
@@ -29099,6 +29321,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-35",
+      "Artículo 35. Depósito y tratamiento de los envíos posta"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title5",
+      "art-37",
+      "Artículo 37. Procedimiento a seguir respecto de los obj"
     ]
   ],
   "abstractos": [
@@ -29713,6 +29947,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-11",
       "Artículo 11. Placa de Normas Básicas de Seguridad."
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title4",
+      "art-58",
+      "Artículo 58. Procedimiento abreviado."
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title5",
+      "art-69",
+      "Artículo 69. Procedimiento abreviado, ordinario y espec"
     ]
   ],
   "abusivo": [
@@ -29859,6 +30105,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-7",
       "Artículo 7. Negocios jurídicos excluidos."
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title10",
+      "art-48",
+      "Artículo 48. Objeto del Visado."
     ]
   ],
   "absolucion": [
@@ -30743,6 +30995,30 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-30",
       "Artículo 30. Sanciones."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-61",
+      "Artículo 61. Informes discrepantes."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-84",
+      "Artículo 84. Supuestos especiales."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-97",
+      "Artículo 97. Contraposición de intereses en el desempeñ"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title8",
+      "art-43",
+      "Artículo 43. Resolución de los expedientes disciplinari"
     ]
   ],
   "absolutoria": [
@@ -31229,6 +31505,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-37",
       "Artículo 37. Impugnación de los acuerdos del Consejo Re"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-24",
+      "Artículo 24. Reuniones."
     ]
   ],
   "absueltos": [
@@ -31395,6 +31677,270 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title53",
       "art-954",
       "Artículo 954."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-3",
+      "Artículo 3. Organización de la Abogacía General del Est"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-4",
+      "Artículo 4. Definición y competencias del Abogado o Abo"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-5",
+      "Artículo 5. Nombramiento y suplencia del Abogado o Abog"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-6",
+      "Artículo 6. Definición y competencias de la Dirección G"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-7",
+      "Artículo 7. El Director o Directora General de lo Consu"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-11",
+      "Artículo 11. Las Abogacías del Estado en los departamen"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-12",
+      "Artículo 12. Definición y competencias de la Dirección "
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-13",
+      "Artículo 13. El Director o Directora General de lo Cont"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-19",
+      "Artículo 19. Definición y competencias de la Subdirecci"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-20",
+      "Artículo 20. Definición y competencias de la Subdirecci"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-22",
+      "Artículo 22. Definición y competencias del Gabinete Téc"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-23",
+      "Artículo 23. Definición y competencias de las Abogacías"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-24",
+      "Artículo 24. Abogados o Abogadas del Estado coordinador"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-26",
+      "Artículo 26. El Comité de Dirección."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-27",
+      "Artículo 27. El Consejo Territorial de Dirección."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-28",
+      "Artículo 28. Asunción de asuntos."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-31",
+      "Artículo 31. Creación de equipos de análisis."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-32",
+      "Artículo 32. Encomienda de asuntos."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-33",
+      "Artículo 33. Suplencia."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-34",
+      "Artículo 34. Designación de Abogados o Abogadas del Est"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-35",
+      "Artículo 35. Designación de Abogados o Abogadas del Est"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-37",
+      "Artículo 37. Personas facultadas para el desempeño de l"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-38",
+      "Artículo 38. Actuaciones de inspección."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-47",
+      "Artículo 47. Administración y gestión ordinaria del per"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-49",
+      "Artículo 49. Oposición para el ingreso en el Cuerpo de "
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-50",
+      "Artículo 50. Provisión de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-52",
+      "Artículo 52. Letrados habilitados."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-53",
+      "Artículo 53. Expediente personal."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-56",
+      "Artículo 56. Órganos que pueden solicitar informe."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-61",
+      "Artículo 61. Informes discrepantes."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-63",
+      "Artículo 63. Comunicación y coordinación de actuaciones"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-66",
+      "Artículo 66. Ámbito de la representación y defensa."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-67",
+      "Artículo 67. Dependencia en el ejercicio de las funcion"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-68",
+      "Artículo 68. Deber de colaboración en el ejercicio de l"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-71",
+      "Artículo 71. Ejercicio de acciones."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-75",
+      "Artículo 75. Disposición de la acción procesal."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-82",
+      "Artículo 82. Reglas generales."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-83",
+      "Artículo 83. Régimen de la representación y defensa del"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-86",
+      "Artículo 86. Comunicación de la Subdirección General de"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-87",
+      "Artículo 87. Actuaciones en casos especiales ante el Tr"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-88",
+      "Artículo 88. Ejercicio de acciones y disposición de la "
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-92",
+      "Artículo 92. Otras disposiciones sobre la actuación pro"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-95",
+      "Artículo 95. Asistencia jurídica a la Agencia Estatal d"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-98",
+      "Artículo 98. Contraposición de intereses en el desempeñ"
     ]
   ],
   "absteniendose": [
@@ -31547,6 +32093,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-26",
       "Artículo 26. Principios de buen gobierno."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title4",
+      "art-29",
+      "Artículo 29. Personal instructor, examinador y evaluado"
     ]
   ],
   "abstracta": [
@@ -31649,6 +32201,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-62",
       "Artículo 62. Sujetos obligados a retener o a efectuar u"
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title3",
+      "art-26",
+      "Artículo 26. Ejecución de garantías reales."
     ]
   ],
   "abonandose": [
@@ -32103,6 +32661,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Reconocimiento de organizaciones interprofe"
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title2",
+      "art-2",
+      "Artículo 2. Solicitudes de asignación gratuita de derec"
     ]
   ],
   "abreviados": [
@@ -32293,6 +32857,48 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-8",
       "Artículo 8. Responsabilidad del médico especialista o l"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-2",
+      "Artículo 2. Programa de garantía de calidad y seguridad"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimientos en medicina nuclear."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-6",
+      "Artículo 6. Administración de radiofármacos."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-7",
+      "Artículo 7. Administraciones de radiofármacos con fines"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-8",
+      "Artículo 8. Administración de radiofármacos con fines t"
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-14",
+      "Artículo 14. Especialista en radiofísica hospitalaria."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-16",
+      "Artículo 16. Control de calidad."
     ]
   ],
   "abreviaturas": [
@@ -33073,6 +33679,36 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-9",
       "Artículo 9. Apilamiento temporal de estiércoles, produc"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title2",
+      "art-4",
+      "Artículo 4. Compatibilidad del uso del agua regenerada "
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title3",
+      "art-7",
+      "Artículo 7. Instrucción del procedimiento de autorizaci"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title7",
+      "art-24",
+      "Artículo 24. Fomento de la reutilización del agua a tra"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-39",
+      "Artículo 39. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-25",
+      "Artículo 25. Casilleros domiciliarios."
     ]
   ],
   "abonasen": [
@@ -33699,6 +34335,120 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-19",
       "Artículo 19. Proceso de Derecho colaborativo."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-12",
+      "Artículo 12. Definición y competencias de la Dirección "
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-19",
+      "Artículo 19. Definición y competencias de la Subdirecci"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-20",
+      "Artículo 20. Definición y competencias de la Subdirecci"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-23",
+      "Artículo 23. Definición y competencias de las Abogacías"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-24",
+      "Artículo 24. Abogados o Abogadas del Estado coordinador"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-26",
+      "Artículo 26. El Comité de Dirección."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-27",
+      "Artículo 27. El Consejo Territorial de Dirección."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-32",
+      "Artículo 32. Encomienda de asuntos."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-33",
+      "Artículo 33. Suplencia."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-34",
+      "Artículo 34. Designación de Abogados o Abogadas del Est"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-35",
+      "Artículo 35. Designación de Abogados o Abogadas del Est"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-45",
+      "Artículo 45. Planificación de las actuaciones de formac"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-49",
+      "Artículo 49. Oposición para el ingreso en el Cuerpo de "
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-51",
+      "Artículo 51. Normas relativas a los Abogados del Estado"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-64",
+      "Artículo 64. Bastanteos."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-65",
+      "Artículo 65. Funciones de los Abogados del Estado Secre"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-66",
+      "Artículo 66. Ámbito de la representación y defensa."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-69",
+      "Artículo 69. Obligaciones generales de los Abogados y A"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-96",
+      "Artículo 96. Asistencia jurídica a entidades del sector"
     ]
   ],
   "abandonadas": [
@@ -34321,6 +35071,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-15",
+      "Artículo 15. Subdirección General de Coordinación y Apo"
     ]
   ],
   "abrazaderas": [
@@ -34649,6 +35405,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-7",
       "Artículo 7. Actuaciones de adaptación."
+    ],
+    [
+      "BOE-A-2024-20402",
+      "title2",
+      "art-4",
+      "Artículo 4. Negociación colectiva de las medidas planif"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title6",
+      "art-23",
+      "Artículo 23. Gestión de seguridad por los operadores 5G"
     ]
   ],
   "absolvire": [
@@ -34879,6 +35647,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-8",
       "Artículo 8. Evaluación."
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title8",
+      "art-41",
+      "Artículo 41. Centro de Operaciones de Seguridad 5G de r"
     ]
   ],
   "absorber": [
@@ -35983,6 +36757,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-48",
       "Artículo 48. Servicios de investigación privada."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title5",
+      "art-36",
+      "Artículo 36. Comprobación del contenido de los envíos."
     ]
   ],
   "abogacias": [
@@ -36003,6 +36783,78 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-16",
       "Artículo 16. Abogacía General del Estado."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-3",
+      "Artículo 3. Organización de la Abogacía General del Est"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-8",
+      "Artículo 8. Organización de la Dirección General de lo "
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-11",
+      "Artículo 11. Las Abogacías del Estado en los departamen"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-21",
+      "Artículo 21. Definición y competencias de la Subdirecci"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-23",
+      "Artículo 23. Definición y competencias de las Abogacías"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-24",
+      "Artículo 24. Abogados o Abogadas del Estado coordinador"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-25",
+      "Artículo 25. Unidades desconcentradas de las Abogacías "
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-27",
+      "Artículo 27. El Consejo Territorial de Dirección."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-29",
+      "Artículo 29. Creación de nuevas Abogacías del Estado o "
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-47",
+      "Artículo 47. Administración y gestión ordinaria del per"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-56",
+      "Artículo 56. Órganos que pueden solicitar informe."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-63",
+      "Artículo 63. Comunicación y coordinación de actuaciones"
     ]
   ],
   "absolutas": [
@@ -36105,6 +36957,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title26",
       "art-748",
       "Artículo 748. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-33",
+      "Artículo 33. Envíos rehusados."
     ]
   ],
   "abriendose": [
@@ -36391,6 +37249,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-7",
       "Artículo 7. Proporcionalidad."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "abonandoseles": [
@@ -36733,6 +37597,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-12",
       "Artículo 12. Medios de identificación de los lepóridos "
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-7",
+      "Artículo 7. Etiquetado de estuches y embalajes de huevo"
     ]
   ],
   "abandonarse": [
@@ -38517,6 +39387,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-22",
       "Artículo 22. Unidades geográficas mayores que la zona a"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-40",
+      "Artículo 40. Zonas geográficas de UAS generales por raz"
     ]
   ],
   "abrazo": [

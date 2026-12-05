@@ -3313,6 +3313,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-6",
       "Artículo 6. En relación con los riesgos extraordinarios"
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "erario": [
@@ -3779,6 +3785,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title3",
+      "art-4",
+      "Artículo 4. Requisitos de cada grupo de vehículo."
     ]
   ],
   "erasmus": [
@@ -4009,6 +4021,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-40",
       "Artículo 40."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-14",
+      "Artículo 14. Franqueo y pago de los servicios postales."
     ]
   ],
   "erha": [

@@ -2261,6 +2261,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-6",
       "Artículo 6. Formación."
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title3",
+      "art-10",
+      "Artículo 10. Elementos de transporte."
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title3",
+      "art-16",
+      "Artículo 16. Inversiones en suelo afecto a actividades "
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title2",
+      "art-1",
+      "Artículo 1. Denominación, naturaleza, carácter y objeto"
     ]
   ],
   "afectos": [
@@ -12599,6 +12617,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-14",
       "Artículo 14. Garantías del profesional de la abogacía."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos de las personas cooperantes."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title2",
+      "art-9",
+      "Artículo 9. Trámites relacionados con la demanda de emp"
     ]
   ],
   "afectara": [
@@ -14899,6 +14929,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisito de estar en alta o en situación a"
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos para solicitar los reconocimient"
     ]
   ],
   "afianzado": [
@@ -15459,6 +15495,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-66",
       "Artículo 66. Resultados económicos positivos."
+    ],
+    [
+      "BOE-A-2024-15205",
+      "title3",
+      "art-15",
+      "Artículo 15. Condiciones para el arrendamiento de inmue"
     ]
   ],
   "afiliados": [
@@ -15983,6 +16025,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title7",
       "art-56",
       "Artículo 56. Elección a miembros del Consejo."
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos para solicitar los reconocimient"
     ]
   ],
   "afectarles": [
@@ -16051,6 +16099,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-47",
       "Artículo 47"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-42",
+      "Artículo 42. Principios de actuación de los Abogados de"
     ]
   ],
   "afronta": [
@@ -16501,6 +16555,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title7",
       "art-95",
       "Artículo 95. Participación de las Comunidades Autónomas"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-38",
+      "Artículo 38. Zonas geográficas de UAS generales por raz"
     ]
   ],
   "afectaran": [
@@ -20133,6 +20193,30 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title2",
+      "art-4",
+      "Artículo 4. Compatibilidad del uso del agua regenerada "
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title7",
+      "art-26",
+      "Artículo 26. Planes de fomento de reutilización del agu"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title7",
+      "art-27",
+      "Artículo 27. Procedimiento de aprobación de los Planes "
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title3",
+      "art-31",
+      "Artículo 31. Instalaciones renovables marinas ubicadas "
     ]
   ],
   "afectarla": [
@@ -20843,6 +20927,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "afianzar": [
@@ -21477,6 +21567,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-20",
       "Artículo 20. Procedimiento para la celebración de concu"
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-23",
+      "Artículo 23. Adjudicación de la capacidad de acceso."
     ]
   ],
   "afloramiento": [
@@ -21663,6 +21759,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title10",
       "art-81",
       "Artículo 81. Exención aplicable a un organismo central "
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos para solicitar los reconocimient"
     ]
   ],
   "afectaron": [
@@ -21777,6 +21879,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-21",
       "Artículo 21. Consultas escritas."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-43",
+      "Artículo 43. Procedimiento operativo para la coordinaci"
     ]
   ],
   "afis": [
@@ -21785,6 +21893,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-75",
       "Artículo 75. Importes."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-42",
+      "Artículo 42. Zonas geográficas de UAS generales por raz"
     ]
   ],
   "afin": [
@@ -22653,6 +22767,14 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-23",
       "Artículo 23. Practicas engañosas sobre la naturaleza y "
+    ]
+  ],
+  "africano": [
+    [
+      "BOE-A-2024-18614",
+      "title5",
+      "art-18",
+      "Artículo 18. Número y placas de matrícula."
     ]
   ]
 };

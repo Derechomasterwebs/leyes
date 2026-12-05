@@ -5195,6 +5195,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title7",
       "art-135",
       "Artículo 135."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-14",
+      "Artículo 14. Designación de los órganos arbitrales."
     ]
   ],
   "ultimaran": [

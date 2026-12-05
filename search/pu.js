@@ -24717,6 +24717,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-13",
       "Artículo 13. De la entrega simplificada."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title10",
+      "art-44",
+      "Artículo 44. Régimen sancionador."
     ]
   ],
   "publicado": [
@@ -28167,6 +28173,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-59",
       "Artículo 59. Deberes de las personas colegiadas."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos de las personas cooperantes."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligación de información a los usuarios de"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title3",
+      "art-14",
+      "Artículo 14. Itinerario o plan de actuación."
     ]
   ],
   "puestas": [
@@ -29343,6 +29367,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-25",
       "Artículo 25. Denegación de la solicitud."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-5",
+      "Artículo 5. Composición de las Juntas Arbitrales de Con"
     ]
   ],
   "publicaciones": [
@@ -33961,6 +33991,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-3",
       "Artículo 3. Exposición de la matrícula."
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title7",
+      "art-27",
+      "Artículo 27. Procedimiento de aprobación de los Planes "
     ]
   ],
   "publicitado": [
@@ -35249,6 +35285,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-35",
       "Artículo 35. Prescripción."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title5",
+      "art-18",
+      "Artículo 18. Número y placas de matrícula."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-22",
+      "Artículo 22. Entrega de los envíos en oficinas o depend"
     ]
   ],
   "publicandolos": [
@@ -35675,6 +35723,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-107",
       "Artículo 107."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-39",
+      "Artículo 39. Zonas geográficas de UAS generales por raz"
     ]
   ],
   "publicitarios": [
@@ -36001,6 +36055,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-37",
       "Artículo 37. Fomento de los códigos de conducta."
+    ],
+    [
+      "BOE-A-2024-18614",
+      "title6",
+      "art-20",
+      "Artículo 20. Prohibiciones y limitaciones en la utiliza"
+    ],
+    [
+      "BOE-A-2023-16729",
+      "title3",
+      "art-13",
+      "Artículo 13. Facultades."
     ]
   ],
   "publicitario": [
@@ -36261,6 +36327,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-12",
       "Artículo 12. Prueba del ejercicio de la actividad."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "puros": [
@@ -36849,6 +36921,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-6",
       "Artículo 6. Actividades compatibles."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-25",
+      "Artículo 25. Casilleros domiciliarios."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title5",
+      "art-9",
+      "Artículo 9. Concepto de modificación."
     ]
   ],
   "puntuales": [
@@ -37085,6 +37169,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-10",
       "Artículo 10. Mecanismos de información a la Comisión Eu"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-9",
+      "Artículo 9. Subdirección General de Coordinación y Apoy"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title2",
+      "art-12",
+      "Artículo 12. Definición y competencias de la Dirección "
     ]
   ],
   "punible": [
@@ -37695,6 +37791,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-19",
       "Artículo 19. Aprobación de las bases de certificación."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-84",
+      "Artículo 84. Supuestos especiales."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title4",
+      "art-19",
+      "Artículo 19. La Secretaría del Patronato, de la Comisió"
     ]
   ],
   "pudiere": [
@@ -39081,6 +39189,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-127",
       "Artículo 127. Medidas de seguridad aplicables."
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-25",
+      "Artículo 25. Casilleros domiciliarios."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title5",
+      "art-9",
+      "Artículo 9. Concepto de modificación."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
     ]
   ],
   "publicitadas": [
@@ -39639,6 +39765,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-1",
       "Artículo 1. Tipo impositivo aplicable temporalmente del"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title5",
+      "art-29",
+      "Artículo 29. Requisitos del sitio web o aplicación móvi"
+    ],
+    [
+      "BOE-A-2023-16729",
+      "title3",
+      "art-13",
+      "Artículo 13. Facultades."
     ]
   ],
   "publicitar": [
@@ -40287,6 +40425,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-28",
       "Artículo 28. Ascenso a Cabo."
+    ],
+    [
+      "BOE-A-2024-19172",
+      "title2",
+      "art-14",
+      "Artículo 14. Características del procedimiento de concu"
     ]
   ],
   "pulverulentos": [
@@ -40853,6 +40997,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-62",
       "Artículo 62. Edición en forma de libro."
+    ],
+    [
+      "BOE-A-2024-3789",
+      "title4",
+      "art-11",
+      "Artículo 11. Exclusión de instalaciones que emiten meno"
     ]
   ],
   "puntualizar": [
@@ -41439,6 +41589,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title5",
+      "art-9",
+      "Artículo 9. Concepto de modificación."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-7",
+      "Artículo 7. Autovacunas de uso veterinario."
     ]
   ],
   "pubicas": [

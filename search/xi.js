@@ -1043,6 +1043,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación del calendario."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title5",
+      "art-10",
+      "Artículo 10. Ejecución de las modificaciones."
     ]
   ],
   "xiphias": [

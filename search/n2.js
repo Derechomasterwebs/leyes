@@ -20,5 +20,13 @@ window.BOE_SEARCH_SHARDS["n2"] = {
       "art-2",
       "Artículo 2. Definiciones."
     ]
+  ],
+  "n27": [
+    [
+      "BOE-A-2024-12864",
+      "title1",
+      "art-11",
+      "Artículo 11. Funciones y composición del Comité Científ"
+    ]
   ]
 };

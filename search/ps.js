@@ -433,6 +433,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-3",
       "Artículo 3. Condiciones de fiscalización de los prepara"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-9",
+      "Artículo 9. Estupefacientes y psicótropos."
     ]
   ],
   "psicologicos": [
@@ -905,6 +911,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-28",
       "Artículo 28. Requisitos generales."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos de las personas cooperantes."
     ]
   ],
   "psiquiatricos": [
@@ -2273,6 +2285,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-85",
       "Artículo 85. Deducciones de la cuota."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-17",
+      "Artículo 17. Indemnizaciones por muerte o daños físicos"
     ]
   ],
   "psicotecnicas": [
@@ -2677,6 +2695,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-104",
       "Artículo 104. Régimen de valoración económica de las se"
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-8",
+      "Artículo 8. Resultado de los reconocimientos médicos de"
     ]
   ],
   "psicofisicas": [
@@ -3261,6 +3285,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-7",
       "Artículo 7. Evaluaciones para determinar la insuficienc"
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-5",
+      "Artículo 5. Tipos de reconocimientos médicos de aptitud"
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-7",
+      "Artículo 7. Realización de los reconocimientos médicos "
+    ],
+    [
+      "BOE-A-2024-12121",
+      "title2",
+      "art-8",
+      "Artículo 8. Resultado de los reconocimientos médicos de"
     ]
   ],
   "psiquiatrico": [
@@ -3727,6 +3769,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-3",
       "Artículo 3. Condiciones de fiscalización de los prepara"
+    ],
+    [
+      "BOE-A-2024-10010",
+      "title4",
+      "art-24",
+      "Artículo 24. Objetos prohibidos para circular como enví"
     ]
   ],
   "psicologicas": [
@@ -4137,6 +4185,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-23",
       "Artículo 23. Actuaciones de los órganos médicos y de ps"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos de las personas cooperantes."
     ]
   ],
   "psiquiatria": [
@@ -4157,6 +4211,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-57",
       "Artículo 57. Contenido de las prestaciones sanitarias."
+    ],
+    [
+      "BOE-A-2024-12864",
+      "title1",
+      "art-11",
+      "Artículo 11. Funciones y composición del Comité Científ"
     ]
   ],
   "psicopedagogico": [
@@ -4309,6 +4369,36 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-8",
       "Artículo 8. Elaboración de fórmulas magistrales tipific"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title2",
+      "art-9",
+      "Artículo 9. Estupefacientes y psicótropos."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title3",
+      "art-13",
+      "Artículo 13. Director técnico y personal adicional."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-24",
+      "Artículo 24. Farmacéutico responsable."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title4",
+      "art-27",
+      "Artículo 27. Botiquines de urgencia."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-35",
+      "Artículo 35. Contenido de la receta veterinaria."
     ]
   ],
   "psitacidas": [

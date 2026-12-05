@@ -74,5 +74,13 @@ window.BOE_SEARCH_SHARDS["dc"] = {
       "art-13",
       "Artículo 13. Convalidaciones."
     ]
+  ],
+  "dcfc": [
+    [
+      "BOE-A-2023-16874",
+      "title1",
+      "articulo-unico-aprobacion-de-la-revision-y-actualizacion-del",
+      "Artículo único. Aprobación de la revisión y actualizaci"
+    ]
   ]
 };

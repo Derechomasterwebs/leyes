@@ -12015,6 +12015,24 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-114",
       "Artículo 114. Transferencias a Comunidades Autónomas co"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-9",
+      "Artículo 9. Propuesta y listado de árbitros acreditados"
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title4",
+      "art-24",
+      "Artículo 24. Oferta pública de adhesión al Sistema Arbi"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title4",
+      "art-6",
+      "Artículo 6. Empresas conservadoras de ascensores. Decla"
     ]
   ],
   "efectuara": [
@@ -22701,6 +22719,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-25",
       "Artículo 25. Incentivos fiscales por inversión de benef"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-44",
+      "Artículo 44. Proceso electoral."
     ]
   ],
   "eficazmente": [
@@ -23449,6 +23473,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-12",
       "Artículo 12. Eficiencia energética, energías renovables"
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-43",
+      "Artículo 43. Canal presencial o digital alternativo."
     ]
   ],
   "efectuando": [
@@ -24087,6 +24117,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-11",
       "Artículo 11. Plan de protección del puerto."
+    ],
+    [
+      "BOE-A-2024-15208",
+      "title3",
+      "art-11",
+      "Artículo 11. Retirada de la acreditación de los árbitro"
     ]
   ],
   "efluente": [

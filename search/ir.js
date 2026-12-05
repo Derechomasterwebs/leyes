@@ -909,6 +909,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-29",
       "Artículo 29. Solicitud de certificados de aeronavegabil"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title2",
+      "art-10",
+      "Artículo 10. Documentación a aportar junto con la solic"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title2",
+      "art-9",
+      "Artículo 9. Prevención, detección, respuesta y conserva"
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title7",
+      "art-39",
+      "Artículo 39. Notificación electrónica de prescripciones"
     ]
   ],
   "ira": [
@@ -2635,6 +2653,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-43",
       "Artículo 43. Insuficiencia de cobertura de riesgos por "
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title4",
+      "art-8",
+      "Artículo 8. Incorporación al Colegio."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "irrecurrible": [
@@ -3857,6 +3887,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-22",
       "Artículo 22. Subsanación."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-11",
+      "Artículo 11. Sistema de controles."
+    ],
+    [
+      "BOE-A-2024-20403",
+      "title1",
+      "art-13",
+      "Artículo 13. Deber de información."
     ]
   ],
   "irrevocables": [
@@ -4549,6 +4591,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-9",
       "Artículo 9. Tipos de asientos y efectos."
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-82",
+      "Artículo 82. Reglas generales."
     ]
   ],
   "irse": [

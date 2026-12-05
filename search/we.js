@@ -933,6 +933,12 @@ window.BOE_SEARCH_SHARDS["we"] = {
       "title3",
       "art-15",
       "Artículo 15. Declaración de accesibilidad."
+    ],
+    [
+      "BOE-A-2024-8710",
+      "title4",
+      "art-43",
+      "Artículo 43. Canal presencial o digital alternativo."
     ]
   ],
   "western": [

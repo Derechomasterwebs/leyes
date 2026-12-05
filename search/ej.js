@@ -3517,6 +3517,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-10",
       "Artículo 10. Composición y funciones de la Comisión Per"
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title5",
+      "art-25",
+      "Artículo 25. Control y evaluación de las subvenciones."
     ]
   ],
   "ejercera": [
@@ -12565,6 +12571,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-1",
       "Artículo 1. Estrategia Nacional contra la Pobreza Energ"
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title2",
+      "art-9",
+      "Artículo 9. Comité de Gestión de la Red Estatal de Vigi"
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-39",
+      "Artículo 39. Zonas geográficas de UAS generales por raz"
     ]
   ],
   "eje": [
@@ -12795,6 +12813,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-9",
       "Artículo 9. Defectos."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-41",
+      "Artículo 41. Zonas geográficas de UAS generales por raz"
     ]
   ],
   "ejecutiva": [
@@ -16067,6 +16091,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-1",
       "Artículo 1. Aprobación de una línea de avales para la c"
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title3",
+      "art-41",
+      "Artículo 41. Ejecución de obligaciones de hacer, no hac"
     ]
   ],
   "ejercido": [
@@ -20241,6 +20271,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-4",
       "Artículo 4. Ajustes por cobertura de la inversión neta "
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title4",
+      "art-66",
+      "Artículo 66. Acción civil."
     ]
   ],
   "ejercitarse": [
@@ -21949,6 +21985,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-11",
       "Artículo 11. Supervisión, control y régimen sancionador"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-79",
+      "Artículo 79. Ejecución de sentencias."
     ]
   ],
   "ejecutivos": [
@@ -24295,6 +24337,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-3",
       "Artículo 3. Contenido del derecho de defensa."
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title3",
+      "art-27",
+      "Artículo 27. Patentes, marcas, propiedad industrial, in"
     ]
   ],
   "ejemplo": [
@@ -24993,6 +25041,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2024-13319",
+      "title11",
+      "art-52",
+      "Artículo 52. Segregación."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title5",
+      "art-9",
+      "Artículo 9. Concepto de modificación."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title6",
+      "art-11",
+      "Artículo 11. Inspecciones."
+    ],
+    [
+      "BOE-A-2023-16727",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividades prohibidas."
     ]
   ],
   "ejemplares": [
@@ -27741,6 +27813,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-17",
       "Artículo 17. La Presidencia."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-13",
+      "Artículo 13. Seguro colectivo."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-29",
+      "Artículo 29. Funciones de la Presidencia."
+    ],
+    [
+      "BOE-A-2023-16729",
+      "title1",
+      "art-4",
+      "Artículo 4. Entidades solicitantes del Distintivo de Ig"
     ]
   ],
   "ejecutado": [
@@ -29371,6 +29467,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-10",
       "Artículo 10. Proyectos de construcción e implantación."
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title3",
+      "art-26",
+      "Artículo 26. Ejecución de garantías reales."
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title3",
+      "art-40",
+      "Artículo 40. Ejecución de títulos judiciales y no judic"
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title5",
+      "art-10",
+      "Artículo 10. Ejecución de las modificaciones."
     ]
   ],
   "ejecutara": [
@@ -29769,6 +29883,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-17",
       "Artículo 17. Cargos directivos."
+    ],
+    [
+      "BOE-A-2024-5479",
+      "title4",
+      "art-12",
+      "Artículo 12. Patronato."
     ]
   ],
   "ejecutarla": [
@@ -29977,6 +30097,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-27",
+      "Artículo 27. Composición."
     ]
   ],
   "ejecutase": [
@@ -30481,6 +30607,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-43",
+      "Artículo 43. Procedimiento operativo para la coordinaci"
     ]
   ],
   "ejecute": [
@@ -31065,6 +31197,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-27",
       "Artículo 27. Programas operativos de organizaciones tra"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-7258",
+      "title5",
+      "art-10",
+      "Artículo 10. Ejecución de las modificaciones."
+    ],
+    [
+      "BOE-A-2023-16729",
+      "title2",
+      "art-7",
+      "Artículo 7. Documentación."
     ]
   ],
   "ejerciendolos": [
@@ -31597,6 +31747,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-9",
       "Artículo 9. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2023-16649",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimientos en medicina nuclear."
     ]
   ],
   "ejercitadas": [
@@ -31797,6 +31953,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-27",
       "Artículo 27. Información sobre el ejercicio de opciones"
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title3",
+      "art-18",
+      "Artículo 18. Base de cálculo. Determinación de la cuant"
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title3",
+      "art-26",
+      "Artículo 26. Ejecución de garantías reales."
     ]
   ],
   "ejercio": [
@@ -32547,6 +32715,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-119",
       "Artículo 119. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title3",
+      "art-18",
+      "Artículo 18. Base de cálculo. Determinación de la cuant"
     ]
   ],
   "ejercerlo": [
@@ -32793,6 +32967,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title16",
       "art-325",
       "Artículo 325."
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title4",
+      "art-65",
+      "Artículo 65. Ejecutorias penales y ejecución de los pro"
     ]
   ],
   "ejecutorias": [
@@ -32825,6 +33005,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title11",
       "art-257",
       "Artículo 257."
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title4",
+      "art-65",
+      "Artículo 65. Ejecutorias penales y ejecución de los pro"
     ]
   ],
   "ejerciesen": [
@@ -33241,6 +33427,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-13",
       "Artículo 13. Garantía de la prestación del servicio por"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title2",
+      "art-6",
+      "Artículo 6. Características."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title2",
+      "art-7",
+      "Artículo 7. Disposiciones generales."
     ]
   ],
   "ejerciente": [
@@ -33405,6 +33603,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-24",
       "Artículo 24. Condiciones de elegibilidad."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos de la colegiación."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title2",
+      "art-13",
+      "Artículo 13. Pase a la situación de no ejerciente."
     ]
   ],
   "ejercitando": [
@@ -33823,6 +34033,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-13",
       "Artículo 13. Dirección General de Servicios e Inspecció"
+    ],
+    [
+      "BOE-A-2024-21123",
+      "title3",
+      "art-71",
+      "Artículo 71. Ejercicio de acciones."
     ]
   ],
   "ejecutoriados": [
@@ -34709,6 +34925,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title3",
+      "art-40",
+      "Artículo 40. Ejecución de títulos judiciales y no judic"
     ]
   ],
   "ejerciera": [
@@ -35567,6 +35789,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-13",
       "Artículo 13. Diligencias en el proceso penal preparator"
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "ejecutoras": [

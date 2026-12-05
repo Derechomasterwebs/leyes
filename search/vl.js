@@ -178,5 +178,13 @@ window.BOE_SEARCH_SHARDS["vl"] = {
       "art-2",
       "Artículo 2. De la aprobación de los estados de gastos e"
     ]
+  ],
+  "vlos": [
+    [
+      "BOE-A-2024-11377",
+      "title5",
+      "art-42",
+      "Artículo 42. Zonas geográficas de UAS generales por raz"
+    ]
   ]
 };

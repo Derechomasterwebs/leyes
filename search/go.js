@@ -2663,6 +2663,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2024-12379",
+      "title2",
+      "art-8",
+      "Artículo 8. Gobernanza de la Red."
+    ],
+    [
+      "BOE-A-2024-2384",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, adscripción, fines, régimen jurídic"
     ]
   ],
   "gozando": [
@@ -3081,6 +3093,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-15",
       "Artículo 15. Confidencialidad."
+    ],
+    [
+      "BOE-A-2024-7594",
+      "title4",
+      "art-42",
+      "Artículo 42. Requisitos de las personas candidatas."
     ]
   ],
   "gobiernos": [
@@ -3527,6 +3545,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones del Gabinete del Presidente del G"
+    ],
+    [
+      "BOE-A-2024-8715",
+      "title4",
+      "art-15",
+      "Artículo 15. Declaración de suministradores 5G de alto "
+    ],
+    [
+      "BOE-A-2023-25761",
+      "title1",
+      "art-8",
+      "Artículo 8. El Patronato."
     ]
   ],
   "goce": [
@@ -5033,6 +5063,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title8",
       "art-82",
       "Artículo 82. Principios de la Hacienda de la Comunidad."
+    ],
+    [
+      "BOE-A-2024-8706",
+      "title1",
+      "art-1",
+      "Artículo 1. Aprobación del arancel."
     ]
   ],
   "goza": [
@@ -5727,6 +5763,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-19",
       "Artículo 19. Suministro de información sobre la protecc"
+    ],
+    [
+      "BOE-A-2024-21701",
+      "title3",
+      "art-5",
+      "Artículo 5. Condiciones generales de la producción y su"
+    ],
+    [
+      "BOE-A-2024-15202",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos de las personas cooperantes."
     ]
   ],
   "gob": [
@@ -6877,6 +6925,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-5",
       "Artículo 5. Comité Ejecutivo."
+    ],
+    [
+      "BOE-A-2024-3787",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
     ]
   ],
   "gondola": [
@@ -8117,6 +8171,14 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "gobiernan": [
+    [
+      "BOE-A-2024-13319",
+      "title8",
+      "art-40",
+      "Artículo 40. De las faltas."
     ]
   ]
 };
