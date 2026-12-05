@@ -265,6 +265,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title9",
       "art-5-5",
       "Artículo 5. Requisitos iniciales comunes."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 54/2007, de 28"
     ]
   ],
   "vulnerar": [
@@ -453,6 +459,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-19",
       "Artículo 19. Intercambio de información y transparencia"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-46",
+      "Artículo 46. Reconocimiento contractual de la recapital"
     ]
   ],
   "vulnerado": [
@@ -1775,6 +1787,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-41",
       "Artículo 41. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title9",
+      "art-76",
+      "Artículo 76. Competencia para la instrucción de expedie"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title11",
+      "art-57",
+      "Artículo 57. Inspección y control."
     ]
   ],
   "vulneraciones": [
@@ -1855,6 +1879,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-50",
       "Artículo 50. Potestades."
+    ],
+    [
+      "BOE-A-2015-5163",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimientos de tramitación de quejas y m"
     ]
   ],
   "vulnerables": [
@@ -4275,6 +4305,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-115",
       "Artículo 115. Procedimiento de salvaguardia de la Unión"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 54/2007, de 28"
     ]
   ],
   "vuelta": [
@@ -4709,6 +4745,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-104",
       "Artículo 104. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title4",
+      "art-40",
+      "Artículo 40. Convocatoria electoral y proceso de elecci"
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title4",
+      "art-41",
+      "Artículo 41. Elecciones."
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "vulnerabilidad": [
@@ -5879,6 +5933,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-15",
       "Artículo 15. Competencias."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 54/2007, de 28"
     ]
   ],
   "vuelvan": [
@@ -7283,6 +7343,58 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ]
+  ],
+  "vuds": [
+    [
+      "BOE-A-2015-2671",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-2671",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-2671",
+      "title2",
+      "art-3",
+      "Artículo 3. Organización."
+    ],
+    [
+      "BOE-A-2015-2671",
+      "title3",
+      "art-6",
+      "Artículo 6. Integración de ventanillas electrónicas."
+    ]
+  ],
+  "vue": [
+    [
+      "BOE-A-2015-2671",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-2671",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-2671",
+      "title2",
+      "art-3",
+      "Artículo 3. Organización."
+    ],
+    [
+      "BOE-A-2015-2671",
+      "title3",
+      "art-5",
+      "Artículo 5. Integración de ventanillas únicas presencia"
     ]
   ]
 };

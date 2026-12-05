@@ -20981,6 +20981,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-8443",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-8443",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones de utilización."
+    ],
+    [
+      "BOE-A-2015-8443",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de identidad y pureza."
     ]
   ],
   "puro": [
@@ -23537,6 +23555,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-9",
       "Artículo 9. Transparencia en materia de procedimientos "
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title6",
+      "art-42",
+      "Artículo 42. Colecciones, publicaciones periódicas y ot"
     ]
   ],
   "publicacion": [
@@ -24915,6 +24939,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-53",
       "Artículo 53. Asistencia jurídica gratuita."
+    ],
+    [
+      "BOE-A-2015-8168",
+      "title2",
+      "art-17",
+      "Artículo 17. Colaboración de la Inspección de Trabajo y"
     ]
   ],
   "publicado": [
@@ -27423,6 +27453,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-50",
       "Artículo 50."
+    ],
+    [
+      "BOE-A-2015-6104",
+      "title3",
+      "art-11",
+      "Artículo 11. Miembros Correspondientes."
+    ],
+    [
+      "BOE-A-2015-5633",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del título IV de la Ley 34/199"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title2",
+      "art-8",
+      "Artículo 8. Registro Integrado Industrial."
     ]
   ],
   "publicitaria": [
@@ -28653,6 +28701,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-6",
       "Artículo 6. Programa de control operativo."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title2",
+      "art-6",
+      "Artículo 6. Plan de recuperación."
     ]
   ],
   "puestas": [
@@ -30895,6 +30949,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title3",
+      "art-23",
+      "Artículo 23. Reuniones y manifestaciones."
     ]
   ],
   "publicarlos": [
@@ -30915,6 +30975,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-3",
       "Artículo 3. Constitución, Estatutos y personalidad jurí"
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title6",
+      "art-41",
+      "Artículo 41. Propiedad intelectual y publicación."
     ]
   ],
   "publicados": [
@@ -32623,6 +32689,42 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-8",
       "Artículo 8. Inversiones y gastos subvencionables."
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title6",
+      "art-43",
+      "Artículo 43. Responsabilidad, y utilización del sello a"
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2015-6104",
+      "title4",
+      "art-26",
+      "Artículo 26. Comisiones permanentes."
+    ],
+    [
+      "BOE-A-2015-4606",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a recibir información sobre la caus"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title2",
+      "art-10",
+      "Artículo 10. Información para los centros de preparació"
     ]
   ],
   "punibles": [
@@ -34579,6 +34681,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2015-5633",
+      "title2",
+      "art-22",
+      "Artículo 22. Pagos a los propietarios de los terrenos s"
     ]
   ],
   "publicarlas": [
@@ -34799,6 +34907,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-7",
       "Artículo 7. Diagnóstico de situación."
+    ],
+    [
+      "BOE-A-2015-5633",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del título IV de la Ley 34/199"
     ]
   ],
   "publicarlo": [
@@ -34979,6 +35093,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "pujar": [
@@ -35029,6 +35149,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-3",
       "Artículo 3. Ofertas públicas de contratación electrónic"
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "puntuacion": [
@@ -36209,6 +36335,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-38",
       "Artículo 38. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2015-2715",
+      "title4",
+      "art-17",
+      "Artículo 17. Medidas provisionales."
     ]
   ],
   "publicandolos": [
@@ -36411,6 +36549,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "articulo-sexto-modificacion-de-la-ley-45-1999-de-29-de-novie",
       "Artículo sexto. Modificación de la Ley 45/1999, de 29 d"
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title2",
+      "art-8",
+      "Artículo 8. Académicos Correspondientes y Honorarios."
+    ],
+    [
+      "BOE-A-2015-6838",
+      "title6",
+      "art-15",
+      "Artículo 15. Contrato de puesta a disposición."
     ]
   ],
   "puentes": [
@@ -38411,6 +38561,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-6",
       "Artículo 6. Programa de control operativo."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-5",
+      "Artículo 5. Modalidades de primera venta."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-12",
+      "Artículo 12. Transmisión de la información."
     ]
   ],
   "punible": [
@@ -39123,6 +39285,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2015-4781",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2715",
+      "title4",
+      "art-21",
+      "Artículo 21. Contenido del acuerdo de iniciación."
     ]
   ],
   "pudiere": [
@@ -39749,6 +39929,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-49",
       "Artículo 49. Reconocimiento parcial."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ],
   "publiquen": [
@@ -40135,6 +40321,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-21",
       "Artículo 21. Funciones del Operador del Mercado."
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title2",
+      "art-9",
+      "Artículo 9. Utilización del título de Académico y encar"
+    ],
+    [
+      "BOE-A-2015-6104",
+      "title3",
+      "art-12",
+      "Artículo 12. Derechos."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title8",
+      "art-38",
+      "Artículo 38. La responsabilidad ampliada del productor "
     ]
   ],
   "pudo": [
@@ -40341,6 +40551,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-29",
       "Artículo 29. Superación de las normas de calidad ambien"
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "puso": [
@@ -40409,6 +40625,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-38",
       "Artículo 38. Información anual de actividad."
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title8",
+      "art-43",
+      "Artículo 43. Financiación en materia de RAEE domésticos"
     ]
   ],
   "publicitados": [
@@ -40815,6 +41043,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-93",
       "Artículo 93. Cerramiento y vigilancia de los depósitos."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title4",
+      "art-19",
+      "Artículo 19. Recogida separada de RAEE de las Entidades"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-7",
+      "Artículo 7. Instalación de despachos."
     ]
   ],
   "publicitadas": [
@@ -41261,6 +41501,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "punta": [
@@ -41765,6 +42011,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-4",
       "Artículo 4. Trazabilidad y certificación de los materia"
+    ],
+    [
+      "BOE-A-2015-2050",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento y criterios objetivos de conc"
     ]
   ],
   "puntualmente": [
@@ -42049,6 +42301,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title3",
+      "art-19",
+      "Artículo 19. Obligaciones de los colegiados."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title3",
+      "art-21",
+      "Artículo 21. Deberes de los miembros colegiados."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title4",
+      "art-20",
+      "Artículo 20. Concepto de entidad inviable."
     ]
   ],
   "puntuaciones": [
@@ -42481,6 +42751,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-21",
       "Artículo 21. Prestación patrimonial de carácter público"
+    ],
+    [
+      "BOE-A-2015-5633",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del título III de la Ley 34/19"
     ]
   ],
   "puente": [
@@ -42753,6 +43029,54 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title11",
       "art-2-7",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title5",
+      "art-25",
+      "Artículo 25. Definición de los instrumentos de resoluci"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title5",
+      "art-26",
+      "Artículo 26. Venta del negocio de la entidad."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title5",
+      "art-27",
+      "Artículo 27. Entidad puente."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title5",
+      "art-28",
+      "Artículo 28. Sociedad de gestión de activos."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-36",
+      "Artículo 36. Importe de la recapitalización."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-40",
+      "Artículo 40. Recapitalización interna."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-53",
+      "Artículo 53. Mecanismos de financiación y dotación pres"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "pusieren": [
@@ -44167,6 +44491,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-13",
       "Artículo 13. Control del funcionamiento democrático."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "pudor": [
@@ -44943,6 +45273,28 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-3",
       "Artículo 3. Gestión y devolución de los depósitos const"
+    ]
+  ],
+  "pulchrum": [
+    [
+      "BOE-A-2015-7853",
+      "title2",
+      "art-3",
+      "Artículo 3. Composición y símbolos."
+    ]
+  ],
+  "pueblonuevo": [
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-7",
+      "Artículo 7. Instalación de despachos."
     ]
   ]
 };

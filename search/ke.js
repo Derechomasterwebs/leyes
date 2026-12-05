@@ -32,5 +32,13 @@ window.BOE_SEARCH_SHARDS["ke"] = {
       "art-11",
       "Artículo 11. Acuerdos, decisiones y prácticas concertad"
     ]
+  ],
+  "ketubah": [
+    [
+      "BOE-A-2015-7045",
+      "title1",
+      "art-1",
+      "Artículo 1. Concesión de la nacionalidad española por c"
+    ]
   ]
 };

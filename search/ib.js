@@ -425,6 +425,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-5633",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del título IV de la Ley 34/199"
     ]
   ],
   "ibericas": [
@@ -809,6 +815,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "ibc": [
@@ -1393,6 +1405,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title2",
       "art-27",
       "Artículo 27. Devolución de gastos y concesión de ayudas"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title4",
+      "art-23",
+      "Artículo 23. Información sobre la recogida y transporte"
     ]
   ],
   "ibaizabal": [

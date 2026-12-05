@@ -4035,6 +4035,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-2715",
+      "title3",
+      "art-13",
+      "Artículo 13. Graduación de las sanciones pecuniarias."
     ]
   ],
   "hundimiento": [
@@ -9663,6 +9669,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "articulo-decimotercero-modificacion-del-texto-refundido-de-l",
       "Artículo decimotercero. Modificación del texto refundid"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de la acción de los pod"
     ]
   ],
   "huespedes": [
@@ -10597,6 +10615,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title8",
       "articulo-treinta-y-uno-regimen-disciplinario",
       "Artículo treinta y uno. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2015-8168",
+      "title2",
+      "art-12",
+      "Artículo 12. De la función inspectora."
     ]
   ],
   "humanitarias": [
@@ -11347,6 +11371,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-14",
       "Artículo 14. Tipo de proyectos."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title3",
+      "art-4",
+      "Artículo 4. Miembros del Colegio."
     ]
   ],
   "humanitarios": [
@@ -11433,6 +11463,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-5",
       "Artículo 5. Deberes de las personas cooperantes."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 54/2007, de 28"
     ]
   ],
   "humanitario": [
@@ -13243,6 +13279,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación de la Ley 35/2006, de 28 de no"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2015-2109",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 35/2006, de 28 de no"
     ]
   ],
   "huerfanas": [
@@ -14027,6 +14075,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-78",
       "Artículo 78. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "huella": [
@@ -14363,6 +14417,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title36",
       "art-612",
       "Artículo 612."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ],
   "hundimientos": [
@@ -15347,6 +15407,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-4-6",
       "Artículo 4. Centros de inspección periódica de botellas"
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-2011-de-21-de-jul",
+      "Artículo segundo. Modificación de la Ley 20/2011, de 21"
     ]
   ],
   "hurtada": [

@@ -4433,6 +4433,36 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-4",
       "Artículo 4. Clasificación de modalidades de autoconsumo"
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title5",
+      "art-62",
+      "Artículo 62. Sanciones."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title5",
+      "art-64",
+      "Artículo 64. Sanciones."
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title9",
+      "art-79",
+      "Artículo 79. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title9",
+      "art-80",
+      "Artículo 80. Infracciones graves."
     ]
   ],
   "datos": [
@@ -6505,6 +6535,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-7",
       "Artículo 7. Identificación y trazabilidad de los explos"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title5",
+      "art-28",
+      "Artículo 28. Sociedad de gestión de activos."
     ]
   ],
   "dato": [
@@ -10571,6 +10607,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title10",
       "art-62",
       "Artículo 62. Plan de ejecución de los trabajos en benef"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "dada": [
@@ -11801,6 +11849,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "danza": [
@@ -12463,6 +12517,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title3",
+      "art-17",
+      "Artículo 17. Restricción del tránsito y controles en la"
     ]
   ],
   "dandosele": [
@@ -12521,6 +12581,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title5",
+      "art-37",
+      "Artículo 37. Infracciones leves."
     ]
   ],
   "dados": [
@@ -13183,6 +13249,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación de la Ley 35/2006, de 28 de no"
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2109",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 35/2006, de 28 de no"
     ]
   ],
   "darles": [
@@ -13299,6 +13383,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-2715",
+      "title4",
+      "art-18",
+      "Artículo 18. Del destino de los bienes y productos rete"
     ]
   ],
   "dacion": [
@@ -13427,6 +13517,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-27",
       "Artículo 27. Intervención de las cuentas justificativas"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "danosa": [
@@ -13789,6 +13885,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-5633",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del título V de la Ley 34/1998"
     ]
   ],
   "danando": [
@@ -14859,6 +14961,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-25",
       "Artículo 25. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2015-6838",
+      "title5",
+      "art-13",
+      "Artículo 13. Asientos registrales."
     ]
   ],
   "danen": [
@@ -16271,6 +16379,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-11",
       "Artículo 11. Características de la tarjeta soporte."
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-2011-de-21-de-jul",
+      "Artículo segundo. Modificación de la Ley 20/2011, de 21"
     ]
   ],
   "dancistico": [
@@ -16323,6 +16437,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-9-7",
       "Artículo 9. Instalaciones de recipientes dentro de edif"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title4",
+      "art-22",
+      "Artículo 22. Recogida de RAEE domésticos por los distri"
     ]
   ],
   "darian": [
@@ -16581,6 +16701,20 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación de la Ley 35/2006, de 28 de no"
+    ],
+    [
+      "BOE-A-2015-2109",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 35/2006, de 28 de no"
+    ]
+  ],
+  "danaus": [
+    [
+      "BOE-A-2015-6104",
+      "title2",
+      "art-6",
+      "Artículo 6. Símbolos."
     ]
   ]
 };

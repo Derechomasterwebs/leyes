@@ -1,7 +1,7 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-05T14:06:03.735245+00:00",
-  "totalNormas": 1830,
+  "actualizado": "2026-12-05T14:36:59.074331+00:00",
+  "totalNormas": 1880,
   "meta": {},
   "normas": {
     "BOE-A-2014-318": {
@@ -232712,6 +232712,5642 @@ window.BOE_CATALOGO = {
           "slug": "art-10",
           "titulo": "Artículo 10. Modificación de la Ley 10/2012, de 20 de noviembre, por la que se regulan determinadas tasas en el ámbito de la Administración de Justicia y del Instituto Nacional de Toxicología y Ciencias Forenses.",
           "nota": "Ref. BOE-A-2015-8469 (vigencia 2015-07-30)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-8470": {
+      "idBoe": "BOE-A-2015-8470",
+      "titulo": "Ley 26/2015, de 28 de julio, de modificación del sistema de protección a la infancia y a la adolescencia.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150728",
+      "fechaPublicacion": "20150729",
+      "fechaActualizacionBoe": "20251219T183823Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150818",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2015/07/28/26",
+      "indiceScript": "leyes/BOE-A-2015-8470/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+          "titulo": "Artículo primero. Modificación de la Ley Orgánica 1/1996, de 15 de enero, de Protección Jurídica del Menor, de modificación parcial del Código Civil y de la Ley de Enjuiciamiento Civil.",
+          "nota": "Redactado conforme a la corrección de errores publicada en BOE núm. 285, de 28 de noviembre de 2015. Ref. BOE-A-2015-12888.",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo-modificacion-del-codigo-civil",
+          "titulo": "Artículo segundo. Modificación del Código Civil.",
+          "nota": "Redactado conforme a la corrección de errores publicada en BOE núm. 285, de 28 de noviembre de 2015. Ref. BOE-A-2015-12888.",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
+          "titulo": "Artículo tercero. Modificación de la Ley 54/2007, de 28 de diciembre, de Adopción Internacional.",
+          "nota": "Redactado conforme a la corrección de errores publicada en BOE núm. 285, de 28 de noviembre de 2015. Ref. BOE-A-2015-12888.",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+          "titulo": "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.",
+          "nota": "Redactado conforme a la corrección de errores publicada en BOE núm. 285, de 28 de noviembre de 2015. Ref. BOE-A-2015-12888.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-8442": {
+      "idBoe": "BOE-A-2015-8442",
+      "titulo": "Real Decreto 639/2015, de 10 de julio, por el que se regulan los Diplomas de Acreditación y los Diplomas de Acreditación Avanzada.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150710",
+      "fechaPublicacion": "20150728",
+      "fechaActualizacionBoe": "20251219T183822Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150729",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2015/07/10/639",
+      "indiceScript": "leyes/BOE-A-2015-8442/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2015-8442 (vigencia 2015-07-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2015-8442 (vigencia 2015-07-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Características generales de los Diplomas de Acreditación y de los Diplomas de Acreditación Avanzada.",
+          "nota": "Ref. BOE-A-2015-8442 (vigencia 2015-07-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Identificación de la necesidad de creación de un Diploma de Acreditación o de un Diploma de Acreditación Avanzada.",
+          "nota": "Ref. BOE-A-2015-8442 (vigencia 2015-07-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Creación de un Diploma de Acreditación o de un Diploma de Acreditación Avanzada.",
+          "nota": "Ref. BOE-A-2015-8442 (vigencia 2015-07-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Publicación del acuerdo de creación de un Diploma de Acreditación o de un Diploma de Acreditación Avanzada.",
+          "nota": "Ref. BOE-A-2015-8442 (vigencia 2015-07-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Requisitos para la obtención y renovación de los Diplomas de Acreditación.",
+          "nota": "Ref. BOE-A-2015-8442 (vigencia 2015-07-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Requisitos para la obtención y renovación de los Diplomas de Acreditación Avanzada.",
+          "nota": "Ref. BOE-A-2015-8442 (vigencia 2015-07-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Procedimiento para la obtención de un Diploma de Acreditación o de un Diploma de Acreditación Avanzada.",
+          "nota": "Ref. BOE-A-2015-8442 (vigencia 2015-07-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Procedimiento para la renovación de un Diploma de Acreditación o de un Diploma de Acreditación Avanzada.",
+          "nota": "Ref. BOE-A-2015-8442 (vigencia 2015-07-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Incorporación de los Diplomas de Acreditación y de los Diplomas de Acreditación Avanzada en el Registro Estatal de Profesionales Sanitarios.",
+          "nota": "Ref. BOE-A-2015-8442 (vigencia 2015-07-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-8443": {
+      "idBoe": "BOE-A-2015-8443",
+      "titulo": "Real Decreto 640/2015, de 10 de julio, por el que se aprueba la lista de coadyuvantes tecnológicos autorizados para la elaboración de aceites vegetales comestibles y sus criterios de identidad y pureza, y por el que se modifica el Real Decreto 308/1983, de 25 de enero, por el que se aprueba la Reglamentación Técnico-Sanitaria de Aceites Vegetales Comestibles.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150710",
+      "fechaPublicacion": "20150728",
+      "fechaActualizacionBoe": "20251219T183822Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150729",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2015/07/10/640",
+      "indiceScript": "leyes/BOE-A-2015-8443/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2015-8443 (vigencia 2015-07-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2015-8443 (vigencia 2015-07-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Condiciones de utilización.",
+          "nota": "Ref. BOE-A-2015-8443 (vigencia 2015-07-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Criterios de identidad y pureza.",
+          "nota": "Ref. BOE-A-2015-8443 (vigencia 2015-07-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2015-8443 (vigencia 2015-07-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-8338": {
+      "idBoe": "BOE-A-2015-8338",
+      "titulo": "Real Decreto 635/2015, de 10 de julio, por el que se regula el depósito legal de las publicaciones en línea.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150710",
+      "fechaPublicacion": "20150725",
+      "fechaActualizacionBoe": "20251219T183820Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20151025",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2015/07/10/635",
+      "indiceScript": "leyes/BOE-A-2015-8338/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2015-8338 (vigencia 2015-10-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2015-8338 (vigencia 2015-10-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Publicaciones en línea objeto de depósito legal.",
+          "nota": "Ref. BOE-A-2015-8338 (vigencia 2015-10-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Publicaciones en línea excluidas del depósito legal.",
+          "nota": "Ref. BOE-A-2015-8338 (vigencia 2015-10-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Sujetos obligados a permitir el depósito legal de las publicaciones en línea.",
+          "nota": "Ref. BOE-A-2015-8338 (vigencia 2015-10-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Gestión del depósito legal de las publicaciones en línea.",
+          "nota": "Ref. BOE-A-2015-8338 (vigencia 2015-10-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Depósito legal de las publicaciones en línea libremente accesibles.",
+          "nota": "Ref. BOE-A-2015-8338 (vigencia 2015-10-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Depósito legal de las publicaciones en línea de acceso restringido.",
+          "nota": "Ref. BOE-A-2015-8338 (vigencia 2015-10-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Conservación y acceso de las publicaciones en línea.",
+          "nota": "Ref. BOE-A-2015-8338 (vigencia 2015-10-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Colaboración en la conservación de las publicaciones en línea.",
+          "nota": "Ref. BOE-A-2015-8338 (vigencia 2015-10-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Identificación de los dominios por parte de las entidades responsables de su gestión y de los agentes registradores.",
+          "nota": "Ref. BOE-A-2015-8338 (vigencia 2015-10-25)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-8168": {
+      "idBoe": "BOE-A-2015-8168",
+      "titulo": "Ley 23/2015, de 21 de julio, Ordenadora del Sistema de Inspección de Trabajo y Seguridad Social.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150721",
+      "fechaPublicacion": "20150722",
+      "fechaActualizacionBoe": "20251219T183819Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150723",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2015/07/21/23",
+      "indiceScript": "leyes/BOE-A-2015-8168/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 35,
+      "totalBloques": 3,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 35,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Definición y objeto del Sistema de Inspección de Trabajo y Seguridad Social.",
+          "nota": "Ref. BOE-A-2015-8168 (vigencia 2015-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Principios ordenadores del Sistema de Inspección de Trabajo y Seguridad Social.",
+          "nota": "Ref. BOE-A-2015-8168 (vigencia 2015-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funcionarios que lo integran.",
+          "nota": "Ref. BOE-A-2015-8168 (vigencia 2015-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2015-8168 (vigencia 2015-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Ingreso y provisión de puestos de los Cuerpos Nacionales del personal con funciones inspectoras.",
+          "nota": "Ref. BOE-A-2015-8168 (vigencia 2015-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Registro integrado del personal inspector.",
+          "nota": "Ref. BOE-A-2015-8168 (vigencia 2015-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Personal técnico y administrativo.",
+          "nota": "Ref. BOE-A-2015-8168 (vigencia 2015-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Derechos.",
+          "nota": "Ref. BOE-A-2015-8168 (vigencia 2015-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Deberes y código de conducta.",
+          "nota": "Ref. BOE-A-2015-8168 (vigencia 2015-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Deber de sigilo e incompatibilidades.",
+          "nota": "Ref. BOE-A-2015-8168 (vigencia 2015-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Formación, promoción y participación en objetivos.",
+          "nota": "Ref. BOE-A-2015-8168 (vigencia 2015-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. De la función inspectora.",
+          "nota": "Ref. BOE-A-2015-8168 (vigencia 2015-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Facultades de los inspectores de Trabajo y Seguridad Social para el desempeño de sus competencias.",
+          "nota": "Se modifica el apartado 2 por el art. 14 del Real Decreto-ley 7/2021, de 27 de abril. Ref. BOE-A-2021-6872#ad-4",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Funciones de los Subinspectores Laborales.",
+          "nota": "Ref. BOE-A-2015-8168 (vigencia 2015-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Garantías en el ejercicio de las funciones inspectoras.",
+          "nota": "Ref. BOE-A-2015-8168 (vigencia 2015-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Auxilio y colaboración con la Inspección de Trabajo y Seguridad Social.",
+          "nota": "Se añade un apartado 7 y se renumeran los actuales 7, 8, 9, 10 y 11 como 8, 9, 10, 11 y 12 por el art. 5 del Real Decreto-ley 3/2022, de 1 de marzo. Ref. BOE-A-2022-3290#a5",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Colaboración de la Inspección de Trabajo y Seguridad Social.",
+          "nota": "Ref. BOE-A-2015-8168 (vigencia 2015-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. De la colaboración con los funcionarios de la Inspección de Trabajo y Seguridad Social.",
+          "nota": "Ref. BOE-A-2015-8168 (vigencia 2015-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Ámbito de actuación de la Inspección de Trabajo y Seguridad Social.",
+          "nota": "Se modifica el apartado 1.a) por el art. 5 de la Ley 8/2020, de 16 de diciembre. Ref. BOE-A-2020-16346#aq",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Normas generales, origen de las actuaciones de la Inspección de Trabajo y Seguridad Social y condición de interesado.",
+          "nota": "Ref. BOE-A-2015-8168 (vigencia 2015-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Modalidades y documentación de la actuación inspectora.",
+          "nota": "Ref. BOE-A-2015-8168 (vigencia 2015-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Medidas derivadas de la actividad inspectora.",
+          "nota": "Ref. BOE-A-2015-8168 (vigencia 2015-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Presunción de certeza de las comprobaciones inspectoras.",
+          "nota": "Ref. BOE-A-2015-8168 (vigencia 2015-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Información del Sistema de Inspección de Trabajo y Seguridad Social.",
+          "nota": "Ref. BOE-A-2015-8168 (vigencia 2015-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Cooperación y participación de las Administraciones Públicas.",
+          "nota": "Ref. BOE-A-2015-8168 (vigencia 2015-07-23)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-8167": {
+      "idBoe": "BOE-A-2015-8167",
+      "titulo": "Ley Orgánica 7/2015, de 21 de julio, por la que se modifica la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.",
+      "rango": "Ley Orgánica",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150721",
+      "fechaPublicacion": "20150722",
+      "fechaActualizacionBoe": "20251219T183818Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20151001",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/lo/2015/07/21/7",
+      "indiceScript": "leyes/BOE-A-2015-8167/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+          "titulo": "Artículo único. Modificación de la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.",
+          "nota": "Ref. BOE-A-2015-8167 (vigencia 2015-10-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-7774": {
+      "idBoe": "BOE-A-2015-7774",
+      "titulo": "Real Decreto 518/2015, de 19 de junio, por el que se aprueban los Estatutos Generales de los Colegios Oficiales de Ingeniería en Informática y de su Consejo General.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150619",
+      "fechaPublicacion": "20150711",
+      "fechaActualizacionBoe": "20251219T183816Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150712",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2015/06/19/518",
+      "indiceScript": "leyes/BOE-A-2015-7774/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 67,
+      "totalBloques": 6,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 67,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-de-los-estatutos",
+          "titulo": "Artículo único. Aprobación de los Estatutos.",
+          "nota": "Ref. BOE-A-2015-7774 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Organización colegial. Definición. Personalidad y naturaleza jurídica de las entidades que la componen.",
+          "nota": "Ref. BOE-A-2015-7774 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. De los Colegios, los Consejos autonómicos y el Consejo General. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2015-7774 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2015-7774 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Actos y resoluciones corporativas.",
+          "nota": "Ref. BOE-A-2015-7774 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Ventanilla única.",
+          "nota": "Ref. BOE-A-2015-7774 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Servicio de atención a colegiados y a consumidores o usuarios.",
+          "nota": "Ref. BOE-A-2015-7774 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Comunicaciones.",
+          "nota": "Ref. BOE-A-2015-7774 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Memoria anual.",
+          "nota": "Ref. BOE-A-2015-7774 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Fines esenciales de los Colegios.",
+          "nota": "Ref. BOE-A-2015-7774 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Funciones de los Colegios.",
+          "nota": "Ref. BOE-A-2015-7774 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Organización básica.",
+          "nota": "Ref. BOE-A-2015-7774 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Asamblea General.",
+          "nota": "Ref. BOE-A-2015-7774 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Junta de Gobierno.",
+          "nota": "Ref. BOE-A-2015-7774 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Presidencia o Decanato.",
+          "nota": "Ref. BOE-A-2015-7774 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Proceso electoral.",
+          "nota": "Ref. BOE-A-2015-7774 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Colegiación, ingresos y traslados.",
+          "nota": "Ref. BOE-A-2015-7774 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Clases de colegiados.",
+          "nota": "Ref. BOE-A-2015-7774 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Derechos de los colegiados.",
+          "nota": "Ref. BOE-A-2015-7774 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Obligaciones de los colegiados.",
+          "nota": "Ref. BOE-A-2015-7774 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. El visado.",
+          "nota": "Ref. BOE-A-2015-7774 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Recursos económicos.",
+          "nota": "Ref. BOE-A-2015-7774 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Cuotas.",
+          "nota": "Ref. BOE-A-2015-7774 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Cuotas ordinarias.",
+          "nota": "Se declara la nulidad de la letra a) por Sentencia del TS de 27 de marzo de 2017. Ref. BOE-A-2017-4533",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Cuotas extraordinarias.",
+          "nota": "Ref. BOE-A-2015-7774 (vigencia 2015-07-12)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-7775": {
+      "idBoe": "BOE-A-2015-7775",
+      "titulo": "Real Decreto 637/2015, de 10 de julio, por el que se aplica en España el Reglamento de ejecución (UE) n.º 2015/517, de la Comisión, de 26 de marzo de 2015, que modifica el Reglamento (CE) n.º 595/2004, por el que se establecen disposiciones de aplicación del Reglamento (CE) n.º 1788/2003, del Consejo, por el que se establece una tasa en el sector de la leche y de los productos lácteos.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150710",
+      "fechaPublicacion": "20150711",
+      "fechaActualizacionBoe": "20251219T183816Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150712",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2015/07/10/637",
+      "indiceScript": "leyes/BOE-A-2015-7775/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2015-7775 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Pago escalonado.",
+          "nota": "Ref. BOE-A-2015-7775 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Requisitos y obligaciones.",
+          "nota": "Ref. BOE-A-2015-7775 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ayuda de minimis.",
+          "nota": "Ref. BOE-A-2015-7775 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Incumplimientos.",
+          "nota": "Ref. BOE-A-2015-7775 (vigencia 2015-07-12)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-7851": {
+      "idBoe": "BOE-A-2015-7851",
+      "titulo": "Ley 19/2015, de 13 de julio, de medidas de reforma administrativa en el ámbito de la Administración de Justicia y del Registro Civil.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150713",
+      "fechaPublicacion": "20150714",
+      "fechaActualizacionBoe": "20251219T183816Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20151015",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2015/07/13/19",
+      "indiceScript": "leyes/BOE-A-2015-7851/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+          "titulo": "Artículo primero. Modificación de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.",
+          "nota": "Ref. BOE-A-2015-7851 (vigencia 2015-10-15)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo-modificacion-de-la-ley-20-2011-de-21-de-jul",
+          "titulo": "Artículo segundo. Modificación de la Ley 20/2011, de 21 de julio, del Registro Civil.",
+          "nota": "Ref. BOE-A-2015-7851 (vigencia 2015-10-15)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-7853": {
+      "idBoe": "BOE-A-2015-7853",
+      "titulo": "Real Decreto 537/2015, de 26 de junio, por el que se aprueban los estatutos de la Real Academia de Ciencias Morales y Políticas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150626",
+      "fechaPublicacion": "20150714",
+      "fechaActualizacionBoe": "20251219T183816Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150715",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2015/06/26/537",
+      "indiceScript": "leyes/BOE-A-2015-7853/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 51,
+      "totalBloques": 8,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 51,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-de-los-estatutos-de-la-real-academ",
+          "titulo": "Artículo único. Aprobación de los Estatutos de la Real Academia de Ciencias Morales y Políticas.",
+          "nota": "Ref. BOE-A-2015-7853 (vigencia 2015-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza de la Real Academia de Ciencias Morales y Políticas.",
+          "nota": "Ref. BOE-A-2015-7853 (vigencia 2015-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Fines y funciones de la Academia.",
+          "nota": "Ref. BOE-A-2015-7853 (vigencia 2015-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Composición y símbolos.",
+          "nota": "Ref. BOE-A-2015-7853 (vigencia 2015-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Deberes de los Académicos de Número.",
+          "nota": "Ref. BOE-A-2015-7853 (vigencia 2015-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Derechos de los Académicos.",
+          "nota": "Ref. BOE-A-2015-7853 (vigencia 2015-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Académicos Supernumerarios.",
+          "nota": "Ref. BOE-A-2015-7853 (vigencia 2015-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Reintegro en la condición de Numerario.",
+          "nota": "Ref. BOE-A-2015-7853 (vigencia 2015-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Académicos Correspondientes y Honorarios.",
+          "nota": "Ref. BOE-A-2015-7853 (vigencia 2015-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Utilización del título de Académico y encargos de la Academia.",
+          "nota": "Ref. BOE-A-2015-7853 (vigencia 2015-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Personas elegibles.",
+          "nota": "Ref. BOE-A-2015-7853 (vigencia 2015-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Requisitos para ser Académico de Número.",
+          "nota": "Ref. BOE-A-2015-7853 (vigencia 2015-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Publicación de vacantes y presentación de candidaturas.",
+          "nota": "Ref. BOE-A-2015-7853 (vigencia 2015-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Informes sobre las candidaturas.",
+          "nota": "Ref. BOE-A-2015-7853 (vigencia 2015-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Votaciones.",
+          "nota": "Ref. BOE-A-2015-7853 (vigencia 2015-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Recepción de nuevos académicos.",
+          "nota": "Ref. BOE-A-2015-7853 (vigencia 2015-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Elección de académicos Honorarios y Correspondientes.",
+          "nota": "Ref. BOE-A-2015-7853 (vigencia 2015-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Mesa Directiva.",
+          "nota": "Ref. BOE-A-2015-7853 (vigencia 2015-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Elección de cargos académicos.",
+          "nota": "Ref. BOE-A-2015-7853 (vigencia 2015-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Duración del mandato y reelección.",
+          "nota": "Ref. BOE-A-2015-7853 (vigencia 2015-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Competencias del Presidente.",
+          "nota": "Ref. BOE-A-2015-7853 (vigencia 2015-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Competencias del Secretario.",
+          "nota": "Ref. BOE-A-2015-7853 (vigencia 2015-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Competencias del Censor.",
+          "nota": "Ref. BOE-A-2015-7853 (vigencia 2015-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Competencias del Bibliotecario.",
+          "nota": "Ref. BOE-A-2015-7853 (vigencia 2015-07-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Competencias del Tesorero.",
+          "nota": "Ref. BOE-A-2015-7853 (vigencia 2015-07-15)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-7731": {
+      "idBoe": "BOE-A-2015-7731",
+      "titulo": "Ley 18/2015, de 9 de julio, por la que se modifica la Ley 37/2007, de 16 de noviembre, sobre reutilización de la información del sector público.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150709",
+      "fechaPublicacion": "20150710",
+      "fechaActualizacionBoe": "20251219T183815Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150711",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2015/07/09/18",
+      "indiceScript": "leyes/BOE-A-2015-7731/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-modificacion-de-la-ley-37-2007-de-16-de-novie",
+          "titulo": "Artículo único. Modificación de la Ley 37/2007, de 16 de noviembre, sobre reutilización de la información del sector público.",
+          "nota": "Ref. BOE-A-2015-7731 (vigencia 2015-07-11)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-7765": {
+      "idBoe": "BOE-A-2015-7765",
+      "titulo": "Real Decreto-ley 9/2015, de 10 de julio, de medidas urgentes para reducir la carga tributaria soportada por los contribuyentes del Impuesto sobre la Renta de las Personas Físicas y otras medidas de carácter económico.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150710",
+      "fechaPublicacion": "20150711",
+      "fechaActualizacionBoe": "20251219T183815Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150712",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2015/07/10/9",
+      "indiceScript": "leyes/BOE-A-2015-7765/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 2,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Modificación de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas y de modificación parcial de las Leyes de los Impuestos sobre Sociedades, sobre la Renta de no Residentes y sobre el Patrimonio.",
+          "nota": "Ref. BOE-A-2015-7765 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modificación de la Ley 27/2014, de 27 de noviembre, del Impuesto sobre Sociedades.",
+          "nota": "Ref. BOE-A-2015-7765 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modificación del texto refundido de la Ley del Impuesto sobre la Renta de no Residentes, aprobado por el Real Decreto Legislativo 5/2004, de 5 marzo.",
+          "nota": "Ref. BOE-A-2015-7765 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Prestaciones y ayudas públicas inembargables.",
+          "nota": "Ref. BOE-A-2015-7765 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Precio unitario para la financiación de los pagos por capacidad.",
+          "nota": "Ref. BOE-A-2015-7765 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Modificación de la Ley 24/2013, de 26 de diciembre, del Sector Eléctrico.",
+          "nota": "Ref. BOE-A-2015-7765 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Medidas excepcionales de carácter social y voluntario a favor de trabajadores de empresas de la minería de carbón no competitiva.",
+          "nota": "Téngase en cuenta que se deroga este artículo, en el periodo 2013-2018, según establece la disposición derogatoria única, letra b), del Real Decreto-ley 25/2018, de 21 de diciembre. Ref. BOE-A-2018-17599",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-7773": {
+      "idBoe": "BOE-A-2015-7773",
+      "titulo": "Real Decreto 517/2015, de 19 de junio, por el que se aprueban los Estatutos Generales de los Colegios Oficiales de Ingeniería Técnica en Informática y de su Consejo General.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150619",
+      "fechaPublicacion": "20150711",
+      "fechaActualizacionBoe": "20251219T183815Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150712",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2015/06/19/517",
+      "indiceScript": "leyes/BOE-A-2015-7773/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 70,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 70,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-de-los-estatutos",
+          "titulo": "Artículo único. Aprobación de los Estatutos.",
+          "nota": "Ref. BOE-A-2015-7773 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Organizaciones Colegiales. Definición. Personalidad y naturaleza jurídica de las entidades que la componen.",
+          "nota": "Ref. BOE-A-2015-7773 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Colegios, Consejos autonómicos y Consejo General. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2015-7773 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2015-7773 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Actos y resoluciones corporativas.",
+          "nota": "Ref. BOE-A-2015-7773 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Ventanilla única.",
+          "nota": "Ref. BOE-A-2015-7773 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Servicio de atención a colegiados y a los consumidores o usuarios.",
+          "nota": "Ref. BOE-A-2015-7773 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Memoria anual.",
+          "nota": "Ref. BOE-A-2015-7773 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Comunicaciones.",
+          "nota": "Ref. BOE-A-2015-7773 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Situación de ejercicio de la profesión.",
+          "nota": "Ref. BOE-A-2015-7773 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Fines esenciales de los Colegios.",
+          "nota": "Ref. BOE-A-2015-7773 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Funciones de los Colegios.",
+          "nota": "Ref. BOE-A-2015-7773 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Organización básica.",
+          "nota": "Ref. BOE-A-2015-7773 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Asamblea General.",
+          "nota": "Ref. BOE-A-2015-7773 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Junta de Gobierno.",
+          "nota": "Ref. BOE-A-2015-7773 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Presidencia o Decanato.",
+          "nota": "Ref. BOE-A-2015-7773 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Proceso electoral.",
+          "nota": "Ref. BOE-A-2015-7773 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Colegiación, ingresos y traslados.",
+          "nota": "Ref. BOE-A-2015-7773 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Clases de miembros del Colegio.",
+          "nota": "Ref. BOE-A-2015-7773 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Precolegiado.",
+          "nota": "Ref. BOE-A-2015-7773 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Derechos de los colegiados.",
+          "nota": "Ref. BOE-A-2015-7773 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Deberes de los miembros colegiados.",
+          "nota": "Ref. BOE-A-2015-7773 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Visado de Proyectos.",
+          "nota": "Ref. BOE-A-2015-7773 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Recursos económicos.",
+          "nota": "Ref. BOE-A-2015-7773 (vigencia 2015-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Cuotas.",
+          "nota": "Ref. BOE-A-2015-7773 (vigencia 2015-07-12)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-7125": {
+      "idBoe": "BOE-A-2015-7125",
+      "titulo": "Real Decreto 538/2015, de 26 de junio, por el que se regula la realización de estudios, informes y análisis comparativos sobre productos alimenticios.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150626",
+      "fechaPublicacion": "20150627",
+      "fechaActualizacionBoe": "20251219T183810Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150628",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2015/06/26/538",
+      "indiceScript": "leyes/BOE-A-2015-7125/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 2,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2015-7125 (vigencia 2015-06-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2015-7125 (vigencia 2015-06-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ficha técnica.",
+          "nota": "Ref. BOE-A-2015-7125 (vigencia 2015-06-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Método de toma de muestras y compra de productos.",
+          "nota": "Ref. BOE-A-2015-7125 (vigencia 2015-06-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Métodos de análisis y laboratorios.",
+          "nota": "Ref. BOE-A-2015-7125 (vigencia 2015-06-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Comunicación de los resultados. Plazos y efectos.",
+          "nota": "Ref. BOE-A-2015-7125 (vigencia 2015-06-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Publicación de los estudios, informes y análisis comparativos. Requisitos.",
+          "nota": "Ref. BOE-A-2015-7125 (vigencia 2015-06-28)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-6939": {
+      "idBoe": "BOE-A-2015-6939",
+      "titulo": "Real Decreto 418/2015, de 29 de mayo, por el que se regula la primera venta de los productos pesqueros.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150529",
+      "fechaPublicacion": "20150623",
+      "fechaActualizacionBoe": "20251219T183809Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150624",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2015/05/29/418",
+      "indiceScript": "leyes/BOE-A-2015-6939/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 1,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2015-6939 (vigencia 2015-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2015-6939 (vigencia 2015-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Lugares para efectuar el desembarque o descarga.",
+          "nota": "Ref. BOE-A-2015-6939 (vigencia 2015-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Disposiciones generales.",
+          "nota": "Ref. BOE-A-2015-6939 (vigencia 2015-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Modalidades de primera venta.",
+          "nota": "Se modifica el apartado 2 por la disposición final 1.1 del Real Decreto 956/2017, de 3 de noviembre. Ref. BOE-A-2017-12663#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Requisitos de los concesionarios e instalaciones para efectuar la primera venta.",
+          "nota": "Ref. BOE-A-2015-6939 (vigencia 2015-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Nota de venta.",
+          "nota": "Ref. BOE-A-2015-6939 (vigencia 2015-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Documento de trazabilidad.",
+          "nota": "Ref. BOE-A-2015-6939 (vigencia 2015-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Declaración de recogida.",
+          "nota": "Ref. BOE-A-2015-6939 (vigencia 2015-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Documento de transporte.",
+          "nota": "Ref. BOE-A-2015-6939 (vigencia 2015-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Documentación necesaria para el transporte de productos pesqueros.",
+          "nota": "Ref. BOE-A-2015-6939 (vigencia 2015-06-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Transmisión de la información.",
+          "nota": "Se modifica el apartado 2 por la disposición final 1.2 del Real Decreto 956/2017, de 3 de noviembre. Ref. BOE-A-2017-12663#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2015-6939 (vigencia 2015-06-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-7045": {
+      "idBoe": "BOE-A-2015-7045",
+      "titulo": "Ley 12/2015, de 24 de junio, en materia de concesión de la nacionalidad española a los sefardíes originarios de España.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150624",
+      "fechaPublicacion": "20150625",
+      "fechaActualizacionBoe": "20251219T183809Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20151001",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2015/06/24/12",
+      "indiceScript": "leyes/BOE-A-2015-7045/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Concesión de la nacionalidad española por carta de naturaleza a los sefardíes originarios de España.",
+          "nota": "Ref. BOE-A-2015-7045 (vigencia 2015-10-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Procedimiento.",
+          "nota": "Ref. BOE-A-2015-7045 (vigencia 2015-10-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-7046": {
+      "idBoe": "BOE-A-2015-7046",
+      "titulo": "Ley 13/2015, de 24 de junio, de Reforma de la Ley Hipotecaria aprobada por Decreto de 8 de febrero de 1946 y del texto refundido de la Ley de Catastro Inmobiliario, aprobado por Real Decreto Legislativo 1/2004, de 5 de marzo.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150624",
+      "fechaPublicacion": "20150625",
+      "fechaActualizacionBoe": "20251219T183809Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20151101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2015/06/24/13",
+      "indiceScript": "leyes/BOE-A-2015-7046/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+          "titulo": "Artículo primero. Modificación de la Ley Hipotecaria en su redacción aprobada por Decreto de 8 de febrero de 1946.",
+          "nota": "Ref. BOE-A-2015-7046 (vigencia 2015-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+          "titulo": "Artículo segundo. Modificación del texto refundido de la Ley del Catastro Inmobiliario, aprobado por Real Decreto Legislativo 1/2004, de 5 de marzo.",
+          "nota": "Ref. BOE-A-2015-7046 (vigencia 2015-06-26)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-6837": {
+      "idBoe": "BOE-A-2015-6837",
+      "titulo": "Real Decreto 416/2015, de 29 de mayo, sobre depósito de estatutos de las organizaciones sindicales y empresariales.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150529",
+      "fechaPublicacion": "20150620",
+      "fechaActualizacionBoe": "20251219T183808Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150920",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2015/05/29/416",
+      "indiceScript": "leyes/BOE-A-2015-6837/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 23,
+      "totalBloques": 4,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 23,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Se modifica el primer párrafo por la disposición final 7.1 de la Ley 6/2017, de 24 de octubre. Ref. BOE-A-2017-12207#df-7",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Depósito de los estatutos de las organizaciones sindicales y empresariales.",
+          "nota": "Ref. BOE-A-2015-6837 (vigencia 2015-09-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Depósito de otra documentación.",
+          "nota": "Ref. BOE-A-2015-6837 (vigencia 2015-09-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Presentación de la solicitud de depósito.",
+          "nota": "Ref. BOE-A-2015-6837 (vigencia 2015-09-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Constitución de sindicatos y asociaciones empresariales.",
+          "nota": "Ref. BOE-A-2015-6837 (vigencia 2015-09-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Constitución de federaciones y confederaciones.",
+          "nota": "Ref. BOE-A-2015-6837 (vigencia 2015-09-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Modificaciones estatutarias.",
+          "nota": "Ref. BOE-A-2015-6837 (vigencia 2015-09-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Afiliación o desvinculación de organizaciones sindicales y empresariales de otras de ámbito superior.",
+          "nota": "Ref. BOE-A-2015-6837 (vigencia 2015-09-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Fusión e integración de organizaciones sindicales y empresariales.",
+          "nota": "Ref. BOE-A-2015-6837 (vigencia 2015-09-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Suspensión y disolución de las organizaciones sindicales y empresariales.",
+          "nota": "Ref. BOE-A-2015-6837 (vigencia 2015-09-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Designación y renovación de los cargos que ostentan la representación legal de las organizaciones sindicales y empresariales.",
+          "nota": "Ref. BOE-A-2015-6837 (vigencia 2015-09-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Cómputo de plazos.",
+          "nota": "Ref. BOE-A-2015-6837 (vigencia 2015-09-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Tramitación del procedimiento.",
+          "nota": "Ref. BOE-A-2015-6837 (vigencia 2015-09-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Adquisición de la personalidad jurídica.",
+          "nota": "Ref. BOE-A-2015-6837 (vigencia 2015-09-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Régimen de los recursos.",
+          "nota": "Ref. BOE-A-2015-6837 (vigencia 2015-09-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Sistemas de acceso electrónico admitidos por los depósitos de estatutos de organizaciones sindicales y empresariales.",
+          "nota": "Ref. BOE-A-2015-6837 (vigencia 2015-09-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Documentos originales en soporte informático.",
+          "nota": "Ref. BOE-A-2015-6837 (vigencia 2015-09-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Representación legal.",
+          "nota": "Ref. BOE-A-2015-6837 (vigencia 2015-09-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Datos estadísticos.",
+          "nota": "Ref. BOE-A-2015-6837 (vigencia 2015-09-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Depósitos de estatutos de organizaciones sindicales y empresariales, con funcionamiento a través de medios electrónicos.",
+          "nota": "Ref. BOE-A-2015-6837 (vigencia 2015-09-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Naturaleza jurídica.",
+          "nota": "Ref. BOE-A-2015-6837 (vigencia 2015-09-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Base de datos central de estatutos de las organizaciones sindicales y empresariales.",
+          "nota": "Ref. BOE-A-2015-6837 (vigencia 2015-09-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Acceso a los actos depositados.",
+          "nota": "Ref. BOE-A-2015-6837 (vigencia 2015-09-20)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-6838": {
+      "idBoe": "BOE-A-2015-6838",
+      "titulo": "Real Decreto 417/2015, de 29 de mayo, por el que se aprueba el Reglamento de las empresas de trabajo temporal.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150529",
+      "fechaPublicacion": "20150620",
+      "fechaActualizacionBoe": "20251219T183808Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150621",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2015/05/29/417",
+      "indiceScript": "leyes/BOE-A-2015-6838/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 19,
+      "totalBloques": 8,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 19,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento",
+          "titulo": "Artículo único. Aprobación del Reglamento.",
+          "nota": "Ref. BOE-A-2015-6838 (vigencia 2015-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2015-6838 (vigencia 2015-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Autorización administrativa.",
+          "nota": "Ref. BOE-A-2015-6838 (vigencia 2015-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Autoridad laboral competente.",
+          "nota": "Ref. BOE-A-2015-6838 (vigencia 2015-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Autorización de inicio de actividades.",
+          "nota": "Ref. BOE-A-2015-6838 (vigencia 2015-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Procedimiento para la extinción de la autorización.",
+          "nota": "Ref. BOE-A-2015-6838 (vigencia 2015-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Autorización por reanudación de actividades.",
+          "nota": "Ref. BOE-A-2015-6838 (vigencia 2015-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Informe de la Inspección de Trabajo y Seguridad Social.",
+          "nota": "Ref. BOE-A-2015-6838 (vigencia 2015-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Garantía financiera.",
+          "nota": "Ref. BOE-A-2015-6838 (vigencia 2015-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Masa salarial.",
+          "nota": "Ref. BOE-A-2015-6838 (vigencia 2015-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Ejecución de la garantía financiera.",
+          "nota": "Ref. BOE-A-2015-6838 (vigencia 2015-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Liberación de la garantía.",
+          "nota": "Ref. BOE-A-2015-6838 (vigencia 2015-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Registros de Empresas de Trabajo Temporal.",
+          "nota": "Ref. BOE-A-2015-6838 (vigencia 2015-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Asientos registrales.",
+          "nota": "Ref. BOE-A-2015-6838 (vigencia 2015-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Base de datos central.",
+          "nota": "Ref. BOE-A-2015-6838 (vigencia 2015-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Contrato de puesta a disposición.",
+          "nota": "Ref. BOE-A-2015-6838 (vigencia 2015-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Contrato entre la empresa de trabajo temporal y el trabajador.",
+          "nota": "Ref. BOE-A-2015-6838 (vigencia 2015-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Obligaciones de información a la Administración.",
+          "nota": "Ref. BOE-A-2015-6838 (vigencia 2015-06-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Obligaciones de información a la empresa usuaria.",
+          "nota": "Ref. BOE-A-2015-6838 (vigencia 2015-06-21)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-6789": {
+      "idBoe": "BOE-A-2015-6789",
+      "titulo": "Ley 11/2015, de 18 de junio, de recuperación y resolución de entidades de crédito y empresas de servicios de inversión.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150618",
+      "fechaPublicacion": "20150619",
+      "fechaActualizacionBoe": "20251219T183807Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150620",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2015/06/18/11",
+      "indiceScript": "leyes/BOE-A-2015-6789/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 102,
+      "totalBloques": 9,
+      "articulosConHistorial": 36,
+      "modificadosUltimaPasada": 102,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Se modifica el apartado 3 por la disposición final 11.1 de la Ley 6/2023, de 17 de marzo. Ref. BOE-A-2023-7053#df-11",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Se añaden las letras p) a z) al apartado 1 por el art. 7.1 del Real Decreto-ley 7/2021, de 27 de abril. Ref. BOE-A-2021-6872#as-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Objetivos de la resolución.",
+          "nota": "Ref. BOE-A-2015-6789 (vigencia 2015-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios de resolución.",
+          "nota": "Ref. BOE-A-2015-6789 (vigencia 2015-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Valoración.",
+          "nota": "Ref. BOE-A-2015-6789 (vigencia 2015-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Plan de recuperación.",
+          "nota": "Se modifica el apartado 3.d) por el art. 7.2 del Real Decreto-ley 7/2021, de 27 de abril. Ref. BOE-A-2021-6872#as-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Acuerdos de ayuda financiera dentro de un grupo.",
+          "nota": "Ref. BOE-A-2015-6789 (vigencia 2015-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Condiciones para la actuación temprana.",
+          "nota": "Ref. BOE-A-2015-6789 (vigencia 2015-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Medidas de actuación temprana.",
+          "nota": "Ref. BOE-A-2015-6789 (vigencia 2015-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Intervención o sustitución provisional de administradores como medida de actuación temprana.",
+          "nota": "Ref. BOE-A-2015-6789 (vigencia 2015-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Seguimiento de las medidas de actuación temprana e información a las autoridades de resolución.",
+          "nota": "Ref. BOE-A-2015-6789 (vigencia 2015-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Coordinación de las medidas de actuación temprana en grupos de entidades de la Unión Europea.",
+          "nota": "Ref. BOE-A-2015-6789 (vigencia 2015-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Planes de resolución.",
+          "nota": "Se modifica el apartado 3 por el art. 7.3 del Real Decreto-ley 7/2021, de 27 de abril. Ref. BOE-A-2021-6872#as-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Planes de resolución de grupo.",
+          "nota": "Se modifica por el art. 7.4 del Real Decreto-ley 7/2021, de 27 de abril. Ref. BOE-A-2021-6872#as-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Evaluación de la resolubilidad de entidades.",
+          "nota": "Se modifica el apartado 1.b) y 3 por el art. 7.5 del Real Decreto-ley 7/2021, de 27 de abril. Ref. BOE-A-2021-6872#as-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Evaluación de la resolubilidad de grupos.",
+          "nota": "Se modifica por el art. 7.6 del Real Decreto-ley 7/2021, de 27 de abril. Ref. BOE-A-2021-6872#as-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-16-bis",
+          "titulo": "Artículo 16 bis. Facultad de prohibir determinadas distribuciones.",
+          "nota": "Se modifica por el art. 7.7 del Real Decreto-ley 7/2021, de 27 de abril. Ref. BOE-A-2021-6872#as-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Obstáculos a la resolubilidad de entidades.",
+          "nota": "Se modifica por el art. 7.8 del Real Decreto-ley 7/2021, de 27 de abril. Ref. BOE-A-2021-6872#as-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Obstáculos a la resolubilidad de grupos.",
+          "nota": "Se modifica por el art. 7.9 del Real Decreto-ley 7/2021, de 27 de abril. Ref. BOE-A-2021-6872#as-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Condiciones para la resolución.",
+          "nota": "Se modifica por el art. 7.10 del Real Decreto-ley 7/2021, de 27 de abril. Ref. BOE-A-2021-6872#as-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-19-bis",
+          "titulo": "Artículo 19 bis. Procedimientos de insolvencia en relación con entidades y sociedades que no sean sometidas a un proceso de resolución.",
+          "nota": "Se añade por el art. 7.11 del Real Decreto-ley 7/2021, de 27 de abril. Ref. BOE-A-2021-6872#as-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Concepto de entidad inviable.",
+          "nota": "Ref. BOE-A-2015-6789 (vigencia 2015-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Apertura del proceso de resolución.",
+          "nota": "Ref. BOE-A-2015-6789 (vigencia 2015-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Sustitución del órgano de administración y los directores generales o asimilados como medida de resolución.",
+          "nota": "Ref. BOE-A-2015-6789 (vigencia 2015-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Contenido de la decisión relativa a la iniciación de los procesos de resolución.",
+          "nota": "Ref. BOE-A-2015-6789 (vigencia 2015-06-20)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-6646": {
+      "idBoe": "BOE-A-2015-6646",
+      "titulo": "Real Decreto 462/2015, de 5 de junio, por el que se regulan instrumentos y procedimientos de coordinación entre diferentes Administraciones Públicas en materia de ayudas públicas dirigidas a favorecer el impulso de la sociedad de la información mediante el fomento de la oferta y disponibilidad de redes de banda ancha.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150605",
+      "fechaPublicacion": "20150616",
+      "fechaActualizacionBoe": "20251219T183806Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150617",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2015/06/05/462",
+      "indiceScript": "leyes/BOE-A-2015-6646/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2015-6646 (vigencia 2015-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Mapa de cobertura.",
+          "nota": "Ref. BOE-A-2015-6646 (vigencia 2015-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Informe preceptivo de la Secretaría de Estado de Telecomunicaciones y para la Sociedad de la Información.",
+          "nota": "Ref. BOE-A-2015-6646 (vigencia 2015-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Umbrales de referencia.",
+          "nota": "Ref. BOE-A-2015-6646 (vigencia 2015-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Publicación de información e informes de seguimiento.",
+          "nota": "Ref. BOE-A-2015-6646 (vigencia 2015-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Resolución de conflictos de acceso.",
+          "nota": "Ref. BOE-A-2015-6646 (vigencia 2015-06-17)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-6708": {
+      "idBoe": "BOE-A-2015-6708",
+      "titulo": "Real Decreto 420/2015, de 29 de mayo, de creación, reconocimiento, autorización y acreditación de universidades y centros universitarios.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150529",
+      "fechaPublicacion": "20150617",
+      "fechaActualizacionBoe": "20251219T183806Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150618",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2015/05/29/420",
+      "indiceScript": "leyes/BOE-A-2015-6708/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 16,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 16,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2015-6708 (vigencia 2015-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Denominaciones.",
+          "nota": "Ref. BOE-A-2015-6708 (vigencia 2015-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Creación y reconocimiento de universidades.",
+          "nota": "Ref. BOE-A-2015-6708 (vigencia 2015-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Requisitos de las universidades.",
+          "nota": "Ref. BOE-A-2015-6708 (vigencia 2015-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Requisitos básicos de los centros docentes adscritos a universidades.",
+          "nota": "Ref. BOE-A-2015-6708 (vigencia 2015-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Actividad docente e investigadora.",
+          "nota": "Ref. BOE-A-2015-6708 (vigencia 2015-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Personal docente e investigador.",
+          "nota": "Ref. BOE-A-2015-6708 (vigencia 2015-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Instalaciones.",
+          "nota": "Ref. BOE-A-2015-6708 (vigencia 2015-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Garantía de actividad.",
+          "nota": "Ref. BOE-A-2015-6708 (vigencia 2015-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Organización y funcionamiento.",
+          "nota": "Ref. BOE-A-2015-6708 (vigencia 2015-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Implantación de enseñanzas universitarias no presenciales.",
+          "nota": "Ref. BOE-A-2015-6708 (vigencia 2015-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Inicio de actividades.",
+          "nota": "Ref. BOE-A-2015-6708 (vigencia 2015-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Supervisión y control.",
+          "nota": "Ref. BOE-A-2015-6708 (vigencia 2015-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Acreditación institucional de centros de universidades públicas y privadas.",
+          "nota": "Ref. BOE-A-2015-6708 (vigencia 2015-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Autorización de centros que impartan enseñanzas con arreglo a sistemas educativos extranjeros.",
+          "nota": "Ref. BOE-A-2015-6708 (vigencia 2015-06-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Efectos de la autorización.",
+          "nota": "Ref. BOE-A-2015-6708 (vigencia 2015-06-18)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-6520": {
+      "idBoe": "BOE-A-2015-6520",
+      "titulo": "Real Decreto 421/2015, de 29 de mayo, por el que se regulan los modelos de estatutos-tipo y de escritura pública estandarizados de las sociedades de responsabilidad limitada, se aprueba modelo de estatutos-tipo, se regula la Agenda Electrónica Notarial y la Bolsa de denominaciones sociales con reserva.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150529",
+      "fechaPublicacion": "20150613",
+      "fechaActualizacionBoe": "20251219T183805Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150913",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2015/05/29/421",
+      "indiceScript": "leyes/BOE-A-2015-6520/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2015-6520 (vigencia 2015-09-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Estatutos-tipo en formato estandarizado para la constitución de sociedades de responsabilidad limitada.",
+          "nota": "Ref. BOE-A-2015-6520 (vigencia 2015-09-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Campos codificados.",
+          "nota": "Ref. BOE-A-2015-6520 (vigencia 2015-09-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Determinación del objeto social.",
+          "nota": "Ref. BOE-A-2015-6520 (vigencia 2015-09-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Cumplimentación de los estatutos-tipo.",
+          "nota": "Ref. BOE-A-2015-6520 (vigencia 2015-09-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Modelo de escritura pública en formato estandarizado.",
+          "nota": "Ref. BOE-A-2015-6520 (vigencia 2015-09-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Remisión de la escritura de constitución al Registro Mercantil.",
+          "nota": "Ref. BOE-A-2015-6520 (vigencia 2015-09-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Agenda Electrónica Notarial.",
+          "nota": "Ref. BOE-A-2015-6520 (vigencia 2015-09-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Bolsa de denominaciones sociales con reserva.",
+          "nota": "Ref. BOE-A-2015-6520 (vigencia 2015-09-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-6104": {
+      "idBoe": "BOE-A-2015-6104",
+      "titulo": "Real Decreto 378/2015, de 14 de mayo, por el que se crea la Academia de Psicología de España y se aprueban sus Estatutos.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150514",
+      "fechaPublicacion": "20150602",
+      "fechaActualizacionBoe": "20251219T183804Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150603",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2015/05/14/378",
+      "indiceScript": "leyes/BOE-A-2015-6104/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 43,
+      "totalBloques": 8,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 43,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-creacion-de-la-academia-de-psicologia-de-espa",
+          "titulo": "Artículo único. Creación de la Academia de Psicología de España.",
+          "nota": "Ref. BOE-A-2015-6104 (vigencia 2015-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza, ámbito y régimen jurídico.",
+          "nota": "Ref. BOE-A-2015-6104 (vigencia 2015-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Campo de actividad.",
+          "nota": "Ref. BOE-A-2015-6104 (vigencia 2015-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Misión y fines.",
+          "nota": "Ref. BOE-A-2015-6104 (vigencia 2015-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencias de la Academia.",
+          "nota": "Ref. BOE-A-2015-6104 (vigencia 2015-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Sede.",
+          "nota": "Ref. BOE-A-2015-6104 (vigencia 2015-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Símbolos.",
+          "nota": "Ref. BOE-A-2015-6104 (vigencia 2015-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Miembros de la Academia.",
+          "nota": "Ref. BOE-A-2015-6104 (vigencia 2015-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Miembros de Número.",
+          "nota": "Ref. BOE-A-2015-6104 (vigencia 2015-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Miembros de Honor.",
+          "nota": "Ref. BOE-A-2015-6104 (vigencia 2015-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Miembros Supernumerarios.",
+          "nota": "Ref. BOE-A-2015-6104 (vigencia 2015-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Miembros Correspondientes.",
+          "nota": "Ref. BOE-A-2015-6104 (vigencia 2015-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Derechos.",
+          "nota": "Ref. BOE-A-2015-6104 (vigencia 2015-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Deberes.",
+          "nota": "Ref. BOE-A-2015-6104 (vigencia 2015-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Procedimiento de elección.",
+          "nota": "Ref. BOE-A-2015-6104 (vigencia 2015-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Junta General.",
+          "nota": "Ref. BOE-A-2015-6104 (vigencia 2015-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Junta de Gobierno.",
+          "nota": "Ref. BOE-A-2015-6104 (vigencia 2015-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Composición de la Junta de Gobierno.",
+          "nota": "Ref. BOE-A-2015-6104 (vigencia 2015-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Atribuciones de la Junta de Gobierno.",
+          "nota": "Ref. BOE-A-2015-6104 (vigencia 2015-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Cargos directivos de la Academia.",
+          "nota": "Ref. BOE-A-2015-6104 (vigencia 2015-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Presidencia.",
+          "nota": "Ref. BOE-A-2015-6104 (vigencia 2015-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Vicepresidencia.",
+          "nota": "Ref. BOE-A-2015-6104 (vigencia 2015-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Secretaría General.",
+          "nota": "Ref. BOE-A-2015-6104 (vigencia 2015-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Tesorería.",
+          "nota": "Ref. BOE-A-2015-6104 (vigencia 2015-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Dirección de Biblioteca.",
+          "nota": "Ref. BOE-A-2015-6104 (vigencia 2015-06-03)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-5952": {
+      "idBoe": "BOE-A-2015-5952",
+      "titulo": "Real Decreto 413/2015, de 29 de mayo, por el que se aprueba el Reglamento de la Comisión de Vigilancia de Actividades de Financiación del Terrorismo.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150529",
+      "fechaPublicacion": "20150530",
+      "fechaActualizacionBoe": "20251219T183803Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150619",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2015/05/29/413",
+      "indiceScript": "leyes/BOE-A-2015-5952/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 15,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 15,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento-de-la-comision-de-v",
+          "titulo": "Artículo único. Aprobación del Reglamento de la Comisión de Vigilancia de Actividades de Financiación del Terrorismo.",
+          "nota": "Ref. BOE-A-2015-5952 (vigencia 2015-06-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2015-5952 (vigencia 2015-06-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza y composición.",
+          "nota": "Ref. BOE-A-2015-5952 (vigencia 2015-06-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Secretaría de la Comisión.",
+          "nota": "Ref. BOE-A-2015-5952 (vigencia 2015-06-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Régimen supletorio.",
+          "nota": "Ref. BOE-A-2015-5952 (vigencia 2015-06-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Funciones.",
+          "nota": "Ref. BOE-A-2015-5952 (vigencia 2015-06-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Deber de confidencialidad.",
+          "nota": "Ref. BOE-A-2015-5952 (vigencia 2015-06-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Régimen de adopción de acuerdos.",
+          "nota": "Ref. BOE-A-2015-5952 (vigencia 2015-06-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Acta de las reuniones.",
+          "nota": "Ref. BOE-A-2015-5952 (vigencia 2015-06-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Notificación de los acuerdos.",
+          "nota": "Ref. BOE-A-2015-5952 (vigencia 2015-06-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Bloqueo de saldos, cuentas y posiciones.",
+          "nota": "Ref. BOE-A-2015-5952 (vigencia 2015-06-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Ejecución de las medidas de bloqueo.",
+          "nota": "Ref. BOE-A-2015-5952 (vigencia 2015-06-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Solicitudes de verificación de identidad.",
+          "nota": "Ref. BOE-A-2015-5952 (vigencia 2015-06-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Autorizaciones de liberación o puesta a disposición de fondos o recursos económicos bloqueados.",
+          "nota": "Ref. BOE-A-2015-5952 (vigencia 2015-06-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Peticiones de supresión de un nombre de las listas de terroristas elaboradas por la Unión Europea o las Naciones Unidas.",
+          "nota": "Ref. BOE-A-2015-5952 (vigencia 2015-06-19)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-5853": {
+      "idBoe": "BOE-A-2015-5853",
+      "titulo": "Real Decreto 377/2015, de 14 de mayo, por el que se aprueban los Estatutos del Colegio de Geógrafos.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150514",
+      "fechaPublicacion": "20150528",
+      "fechaActualizacionBoe": "20251219T183802Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150529",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2015/05/14/377",
+      "indiceScript": "leyes/BOE-A-2015-5853/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 51,
+      "totalBloques": 10,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 51,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-de-los-estatutos",
+          "titulo": "Artículo único. Aprobación de los Estatutos.",
+          "nota": "Ref. BOE-A-2015-5853 (vigencia 2015-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Constitución y definición.",
+          "nota": "Ref. BOE-A-2015-5853 (vigencia 2015-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial y sede.",
+          "nota": "Ref. BOE-A-2015-5853 (vigencia 2015-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Fines y funciones del Colegio.",
+          "nota": "Ref. BOE-A-2015-5853 (vigencia 2015-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Miembros del Colegio.",
+          "nota": "Ref. BOE-A-2015-5853 (vigencia 2015-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Miembros honoríficos.",
+          "nota": "Ref. BOE-A-2015-5853 (vigencia 2015-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Ejercicio de la profesión.",
+          "nota": "Ref. BOE-A-2015-5853 (vigencia 2015-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Procedimiento de colegiación.",
+          "nota": "Ref. BOE-A-2015-5853 (vigencia 2015-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Pérdida de la condición de colegiado.",
+          "nota": "Ref. BOE-A-2015-5853 (vigencia 2015-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Recuperación de la condición de colegiado.",
+          "nota": "Ref. BOE-A-2015-5853 (vigencia 2015-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Servicios.",
+          "nota": "Ref. BOE-A-2015-5853 (vigencia 2015-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Derechos de los colegiados.",
+          "nota": "Ref. BOE-A-2015-5853 (vigencia 2015-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Obligaciones de los colegiados.",
+          "nota": "Ref. BOE-A-2015-5853 (vigencia 2015-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Organización territorial del Colegio.",
+          "nota": "Ref. BOE-A-2015-5853 (vigencia 2015-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Regulación de las Delegaciones Territoriales.",
+          "nota": "Ref. BOE-A-2015-5853 (vigencia 2015-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Segregación de Colegios territoriales.",
+          "nota": "Ref. BOE-A-2015-5853 (vigencia 2015-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Órganos rectores.",
+          "nota": "Ref. BOE-A-2015-5853 (vigencia 2015-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Asamblea General.",
+          "nota": "Ref. BOE-A-2015-5853 (vigencia 2015-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Funciones de la Asamblea General en sesión ordinaria.",
+          "nota": "Ref. BOE-A-2015-5853 (vigencia 2015-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Funciones de la Asamblea General en sesión extraordinaria.",
+          "nota": "Ref. BOE-A-2015-5853 (vigencia 2015-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. La Junta de Gobierno.",
+          "nota": "Ref. BOE-A-2015-5853 (vigencia 2015-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Competencias de la Junta de Gobierno.",
+          "nota": "Ref. BOE-A-2015-5853 (vigencia 2015-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Sesiones.",
+          "nota": "Ref. BOE-A-2015-5853 (vigencia 2015-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Comisión Permanente.",
+          "nota": "Ref. BOE-A-2015-5853 (vigencia 2015-05-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. De la ejecución de los acuerdos y Libros de actas.",
+          "nota": "Ref. BOE-A-2015-5853 (vigencia 2015-05-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-5633": {
+      "idBoe": "BOE-A-2015-5633",
+      "titulo": "Ley 8/2015, de 21 de mayo, por la que se modifica la Ley 34/1998, de 7 de octubre, del Sector de Hidrocarburos, y por la que se regulan determinadas medidas tributarias y no tributarias en relación con la exploración, investigación y explotación de hidrocarburos.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150521",
+      "fechaPublicacion": "20150522",
+      "fechaActualizacionBoe": "20251219T183801Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150523",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2015/05/21/8",
+      "indiceScript": "leyes/BOE-A-2015-5633/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 22,
+      "totalBloques": 2,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 22,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Modificación del Título II de la Ley 34/1998, de 7 de octubre, del Sector de Hidrocarburos.",
+          "nota": "Ref. BOE-A-2015-5633 (vigencia 2015-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modificación del título III de la Ley 34/1998, de 7 de octubre, del Sector de Hidrocarburos.",
+          "nota": "Ref. BOE-A-2015-5633 (vigencia 2015-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modificación del título IV de la Ley 34/1998, de 7 de octubre, del Sector de Hidrocarburos.",
+          "nota": "Ref. BOE-A-2015-5633 (vigencia 2015-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Modificación del título V de la Ley 34/1998, de 7 de octubre, del Sector de Hidrocarburos.",
+          "nota": "Ref. BOE-A-2015-5633 (vigencia 2015-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Modificación del título VI de la Ley 34/1998, de 7 de octubre, del Sector de Hidrocarburos.",
+          "nota": "Ref. BOE-A-2015-5633 (vigencia 2015-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Otras modificaciones en la Ley 34/1998, de 7 de octubre, del Sector de Hidrocarburos.",
+          "nota": "Ref. BOE-A-2015-5633 (vigencia 2015-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Incentivos para las Comunidades Autónomas y Entidades Locales en los que se desarrollen actividades de exploración, investigación y explotación de hidrocarburos.",
+          "nota": "Ref. BOE-A-2015-5633 (vigencia 2015-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Dispositivos de medición de la extracción de hidrocarburos.",
+          "nota": "Ref. BOE-A-2015-5633 (vigencia 2015-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Naturaleza.",
+          "nota": "Ref. BOE-A-2015-5633 (vigencia 2015-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Ámbito objetivo.",
+          "nota": "Ref. BOE-A-2015-5633 (vigencia 2015-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2015-5633 (vigencia 2015-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Tratados y convenios.",
+          "nota": "Ref. BOE-A-2015-5633 (vigencia 2015-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Hecho imponible.",
+          "nota": "Ref. BOE-A-2015-5633 (vigencia 2015-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Contribuyentes.",
+          "nota": "Ref. BOE-A-2015-5633 (vigencia 2015-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Base imponible.",
+          "nota": "Ref. BOE-A-2015-5633 (vigencia 2015-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Período impositivo y devengo.",
+          "nota": "Ref. BOE-A-2015-5633 (vigencia 2015-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Escala de gravamen.",
+          "nota": "Ref. BOE-A-2015-5633 (vigencia 2015-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Cuota íntegra.",
+          "nota": "Ref. BOE-A-2015-5633 (vigencia 2015-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Liquidación y pago.",
+          "nota": "Ref. BOE-A-2015-5633 (vigencia 2015-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Infracciones y sanciones.",
+          "nota": "Ref. BOE-A-2015-5633 (vigencia 2015-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Canon de superficie.",
+          "nota": "Ref. BOE-A-2015-5633 (vigencia 2015-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Pagos a los propietarios de los terrenos suprayacentes.",
+          "nota": "Ref. BOE-A-2015-5633 (vigencia 2015-05-23)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-5744": {
+      "idBoe": "BOE-A-2015-5744",
+      "titulo": "Ley 9/2015, de 25 de mayo, de medidas urgentes en materia concursal.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150525",
+      "fechaPublicacion": "20150526",
+      "fechaActualizacionBoe": "20251219T183801Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150527",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2015/05/25/9",
+      "indiceScript": "leyes/BOE-A-2015-5744/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+          "titulo": "Artículo único. Modificación de la Ley 22/2003, de 9 de julio, Concursal.",
+          "nota": "Ref. BOE-A-2015-5744 (vigencia 2015-05-27)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-5163": {
+      "idBoe": "BOE-A-2015-5163",
+      "titulo": "Real Decreto 357/2015, de 8 de mayo, sobre cumplimiento y control de la aplicación del Convenio sobre el Trabajo Marítimo, 2006, de la Organización Internacional del Trabajo, en buques españoles.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150508",
+      "fechaPublicacion": "20150509",
+      "fechaActualizacionBoe": "20251219T183757Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150510",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2015/05/08/357",
+      "indiceScript": "leyes/BOE-A-2015-5163/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2015-5163 (vigencia 2015-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2015-5163 (vigencia 2015-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Autoridades responsables del control de la aplicación y supervisión del cumplimiento.",
+          "nota": "Ref. BOE-A-2015-5163 (vigencia 2015-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Emisión del certificado de trabajo marítimo y de la declaración de conformidad laboral marítima parte I.",
+          "nota": "Ref. BOE-A-2015-5163 (vigencia 2015-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Inspecciones a buques que no precisan el certificado de trabajo marítimo ni la declaración de conformidad laboral marítima parte I.",
+          "nota": "Ref. BOE-A-2015-5163 (vigencia 2015-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Garantía de acceso a bordo a la copia del Acuerdo.",
+          "nota": "Ref. BOE-A-2015-5163 (vigencia 2015-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Personal encargado de la supervisión del cumplimiento.",
+          "nota": "Ref. BOE-A-2015-5163 (vigencia 2015-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Procedimientos de tramitación de quejas y medidas correctivas.",
+          "nota": "Ref. BOE-A-2015-5163 (vigencia 2015-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Registros informáticos.",
+          "nota": "Ref. BOE-A-2015-5163 (vigencia 2015-05-10)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-4780": {
+      "idBoe": "BOE-A-2015-4780",
+      "titulo": "Real Decreto-ley 5/2015, de 30 de abril, de medidas urgentes en relación con la comercialización de los derechos de explotación de contenidos audiovisuales de las competiciones de fútbol profesional.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150430",
+      "fechaPublicacion": "20150501",
+      "fechaActualizacionBoe": "20251219T183753Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150502",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2015/04/30/5",
+      "indiceScript": "leyes/BOE-A-2015-4780/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 1,
+      "articulosConHistorial": 5,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Se añaden dos párrafos al apartado 1 por la disposición final 11 del Real Decreto-ley 26/2020, de 7 de julio. Ref. BOE-A-2020-7432#df-11",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. La titularidad de los derechos audiovisuales.",
+          "nota": "Se modifica el apartado 2 por el art. 3.1 del Real Decreto-ley 15/2021, de 13 de julio. Ref. BOE-A-2021-11677#a3",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Deber de colaboración en la producción y transporte de los contenidos audiovisuales.",
+          "nota": "Ref. BOE-A-2015-4780 (vigencia 2015-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Condiciones de comercialización conjunta de los derechos audiovisuales.",
+          "nota": "Se modifica la letra f) del apartado 4 por la disposición final 5.2 del Real Decreto-ley 15/2020, de 21 de abril. Ref. BOE-A-2020-4554#df-5",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Criterios de reparto de los ingresos entre los participantes en el Campeonato Nacional de Liga.",
+          "nota": "Ref. BOE-A-2015-4780 (vigencia 2015-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Obligaciones de las entidades participantes en el Campeonato Nacional de Liga.",
+          "nota": "Se modifica la letra c) del apartado 1 por el art. 3.2 del Real Decreto-ley 15/2021, de 13 de julio. Ref. BOE-A-2021-11677#a3",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Órgano de control de la gestión de los derechos audiovisuales de la Liga Nacional de Fútbol Profesional.",
+          "nota": "Ref. BOE-A-2015-4780 (vigencia 2015-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Especialidades en la comercialización y reparto de los derechos audiovisuales de la Copa de S.M. El Rey, de la Supercopa y del resto de competiciones de ámbito estatal que organice la Real Federación Española de Fútbol.",
+          "nota": "Se modifica el apartado 1 por el art. 3.3 del Real Decreto-ley 15/2021, de 13 de julio. Ref. BOE-A-2021-11677#a3",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Arbitraje del Consejo Superior de Deportes.",
+          "nota": "Ref. BOE-A-2015-4780 (vigencia 2015-05-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-4781": {
+      "idBoe": "BOE-A-2015-4781",
+      "titulo": "Real Decreto 339/2015, de 30 de abril, por el que se ordenan las enseñanzas de perfeccionamiento y de Altos Estudios de la Defensa Nacional.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150430",
+      "fechaPublicacion": "20150501",
+      "fechaActualizacionBoe": "20251219T183753Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150502",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2015/04/30/339",
+      "indiceScript": "leyes/BOE-A-2015-4781/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 22,
+      "totalBloques": 3,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 22,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2015-4781 (vigencia 2015-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación y competencial.",
+          "nota": "Ref. BOE-A-2015-4781 (vigencia 2015-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Gestión del conocimiento.",
+          "nota": "Ref. BOE-A-2015-4781 (vigencia 2015-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Definiciones.",
+          "nota": "Ref. BOE-A-2015-4781 (vigencia 2015-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Principios generales.",
+          "nota": "Ref. BOE-A-2015-4781 (vigencia 2015-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Carga de trabajo.",
+          "nota": "Ref. BOE-A-2015-4781 (vigencia 2015-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Reconocimiento de créditos o convalidaciones de módulos, materias y asignaturas.",
+          "nota": "Ref. BOE-A-2015-4781 (vigencia 2015-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Directrices generales para la elaboración de los currículos y materiales curriculares.",
+          "nota": "Ref. BOE-A-2015-4781 (vigencia 2015-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Selección de los alumnos.",
+          "nota": "Ref. BOE-A-2015-4781 (vigencia 2015-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Colaboración con instituciones y centros educativos.",
+          "nota": "Ref. BOE-A-2015-4781 (vigencia 2015-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Registro de centros, cursos y títulos.",
+          "nota": "Ref. BOE-A-2015-4781 (vigencia 2015-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Finalidad.",
+          "nota": "Ref. BOE-A-2015-4781 (vigencia 2015-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Estructura.",
+          "nota": "Ref. BOE-A-2015-4781 (vigencia 2015-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Cursos de especialización.",
+          "nota": "Se modifican los apartados 1, 3 y 5 por la disposición final 1 del Real Decreto 1053/2021, de 30 de noviembre. Ref. BOE-A-2021-19798#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Cursos de actualización para el ascenso.",
+          "nota": "Ref. BOE-A-2015-4781 (vigencia 2015-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Cursos informativos.",
+          "nota": "Ref. BOE-A-2015-4781 (vigencia 2015-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Seminarios, jornadas y ciclos de conferencias.",
+          "nota": "Ref. BOE-A-2015-4781 (vigencia 2015-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Finalidad.",
+          "nota": "Ref. BOE-A-2015-4781 (vigencia 2015-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Cursos de altos estudios de la defensa nacional.",
+          "nota": "Ref. BOE-A-2015-4781 (vigencia 2015-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Cursos militares considerados de altos estudios de la defensa nacional.",
+          "nota": "Ref. BOE-A-2015-4781 (vigencia 2015-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Curso de actualización para el desempeño de los cometidos de oficial general.",
+          "nota": "Ref. BOE-A-2015-4781 (vigencia 2015-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Curso para la obtención del diploma de estado mayor.",
+          "nota": "Ref. BOE-A-2015-4781 (vigencia 2015-05-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-4681": {
+      "idBoe": "BOE-A-2015-4681",
+      "titulo": "Real Decreto 317/2015, de 24 de abril, por el que se delimita la zona de promoción económica de la Comunidad Autónoma de La Rioja.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150424",
+      "fechaPublicacion": "20150429",
+      "fechaActualizacionBoe": "20251219T183751Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150430",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2015/04/24/317",
+      "indiceScript": "leyes/BOE-A-2015-4681/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 1,
+      "articulosConHistorial": 5,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito geográfico.",
+          "nota": "Se modifica por el art. único.1 del Real Decreto 624/2022, de 26 de julio. Ref. BOE-A-2022-12499",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Techo máximo de las ayudas.",
+          "nota": "Se modifica el apartado 1 por el art. único.2 del Real Decreto 624/2022, de 26 de julio. Ref. BOE-A-2022-12499",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Zonas prioritarias.",
+          "nota": "Ref. BOE-A-2015-4681 (vigencia 2015-04-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Objetivos.",
+          "nota": "Ref. BOE-A-2015-4681 (vigencia 2015-04-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Plazo de vigencia.",
+          "nota": "Se modifica el apartado 1 por el art. único.3 del Real Decreto 624/2022, de 26 de julio. Ref. BOE-A-2022-12499",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Clases de incentivos regionales.",
+          "nota": "Ref. BOE-A-2015-4681 (vigencia 2015-04-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Sectores económicos promocionables.",
+          "nota": "Ref. BOE-A-2015-4681 (vigencia 2015-04-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Tipos y dimensiones mínimas de los proyectos.",
+          "nota": "Se modifica el apartado 2 por el art. único.4 del Real Decreto 624/2022, de 26 de julio. Ref. BOE-A-2022-12499",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Requisitos de los proyectos.",
+          "nota": "Se modifica el apartado 2 por el art. único.5 del Real Decreto 624/2022, de 26 de julio. Ref. BOE-A-2022-12499",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Conceptos de inversión.",
+          "nota": "Ref. BOE-A-2015-4681 (vigencia 2015-04-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Criterios de valoración de los proyectos.",
+          "nota": "Ref. BOE-A-2015-4681 (vigencia 2015-04-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Administración y gestión de los incentivos regionales.",
+          "nota": "Ref. BOE-A-2015-4681 (vigencia 2015-04-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Informe sobre el grado de ejecución de los proyectos.",
+          "nota": "Ref. BOE-A-2015-4681 (vigencia 2015-04-30)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-4682": {
+      "idBoe": "BOE-A-2015-4682",
+      "titulo": "Real Decreto 318/2015, de 24 de abril, por el que se delimita la zona de promoción económica de la Comunidad Autónoma de las Illes Balears.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150424",
+      "fechaPublicacion": "20150429",
+      "fechaActualizacionBoe": "20251219T183751Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150430",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2015/04/24/318",
+      "indiceScript": "leyes/BOE-A-2015-4682/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 1,
+      "articulosConHistorial": 5,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito geográfico.",
+          "nota": "Se modifica por el art. único.1 del Real Decreto 621/2022, de 26 de julio. Ref. BOE-A-2022-12496",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Techo máximo de las ayudas.",
+          "nota": "Se modifica el apartado 1 por el art. único.2 del Real Decreto 621/2022, de 26 de julio. Ref. BOE-A-2022-12496",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Zonas prioritarias.",
+          "nota": "Ref. BOE-A-2015-4682 (vigencia 2015-04-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Objetivos.",
+          "nota": "Ref. BOE-A-2015-4682 (vigencia 2015-04-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Plazo de vigencia.",
+          "nota": "Se modifica el apartado 1 por el art. único.3 del Real Decreto 621/2022, de 26 de julio. Ref. BOE-A-2022-12496",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Clases de incentivos regionales.",
+          "nota": "Ref. BOE-A-2015-4682 (vigencia 2015-04-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Sectores económicos promocionables.",
+          "nota": "Ref. BOE-A-2015-4682 (vigencia 2015-04-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Tipos y dimensiones mínimas de los proyectos.",
+          "nota": "Se modifica el apartado 2 por el art. único.4 del Real Decreto 621/2022, de 26 de julio. Ref. BOE-A-2022-12496",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Requisitos de los proyectos.",
+          "nota": "Se modifica el apartado 2 por el art. único.5 del Real Decreto 621/2022, de 26 de julio. Ref. BOE-A-2022-12496",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Conceptos de inversión.",
+          "nota": "Ref. BOE-A-2015-4682 (vigencia 2015-04-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Criterios de valoración de los proyectos.",
+          "nota": "Ref. BOE-A-2015-4682 (vigencia 2015-04-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Administración y gestión de los incentivos regionales.",
+          "nota": "Ref. BOE-A-2015-4682 (vigencia 2015-04-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Informe sobre el grado de ejecución de los proyectos.",
+          "nota": "Ref. BOE-A-2015-4682 (vigencia 2015-04-30)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-3714": {
+      "idBoe": "BOE-A-2015-3714",
+      "titulo": "Real Decreto 193/2015, de 23 de marzo, por el que se aprueba el Reglamento del Registro de Organizaciones No Gubernamentales de Desarrollo.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150323",
+      "fechaPublicacion": "20150407",
+      "fechaActualizacionBoe": "20251219T183748Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150408",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2015/03/23/193",
+      "indiceScript": "leyes/BOE-A-2015-3714/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 17,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 17,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento",
+          "titulo": "Artículo único. Aprobación del Reglamento.",
+          "nota": "Ref. BOE-A-2015-3714 (vigencia 2015-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2015-3714 (vigencia 2015-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2015-3714 (vigencia 2015-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Adscripción.",
+          "nota": "Ref. BOE-A-2015-3714 (vigencia 2015-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ámbito subjetivo.",
+          "nota": "Ref. BOE-A-2015-3714 (vigencia 2015-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Contenido de las inscripciones.",
+          "nota": "Ref. BOE-A-2015-3714 (vigencia 2015-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Solicitud de inscripción.",
+          "nota": "Ref. BOE-A-2015-3714 (vigencia 2015-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Documentación que debe aportarse con la solicitud de primera inscripción.",
+          "nota": "Ref. BOE-A-2015-3714 (vigencia 2015-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Resolución del procedimiento de inscripción.",
+          "nota": "Téngase en cuenta que se amplía en seis meses el plazo máximo para dictar y notificar la resolución del procedimiento de inscripción en el Registro de organizaciones no gubernamentales para el desarrollo desde la entrada de la solicitud en el Registro general de la Agencia Española de Cooperación Internacional para el Desarrollo, según establece el apartado primero de la Resolución de 26 de marzo de 2021. Ref. BOE-A-2021-6306",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Sucesión de entidades inscritas en el Registro de ONGD.",
+          "nota": "Ref. BOE-A-2015-3714 (vigencia 2015-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Efectos de la inscripción.",
+          "nota": "Ref. BOE-A-2015-3714 (vigencia 2015-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Actualización de datos inscritos.",
+          "nota": "Ref. BOE-A-2015-3714 (vigencia 2015-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Modificación de los datos inscritos.",
+          "nota": "Ref. BOE-A-2015-3714 (vigencia 2015-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Cancelación de la inscripción.",
+          "nota": "Se modifica el apartado 1.b) por la disposición final 1.1 del Real Decreto 708/2024, de 23 de julio. Ref. BOE-A-2024-15202#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Publicidad del Registro de ONGD.",
+          "nota": "Ref. BOE-A-2015-3714 (vigencia 2015-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Relaciones de colaboración entre el Registro de ONGD y las comunidades autónomas.",
+          "nota": "Ref. BOE-A-2015-3714 (vigencia 2015-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Cumplimiento de las obligaciones de las entidades inscritas.",
+          "nota": "Se añade por la disposición final 1.2 del Real Decreto 708/2024, de 23 de julio. Ref. BOE-A-2024-15202#df",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-3717": {
+      "idBoe": "BOE-A-2015-3717",
+      "titulo": "Real Decreto 184/2015, de 13 de marzo, por el que se regula el catálogo homogéneo de equivalencias de las categorías profesionales del personal estatutario de los servicios de salud y el procedimiento de su actualización.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150313",
+      "fechaPublicacion": "20150407",
+      "fechaActualizacionBoe": "20251219T183748Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150408",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2015/03/13/184",
+      "indiceScript": "leyes/BOE-A-2015-3717/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2015-3717 (vigencia 2015-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2015-3717 (vigencia 2015-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2015-3717 (vigencia 2015-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Catálogo homogéneo de equivalencias.",
+          "nota": "Ref. BOE-A-2015-3717 (vigencia 2015-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Estructura del catálogo homogéneo de equivalencias.",
+          "nota": "Ref. BOE-A-2015-3717 (vigencia 2015-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Condiciones y criterios básicos de las convocatorias de los concursos de traslado.",
+          "nota": "Ref. BOE-A-2015-3717 (vigencia 2015-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Consulta previa a la creación, modificación o declaración de extinción de una categoría.",
+          "nota": "Ref. BOE-A-2015-3717 (vigencia 2015-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Procedimiento de actualización del catálogo homogéneo de equivalencias.",
+          "nota": "Ref. BOE-A-2015-3717 (vigencia 2015-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Efectos de la actualización del catálogo homogéneo.",
+          "nota": "Ref. BOE-A-2015-3717 (vigencia 2015-04-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Actualización del catálogo con ocasión de la convocatoria de un procedimiento de movilidad.",
+          "nota": "Ref. BOE-A-2015-3717 (vigencia 2015-04-08)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-4606": {
+      "idBoe": "BOE-A-2015-4606",
+      "titulo": "Ley 4/2015, de 27 de abril, del Estatuto de la víctima del delito.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150427",
+      "fechaPublicacion": "20150428",
+      "fechaActualizacionBoe": "20251219T183746Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20151028",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2015/04/27/4",
+      "indiceScript": "leyes/BOE-A-2015-4606/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 35,
+      "totalBloques": 5,
+      "articulosConHistorial": 8,
+      "modificadosUltimaPasada": 35,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito.",
+          "nota": "Ref. BOE-A-2015-4606 (vigencia 2015-10-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito subjetivo. Concepto general de víctima.",
+          "nota": "Ref. BOE-A-2015-4606 (vigencia 2015-10-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Derechos de las víctimas.",
+          "nota": "Se modifica el apartado 1, con efectos desde el 7 de octubre de 2022, por la disposición final 12.1 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-12",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Derecho a entender y ser entendida.",
+          "nota": "Ref. BOE-A-2015-4606 (vigencia 2015-10-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Derecho a la información desde el primer contacto con las autoridades competentes.",
+          "nota": "Se modifica el apartado 1, con efectos desde el 7 de octubre de 2022, por la disposición final 12.2 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-12",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Derechos de la víctima como denunciante.",
+          "nota": "Ref. BOE-A-2015-4606 (vigencia 2015-10-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Derecho a recibir información sobre la causa penal.",
+          "nota": "Se modifica el apartado 1, con efectos desde el 7 de octubre de 2022, por la disposición final 12.3 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-12",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Período de reflexión en garantía de los derechos de la víctima.",
+          "nota": "Ref. BOE-A-2015-4606 (vigencia 2015-10-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Derecho a la traducción e interpretación.",
+          "nota": "Ref. BOE-A-2015-4606 (vigencia 2015-10-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Derecho de acceso a los servicios de asistencia y apoyo.",
+          "nota": "Se modifica el párrafo tercero, con efectos desde el 7 de octubre de 2022, por la disposición final 12.4 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-12",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Participación activa en el proceso penal.",
+          "nota": "Ref. BOE-A-2015-4606 (vigencia 2015-10-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Comunicación y revisión del sobreseimiento de la investigación a instancia de la víctima.",
+          "nota": "Ref. BOE-A-2015-4606 (vigencia 2015-10-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Participación de la víctima en la ejecución.",
+          "nota": "Ref. BOE-A-2015-4606 (vigencia 2015-10-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Reembolso de gastos.",
+          "nota": "Ref. BOE-A-2015-4606 (vigencia 2015-10-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Servicios de justicia restaurativa.",
+          "nota": "Ref. BOE-A-2015-4606 (vigencia 2015-10-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Justicia gratuita.",
+          "nota": "Ref. BOE-A-2015-4606 (vigencia 2015-10-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Víctimas de delitos cometidos en otros Estados miembros de la Unión Europea.",
+          "nota": "Ref. BOE-A-2015-4606 (vigencia 2015-10-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Devolución de bienes.",
+          "nota": "Ref. BOE-A-2015-4606 (vigencia 2015-10-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Derecho de las víctimas a la protección.",
+          "nota": "Ref. BOE-A-2015-4606 (vigencia 2015-10-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Derecho a que se evite el contacto entre víctima e infractor.",
+          "nota": "Ref. BOE-A-2015-4606 (vigencia 2015-10-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Protección de la víctima durante la investigación penal.",
+          "nota": "Ref. BOE-A-2015-4606 (vigencia 2015-10-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Derecho a la protección de la intimidad.",
+          "nota": "Ref. BOE-A-2015-4606 (vigencia 2015-10-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Evaluación individual de las víctimas a fin de determinar sus necesidades especiales de protección.",
+          "nota": "Se modifican los apartados 2.a) y 4, con efectos desde el 7 de octubre de 2022, por la disposición final 12.5 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-12",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Competencia y procedimiento de evaluación.",
+          "nota": "Ref. BOE-A-2015-4606 (vigencia 2015-10-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Medidas de protección.",
+          "nota": "Se modifica el apartado 1.b) y d) con efectos desde el 7 de octubre de 2022, por la disposición final 12.6 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-12",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-4520": {
+      "idBoe": "BOE-A-2015-4520",
+      "titulo": "Real Decreto 319/2015, de 24 de abril, sobre declaraciones obligatorias a efectuar por primeros compradores y productores de leche y productos lácteos de vaca, oveja y cabra.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150424",
+      "fechaPublicacion": "20150425",
+      "fechaActualizacionBoe": "20251219T183745Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150426",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2015/04/24/319",
+      "indiceScript": "leyes/BOE-A-2015-4520/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 1,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2015-4520 (vigencia 2015-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Se modifica la letra b) por la disposición final 1.1 del Real Decreto 95/2019, de 1 de marzo. Ref. BOE-A-2019-2979#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Sistema unificado de información del sector lácteo.",
+          "nota": "Se modifica el apartado 2 y se añade el apartado 6 por el art. 1.1 del Real Decreto 24/2021, de 19 de enero. Ref. BOE-A-2021-794#ap",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Registro de primeros compradores.",
+          "nota": "Ref. BOE-A-2015-4520 (vigencia 2015-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Declaración de contratos.",
+          "nota": "Ref. BOE-A-2015-4520 (vigencia 2015-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Declaraciones obligatorias de entregas y ventas directas de leche.",
+          "nota": "Se modifica el apartado 8, con efectos de 1 de febrero de 2021, por el art. 1.2 del Real Decreto 24/2021, de 19 de enero. Ref. BOE-A-2021-794#ap",
+          "derogado": false
+        },
+        {
+          "slug": "art-6-bis",
+          "titulo": "Artículo 6 bis. Declaraciones obligatorias complementarias a efectuar por los primeros compradores de leche de vaca, oveja y cabra.",
+          "nota": "Se modifica el apartado 2 por el art. 2.1 del Real Decreto 374/2022, de 17 de mayo de 2022. Ref. BOE-A-2022-8119",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Plan de control.",
+          "nota": "Ref. BOE-A-2015-4520 (vigencia 2015-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2015-4520 (vigencia 2015-04-26)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-2715": {
+      "idBoe": "BOE-A-2015-2715",
+      "titulo": "Real Decreto 182/2015, de 13 de marzo, por el que se aprueba el Reglamento de procedimiento del régimen sancionador en materia de pesca marítima en aguas exteriores.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150313",
+      "fechaPublicacion": "20150314",
+      "fechaActualizacionBoe": "20251219T183737Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150315",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2015/03/13/182",
+      "indiceScript": "leyes/BOE-A-2015-2715/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 38,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 38,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento-de-procedimiento-de",
+          "titulo": "Artículo único. Aprobación del Reglamento de procedimiento del régimen sancionador en materia de pesca marítima en aguas exteriores.",
+          "nota": "Ref. BOE-A-2015-2715 (vigencia 2015-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2015-2715 (vigencia 2015-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2015-2715 (vigencia 2015-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Órganos competentes.",
+          "nota": "Ref. BOE-A-2015-2715 (vigencia 2015-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Transparencia del procedimiento.",
+          "nota": "Ref. BOE-A-2015-2715 (vigencia 2015-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Régimen, aplicación y eficacia de las sanciones en materia de pesca marítima.",
+          "nota": "Ref. BOE-A-2015-2715 (vigencia 2015-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Responsabilidad.",
+          "nota": "Ref. BOE-A-2015-2715 (vigencia 2015-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Responsabilidad solidaria.",
+          "nota": "Ref. BOE-A-2015-2715 (vigencia 2015-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Concurrencia de procedimientos y sanciones.",
+          "nota": "Ref. BOE-A-2015-2715 (vigencia 2015-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Comunicación de los indicios de infracción.",
+          "nota": "Ref. BOE-A-2015-2715 (vigencia 2015-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Prescripción y archivo de las actuaciones.",
+          "nota": "Ref. BOE-A-2015-2715 (vigencia 2015-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Vinculaciones con el orden jurisdiccional penal.",
+          "nota": "Ref. BOE-A-2015-2715 (vigencia 2015-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Infracciones administrativas.",
+          "nota": "Ref. BOE-A-2015-2715 (vigencia 2015-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Graduación de las sanciones pecuniarias.",
+          "nota": "Ref. BOE-A-2015-2715 (vigencia 2015-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Plazo de tramitación.",
+          "nota": "Ref. BOE-A-2015-2715 (vigencia 2015-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Ampliación y suspensión del plazo.",
+          "nota": "Ref. BOE-A-2015-2715 (vigencia 2015-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Actuaciones previas.",
+          "nota": "Ref. BOE-A-2015-2715 (vigencia 2015-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Medidas provisionales.",
+          "nota": "Ref. BOE-A-2015-2715 (vigencia 2015-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Del destino de los bienes y productos retenidos, incautados y decomisados.",
+          "nota": "Ref. BOE-A-2015-2715 (vigencia 2015-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Desarrollo de la subasta pública de los bienes y productos aprehendidos, incautados y decomisados.",
+          "nota": "Ref. BOE-A-2015-2715 (vigencia 2015-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19-bis",
+          "titulo": "Artículo 19 bis. Garantías financieras.",
+          "nota": "Se añade por la disposición final 2 del Real Decreto 502/2022, de 27 de junio. Ref. BOE-A-2022-10675#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Forma de iniciación.",
+          "nota": "Ref. BOE-A-2015-2715 (vigencia 2015-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Contenido del acuerdo de iniciación.",
+          "nota": "Ref. BOE-A-2015-2715 (vigencia 2015-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Colaboración y responsabilidad en la tramitación.",
+          "nota": "Ref. BOE-A-2015-2715 (vigencia 2015-03-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Actuaciones y alegaciones.",
+          "nota": "Ref. BOE-A-2015-2715 (vigencia 2015-03-15)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-2049": {
+      "idBoe": "BOE-A-2015-2049",
+      "titulo": "Real Decreto 81/2015, de 13 de febrero, por el que se establecen las bases reguladoras de las subvenciones estatales destinadas a las agrupaciones de defensa sanitaria ganaderas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150213",
+      "fechaPublicacion": "20150227",
+      "fechaActualizacionBoe": "20251219T183736Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150228",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2015/02/13/81",
+      "indiceScript": "leyes/BOE-A-2015-2049/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 14,
+      "totalBloques": 1,
+      "articulosConHistorial": 10,
+      "modificadosUltimaPasada": 14,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Se modifica el apartado 3 por el art. 1.11 del Real Decreto 780/2023, de 10 de octubre. Ref. BOE-A-2023-20995#ap",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Se modifica por el art. 1.11 del Real Decreto 780/2023, de 10 de octubre. Ref. BOE-A-2023-20995#ap",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Beneficiarios y requisitos.",
+          "nota": "Se modifica el apartado 1 y las letras b) y e) del apartado 2 por el art. 1.1 y 11 del Real Decreto 780/2023, de 10 de octubre. Ref. BOE-A-2023-20995#ap",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Actuaciones objeto de subvención.",
+          "nota": "Se modifican los apartados 1 y 3 por el art. 1.2 y 3 del Real Decreto 780/2023, de 10 de octubre. Ref. BOE-A-2023-20995#ap",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Presentación de solicitudes.",
+          "nota": "Se modifican los apartados 1 y 2 por el art. 1.4 y 5 del Real Decreto 780/2023, de 10 de octubre. Ref. BOE-A-2023-20995#ap",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Criterios objetivos de otorgamiento de la subvención.",
+          "nota": "Se añade el apartado 3 por el art. 1.6 del Real Decreto 780/2023, de 10 de octubre. Ref. BOE-A-2023-20995#ap",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Cuantía de las ayudas.",
+          "nota": "Ref. BOE-A-2015-2049 (vigencia 2015-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Convocatoria, instrucción, resolución y pago.",
+          "nota": "Se modifica el apartado 4 por el art. 1.7 del Real Decreto 780/2023, de 10 de octubre. Ref. BOE-A-2023-20995#ap",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Financiación y transferencias de fondos.",
+          "nota": "Se añade el apartado 3 por el art. 1.8 del Real Decreto 780/2023, de 10 de octubre. Ref. BOE-A-2023-20995#ap",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Deber de información.",
+          "nota": "Ref. BOE-A-2015-2049 (vigencia 2015-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Acumulación y compatibilidad de las ayudas.",
+          "nota": "Se modifica el primer párrafo del apartado 2 por el art. 1.9 del Real Decreto 780/2023, de 10 de octubre. Ref. BOE-A-2023-20995#ap",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Modificación de la resolución y reintegro.",
+          "nota": "Ref. BOE-A-2015-2049 (vigencia 2015-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Justificación del cumplimiento.",
+          "nota": "Ref. BOE-A-2015-2049 (vigencia 2015-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Condicionalidad.",
+          "nota": "Se modifica por el art. 1.11 del Real Decreto 780/2023, de 10 de octubre. Ref. BOE-A-2023-20995#ap",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-2050": {
+      "idBoe": "BOE-A-2015-2050",
+      "titulo": "Real Decreto 82/2015, de 13 de febrero, por el que se establecen las bases reguladoras para la concesión de las subvenciones para la repoblación de la explotación en caso de vaciado sanitario en el marco de los programas nacionales de lucha, control o erradicación de la tuberculosis bovina, brucelosis bovina, brucelosis ovina y caprina, lengua azul y encefalopatías espongiformes transmisibles.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150213",
+      "fechaPublicacion": "20150227",
+      "fechaActualizacionBoe": "20251219T183736Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150228",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2015/02/13/82",
+      "indiceScript": "leyes/BOE-A-2015-2050/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 15,
+      "totalBloques": 1,
+      "articulosConHistorial": 10,
+      "modificadosUltimaPasada": 15,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Se modifica el apartado 4 por el art. 2.1 y 7 del Real Decreto 780/2023, de 10 de octubre. Ref. BOE-A-2023-20995#as",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Se modifica el apartado 1 por el art. 2.7 del Real Decreto 780/2023, de 10 de octubre. Ref. BOE-A-2023-20995#as",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Beneficiarios.",
+          "nota": "Se modifica la letra g) por el art. 2.7 del Real Decreto 780/2023, de 10 de octubre. Ref. BOE-A-2023-20995#as",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Actividad subvencionable.",
+          "nota": "Se añade el apartado 3 por el art. 2.2 del Real Decreto 780/2023, de 10 de octubre. Ref. BOE-A-2023-20995#as",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Presentación de solicitudes.",
+          "nota": "Se modifica la letra d) y se añade la j) al apartado 2 por el art. 2.3 del Real Decreto 780/2023, de 10 de octubre. Ref. BOE-A-2023-20995#as",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Cuantía de las ayudas.",
+          "nota": "Se modifica el apartado 1 por el art. 2.2 del Real Decreto 904/2017, de 13 de octubre. Ref. BOE-A-2017-11754",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Procedimiento y criterios objetivos de concesión de las ayudas.",
+          "nota": "Ref. BOE-A-2015-2050 (vigencia 2015-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Convocatoria, instrucción, resolución y pago.",
+          "nota": "Se modifica el apartado 4 por el art. 2.4 del Real Decreto 780/2023, de 10 de octubre. Ref. BOE-A-2023-20995#as",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Distribución territorial de las ayudas.",
+          "nota": "Se añade el apartado 4 por el art. 2.5 del Real Decreto 780/2023, de 10 de octubre. Ref. BOE-A-2023-20995#as",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Acumulación de las ayudas.",
+          "nota": "Se modifica por el art. 2.6 del Real Decreto 780/2023, de 10 de octubre. Ref. BOE-A-2023-20995#as",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Deber de información.",
+          "nota": "Ref. BOE-A-2015-2050 (vigencia 2015-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Justificación del cumplimiento.",
+          "nota": "Ref. BOE-A-2015-2050 (vigencia 2015-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Compatibilidad de las ayudas y modificación de la resolución.",
+          "nota": "Ref. BOE-A-2015-2050 (vigencia 2015-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Incumplimiento y reintegro.",
+          "nota": "Ref. BOE-A-2015-2050 (vigencia 2015-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Condicionalidad.",
+          "nota": "Se modifica por el art. 2.7 del Real Decreto 780/2023, de 10 de octubre. Ref. BOE-A-2023-20995#as",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-1762": {
+      "idBoe": "BOE-A-2015-1762",
+      "titulo": "Real Decreto 110/2015, de 20 de febrero, sobre residuos de aparatos eléctricos y electrónicos.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150220",
+      "fechaPublicacion": "20150221",
+      "fechaActualizacionBoe": "20251219T183734Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150222",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2015/02/20/110",
+      "indiceScript": "leyes/BOE-A-2015-1762/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 60,
+      "totalBloques": 11,
+      "articulosConHistorial": 24,
+      "modificadosUltimaPasada": 60,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y finalidad.",
+          "nota": "Ref. BOE-A-2015-1762 (vigencia 2015-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Se modifica el apartado 1 por el art. 2.1 del Real Decreto 27/2021, de 19 de enero. Ref. BOE-A-2021-796",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Se modifican las letras a) y j) por el art. 2.2 del Real Decreto 27/2021, de 19 de enero. Ref. BOE-A-2021-796",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Responsabilidad en la producción y gestión de RAEE.",
+          "nota": "Ref. BOE-A-2015-1762 (vigencia 2015-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Coordinación en materia de RAEE.",
+          "nota": "Ref. BOE-A-2015-1762 (vigencia 2015-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5-bis",
+          "titulo": "Artículo 5 bis. Incentivos para la aplicación de la jerarquía de residuos.",
+          "nota": "Se añade por el art. 2.3 del Real Decreto 27/2021, de 19 de enero. Ref. BOE-A-2021-796",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Diseño y reutilización del producto.",
+          "nota": "Se modifican los apartados 3 y 4 por el art. 2.4 del Real Decreto 27/2021, de 19 de enero. Ref. BOE-A-2021-796",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Obligaciones de marcado de los AEE y de información.",
+          "nota": "Ref. BOE-A-2015-1762 (vigencia 2015-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Registro Integrado Industrial.",
+          "nota": "Se modifican los apartados 7.c) y 8 por el art. 2.5 del Real Decreto 27/2021, de 19 de enero. Ref. BOE-A-2021-796",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Información sobre el número de identificación del Registro Integrado Industrial.",
+          "nota": "Ref. BOE-A-2015-1762 (vigencia 2015-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Información para los centros de preparación para la reutilización y las instalaciones de tratamiento.",
+          "nota": "Ref. BOE-A-2015-1762 (vigencia 2015-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Obligaciones de los distribuidores en la comercialización de AEE.",
+          "nota": "Ref. BOE-A-2015-1762 (vigencia 2015-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Prevención de RAEE.",
+          "nota": "Ref. BOE-A-2015-1762 (vigencia 2015-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Entrega del AEE usado para la reutilización.",
+          "nota": "Ref. BOE-A-2015-1762 (vigencia 2015-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Información sobre reutilización de AEE.",
+          "nota": "Ref. BOE-A-2015-1762 (vigencia 2015-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Recogida separada de RAEE.",
+          "nota": "Ref. BOE-A-2015-1762 (vigencia 2015-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Fomento de la recogida separada de RAEE.",
+          "nota": "Ref. BOE-A-2015-1762 (vigencia 2015-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Condiciones de recogida y transporte de RAEE.",
+          "nota": "Se modifica por el art. 2.6 del Real Decreto 27/2021, de 19 de enero. Ref. BOE-A-2021-796",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Requisitos comunes aplicables a la recogida de RAEE.",
+          "nota": "Se modifica el apartado 2 por el art. 2.7 del Real Decreto 27/2021, de 19 de enero. Ref. BOE-A-2021-796",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Recogida separada de RAEE de las Entidades Locales.",
+          "nota": "Se modifica el apartado 1 por el art. 2.8 del Real Decreto 27/2021, de 19 de enero. Ref. BOE-A-2021-796",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Requisitos y funcionamiento de las instalaciones de recogida de las Entidades Locales.",
+          "nota": "Se modifica el apartado 2 por el art. 2.9 del Real Decreto 27/2021, de 19 de enero. Ref. BOE-A-2021-796",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Gestión de los RAEE recogidos en las instalaciones de las Entidades Locales.",
+          "nota": "Ref. BOE-A-2015-1762 (vigencia 2015-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Recogida de RAEE domésticos por los distribuidores de AEE.",
+          "nota": "Ref. BOE-A-2015-1762 (vigencia 2015-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Información sobre la recogida y transporte de RAEE por los distribuidores.",
+          "nota": "Se modifica el apartado 1 y se añade el 5 por el art. 2.10 del Real Decreto 27/2021, de 19 de enero. Ref. BOE-A-2021-796",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Gestión de los RAEE recogidos por los distribuidores.",
+          "nota": "Ref. BOE-A-2015-1762 (vigencia 2015-02-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-1320": {
+      "idBoe": "BOE-A-2015-1320",
+      "titulo": "Real Decreto 44/2015, de 2 de febrero, por el que se regulan las especificaciones y condiciones para el empleo del Documento Único Electrónico (DUE) para la puesta en marcha de sociedades cooperativas, sociedades civiles, comunidades de bienes, sociedades limitadas laborales y emprendedores de responsabilidad limitada mediante el sistema de tramitación telemática.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150202",
+      "fechaPublicacion": "20150211",
+      "fechaActualizacionBoe": "20251219T183733Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150511",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2015/02/02/44",
+      "indiceScript": "leyes/BOE-A-2015-1320/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 4,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación de la disposición.",
+          "nota": "Ref. BOE-A-2015-1320 (vigencia 2015-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Puntos de Atención al Emprendedor.",
+          "nota": "Ref. BOE-A-2015-1320 (vigencia 2015-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Naturaleza y contenido del DUE.",
+          "nota": "Ref. BOE-A-2015-1320 (vigencia 2015-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Trámites que la cooperativa, la sociedad civil o la comunidad de bienes pueden realizar con el Documento Único Electrónico.",
+          "nota": "Ref. BOE-A-2015-1320 (vigencia 2015-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Tramitación del Documento Único Electrónico.",
+          "nota": "Téngase en cuenta que esta última modificación de la letra i) establecida por la disposición final 1.1 del Real Decreto 867/2015, de 2 de octubre. Ref. BOE-A-2015-11122. entra en vigor el 16 de abril de 2016, según determina su disposición final 5.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Comunicación de modificaciones por las Administraciones Públicas.",
+          "nota": "Ref. BOE-A-2015-1320 (vigencia 2015-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Protección de datos personales.",
+          "nota": "Ref. BOE-A-2015-1320 (vigencia 2015-05-11)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-246": {
+      "idBoe": "BOE-A-2015-246",
+      "titulo": "Real Decreto 1082/2014, de 19 de diciembre, por el que se establecen especialidades para la aplicación de las normas sobre tiempos de conducción y descanso en el transporte por carretera desarrollado en islas cuya superficie no supere los 2.300 kilómetros cuadrados.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20141219",
+      "fechaPublicacion": "20150112",
+      "fechaActualizacionBoe": "20251219T183730Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150113",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2014/12/19/1082",
+      "indiceScript": "leyes/BOE-A-2015-246/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2015-246 (vigencia 2015-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Especialidades.",
+          "nota": "Ref. BOE-A-2015-246 (vigencia 2015-01-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-3442": {
+      "idBoe": "BOE-A-2015-3442",
+      "titulo": "Ley Orgánica 4/2015, de 30 de marzo, de protección de la seguridad ciudadana.",
+      "rango": "Ley Orgánica",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150330",
+      "fechaPublicacion": "20150331",
+      "fechaActualizacionBoe": "20251219T183729Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150701",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/lo/2015/03/30/4",
+      "indiceScript": "leyes/BOE-A-2015-3442/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 54,
+      "totalBloques": 5,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 54,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Fines.",
+          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios rectores de la acción de los poderes públicos en relación con la seguridad ciudadana.",
+          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Autoridades y órganos competentes.",
+          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Cooperación interadministrativa.",
+          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Deber de colaboración.",
+          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Acreditación de la identidad de los ciudadanos españoles.",
+          "nota": "Se modifica el apartado 1 por el art. 1 del Real Decreto-ley 14/2019, de 31 de octubre. Ref. BOE-A-2019-15790#a1",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Obligaciones y derechos del titular del Documento Nacional de Identidad.",
+          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Competencias sobre el Documento Nacional de Identidad.",
+          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Pasaporte de ciudadanos españoles.",
+          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Competencias sobre el pasaporte.",
+          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Acreditación de la identidad de ciudadanos extranjeros.",
+          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Órdenes y prohibiciones.",
+          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Entrada y registro en domicilio y edificios de organismos oficiales.",
+          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Identificación de personas.",
+          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Restricción del tránsito y controles en las vías públicas.",
+          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Comprobaciones y registros en lugares públicos.",
+          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Disposiciones comunes a las diligencias de identificación, registro y comprobación.",
+          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Registros corporales externos.",
+          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Medidas de seguridad extraordinarias.",
+          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Uso de videocámaras.",
+          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Reuniones y manifestaciones.",
+          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Colaboración entre las Fuerzas y Cuerpos de Seguridad.",
+          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Obligaciones de registro documental.",
+          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-3182": {
+      "idBoe": "BOE-A-2015-3182",
+      "titulo": "Real Decreto 198/2015, de 23 de marzo, por el que se desarrolla el artículo 112 bis del texto refundido de la Ley de Aguas y se regula el canon por utilización de las aguas continentales para la producción de energía eléctrica en las demarcaciones intercomunitarias.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150323",
+      "fechaPublicacion": "20150325",
+      "fechaActualizacionBoe": "20251219T183728Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150326",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2015/03/23/198",
+      "indiceScript": "leyes/BOE-A-2015-3182/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 14,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 14,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Canon por utilización de las aguas continentales para la producción de energía eléctrica y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2015-3182 (vigencia 2015-03-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Contribuyentes.",
+          "nota": "Ref. BOE-A-2015-3182 (vigencia 2015-03-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Base imponible.",
+          "nota": "Ref. BOE-A-2015-3182 (vigencia 2015-03-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Potencia de las instalaciones hidroeléctricas.",
+          "nota": "Ref. BOE-A-2015-3182 (vigencia 2015-03-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Obligaciones de información.",
+          "nota": "Ref. BOE-A-2015-3182 (vigencia 2015-03-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Desagregación de la base imponible en las instalaciones de bombeo mixto.",
+          "nota": "Ref. BOE-A-2015-3182 (vigencia 2015-03-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Tipo de gravamen.",
+          "nota": "Ref. BOE-A-2015-3182 (vigencia 2015-03-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Cálculo del Canon.",
+          "nota": "Se establece la vigencia de este artículo con el porcentaje del 25,5 por ciento, según determina la disposición derogatoria segunda de la Ley 7/2022, de 8 de abril. Ref. BOE-A-2022-5809#dd-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Devengo.",
+          "nota": "Ref. BOE-A-2015-3182 (vigencia 2015-03-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Liquidación y pago.",
+          "nota": "Ref. BOE-A-2015-3182 (vigencia 2015-03-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Revisión.",
+          "nota": "Ref. BOE-A-2015-3182 (vigencia 2015-03-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Ingreso del canon recaudado.",
+          "nota": "Ref. BOE-A-2015-3182 (vigencia 2015-03-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Garantía de protección del dominio público.",
+          "nota": "Ref. BOE-A-2015-3182 (vigencia 2015-03-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Protección y mejora del dominio público hidráulico.",
+          "nota": "Ref. BOE-A-2015-3182 (vigencia 2015-03-26)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-3031": {
+      "idBoe": "BOE-A-2015-3031",
+      "titulo": "Real Decreto-ley 4/2015, de 22 de marzo, para la reforma urgente del Sistema de Formación Profesional para el Empleo en el ámbito laboral.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150322",
+      "fechaPublicacion": "20150323",
+      "fechaActualizacionBoe": "20251219T183727Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150324",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2015/03/22/4",
+      "indiceScript": "leyes/BOE-A-2015-3031/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 28,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 28,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2015-3031 (vigencia 2015-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Fines del sistema.",
+          "nota": "Ref. BOE-A-2015-3031 (vigencia 2015-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios del sistema.",
+          "nota": "Ref. BOE-A-2015-3031 (vigencia 2015-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Modificación de la Ley 56/2003, de 16 de diciembre, de Empleo.",
+          "nota": "Ref. BOE-A-2015-3031 (vigencia 2015-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Prospección y detección de necesidades formativas.",
+          "nota": "Ref. BOE-A-2015-3031 (vigencia 2015-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Escenario plurianual.",
+          "nota": "Ref. BOE-A-2015-3031 (vigencia 2015-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Financiación.",
+          "nota": "Ref. BOE-A-2015-3031 (vigencia 2015-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Módulos económicos.",
+          "nota": "Ref. BOE-A-2015-3031 (vigencia 2015-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Iniciativas de formación profesional para el empleo.",
+          "nota": "Ref. BOE-A-2015-3031 (vigencia 2015-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Formación programada por las empresas.",
+          "nota": "Ref. BOE-A-2015-3031 (vigencia 2015-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Oferta formativa para trabajadores ocupados.",
+          "nota": "Ref. BOE-A-2015-3031 (vigencia 2015-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Oferta formativa para trabajadores desempleados.",
+          "nota": "Ref. BOE-A-2015-3031 (vigencia 2015-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Organización de la formación programada por las empresas para sus trabajadores.",
+          "nota": "Ref. BOE-A-2015-3031 (vigencia 2015-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Programación y gestión de las ofertas formativas.",
+          "nota": "Ref. BOE-A-2015-3031 (vigencia 2015-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Impartición de la formación.",
+          "nota": "Ref. BOE-A-2015-3031 (vigencia 2015-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Acreditación y registro de las entidades de formación.",
+          "nota": "Ref. BOE-A-2015-3031 (vigencia 2015-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Obligaciones de las entidades de formación.",
+          "nota": "Ref. BOE-A-2015-3031 (vigencia 2015-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Seguimiento y control.",
+          "nota": "Ref. BOE-A-2015-3031 (vigencia 2015-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Refuerzo del control y la capacidad sancionadora.",
+          "nota": "Ref. BOE-A-2015-3031 (vigencia 2015-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Infracciones y sanciones.",
+          "nota": "Ref. BOE-A-2015-3031 (vigencia 2015-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Modificación del texto refundido de la Ley sobre Infracciones y Sanciones en el Orden Social, aprobado por el Real Decreto Legislativo 5/2000, de 4 de agosto.",
+          "nota": "Redactados los apartados 2 y 14 conforme a la corrección de errores publicada en BOE núm. 91, de 16 de abril de 2015. Ref. BOE-A-2015-4092.",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Sistema integrado de información.",
+          "nota": "Ref. BOE-A-2015-3031 (vigencia 2015-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Evaluación de la formación: Impacto y eficiencia.",
+          "nota": "Ref. BOE-A-2015-3031 (vigencia 2015-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Calidad de la formación.",
+          "nota": "Ref. BOE-A-2015-3031 (vigencia 2015-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Órgano de participación de las Administraciones Públicas y los Interlocutores Sociales.",
+          "nota": "Ref. BOE-A-2015-3031 (vigencia 2015-03-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-2671": {
+      "idBoe": "BOE-A-2015-2671",
+      "titulo": "Real Decreto 127/2015, de 27 de febrero, por el que se integran los centros de ventanilla única empresarial y la ventanilla única de la Directiva de Servicios en los Puntos de Atención al Emprendedor.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150227",
+      "fechaPublicacion": "20150313",
+      "fechaActualizacionBoe": "20251219T183726Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150314",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2015/02/27/127",
+      "indiceScript": "leyes/BOE-A-2015-2671/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2015-2671 (vigencia 2015-03-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2015-2671 (vigencia 2015-03-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Organización.",
+          "nota": "Ref. BOE-A-2015-2671 (vigencia 2015-03-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Servicios.",
+          "nota": "Ref. BOE-A-2015-2671 (vigencia 2015-03-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Integración de ventanillas únicas presenciales.",
+          "nota": "Ref. BOE-A-2015-2671 (vigencia 2015-03-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Integración de ventanillas electrónicas.",
+          "nota": "Ref. BOE-A-2015-2671 (vigencia 2015-03-14)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-2494": {
+      "idBoe": "BOE-A-2015-2494",
+      "titulo": "Real Decreto 140/2015, de 6 de marzo, sobre demarcación notarial.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150306",
+      "fechaPublicacion": "20150309",
+      "fechaActualizacionBoe": "20251219T183724Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150310",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2015/03/06/140",
+      "indiceScript": "leyes/BOE-A-2015-2494/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Revisión de la demarcación notarial.",
+          "nota": "Ref. BOE-A-2015-2494 (vigencia 2015-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Criterios generales.",
+          "nota": "Ref. BOE-A-2015-2494 (vigencia 2015-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Criterios específicos.",
+          "nota": "Ref. BOE-A-2015-2494 (vigencia 2015-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Número y categoría de Notarías.",
+          "nota": "Redactado conforme a la corrección de errores publicada en BOE núm. 75, de 28 de marzo de 2015. Ref. BOE-A-2015-3323.",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Amortización de Notarías.",
+          "nota": "Ref. BOE-A-2015-2494 (vigencia 2015-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Creación de nueva plaza.",
+          "nota": "Ref. BOE-A-2015-2494 (vigencia 2015-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Instalación de despachos.",
+          "nota": "Ref. BOE-A-2015-2494 (vigencia 2015-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Fecha de efecto de la amortización de Notarías.",
+          "nota": "Ref. BOE-A-2015-2494 (vigencia 2015-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Movilidad funcional.",
+          "nota": "Ref. BOE-A-2015-2494 (vigencia 2015-03-10)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-2109": {
+      "idBoe": "BOE-A-2015-2109",
+      "titulo": "Real Decreto-ley 1/2015, de 27 de febrero, de mecanismo de segunda oportunidad, reducción de carga financiera y otras medidas de orden social.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150227",
+      "fechaPublicacion": "20150228",
+      "fechaActualizacionBoe": "20251219T183723Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150301",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2015/02/27/1",
+      "indiceScript": "leyes/BOE-A-2015-2109/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 2,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Modificación de la Ley 22/2003, de 9 de julio, Concursal.",
+          "nota": "Téngase en cuenta que esta disposición se deroga, con efectos de 1 de septiembre de 2020, por la disposición derogatoria única.2.v) del Real Decreto Legislativo 1/2020, de 5 de mayo. Ref. BOE-A-2020-4859#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modificación del Real Decreto-ley 6/2012, de 9 de marzo, de medidas urgentes de protección de deudores hipotecarios sin recursos.",
+          "nota": "Ref. BOE-A-2015-2109 (vigencia 2015-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modificación de la Ley 1/2013, de 14 de mayo, de medidas para reforzar la protección a los deudores hipotecarios, reestructuración de deuda y alquiler social.",
+          "nota": "Ref. BOE-A-2015-2109 (vigencia 2015-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Modificación de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas y de modificación parcial de las leyes de los Impuestos sobre Sociedades, sobre la Renta de no Residentes y sobre el Patrimonio.",
+          "nota": "Ref. BOE-A-2015-2109 (vigencia 2015-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Modificación de la Ley 7/2007, de 12 de abril, del Estatuto Básico del Empleado Público.",
+          "nota": "Ref. BOE-A-2015-2109 (vigencia 2015-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Modificación del Real Decreto-ley 20/2012, de 13 de julio, de medidas para garantizar la estabilidad presupuestaria y de fomento de la competitividad.",
+          "nota": "Ref. BOE-A-2015-2109 (vigencia 2015-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Modificación de la Ley 27/2014, de 27 de noviembre, del Impuesto sobre Sociedades.",
+          "nota": "Ref. BOE-A-2015-2109 (vigencia 2015-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Mínimo exento de cotización a la Seguridad Social para favorecer la creación de empleo indefinido.",
+          "nota": "Ref. BOE-A-2015-2109 (vigencia 2015-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Modificación de la Ley 20/2007, de 11 de julio, del Estatuto del Trabajo Autónomo.",
+          "nota": "Ref. BOE-A-2015-2109 (vigencia 2015-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Reducción del número mínimo de jornadas reales cotizadas necesarias para acceder al subsidio por desempleo o a la renta agraria en favor de los trabajadores eventuales agrarios de las Comunidades Autónomas de Andalucía y Extremadura, afectados por el descenso de producción del olivar como consecuencia de la sequía.",
+          "nota": "Ref. BOE-A-2015-2109 (vigencia 2015-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Modificación de La Ley 10/2012, de 20 de noviembre, por la que se regulan determinadas tasas en el ámbito de la Administración de Justicia y del Instituto Nacional de Toxicología y Ciencias Forenses.",
+          "nota": "Ref. BOE-A-2015-2109 (vigencia 2015-03-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false
+    },
+    "BOE-A-2015-2115": {
+      "idBoe": "BOE-A-2015-2115",
+      "titulo": "Real Decreto 122/2015, de 27 de febrero, por el que se aprueba el estatuto de la entidad de derecho público Trabajo Penitenciario y Formación para el Empleo.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20150227",
+      "fechaPublicacion": "20150228",
+      "fechaActualizacionBoe": "20251219T183723Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150301",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2015/02/27/122",
+      "indiceScript": "leyes/BOE-A-2015-2115/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 19,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 19,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-estatuto",
+          "titulo": "Artículo único. Aprobación del Estatuto.",
+          "nota": "Ref. BOE-A-2015-2115 (vigencia 2015-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza y régimen jurídico.",
+          "nota": "Ref. BOE-A-2015-2115 (vigencia 2015-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Objeto.",
+          "nota": "Ref. BOE-A-2015-2115 (vigencia 2015-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones.",
+          "nota": "Ref. BOE-A-2015-2115 (vigencia 2015-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Normativa aplicable al trabajo penitenciario.",
+          "nota": "Ref. BOE-A-2015-2115 (vigencia 2015-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Órganos de dirección y firmeza de sus actos.",
+          "nota": "Ref. BOE-A-2015-2115 (vigencia 2015-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. El Presidente.",
+          "nota": "Ref. BOE-A-2015-2115 (vigencia 2015-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. El Consejo de Administración.",
+          "nota": "Ref. BOE-A-2015-2115 (vigencia 2015-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Atribuciones del Consejo de Administración.",
+          "nota": "Ref. BOE-A-2015-2115 (vigencia 2015-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. El Director-Gerente.",
+          "nota": "Ref. BOE-A-2015-2115 (vigencia 2015-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Estructura orgánica.",
+          "nota": "Ref. BOE-A-2015-2115 (vigencia 2015-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Recursos económicos.",
+          "nota": "Ref. BOE-A-2015-2115 (vigencia 2015-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Régimen patrimonial.",
+          "nota": "Ref. BOE-A-2015-2115 (vigencia 2015-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Régimen presupuestario.",
+          "nota": "Ref. BOE-A-2015-2115 (vigencia 2015-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Contabilidad.",
+          "nota": "Ref. BOE-A-2015-2115 (vigencia 2015-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Control económico-financiero.",
+          "nota": "Ref. BOE-A-2015-2115 (vigencia 2015-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Régimen de contratación.",
+          "nota": "Ref. BOE-A-2015-2115 (vigencia 2015-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Régimen de personal.",
+          "nota": "Ref. BOE-A-2015-2115 (vigencia 2015-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Asistencia jurídica.",
+          "nota": "Ref. BOE-A-2015-2115 (vigencia 2015-03-01)",
           "derogado": false
         }
       ],

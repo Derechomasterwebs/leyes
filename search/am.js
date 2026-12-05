@@ -7485,6 +7485,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-6",
       "Artículo 6. Características y cuantía de la subvención."
+    ],
+    [
+      "BOE-A-2015-8168",
+      "title2",
+      "art-18",
+      "Artículo 18. De la colaboración con los funcionarios de"
     ]
   ],
   "ampliara": [
@@ -8027,6 +8033,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-40",
       "Artículo 40. Sistema de formación profesional para el e"
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 56/2003, de 16 de di"
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title4",
+      "art-18",
+      "Artículo 18. Seguimiento y control."
     ]
   ],
   "ambientales": [
@@ -10541,6 +10559,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title8",
+      "art-74",
+      "Artículo 74. Imposibilidad de ejecución de sentencia di"
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "ampliar": [
@@ -15063,6 +15093,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2015-8168",
+      "title2",
+      "art-21",
+      "Artículo 21. Modalidades y documentación de la actuació"
     ]
   ],
   "amortizacion": [
@@ -16081,6 +16117,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-24",
       "Artículo 24. Previsión de vacantes."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-36",
+      "Artículo 36. Importe de la recapitalización."
     ]
   ],
   "ampliado": [
@@ -16563,6 +16605,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title41",
       "art-24-6",
       "Artículo 24. Cálculo de las distancias de seguridad."
+    ],
+    [
+      "BOE-A-2015-7731",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-37-2007-de-16-de-novie",
+      "Artículo único. Modificación de la Ley 37/2007, de 16 d"
     ]
   ],
   "amortizar": [
@@ -16733,6 +16781,42 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
       "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title5",
+      "art-33",
+      "Artículo 33. Instrumentos convertibles en acciones ordi"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-38",
+      "Artículo 38. Amortización y conversión de instrumentos "
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-43",
+      "Artículo 43. Pasivos susceptibles de exclusión de la re"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-46",
+      "Artículo 46. Reconocimiento contractual de la recapital"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-47",
+      "Artículo 47. Tratamiento de los accionistas."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-68",
+      "Artículo 68. Medidas de urgencia."
     ]
   ],
   "ambulancia": [
@@ -17411,6 +17495,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-62",
       "Artículo 62. Reducción de las rentas procedentes de det"
+    ],
+    [
+      "BOE-A-2015-4681",
+      "title1",
+      "art-8",
+      "Artículo 8. Tipos y dimensiones mínimas de los proyecto"
+    ],
+    [
+      "BOE-A-2015-4682",
+      "title1",
+      "art-8",
+      "Artículo 8. Tipos y dimensiones mínimas de los proyecto"
     ]
   ],
   "ampliada": [
@@ -18669,6 +18765,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "articulo-sexto-modificacion-de-la-ley-45-1999-de-29-de-novie",
       "Artículo sexto. Modificación de la Ley 45/1999, de 29 d"
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title3",
+      "art-16-bis",
+      "Artículo 16 bis. Facultad de prohibir determinadas dist"
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title5",
+      "art-31",
+      "Artículo 31. Normas concursales."
     ]
   ],
   "amparandose": [
@@ -19417,6 +19531,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title3",
+      "art-14",
+      "Artículo 14. Programación y gestión de las ofertas form"
     ]
   ],
   "amplie": [
@@ -19667,6 +19787,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
       "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-39",
+      "Artículo 39. Reglas sobre la amortización o conversión "
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-48",
+      "Artículo 48. Secuencia y reglas especiales de la recapi"
     ]
   ],
   "amortizados": [
@@ -19765,6 +19897,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
       "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-36",
+      "Artículo 36. Importe de la recapitalización."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-38",
+      "Artículo 38. Amortización y conversión de instrumentos "
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-47",
+      "Artículo 47. Tratamiento de los accionistas."
     ]
   ],
   "amueblados": [
@@ -20377,6 +20527,36 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-29",
       "Artículo 29. Solicitud de la revisión del certificado d"
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title3",
+      "art-18",
+      "Artículo 18. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title4",
+      "art-28",
+      "Artículo 28. El Consejo General."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title3",
+      "art-20",
+      "Artículo 20. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title4",
+      "art-28",
+      "Artículo 28. El Consejo General."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title5",
+      "art-30",
+      "Artículo 30. Régimen de supervisión de las sociedades d"
     ]
   ],
   "amparara": [
@@ -20633,6 +20813,36 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
       "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-37",
+      "Artículo 37. Efectos de la amortización y conversión de"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-39",
+      "Artículo 39. Reglas sobre la amortización o conversión "
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-47",
+      "Artículo 47. Tratamiento de los accionistas."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-50",
+      "Artículo 50. Condiciones para la contribución del Fondo"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-53",
+      "Artículo 53. Mecanismos de financiación y dotación pres"
     ]
   ],
   "ampliatorio": [
@@ -20763,6 +20973,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "ampararan": [
@@ -21851,6 +22067,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title8",
       "art-115",
       "Artículo 115. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title5",
+      "art-37",
+      "Artículo 37. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title5",
+      "art-49",
+      "Artículo 49. Medidas de carácter provisional."
     ]
   ],
   "amenazada": [
@@ -22635,6 +22863,54 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-40",
       "Artículo 40. Sanciones."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title5",
+      "art-62",
+      "Artículo 62. Sanciones."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title5",
+      "art-64",
+      "Artículo 64. Sanciones."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title9",
+      "art-83",
+      "Artículo 83. Sanciones por la comisión de infracciones "
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title9",
+      "art-84",
+      "Artículo 84. Sanciones por la comisión de infracciones "
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title9",
+      "art-85",
+      "Artículo 85. Sanciones por la comisión de infracciones "
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title9",
+      "art-86",
+      "Artículo 86. Sanciones a los que ejerzan cargos de admi"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title9",
+      "art-87",
+      "Artículo 87. Sanciones a los que ejerzan cargos de admi"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title9",
+      "art-88",
+      "Artículo 88. Sanciones a los que ejerzan cargos de admi"
     ]
   ],
   "amparada": [
@@ -23185,6 +23461,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-16",
       "Artículo 16. Separación y exclusión de socios."
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-8",
+      "Artículo 8. Fecha de efecto de la amortización de Notar"
     ]
   ],
   "amparadas": [
@@ -24537,6 +24819,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-20",
       "Artículo 20. Justificación de las subvenciones."
+    ],
+    [
+      "BOE-A-2015-4681",
+      "title1",
+      "art-10",
+      "Artículo 10. Conceptos de inversión."
+    ],
+    [
+      "BOE-A-2015-4682",
+      "title1",
+      "art-10",
+      "Artículo 10. Conceptos de inversión."
     ]
   ],
   "aminoradas": [
@@ -24589,6 +24883,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-5",
       "Artículo 5. El Pleno."
+    ],
+    [
+      "BOE-A-2015-6104",
+      "title5",
+      "art-30",
+      "Artículo 30. Ingresos de la Academia."
     ]
   ],
   "amiotrofica": [
@@ -25701,6 +26001,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
       "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-37",
+      "Artículo 37. Efectos de la amortización y conversión de"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-38",
+      "Artículo 38. Amortización y conversión de instrumentos "
     ]
   ],
   "amnistia": [
@@ -27475,6 +27787,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-1514-2007-de-",
       "Artículo primero. Modificación del Real Decreto 1514/20"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-39",
+      "Artículo 39. Reglas sobre la amortización o conversión "
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-48",
+      "Artículo 48. Secuencia y reglas especiales de la recapi"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios específicos."
     ]
   ],
   "amortizando": [
@@ -27501,6 +27831,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
       "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-48",
+      "Artículo 48. Secuencia y reglas especiales de la recapi"
     ]
   ],
   "amuras": [
@@ -27977,6 +28313,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1515-2007-de-",
       "Artículo segundo. Modificación del Real Decreto 1515/20"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-39",
+      "Artículo 39. Reglas sobre la amortización o conversión "
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "amosita": [
@@ -29555,6 +29903,14 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-9",
       "Artículo 9. Métodos analíticos."
+    ]
+  ],
+  "amurrio": [
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ]
 };

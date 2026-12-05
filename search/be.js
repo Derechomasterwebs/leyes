@@ -6209,6 +6209,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2015-7045",
+      "title1",
+      "art-1",
+      "Artículo 1. Concesión de la nacionalidad española por c"
+    ],
+    [
+      "BOE-A-2015-2715",
+      "title4",
+      "art-18",
+      "Artículo 18. Del destino de los bienes y productos rete"
     ]
   ],
   "benefico": [
@@ -8847,6 +8859,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-9",
       "Artículo 9. Modificación de la Ley 20/2007, de 11 de ju"
+    ],
+    [
+      "BOE-A-2015-5952",
+      "title4",
+      "art-13",
+      "Artículo 13. Autorizaciones de liberación o puesta a di"
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2015-2109",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 20/2007, de 11 de ju"
     ]
   ],
   "beneficiarse": [
@@ -10135,6 +10165,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligación de reembolso."
+    ],
+    [
+      "BOE-A-2015-4606",
+      "title5",
+      "art-35",
+      "Artículo 35. Obligación de reembolso."
     ]
   ],
   "beneficencia": [
@@ -10549,6 +10585,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos de las personas cooperantes."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 54/2007, de 28"
     ]
   ],
   "beneficia": [
@@ -11063,6 +11105,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
       "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title5",
+      "art-27",
+      "Artículo 27. Entidad puente."
     ]
   ],
   "beber": [
@@ -11413,6 +11461,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title21",
       "art-730",
       "Artículo 730. Momentos para solicitar las medidas caute"
+    ],
+    [
+      "BOE-A-2015-6646",
+      "title1",
+      "art-4",
+      "Artículo 4. Umbrales de referencia."
     ]
   ],
   "beneficos": [
@@ -12977,6 +13031,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title15",
       "art-24-11",
       "Artículo 24. Sistema Marina Baja."
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "benito": [
@@ -12991,6 +13051,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-6",
       "Artículo 6. Determinación de agrupación de partidos jud"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "belenes": [
@@ -13715,6 +13781,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-118",
       "Artículo 118. Declaración de interés general de obras h"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "ber": [
@@ -14001,6 +14073,44 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-13",
       "Artículo 13. Elementos de calidad para la clasificación"
+    ]
+  ],
+  "benalmadena": [
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-7",
+      "Artículo 7. Instalación de despachos."
+    ]
+  ],
+  "berja": [
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
+    ]
+  ],
+  "benicasim": [
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
+    ]
+  ],
+  "betanzos": [
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ]
 };

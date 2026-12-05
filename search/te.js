@@ -18743,6 +18743,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-5952",
+      "title3",
+      "art-3",
+      "Artículo 3. Secretaría de la Comisión."
+    ],
+    [
+      "BOE-A-2015-5952",
+      "title4",
+      "art-10",
+      "Artículo 10. Bloqueo de saldos, cuentas y posiciones."
+    ],
+    [
+      "BOE-A-2015-5952",
+      "title4",
+      "art-13",
+      "Artículo 13. Autorizaciones de liberación o puesta a di"
+    ],
+    [
+      "BOE-A-2015-5952",
+      "title4",
+      "art-14",
+      "Artículo 14. Peticiones de supresión de un nombre de la"
     ]
   ],
   "termino": [
@@ -26695,6 +26719,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Comunicaciones judiciales directas."
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "terminacion": [
@@ -28319,6 +28349,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-42",
       "Artículo 42. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "testigos": [
@@ -30763,6 +30799,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-24",
       "Artículo 24. Análisis de tendencias a largo plazo en se"
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title2",
+      "art-6",
+      "Artículo 6. Escenario plurianual."
     ]
   ],
   "ter": [
@@ -33957,6 +33999,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-40",
       "Artículo 40. Sistema de formación profesional para el e"
+    ],
+    [
+      "BOE-A-2015-4681",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2015-4682",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 56/2003, de 16 de di"
     ]
   ],
   "tendones": [
@@ -37807,6 +37867,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-8338",
+      "title3",
+      "art-9",
+      "Artículo 9. Conservación y acceso de las publicaciones "
     ]
   ],
   "telematicos": [
@@ -39005,6 +39071,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Funcionamiento del Órgano de coordinación d"
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title4",
+      "art-25",
+      "Artículo 25. Obligaciones de registro documental."
     ]
   ],
   "telematico": [
@@ -39637,6 +39709,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-2011-de-21-de-jul",
+      "Artículo segundo. Modificación de la Ley 20/2011, de 21"
     ]
   ],
   "temporalidad": [
@@ -40049,6 +40133,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-16",
       "Artículo 16. Incumplimientos y efectos."
+    ],
+    [
+      "BOE-A-2015-6104",
+      "title3",
+      "art-7",
+      "Artículo 7. Miembros de la Academia."
     ]
   ],
   "teorica": [
@@ -40675,6 +40765,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-15",
       "Artículo 15. Revisión de la evaluación."
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title3",
+      "art-16",
+      "Artículo 16. Acreditación y registro de las entidades d"
     ]
   ],
   "tematicamente": [
@@ -40707,6 +40803,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Comités especializados."
+    ],
+    [
+      "BOE-A-2015-4780",
+      "title1",
+      "art-2",
+      "Artículo 2. La titularidad de los derechos audiovisuale"
     ]
   ],
   "tematico": [
@@ -42875,6 +42977,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-13",
       "Artículo 13. Deberes específicos en materia de investig"
+    ],
+    [
+      "BOE-A-2015-8442",
+      "title3",
+      "art-7",
+      "Artículo 7. Requisitos para la obtención y renovación d"
+    ],
+    [
+      "BOE-A-2015-8442",
+      "title3",
+      "art-8",
+      "Artículo 8. Requisitos para la obtención y renovación d"
+    ],
+    [
+      "BOE-A-2015-7125",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "tematica": [
@@ -45577,6 +45697,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-5",
       "Artículo 5. Certificado de nacionalidad española."
+    ],
+    [
+      "BOE-A-2015-4780",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios de reparto de los ingresos entre "
+    ],
+    [
+      "BOE-A-2015-4780",
+      "title1",
+      "art-7",
+      "Artículo 7. Órgano de control de la gestión de los dere"
     ]
   ],
   "tenidas": [
@@ -51173,6 +51305,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-8",
       "Artículo 8. Mínimo exento de cotización a la Seguridad "
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-66",
+      "Artículo 66. Exclusión de determinadas condiciones cont"
+    ],
+    [
+      "BOE-A-2015-2109",
+      "title2",
+      "art-8",
+      "Artículo 8. Mínimo exento de cotización a la Seguridad "
     ]
   ],
   "testigo": [
@@ -51895,6 +52039,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-31",
       "Artículo 31. Descripción de las diligencias de obtenció"
+    ],
+    [
+      "BOE-A-2015-4606",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a la traducción e interpretación."
     ]
   ],
   "tenerla": [
@@ -51999,6 +52149,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-7",
       "Artículo 7. Admisión y recursos contra la denegación de"
+    ],
+    [
+      "BOE-A-2015-2715",
+      "title2",
+      "art-8",
+      "Artículo 8. Concurrencia de procedimientos y sanciones."
+    ],
+    [
+      "BOE-A-2015-2050",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
     ]
   ],
   "tecnologicos": [
@@ -55271,6 +55433,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-19",
       "Artículo 19. Naturaleza."
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title5",
+      "art-29",
+      "Artículo 29. Clases de votaciones."
     ]
   ],
   "textos": [
@@ -55975,6 +56143,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-36",
       "Artículo 36. De las solicitudes de información de Derec"
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "termales": [
@@ -57445,6 +57619,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-4",
       "Artículo 4. Solicitud."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title2",
+      "art-8",
+      "Artículo 8. Memoria anual."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title2",
+      "art-7",
+      "Artículo 7. Memoria anual."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title3",
+      "art-10",
+      "Artículo 10. Servicios."
     ]
   ],
   "termina": [
@@ -61793,6 +61985,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
     ]
   ],
   "telematicamente": [
@@ -62257,6 +62455,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2015-7045",
+      "title1",
+      "art-2",
+      "Artículo 2. Procedimiento."
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "tendencia": [
@@ -63533,6 +63755,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
       "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-53",
+      "Artículo 53. Mecanismos de financiación y dotación pres"
     ]
   ],
   "terreno": [
@@ -67815,6 +68043,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-87",
       "Artículo 87. Transporte en el interior del depósito."
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "tenedores": [
@@ -68123,6 +68357,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
       "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-50",
+      "Artículo 50. Condiciones para la contribución del Fondo"
     ]
   ],
   "telecomunicacion": [
@@ -68965,6 +69205,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-4606",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a la traducción e interpretación."
     ]
   ],
   "ted": [
@@ -70577,6 +70823,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-11",
       "Artículo 11. Convocatoria y orden del día."
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title2",
+      "art-6",
+      "Artículo 6. Académicos Supernumerarios."
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title3",
+      "art-15",
+      "Artículo 15. Recepción de nuevos académicos."
+    ],
+    [
+      "BOE-A-2015-6104",
+      "title2",
+      "art-6",
+      "Artículo 6. Símbolos."
+    ],
+    [
+      "BOE-A-2015-6104",
+      "title6",
+      "art-38",
+      "Artículo 38. Sesiones de la Academia."
     ]
   ],
   "termica": [
@@ -72179,6 +72449,96 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-23",
       "Artículo 23. Secretario General."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title3",
+      "art-13",
+      "Artículo 13. Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title4",
+      "art-40",
+      "Artículo 40. Convocatoria electoral y proceso de elecci"
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title4",
+      "art-17",
+      "Artículo 17. Mesa Directiva."
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title4",
+      "art-24",
+      "Artículo 24. Competencias del Tesorero."
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title7",
+      "art-46",
+      "Artículo 46. Administración de los caudales académicos."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title3",
+      "art-14",
+      "Artículo 14. Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title4",
+      "art-51",
+      "Artículo 51. Tesorería."
+    ],
+    [
+      "BOE-A-2015-6104",
+      "title5",
+      "art-32",
+      "Artículo 32. Recaudación y pago."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title5",
+      "art-20",
+      "Artículo 20. La Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title5",
+      "art-23",
+      "Artículo 23. Comisión Permanente."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title5",
+      "art-25",
+      "Artículo 25. Atribuciones del Presidente de la Junta."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title5",
+      "art-28",
+      "Artículo 28. Atribuciones del Tesorero."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title5",
+      "art-31",
+      "Artículo 31. La Junta de Delegaciones."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title5",
+      "art-33",
+      "Artículo 33. Duración del mandato de los miembros y ses"
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title5",
+      "art-35",
+      "Artículo 35. Juntas de Gobierno Territoriales."
     ]
   ],
   "terdecies": [
@@ -74091,6 +74451,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2015-5633",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del título V de la Ley 34/1998"
     ]
   ],
   "terminal": [
@@ -76479,6 +76845,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title8",
+      "art-45",
+      "Artículo 45. Tramitación de expedientes."
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2015-2715",
+      "title2",
+      "art-4",
+      "Artículo 4. Transparencia del procedimiento."
     ]
   ],
   "temporero": [
@@ -76903,6 +77293,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-7",
       "Artículo 7. Concurrencia de personas beneficiarias."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ],
   "testamentaria": [
@@ -77557,6 +77953,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-104",
       "Artículo 104. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "ternas": [
@@ -80353,6 +80755,120 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-16",
       "Artículo 16. Consulta pública y participación en la tom"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de resolución."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title2",
+      "art-7",
+      "Artículo 7. Acuerdos de ayuda financiera dentro de un g"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones para la actuación temprana."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas de actuación temprana."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title2",
+      "art-10",
+      "Artículo 10. Intervención o sustitución provisional de "
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title2",
+      "art-11",
+      "Artículo 11. Seguimiento de las medidas de actuación te"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title2",
+      "art-12",
+      "Artículo 12. Coordinación de las medidas de actuación t"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title4",
+      "art-19",
+      "Artículo 19. Condiciones para la resolución."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-58",
+      "Artículo 58. Cooperación y coordinación con otras autor"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-66",
+      "Artículo 66. Exclusión de determinadas condiciones cont"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-67",
+      "Artículo 67. Transmisión parcial de activos y pasivos."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-69",
+      "Artículo 69. Publicidad."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title8",
+      "art-71",
+      "Artículo 71. Acciones contra las decisiones y acuerdos "
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title8",
+      "art-72",
+      "Artículo 72. Especialidades del recurso contra las deci"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title9",
+      "art-79",
+      "Artículo 79. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title9",
+      "art-80",
+      "Artículo 80. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title9",
+      "art-89",
+      "Artículo 89. Criterios para la determinación de sancion"
     ]
   ],
   "teledeteccion": [
@@ -80919,6 +81435,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-3-3",
       "Artículo 3. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title3",
+      "art-16-bis",
+      "Artículo 16 bis. Facultad de prohibir determinadas dist"
     ]
   ],
   "tenedora": [
@@ -83991,6 +84513,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-15",
       "Artículo 15. Incumplimientos y sanciones."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-44-ter",
+      "Artículo 44 ter. Criterios para la fijación del requeri"
     ]
   ],
   "tensionado": [
@@ -84495,6 +85023,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4681",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2015-4682",
+      "title1",
+      "art-2",
+      "Artículo 2. Techo máximo de las ayudas."
     ]
   ],
   "termotratamientos": [
@@ -87781,6 +88321,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-5633",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del título VI de la Ley 34/199"
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title3",
+      "art-16",
+      "Artículo 16. Identificación de personas."
     ]
   ],
   "telegestion": [
@@ -88043,6 +88595,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-13",
       "Artículo 13. Requisitos particulares de medida de las i"
+    ],
+    [
+      "BOE-A-2015-5633",
+      "title2",
+      "art-8",
+      "Artículo 8. Dispositivos de medición de la extracción d"
     ]
   ],
   "testadas": [
@@ -88533,6 +89091,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-19",
       "Artículo 19. Seguimiento y control."
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title3",
+      "art-15",
+      "Artículo 15. Impartición de la formación."
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title3",
+      "art-16",
+      "Artículo 16. Acreditación y registro de las entidades d"
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title4",
+      "art-21",
+      "Artículo 21. Modificación del texto refundido de la Ley"
     ]
   ],
   "termofilo": [
@@ -89209,6 +89785,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-21",
       "Artículo 21. Funciones del Operador del Mercado."
+    ],
+    [
+      "BOE-A-2015-5633",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del título VI de la Ley 34/199"
     ]
   ],
   "termicos": [
@@ -89837,6 +90419,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-78",
       "Artículo 78. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "termia": [
@@ -90471,6 +91059,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-7",
       "Artículo 7. Procedimiento de calificación efectuado por"
+    ],
+    [
+      "BOE-A-2015-7731",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-37-2007-de-16-de-novie",
+      "Artículo único. Modificación de la Ley 37/2007, de 16 d"
+    ],
+    [
+      "BOE-A-2015-7765",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 35/2006, de 28 de no"
+    ],
+    [
+      "BOE-A-2015-4780",
+      "title1",
+      "art-2",
+      "Artículo 2. La titularidad de los derechos audiovisuale"
     ]
   ],
   "terapias": [
@@ -90851,6 +91457,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title11",
       "art-54",
       "Artículo 54. De la Junta Directiva."
+    ],
+    [
+      "BOE-A-2015-6104",
+      "title5",
+      "art-32",
+      "Artículo 32. Recaudación y pago."
     ]
   ],
   "tentativas": [
@@ -90985,6 +91597,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-19",
       "Artículo 19. Obligaciones de los titulares de las explo"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "teniendola": [
@@ -92103,6 +92727,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-8",
       "Artículo 8. Clasificación de las Secretarías."
+    ],
+    [
+      "BOE-A-2015-4780",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios de reparto de los ingresos entre "
+    ],
+    [
+      "BOE-A-2015-4780",
+      "title1",
+      "art-8",
+      "Artículo 8. Especialidades en la comercialización y rep"
     ]
   ],
   "telescopicas": [
@@ -92449,6 +93085,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones relativas a las materias prima"
+    ],
+    [
+      "BOE-A-2015-4681",
+      "title1",
+      "art-8",
+      "Artículo 8. Tipos y dimensiones mínimas de los proyecto"
+    ],
+    [
+      "BOE-A-2015-4682",
+      "title1",
+      "art-8",
+      "Artículo 8. Tipos y dimensiones mínimas de los proyecto"
     ]
   ],
   "techos": [
@@ -93797,6 +94445,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-14",
       "Artículo 14. Infracciones."
+    ],
+    [
+      "BOE-A-2015-4780",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios de reparto de los ingresos entre "
     ]
   ],
   "tecleando": [
@@ -95099,6 +95753,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title5",
+      "art-36",
+      "Artículo 36. Infracciones graves."
     ]
   ],
   "telepeajes": [
@@ -95633,6 +96293,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-7731",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-37-2007-de-16-de-novie",
+      "Artículo único. Modificación de la Ley 37/2007, de 16 d"
     ]
   ],
   "testing": [
@@ -96091,6 +96757,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-31",
       "Artículo 31. Descripción de las diligencias de obtenció"
+    ],
+    [
+      "BOE-A-2015-4606",
+      "title4",
+      "art-19",
+      "Artículo 19. Derecho de las víctimas a la protección."
     ]
   ],
   "terminologicos": [
@@ -96621,6 +97293,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Entidades inscribibles."
+    ]
+  ],
+  "telepresencial": [
+    [
+      "BOE-A-2015-7774",
+      "title4",
+      "art-35",
+      "Artículo 35. Reuniones."
+    ]
+  ],
+  "tertulias": [
+    [
+      "BOE-A-2015-6104",
+      "title2",
+      "art-3",
+      "Artículo 3. Misión y fines."
+    ]
+  ],
+  "telde": [
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ]
 };

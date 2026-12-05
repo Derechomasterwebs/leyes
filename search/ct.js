@@ -169,6 +169,60 @@ window.BOE_SEARCH_SHARDS["ct"] = {
       "title12",
       "art-51",
       "Artículo 51. Notificación de sospechas de reacción adve"
+    ],
+    [
+      "BOE-A-2015-5163",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-5163",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5163",
+      "title1",
+      "art-3",
+      "Artículo 3. Autoridades responsables del control de la "
+    ],
+    [
+      "BOE-A-2015-5163",
+      "title1",
+      "art-4",
+      "Artículo 4. Emisión del certificado de trabajo marítimo"
+    ],
+    [
+      "BOE-A-2015-5163",
+      "title1",
+      "art-5",
+      "Artículo 5. Inspecciones a buques que no precisan el ce"
+    ],
+    [
+      "BOE-A-2015-5163",
+      "title1",
+      "art-6",
+      "Artículo 6. Garantía de acceso a bordo a la copia del A"
+    ],
+    [
+      "BOE-A-2015-5163",
+      "title1",
+      "art-7",
+      "Artículo 7. Personal encargado de la supervisión del cu"
+    ],
+    [
+      "BOE-A-2015-5163",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimientos de tramitación de quejas y m"
+    ],
+    [
+      "BOE-A-2015-5163",
+      "title1",
+      "art-9",
+      "Artículo 9. Registros informáticos."
     ]
   ],
   "ctn": [

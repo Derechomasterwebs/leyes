@@ -751,6 +751,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5633",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del título V de la Ley 34/1998"
     ]
   ],
   "turismo": [
@@ -2977,6 +2983,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-42",
       "Artículo 42. El Centro Español de Metrología y los Labo"
+    ],
+    [
+      "BOE-A-2015-6838",
+      "title6",
+      "art-15",
+      "Artículo 15. Contrato de puesta a disposición."
     ]
   ],
   "tuviere": [
@@ -4661,6 +4673,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-91",
       "Artículo 91. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2015-4681",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos promocionables."
+    ],
+    [
+      "BOE-A-2015-4682",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos promocionables."
     ]
   ],
   "tuvieran": [
@@ -6513,6 +6537,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-14",
       "Artículo 14. Autonomía de los centros."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "tutor": [
@@ -10651,6 +10681,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-52",
       "Artículo 52. Competencia."
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones para la actuación temprana."
     ]
   ],
   "turno": [
@@ -12305,6 +12347,42 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-70-quinquies",
+      "Artículo 70 quinquies. Reconocimiento contractual de la"
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title4",
+      "art-21",
+      "Artículo 21. Modificación del texto refundido de la Ley"
     ]
   ],
   "tuvo": [
@@ -12907,6 +12985,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-18",
       "Artículo 18. Solicitud de anotación y documentación que"
+    ],
+    [
+      "BOE-A-2015-2050",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tuviesen": [
@@ -13587,6 +13671,36 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-89",
       "Artículo 89. Frecuencia de las inspecciones."
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2015-7765",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas excepcionales de carácter social y "
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title3",
+      "art-17",
+      "Artículo 17. Obstáculos a la resolubilidad de entidades"
+    ],
+    [
+      "BOE-A-2015-2715",
+      "title4",
+      "art-16",
+      "Artículo 16. Actuaciones previas."
+    ],
+    [
+      "BOE-A-2015-2715",
+      "title4",
+      "art-18",
+      "Artículo 18. Del destino de los bienes y productos rete"
     ]
   ],
   "tutelado": [
@@ -13775,6 +13889,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-septimo-modificacion-de-la-ley-15-2015-de-2-de-juli",
       "Artículo séptimo. Modificación de la Ley 15/2015, de 2 "
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 54/2007, de 28"
     ]
   ],
   "tudela": [
@@ -13789,6 +13909,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "tutelados": [
@@ -14019,6 +14145,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-11",
       "Artículo 11. Dirección General de Cartera Básica de Ser"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ],
   "turistico": [
@@ -15643,6 +15775,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2015-4606",
+      "title4",
+      "art-26",
+      "Artículo 26. Medidas de protección para menores, person"
     ]
   ],
   "tuteladas": [
@@ -16641,6 +16785,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2015-5633",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del título V de la Ley 34/1998"
     ]
   ],
   "tutorias": [
@@ -16793,6 +16943,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-5",
       "Artículo 5. Gastos subvencionables y límites."
+    ],
+    [
+      "BOE-A-2015-8442",
+      "title3",
+      "art-7",
+      "Artículo 7. Requisitos para la obtención y renovación d"
+    ],
+    [
+      "BOE-A-2015-8442",
+      "title3",
+      "art-8",
+      "Artículo 8. Requisitos para la obtención y renovación d"
     ]
   ],
   "turbinado": [
@@ -16831,6 +16993,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-1-bis",
       "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-2015-3182",
+      "title1",
+      "art-6",
+      "Artículo 6. Desagregación de la base imponible en las i"
+    ],
+    [
+      "BOE-A-2015-3182",
+      "title1",
+      "art-8",
+      "Artículo 8. Cálculo del Canon."
     ]
   ],
   "turismos": [
@@ -17249,6 +17423,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-16",
       "Artículo 16. Consulta pública y participación en la tom"
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "tutelante": [
@@ -18219,6 +18399,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-47",
       "Artículo 47. Seguridad de las instalaciones."
+    ],
+    [
+      "BOE-A-2015-5633",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del título V de la Ley 34/1998"
+    ],
+    [
+      "BOE-A-2015-5633",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del título VI de la Ley 34/199"
     ]
   ],
   "tur": [
@@ -18587,6 +18779,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-11",
       "Artículo 11. Requisitos sanitarios para el traslado de "
+    ],
+    [
+      "BOE-A-2015-2050",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-2050",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tuberosum": [
@@ -19269,6 +19473,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
       "Artículo único. Modificación de la Ley 20/2011, de 21 d"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "tubulares": [
@@ -19765,6 +19981,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-8",
       "Artículo 8. Condiciones de comercialización de los prod"
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-4",
+      "Artículo 4. Disposiciones generales."
     ]
   ],
   "tubuladura": [
@@ -19787,6 +20015,14 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-27",
       "Artículo 27. Fase de información."
+    ]
+  ],
+  "tui": [
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ]
 };

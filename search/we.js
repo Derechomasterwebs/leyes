@@ -951,6 +951,18 @@ window.BOE_SEARCH_SHARDS["we"] = {
       "title1",
       "art-6",
       "Artículo 6. Solicitudes."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title2",
+      "art-7",
+      "Artículo 7. Comunicaciones."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title2",
+      "art-8",
+      "Artículo 8. Comunicaciones."
     ]
   ],
   "western": [

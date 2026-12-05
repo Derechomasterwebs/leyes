@@ -10649,6 +10649,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title43",
       "art-19-8",
       "Artículo 19. Proceso de evaluación del almacenamiento c"
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title5",
+      "art-49",
+      "Artículo 49. Medidas de carácter provisional."
     ]
   ],
   "aeepp": [
@@ -12353,6 +12359,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
       "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-70",
+      "Artículo 70. Facultades de suspensión de obligaciones d"
     ]
   ],
   "aeat": [
@@ -14129,6 +14141,270 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-9",
       "Artículo 9. Supuestos de subsanación."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title1",
+      "art-4",
+      "Artículo 4. Responsabilidad en la producción y gestión "
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title1",
+      "art-5",
+      "Artículo 5. Coordinación en materia de RAEE."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title2",
+      "art-6",
+      "Artículo 6. Diseño y reutilización del producto."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de marcado de los AEE y de inf"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title2",
+      "art-8",
+      "Artículo 8. Registro Integrado Industrial."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title2",
+      "art-9",
+      "Artículo 9. Información sobre el número de identificaci"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title2",
+      "art-10",
+      "Artículo 10. Información para los centros de preparació"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones de los distribuidores en la c"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title3",
+      "art-12",
+      "Artículo 12. Prevención de RAEE."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title3",
+      "art-13",
+      "Artículo 13. Entrega del AEE usado para la reutilizació"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title3",
+      "art-14",
+      "Artículo 14. Información sobre reutilización de AEE."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title4",
+      "art-15",
+      "Artículo 15. Recogida separada de RAEE."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title4",
+      "art-16",
+      "Artículo 16. Fomento de la recogida separada de RAEE."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title4",
+      "art-21",
+      "Artículo 21. Gestión de los RAEE recogidos en las insta"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title4",
+      "art-22",
+      "Artículo 22. Recogida de RAEE domésticos por los distri"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title4",
+      "art-23",
+      "Artículo 23. Información sobre la recogida y transporte"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title4",
+      "art-24",
+      "Artículo 24. Gestión de los RAEE recogidos por los dist"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title4",
+      "art-25",
+      "Artículo 25. Recogida de RAEE domésticos a través de la"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title4",
+      "art-26",
+      "Artículo 26. Recogida de RAEE profesionales por los pro"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title4",
+      "art-27",
+      "Artículo 27. Información sobre la recogida de RAEE de l"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title4",
+      "art-29",
+      "Artículo 29. Objetivos de recogida separada de RAEE."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title5",
+      "art-30",
+      "Artículo 30. Preparación para la reutilización."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title5",
+      "art-32",
+      "Artículo 32. Objetivos de valorización."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title5",
+      "art-33",
+      "Artículo 33. Obligaciones de información de los gestore"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title6",
+      "art-36",
+      "Artículo 36. Requisitos mínimos para distinguir el tras"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title8",
+      "art-38",
+      "Artículo 38. La responsabilidad ampliada del productor "
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title8",
+      "art-39",
+      "Artículo 39. Comunicación, constitución y funcionamient"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title8",
+      "art-40",
+      "Artículo 40. Constitución, autorización y funcionamient"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title8",
+      "art-41",
+      "Artículo 41. Obligaciones comunes a los sistemas indivi"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title8",
+      "art-42",
+      "Artículo 42. Obligaciones adicionales de los sistemas c"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title8",
+      "art-43",
+      "Artículo 43. Financiación en materia de RAEE domésticos"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title8",
+      "art-44",
+      "Artículo 44. Financiación en materia de RAEE profesiona"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title8",
+      "art-45",
+      "Artículo 45. Garantías financieras de AEE domésticos."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title8",
+      "art-47",
+      "Artículo 47. Cuantía de la garantía financiera."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title8",
+      "art-48",
+      "Artículo 48. Garantías financieras a través de sistemas"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title8",
+      "art-49",
+      "Artículo 49. Garantías financieras a través de sistemas"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title9",
+      "art-51",
+      "Artículo 51. Información de las administraciones públic"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title9",
+      "art-53",
+      "Artículo 53. Información a la Comisión Europea."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title10",
+      "art-54",
+      "Artículo 54. Funciones de coordinación de RAEE."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title10",
+      "art-55",
+      "Artículo 55. La plataforma electrónica de gestión de RA"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title10",
+      "art-56",
+      "Artículo 56. La oficina de asignación de recogidas de R"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title11",
+      "art-57",
+      "Artículo 57. Inspección y control."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title11",
+      "art-59",
+      "Artículo 59. Régimen sancionador."
     ]
   ],
   "aecid": [
@@ -14635,6 +14911,54 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1460-2009-de-",
       "Artículo segundo. Modificación del Real Decreto 1460/20"
+    ],
+    [
+      "BOE-A-2015-3714",
+      "title1",
+      "art-3",
+      "Artículo 3. Adscripción."
+    ],
+    [
+      "BOE-A-2015-3714",
+      "title1",
+      "art-6",
+      "Artículo 6. Solicitud de inscripción."
+    ],
+    [
+      "BOE-A-2015-3714",
+      "title1",
+      "art-7",
+      "Artículo 7. Documentación que debe aportarse con la sol"
+    ],
+    [
+      "BOE-A-2015-3714",
+      "title1",
+      "art-8",
+      "Artículo 8. Resolución del procedimiento de inscripción"
+    ],
+    [
+      "BOE-A-2015-3714",
+      "title1",
+      "art-9",
+      "Artículo 9. Sucesión de entidades inscritas en el Regis"
+    ],
+    [
+      "BOE-A-2015-3714",
+      "title1",
+      "art-13",
+      "Artículo 13. Cancelación de la inscripción."
+    ],
+    [
+      "BOE-A-2015-3714",
+      "title1",
+      "art-15",
+      "Artículo 15. Relaciones de colaboración entre el Regist"
+    ],
+    [
+      "BOE-A-2015-3714",
+      "title1",
+      "art-16",
+      "Artículo 16. Cumplimiento de las obligaciones de las en"
     ]
   ],
   "aerodeslizadores": [
@@ -15073,6 +15397,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-4",
       "Artículo 4. Productos."
+    ],
+    [
+      "BOE-A-2015-7125",
+      "title2",
+      "art-4",
+      "Artículo 4. Método de toma de muestras y compra de prod"
     ]
   ],
   "aem": [

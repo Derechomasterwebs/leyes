@@ -9837,6 +9837,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-31",
       "Artículo 31. Publicación de Información Aeronáutica."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-59",
+      "Artículo 59. Deber de secreto."
     ]
   ],
   "planeamiento": [
@@ -11913,6 +11919,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-19",
       "Artículo 19. Destino del Factor de Insularidad."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pleno": [
@@ -14451,6 +14463,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-12",
       "Artículo 12. El pleno."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title3",
+      "art-16",
+      "Artículo 16. Colegiación, ingresos y traslados."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title3",
+      "art-17",
+      "Artículo 17. Colegiación, ingresos y traslados."
     ]
   ],
   "plenamente": [
@@ -17117,6 +17141,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title8",
+      "art-45",
+      "Artículo 45. Tramitación de expedientes."
+    ],
+    [
+      "BOE-A-2015-2715",
+      "title4",
+      "art-28",
+      "Artículo 28. Resolución."
     ]
   ],
   "plurianuales": [
@@ -18603,6 +18645,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-19",
       "Artículo 19. Vacantes para el ascenso."
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title3",
+      "art-10",
+      "Artículo 10. Formación programada por las empresas."
     ]
   ],
   "plantee": [
@@ -20191,6 +20239,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2015-6837",
+      "title2",
+      "art-5",
+      "Artículo 5. Constitución de sindicatos y asociaciones e"
     ]
   ],
   "planteada": [
@@ -21479,6 +21533,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-10",
       "Artículo 10. Vocales."
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2015-2715",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen, aplicación y eficacia de las sanci"
     ]
   ],
   "plantear": [
@@ -22285,6 +22357,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-45",
       "Artículo 45. Resoluciones extranjeras susceptibles de m"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title2",
+      "art-4",
+      "Artículo 4. Actos y resoluciones corporativas."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title2",
+      "art-4",
+      "Artículo 4. Actos y resoluciones corporativas."
     ]
   ],
   "pluriprovinciales": [
@@ -22347,6 +22437,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-61",
       "Artículo 61. Procedimiento electoral para la provisión "
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "plasmaran": [
@@ -22397,6 +22493,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-11",
       "Artículo 11. Proyecto de gestión del CESED."
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title2",
+      "art-5",
+      "Artículo 5. Prospección y detección de necesidades form"
     ]
   ],
   "plenipotenciario": [
@@ -22819,6 +22921,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-19",
       "Artículo 19. Sustituciones y autorizaciones de los prof"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "plenaria": [
@@ -23283,6 +23391,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-36",
       "Artículo 36. Destinatarios de los informes."
+    ],
+    [
+      "BOE-A-2015-6104",
+      "title8",
+      "art-42",
+      "Artículo 42. Modificación de Estatutos."
     ]
   ],
   "plenas": [
@@ -23501,6 +23615,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-8",
       "Artículo 8. Comité consultivo de protección del puerto."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ],
   "pluralismo": [
@@ -26465,6 +26585,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-36",
       "Artículo 36. Ejecución de las resoluciones."
+    ],
+    [
+      "BOE-A-2015-8168",
+      "title3",
+      "art-31",
+      "Artículo 31. El Director."
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title8",
+      "art-72",
+      "Artículo 72. Especialidades del recurso contra las deci"
+    ],
+    [
+      "BOE-A-2015-5633",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del título VI de la Ley 34/199"
     ]
   ],
   "plurales": [
@@ -27949,6 +28093,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2015-6104",
+      "title3",
+      "art-12",
+      "Artículo 12. Derechos."
     ]
   ],
   "platino": [
@@ -28241,6 +28391,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title4",
+      "art-17",
+      "Artículo 17. Condiciones de recogida y transporte de RA"
     ]
   ],
   "plasticos": [
@@ -30451,6 +30607,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2015-5633",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del título VI de la Ley 34/199"
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title5",
+      "art-36",
+      "Artículo 36. Infracciones graves."
     ]
   ],
   "plantaciones": [
@@ -31233,6 +31407,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
     ]
   ],
   "plantas": [
@@ -35851,6 +36031,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "plenarias": [
@@ -36045,6 +36231,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-17",
       "Artículo 17. Funcionamiento del Sistema de coordinación"
+    ],
+    [
+      "BOE-A-2015-6104",
+      "title6",
+      "art-36",
+      "Artículo 36. Actividades de la Academia."
     ]
   ],
   "plenarios": [
@@ -36767,6 +36959,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-18",
       "Artículo 18. Colaboración e intercambio de información "
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title3",
+      "art-14",
+      "Artículo 14. Planes de resolución de grupo."
     ]
   ],
   "planificadas": [
@@ -37605,6 +37803,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-9",
       "Artículo 9. Programas de muestreo y seguimiento de la c"
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title4",
+      "art-20",
+      "Artículo 20. Infracciones y sanciones."
     ]
   ],
   "plato": [
@@ -38153,6 +38357,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-3",
       "Artículo 3. Obligaciones de los agentes implicados."
+    ],
+    [
+      "BOE-A-2015-5633",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del título V de la Ley 34/1998"
     ]
   ],
   "placenta": [
@@ -38301,6 +38511,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-9",
       "Artículo 9. Protección radiológica de las personas que "
+    ],
+    [
+      "BOE-A-2015-5163",
+      "title1",
+      "art-5",
+      "Artículo 5. Inspecciones a buques que no precisan el ce"
     ]
   ],
   "plurinacionales": [
@@ -40025,6 +40241,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-6",
       "Artículo 6. Descripción de la condecoración correspondi"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "plumas": [
@@ -40311,6 +40533,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "plimiento": [
@@ -40567,6 +40795,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-28",
       "Artículo 28. Comisiones Nacionales de Especialidad."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 54/2007, de 28"
     ]
   ],
   "plastificado": [
@@ -41137,6 +41371,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-5",
       "Artículo 5. Escenario plurianual."
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title2",
+      "art-6",
+      "Artículo 6. Escenario plurianual."
     ]
   ],
   "plasmada": [
@@ -41337,6 +41577,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-46",
       "Artículo 46. Comunicación del nacimiento por los centro"
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-2011-de-21-de-jul",
+      "Artículo segundo. Modificación de la Ley 20/2011, de 21"
     ]
   ],
   "pluses": [
@@ -41567,6 +41813,14 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "plexippus": [
+    [
+      "BOE-A-2015-6104",
+      "title2",
+      "art-6",
+      "Artículo 6. Símbolos."
     ]
   ]
 };

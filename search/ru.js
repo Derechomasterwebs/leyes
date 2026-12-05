@@ -1867,6 +1867,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-18",
       "Artículo 18. Responsabilidad sobre los datos registrado"
+    ],
+    [
+      "BOE-A-2015-6708",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos básicos de los centros docentes "
+    ],
+    [
+      "BOE-A-2015-6708",
+      "title4",
+      "art-15",
+      "Artículo 15. Autorización de centros que impartan enseñ"
     ]
   ],
   "ruegos": [
@@ -2079,6 +2091,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-54",
       "Artículo 54. La Asamblea General. Competencias."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title4",
+      "art-35",
+      "Artículo 35. Reuniones."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title4",
+      "art-35",
+      "Artículo 35. Reuniones."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title5",
+      "art-17",
+      "Artículo 17. Asamblea General."
     ]
   ],
   "rubrica": [
@@ -2507,6 +2537,30 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 54/2007, de 28"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title4",
+      "art-21",
+      "Artículo 21. Modificación del texto refundido de la Ley"
     ]
   ],
   "rurales": [
@@ -3501,6 +3555,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-50",
       "Artículo 50. Bienes y derechos aptos para la inversión "
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
     ]
   ],
   "ruina": [
@@ -3659,6 +3719,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title8",
       "art-63",
       "Artículo 63. Ayudas para la adquisición de vivienda."
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title3",
+      "art-15",
+      "Artículo 15. Entrada y registro en domicilio y edificio"
     ]
   ],
   "ruptura": [
@@ -3799,6 +3865,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title17",
       "art-12-4",
       "Artículo 12. Elementos de seguridad."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2015-7125",
+      "title2",
+      "art-6",
+      "Artículo 6. Comunicación de los resultados. Plazos y ef"
     ]
   ],
   "ruinosas": [
@@ -4157,6 +4235,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-7",
       "Artículo 7. Exención del Impuesto sobre Bienes Inmueble"
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
     ]
   ],
   "rusticos": [
@@ -4561,6 +4645,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-91",
       "Artículo 91. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
     ]
   ],
   "ruedas": [
@@ -5049,6 +5139,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "rubi": [

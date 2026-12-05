@@ -1173,6 +1173,18 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas y accesorios de la bandera de Españ"
+    ],
+    [
+      "BOE-A-2015-2050",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-2050",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "azudes": [

@@ -229,6 +229,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2015-3182",
+      "title1",
+      "art-14",
+      "Artículo 14. Protección y mejora del dominio público hi"
     ]
   ],
   "rias": [
@@ -3921,6 +3927,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-2049",
+      "title1",
+      "art-8",
+      "Artículo 8. Convocatoria, instrucción, resolución y pag"
+    ],
+    [
+      "BOE-A-2015-2050",
+      "title1",
+      "art-8",
+      "Artículo 8. Convocatoria, instrucción, resolución y pag"
     ]
   ],
   "rigen": [
@@ -6219,6 +6237,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-45",
       "Artículo 45. Funciones del Consejo General."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones de los Colegios."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title3",
+      "art-11",
+      "Artículo 11. Funciones de los Colegios."
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "riego": [
@@ -7461,6 +7497,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "articulo-tercero-modificacion-del-real-decreto-1159-2010-de-",
       "Artículo tercero. Modificación del Real Decreto 1159/20"
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title3",
+      "art-20",
+      "Artículo 20. El visado."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title3",
+      "art-22",
+      "Artículo 22. Visado de Proyectos."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title3",
+      "art-17",
+      "Artículo 17. Obstáculos a la resolubilidad de entidades"
     ]
   ],
   "rite": [
@@ -8073,6 +8127,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones de las comunidades autónomas y"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "rigurosa": [
@@ -11559,6 +11619,54 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-98",
       "Artículo 98. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2015-4681",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito geográfico."
+    ],
+    [
+      "BOE-A-2015-4681",
+      "title1",
+      "art-3",
+      "Artículo 3. Zonas prioritarias."
+    ],
+    [
+      "BOE-A-2015-4681",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2015-4681",
+      "title1",
+      "art-8",
+      "Artículo 8. Tipos y dimensiones mínimas de los proyecto"
+    ],
+    [
+      "BOE-A-2015-4681",
+      "title1",
+      "art-12",
+      "Artículo 12. Administración y gestión de los incentivos"
+    ],
+    [
+      "BOE-A-2015-4681",
+      "title1",
+      "art-13",
+      "Artículo 13. Informe sobre el grado de ejecución de los"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-4",
+      "Artículo 4. Número y categoría de Notarías."
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "rico": [
@@ -12555,6 +12663,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
       "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-70-quinquies",
+      "Artículo 70 quinquies. Reconocimiento contractual de la"
     ]
   ],
   "riores": [
@@ -12709,6 +12823,14 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ]
+  ],
+  "rivas": [
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-6",
+      "Artículo 6. Creación de nueva plaza."
     ]
   ]
 };

@@ -517,6 +517,42 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title1",
       "art-19",
       "Artículo 19. Controles."
+    ],
+    [
+      "BOE-A-2015-6646",
+      "title1",
+      "art-5",
+      "Artículo 5. Publicación de información e informes de se"
+    ],
+    [
+      "BOE-A-2015-2049",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2015-2050",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2015-2050",
+      "title1",
+      "art-5",
+      "Artículo 5. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2015-1320",
+      "title1",
+      "art-2",
+      "Artículo 2. Puntos de Atención al Emprendedor."
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title6",
+      "art-28",
+      "Artículo 28. Estructuras paritarias sectoriales."
     ]
   ],
   "pymes": [
@@ -933,6 +969,18 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title1",
       "art-2",
       "Artículo 2. De la aprobación de los estados de gastos e"
+    ],
+    [
+      "BOE-A-2015-2049",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2015-2049",
+      "title1",
+      "art-5",
+      "Artículo 5. Presentación de solicitudes."
     ]
   ],
   "pygmaeus": [

@@ -2483,6 +2483,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-19",
       "Artículo 19. Obligaciones de los titulares de las explo"
+    ],
+    [
+      "BOE-A-2015-2049",
+      "title1",
+      "art-4",
+      "Artículo 4. Actuaciones objeto de subvención."
     ]
   ],
   "zootecnica": [
@@ -3359,6 +3365,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos y temáticas de las actividades fo"
+    ],
+    [
+      "BOE-A-2015-2049",
+      "title1",
+      "art-4",
+      "Artículo 4. Actuaciones objeto de subvención."
     ]
   ],
   "zoosanitario": [

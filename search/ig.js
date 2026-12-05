@@ -5071,6 +5071,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title8",
       "art-203",
       "Artículo 203."
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
     ]
   ],
   "ignore": [
@@ -5205,6 +5211,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
     ]
   ],
   "ignorarse": [
@@ -5521,6 +5539,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title8",
       "art-203",
       "Artículo 203."
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
     ]
   ],
   "igp": [
@@ -6347,6 +6371,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
       "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-50",
+      "Artículo 50. Condiciones para la contribución del Fondo"
     ]
   ],
   "ignifugado": [

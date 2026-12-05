@@ -2495,6 +2495,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 54/2007, de 28"
     ]
   ],
   "bilateral": [
@@ -3391,6 +3409,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-35",
       "Artículo 35. Inmunidad de las organizaciones internacio"
+    ],
+    [
+      "BOE-A-2015-8168",
+      "title3",
+      "art-32",
+      "Artículo 32. Estructura territorial del Organismo Estat"
     ]
   ],
   "biodiversidad": [
@@ -5443,6 +5467,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "bilaterales": [
@@ -9115,6 +9145,72 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-8",
       "Artículo 8. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2015-8338",
+      "title3",
+      "art-6",
+      "Artículo 6. Gestión del depósito legal de las publicaci"
+    ],
+    [
+      "BOE-A-2015-8338",
+      "title3",
+      "art-7",
+      "Artículo 7. Depósito legal de las publicaciones en líne"
+    ],
+    [
+      "BOE-A-2015-8338",
+      "title3",
+      "art-9",
+      "Artículo 9. Conservación y acceso de las publicaciones "
+    ],
+    [
+      "BOE-A-2015-8338",
+      "title3",
+      "art-10",
+      "Artículo 10. Colaboración en la conservación de las pub"
+    ],
+    [
+      "BOE-A-2015-8338",
+      "title3",
+      "art-11",
+      "Artículo 11. Identificación de los dominios por parte d"
+    ],
+    [
+      "BOE-A-2015-6708",
+      "title2",
+      "art-8",
+      "Artículo 8. Instalaciones."
+    ],
+    [
+      "BOE-A-2015-6104",
+      "title3",
+      "art-13",
+      "Artículo 13. Deberes."
+    ],
+    [
+      "BOE-A-2015-6104",
+      "title4",
+      "art-17",
+      "Artículo 17. Composición de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2015-6104",
+      "title4",
+      "art-19",
+      "Artículo 19. Cargos directivos de la Academia."
+    ],
+    [
+      "BOE-A-2015-6104",
+      "title4",
+      "art-24",
+      "Artículo 24. Dirección de Biblioteca."
+    ],
+    [
+      "BOE-A-2015-6104",
+      "title4",
+      "art-26",
+      "Artículo 26. Comisiones permanentes."
     ]
   ],
   "bibliotecas": [
@@ -9975,6 +10071,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-7731",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-37-2007-de-16-de-novie",
+      "Artículo único. Modificación de la Ley 37/2007, de 16 d"
     ]
   ],
   "biotica": [
@@ -10991,6 +11099,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-17",
       "Artículo 17. Cargos directivos."
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title4",
+      "art-17",
+      "Artículo 17. Mesa Directiva."
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title4",
+      "art-23",
+      "Artículo 23. Competencias del Bibliotecario."
     ]
   ],
   "bibliografico": [
@@ -11167,6 +11287,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-10",
       "Artículo 10. Funciones de la Subdirección General de Or"
+    ],
+    [
+      "BOE-A-2015-8338",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-8338",
+      "title2",
+      "art-3",
+      "Artículo 3. Publicaciones en línea objeto de depósito l"
     ]
   ],
   "bibliograficos": [
@@ -11431,6 +11563,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
       "Artículo único. Modificación del Real Decreto 1060/2015"
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-2011-de-21-de-jul",
+      "Artículo segundo. Modificación de la Ley 20/2011, de 21"
     ]
   ],
   "biocarburantes": [
@@ -13697,6 +13835,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-104",
       "Artículo 104. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2015-5633",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del título III de la Ley 34/19"
     ]
   ],
   "bioetanol": [
@@ -15423,6 +15567,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General de Salud Pública, Calida"
+    ],
+    [
+      "BOE-A-2015-2049",
+      "title1",
+      "art-4",
+      "Artículo 4. Actuaciones objeto de subvención."
     ]
   ],
   "biomedica": [
@@ -17481,6 +17631,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-78",
       "Artículo 78. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "bibliometricos": [
@@ -17585,6 +17741,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-6",
       "Artículo 6. Garantías de transparencia e información."
+    ],
+    [
+      "BOE-A-2015-7125",
+      "title2",
+      "art-7",
+      "Artículo 7. Publicación de los estudios, informes y aná"
     ]
   ],
   "bibliometria": [
@@ -19149,6 +19311,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title8",
       "art-44",
       "Artículo 44. Sesiones académicas Públicas."
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title3",
+      "art-15",
+      "Artículo 15. Recepción de nuevos académicos."
     ]
   ],
   "biocenosis": [
@@ -19379,6 +19547,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-8",
       "Artículo 8. Condiciones de comercialización de los prod"
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-4",
+      "Artículo 4. Disposiciones generales."
     ]
   ],
   "birf": [

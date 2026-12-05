@@ -2659,6 +2659,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "jerarquico": [
@@ -3321,6 +3327,36 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-8",
       "Artículo 8. Evaluaciones extraordinarias para determina"
+    ],
+    [
+      "BOE-A-2015-8168",
+      "title2",
+      "art-22",
+      "Artículo 22. Medidas derivadas de la actividad inspecto"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2015-6838",
+      "title3",
+      "art-4",
+      "Artículo 4. Autorización de inicio de actividades."
+    ],
+    [
+      "BOE-A-2015-6838",
+      "title3",
+      "art-5",
+      "Artículo 5. Procedimiento para la extinción de la autor"
+    ],
+    [
+      "BOE-A-2015-2715",
+      "title4",
+      "art-28",
+      "Artículo 28. Resolución."
     ]
   ],
   "jefatura": [
@@ -5415,6 +5451,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-7",
       "Artículo 7. Diagnóstico de situación."
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "jefa": [
@@ -5983,6 +6025,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-2",
       "Artículo 2. Órganos y unidades de la Dirección General "
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "jerez": [
@@ -6105,6 +6153,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title6",
       "art-80",
       "Artículo 80. Prestaciones patrimoniales de carácter púb"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "jerarquizados": [

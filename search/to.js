@@ -313,6 +313,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-10",
       "Artículo 10. Constitución y adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2015-6104",
+      "title4",
+      "art-26",
+      "Artículo 26. Comisiones permanentes."
+    ],
+    [
+      "BOE-A-2015-246",
+      "title1",
+      "art-2",
+      "Artículo 2. Especialidades."
     ]
   ],
   "totalidad": [
@@ -2991,6 +3003,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title4",
+      "art-17",
+      "Artículo 17. Condiciones de recogida y transporte de RA"
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title3",
+      "art-19",
+      "Artículo 19. Disposiciones comunes a las diligencias de"
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title5",
+      "art-36",
+      "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title5",
+      "art-49",
+      "Artículo 49. Medidas de carácter provisional."
     ]
   ],
   "totalmente": [
@@ -5169,6 +5205,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-17",
       "Artículo 17. Organización."
+    ],
+    [
+      "BOE-A-2015-8168",
+      "title3",
+      "art-27",
+      "Artículo 27. Creación del Organismo Estatal Inspección "
     ]
   ],
   "torax": [
@@ -5817,6 +5859,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-9",
       "Artículo 9. Métodos analíticos."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos de los concesionarios e instalac"
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title5",
+      "art-36",
+      "Artículo 36. Infracciones graves."
     ]
   ],
   "totalizara": [
@@ -7071,6 +7137,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2015-7125",
+      "title2",
+      "art-4",
+      "Artículo 4. Método de toma de muestras y compra de prod"
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
     ]
   ],
   "tomo": [
@@ -7247,6 +7325,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-18",
       "Artículo 18. Titularidad y conservación de las muestras"
+    ],
+    [
+      "BOE-A-2015-1320",
+      "title2",
+      "art-3",
+      "Artículo 3. Naturaleza y contenido del DUE."
     ]
   ],
   "toxicomania": [
@@ -9865,6 +9949,36 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-62",
       "Artículo 62."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title4",
+      "art-37",
+      "Artículo 37. Censo de colegiados."
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title5",
+      "art-29",
+      "Artículo 29. Clases de votaciones."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title4",
+      "art-37",
+      "Artículo 37. Censo de Colegiados."
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2015-6708",
+      "title2",
+      "art-7",
+      "Artículo 7. Personal docente e investigador."
     ]
   ],
   "tomaran": [
@@ -11789,6 +11903,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2015-4606",
+      "title3",
+      "art-13",
+      "Artículo 13. Participación de la víctima en la ejecució"
     ]
   ],
   "totalitarismos": [
@@ -12273,6 +12393,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación de la Ley 10/2012, de 20 de n"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2015-2109",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación de La Ley 10/2012, de 20 de n"
     ]
   ],
   "toponimos": [
@@ -13039,6 +13171,42 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title3",
+      "art-14",
+      "Artículo 14. Planes de resolución de grupo."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title5",
+      "art-17",
+      "Artículo 17. Asamblea General."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title5",
+      "art-22",
+      "Artículo 22. Sesiones."
+    ],
+    [
+      "BOE-A-2015-4606",
+      "title4",
+      "art-25",
+      "Artículo 25. Medidas de protección."
+    ],
+    [
+      "BOE-A-2015-246",
+      "title1",
+      "art-2",
+      "Artículo 2. Especialidades."
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title5",
+      "art-31",
+      "Artículo 31. Normas concursales."
     ]
   ],
   "toman": [
@@ -15227,6 +15395,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
     ]
   ],
   "tomen": [
@@ -15739,6 +15913,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title4",
+      "art-30",
+      "Artículo 30. Funciones."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title4",
+      "art-30",
+      "Artículo 30. Funciones."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title9",
+      "art-91",
+      "Artículo 91. Nombramiento temporal de miembros del órga"
     ]
   ],
   "toxicomanos": [
@@ -16621,6 +16813,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2015-5163",
+      "title1",
+      "art-5",
+      "Artículo 5. Inspecciones a buques que no precisan el ce"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title4",
+      "art-29",
+      "Artículo 29. Objetivos de recogida separada de RAEE."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title10",
+      "art-54",
+      "Artículo 54. Funciones de coordinación de RAEE."
     ]
   ],
   "torturas": [
@@ -17071,6 +17281,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "toxicologica": [
@@ -17157,6 +17373,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-24",
       "Artículo 24. Condiciones de prescripción y dispensación"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "toxicologicas": [
@@ -17201,6 +17423,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-6",
       "Artículo 6. Solicitud de autorización de comercializaci"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "torres": [
@@ -17947,6 +18175,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
     ]
   ],
   "torneo": [
@@ -18221,6 +18455,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-28",
       "Artículo 28. Actualización del inventario de emisiones,"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-41",
+      "Artículo 41. Pasivos susceptibles de recapitalización i"
     ]
   ],
   "toxicos": [
@@ -19917,6 +20157,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-31",
       "Artículo 31. Informe de la evaluación individualizada."
+    ],
+    [
+      "BOE-A-2015-4606",
+      "title4",
+      "art-25",
+      "Artículo 25. Medidas de protección."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title8",
+      "art-40",
+      "Artículo 40. Constitución, autorización y funcionamient"
     ]
   ],
   "tolerancias": [
@@ -20445,6 +20697,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title20",
       "art-19-3",
       "Artículo 19. Generalidades."
+    ],
+    [
+      "BOE-A-2015-5633",
+      "title2",
+      "art-21",
+      "Artículo 21. Canon de superficie."
     ]
   ],
   "tomarlos": [
@@ -20727,6 +20985,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-21",
       "Artículo 21. Información desde los laboratorios de anál"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ],
   "torrejon": [
@@ -21285,6 +21549,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-10",
       "Artículo 10. Incrementos futuros del tope máximo y de l"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "tortugas": [
@@ -22351,6 +22621,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "torrelavega": [
@@ -22391,6 +22667,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-10",
       "Artículo 10. Actuaciones en relación con el coste del a"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "totalizada": [
@@ -23021,6 +23303,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title12",
       "art-82",
       "Artículo 82. Subvenciones de concesión directa a las en"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "torrenciales": [
@@ -23629,6 +23917,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-119",
       "Artículo 119. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "tordomar": [
@@ -24239,6 +24533,22 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-64",
       "Artículo 64."
+    ]
+  ],
+  "tolerada": [
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ]
+  ],
+  "tomelloso": [
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ]
 };

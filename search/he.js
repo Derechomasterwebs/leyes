@@ -565,6 +565,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-37",
       "Artículo 37. Restricciones para vinos con DOP."
+    ],
+    [
+      "BOE-A-2015-5633",
+      "title2",
+      "art-21",
+      "Artículo 21. Canon de superficie."
     ]
   ],
   "hecha": [
@@ -4873,6 +4879,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-4",
       "Artículo 4. La Dirección General de Servicios para la F"
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title3",
+      "art-21",
+      "Artículo 21. Recursos económicos."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title3",
+      "art-23",
+      "Artículo 23. Recursos económicos."
     ]
   ],
   "helipuertos": [
@@ -7627,6 +7645,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title2",
+      "art-5",
+      "Artículo 5. Prospección y detección de necesidades form"
     ]
   ],
   "herencia": [
@@ -9429,6 +9459,36 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-10",
       "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2015-4606",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo. Concepto general de vícti"
+    ],
+    [
+      "BOE-A-2015-4606",
+      "title4",
+      "art-23",
+      "Artículo 23. Evaluación individual de las víctimas a fi"
     ]
   ],
   "hepatitis": [
@@ -9740,6 +9800,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
     ],
     [
       "BOE-A-2015-8469",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 35/2006, de 28 de no"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-2109",
       "title2",
       "art-4",
       "Artículo 4. Modificación de la Ley 35/2006, de 28 de no"
@@ -10855,6 +10927,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-10",
       "Artículo 10. Transmisión «mortis causa» de acciones o p"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "hereditarias": [
@@ -13153,6 +13231,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-3",
       "Artículo 3. El Patronato."
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "herrera": [

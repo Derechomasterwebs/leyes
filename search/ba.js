@@ -8023,6 +8023,54 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2015-5163",
+      "title1",
+      "art-5",
+      "Artículo 5. Inspecciones a buques que no precisan el ce"
+    ],
+    [
+      "BOE-A-2015-5163",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimientos de tramitación de quejas y m"
+    ],
+    [
+      "BOE-A-2015-5163",
+      "title1",
+      "art-9",
+      "Artículo 9. Registros informáticos."
+    ],
+    [
+      "BOE-A-2015-2715",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-2715",
+      "title4",
+      "art-17",
+      "Artículo 17. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2015-2715",
+      "title4",
+      "art-34",
+      "Artículo 34. Objeto."
+    ],
+    [
+      "BOE-A-2015-2715",
+      "title4",
+      "art-35",
+      "Artículo 35. Procedimiento."
+    ],
+    [
+      "BOE-A-2015-2715",
+      "title4",
+      "art-36",
+      "Artículo 36. Ejercicio de la competencia sancionadora p"
     ]
   ],
   "basico": [
@@ -17549,6 +17597,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1515-2007-de-",
       "Artículo segundo. Modificación del Real Decreto 1515/20"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "bajas": [
@@ -18867,6 +18921,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-9",
       "Artículo 9. Criterios de otorgamiento y ponderación."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones de los Colegios."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title3",
+      "art-11",
+      "Artículo 11. Funciones de los Colegios."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines y funciones del Colegio."
     ]
   ],
   "bay": [
@@ -21695,6 +21767,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title8",
       "art-8-4",
       "Artículo 8. Identificación de precintos."
+    ],
+    [
+      "BOE-A-2015-3182",
+      "title1",
+      "art-1",
+      "Artículo 1. Canon por utilización de las aguas continen"
+    ],
+    [
+      "BOE-A-2015-3182",
+      "title1",
+      "art-3",
+      "Artículo 3. Base imponible."
+    ],
+    [
+      "BOE-A-2015-3182",
+      "title1",
+      "art-6",
+      "Artículo 6. Desagregación de la base imponible en las i"
     ]
   ],
   "barcelona": [
@@ -22441,6 +22531,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-104",
       "Artículo 104. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "barcos": [
@@ -23315,6 +23411,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title3",
+      "art-6",
+      "Artículo 6. Ejercicio de la profesión."
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-2",
+      "Artículo 2. Criterios generales."
     ]
   ],
   "bastaran": [
@@ -24563,6 +24677,42 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-11",
       "Artículo 11. Documentación que acompañe a la solicitud."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title3",
+      "art-12",
+      "Artículo 12. Asamblea General."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title4",
+      "art-33",
+      "Artículo 33. Competencias."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title3",
+      "art-13",
+      "Artículo 13. Asamblea General."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title4",
+      "art-33",
+      "Artículo 33. Competencias."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title5",
+      "art-28",
+      "Artículo 28. Sociedad de gestión de activos."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title9",
+      "art-80",
+      "Artículo 80. Infracciones graves."
     ]
   ],
   "bancarias": [
@@ -25105,6 +25255,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-6",
       "Artículo 6. Plazo de constitución del fondo de reserva."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title3",
+      "art-13",
+      "Artículo 13. Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title4",
+      "art-49",
+      "Artículo 49. Tesorería."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title3",
+      "art-14",
+      "Artículo 14. Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title4",
+      "art-51",
+      "Artículo 51. Tesorería."
     ]
   ],
   "bancario": [
@@ -25665,6 +25839,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-27",
       "Artículo 27. Forma de constituir las garantías."
+    ],
+    [
+      "BOE-A-2015-8168",
+      "title2",
+      "art-18",
+      "Artículo 18. De la colaboración con los funcionarios de"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title3",
+      "art-16-bis",
+      "Artículo 16 bis. Facultad de prohibir determinadas dist"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-65",
+      "Artículo 65. Carácter ejecutivo de las medidas."
     ]
   ],
   "basaran": [
@@ -26147,6 +26339,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-5",
       "Artículo 5. Autonomía pedagógica y acción tutorial."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title4",
+      "art-29",
+      "Artículo 29. Objetivos de recogida separada de RAEE."
     ]
   ],
   "bastantes": [
@@ -27077,6 +27275,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "basen": [
@@ -28619,6 +28823,42 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2015-6646",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-6646",
+      "title1",
+      "art-2",
+      "Artículo 2. Mapa de cobertura."
+    ],
+    [
+      "BOE-A-2015-6646",
+      "title1",
+      "art-3",
+      "Artículo 3. Informe preceptivo de la Secretaría de Esta"
+    ],
+    [
+      "BOE-A-2015-6646",
+      "title1",
+      "art-4",
+      "Artículo 4. Umbrales de referencia."
+    ],
+    [
+      "BOE-A-2015-6646",
+      "title1",
+      "art-5",
+      "Artículo 5. Publicación de información e informes de se"
+    ],
+    [
+      "BOE-A-2015-6646",
+      "title1",
+      "art-6",
+      "Artículo 6. Resolución de conflictos de acceso."
     ]
   ],
   "baremo": [
@@ -31947,6 +32187,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title22",
       "art-544-bis",
       "Artículo 544 bis."
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios específicos."
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-7",
+      "Artículo 7. Instalación de despachos."
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-8",
+      "Artículo 8. Fecha de efecto de la amortización de Notar"
     ]
   ],
   "barrio": [
@@ -32021,6 +32279,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title22",
       "art-544-bis",
       "Artículo 544 bis."
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-7",
+      "Artículo 7. Instalación de despachos."
     ]
   ],
   "balear": [
@@ -32659,6 +32923,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
     ]
   ],
   "baile": [
@@ -33679,6 +33949,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2015-2109",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto-ley 6/2012, d"
     ]
   ],
   "bajados": [
@@ -34635,6 +34911,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-9",
       "Artículo 9. Plan Sanitario frente a Legionella (PSL)."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "bar": [
@@ -34961,6 +35243,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title39",
       "art-17-7",
       "Artículo 17. Almacenamientos para pequeñas cantidades."
+    ],
+    [
+      "BOE-A-2015-5633",
+      "title2",
+      "art-15",
+      "Artículo 15. Base imponible."
     ]
   ],
   "ballenera": [
@@ -35981,6 +36269,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-81",
       "Artículo 81. Tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-7",
+      "Artículo 7. Instalación de despachos."
     ]
   ],
   "badajoz": [
@@ -36181,6 +36475,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-80",
       "Artículo 80. Prestaciones patrimoniales de carácter púb"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "ballesteros": [
@@ -36439,6 +36739,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Protocolo y escolta de la bandera de España"
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title5",
+      "art-30",
+      "Artículo 30. Sujetos responsables."
     ]
   ],
   "balancin": [
@@ -36885,6 +37191,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2015-5633",
+      "title2",
+      "art-15",
+      "Artículo 15. Base imponible."
+    ],
+    [
+      "BOE-A-2015-5633",
+      "title2",
+      "art-17",
+      "Artículo 17. Escala de gravamen."
     ]
   ],
   "barcazas": [
@@ -37209,6 +37527,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "balaguer": [
@@ -37317,6 +37641,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "bastanteados": [
@@ -39307,6 +39637,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "baix": [
@@ -40201,6 +40537,14 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ]
+  ],
+  "basauri": [
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ]
 };

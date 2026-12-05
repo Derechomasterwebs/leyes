@@ -403,6 +403,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2015-5952",
+      "title4",
+      "art-13",
+      "Artículo 13. Autorizaciones de liberación o puesta a di"
+    ],
+    [
+      "BOE-A-2015-2109",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto-ley 6/2012, d"
     ]
   ],
   "historico": [
@@ -7503,6 +7521,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-26",
       "Artículo 26. Secciones del Registro de Entidades Religi"
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza de la Real Academia de Ciencias "
     ]
   ],
   "historicos": [
@@ -11201,6 +11225,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "hidraulica": [
@@ -15719,6 +15755,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2015-3182",
+      "title1",
+      "art-4",
+      "Artículo 4. Potencia de las instalaciones hidroeléctric"
     ]
   ],
   "hipotecarios": [
@@ -16390,6 +16432,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
     ],
     [
       "BOE-A-2015-8469",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 1/2013, de 14 de may"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-42",
+      "Artículo 42. Pasivos obligatoriamente excluidos de la r"
+    ],
+    [
+      "BOE-A-2015-2109",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2015-2109",
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 1/2013, de 14 de may"
@@ -17147,6 +17207,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-8338",
+      "title3",
+      "art-10",
+      "Artículo 10. Colaboración en la conservación de las pub"
     ]
   ],
   "hipotecaria": [
@@ -18843,6 +18909,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 1/2013, de 14 de may"
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-44-quater",
+      "Artículo 44 quater. Exención del requerimiento mínimo d"
+    ],
+    [
+      "BOE-A-2015-2109",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2015-2109",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 1/2013, de 14 de may"
     ]
   ],
   "hipotesis": [
@@ -19439,6 +19535,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1515-2007-de-",
       "Artículo segundo. Modificación del Real Decreto 1515/20"
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "hipotecados": [
@@ -19879,6 +19981,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-hipotecaria-aprobada",
       "Artículo tercero. Modificación de la Ley Hipotecaria, a"
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "historial": [
@@ -20673,6 +20781,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-21",
       "Artículo 21. Inspecciones."
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
     ]
   ],
   "hipotecar": [
@@ -20901,6 +21015,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-23",
       "Artículo 23. Activos de cobertura admisibles para las c"
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "hiciere": [
@@ -21563,6 +21683,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-33",
       "Artículo 33. Obtención de certificados y copias de los "
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "hipotecarias": [
@@ -21841,6 +21967,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-27",
       "Artículo 27. Activos de cobertura admisibles para otros"
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
     ]
   ],
   "hipotecado": [
@@ -21972,6 +22104,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
     ],
     [
       "BOE-A-2015-8469",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2015-2109",
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto-ley 6/2012, d"
@@ -22109,6 +22253,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-3",
       "Artículo 3. Ámbito de aplicación y desarrollo mediante "
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "hilo": [
@@ -22795,6 +22945,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-101",
       "Artículo 101. Régimen."
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "hitos": [
@@ -23427,6 +23583,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-27",
       "Artículo 27. Criterios de evaluación de las solicitudes"
+    ],
+    [
+      "BOE-A-2015-5633",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del título V de la Ley 34/1998"
+    ],
+    [
+      "BOE-A-2015-5633",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del título VI de la Ley 34/199"
     ]
   ],
   "hidroelectricos": [
@@ -23711,6 +23879,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2015-3182",
+      "title1",
+      "art-13",
+      "Artículo 13. Garantía de protección del dominio público"
     ]
   ],
   "hiciese": [
@@ -24127,6 +24301,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title3",
+      "art-25",
+      "Artículo 25. Pagos y recaudación de cuotas."
+    ],
+    [
+      "BOE-A-2015-2715",
+      "title4",
+      "art-18",
+      "Artículo 18. Del destino de los bienes y productos rete"
     ]
   ],
   "hipocarbonicos": [
@@ -27461,6 +27647,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2015-3182",
+      "title1",
+      "art-4",
+      "Artículo 4. Potencia de las instalaciones hidroeléctric"
+    ],
+    [
+      "BOE-A-2015-3182",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2015-3182",
+      "title1",
+      "art-8",
+      "Artículo 8. Cálculo del Canon."
     ]
   ],
   "hidroelectrico": [
@@ -27639,6 +27843,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-22",
       "Artículo 22. Aprovechamientos hidráulicos necesarios pa"
+    ],
+    [
+      "BOE-A-2015-3182",
+      "title1",
+      "art-2",
+      "Artículo 2. Contribuyentes."
+    ],
+    [
+      "BOE-A-2015-3182",
+      "title1",
+      "art-3",
+      "Artículo 3. Base imponible."
+    ],
+    [
+      "BOE-A-2015-3182",
+      "title1",
+      "art-4",
+      "Artículo 4. Potencia de las instalaciones hidroeléctric"
+    ],
+    [
+      "BOE-A-2015-3182",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2015-3182",
+      "title1",
+      "art-9",
+      "Artículo 9. Devengo."
     ]
   ],
   "hilos": [
@@ -27739,6 +27973,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-59",
       "Artículo 59."
+    ],
+    [
+      "BOE-A-2015-5633",
+      "title2",
+      "art-22",
+      "Artículo 22. Pagos a los propietarios de los terrenos s"
     ]
   ],
   "hilado": [
@@ -28339,6 +28579,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-9",
       "Artículo 9. Organización del Establecimiento Penitencia"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ],
   "hibridada": [
@@ -29889,6 +30135,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-10",
       "Artículo 10. Vigilancia de la salud."
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-2011-de-21-de-jul",
+      "Artículo segundo. Modificación de la Ley 20/2011, de 21"
     ]
   ],
   "hincapie": [
@@ -31129,6 +31381,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-10",
       "Artículo 10. Responsabilidades de los profesionales en "
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
     ]
   ],
   "hipodermicas": [

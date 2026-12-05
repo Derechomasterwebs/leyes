@@ -2491,6 +2491,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title26",
       "art-8-5",
       "Artículo 8. Cimentaciones."
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title5",
+      "art-36",
+      "Artículo 36. Infracciones graves."
     ]
   ],
   "unicamente": [
@@ -15095,6 +15113,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-28",
       "Artículo 28. Remisión del expediente."
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
     ]
   ],
   "unanimemente": [
@@ -15139,6 +15163,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-5",
       "Artículo 5. Nombramiento y mandato."
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
     ]
   ],
   "uniprovinciales": [
@@ -15795,6 +15825,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-107",
       "Artículo 107. Anticipos a favor de los Ayuntamientos po"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "universalmente": [
@@ -16225,6 +16261,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-5952",
+      "title4",
+      "art-7",
+      "Artículo 7. Régimen de adopción de acuerdos."
     ]
   ],
   "unidas": [
@@ -17797,6 +17839,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title2",
+      "art-7",
+      "Artículo 7. Financiación."
     ]
   ],
   "unificacion": [
@@ -18141,6 +18189,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "unitario": [
@@ -20707,6 +20761,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2015-8168",
+      "title2",
+      "art-24",
+      "Artículo 24. Información del Sistema de Inspección de T"
     ]
   ],
   "unida": [
@@ -21063,6 +21123,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2015-4606",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo. Concepto general de vícti"
     ]
   ],
   "unido": [
@@ -21533,6 +21605,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title4",
+      "art-42",
+      "Artículo 42. Vigencia de los cargos."
     ]
   ],
   "unipersonales": [
@@ -23639,6 +23717,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "articulo-undecimo-modificacion-de-la-ley-14-1994-de-1-de-jun",
       "Artículo undécimo. Modificación de la Ley 14/1994, de 1"
+    ],
+    [
+      "BOE-A-2015-7731",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-37-2007-de-16-de-novie",
+      "Artículo único. Modificación de la Ley 37/2007, de 16 d"
     ]
   ],
   "unifamiliares": [
@@ -24033,6 +24117,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title14",
       "art-22-2",
       "Artículo 22. Trasvase a/o desde equipos de transporte."
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
     ]
   ],
   "undecies": [
@@ -24533,6 +24629,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-13",
       "Artículo 13. Requisitos particulares de medida de las i"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-4520",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-4520",
+      "title1",
+      "art-3",
+      "Artículo 3. Sistema unificado de información del sector"
     ]
   ],
   "unit": [
@@ -25651,6 +25765,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-53",
       "Artículo 53. Procedimiento de nombramiento."
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "uniforme": [
@@ -27193,6 +27313,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-2671",
+      "title3",
+      "art-5",
+      "Artículo 5. Integración de ventanillas únicas presencia"
     ]
   ],
   "unificar": [
@@ -27345,6 +27471,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-11",
       "Artículo 11. Dirección General de Cartera Básica de Ser"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "unira": [
@@ -27773,6 +27905,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Anotación."
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "unidos": [
@@ -28213,6 +28351,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2015-246",
+      "title1",
+      "art-2",
+      "Artículo 2. Especialidades."
     ]
   ],
   "unificadas": [
@@ -28473,6 +28623,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-28",
       "Artículo 28. De la omisión de la función interventora."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title5",
+      "art-25",
+      "Artículo 25. Atribuciones del Presidente de la Junta."
     ]
   ],
   "unipersonal": [
@@ -28817,6 +28973,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2015-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Registro de primeros compradores."
     ]
   ],
   "unifican": [
@@ -30297,6 +30459,14 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-20",
       "Artículo 20. Marcado CE."
+    ]
+  ],
+  "understanding": [
+    [
+      "BOE-A-2015-5163",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimientos de tramitación de quejas y m"
     ]
   ]
 };

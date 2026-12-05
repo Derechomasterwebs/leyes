@@ -8287,6 +8287,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-8168",
+      "title2",
+      "art-16",
+      "Artículo 16. Auxilio y colaboración con la Inspección d"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title3",
+      "art-17",
+      "Artículo 17. Obstáculos a la resolubilidad de entidades"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-43",
+      "Artículo 43. Pasivos susceptibles de exclusión de la re"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-53",
+      "Artículo 53. Mecanismos de financiación y dotación pres"
     ]
   ],
   "citados": [
@@ -10927,6 +10951,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-22",
       "Artículo 22. Requisitos de las denominaciones."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title4",
+      "art-36",
+      "Artículo 36. Representación."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title4",
+      "art-36",
+      "Artículo 36. Representación."
     ]
   ],
   "cincuenta": [
@@ -17827,6 +17863,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-9",
       "Artículo 9. Certificación de los datos inscritos."
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "ciclo": [
@@ -22013,6 +22055,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2015-2715",
+      "title2",
+      "art-8",
+      "Artículo 8. Concurrencia de procedimientos y sanciones."
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title4",
+      "art-27",
+      "Artículo 27. Espectáculos y actividades recreativas."
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title5",
+      "art-37",
+      "Artículo 37. Infracciones leves."
     ]
   ],
   "citara": [
@@ -22645,6 +22705,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title5",
+      "art-27",
+      "Artículo 27. Quórum y derecho a voto en las juntas de e"
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "ciertas": [
@@ -23151,6 +23229,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-3",
       "Artículo 3. Permisos para investigación o conservación "
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title3",
+      "art-17",
+      "Artículo 17. Obstáculos a la resolubilidad de entidades"
     ]
   ],
   "circunscrita": [
@@ -23901,6 +23991,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-27",
       "Artículo 27. Emplazamientos y comunicaciones judiciales"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "ciencia": [
@@ -27679,6 +27775,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Entidades inscribibles."
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "circunscripcion": [
@@ -32977,6 +33079,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-109",
       "Artículo 109. Información a suministrar por las Corpora"
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title4",
+      "art-30",
+      "Artículo 30. Funciones."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title4",
+      "art-30",
+      "Artículo 30. Funciones."
     ]
   ],
   "cinematograficas": [
@@ -36785,6 +36899,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "circos": [
@@ -38475,6 +38595,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-11",
       "Artículo 11. Requisitos de medida de las instalaciones "
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title2",
+      "art-10",
+      "Artículo 10. Información para los centros de preparació"
     ]
   ],
   "circunstanciada": [
@@ -38717,6 +38843,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-2015-8168",
+      "title2",
+      "art-17",
+      "Artículo 17. Colaboración de la Inspección de Trabajo y"
     ]
   ],
   "cincos": [
@@ -39863,6 +39995,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-14",
       "Artículo 14. Exposición especialmente autorizada."
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
     ]
   ],
   "ciclista": [
@@ -42549,6 +42687,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-6",
       "Artículo 6. Tramitación del DUE para el cese de activid"
+    ],
+    [
+      "BOE-A-2015-6520",
+      "title3",
+      "art-8",
+      "Artículo 8. Agenda Electrónica Notarial."
     ]
   ],
   "cite": [
@@ -42629,6 +42773,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2015-7731",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-37-2007-de-16-de-novie",
+      "Artículo único. Modificación de la Ley 37/2007, de 16 d"
     ]
   ],
   "cinendose": [
@@ -43987,6 +44137,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
       "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
     ]
   ],
   "circulados": [
@@ -44623,6 +44779,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-29",
       "Artículo 29. Medidas de protección contra el ciberacoso"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ],
   "cinta": [
@@ -45009,6 +45171,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title21",
       "art-24-3",
       "Artículo 24. Otras condiciones."
+    ],
+    [
+      "BOE-A-2015-6838",
+      "title5",
+      "art-13",
+      "Artículo 13. Asientos registrales."
+    ],
+    [
+      "BOE-A-2015-6838",
+      "title5",
+      "art-14",
+      "Artículo 14. Base de datos central."
     ]
   ],
   "ciemat": [
@@ -46147,6 +46321,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-81",
       "Artículo 81. Prestación de servicios con armas."
+    ],
+    [
+      "BOE-A-2015-8168",
+      "title3",
+      "art-35",
+      "Artículo 35. Participación institucional."
     ]
   ],
   "cierra": [
@@ -46419,6 +46599,42 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-7",
       "Artículo 7. Tramitación del DUE para el cese de activid"
+    ],
+    [
+      "BOE-A-2015-6520",
+      "title2",
+      "art-5",
+      "Artículo 5. Cumplimentación de los estatutos-tipo."
+    ],
+    [
+      "BOE-A-2015-6520",
+      "title2",
+      "art-7",
+      "Artículo 7. Remisión de la escritura de constitución al"
+    ],
+    [
+      "BOE-A-2015-6520",
+      "title3",
+      "art-8",
+      "Artículo 8. Agenda Electrónica Notarial."
+    ],
+    [
+      "BOE-A-2015-1320",
+      "title3",
+      "art-5",
+      "Artículo 5. Tramitación del Documento Único Electrónico"
+    ],
+    [
+      "BOE-A-2015-2671",
+      "title2",
+      "art-3",
+      "Artículo 3. Organización."
+    ],
+    [
+      "BOE-A-2015-2671",
+      "title3",
+      "art-5",
+      "Artículo 5. Integración de ventanillas únicas presencia"
     ]
   ],
   "circulaciones": [
@@ -48413,6 +48629,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-10",
       "Artículo 10. Difusión de la información."
+    ],
+    [
+      "BOE-A-2015-8442",
+      "title2",
+      "art-5",
+      "Artículo 5. Creación de un Diploma de Acreditación o de"
+    ],
+    [
+      "BOE-A-2015-8442",
+      "title2",
+      "art-6",
+      "Artículo 6. Publicación del acuerdo de creación de un D"
     ]
   ],
   "citrato": [
@@ -49117,6 +49345,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Secretaría de Estado de Seguridad."
+    ],
+    [
+      "BOE-A-2015-5952",
+      "title3",
+      "art-3",
+      "Artículo 3. Secretaría de la Comisión."
     ]
   ],
   "cibercriminalidad": [
@@ -50031,6 +50265,22 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ]
+  ],
+  "ciutadella": [
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
+    ]
+  ],
+  "ciempozuelos": [
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ]
 };

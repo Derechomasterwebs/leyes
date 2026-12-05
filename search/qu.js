@@ -8535,6 +8535,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title9",
       "art-36",
       "Artículo 36. Refrendo del certificado de conformidad."
+    ],
+    [
+      "BOE-A-2015-6708",
+      "title3",
+      "art-14",
+      "Artículo 14. Acreditación institucional de centros de u"
     ]
   ],
   "quirurgica": [
@@ -8869,6 +8875,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title10",
       "art-156",
       "Artículo 156. Paradas."
+    ],
+    [
+      "BOE-A-2015-4780",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios de reparto de los ingresos entre "
     ]
   ],
   "quorum": [
@@ -9441,6 +9453,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-20",
       "Artículo 20. Procedimiento de cancelación solicitada po"
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title5",
+      "art-27",
+      "Artículo 27. Quórum y derecho a voto en las juntas de e"
+    ],
+    [
+      "BOE-A-2015-6837",
+      "title2",
+      "art-10",
+      "Artículo 10. Suspensión y disolución de las organizacio"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title5",
+      "art-34",
+      "Artículo 34. Régimen especial de la suscripción o adqui"
+    ],
+    [
+      "BOE-A-2015-5952",
+      "title3",
+      "art-4",
+      "Artículo 4. Régimen supletorio."
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "quejas": [
@@ -13991,6 +14033,66 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title10",
       "art-33",
       "Artículo 33. Memoria Anual."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-8168",
+      "title1",
+      "art-10",
+      "Artículo 10. Deber de sigilo e incompatibilidades."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title2",
+      "art-4",
+      "Artículo 4. Actos y resoluciones corporativas."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title2",
+      "art-6",
+      "Artículo 6. Servicio de atención a colegiados y a consu"
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title2",
+      "art-8",
+      "Artículo 8. Memoria anual."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title2",
+      "art-4",
+      "Artículo 4. Actos y resoluciones corporativas."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title2",
+      "art-6",
+      "Artículo 6. Servicio de atención a colegiados y a los c"
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title2",
+      "art-7",
+      "Artículo 7. Memoria anual."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title3",
+      "art-10",
+      "Artículo 10. Servicios."
+    ],
+    [
+      "BOE-A-2015-5163",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimientos de tramitación de quejas y m"
     ]
   ],
   "quinto": [
@@ -15343,6 +15445,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title13",
       "art-57",
       "Artículo 57. Disolución del Colegio."
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "quieran": [
@@ -15879,6 +15987,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-6",
       "Artículo 6. Información complementaria."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "quebrantos": [
@@ -16191,6 +16311,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-37",
       "Artículo 37. Sustitución."
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "quedado": [
@@ -18645,6 +18771,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-10",
       "Artículo 10. Requisitos adicionales en comarcas o unida"
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title2",
+      "art-6",
+      "Artículo 6. Académicos Supernumerarios."
     ]
   ],
   "quepa": [
@@ -19259,6 +19391,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title4",
+      "art-45",
+      "Artículo 45. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title4",
+      "art-47",
+      "Artículo 47. Adopción de acuerdos."
     ]
   ],
   "quaterdecies": [
@@ -20895,6 +21045,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "quebrantado": [
@@ -20921,6 +21077,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "quebrantarse": [
@@ -21077,6 +21239,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title13",
       "art-277",
       "Artículo 277."
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "quorums": [
@@ -21240,6 +21408,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
     ],
     [
       "BOE-A-2015-8469",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 35/2006, de 28 de no"
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2015-2109",
       "title2",
       "art-4",
       "Artículo 4. Modificación de la Ley 35/2006, de 28 de no"
@@ -21899,6 +22079,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-4",
       "Artículo 4. Trazabilidad y certificación de los materia"
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title2",
+      "art-1",
+      "Artículo 1. Organizaciones Colegiales. Definición. Pers"
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title3",
+      "art-17",
+      "Artículo 17. Colegiación, ingresos y traslados."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "quimico": [
@@ -23291,6 +23489,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-3",
       "Artículo 3. Gestión y devolución de los depósitos const"
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-12",
+      "Artículo 12. Transmisión de la información."
     ]
   ],
   "quirurgicos": [
@@ -23713,6 +23917,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-2015-5633",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del título III de la Ley 34/19"
     ]
   ],
   "querosenos": [
@@ -24025,6 +24235,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "quita": [
@@ -24153,6 +24369,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-16",
       "Artículo 16. Régimen de cobranza."
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "quebrantare": [
@@ -25855,6 +26077,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title5",
+      "art-35",
+      "Artículo 35. Infracciones muy graves."
     ]
   ],
   "quebrantaren": [
@@ -26869,6 +27097,14 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "quintana": [
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-7",
+      "Artículo 7. Instalación de despachos."
     ]
   ]
 };

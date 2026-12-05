@@ -849,6 +849,24 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title7",
       "art-75",
       "Artículo 75."
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title3",
+      "art-19",
+      "Artículo 19. Disposiciones comunes a las diligencias de"
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title5",
+      "art-36",
+      "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title5",
+      "art-49",
+      "Artículo 49. Medidas de carácter provisional."
     ]
   ],
   "dramaticos": [

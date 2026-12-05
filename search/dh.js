@@ -23,6 +23,12 @@ window.BOE_SEARCH_SHARDS["dh"] = {
       "title1",
       "art-16",
       "Artículo 16. Modificación del Real Decreto 1164/2001, d"
+    ],
+    [
+      "BOE-A-2015-7765",
+      "title2",
+      "art-5",
+      "Artículo 5. Precio unitario para la financiación de los"
     ]
   ],
   "dha": [
@@ -31,6 +37,12 @@ window.BOE_SEARCH_SHARDS["dh"] = {
       "title1",
       "art-16",
       "Artículo 16. Modificación del Real Decreto 1164/2001, d"
+    ],
+    [
+      "BOE-A-2015-7765",
+      "title2",
+      "art-5",
+      "Artículo 5. Precio unitario para la financiación de los"
     ]
   ]
 };

@@ -8085,6 +8085,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-23",
       "Artículo 23. Facultad de certificar."
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title4",
+      "art-20",
+      "Artículo 20. Requisitos y funcionamiento de las instala"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title4",
+      "art-23",
+      "Artículo 23. Información sobre la recogida y transporte"
     ]
   ],
   "emitir": [
@@ -10467,6 +10485,36 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-7",
       "Artículo 7. Presidente de la Comisión."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title4",
+      "art-45",
+      "Artículo 45. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title5",
+      "art-29",
+      "Artículo 29. Clases de votaciones."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title4",
+      "art-47",
+      "Artículo 47. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title5",
+      "art-25",
+      "Artículo 25. Atribuciones del Presidente de la Junta."
+    ],
+    [
+      "BOE-A-2015-4780",
+      "title1",
+      "art-7",
+      "Artículo 7. Órgano de control de la gestión de los dere"
     ]
   ],
   "emergencias": [
@@ -15719,6 +15767,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title4",
+      "art-32",
+      "Artículo 32. Órganos de Gobierno."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title4",
+      "art-32",
+      "Artículo 32. Órganos de Gobierno."
     ]
   ],
   "embargo": [
@@ -20023,6 +20083,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title2",
+      "art-6",
+      "Artículo 6. Plan de recuperación."
     ]
   ],
   "empleabilidad": [
@@ -23823,6 +23889,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-2",
       "Artículo 2. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2015-8168",
+      "title2",
+      "art-18",
+      "Artículo 18. De la colaboración con los funcionarios de"
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title5",
+      "art-29",
+      "Artículo 29. Clases de votaciones."
+    ],
+    [
+      "BOE-A-2015-4781",
+      "title1",
+      "art-6",
+      "Artículo 6. Carga de trabajo."
     ]
   ],
   "embutida": [
@@ -24073,6 +24157,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones de los Colegios."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title5",
+      "art-62",
+      "Artículo 62. Sanciones."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title3",
+      "art-11",
+      "Artículo 11. Funciones de los Colegios."
     ]
   ],
   "empleen": [
@@ -24765,6 +24873,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title9",
       "art-3-5",
       "Artículo 3. Generalidades."
+    ],
+    [
+      "BOE-A-2015-4780",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligaciones de las entidades participantes"
     ]
   ],
   "empleadas": [
@@ -25619,6 +25733,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title3",
+      "art-21",
+      "Artículo 21. Medidas de seguridad extraordinarias."
     ]
   ],
   "emas": [
@@ -25741,6 +25861,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-14",
       "Artículo 14. Tipo de proyectos."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title5",
+      "art-31",
+      "Artículo 31. Tratamiento especifico de RAEE."
     ]
   ],
   "emitidas": [
@@ -27209,6 +27335,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-31",
       "Artículo 31. Descripción de las diligencias de obtenció"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones para la actuación temprana."
     ]
   ],
   "emplean": [
@@ -28745,6 +28877,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title10",
       "art-38",
       "Artículo 38. Emisiones sonoras."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones de los Colegios."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title4",
+      "art-30",
+      "Artículo 30. Funciones."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title3",
+      "art-11",
+      "Artículo 11. Funciones de los Colegios."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title4",
+      "art-30",
+      "Artículo 30. Funciones."
     ]
   ],
   "empleara": [
@@ -29431,6 +29587,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-92",
       "Artículo 92. Entregas a cuenta."
+    ],
+    [
+      "BOE-A-2015-4520",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2049",
+      "title1",
+      "art-8",
+      "Artículo 8. Convocatoria, instrucción, resolución y pag"
+    ],
+    [
+      "BOE-A-2015-2050",
+      "title1",
+      "art-8",
+      "Artículo 8. Convocatoria, instrucción, resolución y pag"
     ]
   ],
   "emitidos": [
@@ -31441,6 +31615,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title3",
+      "art-10",
+      "Artículo 10. Formación programada por las empresas."
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title5",
+      "art-22",
+      "Artículo 22. Sistema integrado de información."
     ]
   ],
   "emitio": [
@@ -32369,6 +32555,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-18",
       "Artículo 18. Atribuciones de la Comisión Permanente."
+    ],
+    [
+      "BOE-A-2015-6838",
+      "title3",
+      "art-5",
+      "Artículo 5. Procedimiento para la extinción de la autor"
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2015-2715",
+      "title4",
+      "art-33",
+      "Artículo 33. Procedimiento de suspensión condicional."
     ]
   ],
   "empleador": [
@@ -33253,6 +33457,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-115",
       "Artículo 115. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2015-6838",
+      "title4",
+      "art-9",
+      "Artículo 9. Masa salarial."
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "embarazo": [
@@ -34663,6 +34885,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-8",
       "Artículo 8. Ensayos clínicos con mujeres embarazadas o "
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ],
   "embriaguez": [
@@ -37493,6 +37721,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-7",
+      "Artículo 7. Instalación de despachos."
     ]
   ],
   "embarcados": [
@@ -40933,6 +41167,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-11",
       "Artículo 11. Umbrales indicativos de patrimonio familia"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "emprendedor": [
@@ -41223,6 +41463,54 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-7",
       "Artículo 7. Tramitación del DUE para el cese de activid"
+    ],
+    [
+      "BOE-A-2015-6520",
+      "title2",
+      "art-7",
+      "Artículo 7. Remisión de la escritura de constitución al"
+    ],
+    [
+      "BOE-A-2015-6520",
+      "title4",
+      "art-9",
+      "Artículo 9. Bolsa de denominaciones sociales con reserv"
+    ],
+    [
+      "BOE-A-2015-1320",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la disposi"
+    ],
+    [
+      "BOE-A-2015-1320",
+      "title1",
+      "art-2",
+      "Artículo 2. Puntos de Atención al Emprendedor."
+    ],
+    [
+      "BOE-A-2015-2671",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-2671",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-2671",
+      "title2",
+      "art-3",
+      "Artículo 3. Organización."
+    ],
+    [
+      "BOE-A-2015-2671",
+      "title2",
+      "art-4",
+      "Artículo 4. Servicios."
     ]
   ],
   "emprendedores": [
@@ -41579,6 +41867,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-64",
       "Artículo 64. Régimen transitorio de la reducción de ing"
+    ],
+    [
+      "BOE-A-2015-6520",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-2671",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-2671",
+      "title2",
+      "art-3",
+      "Artículo 3. Organización."
+    ],
+    [
+      "BOE-A-2015-2671",
+      "title2",
+      "art-4",
+      "Artículo 4. Servicios."
     ]
   ],
   "embalaje": [
@@ -42567,6 +42879,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-8338",
+      "title3",
+      "art-6",
+      "Artículo 6. Gestión del depósito legal de las publicaci"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-53",
+      "Artículo 53. Mecanismos de financiación y dotación pres"
+    ],
+    [
+      "BOE-A-2015-4681",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2015-4682",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
     ]
   ],
   "embalajes": [
@@ -43115,6 +43451,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title10",
       "art-190",
       "Artículo 190. Competencias."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "emplazamientos": [
@@ -44895,6 +45237,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title5",
+      "art-22",
+      "Artículo 22. Sistema integrado de información."
     ]
   ],
   "emisoras": [
@@ -45425,6 +45773,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-52",
+      "Artículo 52. FROB."
     ]
   ],
   "emisor": [
@@ -49397,6 +49751,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "emitirlo": [
@@ -49707,6 +50067,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1434-2002-de-",
       "Artículo segundo. Modificación del Real Decreto 1434/20"
+    ],
+    [
+      "BOE-A-2015-5163",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimientos de tramitación de quejas y m"
     ]
   ],
   "emanen": [
@@ -49891,6 +50257,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-9",
       "Artículo 9. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2015-4781",
+      "title3",
+      "art-22",
+      "Artículo 22. Curso para la obtención del diploma de est"
     ]
   ],
   "emprestitos": [
@@ -50555,6 +50927,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2015-2715",
+      "title4",
+      "art-35",
+      "Artículo 35. Procedimiento."
     ]
   ],
   "emitiendose": [
@@ -50841,6 +51219,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-4606",
+      "title5",
+      "art-28",
+      "Artículo 28. Funciones de las Oficinas de Asistencia a "
     ]
   ],
   "emana": [
@@ -51019,6 +51403,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Oficina Nacional de Coordinación de la Red "
+    ],
+    [
+      "BOE-A-2015-5163",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimientos de tramitación de quejas y m"
     ]
   ],
   "empresaria": [
@@ -51519,6 +51909,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2015-7765",
+      "title1",
+      "art-4",
+      "Artículo 4. Prestaciones y ayudas públicas inembargable"
+    ],
+    [
+      "BOE-A-2015-5952",
+      "title4",
+      "art-13",
+      "Artículo 13. Autorizaciones de liberación o puesta a di"
     ]
   ],
   "empezando": [
@@ -51635,6 +52043,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-8",
       "Artículo 8. Desarrollo del procedimiento de subasta."
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title5",
+      "art-29",
+      "Artículo 29. Clases de votaciones."
     ]
   ],
   "emancipadas": [
@@ -52699,6 +53119,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-4606",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo. Concepto general de vícti"
     ]
   ],
   "emblemas": [
@@ -53861,6 +54287,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2015-3182",
+      "title1",
+      "art-6",
+      "Artículo 6. Desagregación de la base imponible en las i"
     ]
   ],
   "embalse": [
@@ -54295,6 +54727,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-3182",
+      "title1",
+      "art-6",
+      "Artículo 6. Desagregación de la base imponible en las i"
+    ],
+    [
+      "BOE-A-2015-3182",
+      "title1",
+      "art-8",
+      "Artículo 8. Cálculo del Canon."
     ]
   ],
   "embarcaderos": [
@@ -54469,6 +54913,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title26",
       "art-9-5",
       "Artículo 9. Cubetos."
+    ],
+    [
+      "BOE-A-2015-3182",
+      "title1",
+      "art-6",
+      "Artículo 6. Desagregación de la base imponible en las i"
     ]
   ],
   "embargar": [
@@ -55261,6 +55711,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "embarguen": [
@@ -56443,6 +56899,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-5",
       "Artículo 5. Requisitos y documentación."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title2",
+      "art-8",
+      "Artículo 8. Acreditación de la identidad de los ciudada"
     ]
   ],
   "emplazando": [
@@ -57345,6 +57813,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-5",
       "Artículo 5. Requisitos y documentación."
+    ],
+    [
+      "BOE-A-2015-8168",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y objeto del Sistema de Inspecci"
+    ],
+    [
+      "BOE-A-2015-8168",
+      "title2",
+      "art-19",
+      "Artículo 19. Ámbito de actuación de la Inspección de Tr"
     ]
   ],
   "ema": [
@@ -57733,6 +58213,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-14-2013-de-27-de-sep",
       "Artículo tercero. Modificación de la Ley 14/2013, de 27"
+    ],
+    [
+      "BOE-A-2015-4681",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2015-4682",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
     ]
   ],
   "empresariado": [
@@ -57911,6 +58403,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-5",
       "Artículo 5. Requisitos y documentación."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title5",
+      "art-42",
+      "Artículo 42. Reparación del daño e indemnización."
     ]
   ],
   "empeorado": [
@@ -59083,6 +59587,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2015-2671",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-2671",
+      "title3",
+      "art-6",
+      "Artículo 6. Integración de ventanillas electrónicas."
     ]
   ],
   "emeticos": [
@@ -59713,6 +60229,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-66",
       "Artículo 66."
+    ],
+    [
+      "BOE-A-2015-6104",
+      "title3",
+      "art-9",
+      "Artículo 9. Miembros de Honor."
     ]
   ],
   "embates": [
@@ -60949,6 +61471,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-73",
       "Artículo 73. Principios generales."
+    ],
+    [
+      "BOE-A-2015-5163",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimientos de tramitación de quejas y m"
     ]
   ],
   "emulsionar": [

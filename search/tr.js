@@ -10811,6 +10811,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Competencia administrativa."
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "traslado": [
@@ -17241,6 +17247,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-56",
       "Artículo 56. Cantidades máximas permitidas."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-67",
+      "Artículo 67. Transmisión parcial de activos y pasivos."
     ]
   ],
   "tripulacion": [
@@ -20399,6 +20411,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-71",
       "Artículo 71. Canon por utilización de las líneas ferrov"
+    ],
+    [
+      "BOE-A-2015-5163",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimientos de tramitación de quejas y m"
     ]
   ],
   "tramitados": [
@@ -21019,6 +21037,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-107",
       "Artículo 107. Anticipos a favor de los Ayuntamientos po"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "transitoria": [
@@ -24653,6 +24677,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-20",
       "Artículo 20. Contratos."
+    ],
+    [
+      "BOE-A-2015-2715",
+      "title4",
+      "art-29",
+      "Artículo 29. Reconocimiento de responsabilidad."
     ]
   ],
   "trabajos": [
@@ -29249,6 +29279,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title10",
       "art-194",
       "Artículo 194. Helicópteros."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-10",
+      "Artículo 10. Documento de transporte."
     ]
   ],
   "traspasar": [
@@ -35043,6 +35079,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title4",
+      "art-41",
+      "Artículo 41. Vigencia de los cargos."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title4",
+      "art-42",
+      "Artículo 42. Vigencia de los cargos."
     ]
   ],
   "transferidas": [
@@ -37401,6 +37449,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-10",
       "Artículo 10. Estrategia Española de Activación para el "
+    ],
+    [
+      "BOE-A-2015-6104",
+      "title4",
+      "art-25",
+      "Artículo 25. Secciones y comisiones."
+    ],
+    [
+      "BOE-A-2015-4781",
+      "title3",
+      "art-19",
+      "Artículo 19. Cursos de altos estudios de la defensa nac"
+    ],
+    [
+      "BOE-A-2015-4781",
+      "title3",
+      "art-22",
+      "Artículo 22. Curso para la obtención del diploma de est"
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title3",
+      "art-11",
+      "Artículo 11. Oferta formativa para trabajadores ocupado"
     ]
   ],
   "trayectoria": [
@@ -38123,6 +38195,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-10",
       "Artículo 10. Estrategia Española de Activación para el "
+    ],
+    [
+      "BOE-A-2015-5633",
+      "title2",
+      "art-21",
+      "Artículo 21. Canon de superficie."
     ]
   ],
   "trabajado": [
@@ -42570,6 +42648,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
     ],
     [
       "BOE-A-2015-8469",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación del Real Decreto-ley 20/2012, "
+    ],
+    [
+      "BOE-A-2015-2109",
       "title2",
       "art-6",
       "Artículo 6. Modificación del Real Decreto-ley 20/2012, "
@@ -48525,6 +48609,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title2",
+      "art-11",
+      "Artículo 11. Seguimiento de las medidas de actuación te"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title2",
+      "art-8",
+      "Artículo 8. Registro Integrado Industrial."
     ]
   ],
   "transicion": [
@@ -51613,6 +51709,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-45",
       "Artículo 45. Las comunicaciones orales, escritas o tele"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "transmisibles": [
@@ -52083,6 +52185,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-4",
       "Artículo 4. Producción de patata de siembra."
+    ],
+    [
+      "BOE-A-2015-2050",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-2050",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "trasladara": [
@@ -54351,6 +54465,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-8",
+      "Artículo 8. Documento de trazabilidad."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-9",
+      "Artículo 9. Declaración de recogida."
+    ],
+    [
+      "BOE-A-2015-246",
+      "title1",
+      "art-2",
+      "Artículo 2. Especialidades."
     ]
   ],
   "transferir": [
@@ -57717,6 +57849,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-16",
       "Artículo 16. Disponibilidad del sistema LexNET."
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "transmisor": [
@@ -61421,6 +61559,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-30",
       "Artículo 30. Evaluación individual de las víctimas a fi"
+    ],
+    [
+      "BOE-A-2015-4606",
+      "title4",
+      "art-24",
+      "Artículo 24. Competencia y procedimiento de evaluación."
     ]
   ],
   "trimestre": [
@@ -63871,6 +64015,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2015-3182",
+      "title1",
+      "art-14",
+      "Artículo 14. Protección y mejora del dominio público hi"
     ]
   ],
   "trabajasen": [
@@ -64315,6 +64465,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title9",
       "art-159",
       "Artículo 159. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2015-7731",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-37-2007-de-16-de-novie",
+      "Artículo único. Modificación de la Ley 37/2007, de 16 d"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-70-bis",
+      "Artículo 70 bis. Facultades de suspensión tras la apert"
     ]
   ],
   "trasladen": [
@@ -64575,6 +64737,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-8",
       "Artículo 8. Notificación previa de traslado."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title4",
+      "art-27",
+      "Artículo 27. Información sobre la recogida de RAEE de l"
     ]
   ],
   "tradicion": [
@@ -64787,6 +64955,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-4",
       "Artículo 4. Sede y tratamiento."
+    ],
+    [
+      "BOE-A-2015-7045",
+      "title1",
+      "art-1",
+      "Artículo 1. Concesión de la nacionalidad española por c"
     ]
   ],
   "transitar": [
@@ -67329,6 +67503,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y denominaciones."
+    ],
+    [
+      "BOE-A-2015-8338",
+      "title3",
+      "art-9",
+      "Artículo 9. Conservación y acceso de las publicaciones "
     ]
   ],
   "tramitado": [
@@ -68105,6 +68285,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-15",
       "Artículo 15. Ejecución por funcionarios diplomáticos y "
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
     ]
   ],
   "tratase": [
@@ -68863,6 +69055,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "transgresion": [
@@ -69311,6 +69515,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-19",
       "Artículo 19. Funciones de las Oficinas de Asistencia a "
+    ],
+    [
+      "BOE-A-2015-3714",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido de las inscripciones."
     ]
   ],
   "tracto": [
@@ -69601,6 +69811,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
     ]
   ],
   "tramitaran": [
@@ -71515,6 +71731,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title5",
+      "art-40",
+      "Artículo 40. Prescripción de las sanciones."
     ]
   ],
   "tratan": [
@@ -71673,6 +71901,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-4",
       "Artículo 4. Cancelación."
+    ],
+    [
+      "BOE-A-2015-4781",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "trabajarse": [
@@ -72627,6 +72861,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-24",
       "Artículo 24. Garantías de procedimiento en casos especi"
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title6",
+      "art-26",
+      "Artículo 26. Administraciones públicas competentes y co"
     ]
   ],
   "transcripcion": [
@@ -74013,6 +74253,60 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-19",
       "Artículo 19. Normativa general en materia de protección"
+    ],
+    [
+      "BOE-A-2015-8168",
+      "title2",
+      "art-18",
+      "Artículo 18. De la colaboración con los funcionarios de"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title2",
+      "art-7",
+      "Artículo 7. Acuerdos de ayuda financiera dentro de un g"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title5",
+      "art-26",
+      "Artículo 26. Venta del negocio de la entidad."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title5",
+      "art-27",
+      "Artículo 27. Entidad puente."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title5",
+      "art-28",
+      "Artículo 28. Sociedad de gestión de activos."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title5",
+      "art-29",
+      "Artículo 29. Régimen de la transmisión de activos."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-40",
+      "Artículo 40. Recapitalización interna."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-67",
+      "Artículo 67. Transmisión parcial de activos y pasivos."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-70-bis",
+      "Artículo 70 bis. Facultades de suspensión tras la apert"
     ]
   ],
   "tratamientos": [
@@ -77355,6 +77649,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-51",
       "Artículo 51. Importe de los Avales del Estado."
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title4",
+      "art-21",
+      "Artículo 21. Modificación del texto refundido de la Ley"
     ]
   ],
   "transformada": [
@@ -77531,6 +77831,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-26",
       "Artículo 26. Transformación de asociaciones."
+    ],
+    [
+      "BOE-A-2015-4520",
+      "title1",
+      "art-6-bis",
+      "Artículo 6 bis. Declaraciones obligatorias complementar"
     ]
   ],
   "trienal": [
@@ -77671,6 +77977,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-4",
       "Artículo 4. Producción de patata de siembra."
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title4",
+      "art-19",
+      "Artículo 19. Duración del mandato y reelección."
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title4",
+      "art-20",
+      "Artículo 20. Competencias del Presidente."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title2",
+      "art-6",
+      "Artículo 6. Diseño y reutilización del producto."
     ]
   ],
   "transfronteriza": [
@@ -79675,6 +79999,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-16",
       "Artículo 16. Derechos de los internos."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ],
   "transborden": [
@@ -80051,6 +80381,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-56",
       "Artículo 56. Cantidades máximas permitidas."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title10",
+      "art-55",
+      "Artículo 55. La plataforma electrónica de gestión de RA"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title11",
+      "art-57",
+      "Artículo 57. Inspección y control."
     ]
   ],
   "tratados": [
@@ -81104,6 +81446,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "BOE-A-2017-8755",
       "title1",
       "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4520",
+      "title1",
+      "art-2",
       "Artículo 2. Definiciones."
     ]
   ],
@@ -82467,6 +82815,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "articulo-sexto-modificacion-de-la-ley-45-1999-de-29-de-novie",
       "Artículo sexto. Modificación de la Ley 45/1999, de 29 d"
+    ],
+    [
+      "BOE-A-2015-4520",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title5",
+      "art-32",
+      "Artículo 32. Objetivos de valorización."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title5",
+      "art-33",
+      "Artículo 33. Obligaciones de información de los gestore"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title6",
+      "art-34",
+      "Artículo 34. Traslado de RAEE en el interior del territ"
     ]
   ],
   "transfieran": [
@@ -82649,6 +83021,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2015-8443",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de identidad y pureza."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title8",
+      "art-43",
+      "Artículo 43. Financiación en materia de RAEE domésticos"
     ]
   ],
   "transitorias": [
@@ -83293,6 +83677,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-3-3",
       "Artículo 3. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "tributo": [
@@ -85251,6 +85647,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-9",
       "Artículo 9. Certificación de los datos inscritos."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 54/2007, de 28"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "trasvase": [
@@ -86113,6 +86521,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-9",
       "Artículo 9. Autorización de los centros técnicos."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "traslada": [
@@ -88759,6 +89179,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title11",
       "art-48",
       "Artículo 48. Procedimiento para la publicación de un es"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 54/2007, de 28"
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title3",
+      "art-20",
+      "Artículo 20. El visado."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title3",
+      "art-22",
+      "Artículo 22. Visado de Proyectos."
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
     ]
   ],
   "transaccion": [
@@ -89625,6 +90069,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-43",
       "Artículo 43. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-4",
+      "Artículo 4. Disposiciones generales."
     ]
   ],
   "traba": [
@@ -91041,6 +91497,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-8",
       "Artículo 8. Información y formación de los trabajadores"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-44",
+      "Artículo 44. Determinación del requerimiento mínimo de "
     ]
   ],
   "transferido": [
@@ -91577,6 +92039,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-113",
       "Artículo 113. Transferencias a Comunidades Autónomas co"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-70-bis",
+      "Artículo 70 bis. Facultades de suspensión tras la apert"
     ]
   ],
   "transitorio": [
@@ -92413,6 +92881,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-10",
       "Artículo 10. Atribución de competencia por las comunida"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2015-7731",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-37-2007-de-16-de-novie",
+      "Artículo único. Modificación de la Ley 37/2007, de 16 d"
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
     ]
   ],
   "transfronterizas": [
@@ -96179,6 +96665,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-7",
       "Artículo 7. Estudios comprendidos."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-43",
+      "Artículo 43. Pasivos susceptibles de exclusión de la re"
     ]
   ],
   "transmitido": [
@@ -96625,6 +97123,36 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-9",
       "Artículo 9. Transmisión de acciones y participaciones e"
+    ],
+    [
+      "BOE-A-2015-7731",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-37-2007-de-16-de-novie",
+      "Artículo único. Modificación de la Ley 37/2007, de 16 d"
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-10",
+      "Artículo 10. Documento de transporte."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-11",
+      "Artículo 11. Documentación necesaria para el transporte"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-64",
+      "Artículo 64. Facultades administrativas generales."
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "transparentes": [
@@ -98035,6 +98563,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-104",
       "Artículo 104. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2015-7765",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 35/2006, de 28 de no"
+    ],
+    [
+      "BOE-A-2015-7765",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 27/2014, de 27 de no"
+    ],
+    [
+      "BOE-A-2015-5633",
+      "title1",
+      "art-6",
+      "Artículo 6. Otras modificaciones en la Ley 34/1998, de "
     ]
   ],
   "trasmitida": [
@@ -98237,6 +98783,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title11",
       "art-205",
       "Artículo 205. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title4",
+      "art-29",
+      "Artículo 29. Medidas de control."
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title5",
+      "art-47",
+      "Artículo 47. Medidas provisionales anteriores al proced"
     ]
   ],
   "trazado": [
@@ -98851,6 +99409,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-42",
       "Artículo 42. Composición del tribunal calificador."
+    ],
+    [
+      "BOE-A-2015-5633",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del título V de la Ley 34/1998"
     ]
   ],
   "transigir": [
@@ -99763,6 +100327,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-7",
       "Artículo 7. Valoración de las acciones y participacione"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title5",
+      "art-29",
+      "Artículo 29. Régimen de la transmisión de activos."
     ]
   ],
   "transmitirse": [
@@ -99975,6 +100545,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-36",
       "Artículo 36. De las solicitudes de información de Derec"
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-7",
+      "Artículo 7. Nota de venta."
     ]
   ],
   "tributacion": [
@@ -102591,6 +103167,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2015-6104",
+      "title3",
+      "art-13",
+      "Artículo 13. Deberes."
     ]
   ],
   "transitarios": [
@@ -104643,6 +105225,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-246",
+      "title1",
+      "art-2",
+      "Artículo 2. Especialidades."
     ]
   ],
   "transmite": [
@@ -104867,6 +105455,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-5",
       "Artículo 5. Programa de control de vigilancia."
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "trapos": [
@@ -105591,6 +106185,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-10",
+      "Artículo 10. Documento de transporte."
     ]
   ],
   "transmitiesen": [
@@ -105617,6 +106217,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-12",
       "Artículo 12. Beneficiarios."
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "tricies": [
@@ -106517,6 +107123,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-43",
       "Artículo 43. Asistencia a los consumidores en los litig"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos de la resolución."
     ]
   ],
   "trasbordo": [
@@ -109287,6 +109899,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-23",
       "Artículo 23. Respeto por la historia y tradiciones del "
+    ],
+    [
+      "BOE-A-2015-7045",
+      "title1",
+      "art-1",
+      "Artículo 1. Concesión de la nacionalidad española por c"
     ]
   ],
   "tramitadas": [
@@ -109559,6 +110177,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-5",
       "Artículo 5. Cuantía variable."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-5163",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimientos de tramitación de quejas y m"
     ]
   ],
   "transitos": [
@@ -110137,6 +110767,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-23",
       "Artículo 23. Fecha de notificación o traslado."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 54/2007, de 28"
     ]
   ],
   "tramitador": [
@@ -110321,6 +110969,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2015-5163",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimientos de tramitación de quejas y m"
     ]
   ],
   "trasnacional": [
@@ -110625,6 +111279,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-12",
       "Artículo 12. Libre prestación."
+    ],
+    [
+      "BOE-A-2015-8168",
+      "title2",
+      "art-12",
+      "Artículo 12. De la función inspectora."
+    ],
+    [
+      "BOE-A-2015-8168",
+      "title2",
+      "art-16",
+      "Artículo 16. Auxilio y colaboración con la Inspección d"
+    ],
+    [
+      "BOE-A-2015-8168",
+      "title3",
+      "art-29",
+      "Artículo 29. El Consejo Rector."
     ]
   ],
   "tramitarlas": [
@@ -110963,6 +111635,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
     ]
   ],
   "trabajada": [
@@ -111797,6 +112475,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "tramitandose": [
@@ -112477,6 +113161,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-96",
       "Artículo 96. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 54/2007, de 28"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2015-3717",
+      "title3",
+      "art-10",
+      "Artículo 10. Actualización del catálogo con ocasión de "
+    ],
+    [
+      "BOE-A-2015-2715",
+      "title4",
+      "art-32",
+      "Artículo 32. Tramitación."
     ]
   ],
   "trescientas": [
@@ -113677,6 +114385,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "trienio": [
@@ -113973,6 +114693,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title4",
+      "art-20",
+      "Artículo 20. Competencias del Presidente."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title2",
+      "art-6",
+      "Artículo 6. Diseño y reutilización del producto."
     ]
   ],
   "transcurrida": [
@@ -114053,6 +114785,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "trancurrido": [
@@ -114667,6 +115405,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title5",
+      "art-22",
+      "Artículo 22. Sesiones."
+    ],
+    [
+      "BOE-A-2015-2715",
+      "title4",
+      "art-18",
+      "Artículo 18. Del destino de los bienes y productos rete"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title5",
+      "art-31",
+      "Artículo 31. Tratamiento especifico de RAEE."
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title3",
+      "art-14",
+      "Artículo 14. Programación y gestión de las ofertas form"
     ]
   ],
   "traigan": [
@@ -114975,6 +115737,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-108",
       "Artículo 108. Normas de gestión presupuestaria de deter"
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
     ]
   ],
   "tranquilidad": [
@@ -115043,6 +115811,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-13",
       "Artículo 13. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title5",
+      "art-37",
+      "Artículo 37. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title5",
+      "art-49",
+      "Artículo 49. Medidas de carácter provisional."
     ]
   ],
   "trajera": [
@@ -116037,6 +116823,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-71",
       "Artículo 71. Escala por transmisiones y rehabilitacione"
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title2",
+      "art-6",
+      "Artículo 6. Escenario plurianual."
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title3",
+      "art-9",
+      "Artículo 9. Iniciativas de formación profesional para e"
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title3",
+      "art-11",
+      "Artículo 11. Oferta formativa para trabajadores ocupado"
     ]
   ],
   "trasposicion": [
@@ -116717,6 +117521,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ],
   "trascienda": [
@@ -116913,6 +117723,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-11",
       "Artículo 11. Composición y funciones."
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
     ]
   ],
   "transforman": [
@@ -117031,6 +117853,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-10",
       "Artículo 10. Verificación de la calidad de los datos pe"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-47",
+      "Artículo 47. Tratamiento de los accionistas."
     ]
   ],
   "trimestrales": [
@@ -117501,6 +118329,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-84",
       "Artículo 84. Régimen jurídico y saldos deudores."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title2",
+      "art-8",
+      "Artículo 8. Registro Integrado Industrial."
     ]
   ],
   "traspasarle": [
@@ -117737,6 +118571,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-128",
       "Artículo 128. Ventajas de fundadores y promotores."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title5",
+      "art-29",
+      "Artículo 29. Régimen de la transmisión de activos."
     ]
   ],
   "traspasen": [
@@ -118465,6 +119305,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-9",
       "Artículo 9. Indemnización por daños y perjuicios."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
     ]
   ],
   "tributara": [
@@ -118893,6 +119745,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title2",
+      "art-5",
+      "Artículo 5. Prospección y detección de necesidades form"
     ]
   ],
   "trabajaran": [
@@ -122883,6 +123741,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title5",
+      "art-30",
+      "Artículo 30. Abstención."
+    ],
+    [
+      "BOE-A-2015-4606",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo. Concepto general de vícti"
     ]
   ],
   "trabajase": [
@@ -122911,6 +123781,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-90",
       "Artículo 90. Clasificación de las faltas."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ],
   "transcurriera": [
@@ -123473,6 +124349,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "transferira": [
@@ -123793,6 +124675,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2015-2049",
+      "title1",
+      "art-9",
+      "Artículo 9. Financiación y transferencias de fondos."
+    ],
+    [
+      "BOE-A-2015-2050",
+      "title1",
+      "art-9",
+      "Artículo 9. Distribución territorial de las ayudas."
     ]
   ],
   "trabara": [
@@ -124903,6 +125803,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title10",
       "art-147",
       "Artículo 147. Normas generales."
+    ],
+    [
+      "BOE-A-2015-8168",
+      "title2",
+      "art-19",
+      "Artículo 19. Ámbito de actuación de la Inspección de Tr"
     ]
   ],
   "tranvia": [
@@ -125117,6 +126023,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title10",
       "art-179",
       "Artículo 179. Normas generales."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-10",
+      "Artículo 10. Documento de transporte."
     ]
   ],
   "transbordando": [
@@ -125255,6 +126167,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title12",
       "art-8-3",
       "Artículo 8. Construcción de recipientes, equipos y tube"
+    ],
+    [
+      "BOE-A-2015-2715",
+      "title4",
+      "art-19",
+      "Artículo 19. Desarrollo de la subasta pública de los bi"
     ]
   ],
   "traduzca": [
@@ -127323,6 +128241,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación del Real Decreto-ley 11/2020, "
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
     ]
   ],
   "traen": [
@@ -127597,6 +128521,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-4",
       "Artículo 4. Comunicaciones judiciales directas."
+    ],
+    [
+      "BOE-A-2015-7045",
+      "title1",
+      "art-1",
+      "Artículo 1. Concesión de la nacionalidad española por c"
     ]
   ],
   "transaccional": [
@@ -127761,6 +128691,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-37",
       "Artículo 37. Procedimiento de salvaguardia."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title5",
+      "art-25",
+      "Artículo 25. Definición de los instrumentos de resoluci"
     ]
   ],
   "triplicado": [
@@ -128629,6 +129565,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title12",
       "art-79",
       "Artículo 79. De la segregación de las Demarcaciones."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title4",
+      "art-15",
+      "Artículo 15. Segregación de Colegios territoriales."
     ]
   ],
   "traerlos": [
@@ -129779,6 +130721,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-8",
       "Artículo 8. Información a suministrar."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title4",
+      "art-23",
+      "Artículo 23. Información sobre la recogida y transporte"
     ]
   ],
   "traducidos": [
@@ -129877,6 +130825,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-9",
       "Artículo 9. Inscripción de entidades de origen extranje"
+    ],
+    [
+      "BOE-A-2015-7045",
+      "title1",
+      "art-1",
+      "Artículo 1. Concesión de la nacionalidad española por c"
+    ],
+    [
+      "BOE-A-2015-7045",
+      "title1",
+      "art-2",
+      "Artículo 2. Procedimiento."
     ]
   ],
   "transcurriese": [
@@ -130857,6 +131817,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-20",
       "Artículo 20. Creadores de Mercado."
+    ],
+    [
+      "BOE-A-2015-5633",
+      "title1",
+      "art-6",
+      "Artículo 6. Otras modificaciones en la Ley 34/1998, de "
     ]
   ],
   "transmisoras": [
@@ -131241,6 +132207,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-79",
       "Artículo 79. Ejecución de sentencias."
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title5",
+      "art-23",
+      "Artículo 23. Evaluación de la formación: Impacto y efic"
     ]
   ],
   "transfirio": [
@@ -131551,6 +132523,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones básicas de la aceptación en rea"
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title4",
+      "art-19",
+      "Artículo 19. Duración del mandato y reelección."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title2",
+      "art-6",
+      "Artículo 6. Diseño y reutilización del producto."
     ]
   ],
   "traslativo": [
@@ -131625,6 +132609,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-26",
       "Artículo 26. Cancelación de la matrícula de oficio."
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
     ]
   ],
   "transparencias": [
@@ -132265,6 +133255,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-36",
       "Artículo 36. De las solicitudes de información de Derec"
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-4",
+      "Artículo 4. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2015-7045",
+      "title1",
+      "art-1",
+      "Artículo 1. Concesión de la nacionalidad española por c"
+    ],
+    [
+      "BOE-A-2015-7045",
+      "title1",
+      "art-2",
+      "Artículo 2. Procedimiento."
     ]
   ],
   "trasferencias": [
@@ -132921,6 +133929,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5163",
+      "title1",
+      "art-5",
+      "Artículo 5. Inspecciones a buques que no precisan el ce"
     ]
   ],
   "tractor": [
@@ -133175,6 +134189,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
       "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-7",
+      "Artículo 7. Instalación de despachos."
     ]
   ],
   "transcurriere": [
@@ -133299,6 +134319,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-6",
       "Artículo 6. Fecha y frecuencia de las inspecciones técn"
+    ],
+    [
+      "BOE-A-2015-4681",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos promocionables."
+    ],
+    [
+      "BOE-A-2015-4682",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos promocionables."
     ]
   ],
   "trashumantes": [
@@ -136147,6 +137179,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-90",
       "Artículo 90. Registro de inspecciones."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title5",
+      "art-24",
+      "Artículo 24. De la ejecución de los acuerdos y Libros d"
     ]
   ],
   "tranjeros": [
@@ -136817,6 +137855,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-205",
       "Artículo 205."
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
     ]
   ],
   "traspone": [
@@ -137301,6 +138345,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-246",
+      "title1",
+      "art-2",
+      "Artículo 2. Especialidades."
     ]
   ],
   "transbordadores": [
@@ -137511,6 +138561,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-31",
       "Artículo 31. Designación y cese."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title3",
+      "art-25",
+      "Artículo 25. Pagos y recaudación de cuotas."
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
     ]
   ],
   "traumatizadas": [
@@ -137889,6 +138951,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-7",
       "Artículo 7. Inversiones subvencionables."
+    ],
+    [
+      "BOE-A-2015-4681",
+      "title1",
+      "art-10",
+      "Artículo 10. Conceptos de inversión."
+    ],
+    [
+      "BOE-A-2015-4682",
+      "title1",
+      "art-10",
+      "Artículo 10. Conceptos de inversión."
     ]
   ],
   "trifasicas": [
@@ -138349,6 +139423,40 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ]
+  ],
+  "tratable": [
+    [
+      "BOE-A-2015-8168",
+      "title2",
+      "art-13",
+      "Artículo 13. Facultades de los inspectores de Trabajo y"
+    ],
+    [
+      "BOE-A-2015-6520",
+      "title2",
+      "art-3",
+      "Artículo 3. Campos codificados."
+    ],
+    [
+      "BOE-A-2015-6520",
+      "title2",
+      "art-6",
+      "Artículo 6. Modelo de escritura pública en formato esta"
+    ]
+  ],
+  "triajes": [
+    [
+      "BOE-A-2015-1762",
+      "title5",
+      "art-32",
+      "Artículo 32. Objetivos de valorización."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title5",
+      "art-33",
+      "Artículo 33. Obligaciones de información de los gestore"
     ]
   ]
 };

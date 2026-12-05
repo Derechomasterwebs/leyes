@@ -4201,6 +4201,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "articulo-octavo-modificacion-del-codigo-de-comercio",
       "Artículo octavo. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-53",
+      "Artículo 53. Mecanismos de financiación y dotación pres"
     ]
   ],
   "irrevocabilidad": [
@@ -4251,6 +4257,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-41-1999-de-12-de-nov",
       "Artículo primero. Modificación de la Ley 41/1999, de 12"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-67",
+      "Artículo 67. Transmisión parcial de activos y pasivos."
     ]
   ],
   "irregularidad": [
@@ -4715,6 +4727,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-14",
       "Artículo 14. Controles administrativos y sobre el terre"
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "irrevocable": [
@@ -5113,6 +5131,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-7731",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-37-2007-de-16-de-novie",
+      "Artículo único. Modificación de la Ley 37/2007, de 16 d"
     ]
   ],
   "irrelevante": [
@@ -5637,6 +5661,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-4681",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2015-4682",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
     ]
   ],
   "irrogarian": [

@@ -5303,6 +5303,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación de la Ley 10/2012, de 20 de n"
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2015-2109",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación de La Ley 10/2012, de 20 de n"
     ]
   ],
   "ultimaran": [
@@ -6431,6 +6443,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title3",
       "art-32",
       "Artículo 32. Terminales de transporte, talleres de mate"
+    ],
+    [
+      "BOE-A-2015-6646",
+      "title1",
+      "art-2",
+      "Artículo 2. Mapa de cobertura."
     ]
   ],
   "ultraperifericidad": [
@@ -6961,6 +6979,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos específicos y gastos elegibles p"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title8",
+      "art-38",
+      "Artículo 38. La responsabilidad ampliada del productor "
     ]
   ],
   "ultra": [

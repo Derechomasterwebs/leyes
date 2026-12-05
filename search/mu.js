@@ -349,6 +349,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-3",
+      "Artículo 3. Lugares para efectuar el desembarque o desc"
     ]
   ],
   "municipal": [
@@ -9993,6 +9999,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-16",
       "Artículo 16. Especificaciones técnicas para el seguimie"
+    ],
+    [
+      "BOE-A-2015-7125",
+      "title2",
+      "art-4",
+      "Artículo 4. Método de toma de muestras y compra de prod"
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos de los concesionarios e instalac"
     ]
   ],
   "muestre": [
@@ -10759,6 +10777,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-6104",
+      "title4",
+      "art-25",
+      "Artículo 25. Secciones y comisiones."
+    ],
+    [
+      "BOE-A-2015-6104",
+      "title4",
+      "art-27",
+      "Artículo 27. Comisiones de carácter técnico."
     ]
   ],
   "multilingues": [
@@ -15805,6 +15835,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-15-2007-de-3-de-juli",
       "Artículo tercero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
     ]
   ],
   "muerte": [
@@ -23903,6 +23939,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2015-6708",
+      "title3",
+      "art-14",
+      "Artículo 14. Acreditación institucional de centros de u"
+    ],
+    [
+      "BOE-A-2015-6708",
+      "title4",
+      "art-16",
+      "Artículo 16. Efectos de la autorización."
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title3",
+      "art-24",
+      "Artículo 24. Colaboración entre las Fuerzas y Cuerpos d"
     ]
   ],
   "mutua": [
@@ -26335,6 +26395,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-8338",
+      "title3",
+      "art-6",
+      "Artículo 6. Gestión del depósito legal de las publicaci"
     ]
   ],
   "multiplex": [
@@ -28291,6 +28357,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-44",
+      "Artículo 44. Determinación del requerimiento mínimo de "
+    ],
+    [
+      "BOE-A-2015-2109",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto-ley 6/2012, d"
     ]
   ],
   "multiplo": [
@@ -29489,6 +29567,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-59",
       "Artículo 59."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ],
   "mutualismo": [
@@ -30055,6 +30139,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-11",
       "Artículo 11. Consideración excepcional como situación a"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "multisectoriales": [
@@ -30821,6 +30911,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-114",
       "Artículo 114. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-4",
+      "Artículo 4. Número y categoría de Notarías."
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "musical": [
@@ -38407,6 +38509,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title12",
       "art-8-3",
       "Artículo 8. Construcción de recipientes, equipos y tube"
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "multidivisa": [
@@ -40041,6 +40149,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title10",
       "art-187",
       "Artículo 187. Carga y descarga."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "mutacion": [
@@ -41257,6 +41371,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title18",
       "art-42-7",
       "Artículo 42. Directrices de las actuaciones de depuraci"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "mutxamel": [
@@ -41787,6 +41907,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-14",
       "Artículo 14. Tipo de proyectos."
+    ],
+    [
+      "BOE-A-2015-7731",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-37-2007-de-16-de-novie",
+      "Artículo único. Modificación de la Ley 37/2007, de 16 d"
     ]
   ],
   "museografica": [
@@ -42581,6 +42707,14 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ]
+  ],
+  "multilingue": [
+    [
+      "BOE-A-2015-7731",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-37-2007-de-16-de-novie",
+      "Artículo único. Modificación de la Ley 37/2007, de 16 d"
     ]
   ]
 };

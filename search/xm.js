@@ -31,6 +31,18 @@ window.BOE_SEARCH_SHARDS["xm"] = {
       "title2",
       "art-8",
       "Artículo 8. Contenido de la Certificación de eficiencia"
+    ],
+    [
+      "BOE-A-2015-6520",
+      "title2",
+      "art-5",
+      "Artículo 5. Cumplimentación de los estatutos-tipo."
+    ],
+    [
+      "BOE-A-2015-6520",
+      "title2",
+      "art-7",
+      "Artículo 7. Remisión de la escritura de constitución al"
     ]
   ]
 };

@@ -2959,6 +2959,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title10",
       "art-39",
       "Artículo 39. Extinción de la autorización o revocación "
+    ],
+    [
+      "BOE-A-2015-5952",
+      "title4",
+      "art-13",
+      "Artículo 13. Autorizaciones de liberación o puesta a di"
     ]
   ],
   "agrupar": [
@@ -8985,6 +8991,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-47",
       "Artículo 47. Seguridad de las instalaciones."
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
     ]
   ],
   "agroalimentaria": [
@@ -10479,6 +10491,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-8",
       "Artículo 8. Procedimiento de asignación de capacidad."
+    ],
+    [
+      "BOE-A-2015-5952",
+      "title3",
+      "art-6",
+      "Artículo 6. Deber de confidencialidad."
+    ],
+    [
+      "BOE-A-2015-4520",
+      "title1",
+      "art-3",
+      "Artículo 3. Sistema unificado de información del sector"
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title4",
+      "art-18",
+      "Artículo 18. Seguimiento y control."
     ]
   ],
   "agroalimentario": [
@@ -10883,6 +10913,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-7125",
+      "title2",
+      "art-4",
+      "Artículo 4. Método de toma de muestras y compra de prod"
     ]
   ],
   "agrario": [
@@ -13313,6 +13349,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-5",
       "Artículo 5. Declaraciones obligatorias en el INFOVI."
+    ],
+    [
+      "BOE-A-2015-4520",
+      "title1",
+      "art-3",
+      "Artículo 3. Sistema unificado de información del sector"
     ]
   ],
   "agricola": [
@@ -14319,6 +14361,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Condiciones para el reconocimiento como aso"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title8",
+      "art-73",
+      "Artículo 73. Especialidades del recurso contra las deci"
     ]
   ],
   "agilidad": [
@@ -14681,6 +14729,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Organización."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title2",
+      "art-7",
+      "Artículo 7. Comunicaciones."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title2",
+      "art-8",
+      "Artículo 8. Comunicaciones."
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title3",
+      "art-10",
+      "Artículo 10. Formación programada por las empresas."
     ]
   ],
   "agrupen": [
@@ -15133,6 +15199,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-3",
       "Artículo 3. Finalidades y requisitos mínimos de las org"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title5",
+      "art-29",
+      "Artículo 29. Régimen de la transmisión de activos."
+    ],
+    [
+      "BOE-A-2015-2049",
+      "title1",
+      "art-6",
+      "Artículo 6. Criterios objetivos de otorgamiento de la s"
     ]
   ],
   "agoten": [
@@ -15357,6 +15435,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-5",
       "Artículo 5. Conceptos susceptibles de subvención."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-38",
+      "Artículo 38. Amortización y conversión de instrumentos "
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title4",
+      "art-17",
+      "Artículo 17. Condiciones de recogida y transporte de RA"
     ]
   ],
   "agrupaciones": [
@@ -17963,6 +18053,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 1/2013, de 14 de may"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2015-2109",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 1/2013, de 14 de may"
     ]
   ],
   "agota": [
@@ -18807,6 +18909,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-8338",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "agregada": [
@@ -20145,6 +20253,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificaciones de la Ley 27/2014, de 27 de "
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title2",
+      "art-5",
+      "Artículo 5. Ventanilla única."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title2",
+      "art-5",
+      "Artículo 5. Ventanilla única."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-53",
+      "Artículo 53. Mecanismos de financiación y dotación pres"
     ]
   ],
   "agravamiento": [
@@ -21003,6 +21129,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-20",
       "Artículo 20. Constitución, autorización y funcionamient"
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title3",
+      "art-14",
+      "Artículo 14. Programación y gestión de las ofertas form"
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title5",
+      "art-22",
+      "Artículo 22. Sistema integrado de información."
     ]
   ],
   "agregadas": [
@@ -21351,6 +21489,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title2",
+      "art-5",
+      "Artículo 5. Ventanilla única."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title2",
+      "art-5",
+      "Artículo 5. Ventanilla única."
     ]
   ],
   "agenda": [
@@ -23053,6 +23203,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-9",
       "Artículo 9. Cálculo de la renta familiar."
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
     ]
   ],
   "agropecuarios": [
@@ -24347,6 +24509,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title2",
+      "art-1",
+      "Artículo 1. Organización colegial. Definición. Personal"
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title2",
+      "art-1",
+      "Artículo 1. Organizaciones Colegiales. Definición. Pers"
     ]
   ],
   "agricultores": [
@@ -26037,6 +26211,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title3",
+      "art-18",
+      "Artículo 18. Comprobaciones y registros en lugares públ"
     ]
   ],
   "agrupado": [
@@ -26173,6 +26365,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-37",
       "Artículo 37. Recursos corporativos."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title9",
+      "art-48",
+      "Artículo 48. Régimen jurídico de los actos colegiales."
     ]
   ],
   "agregarla": [
@@ -26603,6 +26801,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-2715",
+      "title3",
+      "art-13",
+      "Artículo 13. Graduación de las sanciones pecuniarias."
     ]
   ],
   "agilizar": [
@@ -26869,6 +27073,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-5",
       "Artículo 5. Cuantía variable."
+    ],
+    [
+      "BOE-A-2015-5163",
+      "title1",
+      "art-3",
+      "Artículo 3. Autoridades responsables del control de la "
     ]
   ],
   "agregaciones": [
@@ -27179,6 +27389,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-11",
       "Artículo 11. Servicio de traslado de cuentas de pago."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title2",
+      "art-6",
+      "Artículo 6. Plan de recuperación."
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios del sistema."
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title3",
+      "art-10",
+      "Artículo 10. Formación programada por las empresas."
     ]
   ],
   "agotamiento": [
@@ -28961,6 +29189,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-24",
       "Artículo 24. Recursos."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title9",
+      "art-48",
+      "Artículo 48. Régimen jurídico de los actos colegiales."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title4",
+      "art-16",
+      "Artículo 16. Fomento de la recogida separada de RAEE."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title9",
+      "art-51",
+      "Artículo 51. Información de las administraciones públic"
     ]
   ],
   "agruparan": [
@@ -29089,6 +29335,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-2",
       "Artículo 2. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title7",
+      "art-37",
+      "Artículo 37. Comunicación, autorización y registro de l"
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title6",
+      "art-28",
+      "Artículo 28. Estructuras paritarias sectoriales."
     ]
   ],
   "agilizara": [
@@ -29337,6 +29595,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-9",
       "Artículo 9. Revisión de grado."
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "agotar": [
@@ -29603,6 +29867,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-104",
       "Artículo 104. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title3",
+      "art-15",
+      "Artículo 15. Presidencia o Decanato."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title4",
+      "art-43",
+      "Artículo 43. Cese en el ejercicio de la profesión de lo"
+    ],
+    [
+      "BOE-A-2015-5952",
+      "title3",
+      "art-2",
+      "Artículo 2. Naturaleza y composición."
     ]
   ],
   "agricultora": [
@@ -32375,6 +32657,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2015-2715",
+      "title3",
+      "art-13",
+      "Artículo 13. Graduación de las sanciones pecuniarias."
     ]
   ],
   "agonistas": [
@@ -33729,6 +34017,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-48",
       "Artículo 48. Las sanciones y su clasificación."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title5",
+      "art-26",
+      "Artículo 26. Venta del negocio de la entidad."
     ]
   ],
   "agroseguro": [
@@ -33969,6 +34263,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title15",
       "art-13-10",
       "Artículo 13. Asignación de recursos para usos y demanda"
+    ],
+    [
+      "BOE-A-2015-6104",
+      "title2",
+      "art-6",
+      "Artículo 6. Símbolos."
     ]
   ],
   "agullent": [
@@ -34055,6 +34355,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-7",
       "Artículo 7. Faltas graves."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title8",
+      "art-42",
+      "Artículo 42. Régimen disciplinario."
     ]
   ],
   "aglutinarse": [
@@ -34327,6 +34633,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "aguardarse": [
@@ -35349,6 +35661,14 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ]
+  ],
+  "agravando": [
+    [
+      "BOE-A-2015-3442",
+      "title5",
+      "art-36",
+      "Artículo 36. Infracciones graves."
     ]
   ]
 };

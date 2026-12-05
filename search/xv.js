@@ -151,6 +151,24 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title2",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
       "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title8",
+      "art-40",
+      "Artículo 40. Constitución, autorización y funcionamient"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title8",
+      "art-47",
+      "Artículo 47. Cuantía de la garantía financiera."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title8",
+      "art-49",
+      "Artículo 49. Garantías financieras a través de sistemas"
     ]
   ],
   "xvi": [
@@ -327,6 +345,12 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title7",
+      "art-37",
+      "Artículo 37. Comunicación, autorización y registro de l"
     ]
   ],
   "xviii": [
@@ -401,6 +425,30 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos aplicables."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de marcado de los AEE y de inf"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title7",
+      "art-37",
+      "Artículo 37. Comunicación, autorización y registro de l"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title8",
+      "art-41",
+      "Artículo 41. Obligaciones comunes a los sistemas indivi"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title8",
+      "art-42",
+      "Artículo 42. Obligaciones adicionales de los sistemas c"
     ]
   ]
 };

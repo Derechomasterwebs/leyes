@@ -103,6 +103,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title3",
       "art-8",
       "Artículo 8. Información a suministrar."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "kilogramos": [
@@ -855,6 +861,60 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title10",
       "art-173",
       "Artículo 173. Regulación."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-7",
+      "Artículo 7. Nota de venta."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-8",
+      "Artículo 8. Documento de trazabilidad."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-9",
+      "Artículo 9. Declaración de recogida."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-10",
+      "Artículo 10. Documento de transporte."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-11",
+      "Artículo 11. Documentación necesaria para el transporte"
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-12",
+      "Artículo 12. Transmisión de la información."
+    ],
+    [
+      "BOE-A-2015-4520",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title4",
+      "art-29",
+      "Artículo 29. Objetivos de recogida separada de RAEE."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title10",
+      "art-54",
+      "Artículo 54. Funciones de coordinación de RAEE."
     ]
   ],
   "kilovatio": [
@@ -1507,6 +1567,24 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title7",
       "art-104",
       "Artículo 104. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2015-246",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-246",
+      "title1",
+      "art-2",
+      "Artículo 2. Especialidades."
     ]
   ],
   "kilogramo": [
@@ -1695,6 +1773,42 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title10",
       "art-167",
       "Artículo 167. Normas generales."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-7",
+      "Artículo 7. Nota de venta."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-8",
+      "Artículo 8. Documento de trazabilidad."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-9",
+      "Artículo 9. Declaración de recogida."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-10",
+      "Artículo 10. Documento de transporte."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-11",
+      "Artículo 11. Documentación necesaria para el transporte"
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-12",
+      "Artículo 12. Transmisión de la información."
     ]
   ],
   "kioto": [

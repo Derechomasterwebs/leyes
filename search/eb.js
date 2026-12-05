@@ -219,6 +219,12 @@ window.BOE_SEARCH_SHARDS["eb"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de la revisión y actualización d"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "ebu": [

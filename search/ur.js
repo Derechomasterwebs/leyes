@@ -9689,6 +9689,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-79",
       "Artículo 79. Alteraciones en el entorno."
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
     ]
   ],
   "urbanisticos": [
@@ -10195,6 +10201,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-36",
       "Artículo 36. Convenios de cooperación."
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
     ]
   ],
   "urbana": [
@@ -11263,6 +11275,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
       "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2015-8338",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "urbanizaciones": [
@@ -12547,6 +12565,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-44",
       "Artículo 44. Proceso electoral."
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title5",
+      "art-29",
+      "Artículo 29. Clases de votaciones."
     ]
   ],
   "urgencias": [
@@ -12929,6 +12953,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
     ]
   ],
   "urbanizables": [
@@ -12973,6 +13003,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-30",
       "Artículo 30. Procedimiento simplificado de valoración c"
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
     ]
   ],
   "urbanisticamente": [
@@ -13689,6 +13725,14 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ]
+  ],
+  "urdiales": [
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ]
 };

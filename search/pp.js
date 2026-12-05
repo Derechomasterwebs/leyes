@@ -237,6 +237,12 @@ window.BOE_SEARCH_SHARDS["pp"] = {
       "title7",
       "art-95",
       "Artículo 95. Participación de las Comunidades Autónomas"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ppij0": [

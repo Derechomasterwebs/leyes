@@ -4429,6 +4429,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-28",
       "Artículo 28. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "ayudarse": [
@@ -4599,6 +4605,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-9",
       "Artículo 9. Solicitud de la expedición del certificado "
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
     ]
   ],
   "ayude": [
@@ -4763,6 +4775,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-4",
       "Artículo 4. Fines y funciones del Colegio."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines y funciones del Colegio."
     ]
   ],
   "ayamonte": [
@@ -4771,6 +4789,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-3",
       "Artículo 3. Creación y constitución de Secciones de Vio"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "ayudandolas": [

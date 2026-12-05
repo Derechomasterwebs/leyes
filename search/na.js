@@ -6853,6 +6853,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-10",
       "Artículo 10. Composición."
+    ],
+    [
+      "BOE-A-2015-6104",
+      "title4",
+      "art-26",
+      "Artículo 26. Comisiones permanentes."
     ]
   ],
   "naviero": [
@@ -8813,6 +8819,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-116",
       "Artículo 116. Cotización a derechos pasivos y a las Mut"
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2015-4781",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y competencial."
     ]
   ],
   "navieros": [
@@ -8923,6 +8941,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-8",
       "Artículo 8. Registro de Consignatarios."
+    ],
+    [
+      "BOE-A-2015-5163",
+      "title1",
+      "art-5",
+      "Artículo 5. Inspecciones a buques que no precisan el ce"
     ]
   ],
   "nacida": [
@@ -12137,6 +12161,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Cuantificación del número de personas traba"
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title4",
+      "art-52",
+      "Artículo 52. Del cobro de las cuotas."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title4",
+      "art-54",
+      "Artículo 54. El cobro de las cuotas."
     ]
   ],
   "navidad": [
@@ -12775,6 +12811,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-2011-de-21-de-jul",
+      "Artículo segundo. Modificación de la Ley 20/2011, de 21"
+    ],
+    [
+      "BOE-A-2015-7765",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 35/2006, de 28 de no"
     ]
   ],
   "nacion": [
@@ -16917,6 +16971,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "nace": [
@@ -18119,6 +18179,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-12",
       "Artículo 12. Material náutico."
+    ],
+    [
+      "BOE-A-2015-5163",
+      "title1",
+      "art-6",
+      "Artículo 6. Garantía de acceso a bordo a la copia del A"
     ]
   ],
   "nacimientos": [
@@ -18247,6 +18313,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Tramitación preferente de determinados proc"
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-2011-de-21-de-jul",
+      "Artículo segundo. Modificación de la Ley 20/2011, de 21"
     ]
   ],
   "naturalmente": [
@@ -18475,6 +18547,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-27",
       "Artículo 27. Condiciones generales aplicables a los der"
+    ],
+    [
+      "BOE-A-2015-7045",
+      "title1",
+      "art-2",
+      "Artículo 2. Procedimiento."
     ]
   ],
   "nada": [
@@ -19411,6 +19489,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-7045",
+      "title1",
+      "art-1",
+      "Artículo 1. Concesión de la nacionalidad española por c"
     ]
   ],
   "navegantes": [
@@ -20513,6 +20597,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "navallana": [
@@ -21247,6 +21337,22 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-6",
       "Artículo 6. Concesión de créditos extraordinarios y de "
+    ]
+  ],
+  "natal": [
+    [
+      "BOE-A-2015-7045",
+      "title1",
+      "art-1",
+      "Artículo 1. Concesión de la nacionalidad española por c"
+    ]
+  ],
+  "navalcarnero": [
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ]
 };

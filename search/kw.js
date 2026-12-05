@@ -301,6 +301,12 @@ window.BOE_SEARCH_SHARDS["kw"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-216-2014-de-28-",
       "Artículo único. Modificación del Real Decreto 216/2014,"
+    ],
+    [
+      "BOE-A-2015-7765",
+      "title2",
+      "art-5",
+      "Artículo 5. Precio unitario para la financiación de los"
     ]
   ]
 };

@@ -775,6 +775,18 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title1",
       "art-6",
       "Artículo 6. Deber de comunicación a la Comisión Europea"
+    ],
+    [
+      "BOE-A-2015-4520",
+      "title1",
+      "art-6-bis",
+      "Artículo 6 bis. Declaraciones obligatorias complementar"
+    ],
+    [
+      "BOE-A-2015-2049",
+      "title1",
+      "art-4",
+      "Artículo 4. Actuaciones objeto de subvención."
     ]
   ],
   "ive": [

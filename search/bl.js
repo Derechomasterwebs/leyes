@@ -619,6 +619,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title5",
+      "art-29",
+      "Artículo 29. Clases de votaciones."
     ]
   ],
   "blanqueo": [
@@ -2621,6 +2627,60 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title6",
       "art-22",
       "Artículo 22. Clasificación de las modificaciones del di"
+    ],
+    [
+      "BOE-A-2015-5952",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-5952",
+      "title3",
+      "art-3",
+      "Artículo 3. Secretaría de la Comisión."
+    ],
+    [
+      "BOE-A-2015-5952",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2015-5952",
+      "title3",
+      "art-6",
+      "Artículo 6. Deber de confidencialidad."
+    ],
+    [
+      "BOE-A-2015-5952",
+      "title4",
+      "art-9",
+      "Artículo 9. Notificación de los acuerdos."
+    ],
+    [
+      "BOE-A-2015-5952",
+      "title4",
+      "art-10",
+      "Artículo 10. Bloqueo de saldos, cuentas y posiciones."
+    ],
+    [
+      "BOE-A-2015-5952",
+      "title4",
+      "art-11",
+      "Artículo 11. Ejecución de las medidas de bloqueo."
+    ],
+    [
+      "BOE-A-2015-5952",
+      "title4",
+      "art-12",
+      "Artículo 12. Solicitudes de verificación de identidad."
+    ],
+    [
+      "BOE-A-2015-5952",
+      "title4",
+      "art-13",
+      "Artículo 13. Autorizaciones de liberación o puesta a di"
     ]
   ],
   "bloque": [
@@ -3691,6 +3751,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title2",
       "art-2-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5952",
+      "title4",
+      "art-11",
+      "Artículo 11. Ejecución de las medidas de bloqueo."
     ]
   ],
   "bloquee": [
@@ -3919,6 +3985,36 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title10",
       "art-46",
       "Artículo 46. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-2015-5952",
+      "title3",
+      "art-3",
+      "Artículo 3. Secretaría de la Comisión."
+    ],
+    [
+      "BOE-A-2015-5952",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2015-5952",
+      "title3",
+      "art-6",
+      "Artículo 6. Deber de confidencialidad."
+    ],
+    [
+      "BOE-A-2015-5952",
+      "title4",
+      "art-11",
+      "Artículo 11. Ejecución de las medidas de bloqueo."
+    ],
+    [
+      "BOE-A-2015-5952",
+      "title4",
+      "art-13",
+      "Artículo 13. Autorizaciones de liberación o puesta a di"
     ]
   ],
   "blockchain": [
@@ -4323,6 +4419,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title12",
       "art-8-3",
       "Artículo 8. Construcción de recipientes, equipos y tube"
+    ],
+    [
+      "BOE-A-2015-5952",
+      "title4",
+      "art-11",
+      "Artículo 11. Ejecución de las medidas de bloqueo."
     ]
   ],
   "bloqueables": [

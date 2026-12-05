@@ -1395,6 +1395,12 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-6838",
+      "title4",
+      "art-8",
+      "Artículo 8. Garantía financiera."
     ]
   ],
   "ahorradores": [

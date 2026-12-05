@@ -2213,6 +2213,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "edicto": [
@@ -2425,6 +2431,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
     ]
   ],
   "editar": [
@@ -10681,6 +10705,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-8338",
+      "title3",
+      "art-6",
+      "Artículo 6. Gestión del depósito legal de las publicaci"
+    ],
+    [
+      "BOE-A-2015-8338",
+      "title3",
+      "art-8",
+      "Artículo 8. Depósito legal de las publicaciones en líne"
     ]
   ],
   "editorial": [
@@ -11273,6 +11309,36 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
       "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2015-8338",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-8338",
+      "title2",
+      "art-5",
+      "Artículo 5. Sujetos obligados a permitir el depósito le"
+    ],
+    [
+      "BOE-A-2015-8338",
+      "title3",
+      "art-6",
+      "Artículo 6. Gestión del depósito legal de las publicaci"
+    ],
+    [
+      "BOE-A-2015-8338",
+      "title3",
+      "art-7",
+      "Artículo 7. Depósito legal de las publicaciones en líne"
+    ],
+    [
+      "BOE-A-2015-8338",
+      "title3",
+      "art-8",
+      "Artículo 8. Depósito legal de las publicaciones en líne"
     ]
   ],
   "edulcorantes": [
@@ -11997,6 +12063,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-8",
       "Artículo 8. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2015-8338",
+      "title2",
+      "art-3",
+      "Artículo 3. Publicaciones en línea objeto de depósito l"
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title4",
+      "art-21",
+      "Artículo 21. Competencias del Secretario."
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title6",
+      "art-42",
+      "Artículo 42. Colecciones, publicaciones periódicas y ot"
+    ],
+    [
+      "BOE-A-2015-6104",
+      "title5",
+      "art-31",
+      "Artículo 31. Gastos de la Academia."
     ]
   ],
   "ediciones": [
@@ -12137,6 +12227,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-12",
       "Artículo 12. Criterios de selección de asistentes a los"
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title6",
+      "art-42",
+      "Artículo 42. Colecciones, publicaciones periódicas y ot"
+    ],
+    [
+      "BOE-A-2015-6104",
+      "title4",
+      "art-26",
+      "Artículo 26. Comisiones permanentes."
     ]
   ],
   "edictal": [
@@ -12283,6 +12385,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-24",
       "Artículo 24. Comunicación y notificación edictal."
+    ],
+    [
+      "BOE-A-2015-2715",
+      "title4",
+      "art-21",
+      "Artículo 21. Contenido del acuerdo de iniciación."
     ]
   ],
   "edificabilidad": [
@@ -13177,6 +13285,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-16",
       "Artículo 16. Publicidad sobre la distribución europea d"
+    ],
+    [
+      "BOE-A-2015-8338",
+      "title2",
+      "art-3",
+      "Artículo 3. Publicaciones en línea objeto de depósito l"
     ]
   ],
   "educador": [
@@ -13553,6 +13667,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-12",
       "Artículo 12. Normas de referencia."
+    ],
+    [
+      "BOE-A-2015-8338",
+      "title3",
+      "art-10",
+      "Artículo 10. Colaboración en la conservación de las pub"
     ]
   ],
   "editarse": [
@@ -14349,6 +14469,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-5",
       "Artículo 5. Elaboración de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2015-8338",
+      "title3",
+      "art-8",
+      "Artículo 8. Depósito legal de las publicaciones en líne"
+    ],
+    [
+      "BOE-A-2015-6104",
+      "title6",
+      "art-37",
+      "Artículo 37. Publicaciones."
     ]
   ],
   "edifact": [
@@ -14371,6 +14503,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title6",
+      "art-43",
+      "Artículo 43. Responsabilidad, y utilización del sello a"
     ]
   ],
   "educarlos": [
@@ -14379,6 +14517,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title8",
       "art-154",
       "Artículo 154."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "educarlo": [
@@ -14387,6 +14531,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title8",
       "art-173",
       "Artículo 173."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "edificando": [
@@ -14537,6 +14693,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-12",
       "Artículo 12. Justificación de los gastos y pago de las "
+    ],
+    [
+      "BOE-A-2015-8338",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "edafoclimatico": [
@@ -14705,6 +14867,14 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ]
+  ],
+  "educadora": [
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ]
 };

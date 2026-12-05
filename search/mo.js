@@ -10809,6 +10809,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-28",
       "Artículo 28. Traslado de talleres."
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title5",
+      "art-36",
+      "Artículo 36. Infracciones graves."
     ]
   ],
   "motivo": [
@@ -20575,6 +20581,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title9",
       "art-40",
       "Artículo 40. Monitor."
+    ],
+    [
+      "BOE-A-2015-5633",
+      "title2",
+      "art-21",
+      "Artículo 21. Canon de superficie."
     ]
   ],
   "modulos": [
@@ -24029,6 +24041,36 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2015-5952",
+      "title3",
+      "art-2",
+      "Artículo 2. Naturaleza y composición."
+    ],
+    [
+      "BOE-A-2015-5952",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2015-5952",
+      "title3",
+      "art-6",
+      "Artículo 6. Deber de confidencialidad."
+    ],
+    [
+      "BOE-A-2015-5952",
+      "title4",
+      "art-9",
+      "Artículo 9. Notificación de los acuerdos."
+    ],
+    [
+      "BOE-A-2015-5952",
+      "title4",
+      "art-10",
+      "Artículo 10. Bloqueo de saldos, cuentas y posiciones."
     ]
   ],
   "modificar": [
@@ -28679,6 +28721,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-16",
       "Artículo 16. Disponibilidad del sistema LexNET."
+    ],
+    [
+      "BOE-A-2015-6837",
+      "title3",
+      "art-12",
+      "Artículo 12. Cómputo de plazos."
     ]
   ],
   "motivaron": [
@@ -30833,6 +30881,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-42",
       "Artículo 42. Recursos económicos."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title3",
+      "art-25",
+      "Artículo 25. Pagos y recaudación de cuotas."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones para la actuación temprana."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title7",
+      "art-38",
+      "Artículo 38. Recursos económicos del Colegio."
     ]
   ],
   "motivaran": [
@@ -31141,6 +31207,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "motivadora": [
@@ -32619,6 +32691,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-36",
       "Artículo 36. De las solicitudes de información de Derec"
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title8",
+      "art-45",
+      "Artículo 45. Tramitación de expedientes."
+    ],
+    [
+      "BOE-A-2015-2715",
+      "title4",
+      "art-21",
+      "Artículo 21. Contenido del acuerdo de iniciación."
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title4",
+      "art-18",
+      "Artículo 18. Seguimiento y control."
     ]
   ],
   "moderar": [
@@ -32951,6 +33041,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Funcionamiento."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title4",
+      "art-35",
+      "Artículo 35. Reuniones."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title4",
+      "art-35",
+      "Artículo 35. Reuniones."
     ]
   ],
   "motivar": [
@@ -33427,6 +33529,36 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2015-6708",
+      "title4",
+      "art-16",
+      "Artículo 16. Efectos de la autorización."
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2015-2715",
+      "title4",
+      "art-16",
+      "Artículo 16. Actuaciones previas."
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title5",
+      "art-48",
+      "Artículo 48. Actuaciones previas."
     ]
   ],
   "modifican": [
@@ -35101,6 +35233,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-5",
       "Artículo 5. Cuantía variable."
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "modificarse": [
@@ -36373,6 +36511,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title10",
       "art-231",
       "Artículo 231. Participación en la voluntad del Estado."
+    ],
+    [
+      "BOE-A-2015-4781",
+      "title2",
+      "art-14",
+      "Artículo 14. Cursos de especialización."
+    ],
+    [
+      "BOE-A-2015-4781",
+      "title3",
+      "art-22",
+      "Artículo 22. Curso para la obtención del diploma de est"
     ]
   ],
   "montego": [
@@ -37991,6 +38141,48 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-9",
       "Artículo 9. Toma de posesión, duración de los cargos y "
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title4",
+      "art-38",
+      "Artículo 38. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title4",
+      "art-41",
+      "Artículo 41. Vigencia de los cargos."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title4",
+      "art-43",
+      "Artículo 43. Moción de censura."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title4",
+      "art-38",
+      "Artículo 38. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title4",
+      "art-42",
+      "Artículo 42. Vigencia de los cargos."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title4",
+      "art-45",
+      "Artículo 45. Moción de censura."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title5",
+      "art-17",
+      "Artículo 17. Asamblea General."
     ]
   ],
   "mociones": [
@@ -38431,6 +38623,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-16",
       "Artículo 16. Atribuciones del Pleno."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title3",
+      "art-12",
+      "Artículo 12. Asamblea General."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title4",
+      "art-33",
+      "Artículo 33. Competencias."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title3",
+      "art-13",
+      "Artículo 13. Asamblea General."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title4",
+      "art-33",
+      "Artículo 33. Competencias."
     ]
   ],
   "monumental": [
@@ -41273,6 +41489,54 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-6",
       "Artículo 6. Inscripción de Iglesias, Confesiones y Comu"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 54/2007, de 28"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines y funciones del Colegio."
+    ],
+    [
+      "BOE-A-2015-4606",
+      "title3",
+      "art-13",
+      "Artículo 13. Participación de la víctima en la ejecució"
+    ],
+    [
+      "BOE-A-2015-4606",
+      "title3",
+      "art-15",
+      "Artículo 15. Servicios de justicia restaurativa."
+    ],
+    [
+      "BOE-A-2015-4606",
+      "title4",
+      "art-23",
+      "Artículo 23. Evaluación individual de las víctimas a fi"
     ]
   ],
   "movimiento": [
@@ -44135,6 +44399,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "motivados": [
@@ -44551,6 +44821,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-13",
       "Artículo 13. Acumulación."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title8",
+      "art-45",
+      "Artículo 45. Tramitación de expedientes."
     ]
   ],
   "motivara": [
@@ -46337,6 +46613,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-7",
       "Artículo 7. Principios para el establecimiento de fórmu"
+    ],
+    [
+      "BOE-A-2015-5633",
+      "title2",
+      "art-22",
+      "Artículo 22. Pagos a los propietarios de los terrenos s"
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "mostrando": [
@@ -47021,6 +47309,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-12",
       "Artículo 12. Modificación del Real Decreto Legislativo "
+    ],
+    [
+      "BOE-A-2015-2049",
+      "title1",
+      "art-5",
+      "Artículo 5. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2015-2050",
+      "title1",
+      "art-5",
+      "Artículo 5. Presentación de solicitudes."
     ]
   ],
   "motiven": [
@@ -47499,6 +47799,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
     ]
   ],
   "monte": [
@@ -48823,6 +49129,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title5",
+      "art-37",
+      "Artículo 37. Infracciones leves."
     ]
   ],
   "mobiliario": [
@@ -51559,6 +51871,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title4",
+      "art-29",
+      "Artículo 29. Objetivos de recogida separada de RAEE."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title8",
+      "art-47",
+      "Artículo 47. Cuantía de la garantía financiera."
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title3",
+      "art-11",
+      "Artículo 11. Oferta formativa para trabajadores ocupado"
     ]
   ],
   "mostrado": [
@@ -51687,6 +52017,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-4606",
+      "title3",
+      "art-13",
+      "Artículo 13. Participación de la víctima en la ejecució"
     ]
   ],
   "monitores": [
@@ -52119,6 +52455,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-11",
       "Artículo 11. Elección de los cargos."
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title5",
+      "art-29",
+      "Artículo 29. Clases de votaciones."
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title5",
+      "art-36",
+      "Artículo 36. Presidencia de las Comisiones."
     ]
   ],
   "modernos": [
@@ -52163,6 +52511,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-78",
       "Artículo 78."
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "modulara": [
@@ -52251,6 +52605,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "modificando": [
@@ -54297,6 +54657,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación de la Ley 10/2012, de 20 de n"
+    ],
+    [
+      "BOE-A-2015-2109",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación de La Ley 10/2012, de 20 de n"
     ]
   ],
   "momentos": [
@@ -54761,6 +55127,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-4681",
+      "title1",
+      "art-12",
+      "Artículo 12. Administración y gestión de los incentivos"
+    ],
+    [
+      "BOE-A-2015-4682",
+      "title1",
+      "art-12",
+      "Artículo 12. Administración y gestión de los incentivos"
     ]
   ],
   "modernizar": [
@@ -55811,6 +56189,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 1/2013, de 14 de may"
+    ],
+    [
+      "BOE-A-2015-2109",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2015-2109",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 1/2013, de 14 de may"
     ]
   ],
   "montacargas": [
@@ -55911,6 +56301,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-25",
       "Artículo 25. Procedimiento."
+    ],
+    [
+      "BOE-A-2015-6708",
+      "title2",
+      "art-7",
+      "Artículo 7. Personal docente e investigador."
     ]
   ],
   "mozos": [
@@ -56193,6 +56589,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-69",
       "Artículo 69. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "molecular": [
@@ -56663,6 +57065,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title3",
+      "art-25",
+      "Artículo 25. Pagos y recaudación de cuotas."
+    ],
+    [
+      "BOE-A-2015-3182",
+      "title1",
+      "art-12",
+      "Artículo 12. Ingreso del canon recaudado."
     ]
   ],
   "moderacion": [
@@ -57515,6 +57929,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
       "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "molestia": [
@@ -58851,6 +59271,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-26",
       "Artículo 26. Publicaciones."
+    ],
+    [
+      "BOE-A-2015-6104",
+      "title4",
+      "art-26",
+      "Artículo 26. Comisiones permanentes."
     ]
   ],
   "modulares": [
@@ -60189,6 +60615,48 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title22",
       "art-460",
       "Art. 460."
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title1",
+      "articulo-unico-aprobacion-de-los-estatutos-de-la-real-academ",
+      "Artículo único. Aprobación de los Estatutos de la Real "
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza de la Real Academia de Ciencias "
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title2",
+      "art-2",
+      "Artículo 2. Fines y funciones de la Academia."
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title2",
+      "art-6",
+      "Artículo 6. Académicos Supernumerarios."
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title2",
+      "art-8",
+      "Artículo 8. Académicos Correspondientes y Honorarios."
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title3",
+      "art-15",
+      "Artículo 15. Recepción de nuevos académicos."
+    ],
+    [
+      "BOE-A-2015-4606",
+      "title3",
+      "art-15",
+      "Artículo 15. Servicios de justicia restaurativa."
     ]
   ],
   "modifico": [
@@ -60209,6 +60677,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-335",
       "Artículo 335 (1)."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "modificandolo": [
@@ -60517,6 +60991,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos para el control adicional de las"
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-4",
+      "Artículo 4. Disposiciones generales."
     ]
   ],
   "molido": [
@@ -61035,6 +61521,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-6",
       "Artículo 6. Determinación de agrupación de partidos jud"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "monitoreo": [
@@ -62143,6 +62635,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-78",
       "Artículo 78. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "mortales": [
@@ -62423,6 +62921,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "monforte": [
@@ -64193,6 +64697,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title15",
       "art-21-11",
       "Artículo 21. Sistema Júcar."
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "motilleja": [
@@ -64567,6 +65077,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5. Principio de eficiencia energética primero."
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
     ]
   ],
   "monografia": [
@@ -65259,6 +65775,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-4",
       "Artículo 4. Órgano de coordinación del Plan Estratégico"
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title5",
+      "art-17",
+      "Artículo 17. Asamblea General."
     ]
   ],
   "moribundos": [
@@ -66543,6 +67065,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-44",
       "Artículo 44. Consejo de Decanos."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title5",
+      "art-31",
+      "Artículo 31. La Junta de Delegaciones."
     ]
   ],
   "mojada": [
@@ -66719,6 +67247,52 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Entidades inscribibles."
+    ]
+  ],
+  "monograficas": [
+    [
+      "BOE-A-2015-6104",
+      "title6",
+      "art-38",
+      "Artículo 38. Sesiones de la Academia."
+    ]
+  ],
+  "moderniza": [
+    [
+      "BOE-A-2015-4681",
+      "title1",
+      "art-8",
+      "Artículo 8. Tipos y dimensiones mínimas de los proyecto"
+    ],
+    [
+      "BOE-A-2015-4682",
+      "title1",
+      "art-8",
+      "Artículo 8. Tipos y dimensiones mínimas de los proyecto"
+    ]
+  ],
+  "moron": [
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
+    ]
+  ],
+  "mondragon": [
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
+    ]
+  ],
+  "moguer": [
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-7",
+      "Artículo 7. Instalación de despachos."
     ]
   ]
 };

@@ -4263,6 +4263,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-48",
+      "Artículo 48. Secuencia y reglas especiales de la recapi"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-70-bis",
+      "Artículo 70 bis. Facultades de suspensión tras la apert"
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios del sistema."
     ]
   ],
   "equivalencia": [
@@ -5461,6 +5479,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-27",
       "Artículo 27. Información y secreto profesional."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-58",
+      "Artículo 58. Cooperación y coordinación con otras autor"
     ]
   ],
   "equidad": [
@@ -6555,6 +6579,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-6",
       "Artículo 6. Características de los productos terminados"
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title6",
+      "art-36",
+      "Artículo 36. Elecciones a Junta de Gobierno."
     ]
   ],
   "eqar": [
@@ -6581,6 +6611,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-8",
       "Artículo 8. Establecimiento de los títulos y los planes"
+    ],
+    [
+      "BOE-A-2015-6708",
+      "title3",
+      "art-14",
+      "Artículo 14. Acreditación institucional de centros de u"
     ]
   ],
   "equilibrada": [
@@ -11821,6 +11857,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-44",
       "Artículo 44. Reconocimiento de los complementos por mín"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 54/2007, de 28"
     ]
   ],
   "equitativo": [
@@ -12261,6 +12303,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-5",
       "Artículo 5. Objetivos de la ordenación del espacio marí"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-70-ter",
+      "Artículo 70 ter. Facultades de suspensión con carácter "
     ]
   ],
   "equiparada": [
@@ -13053,6 +13101,42 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-19",
       "Artículo 19. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2015-3717",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-3717",
+      "title2",
+      "art-4",
+      "Artículo 4. Catálogo homogéneo de equivalencias."
+    ],
+    [
+      "BOE-A-2015-3717",
+      "title2",
+      "art-5",
+      "Artículo 5. Estructura del catálogo homogéneo de equiva"
+    ],
+    [
+      "BOE-A-2015-3717",
+      "title3",
+      "art-8",
+      "Artículo 8. Procedimiento de actualización del catálogo"
+    ],
+    [
+      "BOE-A-2015-4520",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4520",
+      "title1",
+      "art-6",
+      "Artículo 6. Declaraciones obligatorias de entregas y ve"
     ]
   ],
   "equiparable": [
@@ -13259,6 +13343,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title7",
       "art-45",
       "Artículo 45. Delegaciones de Estados invitados a la con"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-58",
+      "Artículo 58. Cooperación y coordinación con otras autor"
+    ],
+    [
+      "BOE-A-2015-3717",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "equiparado": [
@@ -13851,6 +13947,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title10",
       "art-5-6",
       "Artículo 5. Procedimientos de evaluación de la conformi"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "equitativos": [
@@ -15585,6 +15687,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2015-3717",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones y criterios básicos de las conv"
     ]
   ],
   "equino": [
@@ -16627,6 +16735,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title8",
       "art-204",
       "Artículo 204."
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
     ]
   ],
   "equitativamente": [
@@ -16737,6 +16851,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title4",
+      "art-30",
+      "Artículo 30. Funciones."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title4",
+      "art-30",
+      "Artículo 30. Funciones."
     ]
   ],
   "equitacion": [
@@ -17321,6 +17447,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-8",
       "Artículo 8. Condiciones de comercialización de los prod"
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-4",
+      "Artículo 4. Disposiciones generales."
     ]
   ],
   "equipe": [

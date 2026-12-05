@@ -6013,6 +6013,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-39",
       "Artículo 39. Litispendencia internacional."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-57",
+      "Artículo 57. Cooperación y coordinación con otras autor"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-58",
+      "Artículo 58. Cooperación y coordinación con otras autor"
     ]
   ],
   "eventos": [
@@ -10581,6 +10593,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-47",
       "Artículo 47. Conferencias o reuniones internacionales o"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-70-bis",
+      "Artículo 70 bis. Facultades de suspensión tras la apert"
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title3",
+      "art-21",
+      "Artículo 21. Medidas de seguridad extraordinarias."
     ]
   ],
   "evaluado": [
@@ -11297,6 +11321,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-10",
       "Artículo 10. Informe de seguridad."
+    ],
+    [
+      "BOE-A-2015-6708",
+      "title2",
+      "art-6",
+      "Artículo 6. Actividad docente e investigadora."
     ]
   ],
   "evaluativo": [
@@ -13039,6 +13069,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-8168",
+      "title2",
+      "art-15",
+      "Artículo 15. Garantías en el ejercicio de las funciones"
     ]
   ],
   "evaluaran": [
@@ -14983,6 +15019,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title10",
       "art-179",
       "Artículo 179. Normas generales."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-5952",
+      "title4",
+      "art-13",
+      "Artículo 13. Autorizaciones de liberación o puesta a di"
+    ],
+    [
+      "BOE-A-2015-4606",
+      "title4",
+      "art-20",
+      "Artículo 20. Derecho a que se evite el contacto entre v"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title2",
+      "art-6",
+      "Artículo 6. Diseño y reutilización del producto."
     ]
   ],
   "evaluada": [
@@ -15409,6 +15469,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-11-3",
       "Artículo 11. Protección contra la corrupción."
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios específicos."
     ]
   ],
   "evaluen": [
@@ -16123,6 +16189,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-9",
       "Artículo 9. Revisión periódica y predeterminada de prec"
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title2",
+      "art-2",
+      "Artículo 2. Fines y funciones de la Academia."
     ]
   ],
   "evaluadas": [
@@ -16455,6 +16527,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y denominaciones."
+    ],
+    [
+      "BOE-A-2015-6708",
+      "title2",
+      "art-11",
+      "Artículo 11. Implantación de enseñanzas universitarias "
     ]
   ],
   "evaluables": [
@@ -17327,6 +17405,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ],
   "evaporada": [
@@ -18201,6 +18285,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-13",
       "Artículo 13. Planes de emergencia exterior."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 54/2007, de 28"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title3",
+      "art-16-bis",
+      "Artículo 16 bis. Facultad de prohibir determinadas dist"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title3",
+      "art-17",
+      "Artículo 17. Obstáculos a la resolubilidad de entidades"
     ]
   ],
   "evitarla": [
@@ -18221,6 +18323,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-24",
       "Artículo 24. Expedientes sancionadores y medidas provis"
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title3",
+      "art-21",
+      "Artículo 21. Medidas de seguridad extraordinarias."
     ]
   ],
   "evacuaran": [
@@ -18277,6 +18385,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-12",
       "Artículo 12. Plazo de emisión de los informes."
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "evasion": [
@@ -18875,6 +18989,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-4606",
+      "title4",
+      "art-25",
+      "Artículo 25. Medidas de protección."
     ]
   ],
   "evitarse": [
@@ -19295,6 +19421,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Características y compatibilidad de las sub"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title9",
+      "art-89",
+      "Artículo 89. Criterios para la determinación de sancion"
     ]
   ],
   "evangelicas": [
@@ -20287,6 +20425,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title9",
       "art-2-5",
       "Artículo 2. Términos y definiciones."
+    ],
+    [
+      "BOE-A-2015-8442",
+      "title3",
+      "art-7",
+      "Artículo 7. Requisitos para la obtención y renovación d"
+    ],
+    [
+      "BOE-A-2015-8442",
+      "title3",
+      "art-8",
+      "Artículo 8. Requisitos para la obtención y renovación d"
     ]
   ],
   "evolucionar": [
@@ -22093,6 +22243,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title12",
       "art-53",
       "Artículo 53. Informe anual de seguridad y otros informe"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-46",
+      "Artículo 46. Reconocimiento contractual de la recapital"
     ]
   ],
   "evaluadoras": [
@@ -22533,6 +22689,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-17",
       "Artículo 17. Instrumentos testigo."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title4",
+      "art-17",
+      "Artículo 17. Condiciones de recogida y transporte de RA"
     ]
   ],
   "eventualidad": [
@@ -23559,6 +23721,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title8",
       "art-158",
       "Artículo 158."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "evaluan": [
@@ -23817,6 +23985,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ],
   "evitandose": [
@@ -24559,6 +24733,14 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ]
+  ],
+  "evaluatorios": [
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
     ]
   ]
 };

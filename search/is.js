@@ -2491,6 +2491,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-6",
       "Artículo 6. Valores límite de emisión de las instalacio"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "islenos": [
@@ -3613,6 +3619,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title15",
       "art-13-10",
       "Artículo 13. Asignación de recursos para usos y demanda"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-7",
+      "Artículo 7. Instalación de despachos."
     ]
   ],
   "isoconductividad": [
@@ -4255,6 +4267,14 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-6",
       "Artículo 6. Características de los productos terminados"
+    ]
+  ],
+  "isbn": [
+    [
+      "BOE-A-2015-8338",
+      "title3",
+      "art-6",
+      "Artículo 6. Gestión del depósito legal de las publicaci"
     ]
   ]
 };

@@ -1443,6 +1443,36 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2015-2715",
+      "title4",
+      "art-24",
+      "Artículo 24. Prueba."
+    ],
+    [
+      "BOE-A-2015-3182",
+      "title1",
+      "art-14",
+      "Artículo 14. Protección y mejora del dominio público hi"
     ]
   ],
   "piensos": [
@@ -2835,6 +2865,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-27",
       "Artículo 27. Finalización de la situación de servicios "
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
     ]
   ],
   "pierdan": [
@@ -3053,6 +3089,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-27",
       "Artículo 27. Finalización de la situación de servicios "
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title4",
+      "art-17",
+      "Artículo 17. Condiciones de recogida y transporte de RA"
     ]
   ],
   "piden": [
@@ -3305,6 +3347,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-14",
       "Artículo 14. Instalación de recipientes dentro de edifi"
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
     ]
   ],
   "pignoraticios": [
@@ -4469,6 +4517,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title8",
       "art-64",
       "Artículo 64. Normas sobre procedimiento administrativo "
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title5",
+      "art-35",
+      "Artículo 35. Infracciones muy graves."
     ]
   ],
   "piedras": [
@@ -5119,6 +5173,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
     ]
   ],
   "pidieren": [
@@ -5237,6 +5297,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title25",
       "art-594",
       "Artículo 594."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-67",
+      "Artículo 67. Transmisión parcial de activos y pasivos."
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "piensa": [
@@ -7563,6 +7635,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pilas": [
@@ -7751,6 +7829,54 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title44",
       "art-23-7",
       "Artículo 23. Productos que experimentan calentamiento e"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title2",
+      "art-6",
+      "Artículo 6. Diseño y reutilización del producto."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de marcado de los AEE y de inf"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title4",
+      "art-17",
+      "Artículo 17. Condiciones de recogida y transporte de RA"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title5",
+      "art-32",
+      "Artículo 32. Objetivos de valorización."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title8",
+      "art-41",
+      "Artículo 41. Obligaciones comunes a los sistemas indivi"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title8",
+      "art-43",
+      "Artículo 43. Financiación en materia de RAEE domésticos"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title8",
+      "art-44",
+      "Artículo 44. Financiación en materia de RAEE profesiona"
     ]
   ],
   "pidan": [
@@ -7939,6 +8065,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title9",
       "art-35",
       "Artículo 35. Emisión del certificado de conformidad."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title10",
+      "art-50",
+      "Artículo 50. Disolución y cambio de denominación del Co"
     ]
   ],
   "pide": [
@@ -9173,6 +9305,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-13",
       "Artículo 13. Garantía de la prestación del servicio por"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-7",
+      "Artículo 7. Instalación de despachos."
     ]
   ],
   "pirotecnia": [
@@ -9895,6 +10033,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-11",
       "Artículo 11. Documentación a presentar."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "pino": [
@@ -10067,6 +10211,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title31",
       "art-673",
       "Artículo 673."
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title4",
+      "art-23",
+      "Artículo 23. Competencias del Bibliotecario."
     ]
   ],
   "pilotadas": [
@@ -11477,6 +11627,30 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-17",
       "Artículo 17. Información que deberá facilitar el indust"
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title4",
+      "art-28",
+      "Artículo 28. Control administrativo sobre armas, explos"
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title4",
+      "art-29",
+      "Artículo 29. Medidas de control."
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title5",
+      "art-35",
+      "Artículo 35. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title5",
+      "art-36",
+      "Artículo 36. Infracciones graves."
     ]
   ],
   "piscicidas": [
@@ -14485,6 +14659,22 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ]
+  ],
+  "pinto": [
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
+    ]
+  ],
+  "pinar": [
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-7",
+      "Artículo 7. Instalación de despachos."
     ]
   ]
 };

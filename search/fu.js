@@ -6561,6 +6561,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-5",
       "Artículo 5. Orden de dispensación."
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "futuro": [
@@ -22565,6 +22571,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-19",
       "Artículo 19. Plazo de interposición: Casos específicos."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "fundamentada": [
@@ -22741,6 +22753,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "fundamento": [
@@ -24881,6 +24899,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title4",
+      "art-43",
+      "Artículo 43. Moción de censura."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title4",
+      "art-45",
+      "Artículo 45. Moción de censura."
+    ],
+    [
+      "BOE-A-2015-7045",
+      "title1",
+      "art-2",
+      "Artículo 2. Procedimiento."
     ]
   ],
   "funcionalmente": [
@@ -26813,6 +26849,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "fundacion": [
@@ -28733,6 +28775,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-8338",
+      "title2",
+      "art-3",
+      "Artículo 3. Publicaciones en línea objeto de depósito l"
+    ],
+    [
+      "BOE-A-2015-7731",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-37-2007-de-16-de-novie",
+      "Artículo único. Modificación de la Ley 37/2007, de 16 d"
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title5",
+      "art-17",
+      "Artículo 17. Asamblea General."
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "fusionados": [
@@ -31085,6 +31151,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
     ]
   ],
   "funcionar": [
@@ -31519,6 +31591,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-14",
       "Artículo 14. Funcionamiento de la Comisión."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "fumando": [
@@ -33799,6 +33877,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title17",
       "art-2-13",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "fundacional": [
@@ -34287,6 +34371,36 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-8",
       "Artículo 8. Inscripción de Federaciones."
+    ],
+    [
+      "BOE-A-2015-7731",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-37-2007-de-16-de-novie",
+      "Artículo único. Modificación de la Ley 37/2007, de 16 d"
+    ],
+    [
+      "BOE-A-2015-6837",
+      "title2",
+      "art-5",
+      "Artículo 5. Constitución de sindicatos y asociaciones e"
+    ],
+    [
+      "BOE-A-2015-6837",
+      "title2",
+      "art-6",
+      "Artículo 6. Constitución de federaciones y confederacio"
+    ],
+    [
+      "BOE-A-2015-3714",
+      "title1",
+      "art-7",
+      "Artículo 7. Documentación que debe aportarse con la sol"
+    ],
+    [
+      "BOE-A-2015-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Registro de primeros compradores."
     ]
   ],
   "fundar": [
@@ -36355,6 +36469,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación de la Ley 10/2012, de 20 de n"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2015-2109",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación de La Ley 10/2012, de 20 de n"
     ]
   ],
   "fundadamente": [
@@ -38009,6 +38141,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-2011-de-21-de-jul",
+      "Artículo segundo. Modificación de la Ley 20/2011, de 21"
+    ],
+    [
+      "BOE-A-2015-7731",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-37-2007-de-16-de-novie",
+      "Artículo único. Modificación de la Ley 37/2007, de 16 d"
     ]
   ],
   "funcionalidad": [
@@ -39049,6 +39193,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-10",
       "Artículo 10. Requisitos para ejercer la actividad."
+    ],
+    [
+      "BOE-A-2015-3714",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido de las inscripciones."
+    ],
+    [
+      "BOE-A-2015-1320",
+      "title3",
+      "art-5",
+      "Artículo 5. Tramitación del Documento Único Electrónico"
     ]
   ],
   "fundicion": [
@@ -39235,6 +39391,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-177",
       "Artículo 177."
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "fundamentos": [
@@ -41509,6 +41671,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines y funciones del Colegio."
     ]
   ],
   "fundarse": [
@@ -42119,6 +42293,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-22",
       "Artículo 22. Acuerdos de cooperación y fusión entre org"
+    ],
+    [
+      "BOE-A-2015-6837",
+      "title2",
+      "art-9",
+      "Artículo 9. Fusión e integración de organizaciones sind"
     ]
   ],
   "funcionen": [
@@ -42753,6 +42933,48 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-13",
       "Artículo 13. Subvenciones a la promoción del movimiento"
+    ],
+    [
+      "BOE-A-2015-4780",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-4780",
+      "title1",
+      "art-2",
+      "Artículo 2. La titularidad de los derechos audiovisuale"
+    ],
+    [
+      "BOE-A-2015-4780",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios de reparto de los ingresos entre "
+    ],
+    [
+      "BOE-A-2015-4780",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligaciones de las entidades participantes"
+    ],
+    [
+      "BOE-A-2015-4780",
+      "title1",
+      "art-7",
+      "Artículo 7. Órgano de control de la gestión de los dere"
+    ],
+    [
+      "BOE-A-2015-4780",
+      "title1",
+      "art-8",
+      "Artículo 8. Especialidades en la comercialización y rep"
+    ],
+    [
+      "BOE-A-2015-4780",
+      "title1",
+      "art-9",
+      "Artículo 9. Arbitraje del Consejo Superior de Deportes."
     ]
   ],
   "fungibles": [
@@ -42905,6 +43127,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title11",
       "art-205",
       "Artículo 205. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title5",
+      "art-47",
+      "Artículo 47. Medidas provisionales anteriores al proced"
     ]
   ],
   "fusiones": [
@@ -43273,6 +43501,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2015-6837",
+      "title2",
+      "art-9",
+      "Artículo 9. Fusión e integración de organizaciones sind"
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title4",
+      "art-21",
+      "Artículo 21. Modificación del texto refundido de la Ley"
     ]
   ],
   "funcionariado": [
@@ -44005,6 +44245,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title1",
+      "art-5",
+      "Artículo 5. Valoración."
     ]
   ],
   "fundamentarse": [
@@ -45083,6 +45329,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-34",
       "Artículo 34. Obtención, manipulación y análisis de mues"
+    ],
+    [
+      "BOE-A-2015-2115",
+      "title1",
+      "art-8",
+      "Artículo 8. Atribuciones del Consejo de Administración."
     ]
   ],
   "fumadoras": [
@@ -45881,6 +46133,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-4606",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a recibir información sobre la caus"
     ]
   ],
   "fuerte": [
@@ -46061,6 +46319,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-9",
       "Artículo 9. Supervisión y control en materia de mercado"
+    ],
+    [
+      "BOE-A-2015-4780",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "fusionan": [
@@ -47239,6 +47503,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title4",
+      "art-29",
+      "Artículo 29. Medidas de control."
     ]
   ],
   "furgones": [
@@ -47335,6 +47605,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-119",
       "Artículo 119. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-7",
+      "Artículo 7. Instalación de despachos."
     ]
   ],
   "funcionamientos": [
@@ -47811,6 +48093,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title10",
       "art-157",
       "Artículo 157. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ],
   "fundacio": [
@@ -47935,6 +48223,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-13",
       "Artículo 13. Subvenciones a la promoción del movimiento"
+    ],
+    [
+      "BOE-A-2015-4780",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligaciones de las entidades participantes"
     ]
   ],
   "fundidos": [
@@ -48119,6 +48413,22 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ]
+  ],
+  "fuenlabrada": [
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
+    ]
+  ],
+  "fuencarral": [
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-7",
+      "Artículo 7. Instalación de despachos."
     ]
   ]
 };

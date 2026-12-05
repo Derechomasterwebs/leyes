@@ -2207,6 +2207,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-55",
       "Artículo 55. Recursos económicos de los Colegios y del "
+    ],
+    [
+      "BOE-A-2015-6837",
+      "title2",
+      "art-5",
+      "Artículo 5. Constitución de sindicatos y asociaciones e"
+    ],
+    [
+      "BOE-A-2015-6837",
+      "title2",
+      "art-10",
+      "Artículo 10. Suspensión y disolución de las organizacio"
     ]
   ],
   "lugares": [
@@ -4821,6 +4833,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title8",
+      "art-42",
+      "Artículo 42. Obligaciones adicionales de los sistemas c"
     ]
   ],
   "luchar": [
@@ -5003,6 +5027,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-3",
       "Artículo 3. La Delegación del Gobierno para la Violenci"
+    ],
+    [
+      "BOE-A-2015-5952",
+      "title4",
+      "art-13",
+      "Artículo 13. Autorizaciones de liberación o puesta a di"
     ]
   ],
   "lugano": [
@@ -5399,6 +5429,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title5",
+      "art-31",
+      "Artículo 31. Tratamiento especifico de RAEE."
     ]
   ],
   "lubrificantes": [
@@ -6089,6 +6125,30 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y denominaciones."
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title6",
+      "art-42",
+      "Artículo 42. Colecciones, publicaciones periódicas y ot"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title3",
+      "art-13",
+      "Artículo 13. Planes de resolución."
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title5",
+      "art-35",
+      "Artículo 35. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title5",
+      "art-37",
+      "Artículo 37. Infracciones leves."
     ]
   ],
   "lucrativas": [
@@ -7763,6 +7823,30 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-83",
       "Artículo 83. Almacenes de productos terminados."
+    ]
+  ],
+  "lujanes": [
+    [
+      "BOE-A-2015-7853",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza de la Real Academia de Ciencias "
+    ]
+  ],
+  "lucia": [
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
+    ]
+  ],
+  "lugones": [
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-7",
+      "Artículo 7. Instalación de despachos."
     ]
   ]
 };

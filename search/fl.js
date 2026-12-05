@@ -3189,6 +3189,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-3",
       "Artículo 3. Principio general favorable de cooperación."
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios del sistema."
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title3",
+      "art-10",
+      "Artículo 10. Formación programada por las empresas."
     ]
   ],
   "flexible": [
@@ -3719,6 +3731,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios del sistema."
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title3",
+      "art-14",
+      "Artículo 14. Programación y gestión de las ofertas form"
     ]
   ],
   "flora": [
@@ -5057,6 +5081,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-3182",
+      "title1",
+      "art-14",
+      "Artículo 14. Protección y mejora del dominio público hi"
     ]
   ],
   "flujo": [
@@ -5833,6 +5863,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-12",
       "Artículo 12. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title9",
+      "art-52",
+      "Artículo 52. Cooperación administrativa e intercambio d"
     ]
   ],
   "fluviales": [
@@ -6529,6 +6571,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-6",
       "Artículo 6. Requisitos generales y contenido de los pro"
+    ],
+    [
+      "BOE-A-2015-5633",
+      "title2",
+      "art-21",
+      "Artículo 21. Canon de superficie."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title5",
+      "art-31",
+      "Artículo 31. Tratamiento especifico de RAEE."
     ]
   ],
   "fletamiento": [
@@ -6737,6 +6791,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-22",
       "Artículo 22. Flexibilidades respecto al retraso en las "
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "flexibilizacion": [
@@ -8155,6 +8215,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title6",
       "art-73",
       "Artículo 73. Régimen transitorio aplicable a los tipos "
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title4",
+      "art-16",
+      "Artículo 16. Fomento de la recogida separada de RAEE."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title9",
+      "art-51",
+      "Artículo 51. Información de las administraciones públic"
     ]
   ],
   "fluorado": [
@@ -9987,6 +10059,20 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ]
+  ],
+  "fluorescentes": [
+    [
+      "BOE-A-2015-1762",
+      "title4",
+      "art-16",
+      "Artículo 16. Fomento de la recogida separada de RAEE."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title9",
+      "art-51",
+      "Artículo 51. Información de las administraciones públic"
     ]
   ]
 };

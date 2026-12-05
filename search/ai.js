@@ -2507,6 +2507,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-5",
       "Artículo 5. Información alimentaria."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title9",
+      "art-79",
+      "Artículo 79. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title9",
+      "art-80",
+      "Artículo 80. Infracciones graves."
     ]
   ],
   "aisladamente": [
@@ -2815,6 +2827,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-7",
       "Artículo 7. Compatibilidad."
+    ],
+    [
+      "BOE-A-2015-2050",
+      "title1",
+      "art-10",
+      "Artículo 10. Acumulación de las ayudas."
     ]
   ],
   "aislada": [
@@ -3615,6 +3633,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "aisladas": [
@@ -4773,6 +4797,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title13",
       "art-14-2",
       "Artículo 14. Riesgo de incendio."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title2",
+      "art-10",
+      "Artículo 10. Información para los centros de preparació"
     ]
   ],
   "ain": [
@@ -5237,6 +5267,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-7",
       "Artículo 7. Funciones de la AICA y plan de control."
+    ],
+    [
+      "BOE-A-2015-4520",
+      "title1",
+      "art-3",
+      "Artículo 3. Sistema unificado de información del sector"
     ]
   ],
   "aisle": [

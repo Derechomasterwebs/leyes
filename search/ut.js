@@ -5569,6 +5569,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-14",
       "Artículo 14. Calles de rodaje."
+    ],
+    [
+      "BOE-A-2015-5952",
+      "title3",
+      "art-6",
+      "Artículo 6. Deber de confidencialidad."
     ]
   ],
   "utiles": [
@@ -6465,6 +6471,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-2715",
+      "title4",
+      "art-17",
+      "Artículo 17. Medidas provisionales."
     ]
   ],
   "utilizaran": [
@@ -15623,6 +15635,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-8",
       "Artículo 8. Normas técnicas de seguridad operacional y "
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-6708",
+      "title2",
+      "art-8",
+      "Artículo 8. Instalaciones."
     ]
   ],
   "utiliza": [
@@ -16345,6 +16369,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-8338",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "utilizandolas": [
@@ -16639,6 +16669,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-30",
       "Artículo 30. Recursos económicos del Consejo General."
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title7",
+      "art-45",
+      "Artículo 45. Recursos económicos."
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title7",
+      "art-48",
+      "Artículo 48. Contabilidad."
     ]
   ],
   "utilizable": [

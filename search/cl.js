@@ -271,6 +271,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-15",
       "Artículo 15. Procedimiento para la evaluación del estad"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title5",
+      "art-30",
+      "Artículo 30. Preparación para la reutilización."
     ]
   ],
   "clasificacion": [
@@ -12057,6 +12063,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title9",
+      "art-78",
+      "Artículo 78. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title8",
+      "art-42",
+      "Artículo 42. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "clases": [
@@ -13741,6 +13771,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-64",
       "Artículo 64. Documentos que deben adjuntarse a la solic"
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title5",
+      "art-39",
+      "Artículo 39. Sanciones."
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title5",
+      "art-49",
+      "Artículo 49. Medidas de carácter provisional."
     ]
   ],
   "clandestinamente": [
@@ -14573,6 +14615,48 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-136",
       "Artículo 136. Adquisición de cartuchería."
+    ],
+    [
+      "BOE-A-2015-4780",
+      "title1",
+      "art-2",
+      "Artículo 2. La titularidad de los derechos audiovisuale"
+    ],
+    [
+      "BOE-A-2015-4780",
+      "title1",
+      "art-3",
+      "Artículo 3. Deber de colaboración en la producción y tr"
+    ],
+    [
+      "BOE-A-2015-4780",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones de comercialización conjunta de"
+    ],
+    [
+      "BOE-A-2015-4780",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios de reparto de los ingresos entre "
+    ],
+    [
+      "BOE-A-2015-4780",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligaciones de las entidades participantes"
+    ],
+    [
+      "BOE-A-2015-4780",
+      "title1",
+      "art-7",
+      "Artículo 7. Órgano de control de la gestión de los dere"
+    ],
+    [
+      "BOE-A-2015-4780",
+      "title1",
+      "art-8",
+      "Artículo 8. Especialidades en la comercialización y rep"
     ]
   ],
   "clara": [
@@ -15867,6 +15951,36 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-4780",
+      "title1",
+      "art-2",
+      "Artículo 2. La titularidad de los derechos audiovisuale"
+    ],
+    [
+      "BOE-A-2015-4780",
+      "title1",
+      "art-3",
+      "Artículo 3. Deber de colaboración en la producción y tr"
+    ],
+    [
+      "BOE-A-2015-4780",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios de reparto de los ingresos entre "
+    ],
+    [
+      "BOE-A-2015-4780",
+      "title1",
+      "art-7",
+      "Artículo 7. Órgano de control de la gestión de los dere"
+    ],
+    [
+      "BOE-A-2015-4780",
+      "title1",
+      "art-8",
+      "Artículo 8. Especialidades en la comercialización y rep"
     ]
   ],
   "climatica": [
@@ -17301,6 +17415,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-6",
       "Artículo 6. Formas de identificación y autenticación."
+    ],
+    [
+      "BOE-A-2015-8338",
+      "title3",
+      "art-8",
+      "Artículo 8. Depósito legal de las publicaciones en líne"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2015-6837",
+      "title3",
+      "art-16",
+      "Artículo 16. Sistemas de acceso electrónico admitidos p"
+    ],
+    [
+      "BOE-A-2015-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Registro de primeros compradores."
     ]
   ],
   "clave": [
@@ -18507,6 +18645,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-17",
       "Artículo 17. Estado de comisiones."
+    ],
+    [
+      "BOE-A-2015-7731",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-37-2007-de-16-de-novie",
+      "Artículo único. Modificación de la Ley 37/2007, de 16 d"
+    ],
+    [
+      "BOE-A-2015-2049",
+      "title1",
+      "art-4",
+      "Artículo 4. Actuaciones objeto de subvención."
     ]
   ],
   "clasificaciones": [
@@ -20603,6 +20753,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2015-4780",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios de reparto de los ingresos entre "
     ]
   ],
   "clasificadoras": [
@@ -21287,6 +21449,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-5",
       "Artículo 5. Obligaciones de los agentes económicos."
+    ],
+    [
+      "BOE-A-2015-5163",
+      "title1",
+      "art-3",
+      "Artículo 3. Autoridades responsables del control de la "
     ]
   ],
   "claro": [
@@ -21847,6 +22015,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-113",
       "Artículo 113. Garantía del etiquetado."
+    ],
+    [
+      "BOE-A-2015-4606",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho a entender y ser entendida."
     ]
   ],
   "clinicos": [
@@ -23593,6 +23767,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-7",
       "Artículo 7. Tramitación del procedimiento para el recon"
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-2011-de-21-de-jul",
+      "Artículo segundo. Modificación de la Ley 20/2011, de 21"
     ]
   ],
   "cliches": [
@@ -26993,6 +27173,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2015-6104",
+      "title2",
+      "art-6",
+      "Artículo 6. Símbolos."
     ]
   ],
   "clasifica": [
@@ -27273,6 +27459,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-19",
       "Artículo 19. Controles."
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-42",
+      "Artículo 42. Pasivos obligatoriamente excluidos de la r"
     ]
   ],
   "clasifique": [

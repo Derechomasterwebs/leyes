@@ -4089,6 +4089,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "ostentada": [
@@ -4175,6 +4181,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title8",
       "art-78",
       "Artículo 78. Comité del Plan Nacional contra el Radón."
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "ostenta": [
@@ -5685,6 +5697,30 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-52",
       "Artículo 52. Documentos que deben adjuntarse a la solic"
+    ],
+    [
+      "BOE-A-2015-6837",
+      "title1",
+      "art-3",
+      "Artículo 3. Depósito de otra documentación."
+    ],
+    [
+      "BOE-A-2015-6837",
+      "title2",
+      "art-6",
+      "Artículo 6. Constitución de federaciones y confederacio"
+    ],
+    [
+      "BOE-A-2015-6837",
+      "title2",
+      "art-11",
+      "Artículo 11. Designación y renovación de los cargos que"
+    ],
+    [
+      "BOE-A-2015-4781",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y competencial."
     ]
   ],
   "ostentando": [
@@ -6005,6 +6041,36 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-3",
       "Artículo 3. Disposiciones generales sobre las empresas "
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title3",
+      "art-15",
+      "Artículo 15. Proceso electoral."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title3",
+      "art-16",
+      "Artículo 16. Proceso electoral."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title4",
+      "art-15",
+      "Artículo 15. Segregación de Colegios territoriales."
     ]
   ],
   "ostentaria": [
@@ -6047,6 +6113,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-62",
       "Artículo 62."
+    ],
+    [
+      "BOE-A-2015-5633",
+      "title2",
+      "art-22",
+      "Artículo 22. Pagos a los propietarios de los terrenos s"
     ]
   ],
   "ostentadas": [
@@ -6613,6 +6685,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title8",
       "art-48",
       "Artículo 48. Calidad del suministro eléctrico."
+    ],
+    [
+      "BOE-A-2015-6708",
+      "title2",
+      "art-7",
+      "Artículo 7. Personal docente e investigador."
     ]
   ],
   "ostentare": [
@@ -7001,6 +7079,42 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title7",
       "art-60",
       "Artículo 60. Sanciones."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title5",
+      "art-59",
+      "Artículo 59. Faltas leves."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title5",
+      "art-60",
+      "Artículo 60. Faltas graves."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title5",
+      "art-61",
+      "Artículo 61. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title5",
+      "art-61",
+      "Artículo 61. Faltas leves."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title5",
+      "art-62",
+      "Artículo 62. Faltas graves."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title5",
+      "art-63",
+      "Artículo 63. Faltas muy graves."
     ]
   ],
   "osce": [
@@ -7197,6 +7311,14 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-37",
       "Artículo 37. Recursos corporativos."
+    ]
+  ],
+  "ostentarlos": [
+    [
+      "BOE-A-2015-7853",
+      "title4",
+      "art-18",
+      "Artículo 18. Elección de cargos académicos."
     ]
   ]
 };

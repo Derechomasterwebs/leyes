@@ -529,6 +529,30 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title6",
       "art-77",
       "Artículo 77. Bonificaciones aplicables en los puertos d"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title4",
+      "art-18",
+      "Artículo 18. Requisitos comunes aplicables a la recogid"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title5",
+      "art-33",
+      "Artículo 33. Obligaciones de información de los gestore"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title8",
+      "art-41",
+      "Artículo 41. Obligaciones comunes a los sistemas indivi"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title10",
+      "art-55",
+      "Artículo 55. La plataforma electrónica de gestión de RA"
     ]
   ],
   "xiv": [
@@ -837,6 +861,36 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title2",
       "art-6",
       "Artículo 6. Registro Administrativo de Auditorías Energ"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title5",
+      "art-31",
+      "Artículo 31. Tratamiento especifico de RAEE."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title5",
+      "art-32",
+      "Artículo 32. Objetivos de valorización."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title5",
+      "art-33",
+      "Artículo 33. Obligaciones de información de los gestore"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title7",
+      "art-37",
+      "Artículo 37. Comunicación, autorización y registro de l"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title8",
+      "art-38",
+      "Artículo 38. La responsabilidad ampliada del productor "
     ]
   ],
   "xiii": [
@@ -1187,6 +1241,48 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title3",
       "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
       "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title5",
+      "art-31",
+      "Artículo 31. Tratamiento especifico de RAEE."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title5",
+      "art-33",
+      "Artículo 33. Obligaciones de información de los gestore"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title7",
+      "art-37",
+      "Artículo 37. Comunicación, autorización y registro de l"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title8",
+      "art-43",
+      "Artículo 43. Financiación en materia de RAEE domésticos"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title8",
+      "art-44",
+      "Artículo 44. Financiación en materia de RAEE profesiona"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title11",
+      "art-57",
+      "Artículo 57. Inspección y control."
     ]
   ],
   "xiphias": [
@@ -1357,6 +1453,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title12",
       "art-80",
       "Artículo 80. Subvención para financiar prestaciones bás"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "xilophilus": [

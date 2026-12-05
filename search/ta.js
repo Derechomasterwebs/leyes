@@ -6167,6 +6167,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-50",
       "Artículo 50. Invocación de la inmunidad."
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "tareas": [
@@ -7551,6 +7557,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title11",
       "art-49",
       "Artículo 49. Definición y clasificación de las reparaci"
+    ],
+    [
+      "BOE-A-2015-4781",
+      "title3",
+      "art-18",
+      "Artículo 18. Finalidad."
     ]
   ],
   "taquillas": [
@@ -8209,6 +8221,36 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-10",
       "Artículo 10. Pago de anticipo.069."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title4",
+      "art-35",
+      "Artículo 35. Reuniones."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title4",
+      "art-44",
+      "Artículo 44. Convocatoria y reuniones."
+    ],
+    [
+      "BOE-A-2015-7731",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-37-2007-de-16-de-novie",
+      "Artículo único. Modificación de la Ley 37/2007, de 16 d"
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title4",
+      "art-35",
+      "Artículo 35. Reuniones."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title4",
+      "art-46",
+      "Artículo 46. Convocatoria y reuniones."
     ]
   ],
   "tacita": [
@@ -8619,6 +8661,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "tablon": [
@@ -9299,6 +9353,36 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title4",
+      "art-35",
+      "Artículo 35. Reuniones."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title4",
+      "art-35",
+      "Artículo 35. Reuniones."
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2015-2715",
+      "title4",
+      "art-19",
+      "Artículo 19. Desarrollo de la subasta pública de los bi"
     ]
   ],
   "tablones": [
@@ -9451,6 +9535,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-13",
       "Artículo 13. Procedimiento para la convocatoria de los "
+    ],
+    [
+      "BOE-A-2015-2715",
+      "title4",
+      "art-19",
+      "Artículo 19. Desarrollo de la subasta pública de los bi"
     ]
   ],
   "tasacion": [
@@ -13897,6 +13987,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-8",
       "Artículo 8. Comunicación de modificaciones por las Admi"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title5",
+      "art-33",
+      "Artículo 33. Obligaciones de información de los gestore"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title8",
+      "art-41",
+      "Artículo 41. Obligaciones comunes a los sistemas indivi"
+    ],
+    [
+      "BOE-A-2015-1320",
+      "title4",
+      "art-6",
+      "Artículo 6. Comunicación de modificaciones por las Admi"
     ]
   ],
   "taxonomia": [
@@ -14217,6 +14325,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines y funciones del Colegio."
     ]
   ],
   "tarifa": [
@@ -17757,6 +17871,42 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-14",
       "Artículo 14. Planificación del uso del suelo."
+    ],
+    [
+      "BOE-A-2015-4781",
+      "title3",
+      "art-19",
+      "Artículo 19. Cursos de altos estudios de la defensa nac"
+    ],
+    [
+      "BOE-A-2015-4781",
+      "title3",
+      "art-22",
+      "Artículo 22. Curso para la obtención del diploma de est"
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title4",
+      "art-29",
+      "Artículo 29. Medidas de control."
+    ],
+    [
+      "BOE-A-2015-2115",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2015-2115",
+      "title1",
+      "art-4",
+      "Artículo 4. Normativa aplicable al trabajo penitenciari"
+    ],
+    [
+      "BOE-A-2015-2115",
+      "title1",
+      "art-8",
+      "Artículo 8. Atribuciones del Consejo de Administración."
     ]
   ],
   "tabletas": [
@@ -21277,6 +21427,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-2",
       "Artículo 2. Modelo de organización y transformación dig"
+    ],
+    [
+      "BOE-A-2015-6708",
+      "title2",
+      "art-6",
+      "Artículo 6. Actividad docente e investigadora."
     ]
   ],
   "tamanos": [
@@ -21789,6 +21945,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
       "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2015-8338",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-8338",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-8338",
+      "title2",
+      "art-3",
+      "Artículo 3. Publicaciones en línea objeto de depósito l"
     ]
   ],
   "tablados": [
@@ -22117,6 +22291,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-78",
       "Artículo 78. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "taximetro": [
@@ -22837,6 +23017,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "articulo-ochenta-y-seis",
       "Artículo ochenta y seis."
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "tasaran": [
@@ -22887,6 +23073,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-39",
       "Artículo 39. Indemnización de la iniciativa y la promoc"
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "tarificacion": [
@@ -23835,6 +24027,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-107",
       "Artículo 107. Servidumbres y autorizaciones de paso."
+    ],
+    [
+      "BOE-A-2015-5633",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del título V de la Ley 34/1998"
     ]
   ],
   "tajo": [
@@ -28309,6 +28507,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-17",
       "Artículo 17. Obligaciones de los espectadores respecto "
+    ],
+    [
+      "BOE-A-2015-4780",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios de reparto de los ingresos entre "
     ]
   ],
   "taquillaje": [
@@ -28705,6 +28909,14 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "tafalla": [
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ]
 };

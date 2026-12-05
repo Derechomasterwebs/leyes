@@ -21567,6 +21567,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-37",
       "Artículo 37. Principios generales de las políticas acti"
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title3",
+      "art-12",
+      "Artículo 12. Oferta formativa para trabajadores desempl"
     ]
   ],
   "autonomicos": [
@@ -23667,6 +23673,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title3",
+      "art-13",
+      "Artículo 13. Informes sobre las candidaturas."
     ]
   ],
   "auditoria": [
@@ -26723,6 +26735,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-54",
       "Artículo 54. Proceso."
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2015-6837",
+      "title4",
+      "art-23",
+      "Artículo 23. Acceso a los actos depositados."
+    ],
+    [
+      "BOE-A-2015-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Registro de primeros compradores."
     ]
   ],
   "autos": [
@@ -33053,6 +33083,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-39",
       "Artículo 39. Condiciones y requisitos técnicos del proc"
+    ],
+    [
+      "BOE-A-2015-6837",
+      "title3",
+      "art-16",
+      "Artículo 16. Sistemas de acceso electrónico admitidos p"
     ]
   ],
   "aulas": [
@@ -33289,6 +33325,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2015-6708",
+      "title2",
+      "art-8",
+      "Artículo 8. Instalaciones."
     ]
   ],
   "audiovisuales": [
@@ -35747,6 +35789,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-14",
       "Artículo 14. Derechos y obligaciones de los alumnos."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title5",
+      "art-29",
+      "Artículo 29. Atribuciones de los Vocales."
     ]
   ],
   "ausentarse": [
@@ -38899,6 +38947,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-6",
       "Artículo 6. Formas de identificación y autenticación."
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "auditadas": [
@@ -40535,6 +40589,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-20",
       "Artículo 20. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2015-8168",
+      "title1",
+      "art-5",
+      "Artículo 5. Ingreso y provisión de puestos de los Cuerp"
     ]
   ],
   "autorice": [
@@ -44037,6 +44097,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 54/2007, de 28"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title8",
+      "art-45",
+      "Artículo 45. Tramitación de expedientes."
     ]
   ],
   "autorizante": [
@@ -44483,6 +44567,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-6",
       "Artículo 6. Tramitación del DUE para el cese de activid"
+    ],
+    [
+      "BOE-A-2015-7045",
+      "title1",
+      "art-2",
+      "Artículo 2. Procedimiento."
+    ],
+    [
+      "BOE-A-2015-1320",
+      "title2",
+      "art-3",
+      "Artículo 3. Naturaleza y contenido del DUE."
+    ],
+    [
+      "BOE-A-2015-1320",
+      "title3",
+      "art-5",
+      "Artículo 5. Tramitación del Documento Único Electrónico"
     ]
   ],
   "auditados": [
@@ -46771,6 +46873,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2015-3714",
+      "title1",
+      "art-11",
+      "Artículo 11. Actualización de datos inscritos."
     ]
   ],
   "automoviles": [
@@ -47855,6 +47963,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-15-2007-de-3-de-juli",
       "Artículo tercero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-64",
+      "Artículo 64. Facultades administrativas generales."
     ]
   ],
   "auditores": [
@@ -52789,6 +52903,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-24",
       "Artículo 24. Análisis de tendencias a largo plazo en se"
+    ],
+    [
+      "BOE-A-2015-4681",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2015-4682",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
     ]
   ],
   "autorizarla": [
@@ -52857,6 +52983,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "autoabastecimiento": [
@@ -53693,6 +53825,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-20",
       "Artículo 20. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title8",
+      "art-40",
+      "Artículo 40. Constitución, autorización y funcionamient"
     ]
   ],
   "autorizo": [
@@ -53965,6 +54103,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "ausentado": [
@@ -55145,6 +55289,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-4606",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho a entender y ser entendida."
     ]
   ],
   "aumentandose": [
@@ -55637,6 +55787,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "autorizare": [
@@ -57835,6 +57991,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-26",
       "Artículo 26. Derechos de la persona investigada."
+    ],
+    [
+      "BOE-A-2015-4606",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a la traducción e interpretación."
     ]
   ],
   "auditora": [
@@ -58463,6 +58625,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-107",
       "Artículo 107. Anticipos a favor de los Ayuntamientos po"
+    ],
+    [
+      "BOE-A-2015-6837",
+      "title2",
+      "art-4",
+      "Artículo 4. Presentación de la solicitud de depósito."
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "autocartera": [
@@ -59167,6 +59341,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-2015-5633",
+      "title2",
+      "art-19",
+      "Artículo 19. Liquidación y pago."
+    ],
+    [
+      "BOE-A-2015-3182",
+      "title1",
+      "art-10",
+      "Artículo 10. Liquidación y pago."
     ]
   ],
   "aumentarse": [
@@ -59271,6 +59457,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-1-4",
       "Artículo 1. Marcados de conformidad."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-43",
+      "Artículo 43. Pasivos susceptibles de exclusión de la re"
     ]
   ],
   "automaticidad": [
@@ -59861,6 +60053,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-104",
       "Artículo 104. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title8",
+      "art-41",
+      "Artículo 41. Obligaciones comunes a los sistemas indivi"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title8",
+      "art-42",
+      "Artículo 42. Obligaciones adicionales de los sistemas c"
     ]
   ],
   "autoconsumidos": [
@@ -60141,6 +60345,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-67",
       "Artículo 67. Trámites especiales para el ejercicio de l"
+    ],
+    [
+      "BOE-A-2015-7731",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-37-2007-de-16-de-novie",
+      "Artículo único. Modificación de la Ley 37/2007, de 16 d"
     ]
   ],
   "autoliquidada": [
@@ -60271,6 +60481,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-14",
       "Artículo 14. Tipo de proyectos."
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "ausentes": [
@@ -62291,6 +62507,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-3",
       "Artículo 3. Cómputo de plazos."
+    ],
+    [
+      "BOE-A-2015-8168",
+      "title2",
+      "art-16",
+      "Artículo 16. Auxilio y colaboración con la Inspección d"
+    ],
+    [
+      "BOE-A-2015-1320",
+      "title4",
+      "art-6",
+      "Artículo 6. Comunicación de modificaciones por las Admi"
     ]
   ],
   "autocontratacion": [
@@ -62567,6 +62795,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-32",
       "Artículo 32. La Comisión de Calificación."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-4606",
+      "title5",
+      "art-34",
+      "Artículo 34. Sensibilización."
     ]
   ],
   "autoctonos": [
@@ -63459,6 +63699,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
       "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2015-4606",
+      "title5",
+      "art-35",
+      "Artículo 35. Obligación de reembolso."
     ]
   ],
   "autoliquidando": [
@@ -63805,6 +64051,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Anotación."
+    ],
+    [
+      "BOE-A-2015-2050",
+      "title1",
+      "art-5",
+      "Artículo 5. Presentación de solicitudes."
     ]
   ],
   "autocamiones": [
@@ -67971,6 +68223,20 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ]
+  ],
+  "autofinanciarse": [
+    [
+      "BOE-A-2015-4681",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2015-4682",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
     ]
   ]
 };

@@ -1353,6 +1353,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-9",
       "Artículo 9. Organización del Establecimiento Penitencia"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title4",
+      "art-23",
+      "Artículo 23. Información sobre la recogida y transporte"
     ]
   ],
   "lograr": [
@@ -2733,6 +2745,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title33",
       "art-19-6",
       "Artículo 19. Instalaciones en edificios."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-58",
+      "Artículo 58. Cooperación y coordinación con otras autor"
     ]
   ],
   "localizacion": [
@@ -5803,6 +5821,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-8",
       "Artículo 8. Procedimiento de autorización de uso de los"
+    ],
+    [
+      "BOE-A-2015-7731",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-37-2007-de-16-de-novie",
+      "Artículo único. Modificación de la Ley 37/2007, de 16 d"
     ]
   ],
   "lotes": [
@@ -6543,6 +6567,48 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-21",
       "Artículo 21. Efectos de la interposición."
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-4",
+      "Artículo 4. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-8",
+      "Artículo 8. Documento de trazabilidad."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-9",
+      "Artículo 9. Declaración de recogida."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-10",
+      "Artículo 10. Documento de transporte."
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2015-4780",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones de comercialización conjunta de"
     ]
   ],
   "lonchas": [
@@ -9267,6 +9333,42 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-8168",
+      "title3",
+      "art-25",
+      "Artículo 25. Cooperación y participación de las Adminis"
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title4",
+      "art-51",
+      "Artículo 51. De las cuotas."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title4",
+      "art-53",
+      "Artículo 53. Las cuotas."
+    ],
+    [
+      "BOE-A-2015-4681",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos promocionables."
+    ],
+    [
+      "BOE-A-2015-4682",
+      "title1",
+      "art-7",
+      "Artículo 7. Sectores económicos promocionables."
+    ],
+    [
+      "BOE-A-2015-3182",
+      "title1",
+      "art-14",
+      "Artículo 14. Protección y mejora del dominio público hi"
     ]
   ],
   "logistico": [
@@ -9747,6 +9849,54 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-9",
       "Artículo 9. Beneficios derivados del reconocimiento."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-4",
+      "Artículo 4. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-5",
+      "Artículo 5. Modalidades de primera venta."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos de los concesionarios e instalac"
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-7",
+      "Artículo 7. Nota de venta."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-8",
+      "Artículo 8. Documento de trazabilidad."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-9",
+      "Artículo 9. Declaración de recogida."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-10",
+      "Artículo 10. Documento de transporte."
     ]
   ],
   "localizados": [
@@ -10337,6 +10487,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
     ]
   ],
   "logisticas": [
@@ -10555,6 +10711,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-5633",
+      "title2",
+      "art-8",
+      "Artículo 8. Dispositivos de medición de la extracción d"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title4",
+      "art-18",
+      "Artículo 18. Requisitos comunes aplicables a la recogid"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title7",
+      "art-37",
+      "Artículo 37. Comunicación, autorización y registro de l"
     ]
   ],
   "logren": [
@@ -11809,6 +11983,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios específicos."
     ]
   ],
   "localicen": [
@@ -12085,6 +12265,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title26",
       "art-8-5",
       "Artículo 8. Cimentaciones."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title11",
+      "art-57",
+      "Artículo 57. Inspección y control."
     ]
   ],
   "longitudinal": [
@@ -12395,6 +12581,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4781",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "locomocion": [
@@ -14493,6 +14685,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2015-4681",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2015-4682",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos de los proyectos."
     ]
   ],
   "logo": [
@@ -14735,6 +14945,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-13",
       "Artículo 13. Resolución."
+    ],
+    [
+      "BOE-A-2015-2049",
+      "title1",
+      "art-8",
+      "Artículo 8. Convocatoria, instrucción, resolución y pag"
+    ],
+    [
+      "BOE-A-2015-2050",
+      "title1",
+      "art-8",
+      "Artículo 8. Convocatoria, instrucción, resolución y pag"
     ]
   ],
   "logos": [
@@ -14907,6 +15129,72 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-9",
       "Artículo 9. Beneficios derivados del reconocimiento."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-3",
+      "Artículo 3. Lugares para efectuar el desembarque o desc"
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-4",
+      "Artículo 4. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-5",
+      "Artículo 5. Modalidades de primera venta."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos de los concesionarios e instalac"
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-8",
+      "Artículo 8. Documento de trazabilidad."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-9",
+      "Artículo 9. Declaración de recogida."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-10",
+      "Artículo 10. Documento de transporte."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-12",
+      "Artículo 12. Transmisión de la información."
+    ],
+    [
+      "BOE-A-2015-2715",
+      "title4",
+      "art-18",
+      "Artículo 18. Del destino de los bienes y productos rete"
+    ],
+    [
+      "BOE-A-2015-2715",
+      "title4",
+      "art-19",
+      "Artículo 19. Desarrollo de la subasta pública de los bi"
     ]
   ],
   "logrono": [
@@ -14999,6 +15287,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-80",
       "Artículo 80. Prestaciones patrimoniales de carácter púb"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "longitudes": [
@@ -15413,6 +15707,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-21",
       "Artículo 21. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "loteria": [
@@ -15943,6 +16243,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "loreto": [

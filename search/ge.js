@@ -5977,6 +5977,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-8",
       "Artículo 8. Inversiones y gastos subvencionables."
+    ],
+    [
+      "BOE-A-2015-6520",
+      "title2",
+      "art-5",
+      "Artículo 5. Cumplimentación de los estatutos-tipo."
+    ],
+    [
+      "BOE-A-2015-6520",
+      "title4",
+      "art-9",
+      "Artículo 9. Bolsa de denominaciones sociales con reserv"
+    ],
+    [
+      "BOE-A-2015-6104",
+      "title4",
+      "art-27",
+      "Artículo 27. Comisiones de carácter técnico."
     ]
   ],
   "gestores": [
@@ -9405,6 +9423,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2015-4520",
+      "title1",
+      "art-3",
+      "Artículo 3. Sistema unificado de información del sector"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title4",
+      "art-26",
+      "Artículo 26. Recogida de RAEE profesionales por los pro"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title10",
+      "art-56",
+      "Artículo 56. La oficina de asignación de recogidas de R"
     ]
   ],
   "genere": [
@@ -10435,6 +10471,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-16",
       "Artículo 16. Retribuciones de los cargos directivos y r"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "geograficos": [
@@ -10935,6 +10977,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-5633",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del título VI de la Ley 34/199"
     ]
   ],
   "generar": [
@@ -16041,6 +16089,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-6",
       "Artículo 6. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title5",
+      "art-30",
+      "Artículo 30. Vacantes en la Junta de Gobierno del Coleg"
     ]
   ],
   "geografico": [
@@ -17089,6 +17143,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-40",
       "Artículo 40. Sistema de formación profesional para el e"
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios del sistema."
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 56/2003, de 16 de di"
     ]
   ],
   "gestionan": [
@@ -17577,6 +17643,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title5",
+      "art-35",
+      "Artículo 35. Juntas de Gobierno Territoriales."
     ]
   ],
   "genitales": [
@@ -17995,6 +18067,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-2011-de-21-de-jul",
+      "Artículo segundo. Modificación de la Ley 20/2011, de 21"
     ]
   ],
   "genetica": [
@@ -18785,6 +18863,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2050",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento y criterios objetivos de conc"
     ]
   ],
   "gestor": [
@@ -20363,6 +20447,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title17",
       "art-2-13",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-3182",
+      "title1",
+      "art-6",
+      "Artículo 6. Desagregación de la base imponible en las i"
     ]
   ],
   "generalista": [
@@ -20691,6 +20781,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-6104",
+      "title3",
+      "art-10",
+      "Artículo 10. Miembros Supernumerarios."
+    ],
+    [
+      "BOE-A-2015-4781",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y competencial."
     ]
   ],
   "gestionado": [
@@ -21551,6 +21653,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-116",
       "Artículo 116. Cotización a derechos pasivos y a las Mut"
+    ],
+    [
+      "BOE-A-2015-6837",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-4520",
+      "title1",
+      "art-3",
+      "Artículo 3. Sistema unificado de información del sector"
     ]
   ],
   "generan": [
@@ -24321,6 +24435,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-14",
       "Artículo 14. Evaluación."
+    ],
+    [
+      "BOE-A-2015-8168",
+      "title2",
+      "art-13",
+      "Artículo 13. Facultades de los inspectores de Trabajo y"
+    ],
+    [
+      "BOE-A-2015-8168",
+      "title3",
+      "art-34",
+      "Artículo 34. Comisión Operativa Autonómica de la Inspec"
     ]
   ],
   "generada": [
@@ -28385,6 +28511,48 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title10",
       "art-168",
       "Artículo 168. Normas generales."
+    ],
+    [
+      "BOE-A-2015-5163",
+      "title1",
+      "art-3",
+      "Artículo 3. Autoridades responsables del control de la "
+    ],
+    [
+      "BOE-A-2015-5163",
+      "title1",
+      "art-4",
+      "Artículo 4. Emisión del certificado de trabajo marítimo"
+    ],
+    [
+      "BOE-A-2015-5163",
+      "title1",
+      "art-5",
+      "Artículo 5. Inspecciones a buques que no precisan el ce"
+    ],
+    [
+      "BOE-A-2015-5163",
+      "title1",
+      "art-6",
+      "Artículo 6. Garantía de acceso a bordo a la copia del A"
+    ],
+    [
+      "BOE-A-2015-5163",
+      "title1",
+      "art-7",
+      "Artículo 7. Personal encargado de la supervisión del cu"
+    ],
+    [
+      "BOE-A-2015-5163",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimientos de tramitación de quejas y m"
+    ],
+    [
+      "BOE-A-2015-5163",
+      "title1",
+      "art-9",
+      "Artículo 9. Registros informáticos."
     ]
   ],
   "generado": [
@@ -29487,6 +29655,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-tercero-modificacion-del-real-decreto-1159-2010-de-",
       "Artículo tercero. Modificación del Real Decreto 1159/20"
+    ],
+    [
+      "BOE-A-2015-3182",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones de información."
     ]
   ],
   "generadora": [
@@ -30097,6 +30271,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-7",
       "Artículo 7. Solicitud de las ayudas."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-54-2007-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 54/2007, de 28"
+    ],
+    [
+      "BOE-A-2015-5952",
+      "title4",
+      "art-12",
+      "Artículo 12. Solicitudes de verificación de identidad."
+    ],
+    [
+      "BOE-A-2015-4606",
+      "title3",
+      "art-12",
+      "Artículo 12. Comunicación y revisión del sobreseimiento"
     ]
   ],
   "generica": [
@@ -31511,6 +31703,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-104",
       "Artículo 104. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2015-6104",
+      "title4",
+      "art-26",
+      "Artículo 26. Comisiones permanentes."
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "gestione": [
@@ -32203,6 +32407,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-5",
       "Artículo 5. Información mínima relativa a infraestructu"
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title3",
+      "art-15",
+      "Artículo 15. Impartición de la formación."
     ]
   ],
   "generico": [
@@ -33399,6 +33609,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-cuarto-modificacion-del-real-decreto-1491-2011-de-2",
       "Artículo cuarto. Modificación del Real Decreto 1491/201"
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title3",
+      "art-17",
+      "Artículo 17. Restricción del tránsito y controles en la"
     ]
   ],
   "gerencia": [
@@ -35047,6 +35263,48 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-37",
       "Artículo 37. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2015-2115",
+      "title1",
+      "art-5",
+      "Artículo 5. Órganos de dirección y firmeza de sus actos"
+    ],
+    [
+      "BOE-A-2015-2115",
+      "title1",
+      "art-6",
+      "Artículo 6. El Presidente."
+    ],
+    [
+      "BOE-A-2015-2115",
+      "title1",
+      "art-7",
+      "Artículo 7. El Consejo de Administración."
+    ],
+    [
+      "BOE-A-2015-2115",
+      "title1",
+      "art-8",
+      "Artículo 8. Atribuciones del Consejo de Administración."
+    ],
+    [
+      "BOE-A-2015-2115",
+      "title1",
+      "art-9",
+      "Artículo 9. El Director-Gerente."
+    ],
+    [
+      "BOE-A-2015-2115",
+      "title1",
+      "art-10",
+      "Artículo 10. Estructura orgánica."
+    ],
+    [
+      "BOE-A-2015-2115",
+      "title1",
+      "art-17",
+      "Artículo 17. Régimen de personal."
     ]
   ],
   "genericos": [
@@ -35621,6 +35879,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-6",
       "Artículo 6. Duración."
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-2011-de-21-de-jul",
+      "Artículo segundo. Modificación de la Ley 20/2011, de 21"
     ]
   ],
   "gestiona": [
@@ -36165,6 +36429,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-18",
       "Artículo 18. Organización territorial del Colegio."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title4",
+      "art-13",
+      "Artículo 13. Organización territorial del Colegio."
     ]
   ],
   "genital": [
@@ -36263,6 +36533,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ],
   "genocidio": [
@@ -36591,6 +36867,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-27",
       "Artículo 27. Informes de fallos, funcionamientos defect"
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title7",
+      "art-38",
+      "Artículo 38. Recursos económicos del Colegio."
     ]
   ],
   "gerencias": [
@@ -37081,6 +37363,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "gestoria": [
@@ -37107,6 +37395,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "generando": [
@@ -37241,6 +37535,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title9",
       "art-34",
       "Artículo 34. Registros."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title4",
+      "art-29",
+      "Artículo 29. Objetivos de recogida separada de RAEE."
     ]
   ],
   "generaria": [
@@ -37919,6 +38219,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-119",
       "Artículo 119. Autorización para la utilización de explo"
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title3",
+      "art-4",
+      "Artículo 4. Miembros del Colegio."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title3",
+      "art-5",
+      "Artículo 5. Miembros honoríficos."
     ]
   ],
   "geofisicos": [
@@ -39237,6 +39549,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title5",
+      "art-33",
+      "Artículo 33. Obligaciones de información de los gestore"
     ]
   ],
   "generarse": [
@@ -40089,6 +40407,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-5",
       "Artículo 5. Requisitos y documentación."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title5",
+      "art-27",
+      "Artículo 27. Entidad puente."
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title5",
+      "art-23",
+      "Artículo 23. Evaluación de la formación: Impacto y efic"
     ]
   ],
   "germenes": [
@@ -40873,6 +41203,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-44",
       "Artículo 44. Inscripción de nacimiento y filiación."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ],
   "generalistas": [
@@ -42201,6 +42537,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
     ]
   ],
   "georreferenciada": [
@@ -42293,6 +42635,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
+      "Artículo primero. Modificación de la Ley Hipotecaria en"
     ]
   ],
   "gespro": [
@@ -43057,6 +43405,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "geometricas": [
@@ -43907,6 +44261,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "geometrias": [
@@ -44999,6 +45359,150 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ]
+  ],
+  "geografos": [
+    [
+      "BOE-A-2015-5853",
+      "title1",
+      "articulo-unico-aprobacion-de-los-estatutos",
+      "Artículo único. Aprobación de los Estatutos."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title2",
+      "art-1",
+      "Artículo 1. Constitución y definición."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito territorial y sede."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines y funciones del Colegio."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title3",
+      "art-4",
+      "Artículo 4. Miembros del Colegio."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title3",
+      "art-5",
+      "Artículo 5. Miembros honoríficos."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title3",
+      "art-10",
+      "Artículo 10. Servicios."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title4",
+      "art-15",
+      "Artículo 15. Segregación de Colegios territoriales."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title5",
+      "art-16",
+      "Artículo 16. Órganos rectores."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title5",
+      "art-18",
+      "Artículo 18. Funciones de la Asamblea General en sesión"
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title5",
+      "art-34",
+      "Artículo 34. La Asamblea General Territorial."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title6",
+      "art-36",
+      "Artículo 36. Elecciones a Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title7",
+      "art-37",
+      "Artículo 37. Capacidad jurídica en el ámbito económico "
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title7",
+      "art-38",
+      "Artículo 38. Recursos económicos del Colegio."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title7",
+      "art-40",
+      "Artículo 40. Presupuesto general."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title8",
+      "art-42",
+      "Artículo 42. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title8",
+      "art-43",
+      "Artículo 43. Sanciones."
+    ]
+  ],
+  "geografo": [
+    [
+      "BOE-A-2015-5853",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines y funciones del Colegio."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title3",
+      "art-5",
+      "Artículo 5. Miembros honoríficos."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title3",
+      "art-6",
+      "Artículo 6. Ejercicio de la profesión."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title3",
+      "art-10",
+      "Artículo 10. Servicios."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title5",
+      "art-35",
+      "Artículo 35. Juntas de Gobierno Territoriales."
+    ]
+  ],
+  "generalizadamente": [
+    [
+      "BOE-A-2015-1762",
+      "title11",
+      "art-59",
+      "Artículo 59. Régimen sancionador."
     ]
   ]
 };

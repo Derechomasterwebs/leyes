@@ -47,6 +47,12 @@ window.BOE_SEARCH_SHARDS["pd"] = {
       "title1",
       "art-12",
       "Artículo 12. Tramitación de las ayudas por los puntos d"
+    ],
+    [
+      "BOE-A-2015-6837",
+      "title3",
+      "art-17",
+      "Artículo 17. Documentos originales en soporte informáti"
     ]
   ]
 };

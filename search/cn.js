@@ -547,6 +547,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title8",
       "art-115",
       "Artículo 115. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2015-6520",
+      "title2",
+      "art-4",
+      "Artículo 4. Determinación del objeto social."
     ]
   ],
   "cnig": [

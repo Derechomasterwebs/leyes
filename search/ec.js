@@ -6851,6 +6851,36 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-14",
       "Artículo 14. Acceso y vinculación a otros estudios."
+    ],
+    [
+      "BOE-A-2015-4781",
+      "title1",
+      "art-6",
+      "Artículo 6. Carga de trabajo."
+    ],
+    [
+      "BOE-A-2015-4781",
+      "title2",
+      "art-14",
+      "Artículo 14. Cursos de especialización."
+    ],
+    [
+      "BOE-A-2015-4781",
+      "title2",
+      "art-15",
+      "Artículo 15. Cursos de actualización para el ascenso."
+    ],
+    [
+      "BOE-A-2015-4781",
+      "title2",
+      "art-16",
+      "Artículo 16. Cursos informativos."
+    ],
+    [
+      "BOE-A-2015-4781",
+      "title3",
+      "art-22",
+      "Artículo 22. Curso para la obtención del diploma de est"
     ]
   ],
   "ecologia": [
@@ -8017,6 +8047,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-1",
       "Artículo 1. Ayudas sociales por costes laborales para t"
+    ],
+    [
+      "BOE-A-2015-6520",
+      "title2",
+      "art-5",
+      "Artículo 5. Cumplimentación de los estatutos-tipo."
     ]
   ],
   "ecologicas": [
@@ -9169,6 +9205,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-8",
       "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2015-2115",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "ecologicamente": [
@@ -10059,6 +10101,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-16",
       "Artículo 16. Especificaciones técnicas para el seguimie"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title2",
+      "art-6",
+      "Artículo 6. Diseño y reutilización del producto."
     ]
   ],
   "economizando": [
@@ -10309,6 +10357,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-19",
       "Artículo 19. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title8",
+      "art-39",
+      "Artículo 39. Comunicación, constitución y funcionamient"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title8",
+      "art-47",
+      "Artículo 47. Cuantía de la garantía financiera."
     ]
   ],
   "eci": [
@@ -13099,6 +13159,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "eclesiastico": [
@@ -13293,6 +13359,20 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-6",
       "Artículo 6. Entidades colaboradoras de la Administració"
+    ]
+  ],
+  "ecsa": [
+    [
+      "BOE-A-2015-5163",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5163",
+      "title1",
+      "art-6",
+      "Artículo 6. Garantía de acceso a bordo a la copia del A"
     ]
   ]
 };

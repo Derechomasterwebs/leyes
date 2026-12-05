@@ -12081,6 +12081,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title6",
       "art-128",
       "Artículo 128. Establecimientos permanentes."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-48",
+      "Artículo 48. Secuencia y reglas especiales de la recapi"
     ]
   ],
   "efectuara": [
@@ -17651,6 +17657,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "efectue": [
@@ -22863,6 +22875,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-11",
       "Artículo 11. Propuesta de resolución provisional y defi"
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title4",
+      "art-40",
+      "Artículo 40. Convocatoria electoral y proceso de elecci"
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title4",
+      "art-41",
+      "Artículo 41. Elecciones."
     ]
   ],
   "eficazmente": [
@@ -24591,6 +24615,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-110",
       "Artículo 110. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "efluente": [
@@ -25447,6 +25477,20 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title22",
       "art-455",
       "Art. 455."
+    ]
+  ],
+  "eft": [
+    [
+      "BOE-A-2015-5163",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5163",
+      "title1",
+      "art-6",
+      "Artículo 6. Garantía de acceso a bordo a la copia del A"
     ]
   ]
 };

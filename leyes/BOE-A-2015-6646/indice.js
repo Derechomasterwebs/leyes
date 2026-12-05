@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2015-6646 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2015-6646"] = {
+  "idBoe": "BOE-A-2015-6646",
+  "titulo": "Real Decreto 462/2015, de 5 de junio, por el que se regulan instrumentos y procedimientos de coordinación entre diferentes Administraciones Públicas en materia de ayudas públicas dirigidas a favorecer el impulso de la sociedad de la información mediante el fomento de la oferta y disponibilidad de redes de banda ancha.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20150605",
+  "fechaPublicacion": "20150616",
+  "fechaVigencia": "20150617",
+  "fechaActualizacionBoe": "20251219T183806Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2015/06/05/462",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2015-6646/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Mapa de cobertura.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2015-6646/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Informe preceptivo de la Secretaría de Estado de Telecomunicaciones y para la Sociedad de la Información.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2015-6646/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Umbrales de referencia.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2015-6646/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Publicación de información e informes de seguimiento.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2015-6646/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Resolución de conflictos de acceso.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2015-6646/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

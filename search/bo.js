@@ -3261,6 +3261,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-19",
       "Artículo 19. Controles."
+    ],
+    [
+      "BOE-A-2015-2050",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-2050",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "bonos": [
@@ -4133,6 +4145,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-52",
       "Artículo 52. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-42",
+      "Artículo 42. Pasivos obligatoriamente excluidos de la r"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-44-bis",
+      "Artículo 44 bis. Pasivos admisibles para las entidades "
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-44-quater",
+      "Artículo 44 quater. Exención del requerimiento mínimo d"
     ]
   ],
   "boletines": [
@@ -4615,6 +4645,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-19",
       "Artículo 19. Plazo de interposición: Casos específicos."
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2015-6837",
+      "title4",
+      "art-22",
+      "Artículo 22. Base de datos central de estatutos de las "
+    ],
+    [
+      "BOE-A-2015-6104",
+      "title6",
+      "art-37",
+      "Artículo 37. Publicaciones."
     ]
   ],
   "bolsa": [
@@ -5001,6 +5049,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-4",
       "Artículo 4. Medidas para reducir el consumo de bolsas d"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title5",
+      "art-25",
+      "Artículo 25. Definición de los instrumentos de resoluci"
+    ],
+    [
+      "BOE-A-2015-6520",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-6520",
+      "title4",
+      "art-9",
+      "Artículo 9. Bolsa de denominaciones sociales con reserv"
     ]
   ],
   "bolsas": [
@@ -7365,6 +7437,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 24/2013, de 26 de di"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-42",
+      "Artículo 42. Pasivos obligatoriamente excluidos de la r"
     ]
   ],
   "botanicos": [
@@ -7863,6 +7947,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-3182",
+      "title1",
+      "art-14",
+      "Artículo 14. Protección y mejora del dominio público hi"
     ]
   ],
   "botanica": [
@@ -8443,6 +8533,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-41",
       "Artículo 41. Guías y Directrices del Consejo Superior d"
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title4",
+      "art-42",
+      "Artículo 42. Funciones."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title4",
+      "art-44",
+      "Artículo 44. Funciones."
     ]
   ],
   "borrara": [
@@ -9279,6 +9381,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-3182",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2015-3182",
+      "title1",
+      "art-6",
+      "Artículo 6. Desagregación de la base imponible en las i"
+    ],
+    [
+      "BOE-A-2015-3182",
+      "title1",
+      "art-8",
+      "Artículo 8. Cálculo del Canon."
     ]
   ],
   "bonald": [
@@ -10893,6 +11013,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-61",
       "Artículo 61. Tributación mínima."
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title4",
+      "art-21",
+      "Artículo 21. Modificación del texto refundido de la Ley"
     ]
   ],
   "boca": [
@@ -11643,6 +11769,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-8",
       "Artículo 8. Préstamos de mediación del ICO."
+    ],
+    [
+      "BOE-A-2015-4520",
+      "title1",
+      "art-4",
+      "Artículo 4. Registro de primeros compradores."
+    ],
+    [
+      "BOE-A-2015-2050",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "bonn": [
@@ -13645,6 +13783,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title18",
       "art-46-5",
       "Artículo 46. Condiciones para la realización de captaci"
+    ],
+    [
+      "BOE-A-2015-3182",
+      "title1",
+      "art-6",
+      "Artículo 6. Desagregación de la base imponible en las i"
     ]
   ],
   "bolarque": [
@@ -14835,6 +14979,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "bordeada": [
@@ -14945,6 +15095,22 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas y accesorios de la bandera de Españ"
+    ]
+  ],
+  "book": [
+    [
+      "BOE-A-2015-8338",
+      "title3",
+      "art-6",
+      "Artículo 6. Gestión del depósito legal de las publicaci"
+    ]
+  ],
+  "bombear": [
+    [
+      "BOE-A-2015-3182",
+      "title1",
+      "art-6",
+      "Artículo 6. Desagregación de la base imponible en las i"
     ]
   ]
 };

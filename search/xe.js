@@ -289,6 +289,12 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "title1",
       "art-3",
       "Artículo 3. Normas de Convivencia."
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title4",
+      "art-27",
+      "Artículo 27. Espectáculos y actividades recreativas."
     ]
   ],
   "xenofobos": [

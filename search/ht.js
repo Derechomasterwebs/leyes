@@ -613,6 +613,12 @@ window.BOE_SEARCH_SHARDS["ht"] = {
       "title1",
       "art-16",
       "Artículo 16. Solicitudes de pago y documentación a pres"
+    ],
+    [
+      "BOE-A-2015-1320",
+      "title1",
+      "art-2",
+      "Artículo 2. Puntos de Atención al Emprendedor."
     ]
   ],
   "http": [

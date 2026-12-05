@@ -205,6 +205,60 @@ window.BOE_SEARCH_SHARDS["eg"] = {
       "title1",
       "art-4",
       "Artículo 4. Cursos de especialización para la obtención"
+    ],
+    [
+      "BOE-A-2015-4781",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4781",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2015-4781",
+      "title1",
+      "art-9",
+      "Artículo 9. Selección de los alumnos."
+    ],
+    [
+      "BOE-A-2015-4781",
+      "title2",
+      "art-14",
+      "Artículo 14. Cursos de especialización."
+    ],
+    [
+      "BOE-A-2015-4781",
+      "title2",
+      "art-15",
+      "Artículo 15. Cursos de actualización para el ascenso."
+    ],
+    [
+      "BOE-A-2015-4781",
+      "title2",
+      "art-16",
+      "Artículo 16. Cursos informativos."
+    ],
+    [
+      "BOE-A-2015-4781",
+      "title3",
+      "art-19",
+      "Artículo 19. Cursos de altos estudios de la defensa nac"
+    ],
+    [
+      "BOE-A-2015-4781",
+      "title3",
+      "art-21",
+      "Artículo 21. Curso de actualización para el desempeño d"
+    ],
+    [
+      "BOE-A-2015-4781",
+      "title3",
+      "art-22",
+      "Artículo 22. Curso para la obtención del diploma de est"
     ]
   ],
   "egifweb": [
@@ -229,6 +283,14 @@ window.BOE_SEARCH_SHARDS["eg"] = {
       "title4",
       "art-30",
       "Artículo 30. Enseñanza de formación."
+    ]
+  ],
+  "egipto": [
+    [
+      "BOE-A-2015-7045",
+      "title1",
+      "art-1",
+      "Artículo 1. Concesión de la nacionalidad española por c"
     ]
   ]
 };

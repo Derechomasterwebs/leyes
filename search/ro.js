@@ -1183,6 +1183,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-8",
       "Artículo 8. Criterios de reparto."
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title3",
+      "art-13",
+      "Artículo 13. Informes sobre las candidaturas."
     ]
   ],
   "roles": [
@@ -1919,6 +1931,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title8",
       "art-82",
       "Artículo 82."
+    ],
+    [
+      "BOE-A-2015-4606",
+      "title3",
+      "art-13",
+      "Artículo 13. Participación de la víctima en la ejecució"
     ]
   ],
   "rodio": [
@@ -2103,6 +2121,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-4",
       "Artículo 4. Disposiciones encaminadas a evitar o reduci"
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title3",
+      "art-20",
+      "Artículo 20. Registros corporales externos."
     ]
   ],
   "ropas": [
@@ -2281,6 +2305,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-33",
       "Artículo 33. Junta de alumnos y alumnas."
+    ],
+    [
+      "BOE-A-2015-4780",
+      "title1",
+      "art-8",
+      "Artículo 8. Especialidades en la comercialización y rep"
     ]
   ],
   "rompa": [
@@ -2901,6 +2931,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title8",
       "art-3-4",
       "Artículo 3. Vida útil."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title4",
+      "art-17",
+      "Artículo 17. Condiciones de recogida y transporte de RA"
     ]
   ],
   "rodaje": [
@@ -3257,6 +3293,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-13",
       "Artículo 13. Zonas de protección."
+    ],
+    [
+      "BOE-A-2015-6104",
+      "title2",
+      "art-6",
+      "Artículo 6. Símbolos."
     ]
   ],
   "rotulos": [
@@ -4435,6 +4477,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "roj": [
@@ -5313,6 +5361,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-16",
       "Artículo 16. Capitalidad y circunscripción de los Regis"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "roesb": [
@@ -6415,6 +6469,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-5-bis",
       "Artículo 5 bis. Materiales de las superficies en contac"
+    ],
+    [
+      "BOE-A-2015-6104",
+      "title2",
+      "art-6",
+      "Artículo 6. Símbolos."
     ]
   ],
   "rodeen": [
@@ -6507,6 +6567,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-14",
       "Artículo 14. Características y descripción de salvocond"
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title3",
+      "art-16",
+      "Artículo 16. Identificación de personas."
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title5",
+      "art-33",
+      "Artículo 33. Graduación de las sanciones."
     ]
   ],
   "roturadas": [
@@ -6889,6 +6961,38 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-16",
       "Artículo 16. Modificaciones que requieren un nuevo cert"
+    ]
+  ],
+  "rompera": [
+    [
+      "BOE-A-2015-2050",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento y criterios objetivos de conc"
+    ]
+  ],
+  "romperse": [
+    [
+      "BOE-A-2015-1762",
+      "title4",
+      "art-22",
+      "Artículo 22. Recogida de RAEE domésticos por los distri"
+    ]
+  ],
+  "rodrigo": [
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
+    ]
+  ],
+  "romareda": [
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-7",
+      "Artículo 7. Instalación de despachos."
     ]
   ]
 };

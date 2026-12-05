@@ -6949,6 +6949,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-21",
       "Artículo 21. Inviolabilidad."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title5",
+      "art-61",
+      "Artículo 61. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title5",
+      "art-63",
+      "Artículo 63. Faltas muy graves."
     ]
   ],
   "ateniendose": [
@@ -7155,6 +7167,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. Comunicación de la puesta en servicio de la"
+    ],
+    [
+      "BOE-A-2015-6104",
+      "title5",
+      "art-32",
+      "Artículo 32. Recaudación y pago."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title5",
+      "art-21",
+      "Artículo 21. Competencias de la Junta de Gobierno."
     ]
   ],
   "atribuciones": [
@@ -12753,6 +12777,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "atenuar": [
@@ -12947,6 +12977,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-25",
       "Artículo 25. Resolución."
+    ],
+    [
+      "BOE-A-2015-2715",
+      "title3",
+      "art-13",
+      "Artículo 13. Graduación de las sanciones pecuniarias."
     ]
   ],
   "atribuir": [
@@ -13573,6 +13609,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-10",
       "Artículo 10. Atribución de competencia por las comunida"
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "atribuyendose": [
@@ -13841,6 +13883,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-21",
       "Artículo 21. Entidades en régimen de atribución de rent"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title5",
+      "art-34",
+      "Artículo 34. Régimen especial de la suscripción o adqui"
     ]
   ],
   "atribuira": [
@@ -14305,6 +14353,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-7046",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
     ]
   ],
   "atribuyen": [
@@ -17777,6 +17831,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de consignatario de buques."
+    ],
+    [
+      "BOE-A-2015-8168",
+      "title2",
+      "art-18",
+      "Artículo 18. De la colaboración con los funcionarios de"
     ]
   ],
   "atribuirle": [
@@ -21381,6 +21441,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-49",
       "Artículo 49. Condición de prisionero o desaparecido."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title4",
+      "art-47",
+      "Artículo 47. Vicepresidencias."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title4",
+      "art-49",
+      "Artículo 49. Vicepresidencias."
     ]
   ],
   "atenuantes": [
@@ -22439,6 +22511,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title3",
+      "art-11",
+      "Artículo 11. Oferta formativa para trabajadores ocupado"
     ]
   ],
   "atraido": [
@@ -24165,6 +24243,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-2",
       "Artículo 2. Clases de certificados."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "atribuyese": [
@@ -24223,6 +24307,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-23",
       "Artículo 23. Actuaciones atinentes a la comercializació"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ],
   "atravesar": [
@@ -25061,6 +25151,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-7",
       "Artículo 7. Estudios comprendidos."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title2",
+      "art-6",
+      "Artículo 6. Servicio de atención a colegiados y a consu"
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title2",
+      "art-6",
+      "Artículo 6. Servicio de atención a colegiados y a los c"
+    ],
+    [
+      "BOE-A-2015-4781",
+      "title2",
+      "art-13",
+      "Artículo 13. Estructura."
     ]
   ],
   "atribuyendoles": [
@@ -25289,6 +25403,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-32",
       "Artículo 32. Internos calificados de peligrosidad extre"
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title5",
+      "art-60",
+      "Artículo 60. Faltas graves."
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title5",
+      "art-37",
+      "Artículo 37. Infracciones leves."
     ]
   ],
   "atendran": [
@@ -26957,6 +27083,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de la acción de los pod"
     ]
   ],
   "atane": [
@@ -27277,6 +27415,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-28",
       "Artículo 28. Incumplimiento formal."
+    ],
+    [
+      "BOE-A-2015-5163",
+      "title1",
+      "art-5",
+      "Artículo 5. Inspecciones a buques que no precisan el ce"
     ]
   ],
   "atraviesen": [
@@ -28139,6 +28283,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-116",
       "Artículo 116."
+    ],
+    [
+      "BOE-A-2015-7851",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "atmosfericos": [
@@ -28481,6 +28631,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-43",
       "Artículo 43. Canal presencial o digital alternativo."
+    ],
+    [
+      "BOE-A-2015-4681",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2015-4682",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
     ]
   ],
   "atraer": [
@@ -29039,6 +29201,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-14-2",
       "Artículo 14. Módulo F1: Conformidad basada en la verifi"
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title2",
+      "art-3",
+      "Artículo 3. Composición y símbolos."
     ]
   ],
   "atendiendose": [
@@ -30313,6 +30481,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title3",
+      "art-15",
+      "Artículo 15. Entrada y registro en domicilio y edificio"
     ]
   ],
   "atraso": [
@@ -31727,6 +31901,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-5",
       "Artículo 5. Facultades."
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title5",
+      "art-52",
+      "Artículo 52. Valor probatorio de las declaraciones de l"
     ]
   ],
   "atenuara": [
@@ -33909,6 +34089,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
       "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-43",
+      "Artículo 43. Pasivos susceptibles de exclusión de la re"
     ]
   ],
   "atencio": [
@@ -33983,6 +34169,14 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ]
+  ],
+  "atentatorias": [
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ]
 };

@@ -6141,6 +6141,30 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-23",
       "Artículo 23. Facultad de certificar."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title4",
+      "art-48",
+      "Artículo 48. Secretaría y Vicesecretaría."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title4",
+      "art-50",
+      "Artículo 50. Secretaría y Vicesecretaría."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title5",
+      "art-17",
+      "Artículo 17. Asamblea General."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title5",
+      "art-27",
+      "Artículo 27. Atribuciones del Secretario."
     ]
   ],
   "bulto": [
@@ -9457,6 +9481,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title6",
       "art-80",
       "Artículo 80. Prestaciones patrimoniales de carácter púb"
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "burlon": [
@@ -9965,6 +9995,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-12",
       "Artículo 12. Control de calidad y remisión a los intere"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "buzon": [

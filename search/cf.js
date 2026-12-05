@@ -50,5 +50,25 @@ window.BOE_SEARCH_SHARDS["cf"] = {
       "art-6-bis",
       "Artículo 6 bis. Abonos a base de nitrato amónico con al"
     ]
+  ],
+  "cfc": [
+    [
+      "BOE-A-2015-8442",
+      "title1",
+      "art-3",
+      "Artículo 3. Características generales de los Diplomas d"
+    ],
+    [
+      "BOE-A-2015-8442",
+      "title2",
+      "art-4",
+      "Artículo 4. Identificación de la necesidad de creación "
+    ],
+    [
+      "BOE-A-2015-8442",
+      "title2",
+      "art-5",
+      "Artículo 5. Creación de un Diploma de Acreditación o de"
+    ]
   ]
 };

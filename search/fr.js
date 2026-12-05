@@ -199,6 +199,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos de los concesionarios e instalac"
     ]
   ],
   "frecuencias": [
@@ -2281,6 +2287,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas y accesorios de la bandera de Españ"
+    ],
+    [
+      "BOE-A-2015-5633",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del título V de la Ley 34/1998"
+    ],
+    [
+      "BOE-A-2015-5633",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del título VI de la Ley 34/199"
     ]
   ],
   "fresco": [
@@ -3561,6 +3579,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-4",
       "Artículo 4. Productos."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-5",
+      "Artículo 5. Modalidades de primera venta."
+    ],
+    [
+      "BOE-A-2015-2715",
+      "title4",
+      "art-19",
+      "Artículo 19. Desarrollo de la subasta pública de los bi"
     ]
   ],
   "frontera": [
@@ -5799,6 +5829,48 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title4",
+      "art-36",
+      "Artículo 36. Representación."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title4",
+      "art-36",
+      "Artículo 36. Representación."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title4",
+      "art-18",
+      "Artículo 18. Requisitos comunes aplicables a la recogid"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title4",
+      "art-21",
+      "Artículo 21. Gestión de los RAEE recogidos en las insta"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title4",
+      "art-24",
+      "Artículo 24. Gestión de los RAEE recogidos por los dist"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title9",
+      "art-51",
+      "Artículo 51. Información de las administraciones públic"
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title10",
+      "art-56",
+      "Artículo 56. La oficina de asignación de recogidas de R"
     ]
   ],
   "fraccionada": [
@@ -6485,6 +6557,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-47",
       "Artículo 47. Establecimiento obligatorio del sistema de"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title9",
+      "art-79",
+      "Artículo 79. Infracciones muy graves."
     ]
   ],
   "francas": [
@@ -7097,6 +7175,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-16",
       "Artículo 16. Funciones de la Oficina."
+    ],
+    [
+      "BOE-A-2015-3031",
+      "title4",
+      "art-19",
+      "Artículo 19. Refuerzo del control y la capacidad sancio"
     ]
   ],
   "fraudes": [
@@ -8357,6 +8441,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-94",
       "Artículo 94. Controles de entrada y salida y normas rel"
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2015-8168",
+      "title3",
+      "art-34",
+      "Artículo 34. Comisión Operativa Autonómica de la Inspec"
     ]
   ],
   "fraccionadas": [
@@ -14881,6 +14977,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-93",
       "Artículo 93. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2015-2049",
+      "title1",
+      "art-8",
+      "Artículo 8. Convocatoria, instrucción, resolución y pag"
+    ],
+    [
+      "BOE-A-2015-2050",
+      "title1",
+      "art-8",
+      "Artículo 8. Convocatoria, instrucción, resolución y pag"
     ]
   ],
   "frustrado": [
@@ -14937,6 +15045,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "fraccionado": [
@@ -15347,6 +15461,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-5",
       "Artículo 5. Nombramiento y mandato."
+    ],
+    [
+      "BOE-A-2015-5633",
+      "title2",
+      "art-19",
+      "Artículo 19. Liquidación y pago."
     ]
   ],
   "franjas": [
@@ -17173,6 +17293,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-7",
       "Artículo 7. Productores de patata de siembra."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-10",
+      "Artículo 10. Documento de transporte."
     ]
   ],
   "frigorificas": [
@@ -18017,6 +18143,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-22",
       "Artículo 22. Estudio geológico-geotécnico del emplazami"
+    ],
+    [
+      "BOE-A-2015-5633",
+      "title2",
+      "art-17",
+      "Artículo 17. Escala de gravamen."
     ]
   ],
   "frer": [
@@ -18579,6 +18711,414 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-50",
       "Artículo 50. Recursos ajenos del Fondo de Reestructurac"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de resolución."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title1",
+      "art-5",
+      "Artículo 5. Valoración."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title2",
+      "art-11",
+      "Artículo 11. Seguimiento de las medidas de actuación te"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title3",
+      "art-13",
+      "Artículo 13. Planes de resolución."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title3",
+      "art-14",
+      "Artículo 14. Planes de resolución de grupo."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title3",
+      "art-15",
+      "Artículo 15. Evaluación de la resolubilidad de entidade"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title3",
+      "art-16",
+      "Artículo 16. Evaluación de la resolubilidad de grupos."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title3",
+      "art-17",
+      "Artículo 17. Obstáculos a la resolubilidad de entidades"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title3",
+      "art-18",
+      "Artículo 18. Obstáculos a la resolubilidad de grupos."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title4",
+      "art-19",
+      "Artículo 19. Condiciones para la resolución."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title4",
+      "art-21",
+      "Artículo 21. Apertura del proceso de resolución."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title4",
+      "art-22",
+      "Artículo 22. Sustitución del órgano de administración y"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title4",
+      "art-23",
+      "Artículo 23. Contenido de la decisión relativa a la ini"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title4",
+      "art-24",
+      "Artículo 24. Obligaciones de notificación y publicación"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title5",
+      "art-25",
+      "Artículo 25. Definición de los instrumentos de resoluci"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title5",
+      "art-26",
+      "Artículo 26. Venta del negocio de la entidad."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title5",
+      "art-27",
+      "Artículo 27. Entidad puente."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title5",
+      "art-28",
+      "Artículo 28. Sociedad de gestión de activos."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title5",
+      "art-29",
+      "Artículo 29. Régimen de la transmisión de activos."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title5",
+      "art-30",
+      "Artículo 30. Régimen de supervisión de las sociedades d"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title5",
+      "art-31",
+      "Artículo 31. Operaciones de recapitalización con utiliz"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title5",
+      "art-32",
+      "Artículo 32. Acciones ordinarias o aportaciones al capi"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title5",
+      "art-33",
+      "Artículo 33. Instrumentos convertibles en acciones ordi"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title5",
+      "art-34",
+      "Artículo 34. Régimen especial de la suscripción o adqui"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-35",
+      "Artículo 35. Amortización y conversión de instrumentos "
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-36",
+      "Artículo 36. Importe de la recapitalización."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-37",
+      "Artículo 37. Efectos de la amortización y conversión de"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-38",
+      "Artículo 38. Amortización y conversión de instrumentos "
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-39",
+      "Artículo 39. Reglas sobre la amortización o conversión "
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-40",
+      "Artículo 40. Recapitalización interna."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-41",
+      "Artículo 41. Pasivos susceptibles de recapitalización i"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-43",
+      "Artículo 43. Pasivos susceptibles de exclusión de la re"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-44",
+      "Artículo 44. Determinación del requerimiento mínimo de "
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-44-ter",
+      "Artículo 44 ter. Criterios para la fijación del requeri"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-45",
+      "Artículo 45. Eliminación de los obstáculos que impidan "
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-46",
+      "Artículo 46. Reconocimiento contractual de la recapital"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-47",
+      "Artículo 47. Tratamiento de los accionistas."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-48",
+      "Artículo 48. Secuencia y reglas especiales de la recapi"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-49",
+      "Artículo 49. Plan de reorganización de actividades."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title6",
+      "art-51",
+      "Artículo 51. Fuentes alternativas de financiación."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-52",
+      "Artículo 52. FROB."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-53",
+      "Artículo 53. Mecanismos de financiación y dotación pres"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-54",
+      "Artículo 54. Comisión Rectora."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-55",
+      "Artículo 55. Presidente."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-56",
+      "Artículo 56. Control parlamentario."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-57",
+      "Artículo 57. Cooperación y coordinación con otras autor"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-58",
+      "Artículo 58. Cooperación y coordinación con otras autor"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-59",
+      "Artículo 59. Deber de secreto."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-60",
+      "Artículo 60. Aplicación de la normativa de competencia."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-61",
+      "Artículo 61. Adopción de recomendaciones internacionale"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-62",
+      "Artículo 62. Facultades del FROB."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-63",
+      "Artículo 63. Facultades mercantiles."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-64",
+      "Artículo 64. Facultades administrativas generales."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-65",
+      "Artículo 65. Carácter ejecutivo de las medidas."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-67",
+      "Artículo 67. Transmisión parcial de activos y pasivos."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-68",
+      "Artículo 68. Medidas de urgencia."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-69",
+      "Artículo 69. Publicidad."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-70",
+      "Artículo 70. Facultades de suspensión de obligaciones d"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-70-bis",
+      "Artículo 70 bis. Facultades de suspensión tras la apert"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-70-ter",
+      "Artículo 70 ter. Facultades de suspensión con carácter "
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-70-quater",
+      "Artículo 70 quater. Ámbito de aplicación de las faculta"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title7",
+      "art-70-quinquies",
+      "Artículo 70 quinquies. Reconocimiento contractual de la"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title8",
+      "art-71",
+      "Artículo 71. Acciones contra las decisiones y acuerdos "
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title8",
+      "art-73",
+      "Artículo 73. Especialidades del recurso contra las deci"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title9",
+      "art-76",
+      "Artículo 76. Competencia para la instrucción de expedie"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title9",
+      "art-79",
+      "Artículo 79. Infracciones muy graves."
     ]
   ],
   "frescas": [
@@ -19155,6 +19695,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-109",
       "Artículo 109. Frases obligatorias."
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title3",
+      "art-15",
+      "Artículo 15. Recepción de nuevos académicos."
     ]
   ],
   "freila": [
@@ -19531,6 +20077,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Art. 3.º Materias primas y equipos técnicos."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-7",
+      "Artículo 7. Nota de venta."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-9",
+      "Artículo 9. Declaración de recogida."
+    ],
+    [
+      "BOE-A-2015-6939",
+      "title1",
+      "art-10",
+      "Artículo 10. Documento de transporte."
     ]
   ],
   "franquista": [
@@ -20695,6 +21259,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4780",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "fraseologia": [
@@ -21085,6 +21655,14 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ]
+  ],
+  "fragmentar": [
+    [
+      "BOE-A-2015-1762",
+      "title5",
+      "art-31",
+      "Artículo 31. Tratamiento especifico de RAEE."
     ]
   ]
 };

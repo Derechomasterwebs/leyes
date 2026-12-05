@@ -334,5 +334,13 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "art-8",
       "Artículo 8. Informes."
     ]
+  ],
+  "ccii": [
+    [
+      "BOE-A-2015-7774",
+      "title4",
+      "art-28",
+      "Artículo 28. El Consejo General."
+    ]
   ]
 };

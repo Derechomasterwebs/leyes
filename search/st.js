@@ -779,6 +779,12 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title7",
       "art-60",
       "Artículo 60. Competencias en la aplicación del Reglamen"
+    ],
+    [
+      "BOE-A-2015-8338",
+      "title3",
+      "art-6",
+      "Artículo 6. Gestión del depósito legal de las publicaci"
     ]
   ],
   "state": [
@@ -885,6 +891,18 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title2",
       "art-8",
       "Artículo 8. Comunicación de modificaciones por las Admi"
+    ],
+    [
+      "BOE-A-2015-1320",
+      "title3",
+      "art-5",
+      "Artículo 5. Tramitación del Documento Único Electrónico"
+    ],
+    [
+      "BOE-A-2015-1320",
+      "title4",
+      "art-6",
+      "Artículo 6. Comunicación de modificaciones por las Admi"
     ]
   ],
   "stanag": [

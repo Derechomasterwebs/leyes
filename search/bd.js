@@ -289,6 +289,12 @@ window.BOE_SEARCH_SHARDS["bd"] = {
       "title1",
       "art-10",
       "Artículo 10. Presentación de solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2015-6646",
+      "title1",
+      "art-5",
+      "Artículo 5. Publicación de información e informes de se"
     ]
   ],
   "bda": [

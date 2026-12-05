@@ -11671,6 +11671,60 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-9",
       "Artículo 9. Actas de las sesiones."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title4",
+      "art-38",
+      "Artículo 38. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title4",
+      "art-40",
+      "Artículo 40. Convocatoria electoral y proceso de elecci"
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title3",
+      "art-14",
+      "Artículo 14. Votaciones."
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title5",
+      "art-29",
+      "Artículo 29. Clases de votaciones."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title4",
+      "art-38",
+      "Artículo 38. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title4",
+      "art-41",
+      "Artículo 41. Elecciones."
+    ],
+    [
+      "BOE-A-2015-5952",
+      "title4",
+      "art-8",
+      "Artículo 8. Acta de las reuniones."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title3",
+      "art-11",
+      "Artículo 11. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title5",
+      "art-17",
+      "Artículo 17. Asamblea General."
     ]
   ],
   "voten": [
@@ -11775,6 +11829,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-50",
       "Artículo 50. La Junta General de la Demarcación territo"
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "volviendo": [
@@ -11993,6 +12053,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title11",
       "art-200",
       "Artículo 200. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2015-8167",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title5",
+      "art-40",
+      "Artículo 40. Prescripción de las sanciones."
     ]
   ],
   "votado": [
@@ -12487,6 +12559,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-24",
       "Artículo 24. Casos especiales de legitimación."
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title9",
+      "art-90",
+      "Artículo 90. Responsabilidad de los cargos de administr"
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "vote": [
@@ -12597,6 +12681,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-35",
       "Artículo 35. Cuestión de confianza."
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "votada": [
@@ -13519,6 +13609,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-9",
       "Artículo 9. Certificación de los datos inscritos."
+    ],
+    [
+      "BOE-A-2015-8470",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 1/199"
     ]
   ],
   "vocalias": [
@@ -16491,6 +16587,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title16",
       "art-9-6",
       "Artículo 9. Utilización."
+    ],
+    [
+      "BOE-A-2015-3442",
+      "title3",
+      "art-16",
+      "Artículo 16. Identificación de personas."
     ]
   ],
   "votar": [
@@ -16757,6 +16859,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-8",
       "Artículo 8. Asistencia y adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title5",
+      "art-27",
+      "Artículo 27. Quórum y derecho a voto en las juntas de e"
+    ],
+    [
+      "BOE-A-2015-7853",
+      "title5",
+      "art-29",
+      "Artículo 29. Clases de votaciones."
     ]
   ],
   "votarse": [
@@ -16869,6 +16983,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-44",
       "Artículo 44. Proceso electoral."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title4",
+      "art-40",
+      "Artículo 40. Convocatoria electoral y proceso de elecci"
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title4",
+      "art-41",
+      "Artículo 41. Elecciones."
     ]
   ],
   "votara": [
@@ -16949,6 +17075,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title7",
       "art-176-ter",
       "Artículo 176 ter."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title4",
+      "art-40",
+      "Artículo 40. Convocatoria electoral y proceso de elecci"
     ]
   ],
   "votaron": [
@@ -17249,6 +17381,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-12",
       "Artículo 12. Quórum de asistencia y votaciones."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title10",
+      "art-49",
+      "Artículo 49. Modificación de los Estatutos."
     ]
   ],
   "volantes": [
@@ -18543,6 +18681,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
       "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title3",
+      "art-16-bis",
+      "Artículo 16 bis. Facultad de prohibir determinadas dist"
     ]
   ],
   "vocaciones": [
@@ -19313,6 +19457,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title4",
+      "art-40",
+      "Artículo 40. Composición."
     ]
   ],
   "voluminosos": [
@@ -20371,6 +20521,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-15",
       "Artículo 15. Extintores portátiles."
+    ],
+    [
+      "BOE-A-2015-1762",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "vodka": [
@@ -20693,6 +20849,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title12",
       "art-79",
       "Artículo 79. De la segregación de las Demarcaciones."
+    ],
+    [
+      "BOE-A-2015-5853",
+      "title4",
+      "art-15",
+      "Artículo 15. Segregación de Colegios territoriales."
+    ],
+    [
+      "BOE-A-2015-5744",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
+      "Artículo único. Modificación de la Ley 22/2003, de 9 de"
     ]
   ],
   "volando": [
@@ -20789,6 +20957,14 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-21",
       "Artículo 21. Requisitos para la expedición del certific"
+    ]
+  ],
+  "votaren": [
+    [
+      "BOE-A-2015-7853",
+      "title5",
+      "art-29",
+      "Artículo 29. Clases de votaciones."
     ]
   ]
 };

@@ -3739,6 +3739,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title4",
       "art-34",
       "Artículo 34. Evaluaciones para la selección de asistent"
+    ],
+    [
+      "BOE-A-2015-4781",
+      "title1",
+      "art-9",
+      "Artículo 9. Selección de los alumnos."
     ]
   ],
   "brigadas": [
@@ -4295,6 +4301,24 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title7",
       "art-110",
       "Artículo 110. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title9",
+      "art-83",
+      "Artículo 83. Sanciones por la comisión de infracciones "
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title9",
+      "art-84",
+      "Artículo 84. Sanciones por la comisión de infracciones "
+    ],
+    [
+      "BOE-A-2015-6789",
+      "title9",
+      "art-85",
+      "Artículo 85. Sanciones por la comisión de infracciones "
     ]
   ],
   "bruta": [
@@ -4831,6 +4855,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-7765",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas excepcionales de carácter social y "
     ]
   ],
   "brinda": [
@@ -4919,6 +4949,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title7",
       "art-3-3",
       "Artículo 3. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-2015-4780",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "brillo": [
@@ -6109,6 +6145,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-12",
       "Artículo 12. Uso de leche cruda procedente de rebaños q"
+    ],
+    [
+      "BOE-A-2015-2050",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-2050",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "brucella": [
@@ -6847,6 +6895,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title52",
       "art-897",
       "Artículo 897."
+    ],
+    [
+      "BOE-A-2015-7774",
+      "title4",
+      "art-40",
+      "Artículo 40. Convocatoria electoral y proceso de elecci"
+    ],
+    [
+      "BOE-A-2015-7773",
+      "title4",
+      "art-41",
+      "Artículo 41. Elecciones."
     ]
   ],
   "brp": [

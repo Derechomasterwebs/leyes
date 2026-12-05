@@ -3221,6 +3221,78 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-19",
       "Artículo 19. Protección de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2015-3714",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-3714",
+      "title1",
+      "art-3",
+      "Artículo 3. Adscripción."
+    ],
+    [
+      "BOE-A-2015-3714",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2015-3714",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido de las inscripciones."
+    ],
+    [
+      "BOE-A-2015-3714",
+      "title1",
+      "art-6",
+      "Artículo 6. Solicitud de inscripción."
+    ],
+    [
+      "BOE-A-2015-3714",
+      "title1",
+      "art-9",
+      "Artículo 9. Sucesión de entidades inscritas en el Regis"
+    ],
+    [
+      "BOE-A-2015-3714",
+      "title1",
+      "art-10",
+      "Artículo 10. Efectos de la inscripción."
+    ],
+    [
+      "BOE-A-2015-3714",
+      "title1",
+      "art-11",
+      "Artículo 11. Actualización de datos inscritos."
+    ],
+    [
+      "BOE-A-2015-3714",
+      "title1",
+      "art-12",
+      "Artículo 12. Modificación de los datos inscritos."
+    ],
+    [
+      "BOE-A-2015-3714",
+      "title1",
+      "art-13",
+      "Artículo 13. Cancelación de la inscripción."
+    ],
+    [
+      "BOE-A-2015-3714",
+      "title1",
+      "art-14",
+      "Artículo 14. Publicidad del Registro de ONGD."
+    ],
+    [
+      "BOE-A-2015-3714",
+      "title1",
+      "art-15",
+      "Artículo 15. Relaciones de colaboración entre el Regist"
     ]
   ],
   "ona2": [
@@ -3261,6 +3333,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title15",
       "art-21-11",
       "Artículo 21. Sistema Júcar."
+    ],
+    [
+      "BOE-A-2015-2494",
+      "title1",
+      "art-5",
+      "Artículo 5. Amortización de Notarías."
     ]
   ],
   "ondara": [

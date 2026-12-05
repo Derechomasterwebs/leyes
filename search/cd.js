@@ -268,5 +268,13 @@ window.BOE_SEARCH_SHARDS["cd"] = {
       "art-18",
       "Artículo 18. Operaciones de UAS en categoría «certifica"
     ]
+  ],
+  "cdrom": [
+    [
+      "BOE-A-2015-1762",
+      "title2",
+      "art-10",
+      "Artículo 10. Información para los centros de preparació"
+    ]
   ]
 };
